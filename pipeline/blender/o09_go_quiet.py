@@ -51,7 +51,7 @@ M_bubble = mat("bubble", OFFWHITE, 0.4, emit=OFFWHITE, emit_str=0.35)
 M_dots = mat("dots", srgb((0.05, 0.07, 0.06)), 0.5)
 M_dark = mat("dark", srgb((0.03, 0.04, 0.035)), 0.25, metal=0.3)
 M_greybar = mat("greybar", GREY, 0.5)
-M_greenbar = mat("greenbar", GREEN, 0.35, emit=GREEN, emit_str=1.6)
+M_greenbar = mat("greenbar", GREEN, 0.35, emit=GREEN, emit_str=1.1)
 M_screen = mat("screen", srgb((0.02, 0.05, 0.03)), 0.3, emit=GREEN, emit_str=0.0)
 M_text = mat("text", OFFWHITE, 0.4, emit=OFFWHITE, emit_str=1.0)
 M_textg = mat("textg", GREEN, 0.4, emit=GREEN, emit_str=2.0)
@@ -62,7 +62,7 @@ heroA = figure("heroA", (AX, 0, 0), M_heroA)
 random.seed(3)
 crowd_spots = [(-3.0, 1.6), (-1.8, 1.9), (1.8, 1.9), (3.0, 1.6),
                (-3.8, 3.0), (-2.4, 3.2), (-0.9, 3.0), (0.9, 3.1), (2.4, 3.2), (3.8, 3.0),
-               (-5.2, 4.8), (-3.2, 5.0), (-1.4, 4.7), (0.6, 5.1), (2.4, 4.9), (4.2, 4.8), (6.0, 5.0)]
+               (-5.2, 4.8), (-3.2, 5.0), (-1.4, 4.7), (0.6, 5.1), (2.4, 4.9), (4.2, 4.8)]
 crowd = []
 for i, (x, y) in enumerate(crowd_spots):
     x += random.uniform(-0.2, 0.2); y += random.uniform(-0.2, 0.2)
@@ -182,8 +182,8 @@ SHOTS = [  # (t, camera, aim) - eased between consecutive keys
     (16.5, C(BX + .6, -7.2, 1.9), C(BX - .3, .5, 1.75)),
     (21.6, C(BX, -6.8, 1.85), C(BX - .3, .5, 1.8)),
     (24.6, C(BX - .4, -6.6, 1.9), C(BX - .1, .5, 1.85)),
-    (25.2, C(BX + 2.3, -5.0, 1.3), C(BX, .5, 1.05)),
-    (28.6, C(BX + 1.8, -4.6, 1.25), C(BX, .5, 1.0)),
+    (25.2, C(BX + 1.6, -7.0, 1.8), C(BX - .4, .5, 1.65)),
+    (28.6, C(BX + 1.2, -6.6, 1.75), C(BX - .4, .5, 1.6)),
     (29.3, C(AX, -7.6, 2.3), C(AX, 1.6, 1.4)),
     (36.1, C(AX, -6.2, 2.0), C(AX, 1.3, 1.4)),
     (37.2, C(AX, -3.2, 1.5), C(AX, 0, 1.35)),

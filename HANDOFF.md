@@ -140,3 +140,8 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - Caption words that aren't said (e.g. "$472,000" when the voice says "half a million") are spread between the nearest matched words.
 - words.json made for all existing videos (one line in v05, "Buy. Borrow. Die.", couldn't align and falls back to even spread).
 - Before/after clip: `videos/tests/caption-timing-before-after.mp4` (best01, first 24 s).
+
+## 2026-12-05 · Video Maker: 3D figure test (Blender)
+- 5 s test of real 3D mannequins (replacing 2D stick figures), green theme: `videos/tests/3d-figure-test-01.mp4`. Code: `pipeline/blender/`.
+- Free Blender 5.3 (`pip install bpy`) runs in the cloud, no PC needed; CPU-only so ~12 s/frame at 720p (test is 720p 30 fps). Full 4K 60 fps would need the owner's PC GPU.
+- Waiting on owner review. No full videos, drafts or posts from this test.

@@ -8,7 +8,7 @@
  "pitch": "+0Hz",
  "total": 61.4,
  "words": 165,
- "facts": "Gollwitzer, Sheeran, Michalski & Seifert, Psychological Science (2009), 'When intentions go public': in one study, students whose goal was acknowledged by others worked ~33 min vs ~45 min for those who kept it private, and felt closer to the goal. Telling people can give a premature sense of completeness.",
+ "facts": "Gollwitzer, Sheeran, Michalski & Seifert (2009), Psychological Science, 'When intentions go public' (run at a German university; small samples, 24-63 people). Study 3: among the most committed students, those whose goal was noticed worked 28 min vs 39 min for those who kept it private (could stop anytime, so they quit sooner). Study 4: they felt closer to their goal. Fact-checked: research/fact-checks/2026-12-05-overnight.md",
  "cover": "STOP TELLING PEOPLE",
  "caption": "Telling people your goals can make you work less. Science says go quiet. #discipline #motivation #psychology #goals #mindset",
  "pin": "Have you ever told people a plan and then never did it? 👇",
@@ -17,7 +17,7 @@
  "lines": [
   {
    "scene": "hook",
-   "text": "Stop telling people your plans. Scientists found it can make you work less.",
+   "text": "Stop telling people your plans. A study found it can make you work less.",
    "cap": "STOP TELLING *YOUR PLANS*",
    "gap": 0.35
   },
@@ -41,13 +41,13 @@
   },
   {
    "scene": "s05",
-   "text": "In a study from New York University, students who told others their goal worked about thirty three minutes.",
-   "cap": "TOLD PEOPLE: *33 MIN*"
+   "text": "In one study, the most committed students who told others their goal worked about twenty eight minutes.",
+   "cap": "TOLD PEOPLE: *28 MIN*"
   },
   {
    "scene": "s06",
-   "text": "The ones who kept it to themselves worked forty five.",
-   "cap": "KEPT QUIET: *45 MIN*",
+   "text": "The ones who kept it to themselves worked thirty nine.",
+   "cap": "KEPT QUIET: *39 MIN*",
    "gap": 0.5
   },
   {
@@ -100,8 +100,8 @@
   },
   {
    "scene": "s16",
-   "text": "Thirty three minutes, or forty five. Talk, or work.",
-   "cap": "33 *OR* 45",
+   "text": "Twenty eight minutes, or thirty nine. Talk, or work.",
+   "cap": "28 *OR* 39",
    "gap": 0.4
   },
   {

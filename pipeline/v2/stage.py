@@ -152,3 +152,25 @@ def standard_sfx(scenes, ticks=(), pops=(), impacts=()):
     for name, f in pops: s = by[name]; ev.append((s['a'] + (s['b'] - s['a']) * f, 'pop', 1))
     for name, f in impacts: s = by[name]; ev.append((s['a'] + (s['b'] - s['a']) * f, 'impact', .9))
     return ev
+
+def bubble(ctx, s, x, y, a=1., col=WHITE, size=30, tail=-1):
+    """speech bubble centred at (x, y); tail points down-left (-1) or down-right (1)."""
+    if a <= 0: return
+    size = size * 1.45
+    font(ctx, size); e = ctx.text_extents(s); w, h = e.x_advance + size * 1.4, size * 2.0
+    s_ = .85 + .15 * a; ctx.save(); ctx.translate(x, y); ctx.scale(s_, s_); ctx.translate(-x, -y)
+    rrect(ctx, x - w / 2, y - h / 2, w, h, 16); ctx.move_to(x + tail * 20, y + h / 2); ctx.line_to(x + tail * 60, y + h / 2 + 34); ctx.line_to(x + tail * 60 - tail * 6, y + h / 2)
+    rgba(ctx, (.04, .06, .05), .9 * a); ctx.fill_preserve(); rgba(ctx, col, a); ctx.set_line_width(4); ctx.stroke()
+    text_c(ctx, s, x, y + size * .36, size, col, a); ctx.restore()
+
+def table(ctx, x0, x1, y, a=1.):
+    line(ctx, x0, y, x1, y, 8, WHITE, .7 * a); line(ctx, x0 + 40, y, x0 + 40, y + 90, 6, WHITE, .5 * a); line(ctx, x1 - 40, y, x1 - 40, y + 90, 6, WHITE, .5 * a)
+
+def wall_chart(ctx, x, y, w, h, p, col=RED, a=1.):
+    rrect(ctx, x - w / 2, y - h / 2, w, h, 12); rgba(ctx, WHITE, .6 * a); ctx.set_line_width(4); ctx.stroke()
+    pts = [(0, .3), (.25, .4), (.5, .35), (.75, .6), (1, .85)]
+    ctx.new_path(); ctx.set_line_width(7); rgba(ctx, col, a)
+    for i in range(41):
+        q = p * i / 40; k = min(3, int(q * 4)); f = q * 4 - k
+        yy = lerp(pts[k][1], pts[k + 1][1], f); (ctx.move_to if i == 0 else ctx.line_to)(x - w / 2 + 20 + (w - 40) * q, y - h / 2 + 20 + (h - 40) * yy)
+    ctx.stroke()

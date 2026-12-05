@@ -18,6 +18,7 @@ Example stills: `screenshots/` (numbers below like [01] point to them).
 
 - **Background:** near-black, not pure #000. Use #0A0A0A to #111111 with a soft radial vignette (centre ~#161616). Pure flat black looks cheap next to cryothum/kn.owledge.
 - **Main colour:** off-white #F2F2F2 for lines, figures and text. Secondary grey #8A8A8A for "the crowd", past states and de-emphasised words.
+- **Our channel theme:** black+white, black+gold and black+red are taken by competitors. Proposed: own **emerald green #2BD97C** (see `theme-options/`, awaiting owner pick).
 - **One accent per series, max.** 16 of 23 references use no colour at all. Pick by series:
   - Gold #F5B82E (glow #FFCF5A): money, success, "you". (noaudiences, notchnoir, richardknows22)
   - Red #E5322D: loss, tax, guilt, insults. (liesyoutell2)

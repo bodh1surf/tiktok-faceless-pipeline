@@ -101,3 +101,4 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - New `research/style-guide.md`: colours, layout, animation, captions, voice pacing, sounds, top 10 pipeline upgrades. Scriptwriter and Video Maker should follow it.
 - Key facts from the 23 references: 22/23 are 16:9; 16/23 pure black-and-white (one accent max: gold or red); 15/23 have no hard cuts (continuous morphing); something moves ~65% of the time.
 - `research/reference-breakdown.md` (per-clip table), `research/trends-2026-12.md` (Dec trends, Creator Rewards/AI-label rules, sources), `research/visual-study/` (evidence + tools).
+- **Channel colour theme (owner pick 2026-12-05): emerald green #2BD97C accent on green-tinted near-black (#070A08 → #121A15). Red #E5322D only for losses. No more gold accents.** See `research/theme-options/`.

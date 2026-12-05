@@ -16,4 +16,4 @@ Mockups (same scene, only the accent changes; made with `../visual-study/tools/t
 
 Recommendation: **1, emerald green**, because our niche is money + self-improvement and green = money/growth, nobody we studied owns it, and green (win) vs red (loss) is a free storytelling device.
 Keep the rest of the style guide: near-black vignette, off-white figures/text, grey crowd, one accent.
-Status: waiting on owner's pick.
+**Status: owner chose 1, emerald green (2026-12-05, 20:12 UK).**

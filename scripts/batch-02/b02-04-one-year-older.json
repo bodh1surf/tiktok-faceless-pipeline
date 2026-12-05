@@ -1,0 +1,52 @@
+{
+ "title": "One year older either way",
+ "style": "2 deadline hype (noaudiences)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In three hundred and sixty five days, you'll be one year older.",
+   "cap": "*365 DAYS*"
+  },
+  {
+   "scene": "s02",
+   "text": "That's going to happen whether you do the work or not.",
+   "cap": "WORK OR NOT, *IT HAPPENS*"
+  },
+  {
+   "scene": "s03",
+   "text": "The only question is who shows up next December.",
+   "cap": "WHO SHOWS UP *NEXT DECEMBER?*"
+  },
+  {
+   "scene": "s04",
+   "text": "The same person, with the same excuses?",
+   "cap": "SAME *EXCUSES?*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "Or someone you don't even recognize?",
+   "cap": "OR *SOMEONE NEW?*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s06",
+   "text": "Three hundred and sixty five days. That's three hundred and sixty five chances.",
+   "cap": "*365 CHANCES*"
+  },
+  {
+   "scene": "s07",
+   "text": "You already wasted enough of this year.",
+   "cap": "ENOUGH *WASTED*"
+  },
+  {
+   "scene": "s08",
+   "text": "Don't you dare waste the next one.",
+   "cap": "DON'T WASTE *2027*"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "title": "You're broke because you're comfortable",
+ "style": "3 profane insult hook (anti_cheat)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're not broke because you're unlucky. You're broke because you're too damn comfortable.",
+   "cap": "YOU'RE *TOO COMFORTABLE.*"
+  },
+  {
+   "scene": "s02",
+   "text": "Same job. Same couch. Same excuses.",
+   "cap": "SAME *EXCUSES.*"
+  },
+  {
+   "scene": "s03",
+   "text": "You complain about money every week, then spend every night on your phone.",
+   "cap": "EVERY NIGHT. *YOUR PHONE.*"
+  },
+  {
+   "scene": "s04",
+   "text": "Comfort is killing you, slowly.",
+   "cap": "COMFORT IS *KILLING YOU*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "Nobody ever got rich by being comfortable.",
+   "cap": "NOBODY GOT RICH *COMFORTABLE*"
+  },
+  {
+   "scene": "s06",
+   "text": "So get uncomfortable. Learn the skill. Make the call. Ask for the money.",
+   "cap": "GET *UNCOMFORTABLE.*"
+  },
+  {
+   "scene": "s07",
+   "text": "Or shut the fuck up, and stay broke.",
+   "cap": "OR *STAY BROKE.*"
+  }
+ ]
+}

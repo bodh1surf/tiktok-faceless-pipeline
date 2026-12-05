@@ -1,0 +1,14 @@
+# scripts/
+
+Owned by the **Scriptwriter** role (see `TEAM.md`). Video scripts ready for the Video Maker.
+
+Each batch folder holds one pipeline-ready `*.json` per video (same format as `pipeline/v2/vNN/script.json`:
+`text` = spoken line, `cap` = on-screen caption with `*gold*` words, `gap` = pause after the line) plus a
+`README.md` with the TikTok caption, hashtags, sound, fact sources and pronunciation flags.
+
+To render: copy a script to `pipeline/v2/vNN/script.json`, run `tts2.py vNN` (on the owner's PC, Edge voice),
+then write the matching `scenes_vNN.py`. Scene names in the JSON are hints; rename freely.
+
+| Batch | Date | What |
+|---|---|---|
+| `batch-02/` | 2026-12-05 | 10 scripts, 2 per test style, all in Emma's voice |

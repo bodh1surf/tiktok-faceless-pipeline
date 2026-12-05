@@ -32,6 +32,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | Dec 5 | Created this repo with everything in it. |
 | Dec 5 | Owner: Kokoro voice is flat/boring and mispronounced "live". Switched to **free Microsoft Edge neural voices** (`tts2.py --engine edge`, generated on the owner's PC since the cloud can't reach Edge) + `pronunciations.json`. Re-rendered all 5 test videos. |
 | Dec 5 | Owner decided: **no ElevenLabs** (stay on free Kokoro voice); Claude picks the account type (personal/creator); **test 5 styles**. Made styles 3-5 (`videos/ours/style3..5`), added 9:16 support to the engine for the vertical style. |
+| Dec 5 | Scriptwriter wrote **batch 02**: 10 scripts (2 per style, Emma voice, explainers 64-78 s) in `scripts/batch-02/`, ready for the Video Maker. |
 
 ## 4. Decisions made (and why)
 
@@ -75,6 +76,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | `HANDOFF.md` | This file. |
 | `TEAM.md` | Team roles (who owns what). |
 | `README.md` | Setup and how to render a video. |
+| `scripts/` | Video scripts (Scriptwriter). Latest: `scripts/batch-02/`. |
 | `pipeline/v2/` | **Current renderer** (16:9, voice-only). |
 | `pipeline/v1/` | Old 9:16 renderer with synth music (kept for scene primitives). |
 | `videos/ours/` | Videos we made. `videos/posting-notes.md` = captions, hashtags, sounds. |

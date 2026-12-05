@@ -1,0 +1,52 @@
+{
+ "title": "Less than four weeks left",
+ "style": "2 deadline hype (noaudiences)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Less than four weeks left in twenty twenty six.",
+   "cap": "*<4 WEEKS* LEFT"
+  },
+  {
+   "scene": "s02",
+   "text": "Twelve months ago, you made promises.",
+   "cap": "YOU MADE *PROMISES*"
+  },
+  {
+   "scene": "s03",
+   "text": "New body. More money. No more excuses.",
+   "cap": "BODY. MONEY. *NO EXCUSES.*"
+  },
+  {
+   "scene": "s04",
+   "text": "Look in the mirror. Did you keep a single one?",
+   "cap": "DID YOU *KEEP ONE?*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s05",
+   "text": "You still have time to finish this year stronger than you started it.",
+   "cap": "FINISH *STRONGER*"
+  },
+  {
+   "scene": "s06",
+   "text": "Stop waiting for January to save you.",
+   "cap": "JANUARY WON'T *SAVE YOU*"
+  },
+  {
+   "scene": "s07",
+   "text": "Get the fuck up, and go.",
+   "cap": "GET THE *F-CK* UP.",
+   "gap": 0.5
+  },
+  {
+   "scene": "s08",
+   "text": "Twenty twenty seven starts today. Not in January.",
+   "cap": "*2027* STARTS *TODAY*"
+  }
+ ]
+}

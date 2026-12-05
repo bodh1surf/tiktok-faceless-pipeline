@@ -17,3 +17,10 @@ Mockups (same scene, only the accent changes; made with `../visual-study/tools/t
 Recommendation: **1, emerald green**, because our niche is money + self-improvement and green = money/growth, nobody we studied owns it, and green (win) vs red (loss) is a free storytelling device.
 Keep the rest of the style guide: near-black vignette, off-white figures/text, grey crowd, one accent.
 **Status: owner chose 1, emerald green (2026-12-05, 20:12 UK).**
+
+## Is anyone already doing green? (checked on TikTok, 2026-12-05 20:57 UK)
+Searched TikTok videos for "money mindset animation stickman" and "green money motivation animation black background" (~32 results).
+- **No account found using a green-on-black theme** in our style. Even the "green" search returned mostly cryothum (black/white).
+- Small green touches only: Capital Stick ("INVESTED $2,490" in green, a sprout; dark grey bg, ~44 likes), dlf.visuals (green cash props next to a red "$0"). Neither uses green as its theme.
+- Other colour themes seen: Adin Trades (purple/violet on black, tiny), Viral Hit (navy + red labels), VISION | CODE (gold spotlight), plus cream-paper stickman finance (Finance_with_..., Stickwise) which is a different style.
+Conclusion: emerald green is free in this niche right now.

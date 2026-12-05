@@ -1,0 +1,19 @@
+# Media (renders, references, audio)
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+# Generated per-video files
+timing.json
+# TTS model files
+*.onnx
+*.bin
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,6 @@
+kokoro-onnx
+soundfile
+pycairo
+pillow
+numpy
+scipy

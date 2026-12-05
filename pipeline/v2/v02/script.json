@@ -1,0 +1,100 @@
+{
+ "title": "Ten dollars a day",
+ "voice": "am_michael",
+ "speed": 0.92,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Ten dollars a day can make you a millionaire.",
+   "cap": "*$10* A DAY"
+  },
+  {
+   "scene": "believe",
+   "text": "Most people believe you need a big salary to get rich.",
+   "cap": "A *BIG SALARY*?"
+  },
+  {
+   "scene": "wait",
+   "text": "So they wait. For the raise. For the right time.",
+   "cap": "SO THEY *WAIT.*"
+  },
+  {
+   "scene": "imagine",
+   "text": "But imagine someone who starts at twenty.",
+   "cap": "STARTS AT *20*"
+  },
+  {
+   "scene": "coffee",
+   "text": "Ten dollars a day. That's one coffee and a snack.",
+   "cap": "ONE *COFFEE*"
+  },
+  {
+   "scene": "invest",
+   "text": "Invested at a seven percent average return.",
+   "cap": "*7%* A YEAR"
+  },
+  {
+   "scene": "age30",
+   "text": "At thirty, they have about fifty thousand dollars.",
+   "cap": "AGE 30"
+  },
+  {
+   "scene": "quit",
+   "text": "Not much. Most people would quit right here.",
+   "cap": "MOST PEOPLE *QUIT*",
+   "gap": 0.6
+  },
+  {
+   "scene": "age40",
+   "text": "At forty, a hundred and fifty thousand.",
+   "cap": "AGE 40"
+  },
+  {
+   "scene": "age50",
+   "text": "At fifty, almost three hundred and fifty thousand.",
+   "cap": "AGE 50"
+  },
+  {
+   "scene": "age65",
+   "text": "And at sixty five, over one million dollars.",
+   "cap": "AGE 65"
+  },
+  {
+   "scene": "friend",
+   "text": "Now imagine their friend, who waits until thirty.",
+   "cap": "WAITS UNTIL *30*"
+  },
+  {
+   "scene": "same",
+   "text": "Same ten dollars. Same seven percent.",
+   "cap": "SAME *$10*"
+  },
+  {
+   "scene": "half",
+   "text": "He ends up with half.",
+   "cap": "*HALF.*",
+   "gap": 0.8
+  },
+  {
+   "scene": "cost",
+   "text": "Ten years of waiting cost him over five hundred thousand dollars.",
+   "cap": "COST OF WAITING"
+  },
+  {
+   "scene": "lesson",
+   "text": "The money was never the problem.",
+   "cap": "NOT THE *MONEY*"
+  },
+  {
+   "scene": "time",
+   "text": "Time was.",
+   "cap": "*TIME.*",
+   "gap": 0.9
+  },
+  {
+   "scene": "cta",
+   "text": "Start with what you have. Start today.",
+   "cap": "START *TODAY.*"
+  }
+ ]
+}

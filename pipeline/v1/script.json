@@ -1,0 +1,107 @@
+{
+ "title": "The war for your attention",
+ "voice": "am_michael",
+ "speed": 0.9,
+ "lines": [
+  {
+   "scene": "bed",
+   "text": "You're not lazy.",
+   "cap": "YOU'RE NOT *LAZY.*"
+  },
+  {
+   "scene": "arrows",
+   "text": "You're losing a war you don't even know you're in.",
+   "cap": "YOU'RE LOSING A *WAR*"
+  },
+  {
+   "scene": "phone_army",
+   "text": "Every app on your phone was built by thousands of engineers,",
+   "cap": "THOUSANDS OF *ENGINEERS*"
+  },
+  {
+   "scene": "phone_army2",
+   "text": "whose only job is to keep you scrolling.",
+   "cap": "TO KEEP YOU *SCROLLING.*"
+  },
+  {
+   "scene": "phone_army3",
+   "text": "And right now, they're winning.",
+   "cap": "AND THEY'RE *WINNING.*"
+  },
+  {
+   "scene": "counter",
+   "text": "Four hours a day.",
+   "cap": "*4 HOURS* A DAY."
+  },
+  {
+   "scene": "grid",
+   "text": "That's sixty full days a year.",
+   "cap": "*60 DAYS* A YEAR."
+  },
+  {
+   "scene": "grid_gone",
+   "text": "Gone.",
+   "cap": "*GONE.*"
+  },
+  {
+   "scene": "grid_gone2",
+   "text": "No refund. No second chance.",
+   "cap": "*NO* REFUND."
+  },
+  {
+   "scene": "stand",
+   "text": "Now imagine giving just one of those hours back to yourself.",
+   "cap": "ONE HOUR *BACK*"
+  },
+  {
+   "scene": "hours",
+   "text": "That's three hundred and sixty five hours a year.",
+   "cap": "*365 HOURS*"
+  },
+  {
+   "scene": "skills",
+   "text": "Enough to learn a skill. Build a body. Start a business.",
+   "cap": "SKILL. BODY. *BUSINESS.*"
+  },
+  {
+   "scene": "curve",
+   "text": "In one year, you would be a completely different person.",
+   "cap": "A *DIFFERENT* PERSON."
+  },
+  {
+   "scene": "crowd",
+   "text": "Most people never do it.",
+   "cap": "MOST PEOPLE *NEVER* DO IT."
+  },
+  {
+   "scene": "crowd2",
+   "text": "Not because they can't. But because tomorrow always feels safer.",
+   "cap": "*TOMORROW* FEELS SAFER."
+  },
+  {
+   "scene": "loop",
+   "text": "And tomorrow is exactly how they stay where they are.",
+   "cap": "THAT'S HOW THEY *STAY.*"
+  },
+  {
+   "scene": "phone_down",
+   "text": "So put the phone down.",
+   "cap": "PUT THE PHONE *DOWN.*"
+  },
+  {
+   "scene": "future",
+   "text": "Your future self is already watching.",
+   "cap": "YOUR *FUTURE SELF*"
+  },
+  {
+   "scene": "future2",
+   "text": "Don't make him wait.",
+   "cap": "DON'T MAKE HIM *WAIT.*"
+  },
+  {
+   "scene": "cta",
+   "text": "Start today. Not tomorrow.",
+   "cap": "START *TODAY.*"
+  }
+ ]
+}

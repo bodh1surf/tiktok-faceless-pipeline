@@ -1,0 +1,49 @@
+{
+ "title": "Your year",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Less than a month until twenty twenty seven.",
+   "cap": "*2027* IS COMING"
+  },
+  {
+   "scene": "said",
+   "text": "And you said this was your year.",
+   "cap": "\"THIS IS *MY YEAR*\""
+  },
+  {
+   "scene": "list",
+   "text": "You said you'd hit the gym. Start the business. Read the book.",
+   "cap": "GYM. BUSINESS. *BOOK.*"
+  },
+  {
+   "scene": "count",
+   "text": "How many did you actually do?",
+   "cap": "HOW MANY?",
+   "gap": 0.6
+  },
+  {
+   "scene": "honest",
+   "text": "Be honest.",
+   "cap": "*BE HONEST.*",
+   "gap": 0.7
+  },
+  {
+   "scene": "monday",
+   "text": "You don't need January. You don't need Monday.",
+   "cap": "NOT *MONDAY.*"
+  },
+  {
+   "scene": "up",
+   "text": "You need to get off your ass. Today.",
+   "cap": "GET *UP.*"
+  },
+  {
+   "scene": "loop",
+   "text": "Or next December, you'll be saying the exact same thing.",
+   "cap": "SAME THING *AGAIN.*"
+  }
+ ]
+}

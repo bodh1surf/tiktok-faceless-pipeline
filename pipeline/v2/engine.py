@@ -1,0 +1,242 @@
+"""16:9 faceless motivational video engine.
+Usage: python3 engine.py <video_dir> [comma-separated preview seconds]
+Reads <dir>/script.json + timing.json + voice.wav and scenes from scenes_<dir>.py.
+Writes <dir>/out.mp4 (voice only, no music: add a trending sound in TikTok).
+"""
+import json, math, random, subprocess, sys, importlib
+import numpy as np, cairo
+from PIL import Image, ImageFilter
+from multiprocessing import Pool
+
+W, H, FPS = 1920, 1080, 30
+WHITE = (1, 1, 1); GOLD = (1.0, 0.74, 0.25); RED = (0.95, 0.25, 0.22); GREY = (0.45, 0.45, 0.45)
+YG = 880; CX = 960; CAP_Y = 190
+END_HOLD = 2.2; XFADE = 0.35
+
+# ---------- maths ----------
+def cl(x, a=0., b=1.): return max(a, min(b, x))
+def seg(u, a, b): return cl((u - a) / (b - a)) if b > a else float(u >= a)
+def eo(x): x = cl(x); return 1 - (1 - x) ** 3
+def eio(x): x = cl(x); return 3 * x * x - 2 * x * x * x
+def lerp(a, b, t): return a + (b - a) * t
+def rgba(ctx, c, a=1.): ctx.set_source_rgba(c[0], c[1], c[2], a)
+
+# ---------- drawing primitives ----------
+def font(ctx, size, w='Inter ExtraBold'):
+    ctx.select_font_face(w, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+
+def text_c(ctx, s, x, y, size, col=WHITE, a=1., w='Inter ExtraBold', spacing=0):
+    font(ctx, size, w)
+    if spacing:
+        widths = [ctx.text_extents(ch).x_advance + spacing for ch in s]; tw = sum(widths) - spacing; cx = x - tw / 2
+        for ch, wd in zip(s, widths):
+            ctx.move_to(cx, y); rgba(ctx, col, a); ctx.show_text(ch); cx += wd
+        ctx.new_path(); return tw
+    e = ctx.text_extents(s); ctx.move_to(x - e.x_advance / 2, y); rgba(ctx, col, a); ctx.show_text(s); ctx.new_path(); return e.x_advance
+
+def rrect(ctx, x, y, w, h, r):
+    r = min(r, w / 2, h / 2)
+    ctx.new_sub_path(); ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0); ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+    ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi); ctx.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); ctx.close_path()
+
+def pill(ctx, s, x, y, a=1., size=26, filled=True, col=WHITE):
+    if a <= 0: return
+    font(ctx, size); e = ctx.text_extents(s); pw, ph = e.x_advance + size * 1.3, size * 1.75
+    rrect(ctx, x - pw / 2, y - ph / 2, pw, ph, ph / 2)
+    if filled:
+        rgba(ctx, col, a); ctx.fill(); ctx.move_to(x - e.x_advance / 2, y + size * .36); ctx.set_source_rgba(.05, .05, .05, a); ctx.show_text(s)
+    else:
+        rgba(ctx, col, a); ctx.set_line_width(3.5); ctx.stroke(); ctx.move_to(x - e.x_advance / 2, y + size * .36); ctx.show_text(s)
+    ctx.new_path()
+
+def line(ctx, x1, y1, x2, y2, w=7, col=WHITE, a=1.):
+    if a <= 0: return
+    ctx.set_line_width(w); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, col, a); ctx.move_to(x1, y1); ctx.line_to(x2, y2); ctx.stroke()
+
+def ground(ctx, a=1., dashed=False, x0=160, x1=W - 160, y=YG):
+    ctx.save(); ctx.set_line_width(3); rgba(ctx, WHITE, .35 * a)
+    if dashed: ctx.set_dash([14, 12])
+    ctx.move_to(x0, y); ctx.line_to(x1, y); ctx.stroke(); ctx.restore()
+    g = cairo.RadialGradient(CX, y, 10, CX, y, 700); g.add_color_stop_rgba(0, 1, 1, 1, .09 * a); g.add_color_stop_rgba(1, 1, 1, 1, 0)
+    ctx.save(); ctx.translate(CX, y); ctx.scale(1, .12); ctx.translate(-CX, -y); ctx.arc(CX, y, 700, 0, 7); ctx.set_source(g); ctx.fill(); ctx.restore()
+
+def spotlight(ctx, x, a=1., top=60, col=WHITE, spread=200):
+    if a <= 0: return
+    g = cairo.LinearGradient(0, top, 0, YG); g.add_color_stop_rgba(0, *col, 0.0); g.add_color_stop_rgba(1, *col, .14 * a)
+    ctx.move_to(x - 30, top); ctx.line_to(x + 30, top); ctx.line_to(x + spread, YG); ctx.line_to(x - spread, YG); ctx.close_path(); ctx.set_source(g); ctx.fill()
+
+def glow_dot(ctx, x, y, r, col=GOLD, a=1.):
+    g = cairo.RadialGradient(x, y, 1, x, y, r); g.add_color_stop_rgba(0, *col, .45 * a); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g); ctx.arc(x, y, r, 0, 7); ctx.fill()
+
+def arrow(ctx, x1, y1, x2, y2, p, a=1., col=WHITE, w=5, head=22):
+    p = cl(p)
+    if p <= 0: return
+    ex, ey = lerp(x1, x2, p), lerp(y1, y2, p); line(ctx, x1, y1, ex, ey, w, col, a)
+    ang = math.atan2(y2 - y1, x2 - x1)
+    for d in (2.6, -2.6): line(ctx, ex, ey, ex + math.cos(ang + d) * head, ey + math.sin(ang + d) * head, w, col, a)
+
+def money(v):
+    return f'${v:,.0f}'
+
+# ---------- stick figure ----------
+STAND = dict(lean=0, lt1=-7, lt2=-5, rt1=7, rt2=5, la1=-14, la2=-10, ra1=14, ra2=10, head=0)
+SLUMP = dict(lean=16, lt1=-5, lt2=-4, rt1=6, rt2=5, la1=10, la2=8, ra1=20, ra2=14, head=24)
+THINK = dict(lean=0, lt1=-7, lt2=-5, rt1=7, rt2=5, la1=-14, la2=-10, ra1=40, ra2=160, head=-8)
+ARMSUP = dict(lean=0, lt1=-12, lt2=-10, rt1=12, rt2=10, la1=-150, la2=-165, ra1=150, ra2=165, head=-10)
+POINT = dict(lean=0, lt1=-7, lt2=-5, rt1=7, rt2=5, la1=-14, la2=-10, ra1=80, ra2=88, head=0)
+SHRUG = dict(lean=0, lt1=-7, lt2=-5, rt1=7, rt2=5, la1=-60, la2=-150, ra1=60, ra2=150, head=6)
+
+def walk_pose(ph, amp=24):
+    s = math.sin(ph); c2 = math.sin(ph + math.pi)
+    return dict(lean=4, lt1=amp * s, lt2=amp * s - max(0, -s) * 22, rt1=amp * c2, rt2=amp * c2 - max(0, -c2) * 22,
+                la1=-amp * .8 * s, la2=-amp * .8 * s + 15, ra1=-amp * .8 * c2, ra2=-amp * .8 * c2 + 15, head=0)
+
+def mix(p, q, t): return {k: lerp(p.get(k, 0), q.get(k, 0), t) for k in set(p) | set(q)}
+def flip(p):
+    q = dict(p); q['lean'] = -p['lean']
+    for k in ('lt1', 'lt2', 'rt1', 'rt2', 'la1', 'la2', 'ra1', 'ra2'): q[k] = -p[k]
+    q['head'] = -p.get('head', 0); return q
+
+def breathe(p, t, amt=2.5):
+    q = dict(p); q['la2'] = p['la2'] - amt * math.sin(t * 2); q['ra2'] = p['ra2'] + amt * math.sin(t * 2); return q
+
+def vec(a, l): r = math.radians(a); return math.sin(r) * l, math.cos(r) * l
+
+def figure(ctx, x, yg, h, pose, a=1., col=WHITE, dashed=False, lw=None, hip_y=None):
+    if a <= 0: return
+    thigh, shin, torso, upa, fore, hr = .24 * h, .23 * h, .30 * h, .17 * h, .16 * h, .085 * h
+    lw = lw or max(4, h * .026); feet = []
+    for s in ('l', 'r'):
+        t1 = vec(pose[s + 't1'], thigh); t2 = vec(pose[s + 't2'], shin); feet.append((t1, (t1[0] + t2[0], t1[1] + t2[1])))
+    hy = hip_y if hip_y is not None else yg - max(f[1][1] for f in feet)
+    ctx.save(); ctx.translate(x, hy)
+    ctx.set_line_width(lw); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND); rgba(ctx, col, a)
+    if dashed: ctx.set_dash([lw * 2.2, lw * 1.6])
+    for k, f in feet: ctx.move_to(0, 0); ctx.line_to(*k); ctx.line_to(*f); ctx.stroke()
+    sx, sy = math.sin(math.radians(pose['lean'])) * torso, -math.cos(math.radians(pose['lean'])) * torso
+    ctx.move_to(0, 0); ctx.line_to(sx, sy); ctx.stroke()
+    for s in ('l', 'r'):
+        u = vec(pose[s + 'a1'], upa); f = vec(pose[s + 'a2'], fore)
+        ctx.move_to(sx, sy + 6); ctx.line_to(sx + u[0], sy + 6 + u[1]); ctx.line_to(sx + u[0] + f[0], sy + 6 + u[1] + f[1]); ctx.stroke()
+    ha = math.radians(pose['lean'] * .6 + pose.get('head', 0) * .5)
+    ctx.arc(sx + math.sin(ha) * (hr + lw * 1.2), sy - math.cos(ha) * (hr + lw * 1.2), hr, 0, 2 * math.pi); ctx.stroke()
+    ctx.restore(); return hy
+
+def person_icon(ctx, x, yg, s, col=GREY, a=1.):
+    if a <= 0: return
+    rgba(ctx, col, a); ctx.arc(x, yg - s * 1.55, s * .32, 0, 2 * math.pi); ctx.fill()
+    rrect(ctx, x - s * .45, yg - s * 1.12, s * .9, s * 1.12, s * .3); ctx.fill()
+
+def coin(ctx, x, y, r, a=1., col=GOLD):
+    ctx.new_path(); ctx.set_line_width(max(3, r * .12)); rgba(ctx, col, a); ctx.arc(x, y, r, 0, 7); ctx.stroke(); text_c(ctx, '$', x, y + r * .42, r * 1.15, col, a)
+
+def jar(ctx, x, y, w, h, fill, a=1., col=WHITE, fcol=GOLD):
+    if fill > 0:
+        fh = (h - 16) * cl(fill); rrect(ctx, x - w / 2 + 10, y + h - 8 - fh, w - 20, fh, 10); rgba(ctx, fcol, .85 * a); ctx.fill()
+    ctx.set_line_width(6); rgba(ctx, col, a); rrect(ctx, x - w / 2, y, w, h, 18); ctx.stroke()
+    line(ctx, x - w / 2 - 8, y, x + w / 2 + 8, y, 8, col, a)
+
+def clock(ctx, x, y, r, t, a=1., col=WHITE, speed=1.):
+    ctx.new_path(); ctx.set_line_width(6); rgba(ctx, col, a); ctx.arc(x, y, r, 0, 7); ctx.stroke()
+    for k in range(12):
+        an = k * math.pi / 6; line(ctx, x + math.cos(an) * r * .82, y + math.sin(an) * r * .82, x + math.cos(an) * r * .92, y + math.sin(an) * r * .92, 4, col, a * .7)
+    m = t * speed * 2 * math.pi; line(ctx, x, y, x + math.sin(m) * r * .75, y - math.cos(m) * r * .75, 6, col, a)
+    line(ctx, x, y, x + math.sin(m / 12) * r * .5, y - math.cos(m / 12) * r * .5, 8, col, a)
+
+def calendar(ctx, x, y, w, h, top, big, a=1., col=WHITE, bigcol=WHITE, bigsize=None):
+    rrect(ctx, x - w / 2, y - h / 2, w, h, 20); rgba(ctx, col, a); ctx.set_line_width(6); ctx.stroke()
+    line(ctx, x - w / 2 + 4, y - h / 2 + h * .24, x + w / 2 - 4, y - h / 2 + h * .24, 5, col, a)
+    text_c(ctx, top, x, y - h / 2 + h * .165, h * .085, col, a, 'Inter ExtraBold', 4)
+    text_c(ctx, big, x, y + h * .28, bigsize or h * .42, bigcol, a)
+    for rx in (-w * .25, w * .25): line(ctx, x + rx, y - h / 2 - 22, x + rx, y - h / 2 + 18, 8, col, a)
+
+def star(ctx, x, y, r, a=1., col=GOLD):
+    rgba(ctx, col, a)
+    for i in range(10):
+        rr = r if i % 2 == 0 else r * .42; an = -math.pi / 2 + i * math.pi / 5
+        (ctx.move_to if i == 0 else ctx.line_to)(x + math.cos(an) * rr, y + math.sin(an) * rr)
+    ctx.close_path(); ctx.fill()
+
+def cross(ctx, x, y, s, p, a=1.):
+    line(ctx, x - s, y - s, lerp(x - s, x + s, eo(p * 2)), lerp(y - s, y + s, eo(p * 2)), 10, RED, a)
+    if p > .5: line(ctx, x + s, y - s, lerp(x + s, x - s, eo(p * 2 - 1)), lerp(y - s, y + s, eo(p * 2 - 1)), 10, RED, a)
+
+# ---------- captions ----------
+def caption(ctx, sc, u, instant=False):
+    cap = sc['cap']
+    if not cap: return
+    out, on = [], False
+    for w in cap.split(' '):
+        if w.startswith('*'): on = True
+        out.append((w.replace('*', ''), on))
+        if '*' in w[1:]: on = False
+    size = 74; font(ctx, size); sp = ctx.text_extents(' ').x_advance
+    widths = [ctx.text_extents(w).x_advance for w, _ in out]; tw = sum(widths) + sp * (len(out) - 1)
+    vdur = max(.3, (sc['vend'] - sc['a']) * .7); n = len(out); x = CX - tw / 2
+    fade_out = 1 - eo(seg(u, sc['b'] - sc['a'] - .2, sc['b'] - sc['a']))
+    for i, ((w, acc), ww) in enumerate(zip(out, widths)):
+        p = 1. if instant else eo((u - i / max(1, n) * vdur) / .14)
+        if p > 0:
+            s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, CAP_Y - size * .35); ctx.scale(s_, s_)
+            font(ctx, size); ctx.move_to(-ww / 2, size * .35); rgba(ctx, GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
+        x += ww + sp
+
+# ---------- loading ----------
+D = sys.argv[1] if __name__ == '__main__' or len(sys.argv) > 1 else None
+S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
+SCENES = [dict(name=l['scene'], cap=l['cap'], a=t['start'], b=t['next'], vend=t['end']) for l, t in zip(S['lines'], T)]
+TOTAL = SCENES[-1]['b'] + END_HOLD
+SCENES.append(dict(name='end', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
+MOD = importlib.import_module(f'scenes_{D}')
+FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
+
+yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+VIG = np.exp(-(((xx - CX) / 1150) ** 2 + ((yy - 560) / 700) ** 2))
+BG = (np.float32(8) + 15 * VIG)[..., None].repeat(3, 2)
+DUST = np.random.RandomState(1).rand(110, 4)
+
+def draw_scene(ctx, i, t):
+    sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
+    z = 1.0 + .035 * eio(u / d) + .01 * math.sin(t * .4)
+    ctx.save(); ctx.translate(CX, 560); ctx.scale(z, z); ctx.translate(-CX + 6 * math.sin(t * .3), -560)
+    FN[sc['name']](ctx, u, d, t); ctx.restore()
+
+def frame(fi):
+    t = fi / FPS
+    idx = max(i for i, s in enumerate(SCENES) if s['a'] <= t) if t < TOTAL else len(SCENES) - 1
+    sc = SCENES[idx]; u = t - sc['a']
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf); ctx.set_antialias(cairo.ANTIALIAS_BEST)
+    for dx, dy, ds, dp in DUST:
+        ctx.arc((dx * W + t * 8 * (dp - .5)) % W, (dy * H - t * 9 * dp) % H, 1 + ds * 1.8, 0, 7); ctx.set_source_rgba(1, 1, 1, .1 + .16 * dp); ctx.fill()
+    if idx > 0 and u < XFADE:  # crossfade from previous scene: no hard cuts
+        ctx.push_group(); draw_scene(ctx, idx - 1, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(1 - eio(u / XFADE))
+        ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(eio(u / XFADE))
+    else:
+        draw_scene(ctx, idx, t)
+    caption(ctx, sc, u, instant=(idx == 0))
+    buf = np.ndarray((H, W, 4), np.uint8, surf.get_data()).astype(np.float32)
+    rgb = buf[..., [2, 1, 0]]; a = buf[..., 3:4] / 255.
+    img = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8))
+    g1 = np.asarray(img.resize((W // 4, H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((W, H), Image.BILINEAR), np.float32)
+    g2 = np.asarray(img.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5)).resize((W, H), Image.BILINEAR), np.float32)
+    out = BG * (1 - a) + rgb + g1 * .75 + g2 * .45
+    out *= cl((TOTAL - t) / .5)
+    noise = np.random.RandomState(fi).randint(-4, 5, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1).astype(np.float32)
+    return np.clip(out + noise, 0, 255).astype(np.uint8).tobytes()
+
+if __name__ == '__main__':
+    if len(sys.argv) > 2:
+        for s in sys.argv[2].split(','):
+            Image.frombytes('RGB', (W, H), frame(int(float(s) * FPS))).save(f'{D}/prev_{s}.jpg', quality=85)
+        sys.exit()
+    frames = range(int(TOTAL * FPS))
+    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-i', f'{D}/voice.wav', '-af', 'apad,loudnorm=I=-14:TP=-1.5', '-shortest',
+                           '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
+                           '-movflags', '+faststart', f'{D}/out.mp4'], stdin=subprocess.PIPE)
+    with Pool(4) as pool:
+        for k, b in enumerate(pool.imap(frame, frames, chunksize=6)):
+            ff.stdin.write(b)
+            if k % 300 == 0: print(k, '/', len(frames), flush=True)
+    ff.stdin.close(); ff.wait(); print('done', TOTAL)

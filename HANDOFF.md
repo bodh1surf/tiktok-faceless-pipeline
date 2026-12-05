@@ -105,3 +105,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 
 ## 2026-12-05 · Researcher: deep dive
 - `research/deep-dive/README.md`: measured micro-details from 71 videos + 390 stats. Key rules: frame 0 never empty; captions type on word-by-word (~0.25 s/word), change every ~1.8 s; nothing still >1 s; ~180 wpm, ~9-word sentences, 3+ numbers per 100 words; end on a 1-3 word command that loops back to the opening visual; explainers 70-79 s; always add a named sound.
+
+## 2026-12-05 · Researcher: standout accounts
+- `research/standouts/README.md`: @rovo.animation (19K followers, hits 0.7-6.5M), @consumer_vs_creator (15K, hits 0.8-2.2M), @moneyinmono (167K, hits 4.9-9.2M). All vertical, mostly no voice, split-screen 'same start, two paths' simulations with month counters and live $ counters, recurring mascots, a 1-line verdict at the end and a question in the description.
+- Recommendation: add a 'Same salary. Two choices.' simulation series (green = smart path, red = costly path), tested without voice at 15-30 s and 70 s.

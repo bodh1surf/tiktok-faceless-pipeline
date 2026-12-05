@@ -4,12 +4,18 @@ The one-page spec for Scriptwriter and Video Maker. Built from the 23 reference 
 (`reference-breakdown.md`, `visual-study/`), the 8-account competitor study (`competitor-report.md`)
 and web research (`trends-2026-12.md`). Where a point is my judgement rather than measured, it says so.
 
+Example stills: `screenshots/` (numbers below like [01] point to them).
+
+![Overview of key looks](screenshots/00-overview.jpg)
+
 ## 1. Format
 - **16:9, 1920x1080, 30 fps.** 22 of 23 references are 16:9. Vertical only for a full 3D "Richard"-type series built for 9:16.
 - **Length:** explainers 62-80 s (must be >60 s for Creator Rewards); hype 20-35 s (reach, not pay). Most references are 63-75 s.
 - **Never letterbox** a 16:9 video inside a 9:16 frame.
 
 ## 2. Colour
+![Palette](screenshots/00-palette.png)
+
 - **Background:** near-black, not pure #000. Use #0A0A0A to #111111 with a soft radial vignette (centre ~#161616). Pure flat black looks cheap next to cryothum/kn.owledge.
 - **Main colour:** off-white #F2F2F2 for lines, figures and text. Secondary grey #8A8A8A for "the crowd", past states and de-emphasised words.
 - **One accent per series, max.** 16 of 23 references use no colour at all. Pick by series:
@@ -21,11 +27,11 @@ and web research (`trends-2026-12.md`). Where a point is my judgement rather tha
 ## 3. Visual system (pick one per series, keep it)
 | System | Look | Best for | Who |
 |---|---|---|---|
-| A. Spotlight explainer | Solid glowing figure in a soft spotlight cone, dashed floor line, glowing icons, counters, pill labels | Calm money explainers (our main format) | cryothum, kn.owledge, selfwisedaily |
-| B. Line-art room | Thin white outline set (bed, window, shelf), stick figure acts out the story | Habits, discipline, mornings | liesyoutell2, 1percentdaily12 |
-| C. 3D grid world | Perspective grid floor, solid white figures, crowds, buildings, camera always moving | Hype / insult / deadline | _.anti_cheat._ |
-| D. Glow + big stats | Cream figure, glowing gold doors/objects, giant numbers | Deadline / time-wasted hype | noaudiences |
-| E. Noir kinetic type | Foggy grey silhouettes, film grain, vignette, big type is the visual | Psychology / "rooms" lessons | notchnoir |
+| A. Spotlight explainer | Solid glowing figure in a soft spotlight cone, dashed floor line, glowing icons, counters, pill labels | Calm money explainers (our main format) | cryothum, kn.owledge, selfwisedaily [01-04] |
+| B. Line-art room | Thin white outline set (bed, window, shelf), stick figure acts out the story | Habits, discipline, mornings | liesyoutell2, 1percentdaily12 [05, 06, 15] |
+| C. 3D grid world | Perspective grid floor, solid white figures, crowds, buildings, camera always moving | Hype / insult / deadline | _.anti_cheat._ [07] |
+| D. Glow + big stats | Cream figure, glowing gold doors/objects, giant numbers | Deadline / time-wasted hype | noaudiences [08, 09] |
+| E. Noir kinetic type | Foggy grey silhouettes, film grain, vignette, big type is the visual | Psychology / "rooms" lessons | notchnoir [10] |
 Recommendation: **A for explainers, C or D for hype.** They are the highest-view systems in the competitor data and our pipeline already draws figures, glow and counters.
 
 Shared rules for all systems:
@@ -40,9 +46,9 @@ Shared rules for all systems:
 - **Morph, don't cut.** 15 of 23 have zero hard cuts: camera push-in / pan, objects slide in, scenes transform. Easing: ease-in-out (cubic), 0.3-0.6 s per move.
 - **New visual idea every 2-4 s** in explainers; **every word/beat (~0.4 s)** in hype (anti_cheat and liesyoutell2 flash ~25 new frames a minute).
 - **Counters roll** (0 → $756,052) over 1-2 s; graphs draw themselves; stick figures walk, fall, climb stairs.
-- **Payoff moment:** light-ray burst or spotlight snap + slight zoom (1.0 → 1.08) on the lesson line.
+- **Payoff moment [13, 11]:** light-ray burst or spotlight snap + slight zoom (1.0 → 1.08) on the lesson line.
 - **Frame 0 is never empty:** hook text and a moving element on screen from the first frame.
-- **End:** a clear last line + CTA (animated follow card like liesyoutell2's notification, or "comment X"). Loop-friendly endings help rewatches.
+- **End:** a clear last line + CTA (animated follow card like liesyoutell2's notification [12], or "comment X"). Loop-friendly endings help rewatches.
 
 ## 5. Captions / typography
 All fonts below are free (Google Fonts).
@@ -84,4 +90,4 @@ Hook with a number/name/deadline (0-3 s) → "Most people think…" → "Imagine
 7. Payoff moment: light-ray burst + accent flash + zoom.
 8. Quiet SFX layer (whoosh / tick / impact).
 9. Animated follow/CTA end card.
-10. A recurring character for one series (our own "Max"), as richardknows22 does with "Richard".
+10. A recurring character for one series (our own "Max"), as richardknows22 does with "Richard" [14].

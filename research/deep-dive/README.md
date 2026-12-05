@@ -79,7 +79,7 @@ Readings: winners use **more numbers, shorter sentences, a "most people" contras
 
 ## 8. Account-level stats (390 videos, views relative to each account's median, posts ≥2 days old)
 - **Length**: 30-44 s (1.25x) and **70-79 s (1.29x, 40% of them 2x+)** beat 45-69 s (0.6-0.8x). For payouts we need >60 s, so aim **70-79 s** not 61-65 s.
-- **Sound**: videos on a **named track** did 1.58x vs 0.90x for "original sound" overall, and in 2 of 3 accounts that used both (notchnoir 1.53 vs 0.74, richardknows22 3.0 vs 0.17). Supports adding a real trending sound every time.
+- **Sound**: videos on a **named track** did 1.58x vs 0.90x for "original sound" overall, but per account it's mixed: better in 3 of 5 accounts that used both (notchnoir 1.53 vs 0.74, richardknows22 3.0 vs 0.17, noaudiences 1.07 vs 0.93), worse in 2 (nodecash 0.77 vs 1.0, anti_cheat 0.15 vs 1.26 on only 3 posts). Leans towards adding a real trending sound, but it isn't proven.
 - **Description**: no consistent winner. Empty captions won on notchnoir/richardknows22 but those overlap with their named-sound era. A question in the description: 1.50x (n=24, weak).
 - **Hashtags**: almost everyone uses exactly **5** (307/390). Top tags: #motivation #mindset #success #money #discipline #takeaction #selfimprovement.
 - **Post hour / weekday**: no consistent pattern across accounts (some accounts better late UTC, others the opposite). Don't over-think timing; stay consistent.

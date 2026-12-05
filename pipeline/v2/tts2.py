@@ -3,7 +3,8 @@
 Usage:  python tts2.py vNN            (engine/voice from vNN/script.json)
         python tts2.py vNN --engine edge --voice en-US-AndrewMultilingualNeural
 
-Writes vNN/voice.wav and vNN/timing.json (per-line start/end, used by engine.py).
+Writes vNN/voice.wav, vNN/timing.json (per-line start/end) and vNN/words.json (per-word times for
+exact captions, see words.py), all used by engine.py.
 
 Engines
   kokoro  offline, free, needs kokoro.onnx + kv.bin (see README). Flat delivery.
@@ -59,9 +60,20 @@ class EdgeTTS:
         self.rate, self.pitch = s.get('rate', '+0%'), s.get('pitch', '+0Hz')
         self.tmp = tempfile.mkdtemp()
     def say(self, text):
+        """Returns audio and the voice's own word boundaries [(word, start_s, end_s)] (used for exact captions)."""
         path = os.path.join(self.tmp, 'line.mp3')
-        c = self.edge_tts.Communicate(text, self.voice, rate=self.rate, pitch=self.pitch)
-        self.asyncio.run(c.save(path))
+        try:   # edge-tts >= 7 only sends word boundaries when asked
+            c = self.edge_tts.Communicate(text, self.voice, rate=self.rate, pitch=self.pitch, boundary='WordBoundary')
+        except TypeError:
+            c = self.edge_tts.Communicate(text, self.voice, rate=self.rate, pitch=self.pitch)
+        self.words = []
+        async def run():
+            with open(path, 'wb') as f:
+                async for ch in c.stream():
+                    if ch['type'] == 'audio': f.write(ch['data'])
+                    elif ch['type'] == 'WordBoundary':
+                        self.words.append((ch['text'], ch['offset'] / 1e7, (ch['offset'] + ch['duration']) / 1e7))
+        self.asyncio.run(run())
         return decode(path)
 
 def main():
@@ -74,16 +86,24 @@ def main():
     eng = s.get('engine', 'kokoro')
     if a.voice and eng == 'kokoro' and '-' in a.voice: eng = 'edge'
     tts = EdgeTTS(s) if eng == 'edge' else KokoroTTS(s)
-    pron = load_pron(); out = []; t = 0.0; timing = []
+    pron = load_pron(); out = []; t = 0.0; timing = []; ew = []
     for l in s['lines']:
         x = tts.say(fix_pron(l['text'], pron))
-        idx = np.where(np.abs(x) > 0.01)[0]; x = x[max(0, idx[0] - 200):idx[-1] + 800]   # trim silence
+        idx = np.where(np.abs(x) > 0.01)[0]; cut = max(0, idx[0] - 200); x = x[cut:idx[-1] + 800]   # trim silence
+        ew.append([{'w': w.lower(), 's': round(t + a - cut / SR, 3), 'e': round(t + b - cut / SR, 3)} for w, a, b in getattr(tts, 'words', [])])
         gap = l.get('gap') or (0.55 if l['text'].endswith('.') else 0.2)
         dur = len(x) / SR; timing.append({'start': t, 'end': t + dur, 'next': t + dur + gap})
         out += [x, np.zeros(int(gap * SR), np.float32)]; t += dur + gap
     sf.write(os.path.join(a.dir, a.out), np.concatenate(out), SR)
     if a.out == 'voice.wav':
         json.dump(timing, open(os.path.join(a.dir, 'timing.json'), 'w'), indent=1)
+        p = os.path.join(a.dir, 'edge_words.json')
+        if all(ew): json.dump(ew, open(p, 'w'), indent=0)   # voice's own word timings
+        elif os.path.exists(p): os.remove(p)                # stale: fall back to alignment
+        try:
+            import words; words.build(a.dir)                # -> words.json for exact caption timing
+        except Exception as e:
+            print('words.json not made (pip install pocketsphinx, then: python words.py', a.dir + '):', e)
     print(a.dir, eng, s.get('voice'), f'{t:.1f}s')
 
 if __name__ == '__main__':

@@ -3,7 +3,7 @@ Usage: python3 engine.py <video_dir> [comma-separated preview seconds]
 Reads <dir>/script.json + timing.json + voice.wav and scenes from scenes_<dir>.py.
 Writes <dir>/out.mp4 (voice only, no music: add a trending sound in TikTok).
 """
-import json, math, random, subprocess, sys, importlib
+import json, math, os, random, subprocess, sys, importlib
 import numpy as np, cairo
 from PIL import Image, ImageFilter
 from multiprocessing import Pool
@@ -196,7 +196,8 @@ def caption(ctx, sc, u, instant=False):
         x = CX - rw / 2; y = y0 + r * size * 1.1
         for i in idxs:
             (w, acc), ww = out[i], widths[i]
-            p = 1. if instant else eo((u - i / max(1, n) * vdur) / .14)
+            t0 = sc['wt'][i] - CAP_LEAD if sc.get('wt') else i / max(1, n) * vdur   # exact spoken-word time if words.json exists
+            p = 1. if instant else eo((u - t0) / CAP_POP)
             if p > 0:
                 s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, y - size * .35); ctx.scale(s_, s_)
                 font(ctx, size, CAP_FONT); ctx.move_to(-ww / 2, size * .35); rgba(ctx, GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
@@ -206,6 +207,16 @@ def caption(ctx, sc, u, instant=False):
 D = _D
 S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
 SCENES = [dict(name=l['scene'], cap=l['cap'], a=t['start'], b=t['next'], vend=t['end']) for l, t in zip(S['lines'], T)]
+# Exact caption timing (2026-12-05): each caption word pops in when its word is spoken (words.py -> words.json).
+# CAP_LEAD starts the pop slightly early so the word is fully on screen as it is heard.
+CAP_LEAD = _CFG.get('cap_lead', 0.05); CAP_POP = _CFG.get('cap_pop', 0.12)
+if os.path.exists(f'{D}/words.json') and not _CFG.get('even_captions'):
+    import words as _words
+    for sc, wl, t in zip(SCENES, json.load(open(f'{D}/words.json')), T):
+        if sc['cap']:
+            sc['wt'] = [x - sc['a'] for x in _words.caption_times(sc['cap'].replace('*', '').split(' '), wl, t['start'], t['end'])]
+elif __name__ == '__main__' and not _CFG.get('even_captions'):
+    print('no words.json: captions use estimated timing (run: python words.py', D + ')')
 TOTAL = S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD   # 'total' in script.json pins exact length
 SCENES.append(dict(name='end', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
 MOD = importlib.import_module(f'scenes_{D}')

@@ -107,5 +107,9 @@
    "text": "Bank it.",
    "cap": "*BANK IT.*"
   }
- ]
+ ],
+ "cap_font": "Montserrat",
+ "cap_size": 62,
+ "fade_out": 0.7,
+ "xfade": 0.4
 }

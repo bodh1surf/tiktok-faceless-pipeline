@@ -17,8 +17,10 @@ W, H = (1080, 1920) if VERT else (1920, 1080)
 # GOLD is kept as the name of the accent so existing scene files still work.
 WHITE = (0.949, 0.949, 0.949); ACCENT = (0x2B / 255, 0xD9 / 255, 0x7C / 255); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
 YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
-CAP_SIZE = 92 if VERT else 74
-END_HOLD = 2.2; XFADE = 0.35
+_CFG = json.load(open(f'{_D}/script.json')) if _D else {}
+CAP_SIZE = _CFG.get('cap_size', 92 if VERT else 74)
+CAP_FONT = _CFG.get('cap_font', 'Inter ExtraBold')   # e.g. 'Montserrat' (fonts/ has the free TTFs)
+END_HOLD = 2.2; XFADE = _CFG.get('xfade', 0.35); FADE_OUT = _CFG.get('fade_out', 0.5)
 
 # ---------- maths ----------
 def cl(x, a=0., b=1.): return max(a, min(b, x))
@@ -30,7 +32,7 @@ def rgba(ctx, c, a=1.): ctx.set_source_rgba(c[0], c[1], c[2], a)
 
 # ---------- drawing primitives ----------
 def font(ctx, size, w='Inter ExtraBold'):
-    ctx.select_font_face(w, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    ctx.select_font_face(w, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL if w == 'Anton' else cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
 
 def text_c(ctx, s, x, y, size, col=WHITE, a=1., w='Inter ExtraBold', spacing=0):
     font(ctx, size, w)
@@ -178,7 +180,7 @@ def caption(ctx, sc, u, instant=False):
         if w.startswith('*'): on = True
         out.append((w.replace('*', ''), on))
         if '*' in w[1:]: on = False
-    size = CAP_SIZE; font(ctx, size); sp = ctx.text_extents(' ').x_advance
+    size = CAP_SIZE; font(ctx, size, CAP_FONT); sp = ctx.text_extents(' ').x_advance
     widths = [ctx.text_extents(w).x_advance for w, _ in out]
     rows, cur, cw = [], [], 0          # wrap into lines that fit the frame
     for i, ww in enumerate(widths):
@@ -195,14 +197,14 @@ def caption(ctx, sc, u, instant=False):
             p = 1. if instant else eo((u - i / max(1, n) * vdur) / .14)
             if p > 0:
                 s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, y - size * .35); ctx.scale(s_, s_)
-                font(ctx, size); ctx.move_to(-ww / 2, size * .35); rgba(ctx, GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
+                font(ctx, size, CAP_FONT); ctx.move_to(-ww / 2, size * .35); rgba(ctx, GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
             x += ww + sp
 
 # ---------- loading ----------
 D = _D
 S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
 SCENES = [dict(name=l['scene'], cap=l['cap'], a=t['start'], b=t['next'], vend=t['end']) for l, t in zip(S['lines'], T)]
-TOTAL = SCENES[-1]['b'] + END_HOLD
+TOTAL = S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD   # 'total' in script.json pins exact length
 SCENES.append(dict(name='end', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
 MOD = importlib.import_module(f'scenes_{D}')
 FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
@@ -237,7 +239,7 @@ def frame(fi):
     g1 = np.asarray(img.resize((W // 4, H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((W, H), Image.BILINEAR), np.float32)
     g2 = np.asarray(img.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5)).resize((W, H), Image.BILINEAR), np.float32)
     out = BG * (1 - a) + rgb + g1 * .75 + g2 * .45
-    out *= cl((TOTAL - t) / .5)
+    out *= cl((TOTAL - t) / FADE_OUT)
     noise = np.random.RandomState(fi).randint(-4, 5, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1).astype(np.float32)
     return np.clip(out + noise, 0, 255).astype(np.uint8).tobytes()
 
@@ -246,9 +248,12 @@ if __name__ == '__main__':
         for s in sys.argv[2].split(','):
             Image.frombytes('RGB', (W, H), frame(int(float(s) * FPS))).save(f'{D}/prev_{s}.jpg', quality=85)
         sys.exit()
-    frames = range(int(TOTAL * FPS))
+    frames = range(int(round(TOTAL * FPS)))
+    audio = f'{D}/voice.wav'
+    if hasattr(MOD, 'sfx_events'):   # optional quiet SFX layer mixed under the voice (sfx.py)
+        import sfx; audio = sfx.build(D, MOD.sfx_events(SCENES, TOTAL), TOTAL)
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', f'{D}/voice.wav', '-af', 'apad,loudnorm=I=-14:TP=-1.5', '-shortest',
+                           '-i', audio, '-af', 'apad,loudnorm=I=-14:TP=-1.5', '-shortest',
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                            '-movflags', '+faststart', f'{D}/out.mp4'], stdin=subprocess.PIPE)
     with Pool(4) as pool:

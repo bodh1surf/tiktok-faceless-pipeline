@@ -11,4 +11,4 @@ Same voice on every video; change delivery per style with `rate` / `pitch` in `s
 - Aggressive / hype: `"rate": "+12%", "pitch": "+0Hz"`
 - Calm / explainer: `"rate": "-2%", "pitch": "-2Hz"`
 
-Samples: `docs/voice-lineup/` (25 voices), `docs/voice-lineup-2/` (20 more distinctive options).
+Samples: `docs/voice-lineup/` (25 voices), `docs/voice-lineup-2/` (20 more options; **rejected by owner 2026-12-05, use only Emma/Ava**).

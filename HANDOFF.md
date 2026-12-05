@@ -128,3 +128,6 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - `analytics/bot.py` + GitHub Action `analytics-weekly.yml` (Mondays 09:00 UTC, free): pulls public counts, keeps `history.csv`, draws `trend.svg` (views, likes %, comments %, saves % per video), writes `report.md` with improving/worse verdict and SPAM IT / DROP calls per style.
 - To-do: once posts go live, fill `post_time_local` + `url` in `tracker.csv`; check the first Monday run worked (Actions tab). If TikTok blocks GitHub, run the bot on the PC.
 
+
+## 2026-12-05 · Researcher: cover research
+- `research/covers/README.md` + `screens/` (cryothum, moneyinmono, rovo, consumer_vs_creator, richardknows22 grids; Pinterest editorial numbers). Winners use a **film-still frame + one number, tiny or no text, sharp corners, mono fonts**; nobody uses big centred headlines or pill badges. Rules sent to Cover Designer; 3 variants (A film still, B editorial number, C price-tag labels) for owner to rate.

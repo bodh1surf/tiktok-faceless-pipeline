@@ -33,8 +33,12 @@ def lerp(a, b, t): return a + (b - a) * t
 def rgba(ctx, c, a=1.): ctx.set_source_rgba(c[0], c[1], c[2], a)
 
 # ---------- drawing primitives ----------
+# Windows: cairo 1.18 resolves fonts via DirectWrite, which only knows Inter as family "Inter" (with
+# Inter-SemiBold.ttf + Inter-ExtraBold.ttf installed: normal weight -> SemiBold, bold -> ExtraBold).
+_WIN_FONT = {'Inter ExtraBold': ('Inter', cairo.FONT_WEIGHT_BOLD), 'Inter SemiBold': ('Inter', cairo.FONT_WEIGHT_NORMAL)} if sys.platform == 'win32' else {}
 def font(ctx, size, w='Inter ExtraBold'):
-    ctx.select_font_face(w, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL if w == 'Anton' else cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+    fam, wt = _WIN_FONT.get(w, (w, cairo.FONT_WEIGHT_NORMAL if w == 'Anton' else cairo.FONT_WEIGHT_BOLD))
+    ctx.select_font_face(fam, cairo.FONT_SLANT_NORMAL, wt); ctx.set_font_size(size)
 
 def text_c(ctx, s, x, y, size, col=WHITE, a=1., w='Inter ExtraBold', spacing=0):
     font(ctx, size, w)

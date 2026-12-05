@@ -1,0 +1,94 @@
+{
+ "id": "o06",
+ "title": "Two bosses, one bad month",
+ "style": "people/emotion story (system A, sequential, no split-screen)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "-2Hz",
+ "total": 68.4,
+ "words": 182,
+ "facts": "Gallup State of the American Manager (2015): about 1 in 2 US employees have left a job to get away from a manager; managers account for ~70% of variance in team engagement.",
+ "cover": "TWO BOSSES",
+ "caption": "Same team. Same bad month. Two very different bosses. #leadership #boss #work #mindset #career",
+ "pin": "Have you had boss one or boss two? 👇",
+ "sound": "Inspiring Violins (D'MICHEL LEB) or 'I'm With You' slowed edit",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Two bosses. Same team. Same terrible month. Ten years later, only one of them has people who'd follow him anywhere.",
+   "cap": "TWO BOSSES. *ONE BAD MONTH.*",
+   "gap": 0.45
+  },
+  {
+   "scene": "s02",
+   "text": "The first boss walks into the meeting angry.",
+   "cap": "BOSS ONE",
+   "gap": 0.3
+  },
+  {
+   "scene": "s03",
+   "text": "The numbers are down, so he points at the new guy, in front of everyone. This is your fault.",
+   "cap": "\"THIS IS *YOUR FAULT*\"",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "Now, the second boss.",
+   "cap": "BOSS TWO",
+   "gap": 0.4
+  },
+  {
+   "scene": "s06",
+   "text": "Same numbers. Same meeting. But when his own boss asks what went wrong, he says, that's on me.",
+   "cap": "\"THAT'S *ON ME*\"",
+   "gap": 0.6
+  },
+  {
+   "scene": "s07",
+   "text": "Then he pulls the new guy aside, quietly, and asks, what do you need from me?",
+   "cap": "\"WHAT DO *YOU* NEED?\"",
+   "gap": 0.6
+  },
+  {
+   "scene": "s08",
+   "text": "Most people think a good boss is the one who's easy on you.",
+   "cap": "EASY *≠* GOOD",
+   "gap": 0.3
+  },
+  {
+   "scene": "s09",
+   "text": "It's not. A good boss takes the blame in public, and fixes things in private.",
+   "cap": "BLAME IN PUBLIC. *FIX IN PRIVATE.*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s10",
+   "text": "Ten years later, the first boss is still replacing people who quit.",
+   "cap": "STILL *REPLACING* PEOPLE"
+  },
+  {
+   "scene": "s11",
+   "text": "The second one started his own company. And half his old team left good jobs to go with him.",
+   "cap": "HALF HIS TEAM *FOLLOWED*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s12",
+   "text": "Gallup found about half of American workers have quit a job just to get away from a manager.",
+   "cap": "*1 IN 2* QUIT A *MANAGER*"
+  },
+  {
+   "scene": "s13",
+   "text": "People don't really quit jobs. They quit people.",
+   "cap": "PEOPLE QUIT *PEOPLE*",
+   "gap": 0.7
+  },
+  {
+   "scene": "lesson",
+   "text": "They'll forget the numbers. They'll never forget how you made them feel.",
+   "cap": "HOW YOU MADE THEM *FEEL*"
+  }
+ ]
+}

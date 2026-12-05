@@ -1,0 +1,95 @@
+{
+ "id": "o07",
+ "title": "Not everyone wants you to make it",
+ "style": "people/emotion story (system A)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "-2Hz",
+ "total": 68.3,
+ "words": 181,
+ "facts": "Story, no statistics.",
+ "cover": "THEY WENT QUIET",
+ "caption": "Not everyone who smiles at you wants you to make it. #mindset #selfimprovement #motivation #success #friendship",
+ "pin": "Who clapped for you before it worked? Tag them 👇",
+ "sound": "'I'm With You' slowed edit or Golden Eyes (slowed)",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Not everyone who smiles at you wants you to make it. And you usually find out at the worst possible time.",
+   "cap": "NOT EVERYONE *WANTS YOU TO WIN*",
+   "gap": 0.45
+  },
+  {
+   "scene": "imagine",
+   "text": "Imagine someone who starts a small side business. Up at five, before work, every single day.",
+   "cap": "UP AT *5 AM*",
+   "gap": 0.3
+  },
+  {
+   "scene": "s03",
+   "text": "He tells his friends. They laugh. Good luck with that.",
+   "cap": "\"*GOOD LUCK* WITH THAT\"",
+   "gap": 0.6
+  },
+  {
+   "scene": "s04",
+   "text": "He tells his family. They say, just be realistic.",
+   "cap": "\"JUST BE *REALISTIC*\"",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "For a year, nothing works. One sale. Then none. Then two.",
+   "cap": "1 SALE. 0. *2.*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s07",
+   "text": "Then, in year two, it starts working. A few hundred dollars a month. Then a few thousand.",
+   "cap": "THEN IT *STARTS WORKING*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s08",
+   "text": "And something strange happens.",
+   "cap": "SOMETHING *STRANGE*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s09",
+   "text": "The people who laughed don't celebrate. They go quiet. They stop replying. One of them says, must be nice.",
+   "cap": "\"MUST BE *NICE*\"",
+   "gap": 0.7
+  },
+  {
+   "scene": "s10",
+   "text": "Here's the thing. Most of them aren't bad people. Your growth just reminds them of what they haven't started.",
+   "cap": "YOU'RE *A MIRROR*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s11",
+   "text": "But a few people did clap. The ones who asked how it was going when nothing was going right.",
+   "cap": "THE ONES WHO *CLAPPED*"
+  },
+  {
+   "scene": "s12",
+   "text": "Those are your people. Keep them close.",
+   "cap": "KEEP THEM *CLOSE*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s13",
+   "text": "You don't need everyone to believe in you. You need to stop asking the wrong people for permission.",
+   "cap": "STOP ASKING *FOR PERMISSION*",
+   "gap": 0.5
+  },
+  {
+   "scene": "lesson",
+   "text": "So keep going. The silence is a sign you're getting somewhere.",
+   "cap": "THE SILENCE IS *A SIGN*"
+  }
+ ]
+}

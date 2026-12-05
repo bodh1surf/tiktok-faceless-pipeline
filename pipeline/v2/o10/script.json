@@ -1,0 +1,108 @@
+{
+ "id": "o10",
+ "title": "Max, part 1: help Leo or walk away? (comments decide)",
+ "style": "Max audience-voted serial, part 1 (system A, 16:9)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "-2%",
+ "pitch": "-2Hz",
+ "total": 68.0,
+ "words": 174,
+ "facts": "Fiction. Part 2 is written after the vote: follow the top comment (HELP or WALK). Pin the vote question.",
+ "cover": "MAX: HELP OR WALK?",
+ "caption": "He laughed at Max for years. Now he needs $10,000. HELP or WALK? Part 2 follows the top comment. #story #max #money #choice #mindset",
+ "pin": "You decide: HELP or WALK? Part 2 follows the top comment 👇",
+ "sound": "'I'm With You' slowed edit or Golden Eyes (slowed)",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Twelve years ago, Max's best friend told the whole school his business would fail. Today, that friend is asking Max for ten thousand dollars.",
+   "cap": "HE LAUGHED. *NOW HE NEEDS $10K.*",
+   "gap": 0.45
+  },
+  {
+   "scene": "s02",
+   "text": "His name is Leo.",
+   "cap": "*LEO*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "When Max was nineteen, he started selling phone cases out of his bedroom.",
+   "cap": "AGE *19*",
+   "gap": 0.3
+  },
+  {
+   "scene": "s04",
+   "text": "Leo was the first person he told. And the first person who laughed.",
+   "cap": "THE FIRST *TO LAUGH*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "He nicknamed him Case Boy. The whole school called him that for a year.",
+   "cap": "\"*CASE BOY*\"",
+   "gap": 0.6
+  },
+  {
+   "scene": "s06",
+   "text": "Max didn't stop. One store became three. Three became a brand.",
+   "cap": "1 → 3 → *A BRAND*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s07",
+   "text": "Leo got a good job, a nice car, and stopped calling.",
+   "cap": "HE *STOPPED CALLING*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s08",
+   "text": "Then last night, at eleven p m, Max's phone rang.",
+   "cap": "*11 PM*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s09",
+   "text": "It was Leo. He'd lost his job. Two kids. Rent is due in a week. He asked for ten thousand dollars.",
+   "cap": "LOST HIS JOB. *2 KIDS.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s10",
+   "text": "He didn't apologize. Not once.",
+   "cap": "NO *APOLOGY*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s11",
+   "text": "Max has the money. Ten thousand dollars won't change his life. But it might save Leo's.",
+   "cap": "IT MIGHT *SAVE HIS*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s12",
+   "text": "And Max still remembers every single person who called him Case Boy.",
+   "cap": "HE *REMEMBERS*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s13",
+   "text": "So you decide.",
+   "cap": "*YOU* DECIDE",
+   "gap": 0.4
+  },
+  {
+   "scene": "s14",
+   "text": "Does Max help him, or walk away?",
+   "cap": "HELP HIM, *OR WALK AWAY?*",
+   "gap": 0.5
+  },
+  {
+   "scene": "cta",
+   "text": "Comment help, or walk. Part two follows the top comment.",
+   "cap": "COMMENT *HELP* OR *WALK*"
+  }
+ ]
+}

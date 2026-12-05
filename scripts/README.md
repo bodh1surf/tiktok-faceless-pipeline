@@ -12,3 +12,4 @@ then write the matching `scenes_vNN.py`. Scene names in the JSON are hints; rena
 | Batch | Date | What |
 |---|---|---|
 | `batch-02/` | 2026-12-05 | 10 scripts, 2 per test style, all in Emma's voice |
+| `overnight/` | 2026-12-05 | o01-o11: 5 money explainers, 3 people stories, 1 hype, + Max vote serial and wallet story (extras). Trend-checked. |

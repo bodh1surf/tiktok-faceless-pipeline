@@ -1,0 +1,100 @@
+{
+ "title": "How much you need to retire",
+ "style": "calm money explainer (system A)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "facts": "4% rule (Bengen 1994 / Trinity study): withdrawing 4% a year, inflation-adjusted, lasted 30 years in most historical US periods. 25x spending = 1/0.04. $40k -> $1M; $30k -> $750k; $5k less -> $125k less. Rule of thumb, not a guarantee.",
+ "cover": "YOUR NUMBER × 25",
+ "sound": "Inspiring Violins (D'MICHEL LEB) or Tuesday",
+ "caption": "How much do you need to retire? Your yearly spending x 25. #retireearly #fire #money #investing #financialfreedom",
+ "pin": "What's your number? Spending x 25 👇",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You don't need to be a millionaire to retire. You need one number, times twenty five.",
+   "cap": "YOUR NUMBER *× 25*",
+   "gap": 0.4
+  },
+  {
+   "scene": "believe",
+   "text": "Most people think retiring early is only for the rich.",
+   "cap": "\"ONLY FOR *THE RICH*\"",
+   "gap": 0.3
+  },
+  {
+   "scene": "s03",
+   "text": "So they never even work out how much they'd need. They just keep going.",
+   "cap": "THEY *NEVER* DO THE MATH",
+   "gap": 0.5
+  },
+  {
+   "scene": "s04",
+   "text": "But there's a rule that's been tested on almost a hundred years of market history.",
+   "cap": "TESTED ON *~100 YEARS*"
+  },
+  {
+   "scene": "s05",
+   "text": "It's called the four percent rule.",
+   "cap": "THE *4% RULE*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s06",
+   "text": "If you take out about four percent of your investments each year, your money has historically lasted at least thirty years.",
+   "cap": "TAKE *4%* A YEAR"
+  },
+  {
+   "scene": "s07",
+   "text": "Flip that around, and you get the magic number. Twenty five times what you spend in a year.",
+   "cap": "SPENDING *× 25*",
+   "gap": 0.45
+  },
+  {
+   "scene": "imagine",
+   "text": "Now imagine someone who spends forty thousand dollars a year.",
+   "cap": "SPENDS *$40,000*",
+   "gap": 0.3
+  },
+  {
+   "scene": "s09",
+   "text": "Their number is one million dollars.",
+   "cap": "NUMBER: *$1,000,000*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s10",
+   "text": "But here's what nobody tells you. If they learn to live happily on thirty thousand, their number drops to seven hundred and fifty thousand.",
+   "cap": "SPEND $30K → *$750K*"
+  },
+  {
+   "scene": "s11",
+   "text": "Every five thousand dollars they stop spending, they need a hundred and twenty five thousand less.",
+   "cap": "-$5K SPENT = *-$125K* NEEDED",
+   "gap": 0.5
+  },
+  {
+   "scene": "s12",
+   "text": "Cutting what you spend doesn't just help you save more. It moves the finish line closer.",
+   "cap": "THE FINISH LINE *MOVES CLOSER*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s13",
+   "text": "Most people chase a bigger salary. Rich people chase a smaller number.",
+   "cap": "CHASE A *SMALLER NUMBER*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s14",
+   "text": "So tonight, work out what you really spend in a year, and multiply it by twenty five.",
+   "cap": "YOUR SPENDING *× 25*"
+  },
+  {
+   "scene": "lesson",
+   "text": "That's not a dream anymore. That's a target.",
+   "cap": "THAT'S *A TARGET*"
+  }
+ ]
+}

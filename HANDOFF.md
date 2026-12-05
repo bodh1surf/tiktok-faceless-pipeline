@@ -34,6 +34,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | Dec 5 | Poster: made `posting/` (5-day test schedule at 19:30 UK, auto-posting research). |
 | Dec 5 | Owner decided: **no ElevenLabs** (stay on free Kokoro voice); Claude picks the account type (personal/creator); **test 5 styles**. Made styles 3-5 (`videos/ours/style3..5`), added 9:16 support to the engine for the vertical style. |
 | Dec 5 | Scriptwriter wrote **batch 02**: 10 scripts (2 per style, Emma voice, explainers 64-78 s) in `scripts/batch-02/`, ready for the Video Maker. |
+| Dec 5 | Scriptwriter wrote the **overnight batch** (`scripts/overnight/` o01-o11) from the Dec 5 trend sweep: explainers + people/emotion stories, no split-screen or 2027 hype. batch-02 hype/insult scripts now count as stale. |
 
 ## 4. Decisions made (and why)
 

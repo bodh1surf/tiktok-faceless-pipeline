@@ -1,0 +1,109 @@
+{
+ "id": "o01",
+ "title": "The $5,000 credit card trap",
+ "style": "calm money explainer (system A)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "total": 73.5,
+ "words": 199,
+ "facts": "$5,000 at 22% APR (1.833%/month). $100/month: ~137 months (11.4 y), ~$13,700 paid. $300/month: ~20 months, ~$6,000 paid. Illustrative.",
+ "cover": "THE $5,000 TRAP",
+ "caption": "Why a $5,000 credit card bill costs $13,700. Pay more than the minimum. #creditcard #debt #money #personalfinance #financetips",
+ "pin": "What's the highest interest rate you've ever paid? 👇",
+ "sound": "Tuesday (Burak Yeter) or particles (super slowed)",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A five thousand dollar credit card bill can cost you almost fourteen thousand dollars.",
+   "cap": "$5,000 BILL = *$13,700*",
+   "gap": 0.35
+  },
+  {
+   "scene": "s02",
+   "text": "And the bank is counting on you not doing this math.",
+   "cap": "THEY'RE *COUNTING ON IT*",
+   "gap": 0.5
+  },
+  {
+   "scene": "believe",
+   "text": "Most people think paying something every month means they're handling it.",
+   "cap": "\"I'M *HANDLING IT*\"",
+   "gap": 0.3
+  },
+  {
+   "scene": "s04",
+   "text": "Here's the thing. A typical card charges around twenty two percent a year.",
+   "cap": "*22%* A YEAR"
+  },
+  {
+   "scene": "s05",
+   "text": "On five thousand dollars, that's about ninety two dollars of interest. Every single month.",
+   "cap": "*$92* INTEREST / MONTH",
+   "gap": 0.45
+  },
+  {
+   "scene": "imagine",
+   "text": "Now imagine someone who pays one hundred dollars a month.",
+   "cap": "PAYS *$100* A MONTH",
+   "gap": 0.3
+  },
+  {
+   "scene": "s07",
+   "text": "It feels responsible. But ninety two of that goes straight to interest.",
+   "cap": "*$92* TO INTEREST"
+  },
+  {
+   "scene": "s08",
+   "text": "Only eight dollars actually touches the debt.",
+   "cap": "ONLY *$8* TO THE DEBT",
+   "gap": 0.7
+  },
+  {
+   "scene": "s09",
+   "text": "At that pace, it takes over eleven years to pay it off.",
+   "cap": "*11 YEARS*"
+  },
+  {
+   "scene": "s10",
+   "text": "And by the end, they've paid almost fourteen thousand dollars for a five thousand dollar bill.",
+   "cap": "TOTAL PAID: *$13,700*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s11",
+   "text": "Now look what happens if they pay three hundred a month instead.",
+   "cap": "PAY *$300* INSTEAD",
+   "gap": 0.3
+  },
+  {
+   "scene": "s12",
+   "text": "It's gone in under two years. Total cost, about six thousand.",
+   "cap": "UNDER 2 YEARS: *$6,000*"
+  },
+  {
+   "scene": "s13",
+   "text": "Same debt. Same card. Over seven thousand dollars saved, just by paying it faster.",
+   "cap": "*$7,700* SAVED",
+   "gap": 0.5
+  },
+  {
+   "scene": "s14",
+   "text": "Interest isn't a fee. It's a race. And the minimum payment is how you lose it.",
+   "cap": "THE MINIMUM IS *HOW YOU LOSE*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s15",
+   "text": "So pay the card with the highest rate first, and pay more than they ask.",
+   "cap": "HIGHEST RATE *FIRST*"
+  },
+  {
+   "scene": "lesson",
+   "text": "Because every month you wait, the bank gets richer. Not you.",
+   "cap": "THE BANK GETS *RICHER*"
+  }
+ ]
+}

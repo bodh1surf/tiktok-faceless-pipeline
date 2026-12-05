@@ -1,0 +1,95 @@
+{
+ "title": "Skipping coffee won't make you rich",
+ "style": "calm money explainer (system A)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "facts": "BLS Consumer Expenditure Survey 2023: avg US household spending ~$77,280; housing ~$25,436 (33%), transportation ~$13,174 (17%), food ~$9,985 (13%) = ~63%. $5 x 365 = $1,825. 10% of housing = ~$2,500.",
+ "cover": "IT'S NOT THE COFFEE",
+ "sound": "particles (super slowed) or Tuesday",
+ "caption": "Your coffee isn't why you're broke. Housing, car and food are ~60% of spending. #money #budgeting #personalfinance #saving #financetips",
+ "pin": "Which of the big three costs you the most? 👇",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Skipping your morning coffee will not make you rich. And here's the math that proves it.",
+   "cap": "COFFEE *ISN'T* THE PROBLEM",
+   "gap": 0.4
+  },
+  {
+   "scene": "believe",
+   "text": "Most people believe getting rich means cutting the little things. No coffee. No takeout. No fun.",
+   "cap": "NO COFFEE. *NO FUN.*",
+   "gap": 0.3
+  },
+  {
+   "scene": "s03",
+   "text": "So they feel guilty about a five dollar latte, and nothing really changes.",
+   "cap": "*$5* GUILT",
+   "gap": 0.5
+  },
+  {
+   "scene": "s04",
+   "text": "A five dollar coffee every day is about eighteen hundred dollars a year. That's real money.",
+   "cap": "*$1,825* A YEAR"
+  },
+  {
+   "scene": "s05",
+   "text": "But look at where the average American household actually spends.",
+   "cap": "WHERE IT *REALLY* GOES",
+   "gap": 0.4
+  },
+  {
+   "scene": "s06",
+   "text": "Housing. Transport. Food. Those three eat up around sixty percent of everything they spend.",
+   "cap": "HOUSING. CAR. FOOD. *~60%*",
+   "gap": 0.6
+  },
+  {
+   "scene": "imagine",
+   "text": "Imagine someone who keeps their coffee, but rents a place ten percent cheaper.",
+   "cap": "KEEP THE COFFEE",
+   "gap": 0.3
+  },
+  {
+   "scene": "s08",
+   "text": "On an average rent or mortgage, that one decision saves about two and a half thousand dollars a year.",
+   "cap": "ONE DECISION: *$2,500*"
+  },
+  {
+   "scene": "s09",
+   "text": "They drive a reliable used car instead of a new one. That can save thousands more.",
+   "cap": "USED CAR: *THOUSANDS*"
+  },
+  {
+   "scene": "s10",
+   "text": "Two decisions, made once. Not three hundred and sixty five tiny fights with yourself.",
+   "cap": "2 DECISIONS. *MADE ONCE.*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s11",
+   "text": "That's the secret. Big wins come from big costs.",
+   "cap": "BIG WINS. *BIG COSTS.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s12",
+   "text": "The little things aren't nothing. But willpower runs out. Smart decisions don't.",
+   "cap": "WILLPOWER *RUNS OUT*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s13",
+   "text": "So stop fighting your coffee. Fix the big three, and enjoy the latte.",
+   "cap": "FIX *THE BIG THREE*",
+   "gap": 0.4
+  },
+  {
+   "scene": "lesson",
+   "text": "Rich people aren't cheap. They're careful about the things that matter.",
+   "cap": "CAREFUL, *NOT CHEAP*"
+  }
+ ]
+}

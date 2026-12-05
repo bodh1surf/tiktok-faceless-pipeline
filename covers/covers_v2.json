@@ -181,7 +181,8 @@
     "y": 771,
     "size": 281,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "AT 22% APR, PAYING $100 A MONTH",
@@ -232,7 +233,8 @@
     "y": 916,
     "size": 480,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "YEARLY SPENDING × 25",
@@ -283,7 +285,8 @@
     "y": 916,
     "size": 480,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "RAMSEY STUDY · 10,000+ MILLIONAIRES",
@@ -334,7 +337,8 @@
     "y": 812,
     "size": 337,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "$2M AT 4% = $80K A YEAR",
@@ -385,7 +389,8 @@
     "y": 916,
     "size": 480,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "HOUSING · CAR · FOOD. NOT COFFEE.",
@@ -436,7 +441,8 @@
     "y": 771,
     "size": 281,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "ON ME.",
@@ -444,7 +450,8 @@
     "y": 1046,
     "size": 281,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    }
   ]
  },
@@ -486,7 +493,8 @@
     "y": 771,
     "size": 281,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "CLAPS?",
@@ -494,7 +502,8 @@
     "y": 1046,
     "size": 281,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    }
   ]
  },
@@ -536,7 +545,8 @@
     "y": 873,
     "size": 421,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "10 DAYS A YEAR × 20 YEARS",
@@ -587,7 +597,8 @@
     "y": 771,
     "size": 281,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "VS 39 MIN WHEN KEPT PRIVATE",
@@ -638,7 +649,8 @@
     "y": 916,
     "size": 480,
     "weight": "xbold",
-    "col": "green"
+    "col": "green",
+    "fit": 990
    },
    {
     "text": "CAME BACK WITH $94 INSIDE",

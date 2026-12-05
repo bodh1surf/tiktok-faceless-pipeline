@@ -43,6 +43,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - **No hard cuts:** continuous animation, morphs, camera moves.
 - **Two formats to test:** calm explainer 60-80 s (cryothum: median 322k views) and short shouty/profane hype 17-31 s (noaudiences, anti_cheat).
 - **Free tools only:** owner declined ElevenLabs. Voice = Microsoft Edge neural voices via edge-tts (free, expressive); Kokoro is the offline fallback only (owner found it flat).
+- **Channel voice (owner pick):** main `en-US-EmmaMultilingualNeural` (#17), backup `en-US-AvaMultilingualNeural` (#16). See `docs/voices.md`.
 - **Pronunciation fixes** go in `pipeline/v2/pronunciations.json` (spoken text only).
 - **Personal (creator) account, not Business:** Business accounts can't use trending sounds.
 - **Test 5 styles** (table in `videos/posting-notes.md`), then double down on the winner.

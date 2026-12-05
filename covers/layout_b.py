@@ -12,7 +12,7 @@ def entry(vid, slug, n, still, crop, label, hero, sub=None, series=None, fade=16
     size = min(480, 1010 / (0.6 * max(len(h) for h in hero)))  # never bleed: a cut digit changes the number
     y = 566 + 0.73 * size
     for h in hero:
-        items.append({"text": h, "x": 30, "y": round(y), "size": round(size), "weight": "xbold", "col": "green"})
+        items.append({"text": h, "x": 30, "y": round(y), "size": round(size), "weight": "xbold", "col": "green", "fit": 990})
         y += size * 0.98
     if sub:
         items.append({"text": sub, "x": 52, "y": round(y - size * 0.98 + 80), "size": 24, "track": 3, "col": "grey", "fit": 980})

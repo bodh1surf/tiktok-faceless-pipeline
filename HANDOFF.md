@@ -59,10 +59,10 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 ## 6. To-do (in order)
 
 1. **Post the 5 style videos**, one a day at 19:30 UK (Fri 5 to Tue 9 Dec), per `posting/test-schedule.md`.
-2. After 48 h, record views / avg watch time / likes / shares for each (add a `videos/results.csv`).
+2. Log each post in `analytics/tracker.csv` and fill stats at 24 h and 48 h (guide + winner/loser rules in `analytics/README.md`).
 3. Pick the winning format and make a batch (5-10) in that style. Topic ideas: cryothum formula "surprising money claim -> Most people believe... -> Imagine someone who... -> one-line lesson".
 4. **Set up auto-posting.** See `posting/auto-posting-options.md`. Fully automatic posting can't add trending sounds, so the plan is: test TikTok Studio desktop scheduling, then the Content Posting API inbox upload (`video.upload`, video lands in TikTok, owner adds sound + posts). Direct post needs an audit TikTok is likely to refuse.
-5. **Analytics loop:** pull per-video stats (TikTok Studio export, or yt-dlp on the public profile like `research/competitors.csv`), compare formats, double down.
+5. **Analytics loop:** `analytics/track.py pull` (yt-dlp) + TikTok Studio watch time, then `score`; double down per `analytics/README.md`.
 6. Post daily (top accounts post 1-3/day).
 7. Optional upgrades: ElevenLabs voice; a recurring character (richardknows22 style); more scene primitives in `pipeline/v2/engine.py`.
 
@@ -79,6 +79,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | `posting/` | Poster role: test schedule (UK times, captions, hashtags, sounds) and auto-posting options. |
 | `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
 | `research/` | Competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
+| `analytics/` | Posted-video tracker, stats puller/scorer, winner/loser benchmarks and double-down rules. |
 | `docs/pipeline-notes.md` | Tooling constraints and environment notes. |
 
 ## 8. Gotchas

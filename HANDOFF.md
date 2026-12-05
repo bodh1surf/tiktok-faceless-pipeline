@@ -1,0 +1,82 @@
+# HANDOFF: read this first
+
+Everything a new person or AI agent needs to pick up this project with zero context.
+
+## 1. The goal
+
+Grow an existing TikTok account (~1k followers, faceless motivation / money / self-improvement niche) to **monetization** (TikTok Creator Rewards: 10k followers + 100k views in 30 days, videos must be original and over 60 s to earn).
+
+The loop:
+1. **Make** original faceless videos in the style of the top accounts in the niche.
+2. **Post** them (ideally automatically).
+3. **Measure** views, retention, likes, shares per video.
+4. **Double down** on formats/topics that win, drop what doesn't.
+5. Repeat daily until monetized.
+
+The owner wants output "exactly like the references or better".
+
+## 2. The style (what we're copying)
+
+Faceless videos on a **black background** with **glowing white line-art / stick-figure animation**, one accent colour (gold), **bold captions synced to a deep AI voiceover**, and a **slowed phonk** or emotive trending sound underneath.
+See `references/` for examples and `research/competitor-report.md` for the full breakdown.
+
+## 3. What has been done (timeline)
+
+| Date (2026) | What happened |
+|---|---|
+| Dec 1 | Owner uploaded 23 reference clips (`references/`). Analysed them: all same style, 34-88 s. Built **pipeline v1** (`pipeline/v1/`): Kokoro TTS voice + synthesized music/SFX + pycairo stick-figure renderer + ffmpeg, 9:16, 61 s. Made `videos/ours/sample-01-war-for-attention.mp4`. |
+| Dec 3 | Owner's feedback: the synthesized music sounds like "AI slop"; references use real TikTok sounds. |
+| Dec 4 | Ran Shazam (from owner's PC, cloud is blocked) on 15 references: all identified, mostly slowed phonk. See `references/sounds.md`. |
+| Dec 4 | Competitor research on 8 accounts: 390 videos' stats, 48 top/worst videos downloaded, frame-by-frame analysis, transcripts, sound ID. See `research/`. |
+| Dec 5 | Built **pipeline v2** (`pipeline/v2/`): 16:9, voice-only export. Made two test videos: `test-02-ten-dollars-a-day.mp4` (62 s calm explainer, cryothum style) and `test-03-your-year.mp4` (24 s hype, noaudiences style). Posting notes in `videos/posting-notes.md`. |
+| Dec 5 | Created this repo with everything in it. |
+
+## 4. Decisions made (and why)
+
+- **Original videos only.** Never repost the reference clips: copyright strikes, and Creator Rewards disqualifies unoriginal content.
+- **16:9 landscape on black, not 9:16.** 39 of 48 top competitor videos are 16:9; the vertical ones mostly flopped (except richardknows22). `_.anti_cheat._` went from 1-4k to 150k-690k views by switching to 16:9.
+- **No synthesized music.** Owner rejected it. Export **voice-only**, then add a trending sound in TikTok's sound picker when posting (copyrighted tracks can't be baked in).
+- **Voice starts at 0.0 s and the hook is on screen, moving, in frame 0.**
+- **Concrete numbers and names beat vague quotes** (lucerum: named facts 100k-350k views vs quotes ~300).
+- **No hard cuts:** continuous animation, morphs, camera moves.
+- **Two formats to test:** calm explainer 60-80 s (cryothum: median 322k views) and short shouty/profane hype 17-31 s (noaudiences, anti_cheat).
+- **Free tools first:** Kokoro TTS (offline, free). ElevenLabs (~$5-22/mo) would sound better; owner hasn't decided.
+
+## 5. Current status
+
+- Pipeline v2 works end to end (~3 min render per video).
+- Two test videos are ready but **not yet posted**.
+- Auto-posting is **not set up**.
+- Owner hasn't given the TikTok handle / account type yet.
+
+## 6. To-do (in order)
+
+1. **Post test-02 and test-03** with the captions/sounds in `videos/posting-notes.md`.
+2. After 48 h, record views / avg watch time / likes / shares for each (add a `videos/results.csv`).
+3. Pick the winning format and make a batch (5-10) in that style. Topic ideas: cryothum formula "surprising money claim -> Most people believe... -> Imagine someone who... -> one-line lesson".
+4. **Set up auto-posting.** Options:
+   - Scheduler (recommended, fastest): Buffer, Later or Metricool. Owner connects TikTok once, videos get queued.
+   - TikTok Content Posting API: fully automatic but needs a developer app + TikTok audit (weeks).
+   - Manual upload (current).
+5. **Analytics loop:** pull per-video stats (TikTok Studio export, or yt-dlp on the public profile like `research/competitors.csv`), compare formats, double down.
+6. Post daily (top accounts post 1-3/day).
+7. Optional upgrades: ElevenLabs voice; a recurring character (richardknows22 style); more scene primitives in `pipeline/v2/engine.py`.
+
+## 7. Repo map
+
+| Path | What |
+|---|---|
+| `HANDOFF.md` | This file. |
+| `README.md` | Setup and how to render a video. |
+| `pipeline/v2/` | **Current renderer** (16:9, voice-only). |
+| `pipeline/v1/` | Old 9:16 renderer with synth music (kept for scene primitives). |
+| `videos/ours/` | Videos we made. `videos/posting-notes.md` = captions, hashtags, sounds. |
+| `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
+| `research/` | Competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
+| `docs/pipeline-notes.md` | Tooling constraints and environment notes. |
+
+## 8. Gotchas
+
+- Claude's cloud sandbox can't reach HuggingFace, edge-tts, ElevenLabs, Shazam or TikTok; it used the owner's Windows PC (`C:\repo\tikok auto account`) for Shazam and yt-dlp. On a normal PC everything works.
+- Kokoro model files (~350 MB) aren't in the repo; the README has download links.
+- Nobody (human or bot) should log into TikTok on the owner's behalf without asking.

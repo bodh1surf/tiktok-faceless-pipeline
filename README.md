@@ -2,17 +2,19 @@
 
 Makes original faceless motivational / money TikToks: black background, glowing line-art figure, bold captions synced to an AI voice. Goal: post, measure, double down on what works, grow to monetization.
 
+**New here? Read [HANDOFF.md](HANDOFF.md) first:** goal, history, decisions and to-do list.
+
 ## Layout
 
 | Path | What |
 |---|---|
-| `pipeline/v2/` | **Current.** 16:9 renderer, voice-only export. `engine.py` + one `scenes_vNN.py` per video, scripts in `vNN/script.json`. |
-| `pipeline/v1/` | Old 9:16 renderer with synth music (kept for its scene primitives). |
-| `docs/research/` | Competitor research and pipeline notes. |
-| `docs/sounds/` | Sounds used by the reference videos (add in TikTok when posting). |
-| `docs/posting-notes.md` | Captions, hashtags and sounds for the test videos. |
-
-Rendered videos and reference clips are not committed (see `.gitignore`).
+| `HANDOFF.md` | Goal, history, decisions, to-do. |
+| `pipeline/v2/` | **Current** 16:9 renderer, voice-only export. |
+| `pipeline/v1/` | Old 9:16 renderer with synth music. |
+| `videos/` | Videos we made + posting notes. |
+| `references/` | Owner's reference clips (other creators, study only), Shazam sound list. |
+| `research/` | Competitor research: report, stats, transcripts, downloaded videos, frames. |
+| `docs/` | Tooling and environment notes. |
 
 ## Setup
 

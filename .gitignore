@@ -1,17 +1,13 @@
-# Media (renders, references, audio)
-*.mp4
-*.mov
-*.webm
-*.wav
-*.mp3
-*.m4a
-*.png
-*.jpg
-# Generated per-video files
-timing.json
-# TTS model files
+# TTS model files (download, see README)
 *.onnx
 *.bin
+# Per-render intermediates
+pipeline/**/voice.wav
+pipeline/**/mix.wav
+pipeline/**/timing.json
+pipeline/**/video_only.mp4
+pipeline/**/out.mp4
+pipeline/**/frames/
 # Python
 __pycache__/
 *.pyc

@@ -20,3 +20,4 @@ pipeline/**/transcript.txt
 posting/tiktok_api/.env
 posting/tiktok_api/.secrets/
 pipeline/**/voice_sfx.wav
+videos/ours/overnight/masters/

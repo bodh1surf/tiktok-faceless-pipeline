@@ -1,0 +1,115 @@
+{
+ "title": "Your raise is worth $472,000 (hook C)",
+ "style": "flagship calm money explainer (best-of research)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+5%",
+ "pitch": "+0Hz",
+ "total": 61.0,
+ "facts": "$5,000/yr invested end of year at 7%: 10y $69,082; 20y $204,977; 30y $472,304. Illustrative, not advice.",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Here's what one five thousand dollar raise turns into after thirty years.",
+   "cap": "$5,000 RAISE + 30 YEARS = *?*",
+   "gap": 0.35
+  },
+  {
+   "scene": "gone",
+   "text": "Most people spend it in about a month.",
+   "cap": "GONE IN *A MONTH*"
+  },
+  {
+   "scene": "believe",
+   "text": "Most people think a raise means a better life.",
+   "cap": "\"A RAISE = *A BETTER LIFE*\"",
+   "gap": 0.3
+  },
+  {
+   "scene": "lands",
+   "text": "So the day it lands, it's gone. A nicer car. A bigger place.",
+   "cap": "NICER CAR. *BIGGER PLACE.*"
+  },
+  {
+   "scene": "costs",
+   "text": "Their life costs more. They don't feel richer.",
+   "cap": "COSTS MORE. *NOT RICHER.*",
+   "gap": 0.3
+  },
+  {
+   "scene": "creep",
+   "text": "It even has a name. Lifestyle creep.",
+   "cap": "*LIFESTYLE CREEP*",
+   "gap": 0.45
+  },
+  {
+   "scene": "imagine",
+   "text": "Now imagine someone with the same raise. Five thousand a year.",
+   "cap": "SAME RAISE: *$5,000 / YEAR*"
+  },
+  {
+   "scene": "invest",
+   "text": "But they keep living exactly like before, and invest the difference.",
+   "cap": "INVEST *THE DIFFERENCE*"
+  },
+  {
+   "scene": "watch",
+   "text": "Watch the last number.",
+   "cap": "WATCH THE *LAST NUMBER*",
+   "gap": 0.4
+  },
+  {
+   "scene": "y10",
+   "text": "Ten years, at seven percent: about seventy thousand dollars.",
+   "cap": "10 YEARS: *$69,000*"
+  },
+  {
+   "scene": "y20",
+   "text": "Twenty years: over two hundred thousand.",
+   "cap": "20 YEARS: *$205,000*"
+  },
+  {
+   "scene": "y30",
+   "text": "Thirty years: about four hundred and seventy thousand dollars.",
+   "cap": "30 YEARS: *$472,000*",
+   "gap": 0.5
+  },
+  {
+   "scene": "same",
+   "text": "Same job. Same raise. Same city.",
+   "cap": "SAME JOB. *SAME RAISE.*",
+   "gap": 0.3
+  },
+  {
+   "scene": "freedom",
+   "text": "One got a nicer life for a few years. The other bought freedom.",
+   "cap": "ONE BOUGHT *FREEDOM*",
+   "gap": 0.9
+  },
+  {
+   "scene": "lesson",
+   "text": "Your income doesn't make you rich. The gap between what you earn and spend does.",
+   "cap": "*THE GAP* MAKES YOU RICH"
+  },
+  {
+   "scene": "pretend",
+   "text": "So when your next raise lands, pretend it never happened.",
+   "cap": "PRETEND IT *NEVER HAPPENED*",
+   "gap": 0.4
+  },
+  {
+   "scene": "bank",
+   "text": "Bank it.",
+   "cap": "*BANK IT.*"
+  }
+ ],
+ "cap_font": "Montserrat",
+ "cap_size": 62,
+ "fade_out": 0.7,
+ "xfade": 0.4,
+ "hook_test": {
+  "video": "best01",
+  "variant": "C",
+  "type": "Curiosity gap (number withheld)"
+ }
+}

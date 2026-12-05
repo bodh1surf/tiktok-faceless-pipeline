@@ -21,3 +21,16 @@ Args: `OUT_DIR width height fps step`.
 ## Speed note
 The cloud container has no GPU: Cycles CPU ~12 s/frame at 720p, so the test is 720p 30 fps.
 Owner standard is 4K 60 fps; that needs a GPU (the owner's PC) or hours in the cloud.
+
+## Full video: o09 "Stop telling people your plans" (3D)
+- `kit3d.py` shared kit: grid floor, lights, mannequin figures + `pose()` (walk, run, cheer, sit, slump), props, 3D text.
+- `o09_go_quiet.py` scene: 3 sets on one grid (A crowd/you, B 28 vs 39 min bars, C the doer), camera glides between them,
+  all beats timed from `pipeline/v2/o09/words.json`. Posed per frame by a handler (no keyframes).
+- `finish_video.py` word-timed captions (Anton, *accent* green + glow), glow, vignette, voice; master + <10 MB upload copy.
+
+On the owner's PC (GTX 1060, Blender 5.2):
+```
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b -P pipeline\blender\o09_go_quiet.py -- OUT_DIR 1920 1080 60
+python pipeline\blender\finish_video.py OUT_DIR pipeline\v2\o09 master.mp4 videos\ours\overnight\o09-3d-go-quiet.mp4
+```
+Stills only: set env `ONLY=1.0,9.0,20.5` (seconds).

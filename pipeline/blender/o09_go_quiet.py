@@ -74,15 +74,15 @@ for i, (x, y) in enumerate(crowd_spots):
 hero_bubble = speech_bubble("hb", None, (AX + 0.45, 0, 2.15), M_bubble, M_dots, 1.0)
 
 # icons: dumbbell, briefcase, book
-ic_gym = empty("ic_gym", None, (AX - 1.15, 0, 2.25))
+ic_gym = empty("ic_gym", None, (AX - 1.15, 0, 2.1))
 cylinder("db_bar", ic_gym, (0, 0, 0), 0.025, 0.55, M_icon, rot=(0, R(90), 0))
 for sx in (-1, 1):
     cylinder(f"db_w{sx}", ic_gym, (0.22 * sx, 0, 0), 0.11, 0.07, M_icon, rot=(0, R(90), 0))
-ic_biz = empty("ic_biz", None, (AX, 0, 2.6))
+ic_biz = empty("ic_biz", None, (AX, 0, 2.4))
 box("bc_body", ic_biz, (0, 0, 0), (0.5, 0.14, 0.34), M_icon, bevel=0.03)
 bpy.ops.mesh.primitive_torus_add(major_radius=0.08, minor_radius=0.018, location=(0, 0, 0.19), rotation=(R(90), 0, 0))
 torus = bpy.context.object; torus.data.materials.append(M_icon); torus.parent = ic_biz
-ic_book = empty("ic_book", None, (AX + 1.15, 0, 2.25))
+ic_book = empty("ic_book", None, (AX + 1.15, 0, 2.1))
 for sx in (-1, 1):
     box(f"bk_p{sx}", ic_book, (0.13 * sx, 0, 0), (0.26, 0.03, 0.34), M_icon, bevel=0.01).rotation_euler = (0, 0, R(-18 * sx))
 for _ic in (ic_gym, ic_biz, ic_book): _ic["s0"] = 1.4
@@ -172,8 +172,8 @@ def C(x, y, z): return (x, y, z)
 SHOTS = [  # (t, camera, aim) - eased between consecutive keys
     (0.0, C(AX + .6, -3.3, 1.55), C(AX, 0, 1.3)),
     (4.2, C(AX - .3, -4.0, 1.6), C(AX, 0, 1.45)),
-    (4.7, C(AX, -4.5, 1.6), C(AX, 0, 1.85)),
-    (7.6, C(AX + .3, -4.9, 1.6), C(AX, 0, 1.8)),
+    (4.7, C(AX, -4.9, 1.6), C(AX, 0, 1.95)),
+    (7.6, C(AX + .3, -5.3, 1.6), C(AX, 0, 1.9)),
     (8.3, C(AX + 1.2, -6.8, 2.1), C(AX, 1.4, 1.3)),
     (11.1, C(AX + .6, -6.2, 1.9), C(AX, 1.2, 1.25)),
     (11.7, C(AX + .3, -4.6, 1.75), C(AX, 0, 1.6)),
@@ -251,7 +251,7 @@ def update(scene, *_):
         fall = ease((t - (T_ORB - 0.2)) / 0.6)
         ic.scale = (1.4 * s * (1 - fall) + 0.0001,) * 3
         ic.rotation_euler = (0.15 * math.sin(t * 1.3), 0, 0.6 * math.sin(t * 0.8 + ic.location[0]))
-    for ic, z0 in ((ic_gym, 2.25), (ic_biz, 2.6), (ic_book, 2.25)):
+    for ic, z0 in ((ic_gym, 2.1), (ic_biz, 2.4), (ic_book, 2.1)):
         ic.location[2] = z0 + 0.06 * math.sin(t * 2 + ic.location[0]) - 1.6 * ease((t - (T_ORB - 0.2)) / 0.6)
     o = clamp01((t - T_ORB) / 0.9)
     orb.location = (AX, 0, lerp(4.6, 1.72, o * o))

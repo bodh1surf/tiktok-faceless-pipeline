@@ -1,0 +1,108 @@
+{
+ "title": "17,000 lost wallets",
+ "style": "people/emotion story + real study (system A)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "-2%",
+ "pitch": "-2Hz",
+ "facts": "Cohn, Maréchal, Tannenbaum & Zünd, Science (2019): 17,303 'lost' wallets, 355 cities, 40 countries. Return rate ~40% with no money vs ~51% with ~$13.45. Big-money follow-up (US, UK, Poland): ~$94 wallets returned ~72%. Most economists surveyed predicted the opposite.",
+ "cover": "17,000 WALLETS",
+ "sound": "particles (super slowed) or Inspiring Violins",
+ "caption": "Scientists dropped 17,000 wallets. The ones with money came back MORE. Would you give it back? #psychology #honesty #experiment #humanity #mindset",
+ "pin": "Be honest: would you give it back? 👇",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Scientists dropped seventeen thousand wallets in forty countries, to see who would give them back.",
+   "cap": "*17,000* LOST WALLETS",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "Some had no money in them. Some had cash.",
+   "cap": "NO MONEY *VS* CASH",
+   "gap": 0.4
+  },
+  {
+   "scene": "believe",
+   "text": "Most people would guess the wallets with cash came back less. People are greedy, right?",
+   "cap": "\"PEOPLE ARE *GREEDY*\"",
+   "gap": 0.3
+  },
+  {
+   "scene": "s04",
+   "text": "Even most of the experts guessed that.",
+   "cap": "EXPERTS *GUESSED IT TOO*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "They were wrong.",
+   "cap": "*WRONG.*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s06",
+   "text": "Wallets with no money came back about forty percent of the time.",
+   "cap": "NO MONEY: *40%*"
+  },
+  {
+   "scene": "s07",
+   "text": "Wallets with around thirteen dollars came back fifty one percent of the time.",
+   "cap": "$13: *51%*",
+   "gap": 0.45
+  },
+  {
+   "scene": "s08",
+   "text": "So they tried again, with almost a hundred dollars inside.",
+   "cap": "THEN *~$100*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s09",
+   "text": "Seventy two percent came back.",
+   "cap": "*72%* CAME BACK",
+   "gap": 0.7
+  },
+  {
+   "scene": "s10",
+   "text": "The more there was to lose, the more people gave it back.",
+   "cap": "MORE MONEY. *MORE HONEST.*"
+  },
+  {
+   "scene": "s11",
+   "text": "The researchers think it's simple. Most of us can't stand seeing ourselves as a thief.",
+   "cap": "NOBODY WANTS TO BE *A THIEF*",
+   "gap": 0.5
+  },
+  {
+   "scene": "imagine",
+   "text": "Imagine you find one tonight. A hundred dollars, an ID, and a photo of someone's kids.",
+   "cap": "AN ID. *A PHOTO.*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s13",
+   "text": "Nobody's watching. Nobody would ever know.",
+   "cap": "NOBODY *WOULD KNOW*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s14",
+   "text": "You'd know.",
+   "cap": "*YOU'D KNOW.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s15",
+   "text": "Character is what you do when no one is keeping score.",
+   "cap": "WHEN NO ONE *KEEPS SCORE*",
+   "gap": 0.4
+  },
+  {
+   "scene": "lesson",
+   "text": "So be honest. Would you give it back?",
+   "cap": "WOULD YOU *GIVE IT BACK?*"
+  }
+ ]
+}

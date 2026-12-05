@@ -1,0 +1,94 @@
+{
+ "id": "o08",
+ "title": "How much time you have left with your parents",
+ "style": "people/emotion story with real numbers (system A)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "-2Hz",
+ "total": 66.9,
+ "words": 178,
+ "facts": "Tim Urban, 'The Tail End' (Wait But Why, 2015): by the end of high school you've used ~93% of your in-person time with parents. Example math: parents 60, live to ~80, 10 days/yr together = ~200 days left. Illustrative.",
+ "cover": "200 DAYS LEFT",
+ "caption": "If your parents are 60, you may have ~200 days left with them. Call them today. #parents #family #life #perspective #mindset",
+ "pin": "When did you last call them? 👇",
+ "sound": "'I'm With You' slowed edit or Inspiring Violins",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "If your parents are sixty, you might only have around two hundred days left with them.",
+   "cap": "*~200 DAYS* LEFT",
+   "gap": 0.45
+  },
+  {
+   "scene": "s02",
+   "text": "Not years. Days.",
+   "cap": "NOT YEARS. *DAYS.*",
+   "gap": 0.7
+  },
+  {
+   "scene": "believe",
+   "text": "Most people think there's plenty of time. Next holiday. Next summer. When things calm down.",
+   "cap": "\"*NEXT* SUMMER\"",
+   "gap": 0.3
+  },
+  {
+   "scene": "s04",
+   "text": "But look at the math.",
+   "cap": "LOOK AT *THE MATH*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s05",
+   "text": "When you were a kid, you saw your parents every single day.",
+   "cap": "EVERY *DAY*"
+  },
+  {
+   "scene": "s06",
+   "text": "Then you moved out. Now maybe it's a few weekends and a couple of holidays. Ten days a year, if you're lucky.",
+   "cap": "NOW: *10 DAYS* A YEAR",
+   "gap": 0.5
+  },
+  {
+   "scene": "s07",
+   "text": "If they make it to around eighty, that's twenty more years. Times ten days.",
+   "cap": "20 YEARS *× 10 DAYS*",
+   "gap": 0.45
+  },
+  {
+   "scene": "s08",
+   "text": "About two hundred days. Less than seven months, spread over the rest of their life.",
+   "cap": "LESS THAN *7 MONTHS*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s09",
+   "text": "One writer worked out that by the time most people finish high school, they've already used up about ninety percent of the time they'll ever spend with their parents.",
+   "cap": "*90%* ALREADY USED"
+  },
+  {
+   "scene": "imagine",
+   "text": "Imagine someone who reads this, and calls their mom tonight. Just to talk.",
+   "cap": "CALL *TONIGHT*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s12",
+   "text": "Here's the thing. You can't add more years. But you can add more days.",
+   "cap": "ADD MORE *DAYS*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s13",
+   "text": "One more visit a year is five percent more time with them.",
+   "cap": "+1 VISIT = *+5%*",
+   "gap": 0.5
+  },
+  {
+   "scene": "lesson",
+   "text": "So don't wait for next summer. Call them today.",
+   "cap": "CALL THEM *TODAY*"
+  }
+ ]
+}

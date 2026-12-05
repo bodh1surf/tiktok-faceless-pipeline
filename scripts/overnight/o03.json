@@ -1,0 +1,105 @@
+{
+ "id": "o03",
+ "title": "Most millionaires don't look rich",
+ "style": "calm money explainer (system A)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "total": 70.2,
+ "words": 191,
+ "facts": "Ramsey Solutions National Study of Millionaires (2022, 10,000+ US millionaires): 79% received no inheritance; top jobs engineer, accountant, teacher; only 31% averaged $100k+/yr household income over their career; a third never earned six figures in any single year; 8 in 10 invested via employer 401(k). VERIFY figures before posting.",
+ "cover": "THEY DON'T LOOK RICH",
+ "caption": "79% of millionaires inherited nothing. Most are engineers, accountants and teachers. #millionaire #money #wealth #investing #mindset",
+ "pin": "Did this surprise you? Which one? 👇",
+ "sound": "Golden Eyes (slowed) or Inspiring Violins",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Most millionaires don't look rich. And a study of ten thousand of them shows why.",
+   "cap": "MILLIONAIRES *DON'T LOOK RICH*",
+   "gap": 0.4
+  },
+  {
+   "scene": "believe",
+   "text": "Most people picture a millionaire with a sports car, a mansion, and a famous last name.",
+   "cap": "SPORTS CAR. MANSION. *FAMOUS NAME.*",
+   "gap": 0.3
+  },
+  {
+   "scene": "s03",
+   "text": "But a study of over ten thousand American millionaires found something different.",
+   "cap": "*10,000* MILLIONAIRES",
+   "gap": 0.5
+  },
+  {
+   "scene": "s04",
+   "text": "Seventy nine percent of them didn't inherit anything. Not a cent.",
+   "cap": "*79%* INHERITED *NOTHING*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "The most common jobs? Engineer. Accountant. Teacher.",
+   "cap": "ENGINEER. ACCOUNTANT. *TEACHER.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s06",
+   "text": "Only about a third of them ever earned a hundred thousand dollars a year, on average, across their career.",
+   "cap": "ONLY *1 IN 3* EARNED $100K"
+  },
+  {
+   "scene": "s07",
+   "text": "So how did they do it?",
+   "cap": "SO *HOW?*",
+   "gap": 0.5
+  },
+  {
+   "scene": "imagine",
+   "text": "Imagine someone on a normal salary who does three boring things for thirty years.",
+   "cap": "*3* BORING THINGS",
+   "gap": 0.3
+  },
+  {
+   "scene": "s09",
+   "text": "They invest every month through their job's retirement plan. Eight out of ten millionaires did that.",
+   "cap": "INVEST *EVERY MONTH*"
+  },
+  {
+   "scene": "s10",
+   "text": "They buy cars they can afford, and drive them for years.",
+   "cap": "DRIVE IT *FOR YEARS*"
+  },
+  {
+   "scene": "s11",
+   "text": "And they don't spend money to look rich. They spend it on getting rich.",
+   "cap": "DON'T *LOOK* RICH. *GET* RICH.",
+   "gap": 0.5
+  },
+  {
+   "scene": "s12",
+   "text": "Nobody notices them. No one at the gas station thinks, that guy's a millionaire.",
+   "cap": "NOBODY *NOTICES*",
+   "gap": 0.45
+  },
+  {
+   "scene": "s13",
+   "text": "That's the point. Looking rich costs money. Being rich just takes time.",
+   "cap": "LOOKING RICH *COSTS MONEY*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s14",
+   "text": "So the next time someone flexes a car they can't afford, remember this.",
+   "cap": "REMEMBER *THIS*",
+   "gap": 0.3
+  },
+  {
+   "scene": "lesson",
+   "text": "The real millionaire might be the quiet one next to them.",
+   "cap": "THE *QUIET ONE*"
+  }
+ ]
+}

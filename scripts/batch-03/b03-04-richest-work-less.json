@@ -1,0 +1,100 @@
+{
+ "title": "The richest person you know works less than you",
+ "style": "calm money explainer (system A)",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "facts": "$40/hour x 2,000 h/yr = $80,000. $2M at 4% = $80,000/yr. Simplified: yield/withdrawal and taxes ignored.",
+ "cover": "THEY WORK LESS",
+ "sound": "Tuesday (Burak Yeter) or Golden Eyes (slowed)",
+ "caption": "The richest person you know works fewer hours than you. Here's why. #money #passiveincome #investing #wealth #mindset",
+ "pin": "How many 'workers' have you hired so far? 👇",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "The richest person you know probably works fewer hours than you do.",
+   "cap": "THEY WORK *LESS* THAN YOU",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And it's not because they're lazy. It's because of what they get paid for.",
+   "cap": "IT'S WHAT THEY'RE *PAID FOR*",
+   "gap": 0.5
+  },
+  {
+   "scene": "believe",
+   "text": "Most people believe money comes from hard work. More hours, more money.",
+   "cap": "MORE HOURS = *MORE MONEY?*",
+   "gap": 0.3
+  },
+  {
+   "scene": "s04",
+   "text": "So they pick up extra shifts. They answer emails at midnight. They get tired.",
+   "cap": "EXTRA SHIFTS. *MIDNIGHT EMAILS.*"
+  },
+  {
+   "scene": "s05",
+   "text": "But there's a ceiling. There are only so many hours in a day.",
+   "cap": "THERE'S A *CEILING*",
+   "gap": 0.6
+  },
+  {
+   "scene": "imagine",
+   "text": "Imagine a worker earning forty dollars an hour. To make eighty thousand dollars a year, they work two thousand hours.",
+   "cap": "*2,000 HOURS* = $80K",
+   "gap": 0.3
+  },
+  {
+   "scene": "s07",
+   "text": "Now imagine someone who owns two million dollars in investments.",
+   "cap": "OWNS *$2M* INVESTED"
+  },
+  {
+   "scene": "s08",
+   "text": "At a four percent return, that pays them the same eighty thousand.",
+   "cap": "4% = *$80K*",
+   "gap": 0.45
+  },
+  {
+   "scene": "s09",
+   "text": "Number of hours worked? Zero.",
+   "cap": "HOURS WORKED: *0*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s10",
+   "text": "Same money. One trades their time. The other one owns things that work for them.",
+   "cap": "TIME *VS* OWNERSHIP"
+  },
+  {
+   "scene": "s11",
+   "text": "Here's the thing. You don't need two million dollars to start.",
+   "cap": "YOU DON'T NEED *$2M*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s12",
+   "text": "Every dollar you invest is a tiny worker that never gets tired, never calls in sick, and works while you sleep.",
+   "cap": "A WORKER THAT *NEVER SLEEPS*"
+  },
+  {
+   "scene": "s13",
+   "text": "The goal isn't to work harder forever. It's to slowly hire more of those workers.",
+   "cap": "HIRE *MORE WORKERS*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s14",
+   "text": "Rich people don't sell their time. They buy it back.",
+   "cap": "THEY *BUY TIME BACK*",
+   "gap": 0.6
+  },
+  {
+   "scene": "lesson",
+   "text": "So ask yourself. How many workers did you hire this month?",
+   "cap": "HOW MANY DID *YOU* HIRE?"
+  }
+ ]
+}

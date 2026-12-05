@@ -1,0 +1,119 @@
+{
+ "id": "o09",
+ "title": "Stop telling people your plans",
+ "style": "hype (system C/D), no profanity, no 2027",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "total": 61.4,
+ "words": 165,
+ "facts": "Gollwitzer, Sheeran, Michalski & Seifert, Psychological Science (2009), 'When intentions go public': in one study, students whose goal was acknowledged by others worked ~33 min vs ~45 min for those who kept it private, and felt closer to the goal. Telling people can give a premature sense of completeness.",
+ "cover": "STOP TELLING PEOPLE",
+ "caption": "Telling people your goals can make you work less. Science says go quiet. #discipline #motivation #psychology #goals #mindset",
+ "pin": "Have you ever told people a plan and then never did it? 👇",
+ "sound": "Vyzee (SOPHIE) slowed or HOPUR",
+ "volume": "20%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Stop telling people your plans. Scientists found it can make you work less.",
+   "cap": "STOP TELLING *YOUR PLANS*",
+   "gap": 0.35
+  },
+  {
+   "scene": "s02",
+   "text": "You announce the gym. The business. The book.",
+   "cap": "GYM. BUSINESS. *BOOK.*",
+   "gap": 0.3
+  },
+  {
+   "scene": "s03",
+   "text": "Everyone says, that's amazing. And you feel great.",
+   "cap": "\"THAT'S *AMAZING*\"",
+   "gap": 0.4
+  },
+  {
+   "scene": "s04",
+   "text": "That's the problem. Your brain just got the reward, without doing the work.",
+   "cap": "REWARD *WITHOUT THE WORK*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "In a study from New York University, students who told others their goal worked about thirty three minutes.",
+   "cap": "TOLD PEOPLE: *33 MIN*"
+  },
+  {
+   "scene": "s06",
+   "text": "The ones who kept it to themselves worked forty five.",
+   "cap": "KEPT QUIET: *45 MIN*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s07",
+   "text": "The talkers quit sooner, and still felt closer to their goal.",
+   "cap": "QUIT SOONER. *FELT CLOSER.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s08",
+   "text": "Most people think saying it out loud keeps them accountable.",
+   "cap": "\"IT KEEPS ME *ACCOUNTABLE*\"",
+   "gap": 0.3
+  },
+  {
+   "scene": "s09",
+   "text": "For a lot of them, it does the opposite. The talking replaces the doing.",
+   "cap": "TALKING *REPLACES* DOING",
+   "gap": 0.6
+  },
+  {
+   "scene": "s10",
+   "text": "So go quiet.",
+   "cap": "*GO QUIET.*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s11",
+   "text": "Don't post the plan. Post the result.",
+   "cap": "POST *THE RESULT*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s12",
+   "text": "Don't say you're going to start running. Run. Every morning. Tell no one.",
+   "cap": "RUN. *TELL NO ONE.*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s13",
+   "text": "Don't say you're starting a business. Make the first sale.",
+   "cap": "MAKE *THE FIRST SALE*",
+   "gap": 0.4
+  },
+  {
+   "scene": "s14",
+   "text": "Let people find out when it's already done.",
+   "cap": "LET THEM *FIND OUT*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s16",
+   "text": "Thirty three minutes, or forty five. Talk, or work.",
+   "cap": "33 *OR* 45",
+   "gap": 0.4
+  },
+  {
+   "scene": "s17",
+   "text": "Close your mouth. Open your laptop.",
+   "cap": "*CLOSE YOUR MOUTH.*",
+   "gap": 0.3
+  },
+  {
+   "scene": "cta",
+   "text": "And get to work.",
+   "cap": "*GET TO WORK.*"
+  }
+ ]
+}

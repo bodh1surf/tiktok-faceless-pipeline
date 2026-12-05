@@ -19,3 +19,4 @@ pipeline/**/transcript.txt
 # TikTok API secrets (local only)
 posting/tiktok_api/.env
 posting/tiktok_api/.secrets/
+pipeline/**/voice_sfx.wav

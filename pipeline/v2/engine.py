@@ -14,7 +14,7 @@ VERT = ASPECT == '9:16'
 W, H = (1080, 1920) if VERT else (1920, 1080)   # logical canvas: all scene code draws in these coordinates
 _C0 = json.load(open(f'{_D}/script.json')) if _D else {}
 # Owner standard (2026-12-05): 4K + 60 fps. Override per video with "fps" / "scale" in script.json (scale 1 = 1080p).
-FPS = _C0.get('fps', 60); SC = _C0.get('scale', 2); OW, OH = W * SC, H * SC   # output pixels
+FPS = _C0.get('fps', 60); SC = int(__import__('os').environ.get('VM_SCALE', _C0.get('scale', 2))); OW, OH = W * SC, H * SC   # output pixels
 # Channel theme (owner, 2026-12-05): emerald accent #2BD97C, red #E5322D only for losses. See research/style-guide.md.
 # GOLD is kept as the name of the accent so existing scene files still work.
 WHITE = (0.949, 0.949, 0.949); ACCENT = (0x2B / 255, 0xD9 / 255, 0x7C / 255); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
@@ -267,10 +267,10 @@ if __name__ == '__main__':
         import sfx; audio = sfx.build(D, MOD.sfx_events(SCENES, TOTAL), TOTAL)
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OW}x{OH}', '-r', str(FPS), '-i', '-',
                            '-i', audio, '-af', 'apad,loudnorm=I=-14:TP=-1.5', '-shortest',
-                           '-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-profile:v', 'high', '-level', '5.2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
+                           '-c:v', 'libx264', '-preset', __import__('os').environ.get('VM_PRESET', 'slow'), '-crf', '20', '-profile:v', 'high', '-level', '5.2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                            '-movflags', '+faststart', f'{D}/out.mp4'], stdin=subprocess.PIPE)
     with Pool(4) as pool:
         for k, b in enumerate(pool.imap(frame, frames, chunksize=6)):
             ff.stdin.write(b)
-            if k % 300 == 0: print(k, '/', len(frames), flush=True)
+            if k % 120 == 0: print(k, '/', len(frames), flush=True)
     ff.stdin.close(); ff.wait(); print('done', TOTAL)

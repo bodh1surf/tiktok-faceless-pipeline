@@ -109,3 +109,9 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 ## 2026-12-05 · Researcher: standout accounts
 - `research/standouts/README.md`: @rovo.animation (19K followers, hits 0.7-6.5M), @consumer_vs_creator (15K, hits 0.8-2.2M), @moneyinmono (167K, hits 4.9-9.2M). All vertical, mostly no voice, split-screen 'same start, two paths' simulations with month counters and live $ counters, recurring mascots, a 1-line verdict at the end and a question in the description.
 - Recommendation: add a 'Same salary. Two choices.' simulation series (green = smart path, red = costly path), tested without voice at 15-30 s and 70 s.
+
+## 2026-12-05 · Researcher: trend sweep (rolling)
+- New `research/trends/` with dated sweeps; first: `research/trends/2026-12-05.md`.
+- **STALE flags:** plain "same salary, two choices" splits cooling (moneyinmono recent 6-100K, hits are old pins); "2027 lock in / get up" hype and "would you take the deal" what-ifs are crowded/low.
+- **Still working:** calm money explainer (cryothum fresh 2.3M). **Rising:** people/emotion stories (bad boss vs good boss 739K-6.5M) and vote-in-comments serial parts.
+- Researcher now re-sweeps every few days.

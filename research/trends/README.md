@@ -1,0 +1,8 @@
+# research/trends/
+
+Rolling trend sweeps by the Researcher, one file per sweep, named `YYYY-MM-DD.md`. Newest is the one to read.
+Each sweep: live check of competitor profiles (recent views), new trends and sounds, and **STALE** flags when a format we use is cooling.
+
+| Sweep | Headline |
+|---|---|
+| [2026-12-05](2026-12-05.md) | Plain "same salary" splits and "2027 lock in" hype are cooling; calm explainer still works; people/emotion stories and vote-in-comments serials rising |

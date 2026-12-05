@@ -73,6 +73,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | Path | What |
 |---|---|
 | `HANDOFF.md` | This file. |
+| `TEAM.md` | Team roles (who owns what). |
 | `README.md` | Setup and how to render a video. |
 | `pipeline/v2/` | **Current renderer** (16:9, voice-only). |
 | `pipeline/v1/` | Old 9:16 renderer with synth music (kept for scene primitives). |

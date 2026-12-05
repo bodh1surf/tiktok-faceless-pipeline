@@ -1,0 +1,14 @@
+# Team roles
+
+Mirror of project memory file `team-roles`. Keep the two identical.
+
+**Boss** = main project chat: plans, splits work, routes tasks to role threads named "<Role>: <task>".
+
+**Change rules:** on "add / rename / change / remove role X", update project memory + this file (on main) immediately and confirm. If a role's thread is deleted, ask whether to remove the role. Every thread reads this before starting and sticks to its role.
+
+| Role | Job | Owns | Current thread |
+|---|---|---|---|
+| Scriptwriter | Writes scripts, hooks, captions | `scripts/` | none yet |
+| Video Maker | Renders videos with the pipeline | `pipeline/`, `videos/`, voices | Video Maker: voices & tests |
+| Poster | Posting schedule, captions, hashtags, sounds | posting notes, sound list | none yet |
+| Analytics | Tracks views and retention, says what to double down on | `analytics/` | none yet |

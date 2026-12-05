@@ -8,6 +8,7 @@ Owned by the **Researcher** role (see `TEAM.md`). Research only: no videos made 
 |---|---|---|
 | `style-guide.md` | What a winning video is made of, from colours to animation. **Read this before scripting or rendering.** | 2026-12-05 |
 | `reference-breakdown.md` | Table of all 23 owner reference clips: account, colour, cuts, motion, caption style, visual system | 2026-12-05 |
+| `covers/` | **Cover research**: 5 competitor grids + Pinterest, why our sample looks like slop, DO/AVOID rules, 3 variants to rate | 2026-12-05 |
 | `trends/` | **Rolling trend sweeps** (dated). Newest = what's hot/stale right now | 2026-12-05 |
 | `trends-2026-12.md` | Web research: this month's TikTok trends, Creator Rewards + AI-label rules, caption specs, with sources | 2026-12-05 |
 | `briefs/` | Briefs sent to other roles (e.g. the one best video, 2026-12-05) | 2026-12-05 |

@@ -12,3 +12,4 @@ Mirror of project memory file `team-roles`. Keep the two identical.
 | Video Maker | Renders videos with the pipeline | `pipeline/`, `videos/`, voices | Video Maker: voices & tests |
 | Post Scheduler | Posting schedule, captions, hashtags, sounds | `posting/`, sound list | Post Scheduler: posting schedule for tests |
 | Analytics | Tracks views and retention, says what to double down on | `analytics/` | Analytics: set up video tracking |
+| Researcher | Researches trends, styles, UI/layout, colours, animations, voices and everything else in a video. Makes no videos and posts nothing | `research/` | Researcher: trends, styles and visuals |

@@ -80,7 +80,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | `videos/ours/` | Videos we made. `videos/posting-notes.md` = captions, hashtags, sounds. |
 | `posting/` | Post Scheduler role: test schedule (UK times, captions, hashtags, sounds), auto-posting options, `tiktok_api/` drafts uploader. |
 | `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
-| `research/` | Competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
+| `research/` | Researcher role. **`research/style-guide.md` = visual/audio spec for every video.** Also competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
 | `analytics/` | Posted-video tracker, stats puller/scorer, winner/loser benchmarks and double-down rules. |
 | `docs/pipeline-notes.md` | Tooling constraints and environment notes. |
 
@@ -96,3 +96,8 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - New pipeline/v2/kit.py: reusable scene builders, so a new video = script.json + a ~20-line scenes file.
 - Owner rule: every delivered video states exactly which TikTok sound to add (+ backup).
 - To do: owner listen-check 07 ("a loan"), post per test schedule, log 48h stats.
+
+## 2026-12-05 · Researcher: style guide
+- New `research/style-guide.md`: colours, layout, animation, captions, voice pacing, sounds, top 10 pipeline upgrades. Scriptwriter and Video Maker should follow it.
+- Key facts from the 23 references: 22/23 are 16:9; 16/23 pure black-and-white (one accent max: gold or red); 15/23 have no hard cuts (continuous morphing); something moves ~65% of the time.
+- `research/reference-breakdown.md` (per-clip table), `research/trends-2026-12.md` (Dec trends, Creator Rewards/AI-label rules, sources), `research/visual-study/` (evidence + tools).

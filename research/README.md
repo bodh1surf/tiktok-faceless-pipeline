@@ -1,11 +1,21 @@
 # research/
 
-Competitor research on 8 TikTok accounts, run 2026-12-04 from the owner's PC.
+Owned by the **Researcher** role (see `TEAM.md`). Research only: no videos made or posted here.
 
-- `summary.md` short version of the findings. **Start here.**
-- `competitor-report.md` the full report: per-account breakdown, hooks that worked (verbatim), sounds, and a checklist for our videos.
-- `competitors.csv` stats for 390 videos (views, likes, shares, saves, length, sound, caption).
-- `transcripts.md` voiceover transcripts of the 48 downloaded videos.
-- `shazam_results.json`, `video_measurements.json` raw sound-ID and measurement data.
-- `videos/<handle>/` top 4 (`topN_`) and bottom 2 (`botN_`) recent videos per account, each with `.info.json` metadata and a `frames_*` folder.
-- `sheets/` one contact sheet image per video.
+**Start with `style-guide.md`**: the one-page spec of colours, layout, animation, captions, voice, sound and pacing, with the top 10 pipeline upgrades.
+
+| File / folder | What | Date |
+|---|---|---|
+| `style-guide.md` | What a winning video is made of, from colours to animation. **Read this before scripting or rendering.** | 2026-12-05 |
+| `reference-breakdown.md` | Table of all 23 owner reference clips: account, colour, cuts, motion, caption style, visual system | 2026-12-05 |
+| `trends-2026-12.md` | Web research: this month's TikTok trends, Creator Rewards + AI-label rules, caption specs, with sources | 2026-12-05 |
+| `visual-study/` | Evidence for the above: contact sheets, measurements JSON, scripts to redo it | 2026-12-05 |
+| `summary.md` | Short version of the competitor study | 2026-12-04 |
+| `competitor-report.md` | Full 8-account competitor report: hooks, lengths, sounds, checklist | 2026-12-04 |
+| `competitors.csv` | Stats for 390 competitor videos | 2026-12-04 |
+| `transcripts.md` | Voiceover transcripts of 48 competitor videos | 2026-12-04 |
+| `shazam_results.json`, `video_measurements.json` | Raw sound-ID and measurement data | 2026-12-04 |
+| `videos/<handle>/` | Top 4 and bottom 2 recent videos per competitor, with metadata and frames | 2026-12-04 |
+| `sheets/` | Contact sheet per competitor video | 2026-12-04 |
+
+Re-check `trends-2026-12.md` monthly (sounds and trends go stale fast). Add new studies as new dated files and list them here.

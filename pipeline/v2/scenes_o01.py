@@ -122,20 +122,21 @@ def sc_s13(ctx, u, d, t):
 
 def sc_s14(ctx, u, d, t):
     floor(ctx, t)
-    lead = eio(seg(u, d * .5, d))      # interest pulls ahead once 'minimum' is said
-    person(ctx, 820 + 120 * lead, 260, walk_pose(t * 9, 26), t, 1, RED); lab(ctx, 'INTEREST', 820 + 120 * lead, 560, 1, RED)
-    person(ctx, 1000 - 220 * lead, 260, walk_pose(t * 9 + 1, 26 * (1 - .5 * lead)), t, 1, ACC); lab(ctx, 'YOU', 1000 - 220 * lead, 560, 1, ACC)
-    pill(ctx, 'IT\'S A RACE', CX, 440, eo(seg(u, d * .2, d * .4)), 28, False, WHITE)
+    lead = eio(seg(u, d * .45, d))      # interest pulls ahead once 'minimum' is said
+    xi, xy = 1000 + 300 * lead, 900 - 260 * lead
+    person(ctx, xi, 260, walk_pose(t * 9, 26), t, 1, RED); lab(ctx, 'INTEREST', xi, 960, 1, RED, 24)
+    person(ctx, xy, 260, walk_pose(t * 9 + 1, 26 * (1 - .5 * lead)), t, 1, ACC); lab(ctx, 'YOU', xy, 960, 1, ACC, 24)
+    pill(ctx, "IT'S A RACE", CX, 440, eo(seg(u, d * .15, d * .35)), 30, False, WHITE)
 
 def sc_s15(ctx, u, d, t):
     floor(ctx, t, .7)
     cards = [('9%', WHITE), ('18%', WHITE), ('22%', RED)]
     for i, (r, c) in enumerate(cards):
-        x = 640 + i * 320; q = eo(seg(u, i * .2, i * .2 + .4)); hi = i == 2
+        x = 540 + i * 420; q = eo(seg(u, i * .2, i * .2 + .4)); hi = i == 2
         yy = 620 - (60 * eo(seg(u, d * .3, d * .5)) if hi else 0)
-        icon(ctx, 'card', x, yy, 2.2, q, ACC if hi and u > d * .3 else WHITE); big(ctx, r, x, yy + 130, 60, c, q)
-    pill(ctx, '1ST', 1280, 430, eo(seg(u, d * .35, d * .55)), 30, True, ACC)
-    pill(ctx, 'PAY MORE THAN THE MINIMUM', CX, 900, eo(seg(u, d * .6, d * .8)), 24, False, ACC)
+        icon(ctx, 'card', x, yy, 2.2, q, ACC if hi and u > d * .3 else WHITE); big(ctx, r, x, yy + 190, 64, c, q)
+    pill(ctx, '1ST', 1380, 400, eo(seg(u, d * .35, d * .55)), 30, True, ACC)
+    pill(ctx, 'PAY MORE THAN THE MINIMUM', CX, 960, eo(seg(u, d * .6, d * .8)), 24, False, ACC)
 
 def sc_lesson(ctx, u, d, t):
     p = eo(seg(u, 0, .6)) * (1 - .8 * seg(u, .9, 2.2))

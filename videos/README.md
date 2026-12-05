@@ -6,4 +6,4 @@
   - `test-03-your-year.mp4` v2, 16:9, 24 s hype, voice-only. Not yet posted.
 - `posting-notes.md` caption, hashtags and sound to add for each video.
 
-Add a `results.csv` here once videos are posted (date, video, views, avg watch time, likes, shares, sound used).
+Results are tracked in `analytics/tracker.csv` (see `analytics/README.md`).

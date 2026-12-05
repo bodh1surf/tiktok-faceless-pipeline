@@ -51,7 +51,7 @@ Add the sound in TikTok's sound picker (search the name, pick the version with t
 - Reply to the first few comments within the first hour.
 - Don't delete or repost a flop; log it and move on.
 
-## Log (fill in, Analytics reads this)
-After posting, add a row to `videos/results.csv`: `date,file,style,sound_used,views_48h,avg_watch_s,completion_pct,likes,shares,follows`.
+## Log
+After posting, log the post in `analytics/tracker.csv` (Analytics role; see `analytics/README.md`). Note which sound was used.
 
 Source for times: https://hopperhq.com/blog/best-time-to-post-tiktok-uk/

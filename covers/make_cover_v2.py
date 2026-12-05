@@ -60,6 +60,10 @@ def mono(ctx, weight, size):
 
 def text(ctx, t):
     mono(ctx, t.get("weight", "medium"), t["size"])
+    if t.get("fit"):  # shrink to fit a max width
+        w0 = ctx.text_extents(t["text"]).x_advance
+        if w0 > t["fit"]:
+            t = dict(t, size=t["size"] * t["fit"] / w0); mono(ctx, t.get("weight", "medium"), t["size"])
     track = t.get("track", 0)
     widths = [ctx.text_extents(ch).x_advance for ch in t["text"]]
     total = sum(widths) + track * (len(widths) - 1)
@@ -100,8 +104,14 @@ def hline(ctx, l):
     ctx.set_source_rgba(*COLS[l.get("col", "grey")], l.get("a", 0.6)); ctx.set_line_width(1.5); ctx.stroke()
 
 
-def finish(img, grain=7, vig=0.55, seed=11):
+def finish(img, grain=7, vig=0.55, seed=11, fade_bottom=None, fade_top=None):
     a = np.asarray(img, np.float32)
+    if fade_top:  # darken above this y (hides in-frame over-line titles)
+        ramp = np.clip((fade_top - np.arange(H, dtype=np.float32)) / fade_top, 0, 1)
+        a = a * (1 - 0.9 * ramp ** 0.6)[:, None, None]
+    if fade_bottom:  # darken from this y to the bottom (hides in-frame labels under the feet)
+        ramp = np.clip((np.arange(H, dtype=np.float32) - fade_bottom) / (H - fade_bottom), 0, 1)
+        a = a * (1 - 0.88 * ramp ** 0.7)[:, None, None]
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     v = 1 - vig * np.clip(((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H * 0.47) / (H * 0.62)) ** 2, 0, 1)
     a = a * v[..., None]
@@ -120,7 +130,7 @@ def make(c):
     rgb, al = ov[..., [2, 1, 0]], ov[..., 3:4] / 255.0
     base = np.asarray(bg, np.float32)
     out = base * (1 - al) + rgb  # premultiplied over
-    img = finish(Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)), c.get("grain", 7))
+    img = finish(Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)), c.get("grain", 7), fade_bottom=c.get("fade_bottom"), fade_top=c.get("fade_top"))
     path = os.path.join(HERE, "out", c["id"] + ".png")
     img.save(path)
     return path

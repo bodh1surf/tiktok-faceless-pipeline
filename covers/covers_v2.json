@@ -1,146 +1,654 @@
 [
-  {
-    "id": "best01-A-film-still",
-    "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
-    "frame": "covers/stills/best01-20s.png",
-    "crop": {
-      "fx": 0.499,
-      "fy": 0.815,
-      "px": 0.34,
-      "py": 0.8,
-      "h": 0.78
-    },
-    "items": [
-      {
-        "text": "MONEY MATH — 01",
-        "x": 64,
-        "y": 300,
-        "size": 22,
-        "track": 4,
-        "col": "grey"
-      },
-      {
-        "text": "NET WORTH · 30 YRS",
-        "x": 1016,
-        "y": 560,
-        "size": 24,
-        "track": 5,
-        "col": "grey",
-        "align": "right"
-      },
-      {
-        "kind": "line",
-        "x0": 640,
-        "x1": 1016,
-        "y": 585,
-        "col": "grey",
-        "a": 0.5
-      },
-      {
-        "text": "$472,000",
-        "x": 1016,
-        "y": 710,
-        "size": 118,
-        "weight": "xbold",
-        "col": "green",
-        "align": "right"
-      }
-    ]
+ {
+  "id": "best01-A-film-still",
+  "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
+  "frame": "covers/stills/best01-20s.png",
+  "crop": {
+   "fx": 0.499,
+   "fy": 0.815,
+   "px": 0.34,
+   "py": 0.8,
+   "h": 0.78
   },
-  {
-    "id": "best01-B-editorial-number",
-    "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
-    "frame": "covers/stills/best01-20s.png",
-    "crop": {
-      "fx": 0.499,
-      "fy": 0.815,
-      "px": 0.72,
-      "py": 0.86,
-      "h": 1.0,
-      "dim": 0.15
-    },
-    "items": [
-      {
-        "text": "MONEY MATH — 01",
-        "x": 64,
-        "y": 300,
-        "size": 22,
-        "track": 4,
-        "col": "grey"
-      },
-      {
-        "text": "YOUR NEXT RAISE",
-        "x": 52,
-        "y": 520,
-        "size": 28,
-        "track": 6,
-        "col": "white"
-      },
-      {
-        "text": "472K",
-        "x": 30,
-        "y": 920,
-        "size": 480,
-        "weight": "xbold",
-        "col": "green"
-      },
-      {
-        "text": "$5,000/YR × 30 YRS @ 7%",
-        "x": 52,
-        "y": 1000,
-        "size": 24,
-        "track": 3,
-        "col": "grey"
-      }
-    ]
+  "items": [
+   {
+    "text": "MONEY MATH — 01",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "NET WORTH · 30 YRS",
+    "x": 1016,
+    "y": 560,
+    "size": 24,
+    "track": 5,
+    "col": "grey",
+    "align": "right"
+   },
+   {
+    "kind": "line",
+    "x0": 640,
+    "x1": 1016,
+    "y": 585,
+    "col": "grey",
+    "a": 0.5
+   },
+   {
+    "text": "$472,000",
+    "x": 1016,
+    "y": 710,
+    "size": 118,
+    "weight": "xbold",
+    "col": "green",
+    "align": "right"
+   }
+  ]
+ },
+ {
+  "id": "best01-B-editorial-number",
+  "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
+  "frame": "covers/stills/best01-20s.png",
+  "crop": {
+   "fx": 0.499,
+   "fy": 0.815,
+   "px": 0.72,
+   "py": 0.86,
+   "h": 1.0,
+   "dim": 0.15
   },
-  {
-    "id": "best01-C-price-tags",
-    "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
-    "frame": "covers/stills/best01-20s.png",
-    "crop": {
-      "fx": 0.499,
-      "fy": 0.815,
-      "px": 0.5,
-      "py": 0.8,
-      "h": 0.85
-    },
-    "items": [
-      {
-        "text": "MONEY MATH — 01",
-        "x": 64,
-        "y": 300,
-        "size": 22,
-        "track": 4,
-        "col": "grey"
-      },
-      {
-        "kind": "tag",
-        "text": "RAISE  +$5,000/YR",
-        "x": 64,
-        "y": 720,
-        "size": 30,
-        "col": "white",
-        "to": [
-          520,
-          880
-        ]
-      },
-      {
-        "kind": "tag",
-        "text": "$472,000 · 30 YRS",
-        "x": 1016,
-        "y": 1290,
-        "size": 34,
-        "weight": "bold",
-        "col": "green",
-        "fill": true,
-        "align": "right",
-        "to": [
-          575,
-          1330
-        ]
-      }
+  "items": [
+   {
+    "text": "MONEY MATH — 01",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "YOUR NEXT RAISE",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 6,
+    "col": "white"
+   },
+   {
+    "text": "472K",
+    "x": 30,
+    "y": 920,
+    "size": 480,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "$5,000/YR × 30 YRS @ 7%",
+    "x": 52,
+    "y": 1000,
+    "size": 24,
+    "track": 3,
+    "col": "grey"
+   }
+  ]
+ },
+ {
+  "id": "best01-C-price-tags",
+  "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
+  "frame": "covers/stills/best01-20s.png",
+  "crop": {
+   "fx": 0.499,
+   "fy": 0.815,
+   "px": 0.5,
+   "py": 0.8,
+   "h": 0.85
+  },
+  "items": [
+   {
+    "text": "MONEY MATH — 01",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "kind": "tag",
+    "text": "RAISE  +$5,000/YR",
+    "x": 64,
+    "y": 720,
+    "size": 30,
+    "col": "white",
+    "to": [
+     520,
+     880
     ]
-  }
+   },
+   {
+    "kind": "tag",
+    "text": "$472,000 · 30 YRS",
+    "x": 1016,
+    "y": 1290,
+    "size": 34,
+    "weight": "bold",
+    "col": "green",
+    "fill": true,
+    "align": "right",
+    "to": [
+     575,
+     1330
+    ]
+   }
+  ]
+ },
+ {
+  "id": "o01-credit-card-trap",
+  "video": "videos/ours/overnight/o01-credit-card-trap.mp4",
+  "frame": "covers/stills/o01.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.193,
+   "fy": 0.82,
+   "px": 0.62,
+   "py": 0.86,
+   "h": 0.95
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "MONEY MATH — 02",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "A $5,000 CARD BILL REALLY COSTS",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "$13.7K",
+    "x": 30,
+    "y": 771,
+    "size": 281,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "AT 22% APR, PAYING $100 A MONTH",
+    "x": 52,
+    "y": 851,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o02-retire-number",
+  "video": "videos/ours/overnight/o02-retire-number.mp4",
+  "frame": "covers/stills/o02.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.188,
+   "fy": 0.82,
+   "px": 0.62,
+   "py": 0.86,
+   "h": 0.95
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "MONEY MATH — 03",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "YOUR RETIREMENT NUMBER",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "×25",
+    "x": 30,
+    "y": 916,
+    "size": 480,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "YEARLY SPENDING × 25",
+    "x": 52,
+    "y": 996,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o03-quiet-millionaires",
+  "video": "videos/ours/overnight/o03-quiet-millionaires.mp4",
+  "frame": "covers/stills/o03.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.825,
+   "px": 0.5,
+   "py": 0.86,
+   "h": 1.0
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "MONEY MATH — 04",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "MILLIONAIRES WHO INHERITED NOTHING",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "79%",
+    "x": 30,
+    "y": 916,
+    "size": 480,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "RAMSEY STUDY · 10,000+ MILLIONAIRES",
+    "x": 52,
+    "y": 996,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o04-time-vs-ownership",
+  "video": "videos/ours/overnight/o04-time-vs-ownership.mp4",
+  "frame": "covers/stills/o04.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.395,
+   "fy": 0.815,
+   "px": 0.35,
+   "py": 0.86,
+   "h": 1.0
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "MONEY MATH — 05",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "THE RICHEST PERSON YOU KNOW WORKS",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "0 HRS",
+    "x": 30,
+    "y": 812,
+    "size": 337,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "$2M AT 4% = $80K A YEAR",
+    "x": 52,
+    "y": 892,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o05-coffee-myth",
+  "video": "videos/ours/overnight/o05-coffee-myth.mp4",
+  "frame": "covers/stills/o05.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.246,
+   "fy": 0.69,
+   "px": 0.5,
+   "py": 0.8,
+   "h": 0.7
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "MONEY MATH — 06",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "WHERE YOUR MONEY ACTUALLY GOES",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "63%",
+    "x": 30,
+    "y": 916,
+    "size": 480,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "HOUSING · CAR · FOOD. NOT COFFEE.",
+    "x": 52,
+    "y": 996,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o06-two-bosses",
+  "video": "videos/ours/overnight/o06-two-bosses.mp4",
+  "frame": "covers/stills/o06.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.713,
+   "fy": 0.81,
+   "px": 0.3,
+   "py": 0.95,
+   "h": 0.9
+  },
+  "fade_bottom": 1560,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "HUMAN NATURE — 01",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "TWO BOSSES. ONE BAD MONTH.",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "THAT'S",
+    "x": 30,
+    "y": 771,
+    "size": 281,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "ON ME.",
+    "x": 30,
+    "y": 1046,
+    "size": 281,
+    "weight": "xbold",
+    "col": "green"
+   }
+  ]
+ },
+ {
+  "id": "o07-who-claps",
+  "video": "videos/ours/overnight/o07-who-claps.mp4",
+  "frame": "covers/stills/o07.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.502,
+   "fy": 0.825,
+   "px": 0.5,
+   "py": 0.95,
+   "h": 0.9
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "HUMAN NATURE — 02",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "NOT EVERYONE WANTS YOU TO WIN",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "WHO",
+    "x": 30,
+    "y": 771,
+    "size": 281,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "CLAPS?",
+    "x": 30,
+    "y": 1046,
+    "size": 281,
+    "weight": "xbold",
+    "col": "green"
+   }
+  ]
+ },
+ {
+  "id": "o08-200-days",
+  "video": "videos/ours/overnight/o08-200-days.mp4",
+  "frame": "covers/stills/o08.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.308,
+   "fy": 0.825,
+   "px": 0.7,
+   "py": 0.86,
+   "h": 0.95
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "HUMAN NATURE — 03",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "DAYS LEFT WITH YOUR PARENTS",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "~200",
+    "x": 30,
+    "y": 873,
+    "size": 421,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "10 DAYS A YEAR × 20 YEARS",
+    "x": 52,
+    "y": 953,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o09-go-quiet",
+  "video": "videos/ours/overnight/o09-go-quiet.mp4",
+  "frame": "covers/stills/o09.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.32,
+   "fy": 0.81,
+   "px": 0.5,
+   "py": 0.86,
+   "h": 1.0
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "HUMAN NATURE — 04",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "STOP TELLING PEOPLE YOUR PLANS",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "28 MIN",
+    "x": 30,
+    "y": 771,
+    "size": 281,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "VS 39 MIN WHEN KEPT PRIVATE",
+    "x": 52,
+    "y": 851,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o11-lost-wallets",
+  "video": "videos/ours/overnight/o11-lost-wallets.mp4",
+  "frame": "covers/stills/o11.png",
+  "layout": "B",
+  "crop": {
+   "fx": 0.77,
+   "fy": 0.8,
+   "px": 0.5,
+   "py": 0.86,
+   "h": 0.75
+  },
+  "fade_bottom": 1640,
+  "fade_top": 330,
+  "items": [
+   {
+    "text": "HUMAN NATURE — 05",
+    "x": 64,
+    "y": 300,
+    "size": 22,
+    "track": 4,
+    "col": "grey"
+   },
+   {
+    "text": "17,000 LOST WALLETS",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "72%",
+    "x": 30,
+    "y": 916,
+    "size": 480,
+    "weight": "xbold",
+    "col": "green"
+   },
+   {
+    "text": "CAME BACK WITH $94 INSIDE",
+    "x": 52,
+    "y": 996,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ }
 ]

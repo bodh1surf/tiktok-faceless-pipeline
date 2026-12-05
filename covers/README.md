@@ -18,3 +18,8 @@ Three layouts to rate (best01 samples in `out/`, side by side in `out/best01-var
 - `rejected/` — v1 (big Anton headline, pill badge, rounded figures): owner called it AI slop. `make_cover.py` is that v1 generator, kept for reference only.
 
 Run: `python covers/make_cover_v2.py covers/covers_v2.json [id-prefix]` (needs pycairo, pillow, numpy).
+
+## Overnight batch (2026-12-05)
+Layout B covers for o01-o09 + o11 in `out/oNN-<slug>.png` (contact sheet `out/overnight-sheet.jpg`). Built by `layout_b.py` (edit SPECS, run it, then `make_cover_v2.py`).
+Series marks: money videos = "MONEY MATH — NN" (best01 = 01, o01-o05 = 02-06); people/psychology videos = "HUMAN NATURE — NN" (o06-o09, o11 = 01-05).
+Rule: hero numbers never bleed off the edge (a cut digit changes the number). Frames picked to avoid in-scene numbers clashing with the hero; top/bottom fades hide in-scene over-lines and labels.

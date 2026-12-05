@@ -40,3 +40,5 @@ Note: "buy, borrow, die" is a real, widely reported US strategy; simplified for 
 ## 5. style5-one-percent.mp4
 Sound: Tuesday (Burak Yeter) or particles (super slowed) (velours)
 Caption: 1% better every day = 37x in a year. 1.01^365 = 37.8, 0.99^365 = 0.03. #selfimprovement #discipline #mindset #motivation #habits
+
+> Schedule and final captions for the test: see `posting/test-schedule.md`.

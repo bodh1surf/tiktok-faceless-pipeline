@@ -4,15 +4,15 @@
 
 **Time: 19:30 UK, every day.** UK data (Hopper HQ 2026) puts an evening peak at roughly 18:00-22:00 on every day of the week, and Fri/Tue/Thu are the strongest. 19:30 sits inside every day's evening window.
 
-**Order:** strongest bets on the strongest days. Short hype first (fast feedback), the 54 s explainer on Tuesday (strong day).
+**Order:** short hype first (fast feedback), the 54 s explainer on Tuesday (a strong day), the vertical outlier last.
 
 | Day | Date | Time | File (`videos/ours/`) | Style |
 |---|---|---|---|---|
-| 1 | Fri 5 Dec | 19:30 | `style3-get-off-your-phone.mp4` | Profane insult hook |
-| 2 | Sat 6 Dec | 19:30 | `test-03-your-year.mp4` | Deadline hype |
-| 3 | Sun 7 Dec | 19:30 | `style5-one-percent.mp4` | Same start, who wins? |
-| 4 | Mon 8 Dec | 19:30 | `style4-why-billionaires-borrow.mp4` | Why do billionaires X? (vertical, Max) |
-| 5 | Tue 9 Dec | 19:30 | `test-02-ten-dollars-a-day.mp4` | Calm money explainer |
+| 1 | Sat 5 Dec | 19:30 | `style3-get-off-your-phone.mp4` | Profane insult hook |
+| 2 | Sun 6 Dec | 19:30 | `test-03-your-year.mp4` | Deadline hype |
+| 3 | Mon 7 Dec | 19:30 | `style5-one-percent.mp4` | Same start, who wins? |
+| 4 | Tue 8 Dec | 19:30 | `test-02-ten-dollars-a-day.mp4` | Calm money explainer |
+| 5 | Wed 9 Dec | 19:30 | `style4-why-billionaires-borrow.mp4` | Why do billionaires X? (vertical, Max) |
 
 If Day 1 is missed, shift every row by one day; keep the order.
 
@@ -33,15 +33,15 @@ Add the sound in TikTok's sound picker (search the name, pick the version with t
 - **Sound:** particles (super slowed) (velours). Backup: Tuesday (Burak Yeter)
 - **Caption:** `1% better every day = 37x better in a year. 1.01^365 = 37.8. 0.99^365 = 0.03. #selfimprovement #habits #discipline #mindset #motivation`
 
-### Day 4: style4-why-billionaires-borrow (vertical)
-- **Sound:** Golden Eyes / "Goldeneye 007 - Slowed" (MBK Killa Tre). Backup: Inspiring Violins (D'MICHEL LEB)
-- **Caption:** `Why billionaires never sell their stock 👑 Follow Max for more money tricks. #money #billionaire #finance #wealth #moneytips`
-- Not tax advice; simplified.
-
-### Day 5: test-02-ten-dollars-a-day
+### Day 4: test-02-ten-dollars-a-day
 - **Sound:** Inspiring Violins (D'MICHEL LEB). Backup: Tuesday (Burak Yeter)
 - **Caption:** `$10 a day = $1,000,000. The math nobody taught you. #money #investing #compoundinterest #financetips #motivation`
 - Illustrative (7% a year), not financial advice.
+
+### Day 5: style4-why-billionaires-borrow (vertical)
+- **Sound:** Golden Eyes / "Goldeneye 007 - Slowed" (MBK Killa Tre). Backup: Inspiring Violins (D'MICHEL LEB)
+- **Caption:** `Why billionaires never sell their stock 👑 Follow Max for more money tricks. #money #billionaire #finance #wealth #moneytips`
+- Not tax advice; simplified.
 
 ## Rules for every post
 - 3-5 hashtags: 2 niche-broad (#motivation, #money) + 2-3 specific. No #fyp spam.

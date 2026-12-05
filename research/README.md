@@ -9,6 +9,7 @@ Owned by the **Researcher** role (see `TEAM.md`). Research only: no videos made 
 | `style-guide.md` | What a winning video is made of, from colours to animation. **Read this before scripting or rendering.** | 2026-12-05 |
 | `reference-breakdown.md` | Table of all 23 owner reference clips: account, colour, cuts, motion, caption style, visual system | 2026-12-05 |
 | `trends-2026-12.md` | Web research: this month's TikTok trends, Creator Rewards + AI-label rules, caption specs, with sources | 2026-12-05 |
+| `briefs/` | Briefs sent to other roles (e.g. the one best video, 2026-12-05) | 2026-12-05 |
 | `standouts/` | **Who is breaking out and why**: Rovo, moneyinmono, consumer_vs_creator (live TikTok check, screenshots) + what to copy | 2026-12-05 |
 | `deep-dive/` | **Tiny details**: frame-0, caption timing, sizes in px, endings/loops, transitions, audio pauses, script stats, length/sound/hashtag stats (71 videos + 390 stats) | 2026-12-05 |
 | `theme-options/` | Channel colour theme options (green / blue / violet / orange mockups) + recommendation | 2026-12-05 |

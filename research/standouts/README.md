@@ -1,3 +1,5 @@
+> **Owner named this style "standout" (2026-12-05).** It's a separate series, not used in the 'best video' brief.
+
 # Standout accounts: who is breaking out of the crowd, and why (Researcher, 2026-12-05)
 
 Checked live on TikTok (Chrome) on 5 Dec 2026, about 21:00 UK. I searched "motivation animation", "money mindset animation", "money mindset animation stickman"

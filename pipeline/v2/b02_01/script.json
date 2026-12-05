@@ -1,0 +1,94 @@
+{
+ "title": "Your car payment costs a million",
+ "style": "1 calm money explainer (cryothum)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "-2%",
+ "pitch": "-2Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your car payment is costing you over a million dollars.",
+   "cap": "YOUR CAR = *$1,000,000*"
+  },
+  {
+   "scene": "s02",
+   "text": "Not the car. The payment.",
+   "cap": "THE *PAYMENT*",
+   "gap": 0.5
+  },
+  {
+   "scene": "believe",
+   "text": "Most people believe a car payment is just a normal part of being an adult.",
+   "cap": "\"IT'S *NORMAL*\""
+  },
+  {
+   "scene": "s04",
+   "text": "Five hundred dollars a month. Everyone has one. So it feels harmless.",
+   "cap": "*$500* A MONTH"
+  },
+  {
+   "scene": "s05",
+   "text": "When the car is paid off, they buy a new one. And the payment starts again.",
+   "cap": "AND *AGAIN*"
+  },
+  {
+   "scene": "imagine",
+   "text": "But imagine someone who drives a cheap, reliable car instead.",
+   "cap": "A *CHEAP* CAR"
+  },
+  {
+   "scene": "s07",
+   "text": "And every month, they invest that same five hundred dollars.",
+   "cap": "INVEST *$500*"
+  },
+  {
+   "scene": "s08",
+   "text": "At a seven percent average return, after ten years, they have about eighty seven thousand dollars.",
+   "cap": "10 YEARS: *$87K*"
+  },
+  {
+   "scene": "s09",
+   "text": "After twenty years, about two hundred and sixty thousand.",
+   "cap": "20 YEARS: *$260K*"
+  },
+  {
+   "scene": "s10",
+   "text": "After thirty years, over six hundred thousand.",
+   "cap": "30 YEARS: *$610K*"
+  },
+  {
+   "scene": "s11",
+   "text": "And after forty years, about one point three million dollars.",
+   "cap": "40 YEARS: *$1.3M*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s12",
+   "text": "Same income. Same job. Same neighborhood.",
+   "cap": "SAME *INCOME*"
+  },
+  {
+   "scene": "s13",
+   "text": "One of them drove a nicer car. The other one retired a millionaire.",
+   "cap": "RETIRED A *MILLIONAIRE*"
+  },
+  {
+   "scene": "s14",
+   "text": "The car loses value the second you drive it home. The money you invest does the opposite.",
+   "cap": "INVESTED MONEY *GROWS*"
+  },
+  {
+   "scene": "s15",
+   "text": "So before your next car payment, ask yourself one question.",
+   "cap": "ASK *ONE QUESTION*",
+   "gap": 0.4
+  },
+  {
+   "scene": "lesson",
+   "text": "Is this car worth a million dollars?",
+   "cap": "WORTH *$1,000,000*?"
+  }
+ ],
+ "source": "scripts/batch-02/b02-01-car-payment-million.json"
+}

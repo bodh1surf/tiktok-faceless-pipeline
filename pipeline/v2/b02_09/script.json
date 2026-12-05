@@ -1,0 +1,83 @@
+{
+ "title": "Start early vs invest more",
+ "style": "5 'same start, who wins?' real numbers (lucerum)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "-2%",
+ "pitch": "-2Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Two people. Same salary. Who retires richer?",
+   "cap": "SAME SALARY. *WHO WINS?*"
+  },
+  {
+   "scene": "s02",
+   "text": "Person A starts investing at twenty five. Five thousand dollars a year.",
+   "cap": "A: STARTS AT *25*"
+  },
+  {
+   "scene": "s03",
+   "text": "But at thirty five, she stops. Ten years. Fifty thousand dollars in total, and never another cent.",
+   "cap": "A: STOPS AT 35. *$50K* TOTAL"
+  },
+  {
+   "scene": "s04",
+   "text": "Person B waits. He starts at thirty five, and invests five thousand a year, every year, until sixty five.",
+   "cap": "B: AGE 35 TO 65"
+  },
+  {
+   "scene": "s05",
+   "text": "Thirty years. One hundred and fifty thousand dollars in total.",
+   "cap": "B: *$150K* TOTAL"
+  },
+  {
+   "scene": "s06",
+   "text": "B put in three times more money. So B wins, right?",
+   "cap": "B PUT IN *3×* MORE",
+   "gap": 0.6
+  },
+  {
+   "scene": "s07",
+   "text": "Both earn a seven percent average return. Let's check at sixty five.",
+   "cap": "BOTH EARN *7%*"
+  },
+  {
+   "scene": "s08",
+   "text": "Person B ends up with about four hundred and seventy thousand dollars.",
+   "cap": "B: *$472K*"
+  },
+  {
+   "scene": "s09",
+   "text": "Person A, who stopped thirty years earlier, ends up with about five hundred and twenty five thousand.",
+   "cap": "A: *$526K*",
+   "gap": 0.7
+  },
+  {
+   "scene": "s10",
+   "text": "Fifty thousand dollars beat one hundred and fifty thousand.",
+   "cap": "$50K BEATS *$150K*"
+  },
+  {
+   "scene": "s11",
+   "text": "She didn't add a single dollar for thirty years, and she still won.",
+   "cap": "*$0* FOR 30 YEARS. *STILL WON.*"
+  },
+  {
+   "scene": "s12",
+   "text": "Because A's money had ten extra years to compound. And the biggest growth always comes at the end.",
+   "cap": "TIME *BEATS* MONEY"
+  },
+  {
+   "scene": "s13",
+   "text": "Every year you wait, the finish line moves further away.",
+   "cap": "EVERY YEAR *YOU WAIT*"
+  },
+  {
+   "scene": "lesson",
+   "text": "Same salary. Same return. The only difference was when they started.",
+   "cap": "WHEN YOU *START*"
+  }
+ ],
+ "source": "scripts/batch-02/b02-09-start-early-who-wins.json"
+}

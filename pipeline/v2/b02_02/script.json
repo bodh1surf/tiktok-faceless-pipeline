@@ -1,0 +1,89 @@
+{
+ "title": "The rule of 72",
+ "style": "1 calm money explainer (cryothum)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "-2%",
+ "pitch": "-2Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "There's one number that tells you exactly when your money will double.",
+   "cap": "ONE *NUMBER*"
+  },
+  {
+   "scene": "s02",
+   "text": "It's seventy-two.",
+   "cap": "*72*",
+   "gap": 0.6
+  },
+  {
+   "scene": "believe",
+   "text": "Most people believe money in the bank is safe, and that's all that matters.",
+   "cap": "\"THE BANK IS *SAFE*\""
+  },
+  {
+   "scene": "s04",
+   "text": "But here's how it really works. Take seventy-two, and divide it by your yearly return. That's how many years it takes your money to double.",
+   "cap": "72 ÷ RETURN = *YEARS*"
+  },
+  {
+   "scene": "imagine",
+   "text": "Imagine someone who keeps ten thousand dollars in a savings account paying half a percent.",
+   "cap": "*0.5%* SAVINGS"
+  },
+  {
+   "scene": "s06",
+   "text": "Seventy-two divided by half a percent. One hundred and forty four years to double.",
+   "cap": "*144 YEARS*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s07",
+   "text": "They will never see it happen.",
+   "cap": "THEY'LL *NEVER* SEE IT"
+  },
+  {
+   "scene": "s08",
+   "text": "Now imagine they invest it instead, at a seven percent average return.",
+   "cap": "*7%* INVESTED"
+  },
+  {
+   "scene": "s09",
+   "text": "Seventy-two divided by seven. Their money doubles about every ten years.",
+   "cap": "DOUBLES EVERY *10 YEARS*"
+  },
+  {
+   "scene": "s10",
+   "text": "At twenty five, ten thousand. At thirty five, about twenty thousand. At forty five, about forty thousand.",
+   "cap": "$10K → $20K → *$40K*"
+  },
+  {
+   "scene": "s11",
+   "text": "At fifty five, around eighty thousand. And at sixty five, around one hundred and fifty thousand dollars.",
+   "cap": "AGE 65: *~$150K*"
+  },
+  {
+   "scene": "s12",
+   "text": "From one deposit. Without adding a single dollar.",
+   "cap": "ONE *DEPOSIT*"
+  },
+  {
+   "scene": "s13",
+   "text": "But the rule works against you too.",
+   "cap": "IT WORKS *AGAINST* YOU",
+   "gap": 0.5
+  },
+  {
+   "scene": "s14",
+   "text": "A credit card charging twenty four percent? Seventy-two divided by twenty four. Your debt doubles every three years.",
+   "cap": "DEBT DOUBLES EVERY *3 YEARS*"
+  },
+  {
+   "scene": "lesson",
+   "text": "So remember seventy-two. It's the difference between money that works for you, and money that works against you.",
+   "cap": "REMEMBER *72*"
+  }
+ ],
+ "source": "scripts/batch-02/b02-02-rule-of-72.json"
+}

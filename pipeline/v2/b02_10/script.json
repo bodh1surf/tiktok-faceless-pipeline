@@ -1,0 +1,78 @@
+{
+ "title": "20 minutes: reading vs scrolling",
+ "style": "5 'same start, who wins?' real numbers (lucerum)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "-2%",
+ "pitch": "-2Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Two people. Twenty minutes a day. Who wins after ten years?",
+   "cap": "20 MIN A DAY. *WHO WINS?*"
+  },
+  {
+   "scene": "s02",
+   "text": "Person A reads for twenty minutes every day. About twenty pages.",
+   "cap": "A: *20 PAGES* A DAY"
+  },
+  {
+   "scene": "s03",
+   "text": "Person B spends the same twenty minutes scrolling.",
+   "cap": "B: *SCROLLS*"
+  },
+  {
+   "scene": "s04",
+   "text": "Twenty minutes is nothing. You won't notice a difference in a week. Or even a month.",
+   "cap": "YOU *WON'T NOTICE*"
+  },
+  {
+   "scene": "s05",
+   "text": "But after one year, Person A has gone through over seven thousand pages. That's around twenty five books.",
+   "cap": "1 YEAR: *25 BOOKS*"
+  },
+  {
+   "scene": "s06",
+   "text": "Person B has spent over one hundred and twenty hours scrolling. Five full days, gone.",
+   "cap": "*5 DAYS* GONE"
+  },
+  {
+   "scene": "s07",
+   "text": "And after ten years?",
+   "cap": "10 YEARS",
+   "gap": 0.6
+  },
+  {
+   "scene": "s08",
+   "text": "Person A has finished around two hundred and fifty books. On money, health, people, and how the world works.",
+   "cap": "*250 BOOKS*"
+  },
+  {
+   "scene": "s09",
+   "text": "Person B has spent fifty full days scrolling, and remembers almost none of it.",
+   "cap": "*50 DAYS* SCROLLING"
+  },
+  {
+   "scene": "s10",
+   "text": "Ask them both a question about money, history, or the human mind. One of them has answers. The other one has memes.",
+   "cap": "ANSWERS VS *MEMES*"
+  },
+  {
+   "scene": "s11",
+   "text": "Same twenty minutes. Same day. Completely different person.",
+   "cap": "*DIFFERENT* PERSON",
+   "gap": 0.6
+  },
+  {
+   "scene": "s12",
+   "text": "The gap isn't talent. It's what you do with the boring minutes.",
+   "cap": "THE *BORING* MINUTES"
+  },
+  {
+   "scene": "lesson",
+   "text": "So tonight, put the phone down, and open a book. Twenty pages. That's it.",
+   "cap": "*20 PAGES* TONIGHT"
+  }
+ ],
+ "source": "scripts/batch-02/b02-10-read-vs-scroll.json"
+}

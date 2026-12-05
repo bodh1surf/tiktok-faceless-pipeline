@@ -1,0 +1,89 @@
+{
+ "title": "Why billionaires don't keep cash",
+ "style": "4 'Why do billionaires X?' + Max, vertical (richardknows22)",
+ "aspect": "9:16",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "-2Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Why do billionaires keep almost none of their money in cash?",
+   "cap": "WHY NO *CASH?*"
+  },
+  {
+   "scene": "s02",
+   "text": "Because cash is slowly losing value. Every single day.",
+   "cap": "CASH IS *LOSING VALUE*"
+  },
+  {
+   "scene": "s03",
+   "text": "Max will show you how.",
+   "cap": "MAX SHOWS YOU *HOW*"
+  },
+  {
+   "scene": "s04",
+   "text": "Imagine Max has one million dollars sitting in a bank account.",
+   "cap": "*$1M* IN THE BANK"
+  },
+  {
+   "scene": "s05",
+   "text": "It feels safe. The number never goes down.",
+   "cap": "FEELS *SAFE*"
+  },
+  {
+   "scene": "s06",
+   "text": "But prices go up every year. That's inflation. Around three percent a year, on average.",
+   "cap": "INFLATION *~3%* A YEAR"
+  },
+  {
+   "scene": "s07",
+   "text": "Use the rule of seventy-two. Seventy-two divided by three is twenty four.",
+   "cap": "72 ÷ 3 = *24*"
+  },
+  {
+   "scene": "s08",
+   "text": "So in about twenty four years, Max's million buys only half of what it buys today.",
+   "cap": "*HALF* THE VALUE",
+   "gap": 0.6
+  },
+  {
+   "scene": "s09",
+   "text": "The number stayed the same. His money got smaller.",
+   "cap": "SAME NUMBER. *LESS MONEY.*"
+  },
+  {
+   "scene": "s10",
+   "text": "And there's another problem. In the U.S., bank insurance only covers two hundred and fifty thousand dollars, per person, per bank.",
+   "cap": "INSURED UP TO *$250K*"
+  },
+  {
+   "scene": "s11",
+   "text": "So what does Max do instead?",
+   "cap": "SO WHAT *INSTEAD?*",
+   "gap": 0.5
+  },
+  {
+   "scene": "s12",
+   "text": "He owns things that can grow faster than prices do. Businesses. Stocks. Real estate.",
+   "cap": "BUSINESSES. STOCKS. *REAL ESTATE.*"
+  },
+  {
+   "scene": "s13",
+   "text": "He keeps just enough cash to stay safe, and puts the rest to work.",
+   "cap": "PUT IT *TO WORK*"
+  },
+  {
+   "scene": "s14",
+   "text": "Most people save their money. The rich invest it.",
+   "cap": "SAVE VS *INVEST*"
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Max for more of the money rules nobody taught you.",
+   "cap": "FOLLOW *MAX*"
+  }
+ ],
+ "source": "scripts/batch-02/b02-08-max-no-cash.json"
+}

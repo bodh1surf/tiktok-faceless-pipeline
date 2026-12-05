@@ -1,0 +1,48 @@
+{
+ "title": "Nobody cares about your excuses",
+ "style": "3 profane insult hook (anti_cheat)",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Nobody gives a shit about your excuses.",
+   "cap": "NOBODY CARES ABOUT *YOUR EXCUSES.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s02",
+   "text": "Not your boss. Not your bank account. Not your future kids.",
+   "cap": "NOT YOUR *BANK ACCOUNT.*"
+  },
+  {
+   "scene": "s03",
+   "text": "You were too tired. Too busy. It wasn't the right time.",
+   "cap": "TOO TIRED. TOO *BUSY.*"
+  },
+  {
+   "scene": "s04",
+   "text": "Meanwhile, someone with less time and less money is doing it anyway.",
+   "cap": "THEY'RE *DOING IT ANYWAY*"
+  },
+  {
+   "scene": "s05",
+   "text": "Results don't care how you feel.",
+   "cap": "RESULTS DON'T *CARE*",
+   "gap": 0.6
+  },
+  {
+   "scene": "s06",
+   "text": "Either you did the work, or you didn't.",
+   "cap": "YOU DID IT, *OR YOU DIDN'T.*"
+  },
+  {
+   "scene": "s07",
+   "text": "So stop explaining. And start doing.",
+   "cap": "*START DOING.*"
+  }
+ ],
+ "source": "scripts/batch-02/b02-06-nobody-cares-excuses.json"
+}

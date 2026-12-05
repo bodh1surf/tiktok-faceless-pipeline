@@ -13,7 +13,9 @@ _D = sys.argv[1] if len(sys.argv) > 1 else None
 ASPECT = json.load(open(f'{_D}/script.json')).get('aspect', '16:9') if _D else '16:9'
 VERT = ASPECT == '9:16'
 W, H = (1080, 1920) if VERT else (1920, 1080)
-WHITE = (1, 1, 1); GOLD = (1.0, 0.74, 0.25); RED = (0.95, 0.25, 0.22); GREY = (0.45, 0.45, 0.45)
+# Channel theme (owner, 2026-12-05): emerald accent #2BD97C, red #E5322D only for losses. See research/style-guide.md.
+# GOLD is kept as the name of the accent so existing scene files still work.
+WHITE = (0.949, 0.949, 0.949); ACCENT = (0x2B / 255, 0xD9 / 255, 0x7C / 255); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
 YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
 CAP_SIZE = 92 if VERT else 74
 END_HOLD = 2.2; XFADE = 0.35
@@ -207,7 +209,7 @@ FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
 
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 VIG = np.exp(-(((xx - CX) / (1150 if not VERT else 700)) ** 2 + ((yy - CY) / (700 if not VERT else 1050)) ** 2))
-BG = (np.float32(8) + 15 * VIG)[..., None].repeat(3, 2)
+BG = (np.array([7, 10, 8], np.float32) + np.array([11, 16, 13], np.float32) * VIG[..., None])  # #070A08 edge -> #121A15 centre
 DUST = np.random.RandomState(1).rand(110, 4)
 
 def draw_scene(ctx, i, t):

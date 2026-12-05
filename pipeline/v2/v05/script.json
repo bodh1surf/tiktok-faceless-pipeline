@@ -1,0 +1,15 @@
+{"title":"Why billionaires borrow","style":"'Why do billionaires X?' recurring-character explainer, vertical (richardknows22 style)","aspect":"9:16","voice":"am_michael","speed":0.97,
+"lines":[
+ {"scene":"hook","text":"Why do billionaires borrow money instead of selling their stock?","cap":"WHY DO BILLIONAIRES *BORROW?*"},
+ {"scene":"broke","text":"It's not because they're broke.","cap":"NOT BECAUSE THEY'RE *BROKE*"},
+ {"scene":"trick","text":"It's a tax trick. Max shows you how it works.","cap":"IT'S A *TAX TRICK*"},
+ {"scene":"owns","text":"Max owns one hundred million dollars in stock.","cap":"*$100M* IN STOCK"},
+ {"scene":"sell","text":"If he sells it, he pays tax on the gains. Millions, gone.","cap":"SELL = *TAX*"},
+ {"scene":"dont","text":"So he doesn't sell.","cap":"SO HE *DOESN'T.*","gap":0.5},
+ {"scene":"loan","text":"He takes a loan against his stock instead.","cap":"HE TAKES A *LOAN*"},
+ {"scene":"notincome","text":"A loan isn't income. So there's no income tax on it.","cap":"LOAN ≠ *INCOME*"},
+ {"scene":"grow","text":"He spends the loan, while his stock keeps growing.","cap":"STOCK KEEPS *GROWING*"},
+ {"scene":"again","text":"When it's time to pay it back, he borrows again.","cap":"BORROW *AGAIN*"},
+ {"scene":"bbd","text":"Buy. Borrow. Die.","cap":"BUY. BORROW. *DIE.*","gap":0.6},
+ {"scene":"rich","text":"That's how the rich stay rich.","cap":"HOW THE RICH *STAY RICH*"}
+]}

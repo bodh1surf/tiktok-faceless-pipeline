@@ -8,9 +8,14 @@ import numpy as np, cairo
 from PIL import Image, ImageFilter
 from multiprocessing import Pool
 
-W, H, FPS = 1920, 1080, 30
+FPS = 30
+_D = sys.argv[1] if len(sys.argv) > 1 else None
+ASPECT = json.load(open(f'{_D}/script.json')).get('aspect', '16:9') if _D else '16:9'
+VERT = ASPECT == '9:16'
+W, H = (1080, 1920) if VERT else (1920, 1080)
 WHITE = (1, 1, 1); GOLD = (1.0, 0.74, 0.25); RED = (0.95, 0.25, 0.22); GREY = (0.45, 0.45, 0.45)
-YG = 880; CX = 960; CAP_Y = 190
+YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
+CAP_SIZE = 92 if VERT else 74
 END_HOLD = 2.2; XFADE = 0.35
 
 # ---------- maths ----------
@@ -171,19 +176,28 @@ def caption(ctx, sc, u, instant=False):
         if w.startswith('*'): on = True
         out.append((w.replace('*', ''), on))
         if '*' in w[1:]: on = False
-    size = 74; font(ctx, size); sp = ctx.text_extents(' ').x_advance
-    widths = [ctx.text_extents(w).x_advance for w, _ in out]; tw = sum(widths) + sp * (len(out) - 1)
-    vdur = max(.3, (sc['vend'] - sc['a']) * .7); n = len(out); x = CX - tw / 2
+    size = CAP_SIZE; font(ctx, size); sp = ctx.text_extents(' ').x_advance
+    widths = [ctx.text_extents(w).x_advance for w, _ in out]
+    rows, cur, cw = [], [], 0          # wrap into lines that fit the frame
+    for i, ww in enumerate(widths):
+        if cur and cw + sp + ww > W - 140: rows.append((cur, cw)); cur, cw = [], 0
+        cur.append(i); cw += (sp if len(cur) > 1 else 0) + ww
+    rows.append((cur, cw))
+    vdur = max(.3, (sc['vend'] - sc['a']) * .7); n = len(out)
     fade_out = 1 - eo(seg(u, sc['b'] - sc['a'] - .2, sc['b'] - sc['a']))
-    for i, ((w, acc), ww) in enumerate(zip(out, widths)):
-        p = 1. if instant else eo((u - i / max(1, n) * vdur) / .14)
-        if p > 0:
-            s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, CAP_Y - size * .35); ctx.scale(s_, s_)
-            font(ctx, size); ctx.move_to(-ww / 2, size * .35); rgba(ctx, GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
-        x += ww + sp
+    y0 = CAP_Y - (len(rows) - 1) * size * .55
+    for r, (idxs, rw) in enumerate(rows):
+        x = CX - rw / 2; y = y0 + r * size * 1.1
+        for i in idxs:
+            (w, acc), ww = out[i], widths[i]
+            p = 1. if instant else eo((u - i / max(1, n) * vdur) / .14)
+            if p > 0:
+                s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, y - size * .35); ctx.scale(s_, s_)
+                font(ctx, size); ctx.move_to(-ww / 2, size * .35); rgba(ctx, GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
+            x += ww + sp
 
 # ---------- loading ----------
-D = sys.argv[1] if __name__ == '__main__' or len(sys.argv) > 1 else None
+D = _D
 S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
 SCENES = [dict(name=l['scene'], cap=l['cap'], a=t['start'], b=t['next'], vend=t['end']) for l, t in zip(S['lines'], T)]
 TOTAL = SCENES[-1]['b'] + END_HOLD
@@ -192,14 +206,14 @@ MOD = importlib.import_module(f'scenes_{D}')
 FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
 
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-VIG = np.exp(-(((xx - CX) / 1150) ** 2 + ((yy - 560) / 700) ** 2))
+VIG = np.exp(-(((xx - CX) / (1150 if not VERT else 700)) ** 2 + ((yy - CY) / (700 if not VERT else 1050)) ** 2))
 BG = (np.float32(8) + 15 * VIG)[..., None].repeat(3, 2)
 DUST = np.random.RandomState(1).rand(110, 4)
 
 def draw_scene(ctx, i, t):
     sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
     z = 1.0 + .035 * eio(u / d) + .01 * math.sin(t * .4)
-    ctx.save(); ctx.translate(CX, 560); ctx.scale(z, z); ctx.translate(-CX + 6 * math.sin(t * .3), -560)
+    ctx.save(); ctx.translate(CX, CY); ctx.scale(z, z); ctx.translate(-CX + 6 * math.sin(t * .3), -CY)
     FN[sc['name']](ctx, u, d, t); ctx.restore()
 
 def frame(fi):

@@ -1,0 +1,27 @@
+# Analytics bot: every Monday 09:00 UTC, pull public TikTok counts, redraw the trend chart,
+# write analytics/report.md and commit. Read-only on TikTok; posts nothing. Can also be run by hand
+# (Actions tab -> "Analytics weekly" -> Run workflow).
+name: Analytics weekly
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yt-dlp
+      - run: python analytics/bot.py weekly
+      - name: Commit results
+        run: |
+          git config user.name "analytics-bot"
+          git config user.email "analytics-bot@users.noreply.github.com"
+          git add analytics/
+          git diff --cached --quiet || git commit -m "Analytics: weekly snapshot, trend chart and report"
+          git push

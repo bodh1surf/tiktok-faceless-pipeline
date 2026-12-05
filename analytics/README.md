@@ -6,6 +6,27 @@ Owned by the **Analytics** role. Tracks every posted video and says what to doub
 |---|---|
 | `tracker.csv` | One row per posted video: what it is (style, voice, length, aspect, hook, sound, post time, URL) and its stats at 24 h and 48 h. |
 | `track.py` | `pull` fills public counts automatically with yt-dlp; `score` labels each video and ranks styles. |
+| `bot.py` | **Analytics bot.** `weekly` = pull + score + chart + report. `report` = same without the pull. |
+| `trend.svg` | Trend chart: views, likes %, comments %, saves % per video in post order (hover a dot for details). |
+| `report.md` | **Read this first.** Weekly verdict: improving / getting worse, and which styles to spam or drop. |
+| `history.csv` | Created by the bot: every video's counts at every weekly run, so growth over time is kept. |
+
+## Analytics bot (weekly, automatic)
+
+`.github/workflows/analytics-weekly.yml` runs `python analytics/bot.py weekly` every **Monday 09:00 UTC** on GitHub
+(free, uses no Claude time) and commits `history.csv`, `trend.svg`, `report.md` and verdicts. Run it any time from
+GitHub → Actions → *Analytics weekly* → Run workflow, or locally with `python analytics/bot.py weekly`.
+It only reads public TikTok pages; it never posts.
+
+- **Fair comparison:** each video is measured at 48 h (tracker columns), else at its first weekly snapshot 44 h+ old.
+- **Trend:** median of the latest 3 posts vs the 3 before. ±15% or more = improving / getting worse. Overall = IMPROVING
+  if 2+ of the 4 charts improve (and none cancel it out), GETTING WORSE if 2+ drop.
+- **Style calls** (uses the signals below):
+  - **SPAM IT** (make more, improve one thing at a time): any BREAKOUT, or 2+ posts with avg 3+ signals or 2+ winners.
+  - **DROP or change it:** 2+ posts, avg 1 signal or less, no winners.
+  - **keep testing:** everything else (one post is never enough to judge).
+- If GitHub's servers get blocked by TikTok, the pull logs "yt-dlp failed" and the report still uses what's in the
+  tracker; run `python analytics/bot.py weekly` on the PC instead.
 
 ## Daily routine (2 minutes per video)
 

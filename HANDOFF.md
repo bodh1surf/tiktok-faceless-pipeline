@@ -116,6 +116,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - **STALE flags:** plain "same salary, two choices" splits cooling (moneyinmono recent 6-100K, hits are old pins); "2027 lock in / get up" hype and "would you take the deal" what-ifs are crowded/low.
 - **Still working:** calm money explainer (cryothum fresh 2.3M). **Rising:** people/emotion stories (bad boss vs good boss 739K-6.5M) and vote-in-comments serial parts.
 - Researcher now re-sweeps every few days.
+
 ## 2026-12-05 · Cover Designer: series covers
 - New role **Cover Designer** (owns `covers/`). Makes a big-title 1080x1920 cover per video so the profile grid looks like a series; emerald theme; posts nothing.
 - Sample #01 for best01 ("Money Math #01 · Your next raise is worth $472K"): `covers/out/best01-your-raise-472k.png`. Awaiting owner feedback before making the rest.

@@ -3,7 +3,7 @@
  "style": "flagship calm money explainer (best-of research)",
  "engine": "edge",
  "voice": "en-US-AvaMultilingualNeural",
- "rate": "+0%",
+ "rate": "+5%",
  "pitch": "+0Hz",
  "total": 61.0,
  "facts": "$5,000/yr invested end of year at 7%: 10y $69,082; 20y $204,977; 30y $472,304. Illustrative, not advice.",
@@ -40,11 +40,11 @@
    "scene": "creep",
    "text": "It even has a name. Lifestyle creep.",
    "cap": "*LIFESTYLE CREEP*",
-   "gap": 0.6
+   "gap": 0.45
   },
   {
    "scene": "imagine",
-   "text": "Now imagine someone who gets the same raise. Five thousand a year.",
+   "text": "Now imagine someone with the same raise. Five thousand a year.",
    "cap": "SAME RAISE: *$5,000 / YEAR*"
   },
   {
@@ -54,13 +54,13 @@
   },
   {
    "scene": "watch",
-   "text": "Watch. The last number is the one nobody believes.",
+   "text": "Watch the last number.",
    "cap": "WATCH THE *LAST NUMBER*",
-   "gap": 0.45
+   "gap": 0.4
   },
   {
    "scene": "y10",
-   "text": "Ten years, at a seven percent average return: about seventy thousand dollars.",
+   "text": "Ten years, at seven percent: about seventy thousand dollars.",
    "cap": "10 YEARS: *$69,000*"
   },
   {
@@ -72,12 +72,7 @@
    "scene": "y30",
    "text": "Thirty years: about four hundred and seventy thousand dollars.",
    "cap": "30 YEARS: *$472,000*",
-   "gap": 0.6
-  },
-  {
-   "scene": "never",
-   "text": "From money they never even got used to spending.",
-   "cap": "MONEY THEY *NEVER MISSED*"
+   "gap": 0.5
   },
   {
    "scene": "same",
@@ -89,7 +84,7 @@
    "scene": "freedom",
    "text": "One got a nicer life for a few years. The other bought freedom.",
    "cap": "ONE BOUGHT *FREEDOM*",
-   "gap": 1.0
+   "gap": 0.9
   },
   {
    "scene": "lesson",

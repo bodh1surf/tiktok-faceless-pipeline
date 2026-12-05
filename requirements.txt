@@ -4,3 +4,5 @@ pycairo
 pillow
 numpy
 scipy
+edge-tts
+imageio-ffmpeg

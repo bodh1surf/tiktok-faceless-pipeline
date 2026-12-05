@@ -30,6 +30,17 @@ curl -L -o kv.bin      https://github.com/thewh1teagle/kokoro-onnx/releases/down
 
 Windows: `pip install pycairo` ships wheels; get ffmpeg from https://www.gyan.dev/ffmpeg/builds/ and add it to PATH.
 
+## Voice
+
+`tts2.py` has two engines, picked by `"engine"` in `script.json`:
+
+- `edge` (default for our videos): free Microsoft neural voices (`pip install edge-tts`). Natural and expressive. Needs internet, so run it on a normal PC.
+- `kokoro`: offline and free, but flat. Fallback only.
+
+Pick a voice by ear: `python voice_samples.py` writes short samples of 8 voices to `samples/`.
+
+Mispronounced words (for example "live" in "live your life"): add a respelling to `pipeline/v2/pronunciations.json`, like `"live your": "liv your"`. It changes only the spoken text; captions stay as written.
+
 ## Make a video (v2)
 
 All commands run from `pipeline/v2/`.

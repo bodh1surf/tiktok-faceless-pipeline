@@ -1,6 +1,6 @@
 {
  "title": "Your year",
- "voice": "am_michael",
+ "voice": "en-US-GuyNeural",
  "speed": 1.08,
  "lines": [
   {
@@ -45,5 +45,9 @@
    "text": "Or next December, you'll be saying the exact same thing.",
    "cap": "SAME THING *AGAIN.*"
   }
- ]
+ ],
+ "kokoro_voice": "am_michael",
+ "engine": "edge",
+ "rate": "+10%",
+ "pitch": "+0Hz"
 }

@@ -1,14 +1,69 @@
-{"title":"One percent","style":"'same start, who wins?' comparison with real numbers (lucerum style)","voice":"bm_george","speed":0.95,
-"lines":[
- {"scene":"hook","text":"Two people. Same start. Who wins after one year?","cap":"SAME START. *WHO WINS?*"},
- {"scene":"rules","text":"One gets one percent better every day.","cap":"*1% BETTER* EVERY DAY"},
- {"scene":"rules2","text":"The other gets one percent worse.","cap":"1% WORSE"},
- {"scene":"tiny","text":"One percent is nothing. You can't even see it.","cap":"YOU CAN'T *SEE IT*"},
- {"scene":"day30","text":"After one month, the gap is barely noticeable.","cap":"DAY 30"},
- {"scene":"day100","text":"After a hundred days, one of them is almost three times better than where he started.","cap":"DAY 100"},
- {"scene":"day100b","text":"The other has lost two thirds of himself.","cap":"*-63%*"},
- {"scene":"day365","text":"And after one year?","cap":"DAY 365","gap":0.6},
- {"scene":"result","text":"Thirty seven times better.","cap":"*37×* BETTER"},
- {"scene":"result2","text":"Versus almost zero.","cap":"VS. *ALMOST ZERO*","gap":0.6},
- {"scene":"lesson","text":"Same person. Same start. The only difference was what they did today.","cap":"WHAT YOU DO *TODAY*"}
-]}
+{
+ "title": "One percent",
+ "style": "'same start, who wins?' comparison with real numbers (lucerum style)",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "speed": 0.95,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Two people. Same start. Who wins after one year?",
+   "cap": "SAME START. *WHO WINS?*"
+  },
+  {
+   "scene": "rules",
+   "text": "One gets one percent better every day.",
+   "cap": "*1% BETTER* EVERY DAY"
+  },
+  {
+   "scene": "rules2",
+   "text": "The other gets one percent worse.",
+   "cap": "1% WORSE"
+  },
+  {
+   "scene": "tiny",
+   "text": "One percent is nothing. You can't even see it.",
+   "cap": "YOU CAN'T *SEE IT*"
+  },
+  {
+   "scene": "day30",
+   "text": "After one month, the gap is barely noticeable.",
+   "cap": "DAY 30"
+  },
+  {
+   "scene": "day100",
+   "text": "After a hundred days, one of them is almost three times better than where he started.",
+   "cap": "DAY 100"
+  },
+  {
+   "scene": "day100b",
+   "text": "The other has lost two thirds of himself.",
+   "cap": "*-63%*"
+  },
+  {
+   "scene": "day365",
+   "text": "And after one year?",
+   "cap": "DAY 365",
+   "gap": 0.6
+  },
+  {
+   "scene": "result",
+   "text": "Thirty seven times better.",
+   "cap": "*37×* BETTER"
+  },
+  {
+   "scene": "result2",
+   "text": "Versus almost zero.",
+   "cap": "VS. *ALMOST ZERO*",
+   "gap": 0.6
+  },
+  {
+   "scene": "lesson",
+   "text": "Same person. Same start. The only difference was what they did today.",
+   "cap": "WHAT YOU DO *TODAY*"
+  }
+ ],
+ "kokoro_voice": "bm_george",
+ "engine": "edge",
+ "rate": "+5%",
+ "pitch": "+0Hz"
+}

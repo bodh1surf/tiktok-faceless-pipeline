@@ -1,11 +1,56 @@
-{"title":"Get off your phone","style":"insult-hook wake-up call (anti_cheat style)","voice":"am_onyx","speed":1.05,
-"lines":[
- {"scene":"hook","text":"Get off your fucking phone.","cap":"GET OFF YOUR *F-CKING* PHONE.","gap":0.6},
- {"scene":"watch","text":"You've spent three hours today watching other people live their dreams.","cap":"WATCHING *THEIR* DREAMS"},
- {"scene":"three","text":"Three hours.","cap":"*3 HOURS.*","gap":0.6},
- {"scene":"wonder","text":"And you wonder why nothing in your life changes.","cap":"NOTHING *CHANGES.*"},
- {"scene":"nobody","text":"Nobody is coming to save you.","cap":"NOBODY IS *COMING.*","gap":0.5},
- {"scene":"not","text":"Not your parents. Not your boss. Not some video.","cap":"NOT *SOME VIDEO.*"},
- {"scene":"you","text":"It's you. Or it's nobody.","cap":"YOU. OR *NOBODY.*","gap":0.6},
- {"scene":"go","text":"So close this app, and go do the thing you've been avoiding.","cap":"GO DO *THE THING.*"}
-]}
+{
+ "title": "Get off your phone",
+ "style": "insult-hook wake-up call (anti_cheat style)",
+ "voice": "en-US-GuyNeural",
+ "speed": 1.05,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Get off your fucking phone.",
+   "cap": "GET OFF YOUR *F-CKING* PHONE.",
+   "gap": 0.6
+  },
+  {
+   "scene": "watch",
+   "text": "You've spent three hours today watching other people live their dreams.",
+   "cap": "WATCHING *THEIR* DREAMS"
+  },
+  {
+   "scene": "three",
+   "text": "Three hours.",
+   "cap": "*3 HOURS.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "wonder",
+   "text": "And you wonder why nothing in your life changes.",
+   "cap": "NOTHING *CHANGES.*"
+  },
+  {
+   "scene": "nobody",
+   "text": "Nobody is coming to save you.",
+   "cap": "NOBODY IS *COMING.*",
+   "gap": 0.5
+  },
+  {
+   "scene": "not",
+   "text": "Not your parents. Not your boss. Not some video.",
+   "cap": "NOT *SOME VIDEO.*"
+  },
+  {
+   "scene": "you",
+   "text": "It's you. Or it's nobody.",
+   "cap": "YOU. OR *NOBODY.*",
+   "gap": 0.6
+  },
+  {
+   "scene": "go",
+   "text": "So close this app, and go do the thing you've been avoiding.",
+   "cap": "GO DO *THE THING.*"
+  }
+ ],
+ "kokoro_voice": "am_onyx",
+ "engine": "edge",
+ "rate": "+10%",
+ "pitch": "+0Hz"
+}

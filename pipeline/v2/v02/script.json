@@ -1,6 +1,6 @@
 {
  "title": "Ten dollars a day",
- "voice": "am_michael",
+ "voice": "en-US-AndrewMultilingualNeural",
  "speed": 0.92,
  "lines": [
   {
@@ -96,5 +96,9 @@
    "text": "Start with what you have. Start today.",
    "cap": "START *TODAY.*"
   }
- ]
+ ],
+ "kokoro_voice": "am_michael",
+ "engine": "edge",
+ "rate": "+5%",
+ "pitch": "+0Hz"
 }

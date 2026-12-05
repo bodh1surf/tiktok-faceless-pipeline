@@ -14,6 +14,7 @@ Makes original faceless motivational / money TikToks: black background, glowing 
 | `videos/` | Videos we made + posting notes. |
 | `references/` | Owner's reference clips (other creators, study only), Shazam sound list. |
 | `research/` | Competitor research: report, stats, transcripts, downloaded videos, frames. |
+| `analytics/` | Video tracker (`tracker.csv`), stats puller/scorer (`track.py`), winner/loser rules. |
 | `docs/` | Tooling and environment notes. |
 
 ## Setup

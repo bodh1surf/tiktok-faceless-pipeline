@@ -8,7 +8,7 @@ Voice: free Microsoft Edge neural voices (Andrew for calm styles, Guy for hype),
 Note: Creator Rewards only pays on videos over 60 s; style 1 is now 54 s, so stretch future explainers to 60-80 s.
 
 Add the sound in TikTok's sound picker at low volume (~10-15%) so the voice stays clear.
-Post one style per day, same time of day, and log results in `videos/results.csv` after 48 h.
+Post one style per day, same time of day, and log results in `analytics/tracker.csv` at 24 h and 48 h.
 
 | # | File | Style | Length | Modelled on |
 |---|---|---|---|---|
@@ -40,3 +40,5 @@ Note: "buy, borrow, die" is a real, widely reported US strategy; simplified for 
 ## 5. style5-one-percent.mp4
 Sound: Tuesday (Burak Yeter) or particles (super slowed) (velours)
 Caption: 1% better every day = 37x in a year. 1.01^365 = 37.8, 0.99^365 = 0.03. #selfimprovement #discipline #mindset #motivation #habits
+
+> Schedule and final captions for the test: see `posting/test-schedule.md`.

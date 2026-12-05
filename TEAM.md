@@ -8,7 +8,7 @@ Mirror of project memory file `team-roles`. Keep the two identical.
 
 | Role | Job | Owns | Current thread |
 |---|---|---|---|
-| Scriptwriter | Writes scripts, hooks, captions | `scripts/` | none yet |
+| Scriptwriter | Writes scripts, hooks, captions | `scripts/` | Scriptwriter: next video batch |
 | Video Maker | Renders videos with the pipeline | `pipeline/`, `videos/`, voices | Video Maker: voices & tests |
-| Poster | Posting schedule, captions, hashtags, sounds | posting notes, sound list | none yet |
-| Analytics | Tracks views and retention, says what to double down on | `analytics/` | none yet |
+| Poster | Posting schedule, captions, hashtags, sounds | posting notes, sound list | Poster: posting schedule for tests |
+| Analytics | Tracks views and retention, says what to double down on | `analytics/` | Analytics: set up video tracking |

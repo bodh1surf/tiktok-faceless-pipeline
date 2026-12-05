@@ -10,5 +10,5 @@ Mirror of project memory file `team-roles`. Keep the two identical.
 |---|---|---|---|
 | Scriptwriter | Writes scripts, hooks, captions | `scripts/` | Scriptwriter: next video batch |
 | Video Maker | Renders videos with the pipeline | `pipeline/`, `videos/`, voices | Video Maker: voices & tests |
-| Poster | Posting schedule, captions, hashtags, sounds | posting notes, sound list | Poster: posting schedule for tests |
+| Post Scheduler | Posting schedule, captions, hashtags, sounds | `posting/`, sound list | Post Scheduler: posting schedule for tests |
 | Analytics | Tracks views and retention, says what to double down on | `analytics/` | Analytics: set up video tracking |

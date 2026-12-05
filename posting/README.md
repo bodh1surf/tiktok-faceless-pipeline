@@ -1,6 +1,6 @@
 # posting/
 
-Owned by the **Poster** role (see `TEAM.md`): when to post, captions, hashtags, sounds, and how posting gets done.
+Owned by the **Post Scheduler** role (see `TEAM.md`): when to post, captions, hashtags, sounds, and how posting gets done.
 
 | File | What |
 |---|---|

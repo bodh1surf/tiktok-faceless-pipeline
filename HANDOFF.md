@@ -78,7 +78,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | `pipeline/v2/` | **Current renderer** (16:9, voice-only). |
 | `pipeline/v1/` | Old 9:16 renderer with synth music (kept for scene primitives). |
 | `videos/ours/` | Videos we made. `videos/posting-notes.md` = captions, hashtags, sounds. |
-| `posting/` | Poster role: test schedule (UK times, captions, hashtags, sounds) and auto-posting options. |
+| `posting/` | Post Scheduler role: test schedule (UK times, captions, hashtags, sounds) and auto-posting options. |
 | `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
 | `research/` | Competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
 | `analytics/` | Posted-video tracker, stats puller/scorer, winner/loser benchmarks and double-down rules. |

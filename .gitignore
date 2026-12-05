@@ -15,3 +15,7 @@ __pycache__/
 venv/
 samples/
 pipeline/**/transcript.txt
+
+# TikTok API secrets (local only)
+posting/tiktok_api/.env
+posting/tiktok_api/.secrets/

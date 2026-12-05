@@ -54,7 +54,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 
 - Pipeline v2 works end to end (~3 min render per video).
 - Five test videos (one per style) are ready but **not yet posted**.
-- Auto-posting is **not set up**.
+- Auto-posting: **drafts uploader built** (`posting/tiktok_api/`, official API, inbox drafts only). Waiting on owner to create the TikTok developer app (sandbox) and run `login` on their PC.
 - Owner hasn't given the TikTok handle yet.
 
 ## 6. To-do (in order)
@@ -62,7 +62,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 1. **Post the 5 style videos**, one a day at 19:30 UK (Sat 5 to Wed 9 Dec), per `posting/test-schedule.md`.
 2. Log each post in `analytics/tracker.csv` and fill stats at 24 h and 48 h (guide + winner/loser rules in `analytics/README.md`).
 3. Pick the winning format and make a batch (5-10) in that style. Topic ideas: cryothum formula "surprising money claim -> Most people believe... -> Imagine someone who... -> one-line lesson".
-4. **Set up auto-posting.** See `posting/auto-posting-options.md`. Fully automatic posting can't add trending sounds, so the plan is: test TikTok Studio desktop scheduling, then the Content Posting API inbox upload (`video.upload`, video lands in TikTok, owner adds sound + posts). Direct post needs an audit TikTok is likely to refuse.
+4. **Set up auto-posting.** See `posting/auto-posting-options.md`. Fully automatic posting can't add trending sounds, so the plan is: test TikTok Studio desktop scheduling, then the Content Posting API inbox upload (`video.upload`, video lands in TikTok, owner adds sound + posts). Direct post needs an audit TikTok is likely to refuse. **Status 5 Dec:** uploader script done (`posting/tiktok_api/tiktok_drafts.py`); owner is setting up the developer app.
 5. **Analytics loop:** `analytics/track.py pull` (yt-dlp) + TikTok Studio watch time, then `score`; double down per `analytics/README.md`.
 6. Post daily (top accounts post 1-3/day).
 7. Optional upgrades: ElevenLabs voice; a recurring character (richardknows22 style); more scene primitives in `pipeline/v2/engine.py`.
@@ -78,7 +78,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | `pipeline/v2/` | **Current renderer** (16:9, voice-only). |
 | `pipeline/v1/` | Old 9:16 renderer with synth music (kept for scene primitives). |
 | `videos/ours/` | Videos we made. `videos/posting-notes.md` = captions, hashtags, sounds. |
-| `posting/` | Post Scheduler role: test schedule (UK times, captions, hashtags, sounds) and auto-posting options. |
+| `posting/` | Post Scheduler role: test schedule (UK times, captions, hashtags, sounds), auto-posting options, `tiktok_api/` drafts uploader. |
 | `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
 | `research/` | Competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
 | `analytics/` | Posted-video tracker, stats puller/scorer, winner/loser benchmarks and double-down rules. |

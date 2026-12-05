@@ -89,3 +89,10 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - Claude's cloud sandbox can't reach HuggingFace, edge-tts, ElevenLabs, Shazam or TikTok; it used the owner's Windows PC (`C:\repo\tikok auto account`) for Shazam and yt-dlp. On a normal PC everything works.
 - Kokoro model files (~350 MB) aren't in the repo; the README has download links.
 - Nobody (human or bot) should log into TikTok on the owner's behalf without asking.
+
+## 2026-12-05 · Batch 02 rendered
+- Owner: only Emma (main) and Ava (backup) voices; lineup round 2 rejected.
+- 10 videos in videos/ours/batch-02/ (README has exact sound + backup per video). Explainer/Max/who-wins all 68-82s (>60s for Creator Rewards); hype/insult 24-27s.
+- New pipeline/v2/kit.py: reusable scene builders, so a new video = script.json + a ~20-line scenes file.
+- Owner rule: every delivered video states exactly which TikTok sound to add (+ backup).
+- To do: owner listen-check 07 ("a loan"), post per test schedule, log 48h stats.

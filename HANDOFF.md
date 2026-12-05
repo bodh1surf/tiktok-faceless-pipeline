@@ -145,3 +145,12 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - 5 s test of real 3D mannequins (replacing 2D stick figures), green theme: `videos/tests/3d-figure-test-01.mp4`. Code: `pipeline/blender/`.
 - Free Blender 5.3 (`pip install bpy`) runs in the cloud, no PC needed; CPU-only so ~12 s/frame at 720p (test is 720p 30 fps). Full 4K 60 fps would need the owner's PC GPU.
 - Waiting on owner review. No full videos, drafts or posts from this test.
+
+## 2026-12-05/06 · Video Maker: overnight batch of 10 (owner asleep, overnight mandate)
+- 10 new videos, scripts by Scriptwriter (`scripts/overnight/`), fact-checked by Researcher: o01 credit-card trap, o02 retire ×25, o03 quiet millionaires, o04 time vs ownership, o05 coffee myth (Emma), o06 two bosses, o07 who claps for you, o08 200 days with parents (Emma), o09 go quiet (hype), o11 lost wallets (Emma). o10 (Max part 1, comment vote) skipped: needs a part 2.
+- Files + sounds + captions + facts: `videos/ours/overnight/README.md`. Covers: `covers/out/oNN-*.png` (layout B, series marks MONEY MATH / HUMAN NATURE).
+- New shared look: `pipeline/v2/stage.py` (grid floor, spotlight, counters, rays, bars, speech bubbles) so each video is one `scenes_oNN.py`.
+- Render split: cloud renders 1080p60 + <10 MB Studio upload copy; the owner's PC renders 4K60 masters (kept on PC, `videos/ours/overnight/masters/`, gitignored). `engine.py` takes `VM_SCALE` / `VM_PRESET` env overrides.
+- Voices made on the PC (Edge, 7 Ava / 3 Emma). Fixed o08 maths ("one more day a year = +10%").
+- Drafts: the PC Remote Control session saves each video as a TikTok Studio draft (caption, hashtags, cover, AI label, sound). Log: `posting/draft-uploads-log.csv`. Nothing posted or scheduled.
+- Blender thread is making a 3D version of o09 as an A/B extra (`o09-3d`).

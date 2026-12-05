@@ -16,7 +16,7 @@ Owner then opens TikTok > Inbox, adds the sound, pastes caption, posts (~1 min).
 2. Manage apps > Connect an app. Fill name, icon, category, description; Platform = **Desktop**; Terms + Privacy URLs (see `legal/`).
 3. Add products **Login Kit** (redirect URI above) and **Content Posting API**; scopes `user.info.basic`, `video.upload`.
 4. Fastest: switch to **Sandbox**, add your TikTok account as a target user, use the sandbox client key/secret. Or submit for review (few days).
-5. On your PC: copy `.env.example` to `.env`, paste client key + secret.
+5. On your PC run `python tiktok_drafts.py login`: first time it asks for the client key + secret (secret hidden) and saves them to `.env`.
 6. `python tiktok_drafts.py login` (approve in browser), then `python tiktok_drafts.py upload ../../videos/ours/<video>.mp4`
 
 If login fails with a PKCE error, retry with env var `TIKTOK_PKCE_B64=1` (standard base64url challenge).

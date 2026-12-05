@@ -63,7 +63,15 @@ def load_env():
     for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET"):
         cfg[k] = os.environ.get(k, cfg.get(k, ""))
     if not cfg["TIKTOK_CLIENT_KEY"] or not cfg["TIKTOK_CLIENT_SECRET"]:
-        sys.exit(f"Missing TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET. Copy .env.example to {ENV_FILE} and fill them in.")
+        if not sys.stdin.isatty():
+            sys.exit(f"Missing TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET in {ENV_FILE}.")
+        import getpass
+        print("First run: paste your app's keys (developers.tiktok.com > your app > Sandbox > Credentials).")
+        cfg["TIKTOK_CLIENT_KEY"] = input("Client key: ").strip()
+        cfg["TIKTOK_CLIENT_SECRET"] = getpass.getpass("Client secret (hidden while typing): ").strip()
+        ENV_FILE.write_text(f"TIKTOK_CLIENT_KEY={cfg['TIKTOK_CLIENT_KEY']}\n"
+                            f"TIKTOK_CLIENT_SECRET={cfg['TIKTOK_CLIENT_SECRET']}\n", encoding="utf-8")
+        print(f"Saved to {ENV_FILE} (private, git-ignored).")
     return cfg
 
 

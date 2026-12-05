@@ -102,3 +102,6 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - Key facts from the 23 references: 22/23 are 16:9; 16/23 pure black-and-white (one accent max: gold or red); 15/23 have no hard cuts (continuous morphing); something moves ~65% of the time.
 - `research/reference-breakdown.md` (per-clip table), `research/trends-2026-12.md` (Dec trends, Creator Rewards/AI-label rules, sources), `research/visual-study/` (evidence + tools).
 - **Channel colour theme (owner pick 2026-12-05): emerald green #2BD97C accent on green-tinted near-black (#070A08 → #121A15). Red #E5322D only for losses. No more gold accents.** See `research/theme-options/`.
+
+## 2026-12-05 · Researcher: deep dive
+- `research/deep-dive/README.md`: measured micro-details from 71 videos + 390 stats. Key rules: frame 0 never empty; captions type on word-by-word (~0.25 s/word), change every ~1.8 s; nothing still >1 s; ~180 wpm, ~9-word sentences, 3+ numbers per 100 words; end on a 1-3 word command that loops back to the opening visual; explainers 70-79 s; always add a named sound.

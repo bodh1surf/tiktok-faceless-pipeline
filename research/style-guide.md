@@ -4,13 +4,15 @@ The one-page spec for Scriptwriter and Video Maker. Built from the 23 reference 
 (`reference-breakdown.md`, `visual-study/`), the 8-account competitor study (`competitor-report.md`)
 and web research (`trends-2026-12.md`). Where a point is my judgement rather than measured, it says so.
 
+**Tiny details (timings, sizes in px, endings, script stats): `deep-dive/README.md`.**
+
 Example stills: `screenshots/` (numbers below like [01] point to them).
 
 ![Overview of key looks](screenshots/00-overview.jpg)
 
 ## 1. Format
 - **16:9, 1920x1080, 30 fps.** 22 of 23 references are 16:9. Vertical only for a full 3D "Richard"-type series built for 9:16.
-- **Length:** explainers 62-80 s (must be >60 s for Creator Rewards); hype 20-35 s (reach, not pay). Most references are 63-75 s.
+- **Length:** explainers 70-79 s performed best (`deep-dive/` §8); 62-80 s (must be >60 s for Creator Rewards); hype 20-35 s (reach, not pay). Most references are 63-75 s.
 - **Never letterbox** a 16:9 video inside a 9:16 frame.
 
 ## 2. Colour
@@ -62,7 +64,7 @@ All fonts below are free (Google Fonts).
 - Keep **one caption style per series** (stickman guides and competitor data agree: one character, one caption style, one accent).
 
 ## 6. Voice (owner's choices are final: ~75% Ava, ~25% Emma, see `docs/voices.md`)
-- **Speed:** ~150-170 wpm (2.5-2.8 words/s) for explainers; ~180-200 wpm for hype. cryothum-type calm, low, unhurried; anti_cheat-type clipped and punchy.
+- **Speed:** measured ~180 wpm (3.0 words/s) across 48 competitor videos, top and bottom alike. Calm explainers sound slower because of longer sentences and pauses, not slower words. See `deep-dive/`.
 - **Voice starts at 0.0 s** with the hook. No intro, no "hey guys".
 - **Pauses carry drama:** 0.6-0.9 s silence before the reveal/lesson; shorter gaps elsewhere.
 - Write in second person ("you"), contractions, short sentences. My reading of the transcripts: the voice should sound like someone telling a friend a secret, not reading a script.

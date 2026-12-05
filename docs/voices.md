@@ -4,10 +4,10 @@ Free Microsoft Edge neural voices via `pipeline/v2/tts2.py` (`"engine": "edge"`)
 
 | Role | Voice | Lineup # | Why |
 |---|---|---|---|
-| **Main** | `en-US-EmmaMultilingualNeural` | 17 | Owner: "doesn't sound AI" |
-| Backup | `en-US-AvaMultilingualNeural` | 16 | Owner's second pick |
+| **Main (~75% of videos)** | `en-US-AvaMultilingualNeural` | 16 | Owner rule 2026-12-05 |
+| Secondary (~25%) | `en-US-EmmaMultilingualNeural` | 17 | Owner: "doesn't sound AI" |
 
-Same voice on every video; change delivery per style with `rate` / `pitch` in `script.json`:
+Split ~75% Ava / ~25% Emma across videos; change delivery per style with `rate` / `pitch` in `script.json`:
 - Aggressive / hype: `"rate": "+12%", "pitch": "+0Hz"`
 - Calm / explainer: `"rate": "-2%", "pitch": "-2Hz"`
 

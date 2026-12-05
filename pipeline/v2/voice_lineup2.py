@@ -31,6 +31,8 @@ WANT = [
  ('philippines-man-james','en-PH-JamesNeural',            '+0%',  '+0Hz'),
  ('nz-woman-molly',       'en-NZ-MollyNeural',            '+0%',  '+0Hz'),
  ('tanzanian-man-elimu',  'en-TZ-ElimuNeural',            '+0%',  '+0Hz'),
+ ('irish-man-connor',     'en-IE-ConnorNeural',           '+0%',  '+0Hz'),
+ ('aussie-man-william',   'en-AU-WilliamMultilingualNeural','+0%','+0Hz'),
 ]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'docs', 'voice-lineup-2')
 

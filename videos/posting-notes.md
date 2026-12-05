@@ -4,16 +4,19 @@ Account: post from a **personal (creator) account**, not Business. Business acco
 commercial music library, so they can't use the trending phonk sounds the niche relies on, and Creator
 Rewards runs on personal accounts.
 
+Voice: free Microsoft Edge neural voices (Andrew for calm styles, Guy for hype), made with `pipeline/v2/tts2.py`. Samples of 8 voices in `docs/voice-samples/`.
+Note: Creator Rewards only pays on videos over 60 s; style 1 is now 54 s, so stretch future explainers to 60-80 s.
+
 Add the sound in TikTok's sound picker at low volume (~10-15%) so the voice stays clear.
 Post one style per day, same time of day, and log results in `videos/results.csv` after 48 h.
 
 | # | File | Style | Length | Modelled on |
 |---|---|---|---|---|
-| 1 | test-02-ten-dollars-a-day.mp4 | Calm money explainer | 62 s | cryothum |
-| 2 | test-03-your-year.mp4 | Deadline hype | 24 s | noaudiences |
+| 1 | test-02-ten-dollars-a-day.mp4 | Calm money explainer | 54 s | cryothum |
+| 2 | test-03-your-year.mp4 | Deadline hype | 26 s | noaudiences |
 | 3 | style3-get-off-your-phone.mp4 | Profane insult hook | 24 s | _.anti_cheat._ |
-| 4 | style4-why-billionaires-borrow.mp4 | "Why do billionaires X?" + recurring character Max, **vertical** | 39 s | richardknows22 |
-| 5 | style5-one-percent.mp4 | "Same start, who wins?" with real numbers | 41 s | lucerum |
+| 4 | style4-why-billionaires-borrow.mp4 | "Why do billionaires X?" + recurring character Max, **vertical** | 34 s | richardknows22 |
+| 5 | style5-one-percent.mp4 | "Same start, who wins?" with real numbers | 34 s | lucerum |
 
 ## 1. test-02-ten-dollars-a-day.mp4
 Sound: Tuesday (Burak Yeter) or Inspiring Violins (D'MICHEL LEB)

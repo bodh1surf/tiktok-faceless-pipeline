@@ -30,6 +30,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | Dec 4 | Competitor research on 8 accounts: 390 videos' stats, 48 top/worst videos downloaded, frame-by-frame analysis, transcripts, sound ID. See `research/`. |
 | Dec 5 | Built **pipeline v2** (`pipeline/v2/`): 16:9, voice-only export. Made two test videos: `test-02-ten-dollars-a-day.mp4` (62 s calm explainer, cryothum style) and `test-03-your-year.mp4` (24 s hype, noaudiences style). Posting notes in `videos/posting-notes.md`. |
 | Dec 5 | Created this repo with everything in it. |
+| Dec 5 | Owner: Kokoro voice is flat/boring and mispronounced "live". Switched to **free Microsoft Edge neural voices** (`tts2.py --engine edge`, generated on the owner's PC since the cloud can't reach Edge) + `pronunciations.json`. Re-rendered all 5 test videos. |
 | Dec 5 | Owner decided: **no ElevenLabs** (stay on free Kokoro voice); Claude picks the account type (personal/creator); **test 5 styles**. Made styles 3-5 (`videos/ours/style3..5`), added 9:16 support to the engine for the vertical style. |
 
 ## 4. Decisions made (and why)
@@ -41,7 +42,8 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - **Concrete numbers and names beat vague quotes** (lucerum: named facts 100k-350k views vs quotes ~300).
 - **No hard cuts:** continuous animation, morphs, camera moves.
 - **Two formats to test:** calm explainer 60-80 s (cryothum: median 322k views) and short shouty/profane hype 17-31 s (noaudiences, anti_cheat).
-- **Free tools only:** Kokoro TTS (offline, free). Owner declined ElevenLabs (Dec 5).
+- **Free tools only:** owner declined ElevenLabs. Voice = Microsoft Edge neural voices via edge-tts (free, expressive); Kokoro is the offline fallback only (owner found it flat).
+- **Pronunciation fixes** go in `pipeline/v2/pronunciations.json` (spoken text only).
 - **Personal (creator) account, not Business:** Business accounts can't use trending sounds.
 - **Test 5 styles** (table in `videos/posting-notes.md`), then double down on the winner.
 

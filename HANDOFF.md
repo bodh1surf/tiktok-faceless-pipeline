@@ -30,6 +30,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | Dec 4 | Competitor research on 8 accounts: 390 videos' stats, 48 top/worst videos downloaded, frame-by-frame analysis, transcripts, sound ID. See `research/`. |
 | Dec 5 | Built **pipeline v2** (`pipeline/v2/`): 16:9, voice-only export. Made two test videos: `test-02-ten-dollars-a-day.mp4` (62 s calm explainer, cryothum style) and `test-03-your-year.mp4` (24 s hype, noaudiences style). Posting notes in `videos/posting-notes.md`. |
 | Dec 5 | Created this repo with everything in it. |
+| Dec 5 | Owner decided: **no ElevenLabs** (stay on free Kokoro voice); Claude picks the account type (personal/creator); **test 5 styles**. Made styles 3-5 (`videos/ours/style3..5`), added 9:16 support to the engine for the vertical style. |
 
 ## 4. Decisions made (and why)
 
@@ -40,18 +41,20 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - **Concrete numbers and names beat vague quotes** (lucerum: named facts 100k-350k views vs quotes ~300).
 - **No hard cuts:** continuous animation, morphs, camera moves.
 - **Two formats to test:** calm explainer 60-80 s (cryothum: median 322k views) and short shouty/profane hype 17-31 s (noaudiences, anti_cheat).
-- **Free tools first:** Kokoro TTS (offline, free). ElevenLabs (~$5-22/mo) would sound better; owner hasn't decided.
+- **Free tools only:** Kokoro TTS (offline, free). Owner declined ElevenLabs (Dec 5).
+- **Personal (creator) account, not Business:** Business accounts can't use trending sounds.
+- **Test 5 styles** (table in `videos/posting-notes.md`), then double down on the winner.
 
 ## 5. Current status
 
 - Pipeline v2 works end to end (~3 min render per video).
-- Two test videos are ready but **not yet posted**.
+- Five test videos (one per style) are ready but **not yet posted**.
 - Auto-posting is **not set up**.
-- Owner hasn't given the TikTok handle / account type yet.
+- Owner hasn't given the TikTok handle yet.
 
 ## 6. To-do (in order)
 
-1. **Post test-02 and test-03** with the captions/sounds in `videos/posting-notes.md`.
+1. **Post the 5 style videos**, one a day, with the captions/sounds in `videos/posting-notes.md`.
 2. After 48 h, record views / avg watch time / likes / shares for each (add a `videos/results.csv`).
 3. Pick the winning format and make a batch (5-10) in that style. Topic ideas: cryothum formula "surprising money claim -> Most people believe... -> Imagine someone who... -> one-line lesson".
 4. **Set up auto-posting.** Options:

@@ -18,7 +18,7 @@ import base64
 import csv
 import datetime as dt
 import hashlib
-import http.server
+from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 import math
 import os
@@ -62,13 +62,32 @@ def load_env():
                 cfg[k.strip()] = v.strip().strip('"').strip("'")
     for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET"):
         cfg[k] = os.environ.get(k, cfg.get(k, ""))
-    if not cfg["TIKTOK_CLIENT_KEY"] or not cfg["TIKTOK_CLIENT_SECRET"]:
+    import re
+    valid = lambda v: bool(re.fullmatch(r"[A-Za-z0-9_\-]{8,96}", v or ""))
+    if not valid(cfg["TIKTOK_CLIENT_KEY"]) or not valid(cfg["TIKTOK_CLIENT_SECRET"]):
+        if cfg["TIKTOK_CLIENT_KEY"] or cfg["TIKTOK_CLIENT_SECRET"]:
+            print("Saved key/secret look garbled (stray characters from pasting) - please paste them again.")
         if not sys.stdin.isatty():
             sys.exit(f"Missing TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET in {ENV_FILE}.")
         import getpass
         print("First run: paste your app's keys (developers.tiktok.com > your app > Sandbox > Credentials).")
-        cfg["TIKTOK_CLIENT_KEY"] = input("Client key: ").strip()
-        cfg["TIKTOK_CLIENT_SECRET"] = getpass.getpass("Client secret (hidden while typing): ").strip()
+        def clip():
+            try:
+                import tkinter
+                r = tkinter.Tk(); r.withdraw(); v = r.clipboard_get(); r.destroy(); return v.strip()
+            except Exception:
+                return ""
+        print("Tip: just COPY each value in Chrome, then press Enter here (no need to paste).")
+        k = input("Copy the Client key, then press Enter: ").strip()
+        cfg["TIKTOK_CLIENT_KEY"] = k if valid(k) else clip()
+        print("  got key ending ..." + cfg["TIKTOK_CLIENT_KEY"][-4:] if cfg["TIKTOK_CLIENT_KEY"] else "  (nothing copied)")
+        sec = getpass.getpass("Now copy the Client secret, then just press Enter (do not paste): ").strip()
+        cfg["TIKTOK_CLIENT_SECRET"] = sec if valid(sec) else clip()
+        if cfg["TIKTOK_CLIENT_SECRET"] == cfg["TIKTOK_CLIENT_KEY"]:
+            sys.exit("Secret is the same as the key - copy the Client secret (eye icon) and run again.")
+        if not valid(cfg["TIKTOK_CLIENT_KEY"]) or not valid(cfg["TIKTOK_CLIENT_SECRET"]):
+            sys.exit("That key or secret has stray characters (letters/numbers only). Close this window and try again, "
+                     "pasting with right-click instead of Ctrl+V.")
         ENV_FILE.write_text(f"TIKTOK_CLIENT_KEY={cfg['TIKTOK_CLIENT_KEY']}\n"
                             f"TIKTOK_CLIENT_SECRET={cfg['TIKTOK_CLIENT_SECRET']}\n", encoding="utf-8")
         print(f"Saved to {ENV_FILE} (private, git-ignored).")
@@ -150,7 +169,7 @@ def cmd_login():
     })
     result = {}
 
-    class Handler(http.server.BaseHTTPRequestHandler):
+    class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
             if not self.path.startswith("/callback"):
@@ -166,7 +185,7 @@ def cmd_login():
         def log_message(self, *a):
             pass
 
-    srv = http.server.HTTPServer(("127.0.0.1", PORT), Handler)
+    srv = HTTPServer(("127.0.0.1", PORT), Handler)
     t = threading.Thread(target=srv.handle_request, daemon=True)
     t.start()
     print("Opening TikTok login in your browser. If it doesn't open, paste this URL:\n" + url)

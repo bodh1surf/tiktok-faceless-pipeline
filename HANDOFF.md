@@ -114,3 +114,6 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 ## 2026-12-05 · Cover Designer: series covers
 - New role **Cover Designer** (owns `covers/`). Makes a big-title 1080x1920 cover per video so the profile grid looks like a series; emerald theme; posts nothing.
 - Sample #01 for best01 ("Money Math #01 · Your next raise is worth $472K"): `covers/out/best01-your-raise-472k.png`. Awaiting owner feedback before making the rest.
+
+## 2026-12-05 · Video Maker: hook test planned
+`scripts/hook-tests/best01/`: 3 first lines for the flagship (A big number = control, B loss "could cost you", C curiosity "?"). Post A first, then B 3-4 days later, C only if B doesn't win. Winner = +5 pts on 2-3 s retention at 48 h. No renders until owner says go.

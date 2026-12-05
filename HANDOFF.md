@@ -81,6 +81,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | `posting/` | Post Scheduler role: test schedule (UK times, captions, hashtags, sounds), auto-posting options, `tiktok_api/` drafts uploader. |
 | `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
 | `research/` | Researcher role. **`research/style-guide.md` = visual/audio spec for every video.** Also competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
+| `covers/` | Cover Designer role: series cover images (`make_cover.py`, `covers.json`, `out/`). |
 | `analytics/` | Posted-video tracker, stats puller/scorer, winner/loser benchmarks and double-down rules. |
 | `docs/pipeline-notes.md` | Tooling constraints and environment notes. |
 
@@ -109,3 +110,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 ## 2026-12-05 · Researcher: standout accounts
 - `research/standouts/README.md`: @rovo.animation (19K followers, hits 0.7-6.5M), @consumer_vs_creator (15K, hits 0.8-2.2M), @moneyinmono (167K, hits 4.9-9.2M). All vertical, mostly no voice, split-screen 'same start, two paths' simulations with month counters and live $ counters, recurring mascots, a 1-line verdict at the end and a question in the description.
 - Recommendation: add a 'Same salary. Two choices.' simulation series (green = smart path, red = costly path), tested without voice at 15-30 s and 70 s.
+
+## 2026-12-05 · Cover Designer: series covers
+- New role **Cover Designer** (owns `covers/`). Makes a big-title 1080x1920 cover per video so the profile grid looks like a series; emerald theme; posts nothing.
+- Sample #01 for best01 ("Money Math #01 · Your next raise is worth $472K"): `covers/out/best01-your-raise-472k.png`. Awaiting owner feedback before making the rest.

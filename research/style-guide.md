@@ -11,7 +11,7 @@ Example stills: `screenshots/` (numbers below like [01] point to them).
 ![Overview of key looks](screenshots/00-overview.jpg)
 
 ## 1. Format
-- **16:9, 1920x1080, 30 fps.** 22 of 23 references are 16:9. Vertical only for a full 3D "Richard"-type series built for 9:16.
+- **Owner standard 2026-12-05: render 4K (3840x2160) at 60 fps** (engine default; `"scale": 1, "fps": 30` in script.json for quick tests). 16:9. 22 of 23 references are 16:9. Vertical only for a full 3D "Richard"-type series built for 9:16.
 - **Length:** explainers 70-79 s performed best (`deep-dive/` §8); 62-80 s (must be >60 s for Creator Rewards); hype 20-35 s (reach, not pay). Most references are 63-75 s.
 - **Never letterbox** a 16:9 video inside a 9:16 frame.
 

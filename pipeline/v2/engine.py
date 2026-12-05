@@ -8,11 +8,13 @@ import numpy as np, cairo
 from PIL import Image, ImageFilter
 from multiprocessing import Pool
 
-FPS = 30
 _D = sys.argv[1] if len(sys.argv) > 1 else None
 ASPECT = json.load(open(f'{_D}/script.json')).get('aspect', '16:9') if _D else '16:9'
 VERT = ASPECT == '9:16'
-W, H = (1080, 1920) if VERT else (1920, 1080)
+W, H = (1080, 1920) if VERT else (1920, 1080)   # logical canvas: all scene code draws in these coordinates
+_C0 = json.load(open(f'{_D}/script.json')) if _D else {}
+# Owner standard (2026-12-05): 4K + 60 fps. Override per video with "fps" / "scale" in script.json (scale 1 = 1080p).
+FPS = _C0.get('fps', 60); SC = _C0.get('scale', 2); OW, OH = W * SC, H * SC   # output pixels
 # Channel theme (owner, 2026-12-05): emerald accent #2BD97C, red #E5322D only for losses. See research/style-guide.md.
 # GOLD is kept as the name of the accent so existing scene files still work.
 WHITE = (0.949, 0.949, 0.949); ACCENT = (0x2B / 255, 0xD9 / 255, 0x7C / 255); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
@@ -209,7 +211,7 @@ SCENES.append(dict(name='end', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
 MOD = importlib.import_module(f'scenes_{D}')
 FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
 
-yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+yy, xx = (np.mgrid[0:OH, 0:OW].astype(np.float32) / SC)
 VIG = np.exp(-(((xx - CX) / (1150 if not VERT else 700)) ** 2 + ((yy - CY) / (700 if not VERT else 1050)) ** 2))
 BG = (np.array([7, 10, 8], np.float32) + np.array([11, 16, 13], np.float32) * VIG[..., None])  # #070A08 edge -> #121A15 centre
 DUST = np.random.RandomState(1).rand(110, 4)
@@ -224,7 +226,7 @@ def frame(fi):
     t = fi / FPS
     idx = max(i for i, s in enumerate(SCENES) if s['a'] <= t) if t < TOTAL else len(SCENES) - 1
     sc = SCENES[idx]; u = t - sc['a']
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf); ctx.set_antialias(cairo.ANTIALIAS_BEST)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(surf); ctx.set_antialias(cairo.ANTIALIAS_BEST); ctx.scale(SC, SC)
     for dx, dy, ds, dp in DUST:
         ctx.arc((dx * W + t * 8 * (dp - .5)) % W, (dy * H - t * 9 * dp) % H, 1 + ds * 1.8, 0, 7); ctx.set_source_rgba(1, 1, 1, .1 + .16 * dp); ctx.fill()
     if idx > 0 and u < XFADE:  # crossfade from previous scene: no hard cuts
@@ -233,28 +235,28 @@ def frame(fi):
     else:
         draw_scene(ctx, idx, t)
     caption(ctx, sc, u, instant=(idx == 0))
-    buf = np.ndarray((H, W, 4), np.uint8, surf.get_data()).astype(np.float32)
+    buf = np.ndarray((OH, OW, 4), np.uint8, surf.get_data()).astype(np.float32)
     rgb = buf[..., [2, 1, 0]]; a = buf[..., 3:4] / 255.
     img = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8))
-    g1 = np.asarray(img.resize((W // 4, H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((W, H), Image.BILINEAR), np.float32)
-    g2 = np.asarray(img.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5)).resize((W, H), Image.BILINEAR), np.float32)
+    g1 = np.asarray(img.resize((W // 4, H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((OW, OH), Image.BILINEAR), np.float32)
+    g2 = np.asarray(img.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5)).resize((OW, OH), Image.BILINEAR), np.float32)
     out = BG * (1 - a) + rgb + g1 * .75 + g2 * .45
     out *= cl((TOTAL - t) / FADE_OUT)
-    noise = np.random.RandomState(fi).randint(-4, 5, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1).astype(np.float32)
+    noise = np.random.RandomState(fi).randint(-4, 5, (OH // (2 * SC), OW // (2 * SC), 1)).repeat(2 * SC, 0).repeat(2 * SC, 1).astype(np.float32)
     return np.clip(out + noise, 0, 255).astype(np.uint8).tobytes()
 
 if __name__ == '__main__':
     if len(sys.argv) > 2:
         for s in sys.argv[2].split(','):
-            Image.frombytes('RGB', (W, H), frame(int(float(s) * FPS))).save(f'{D}/prev_{s}.jpg', quality=85)
+            Image.frombytes('RGB', (OW, OH), frame(int(float(s) * FPS))).save(f'{D}/prev_{s}.jpg', quality=85)
         sys.exit()
     frames = range(int(round(TOTAL * FPS)))
     audio = f'{D}/voice.wav'
     if hasattr(MOD, 'sfx_events'):   # optional quiet SFX layer mixed under the voice (sfx.py)
         import sfx; audio = sfx.build(D, MOD.sfx_events(SCENES, TOTAL), TOTAL)
-    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OW}x{OH}', '-r', str(FPS), '-i', '-',
                            '-i', audio, '-af', 'apad,loudnorm=I=-14:TP=-1.5', '-shortest',
-                           '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
+                           '-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-profile:v', 'high', '-level', '5.2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                            '-movflags', '+faststart', f'{D}/out.mp4'], stdin=subprocess.PIPE)
     with Pool(4) as pool:
         for k, b in enumerate(pool.imap(frame, frames, chunksize=6)):

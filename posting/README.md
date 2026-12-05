@@ -8,3 +8,5 @@ Owned by the **Poster** role (see `TEAM.md`): when to post, captions, hashtags, 
 | `auto-posting-options.md` | Free/cheap ways to auto-post, what each needs from the owner, recommendation. |
 
 Videos live in `videos/ours/`. Results go to `analytics/tracker.csv` (Analytics role).
+
+**Owner rule:** every video's posting entry must name the exact TikTok sound to add (track name + artist) and a backup.

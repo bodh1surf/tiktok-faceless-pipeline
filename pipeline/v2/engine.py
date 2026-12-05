@@ -269,7 +269,7 @@ if __name__ == '__main__':
     audio = f'{D}/voice.wav'
     if hasattr(MOD, 'sfx_events'):   # optional quiet SFX layer mixed under the voice (sfx.py)
         import sfx; audio = sfx.build(D, MOD.sfx_events(SCENES, TOTAL), TOTAL)
-    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OW}x{OH}', '-r', str(FPS), '-i', '-',
+    ff = subprocess.Popen([__import__('shutil').which('ffmpeg') or __import__('imageio_ffmpeg').get_ffmpeg_exe(), '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OW}x{OH}', '-r', str(FPS), '-i', '-',
                            '-i', audio, '-af', 'apad,loudnorm=I=-14:TP=-1.5', '-shortest',
                            '-c:v', 'libx264', '-preset', __import__('os').environ.get('VM_PRESET', 'slow'), '-crf', '20', '-profile:v', 'high', '-level', '5.2', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                            '-movflags', '+faststart', f'{D}/out.mp4'], stdin=subprocess.PIPE)

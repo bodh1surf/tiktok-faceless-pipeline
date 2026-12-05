@@ -8,9 +8,9 @@
  "pitch": "+0Hz",
  "total": 70.2,
  "words": 191,
- "facts": "Ramsey Solutions National Study of Millionaires (2022, 10,000+ US millionaires): 79% received no inheritance; top jobs engineer, accountant, teacher; only 31% averaged $100k+/yr household income over their career; a third never earned six figures in any single year; 8 in 10 invested via employer 401(k). VERIFY figures before posting.",
+ "facts": "Ramsey Solutions National Study of Millionaires (10,000+ US millionaires, surveyed Nov 2017-Jan 2018): 79% received no inheritance; top jobs engineer, accountant, teacher (then management, attorney); 31% averaged $100k+/yr household income over their career; 1/3 never made six figures in any single year; 8 in 10 invested via employer 401(k). Car line is general advice, not from the study. Fact-checked: research/fact-checks/2026-12-05-overnight.md",
  "cover": "THEY DON'T LOOK RICH",
- "caption": "79% of millionaires inherited nothing. Most are engineers, accountants and teachers. #millionaire #money #wealth #investing #mindset",
+ "caption": "79% of millionaires inherited nothing. Their top jobs? Engineer, accountant, teacher. #millionaire #money #wealth #investing #mindset",
  "pin": "Did this surprise you? Which one? 👇",
  "sound": "Golden Eyes (slowed) or Inspiring Violins",
  "volume": "8-12%",
@@ -41,14 +41,14 @@
   },
   {
    "scene": "s05",
-   "text": "The most common jobs? Engineer. Accountant. Teacher.",
+   "text": "Their top jobs? Engineer. Accountant. Teacher.",
    "cap": "ENGINEER. ACCOUNTANT. *TEACHER.*",
    "gap": 0.6
   },
   {
    "scene": "s06",
-   "text": "Only about a third of them ever earned a hundred thousand dollars a year, on average, across their career.",
-   "cap": "ONLY *1 IN 3* EARNED $100K"
+   "text": "Only about a third of them averaged a hundred thousand dollars a year over their career.",
+   "cap": "ONLY *1 IN 3* AVERAGED $100K"
   },
   {
    "scene": "s07",

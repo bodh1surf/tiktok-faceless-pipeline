@@ -98,3 +98,57 @@ def door(ctx, x, y, w, h, open_, a=1., col=ACC):
 
 
 def mix_col(a, b, p): return tuple(lerp(x, y, cl(p)) for x, y in zip(a, b))
+
+# ---------- generic overnight-batch builders (2026-12-05) ----------
+def lab(ctx, s, x, y, a=1., col=WHITE, size=22, sp=6):        # small letter-spaced label
+    text_c(ctx, s, x, y, size, col, .7 * a, 'Inter ExtraBold', sp)
+
+def big(ctx, s, x, y, size=120, col=ACC, a=1., sp=2):            # Anton number/word
+    text_c(ctx, s, x, y, size, col, a, NUM, sp)
+
+def panel(ctx, x, y, w, h, title, val, a=1., col=WHITE, vcol=None, vsize=90):
+    if a <= 0: return
+    ctx.new_path(); rrect(ctx, x - w / 2, y - h / 2, w, h, 18); rgba(ctx, col, .9 * a); ctx.set_line_width(5); ctx.stroke()
+    lab(ctx, title, x, y - h / 2 + 52, a, col, 20)
+    big(ctx, val, x, y + h * .22, vsize, vcol or col, a)
+
+def check(ctx, x, y, a=1., s=22, col=ACC):
+    if a <= 0: return
+    ctx.new_path(); ctx.set_line_width(8); ctx.set_line_cap(cairo.LINE_CAP_ROUND); rgba(ctx, col, a)
+    ctx.move_to(x - s, y); ctx.line_to(x - s * .3, y + s * .7); ctx.line_to(x + s, y - s * .8); ctx.stroke()
+
+def tween(u, d, v0, v1, s0=.1, s1=.8, p=1.):                    # number rolling from v0 to v1 over part of the scene
+    return lerp(v0, v1, eio(seg(u, s0 * d if s0 < 1 else s0, s1 * d)) ** p)
+
+def dim(ctx, p):
+    if p > 0: rgba(ctx, (0, 0, 0), .45 * p); ctx.rectangle(-50, -50, W + 100, H + 100); ctx.fill()
+
+def curve(ctx, pts, cur, x0, x1, y0, y1, xmax, ymax, col=ACC, a=1., lw=8, fill=True, dots=()):
+    """Draw f(x) for x in [0, cur]; pts is a function x -> y. Returns the tip (px, py)."""
+    def px(x): return lerp(x0, x1, x / xmax)
+    def py(v): return lerp(y0, y1, v / ymax)
+    ctx.new_path(); ctx.set_line_width(lw); rgba(ctx, col, a)
+    for i in range(121):
+        x = cur * i / 120; (ctx.move_to if i == 0 else ctx.line_to)(px(x), py(pts(x)))
+    ctx.stroke()
+    if fill:
+        ctx.new_path(); ctx.move_to(px(0), y0)
+        for i in range(121): x = cur * i / 120; ctx.line_to(px(x), py(pts(x)))
+        ctx.line_to(px(cur), y0); ctx.close_path()
+        g = cairo.LinearGradient(0, y1, 0, y0); g.add_color_stop_rgba(0, *col, .2 * a); g.add_color_stop_rgba(1, *col, .02 * a); ctx.set_source(g); ctx.fill()
+    return px(cur), py(pts(cur))
+
+def axes(ctx, x0, x1, y0, y1, a=.5):
+    line(ctx, x0, y0, x1 + 40, y0, 4, WHITE, a); line(ctx, x0, y0, x0, y1 - 40, 4, WHITE, a)
+
+def standard_sfx(scenes, ticks=(), pops=(), impacts=()):
+    """whoosh on every scene change + ticks while numbers roll in the named scenes + pops/impacts at (scene, frac)."""
+    ev = []; by = {s['name']: s for s in scenes}
+    for i, s in enumerate(scenes):
+        if 0 < i < len(scenes) - 1: ev.append((s['a'] + .02, 'whoosh', .8))
+    for name in ticks:
+        s = by[name]; tt = s['a'] + .1
+        while tt < s['a'] + (s['b'] - s['a']) * .8: ev.append((tt, 'tick', .8)); tt += .09
+    for name, f in pops: s = by[name]; ev.append((s['a'] + (s['b'] - s['a']) * f, 'pop', 1))
+    for name, f in impacts: s = by[name]; ev.append((s['a'] + (s['b'] - s['a']) * f, 'impact', .9))
+    return ev

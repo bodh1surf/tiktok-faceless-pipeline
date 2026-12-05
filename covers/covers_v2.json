@@ -1,0 +1,146 @@
+[
+  {
+    "id": "best01-A-film-still",
+    "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
+    "frame": "covers/stills/best01-20s.png",
+    "crop": {
+      "fx": 0.499,
+      "fy": 0.815,
+      "px": 0.34,
+      "py": 0.8,
+      "h": 0.78
+    },
+    "items": [
+      {
+        "text": "MONEY MATH — 01",
+        "x": 64,
+        "y": 300,
+        "size": 22,
+        "track": 4,
+        "col": "grey"
+      },
+      {
+        "text": "NET WORTH · 30 YRS",
+        "x": 1016,
+        "y": 560,
+        "size": 24,
+        "track": 5,
+        "col": "grey",
+        "align": "right"
+      },
+      {
+        "kind": "line",
+        "x0": 640,
+        "x1": 1016,
+        "y": 585,
+        "col": "grey",
+        "a": 0.5
+      },
+      {
+        "text": "$472,000",
+        "x": 1016,
+        "y": 710,
+        "size": 118,
+        "weight": "xbold",
+        "col": "green",
+        "align": "right"
+      }
+    ]
+  },
+  {
+    "id": "best01-B-editorial-number",
+    "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
+    "frame": "covers/stills/best01-20s.png",
+    "crop": {
+      "fx": 0.499,
+      "fy": 0.815,
+      "px": 0.72,
+      "py": 0.86,
+      "h": 1.0,
+      "dim": 0.15
+    },
+    "items": [
+      {
+        "text": "MONEY MATH — 01",
+        "x": 64,
+        "y": 300,
+        "size": 22,
+        "track": 4,
+        "col": "grey"
+      },
+      {
+        "text": "YOUR NEXT RAISE",
+        "x": 52,
+        "y": 520,
+        "size": 28,
+        "track": 6,
+        "col": "white"
+      },
+      {
+        "text": "472K",
+        "x": 30,
+        "y": 920,
+        "size": 480,
+        "weight": "xbold",
+        "col": "green"
+      },
+      {
+        "text": "$5,000/YR × 30 YRS @ 7%",
+        "x": 52,
+        "y": 1000,
+        "size": 24,
+        "track": 3,
+        "col": "grey"
+      }
+    ]
+  },
+  {
+    "id": "best01-C-price-tags",
+    "video": "videos/ours/flagship/best01-your-raise-472k.mp4",
+    "frame": "covers/stills/best01-20s.png",
+    "crop": {
+      "fx": 0.499,
+      "fy": 0.815,
+      "px": 0.5,
+      "py": 0.8,
+      "h": 0.85
+    },
+    "items": [
+      {
+        "text": "MONEY MATH — 01",
+        "x": 64,
+        "y": 300,
+        "size": 22,
+        "track": 4,
+        "col": "grey"
+      },
+      {
+        "kind": "tag",
+        "text": "RAISE  +$5,000/YR",
+        "x": 64,
+        "y": 720,
+        "size": 30,
+        "col": "white",
+        "to": [
+          520,
+          880
+        ]
+      },
+      {
+        "kind": "tag",
+        "text": "$472,000 · 30 YRS",
+        "x": 1016,
+        "y": 1290,
+        "size": 34,
+        "weight": "bold",
+        "col": "green",
+        "fill": true,
+        "align": "right",
+        "to": [
+          575,
+          1330
+        ]
+      }
+    ]
+  }
+]

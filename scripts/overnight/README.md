@@ -28,7 +28,7 @@ o01-o09 = the requested 9 (7 Ava, 2 Emma). o10-o11 are extras if there's time. o
 |---|---|---|---|---|
 | o01 | Why a $5,000 credit card bill costs $13,700. Pay more than the minimum. #creditcard #debt #money #personalfinance #financetips | Tuesday (particles super slowed) | 8-12% | What's the highest interest rate you've ever paid? |
 | o02 | How much do you need to retire? Your yearly spending x 25. #retireearly #fire #money #investing #financialfreedom | Inspiring Violins (Tuesday) | 8-12% | What's your number? |
-| o03 | 79% of millionaires inherited nothing. Most are engineers, accountants and teachers. #millionaire #money #wealth #investing #mindset | Golden Eyes slowed (Inspiring Violins) | 8-12% | Did this surprise you? |
+| o03 | 79% of millionaires inherited nothing. Their top jobs? Engineer, accountant, teacher. #millionaire #money #wealth #investing #mindset | Golden Eyes slowed (Inspiring Violins) | 8-12% | Did this surprise you? |
 | o04 | The richest person you know works fewer hours than you. Here's why. #money #passiveincome #investing #wealth #mindset | Tuesday (Golden Eyes slowed) | 8-12% | How many "workers" have you hired? |
 | o05 | Your coffee isn't why you're broke. Housing, car and food are ~60% of spending. #money #budgeting #personalfinance #saving #financetips | particles super slowed (Tuesday) | 8-12% | Which of the big three costs you most? |
 | o06 | Same team. Same bad month. Two very different bosses. #leadership #boss #work #mindset #career | Inspiring Violins ("I'm With You" slowed edit) | 8-12% | Boss one or boss two? |
@@ -39,7 +39,7 @@ o01-o09 = the requested 9 (7 Ava, 2 Emma). o10-o11 are extras if there's time. o
 | o11 | Scientists dropped 17,000 wallets. The ones with money came back MORE. #psychology #honesty #experiment #humanity #mindset | particles super slowed (Inspiring Violins) | 8-12% | Would you give it back? |
 
 ## Facts to double-check before posting
-Sources are in each file's `facts`. Most need care: **o03** (Ramsey 2022 millionaire study figures, check them) and **o09** (Gollwitzer 2009, 33 vs 45 min, "New York University"). All money maths are illustrative and not financial advice.
+Sources are in each file's `facts`. o03 and o09 were fact-checked and fixed (2026-12-05, `research/fact-checks/2026-12-05-overnight.md`): o09 now uses the real 28 vs 39 min figures. All money maths are illustrative and not financial advice.
 
 ## Pronunciation flags (listen after TTS)
 - Numbers are spelled out in `text` on purpose. "live" (verb) was removed everywhere except o02 "to live" (covered by `pronunciations.json`).

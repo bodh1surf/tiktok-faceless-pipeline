@@ -1,12 +1,20 @@
 # Covers (Cover Designer)
 
-Big-title cover images so the TikTok profile grid reads as a series. Emerald theme from `research/style-guide.md`.
+Cover images (1080x1920) so the TikTok profile grid reads as a series. Rules come from `research/covers/README.md`.
 
-- `make_cover.py` — renders 1080x1920 PNG covers (Anton title, Montserrat over-line, green glow, spotlight "you" figure, grain).
-- `covers.json` — one entry per video: id, video path, series name, episode number, title lines (`[text, "white"|"green", size]`), tagline.
-- `out/` — rendered covers, named after the video id.
+## Current style (v2, 2026-12-05)
+Film still from the video (clean 4K frame, captions off), cropped 9:16 like an editorial poster. One hero number in emerald, tiny JetBrains Mono labels, sharp hairline tags, a fixed series mark top-left ("MONEY MATH — 01"), grain + vignette. **No** pills, rounded boxes, centred Anton headlines, glow on text, or second accent. Everything inside the grid-safe box y 240-1680.
 
-Run: `python covers/make_cover.py covers/covers.json [id]` (needs pycairo, pillow, numpy; fonts in `pipeline/v2/fonts/` installed to the system, e.g. `~/.fonts`).
+Three layouts to rate (best01 samples in `out/`, side by side in `out/best01-variants-sheet.jpg`):
+- **A film still:** figure off-centre, small label + "$472,000".
+- **B editorial number:** giant cropped "472K", tiny labels, small figure.
+- **C price tags:** two sharp mono tags with leader lines, no headline.
 
-Layout rule: the profile grid shows about the centre 3:4 (y 240-1680), so every element stays inside it.
-Status: sample #01 (best01) made 2026-12-05, awaiting owner feedback. Not uploaded to TikTok.
+## Files
+- `make_cover_v2.py` + `covers_v2.json` — current generator; one JSON entry per cover (frame, crop, text items, tags, lines).
+- `grab_frame.py` — renders a clean 4K still from a `pipeline/v2/<video>` dir with captions off: `python covers/grab_frame.py best01 20 covers/stills/best01-20s.png`.
+- `stills/` — source frames. `fonts/` — JetBrains Mono (OFL). Install to `~/.fonts` before rendering.
+- `out/` — rendered covers, named `<video id>-<variant>.png`.
+- `rejected/` — v1 (big Anton headline, pill badge, rounded figures): owner called it AI slop. `make_cover.py` is that v1 generator, kept for reference only.
+
+Run: `python covers/make_cover_v2.py covers/covers_v2.json [id-prefix]` (needs pycairo, pillow, numpy).

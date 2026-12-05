@@ -82,6 +82,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 | `posting/` | Post Scheduler role: test schedule (UK times, captions, hashtags, sounds), auto-posting options, `tiktok_api/` drafts uploader. |
 | `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
 | `research/` | Researcher role. **`research/style-guide.md` = visual/audio spec for every video.** Also competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
+| `brand/` | Profile picture + bio. |
 | `covers/` | Cover Designer role: series cover images (`make_cover.py`, `covers.json`, `out/`). |
 | `analytics/` | Posted-video tracker, stats puller/scorer, weekly analytics bot (`bot.py`, trend chart `trend.svg`, `report.md`), winner/loser and spam/drop rules. |
 | `docs/pipeline-notes.md` | Tooling constraints and environment notes. |
@@ -120,7 +121,8 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 
 ## 2026-12-05 · Cover Designer: series covers
 - New role **Cover Designer** (owns `covers/`). Makes a big-title 1080x1920 cover per video so the profile grid looks like a series; emerald theme; posts nothing.
-- Sample #01 for best01 ("Money Math #01 · Your next raise is worth $472K"): `covers/out/best01-your-raise-472k.png`. Awaiting owner feedback before making the rest.
+- v1 sample rejected by owner as "AI slop" (moved to `covers/rejected/`). v2 style from `research/covers/`: film-still frame + one mono hero number, sharp tags, no pills. 3 best01 variants (A film still / B editorial number / C price tags) in `covers/out/` for owner to rate. Covers for the overnight batch (o01-o09) follow as Video Maker commits them.
+- Brand: new TikTok pfp + bio "the math nobody showed you." set live on @xnqds (owner allowed pfp + bio only). Files in `brand/`.
 
 ## 2026-12-05 · Video Maker: hook test planned
 `scripts/hook-tests/best01/`: 3 first lines for the flagship (A big number = control, B loss "could cost you", C curiosity "?"). Post A first, then B 3-4 days later, C only if B doesn't win. Winner = +5 pts on 2-3 s retention at 48 h. No renders until owner says go.

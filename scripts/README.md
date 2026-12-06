@@ -2,6 +2,8 @@
 
 Owned by the **Scriptwriter** role (see `TEAM.md`). Video scripts ready for the Video Maker.
 
+**Read `WRITING-RULES.md` before writing any script** (discplined.mind hook formula + standing rules).
+
 Each batch folder holds one pipeline-ready `*.json` per video (same format as `pipeline/v2/vNN/script.json`:
 `text` = spoken line, `cap` = on-screen caption with `*gold*` words, `gap` = pause after the line) plus a
 `README.md` with the TikTok caption, hashtags, sound, fact sources and pronunciation flags.

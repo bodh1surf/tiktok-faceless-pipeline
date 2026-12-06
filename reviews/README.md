@@ -40,6 +40,7 @@ Raw numbers: `data/`.
 | b03 same-friends | 1 | DENIED | 8 | batch-04/b03.md |
 | b03 same-friends | 2 | **APPROVED** | 8.5 | batch-04/b03-r2.md |
 | b04 never-ready | 1 | DENIED | 7.5 | batch-04/b04.md |
+| b05 house-twice | 1 | DENIED | 8 | batch-04/b05.md |
 | o06 two-bosses | 3 | DENIED | 8.5 | overnight/o06-r3.md |
 | o06 two-bosses | 4 | APPROVED | 8.5 | overnight/o06-r4.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |

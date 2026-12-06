@@ -22,7 +22,11 @@
    "cap": "YOU'LL *WISH* YOU STARTED",
    "word": "WISH",
    "diagram": "older grey figure looking back along a timeline at a younger white figure",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    8,
+    4
+   ]
   },
   {
    "scene": "s02",
@@ -30,7 +34,12 @@
    "cap": "EVERYONE NEEDS *TIME*",
    "word": "OKAY",
    "diagram": "hourglass, sand falling slowly; tag THAT'S OKAY",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    3,
+    3,
+    4
+   ]
   },
   {
    "scene": "s03",
@@ -51,7 +60,6 @@
    "scene": "s05",
    "text": "That's what you said last year.",
    "cap": "THAT'S WHAT YOU SAID *LAST YEAR.*",
-   "word": "LAST YEAR",
    "diagram": "full-screen text only, no visuals",
    "gap": 0.8,
    "punch": true
@@ -83,7 +91,11 @@
    "text": "Nobody's going to give you a warning before they're gone.",
    "cap": "NO *WARNING.*",
    "diagram": "dots go dark row by row",
-   "gap": 0.6
+   "gap": 0.6,
+   "split": [
+    5,
+    5
+   ]
   },
   {
    "scene": "s10",
@@ -111,7 +123,12 @@
    "text": "The older you is watching right now. Don't make them watch you wait.",
    "cap": "DON'T MAKE THEM *WATCH YOU WAIT.*",
    "word": "WAIT",
-   "diagram": "older figure at the end of the timeline, looking back at you"
+   "diagram": "older figure at the end of the timeline, looking back at you",
+   "split": [
+    3,
+    4,
+    6
+   ]
   }
  ],
  "floor": "dots",

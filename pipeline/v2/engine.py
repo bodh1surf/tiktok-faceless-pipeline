@@ -243,7 +243,7 @@ def caption(ctx, sc, u, instant=False):
 # ---------- loading ----------
 D = _D
 S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
-SCENES = [dict(name=l['scene'], cap=l['cap'], text=l.get('text', ''), a=t['start'], b=t['next'], vend=t['end'], word=l.get('word'), punch=l.get('punch'), nocap=l.get('nocap')) for l, t in zip(S['lines'], T)]
+SCENES = [dict(name=l['scene'], cap=l['cap'], text=l.get('text', ''), a=t['start'], b=t['next'], vend=t['end'], word=l.get('word'), punch=l.get('punch'), nocap=l.get('nocap'), split=l.get('split')) for l, t in zip(S['lines'], T)]
 # Exact caption timing (2026-12-05): each caption word pops in when its word is spoken (words.py -> words.json).
 # CAP_LEAD starts the pop slightly early so the word is fully on screen as it is heard.
 CAP_LEAD = _CFG.get('cap_lead', 0.05); CAP_POP = _CFG.get('cap_pop', 0.12)
@@ -307,7 +307,7 @@ def _split(c, mx):
     best = None
     def bad(ch):   # Reviewer N5: never end on a glue word or an adjective; avoid starting on glue
         e = _words.norm(ch[-1]['t']); b0 = _words.norm(ch[0]['t'])
-        return (2 if b0 in _GLUE and b0 not in ('you', 'not', 'the', 'a', 'an', 'your', 'their', 'his', 'her', 'my') else 0) + (6 if e in _GLUE or e in _ADJ or e in ('who\'d', 'whod', 'who\'ll', 'wholl', 'about', 'than', 'like', 'into', 'onto', 'over', 'these', 'those', 'this', 'he', 'she', 'they', 'we', 'i', 'do', 'does', 'so', 'but', 'if', 'when', 'what', 'how', 'just', 'can', 'will', 'would') or e.endswith(('ican', 'ful', 'ous', 'ive')) else 0) + abs(len(ch) - 3) * .3
+        return (2 if b0 in _GLUE and b0 not in ('you', 'not', 'the', 'a', 'an', 'your', 'their', 'his', 'her', 'my') else 0) + (6 if e in _GLUE or e in _ADJ or e in ('that\'s', 'thats', 'who\'d', 'whod', 'who\'ll', 'wholl', 'about', 'than', 'like', 'into', 'onto', 'over', 'these', 'those', 'this', 'he', 'she', 'they', 'we', 'i', 'do', 'does', 'so', 'but', 'if', 'when', 'what', 'how', 'just', 'can', 'will', 'would') or e.endswith(('ican', 'ful', 'ous', 'ive')) else 0) + abs(len(ch) - 3) * .3
     import itertools
     for cuts in (cu for k in range(-(-n // (mx + 2)), -(-n // mx) + 1) for cu in itertools.combinations(range(2, n - 1), k - 1)):
         k = len(cuts) + 1
@@ -339,15 +339,22 @@ def _chunks(sc, wl):
         if merged and not merged[-1][-1]['end'] and len(merged[-1]) + len(c) <= mx and (len(c) <= 2 or len(merged[-1]) <= 2): merged[-1] = merged[-1] + c
         else: merged.append(c)
     out = []
+    if sc.get('split'):                        # per-line override from script.json: "split": [8, 4] = chunk sizes in spoken words
+        k = 0
+        for n in sc['split']: out.append(items[k:k + n]); k += n
+        if k < len(items): out.append(items[k:])
+        merged = []
     for ci, c in enumerate(merged):            # then balanced chunks of <= mx words (hook: one long line, Reviewer b02 (4))
         out += _split(c, 7 if (first_line and ci == 0) else mx)
     if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5 and not out[-2][-1]['end'] and not out[-1][0]['t'][:1].isdigit() and not out[-1][0]['t'][:1] == '$': last = out.pop(); out[-1] += last   # no orphan last word
     sc_len = sc['vend'] - sc['a']
     def _dur(j): return (out[j + 1][0]['s'] if j + 1 < len(out) else sc_len) - out[j][0]['s']
     j = 0
-    while len(out) > 1 and j < len(out):       # Reviewer o06 r4: no flash chunks; anything on screen < 0.7 s merges into a neighbour
+    while len(out) > 1 and j < len(out) and not sc.get('split'):       # Reviewer o06 r4: no flash chunks; anything on screen < 0.7 s merges into a neighbour
         if _dur(j) < 0.7:
-            nb = j + 1 if j + 1 < len(out) and (j == 0 or len(out[j + 1]) <= len(out[j - 1])) else j - 1
+            cand = [k for k in (j - 1, j + 1) if 0 <= k < len(out)]
+            ok = [k for k in cand if not out[min(j, k)][-1]['end']] or cand   # prefer not to merge across a sentence end
+            nb = min(ok, key=lambda k: len(out[k]))
             a_, b_ = min(j, nb), max(j, nb)
             if len(out[a_]) + len(out[b_]) <= mx + 3: out[a_:b_ + 1] = [out[a_] + out[b_]]; j = max(0, a_ - 1); continue
         j += 1

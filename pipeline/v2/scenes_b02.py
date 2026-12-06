@@ -18,7 +18,8 @@ def hourglass(ctx, x, y, s, p, t, a=1.):
     top = (1 - p) * h * .9; bot = p * h * .9
     ctx.move_to(x - w * top / h, y - top); ctx.line_to(x + w * top / h, y - top); ctx.line_to(x, y - 6); ctx.close_path(); rgba(ctx, ACC, .9 * a); ctx.fill()
     ctx.move_to(x - w * bot / h, y + h); ctx.line_to(x + w * bot / h, y + h); ctx.line_to(x, y + h - bot); ctx.close_path(); ctx.fill()
-    for k in range(6): ctx.arc(x, y + (t * 300 + k * 37) % (h - bot), 3, 0, 7); ctx.fill()
+    line(ctx, x, y, x, y + h - bot, 3, ACC, .7 * a)   # Reviewer b02 r2 (4): visible sand stream
+    for k in range(10): ctx.arc(x + 2 * math.sin(t * 9 + k), y + (t * 300 + k * 23) % max(1, h - bot), 4, 0, 7); ctx.fill()
 
 def page(ctx, x, y, yr, a=1., stamp=0., flip=0.):
     if a <= 0: return
@@ -34,8 +35,7 @@ def dots(ctx, fill, a=1., dark_rows=0., one=0.):
     n = cols * rows; nf = int(n * fill)
     for i in range(n):
         r, c = divmod(i, cols)
-        if r < dark_rows * rows: continue
-        ctx.rectangle(x0 + c * s, y0 + r * s * .75, 9, 9)
+        ctx.rectangle(x0 + c * s, y0 + r * s * .75, 9, 9)   # dark days stay as dim tiles (grid never empties)
     rgba(ctx, WHITE, .16 * a); ctx.fill()
     if nf:
         for i in range(nf):
@@ -53,7 +53,9 @@ def sc_hook(ctx, u, d, t):
     q = eo(seg(u, 0, .6)); arrow(ctx, old - 90, 520, x + 120, 520, q, .5 * q, WHITE, 4, 18)
 
 def sc_s02(ctx, u, d, t):
-    floor(ctx, t, .5); hourglass(ctx, 1200, 560, 1.1, .2 + .1 * u / d, t)
+    floor(ctx, t, .5)
+    ctx.save(); ctx.translate(1200, 560); ctx.rotate(.04 * math.sin(t * 1.6)); ctx.translate(-1200, -560)
+    hourglass(ctx, 1200, 560, 1.1, .1 + .55 * eio(u / d), t); ctx.restore()
     you(ctx, 600, t, breathe(STAND, t), h=260)
 
 def sc_s03(ctx, u, d, t):
@@ -69,9 +71,8 @@ def sc_s04(ctx, u, d, t):
     page(ctx, CX, 540, 2026 if f < .5 else 2027, 1, 0, f)
     you(ctx, 520, t, mix(STAND, SHRUG, eo(seg(u, 0, .6))), h=240, light=False)
 
-def sc_s05(ctx, u, d, t):   # punch line + small visual under it
-    q = eo(seg(u, .2, .7)); page(ctx, 1400, 800, 2025, q * .8, eo(seg(u, d * .4, d * .6)))
-    person(ctx, 520, 200, breathe(SHRUG, t), t, q, ACC, yg=900)
+def sc_s05(ctx, u, d, t):   # Reviewer b02 r2 (2): punch line alone, full screen, nothing behind it
+    pass
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t, .5)
@@ -79,17 +80,18 @@ def sc_s06(ctx, u, d, t):
         x = 700 + i * 520; q = eo(seg(u, i * d * .3, i * d * .3 + .4))
         page(ctx, x, 540, yr, q, eo(seg(u, i * d * .3 + .35, i * d * .3 + .6)))
 
-def sc_s07(ctx, u, d, t):
-    dots(ctx, eio(seg(u, d * .3, d * .95)))
-    big(ctx, f'{3650 * eio(seg(u, d * .3, d * .95)):,.0f}', 1715, 590, 90, ACC); lab(ctx, 'DAYS', 1715, 650, 1)
+def sc_s07(ctx, u, d, t):   # Reviewer b02 r2 (6): grid + counter fully gone before BLINK enters
+    f = eio(seg(u, d * .3, d * .85)); a = 1 - eo(seg(u, d - .45, d - .1))
+    dots(ctx, f, a)
+    big(ctx, f'{3650 * f:,.0f}', 1715, 590, 90, ACC, a); lab(ctx, 'DAYS', 1715, 650, a)
 
 def sc_s08(ctx, u, d, t):
     floor(ctx, t, .5); p = eio(seg(u, .1, d * .8)); timeline(ctx, prog=p)
     x = lerp(TL0, TL1, p); person(ctx, x, lerp(250, 235, p), walk_pose(t * 8, 20) if p < .99 else mix(STAND, SLUMP, .4), t, 1, mix_col(ACC, GREYF, p))
     big(ctx, str(int(lerp(25, 35, p))), x, 470, 90, mix_col(ACC, WHITE, p))
 
-def sc_s09(ctx, u, d, t):
-    dots(ctx, 1, 1, eio(seg(u, .1, d * .9)))
+def sc_s09(ctx, u, d, t):   # Reviewer b02 r2 (3): days go dark row by row, grid never empties
+    dots(ctx, 1, 1, eio(seg(u, .1, d - .2)))
 
 def sc_s10(ctx, u, d, t):   # Reviewer b02 (1): a real visual: path of grey days, one lights up, you step onto it
     floor(ctx, t, .5); line(ctx, 300, YG, 1620, YG, 6, WHITE, .3)
@@ -106,6 +108,7 @@ def clock2(ctx, x, y, r, q, a=1.):
 def sc_s11(ctx, u, d, t):
     floor(ctx, t, .5); q = eio(seg(u, .2, d * .6)); clock2(ctx, 1240, 520, 200, q)
     big(ctx, f'{10 * q:.0f} MIN', 1240, 830, 90, ACC); you(ctx, 560, t, mix(STAND, POINT, q), h=260)
+    r = math.radians(t * 240); line(ctx, 1240, 520, 1240 + 170 * math.sin(r), 520 - 170 * math.cos(r), 5, WHITE, .9)   # Reviewer b02 r2 (4): hand keeps sweeping
 
 def sc_s12(ctx, u, d, t):
     floor(ctx, t, .5); p = eio(seg(u, .2, d * .8))
@@ -116,7 +119,8 @@ def sc_s12(ctx, u, d, t):
         k = (p - .4) / .6; x = lerp(800, 1560, k); yg = YG - (YG - 560) * (k ** 1.3)
     person(ctx, x, 250, walk_pose(t * 6, 20) if p < 1 else ARMSUP, t, 1, ACC, refl=False, yg=yg)
 
-def sc_end(ctx, u, d, t):
+def sc_end(ctx, u, d, t):   # Reviewer b02 r2 (4): slow push-in + sway
+    z = 1 + .08 * eio(u / d); ctx.translate(CX, CY); ctx.scale(z, z); ctx.rotate(.008 * math.sin(t * 1.3)); ctx.translate(-CX, -CY)
     floor(ctx, t, .5); timeline(ctx)
     person(ctx, 1440, 250, mix(STAND, SLUMP, .4), t, 1, GREYF); you(ctx, 520, t, breathe(STAND, t), h=250)
     q = eo(seg(u, d * .3, d * .5)); arrow(ctx, 1350, 520, 640, 520, q, .5 * q, WHITE, 4, 18)

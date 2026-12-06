@@ -120,7 +120,7 @@ def mix_col(a, b, p): return tuple(lerp(x, y, cl(p)) for x, y in zip(a, b))
 
 # ---------- generic overnight-batch builders (2026-12-05) ----------
 def lab(ctx, s, x, y, a=1., col=WHITE, size=22, sp=6):        # label: Reviewer E3, >= 30 px so it reads on a phone
-    text_c(ctx, s, x, y, max(30, size * 1.4), col, .85 * a, 'Inter ExtraBold', min(sp, 3))
+    text_c(ctx, s, x, y, max(34, size * 1.4), col, .85 * a, 'Inter ExtraBold', min(sp, 3))   # Reviewer o02 r2: key labels >= 34 px
 
 def big(ctx, s, x, y, size=120, col=ACC, a=1., sp=2):            # Anton number/word
     text_c(ctx, s, x, y, size, col, a, NUM, sp)

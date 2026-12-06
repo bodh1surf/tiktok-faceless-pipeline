@@ -63,12 +63,12 @@ def life_bar(ctx, used, a=1.):
     rrect(ctx, x, y, w, h, 18); rgba(ctx, WHITE, .1 * a); ctx.fill()
     rrect(ctx, x, y, w * .9 * used, h, 18); rgba(ctx, GREYF, .8 * a); ctx.fill()
     rrect(ctx, x + w * .9, y, w * .1, h, 12); rgba(ctx, ACC, .9 * a); ctx.fill()
-    lab(ctx, 'ALL YOUR TIME WITH THEM', CX, y - 30, a); lab(ctx, 'BY 18', x + w * .9 * used, y + h + 44, a * used)
-    lab(ctx, 'WHAT\'S LEFT', x + w * .95, y + h + 44, a, ACC, 18)
+    lab(ctx, 'ALL YOUR TIME WITH THEM', CX - 150, y - 30, a); lab(ctx, 'BY 18', x + w * .9 * used, y + h + 44, a * used)
+    lab(ctx, 'WHAT\'S LEFT', x + w * .95, y - 30, a, ACC, 18)   # Reviewer o08 r2: above the bar, never under BY 18
 
 def sc_s09(ctx, u, d, t):
     floor(ctx, t, .6); u_ = eio(seg(u, d * .2, d * .7)); life_bar(ctx, u_)
-    big(ctx, f'{90 * u_:.0f}%', 300 + 1320 * .45 * u_, 500, 80, WHITE, eo(u_ * 3)); lab(ctx, 'ALREADY USED · TIM URBAN', CX, 860, eo(seg(u, d * .6, d * .8)))
+    big(ctx, f'{90 * u_:.0f}%', 300 + 1320 * .45 * u_, 400, 80, WHITE, eo(u_ * 3))   # Reviewer o08 r2: 90 px above the label; lab(ctx, 'ALREADY USED · TIM URBAN', CX, 860, eo(seg(u, d * .6, d * .8)))
 
 def sc_imagine(ctx, u, d, t):
     floor(ctx, t); spot(ctx, 700, 1); person(ctx, 700, 300, THINK, t, 1, ACC); icon(ctx, 'phone', 760, 610, .9, 1, ACC)

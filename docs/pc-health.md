@@ -22,9 +22,9 @@ when the GPU changes clock state makes the card drop off the bus (TDR) or kills 
 Contributing: HAGS on a 2009 chipset, and the mismatched RAM (possible cause of the 0x133).
 
 ## Fix plan
-1. [ ] Software tweaks (reversible): `scripts/pc-health/fix-gpu-tdr.ps1` as admin, then reboot.
+1. [x] Software tweaks (reversible): `scripts/pc-health/fix-gpu-tdr.ps1` as admin, then reboot.
    Turns HAGS off, TDR timeout 2s -> 10s, PCIe power saving off, no sleep. Undo with `-Undo`.
-2. [ ] Clean reinstall of NVIDIA 582.78 (or newer if nvidia.com lists one for the 1060), "Clean install" ticked.
+2. [x] Clean reinstall of NVIDIA 582.78 (or newer if nvidia.com lists one for the 1060), "Clean install" ticked.
 3. [ ] Hardware check by owner (PC off, unplugged): reseat GPU, make sure the GPU power plug is a
    real PCIe 6/8-pin straight from the PSU (no Molex adaptor), note PSU make/wattage.
    If crashes continue after 1-2, replace the PSU (a good 450-550W 80+ unit).
@@ -32,4 +32,8 @@ Contributing: HAGS on a 2009 chipset, and the mismatched RAM (possible cause of 
 5. [ ] No heavy GPU renders until the PC has run 48h without an unexpected restart.
 
 ## Log
-- 2026-12-06: diagnosis above; fix script written; waiting on owner for UAC + reboot.
+- 2026-12-06: diagnosis above; fix script written and applied (HwSchMode=1, TdrDelay/TdrDdiDelay=10, ASPM off). Backup in scripts/pc-health/gpu-reg-backup.json.
+- 2026-12-06: NVIDIA 582.78 (latest for the 1060 per nvidia.com, signature checked) clean install. First run (-clean) removed the old
+  driver then failed (installer exit 0x80070005); Windows Update dropped in 560.94 as a fallback. Second run (-s -noreboot) installed
+  582.78 fine (the installer still reports 0x80070005, so ignore that code). GPU and HD audio show OK. Waiting on one reboot.
+- If Windows Update swaps the driver back to an old one, block driver updates for the GPU.

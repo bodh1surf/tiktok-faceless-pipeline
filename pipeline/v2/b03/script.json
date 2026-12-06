@@ -85,7 +85,12 @@
    "text": "Real friends don't need you to stay small so they can feel comfortable.",
    "cap": "REAL FRIENDS DON'T NEED YOU *SMALL*",
    "word": "SMALL",
-   "diagram": "your glowing figure grows taller; grey circle looks up"
+   "diagram": "your glowing figure grows taller; grey circle looks up",
+   "split": [
+    5,
+    3,
+    5
+   ]
   },
   {
    "scene": "s10",

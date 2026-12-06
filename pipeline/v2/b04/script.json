@@ -30,7 +30,11 @@
    "cap": "*WAIT* FOR IT.",
    "word": "WAIT",
    "diagram": "figure sits down at the start line; tag THAT'S FINE",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    3,
+    3
+   ]
   },
   {
    "scene": "s03",

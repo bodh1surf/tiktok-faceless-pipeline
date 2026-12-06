@@ -1,5 +1,7 @@
 # Style guide: what a winning video is made of (Researcher, 2026-12-05)
 
+> **2026-12-06 (owner):** green #2BD97C is no longer the fixed channel theme. We now A/B colour schemes (black/white, white/grey, black/red, white/red, ...). Pick per video with `"theme"` in script.json. No more Blender/3D for now (2D won clearly).
+
 The one-page spec for Scriptwriter and Video Maker. Built from the 23 reference clips
 (`reference-breakdown.md`, `visual-study/`), the 8-account competitor study (`competitor-report.md`)
 and web research (`trends-2026-12.md`). Where a point is my judgement rather than measured, it says so.
@@ -11,6 +13,8 @@ Example stills: `screenshots/` (numbers below like [01] point to them).
 ![Overview of key looks](screenshots/00-overview.jpg)
 
 ## 1. Format
+
+> **2026-12-06 (owner):** green #2BD97C is no longer the fixed channel theme. We now A/B colour schemes (black/white, white/grey, black/red, white/red, ...). Pick per video with `"theme"` in script.json. No more Blender/3D for now (2D won clearly).
 - **Owner standard 2026-12-05: render 4K (3840x2160) at 60 fps** (engine default; `"scale": 1, "fps": 30` in script.json for quick tests). 16:9. 22 of 23 references are 16:9. Vertical only for a full 3D "Richard"-type series built for 9:16.
 - **Length:** explainers 70-79 s performed best (`deep-dive/` §8); 62-80 s (must be >60 s for Creator Rewards); hype 20-35 s (reach, not pay). Most references are 63-75 s.
 - **Never letterbox** a 16:9 video inside a 9:16 frame.

@@ -161,3 +161,8 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - Full 61.4 s 3D version of o09 "Stop telling people your plans": `videos/ours/overnight/o09-3d-go-quiet.mp4` (1080p60, 9.2 MB). Handed to the overnight batch as the o09-3d A/B against the 2D o09.
 - Rendered with Eevee on the owner's PC GTX 1060 (~2 s/frame, ~80 min for 3684 frames). Master stays on the PC: `renders\o09-3d\o09-3d-go-quiet-master.mp4`. Code: `pipeline/blender/` (kit3d.py, o09_go_quiet.py, finish_video.py).
 - Known nit: the second ("kept quiet") bar shows as a flat slab before it grows (around 20 s). Fix next time by hiding bars until they start growing.
+
+## 2026-12-06 · Owner feedback on the overnight batch
+- **2D beats 3D by a lot.** Blender figures look blocky/basic with little animation; only the rising 28-vs-39 chart worked. **No more Blender videos for now.** Researcher checks whether any good 3D accounts exist; if not, drop 3D.
+- **Green is no longer the fixed theme.** Next videos test colour schemes to see what performs: black/white, white/grey, black/red, white/red and others. `engine.py` now takes `"theme"` in script.json (`green`, `mono`, `red`, `grey`, all dark backgrounds); light/white-background themes still need building (inverted ink, no glow).
+- Don't make new videos until the owner says.

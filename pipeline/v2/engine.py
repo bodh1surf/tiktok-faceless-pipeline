@@ -17,7 +17,11 @@ _C0 = json.load(open(f'{_D}/script.json')) if _D else {}
 FPS = _C0.get('fps', 60); SC = int(__import__('os').environ.get('VM_SCALE', _C0.get('scale', 2))); OW, OH = W * SC, H * SC   # output pixels
 # Channel theme (owner, 2026-12-05): emerald accent #2BD97C, red #E5322D only for losses. See research/style-guide.md.
 # GOLD is kept as the name of the accent so existing scene files still work.
-WHITE = (0.949, 0.949, 0.949); ACCENT = (0x2B / 255, 0xD9 / 255, 0x7C / 255); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
+# Colour tests (owner 2026-12-06): green is no longer fixed. script.json "theme": green | mono | red | grey (dark backgrounds).
+# Light (white-background) themes need inverted ink + no glow: not built yet.
+_TH = {'green': ((0x2B, 0xD9, 0x7C), (7, 10, 8), (11, 16, 13)), 'mono': ((242, 242, 242), (8, 8, 8), (14, 14, 14)),
+       'red': ((0xE5, 0x32, 0x2D), (10, 7, 7), (16, 10, 10)), 'grey': ((0xB8, 0xB8, 0xB8), (9, 9, 9), (13, 13, 13))}[_C0.get('theme', 'green')]
+WHITE = (0.949, 0.949, 0.949); ACCENT = tuple(c / 255 for c in _TH[0]); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
 YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
 _CFG = json.load(open(f'{_D}/script.json')) if _D else {}
 CAP_SIZE = _CFG.get('cap_size', 92 if VERT else 74)
@@ -228,7 +232,7 @@ FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
 
 yy, xx = (np.mgrid[0:OH, 0:OW].astype(np.float32) / SC)
 VIG = np.exp(-(((xx - CX) / (1150 if not VERT else 700)) ** 2 + ((yy - CY) / (700 if not VERT else 1050)) ** 2))
-BG = (np.array([7, 10, 8], np.float32) + np.array([11, 16, 13], np.float32) * VIG[..., None])  # #070A08 edge -> #121A15 centre
+BG = (np.array(_TH[1], np.float32) + np.array(_TH[2], np.float32) * VIG[..., None])  # #070A08 edge -> #121A15 centre
 DUST = np.random.RandomState(1).rand(110, 4)
 
 def draw_scene(ctx, i, t):

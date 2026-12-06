@@ -12,7 +12,7 @@ def cup(ctx, x, y, s=1., a=1., col=WHITE, t=0.):
         bx = x - 20 * s + k * 20 * s; by = y - 75 * s - ph * 60 * s
         ctx.move_to(bx, by); ctx.curve_to(bx - 12 * s, by - 15 * s, bx + 12 * s, by - 25 * s, bx, by - 40 * s); ctx.stroke()
 
-SEGS = [('HOUSING', .33, ACC), ('CAR + TRANSPORT', .17, ACC), ('FOOD', .13, ACC), ('EVERYTHING ELSE', .36, WHITE), ('COFFEE', .01, RED)]
+SEGS = [('HOUSING', .33, ACC), ('CAR', .17, ACC), ('FOOD', .13, ACC), ('EVERYTHING ELSE', .36, WHITE), ('COFFEE', .01, RED)]
 def spend_bar(ctx, u, d, show=1., hi=0., a=1.):
     x, y, w, h = 260, 470, 1400, 110; cx = x
     for i, (n, f, c) in enumerate(SEGS):
@@ -20,7 +20,7 @@ def spend_bar(ctx, u, d, show=1., hi=0., a=1.):
         if sw < 1: cx += w * f; continue
         col = c if hi > 0 and i < 3 else (RED if i == 4 else WHITE)
         rrect(ctx, cx + 3, y, sw - 6, h, 12); rgba(ctx, col, (.25 + .6 * (hi if i < 3 else .3 if i == 3 else 1)) * a); ctx.fill()
-        if f > .05: lab(ctx, n, cx + w * f / 2, y + h + 44, q * a, col if hi and i < 3 else WHITE, 18)
+        if f > .05: lab(ctx, n, cx + w * f / 2, y + h + 44 + (44 if i % 2 else 0), q * a, col if hi and i < 3 else WHITE, 18)   # Reviewer o05 r2: staggered, never collide
         cx += w * f
     if hi > 0:
         line(ctx, x, y - 30, x + w * .63 * hi, y - 30, 6, ACC, 1); big(ctx, '~60%', x + w * .315, y - 50, 72, ACC, hi)

@@ -28,6 +28,7 @@ Raw numbers: `data/`.
 | Video | Round | Verdict | Score | File |
 |---|---|---|---|---|
 | o01 credit-card-trap | 1 | DENIED | 6 | overnight/o01.md |
+| o01 credit-card-trap | 2 | DENIED | 7.5 | overnight/o01-r2.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |
 | o03 quiet-millionaires | 1 | DENIED | 6 | overnight/o03.md |
 | o04 time-vs-ownership | 1 | DENIED | 7 | overnight/o04.md |

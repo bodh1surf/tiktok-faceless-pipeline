@@ -18,7 +18,12 @@
    "scene": "hook",
    "text": "Stop telling people your plans. A study found it can make you work less.",
    "cap": "STOP TELLING *YOUR PLANS*",
-   "gap": 0.35
+   "gap": 0.35,
+   "split": [
+    5,
+    3,
+    6
+   ]
   },
   {
    "scene": "s02",
@@ -41,25 +46,44 @@
   {
    "scene": "s05",
    "text": "In one study, the most committed students who told others their goal worked about twenty eight minutes.",
-   "cap": "TOLD PEOPLE: *28 MIN*"
+   "cap": "TOLD PEOPLE: *28 MIN*",
+   "split": [
+    3,
+    4,
+    5,
+    5
+   ]
   },
   {
    "scene": "s06",
    "text": "The ones who kept it to themselves worked thirty nine.",
    "cap": "KEPT QUIET: *39 MIN*",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    7,
+    2
+   ]
   },
   {
    "scene": "s07",
    "text": "The talkers quit sooner, and still felt closer to their goal.",
    "cap": "QUIT SOONER. *FELT CLOSER.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "split": [
+    4,
+    7
+   ]
   },
   {
    "scene": "s08",
    "text": "Most people think saying it out loud keeps them accountable.",
    "cap": "\"IT KEEPS ME *ACCOUNTABLE*\"",
-   "gap": 0.3
+   "gap": 0.3,
+   "split": [
+    3,
+    4,
+    3
+   ]
   },
   {
    "scene": "s09",
@@ -83,7 +107,12 @@
    "scene": "s12",
    "text": "Don't say you're going to start running. Run. Every morning. Tell no one.",
    "cap": "RUN. *TELL NO ONE.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    7,
+    3,
+    3
+   ]
   },
   {
    "scene": "s13",
@@ -95,7 +124,11 @@
    "scene": "s14",
    "text": "Let people find out when it's already done.",
    "cap": "LET THEM *FIND OUT*",
-   "gap": 0.6
+   "gap": 0.6,
+   "split": [
+    4,
+    4
+   ]
   },
   {
    "scene": "s16",

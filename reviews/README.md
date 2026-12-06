@@ -37,7 +37,7 @@ Raw numbers: `data/`.
 | b02 wish-you-started | 1 | DENIED | 7 | batch-04/b02.md |
 | b02 wish-you-started | 2 | DENIED | 7.5 | batch-04/b02-r2.md |
 | o06 two-bosses | 3 | DENIED | 8.5 | overnight/o06-r3.md |
-| o06 two-bosses | 4 | **APPROVED** | 9 | overnight/o06-r4.md |
+| o06 two-bosses | 4 | APPROVED | 8.5 | overnight/o06-r4.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |
 | o03 quiet-millionaires | 1 | DENIED | 6 | overnight/o03.md |
 | o04 time-vs-ownership | 1 | DENIED | 7 | overnight/o04.md |

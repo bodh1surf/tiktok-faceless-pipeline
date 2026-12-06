@@ -18,13 +18,23 @@
    "scene": "hook",
    "text": "Skipping your morning coffee will not make you rich. And here's the math that proves it.",
    "cap": "COFFEE *ISN'T* THE PROBLEM",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    9,
+    7
+   ]
   },
   {
    "scene": "believe",
    "text": "Most people believe getting rich means cutting the little things. No coffee. No takeout. No fun.",
    "cap": "NO COFFEE. *NO FUN.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "split": [
+    3,
+    7,
+    2,
+    4
+   ]
   },
   {
    "scene": "s03",
@@ -35,41 +45,75 @@
   {
    "scene": "s04",
    "text": "A five dollar coffee every day is about eighteen hundred dollars a year. That's real money.",
-   "cap": "*$1,825* A YEAR"
+   "cap": "*$1,825* A YEAR",
+   "split": [
+    5,
+    5,
+    3
+   ]
   },
   {
    "scene": "s05",
    "text": "But look at where the average American household actually spends.",
    "cap": "WHERE IT *REALLY* GOES",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    4,
+    6
+   ]
   },
   {
    "scene": "s06",
    "text": "Housing. Transport. Food. Those three eat up around sixty percent of everything they spend.",
    "cap": "HOUSING. CAR. FOOD. *~60%*",
-   "gap": 0.6
+   "gap": 0.6,
+   "split": [
+    1,
+    1,
+    1,
+    6,
+    4
+   ]
   },
   {
    "scene": "imagine",
    "text": "Imagine someone who keeps their coffee, but rents a place ten percent cheaper.",
    "cap": "KEEP THE COFFEE",
-   "gap": 0.3
+   "gap": 0.3,
+   "split": [
+    6,
+    6
+   ]
   },
   {
    "scene": "s08",
    "text": "On an average rent or mortgage, that one decision saves about two and a half thousand dollars a year.",
-   "cap": "ONE DECISION: *$2,500*"
+   "cap": "ONE DECISION: *$2,500*",
+   "split": [
+    6,
+    4,
+    9
+   ]
   },
   {
    "scene": "s09",
    "text": "They drive a reliable used car instead of a new one. That can save thousands more.",
-   "cap": "USED CAR: *THOUSANDS*"
+   "cap": "USED CAR: *THOUSANDS*",
+   "split": [
+    5,
+    5,
+    6
+   ]
   },
   {
    "scene": "s10",
    "text": "Two decisions, made once. Not three hundred and sixty five tiny fights with yourself.",
    "cap": "2 DECISIONS. *MADE ONCE.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    4,
+    6
+   ]
   },
   {
    "scene": "s11",

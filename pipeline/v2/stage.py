@@ -196,7 +196,7 @@ def wall_chart(ctx, x, y, w, h, p, col=RED, a=1.):
 
 def end_cmd(ctx, s, u, col=None):
     """Reviewer E9 (2026-12-06): final command at hero size, <= 75% height, background dims under it."""
-    q = eo(seg(u, .1, .4)); dim(ctx, 1.6 * q)
+    q = eo(seg(u, .1, .4)); dim(ctx, 1.95 * q)
     size = min(160, (W - 200) / max(1, len(s)) * 1.75)
     big(ctx, s, CX, 790, size * lerp(1.15, 1, q), col or ACC, q, 4)
 

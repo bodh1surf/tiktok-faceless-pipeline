@@ -89,7 +89,7 @@ def sc_s09(ctx, u, d, t):
     you(ctx, PX - 300, t, mix(STAND, POINT, eo(seg(u, d * .3, d * .5))), h=260)
     cx, cy, r = 1330, 540, 180; ctx.new_path(); ctx.arc(cx, cy, r, 0, 7); rgba(ctx, WHITE, .8); ctx.set_line_width(8); ctx.stroke()
     q = eo(seg(u, .2, d * .6)); ctx.move_to(cx, cy); ctx.arc(cx, cy, r - 14, -math.pi / 2, -math.pi / 2 + 2 * math.pi / 24 * q); ctx.close_path()
-    rgba(ctx, ACC, .9); ctx.fill(); big(ctx, '1H', cx, cy + 290, 90, ACC, q)
+    rgba(ctx, ACC, .9); ctx.fill(); big(ctx, '1 HOUR', cx + 330, cy + 30, 90, ACC, q)
 
 def house(ctx, x, p, a=1., s=1.):
     if p <= 0: return

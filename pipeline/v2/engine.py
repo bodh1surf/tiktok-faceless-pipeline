@@ -27,7 +27,7 @@ YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
 _CFG = json.load(open(f'{_D}/script.json')) if _D else {}
 CAP_SIZE = _CFG.get('cap_size', 92 if VERT else 74)
 CAP_FONT = _CFG.get('cap_font', 'Inter ExtraBold')   # e.g. 'Montserrat' (fonts/ has the free TTFs)
-END_HOLD = 2.2; BASE_Z = _CFG.get('base_zoom', 1.0); LIFT = _CFG.get('lift', 0); XFADE = _CFG.get('xfade', 0.35); FADE_OUT = _CFG.get('fade_out', 0.7)
+END_HOLD = 2.2; BOXED = _C0.get('theme') in ('mono', 'grey'); BASE_Z = _CFG.get('base_zoom', 1.0); LIFT = _CFG.get('lift', 0); XFADE = _CFG.get('xfade', 0.35); FADE_OUT = _CFG.get('fade_out', 0.7)
 
 # ---------- maths ----------
 def cl(x, a=0., b=1.): return max(a, min(b, x))
@@ -189,16 +189,25 @@ def spoken_caption(ctx, sc, u, first=False):
     ch = sc['chunks']
     k = max([i for i, c in enumerate(ch) if c[0]['s'] - CAP_LEAD <= u] or [0])
     words = ch[k]; size = CAP_SIZE; font(ctx, size, CAP_FONT); sp = ctx.text_extents(' ').x_advance
-    ws = [ctx.text_extents(w['t']).x_advance for w in words]; tw = sum(ws) + sp * (len(ws) - 1)
+    pad = [28 if (w['acc'] and BOXED) else 0 for w in words]
+    ws = [ctx.text_extents(w['t']).x_advance for w in words]; tw = sum(ws) + sum(pad) + sp * (len(ws) - 1)
     x = CX - tw / 2; y = CAP_Y
+    if VERT is False:   # Reviewer b01 (1): dark scrim behind the caption so scene shapes never fight it
+        g = cairo.LinearGradient(0, 0, 0, CAP_Y + 110); g.add_color_stop_rgba(0, 0, 0, 0, .8); g.add_color_stop_rgba(.7, 0, 0, 0, .6); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        ctx.rectangle(0, 0, W, CAP_Y + 110); ctx.set_source(g); ctx.fill()
     fade_out = 1 - eo(seg(u, sc['b'] - sc['a'] - .12, sc['b'] - sc['a'])) if sc is not SCENES[-2] else 1 - eo(seg(u, sc['vend'] - sc['a'] + .5, sc['vend'] - sc['a'] + .8))
-    for w, ww in zip(words, ws):
+    for w, ww, pd in zip(words, ws, pad):
+        x += pd / 2
         p = 1. if (first and k == 0) else eo((u - (w['s'] - CAP_LEAD)) / CAP_POP)
         if p > 0:
             s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, y - size * .35); ctx.scale(s_, s_)
-            font(ctx, size, CAP_FONT); ctx.move_to(-ww / 2, size * .35)
-            rgba(ctx, RED if w['acc'] == 'red' else GOLD if w['acc'] else WHITE, p * fade_out); ctx.show_text(w['t']); ctx.restore()
-        x += ww + sp
+            font(ctx, size, CAP_FONT)
+            if w['acc'] and BOXED:   # Reviewer b01 (9): mono/grey accent = white box, dark text (discplined.mind boxed key words)
+                ctx.rectangle(-ww / 2 - 12, -size * .5, ww + 24, size * 1.02); rgba(ctx, RED if w['acc'] == 'red' else WHITE, p * fade_out); ctx.fill()
+                ctx.move_to(-ww / 2, size * .35); rgba(ctx, (.04, .04, .04), p * fade_out); ctx.show_text(w['t']); ctx.restore()
+            else:
+                ctx.move_to(-ww / 2, size * .35); rgba(ctx, RED if w['acc'] == 'red' else GOLD if w['acc'] else WHITE, p * fade_out); ctx.show_text(w['t']); ctx.restore()
+        x += ww + sp + pd / 2
 
 def caption(ctx, sc, u, instant=False):
     cap = sc['cap']
@@ -274,7 +283,7 @@ def _numify(wl, text, cap=''):
         if isnum and j > i:
             v = total + cur; last = raw[j - 1]; nxt = nw(j); n_words = j - i
             unit = nxt in _UNITS and last[-1:] not in '.,?!;:'
-            if v >= 10 or n_words > 1 or unit:
+            if v >= 10 or n_words > 1 or (unit and (v > 1 or nxt in ('dollars', 'dollar', 'percent'))):
                 t = f'{v:,}'; k = j
                 if unit and nxt in ('dollars', 'dollar'): t = '$' + t; last = raw[j]; k = j + 1
                 elif unit and nxt == 'percent': t = t + '%'; last = raw[j]; k = j + 1
@@ -287,12 +296,28 @@ def _numify(wl, text, cap=''):
         i += 1
     return out
 
+_GLUE = {'of', 'the', 'a', 'an', 'to', 'you', 'it', 'that', 'than', 'and', 'or', 'in', 'on', 'for', 'with', 'is', 'are', 'your', 'their', 'my', 'his', 'her', 'at', 'by', 'from', 'be', 'not'}
+def _split(c, mx):
+    """Reviewer b01 (2): a 5-word clause stays whole; longer ones split where no chunk starts with a glue word ('of', 'you', ...)."""
+    n = len(c)
+    if n <= mx + 1: return [c]
+    best = None
+    def bad(ch): return (2 if _words.norm(ch[0]['t']) in _GLUE and _words.norm(ch[0]['t']) not in ('you', 'not') else 0) + (1 if _words.norm(ch[-1]['t']) in _GLUE else 0) + abs(len(ch) - 3) * .2
+    k = -(-n // mx)
+    import itertools
+    for cuts in itertools.combinations(range(2, n - 1), k - 1):
+        b = (0,) + cuts + (n,); chs = [c[b[i]:b[i + 1]] for i in range(k)]
+        if any(len(x) > mx or len(x) < 2 for x in chs): continue
+        sc_ = sum(bad(x) for x in chs)
+        if best is None or sc_ < best[0]: best = (sc_, chs)
+    return best[1] if best else [c[i:i + mx] for i in range(0, n, mx)]
+
 def _chunks(sc, wl):
     acc = {}
     on = False
     for w in sc['cap'].split(' '):
         if w[:1] in '*^': on = 'red' if w[0] == '^' else True
-        if on: acc[_words.norm(w.replace('*', '').replace('^', '').replace(',', '').lstrip('$'))] = on
+        if on and _words.norm(w.replace('*', '').replace('^', '')) not in _GLUE: acc[_words.norm(w.replace('*', '').replace('^', '').replace(',', '').lstrip('$'))] = on
         if '*' in w[1:] or '^' in w[1:]: on = False
     toks = _numify(wl, sc.get('text', ''), sc.get('cap', ''))
     mx = _CFG.get('cap_words', 4)
@@ -308,8 +333,7 @@ def _chunks(sc, wl):
         else: merged.append(c)
     out = []
     for c in merged:                           # then balanced chunks of <= mx words
-        k = -(-len(c) // mx); n = len(c); b = [round(i * n / k) for i in range(k + 1)]
-        out += [c[b[i]:b[i + 1]] for i in range(k)]
+        out += _split(c, mx)
     if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5: last = out.pop(); out[-1] += last   # no orphan last word
     return out
 if os.path.exists(f'{D}/words.json') and _CFG.get('captions', 'spoken') == 'spoken':
@@ -324,9 +348,9 @@ for sc in SCENES:
         sc['wt'] = wt
 # E9: end <= 1 s after the last word (money videos keep >= 61.2 s for Creator Rewards)
 _vend = SCENES[-1]['vend']
-TOTAL = round(max(_vend + .9, 61.2 if _vend > 58.5 else 0), 2) if _CFG.get('tight_end', True) else (S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD)
+TOTAL = round(max(_vend + 1.0, 61.2 if _vend > 58.5 else 0), 2) if _CFG.get('tight_end', True) else (S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD)
 SCENES[-1]['b'] = min(SCENES[-1]['b'], TOTAL)
-if _CFG.get('tight_end', True): SCENES[-1]['b'] = max(SCENES[-1]['a'] + 1.0, min(SCENES[-1]['b'], _vend - 1.2))   # end card overlaps the last words   # 'total' in script.json pins exact length
+if _CFG.get('tight_end', True): SCENES[-1]['b'] = max(SCENES[-1]['a'] + 1.0, min(SCENES[-1]['b'], _vend - .35))   # end card overlaps the last words   # 'total' in script.json pins exact length
 SCENES.append(dict(name='end' if SCENES[-1]['name'] != 'end' else 'outro', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
 MOD = importlib.import_module(f'scenes_{D}')
 FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
@@ -351,7 +375,7 @@ def giant_word(ctx, w, u, d):
     ctx.save(); font(ctx, size, 'Anton'); e = ctx.text_extents(w)
     z = 1.0 + .06 * (u / max(d, .1)); ctx.translate(CX, CY + 40); ctx.scale(z, z)
     ctx.move_to(-e.x_advance / 2, e.height / 2); ctx.text_path(w)
-    a = .10 * eo(u / .5) * (1 - eo(seg(u, d - .3, d)))
+    a = .15 * eo(u / .5) * (1 - eo(seg(u, d - .3, d)))   # Reviewer b01 (5): 8% was invisible on a phone
     ctx.set_line_width(3); rgba(ctx, WHITE, a); ctx.stroke(); ctx.restore()
 
 def frame(fi):
@@ -370,11 +394,11 @@ def frame(fi):
         elif TR == 'zoom':
             po = eio(u / .24)
             if po < 1:
-                ctx.save(); ctx.translate(CX, CY); ctx.scale(1 + .9 * po, 1 + .9 * po); ctx.translate(-CX, -CY)
+                ctx.save(); ctx.translate(CX, CY); ctx.scale(1 + .3 * po, 1 + .3 * po); ctx.translate(-CX, -CY)
                 ctx.push_group(); draw_scene(ctx, idx - 1, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(1 - po); ctx.restore()
             pi_ = eio((u - .14) / .28)
             if pi_ > 0:
-                ctx.save(); ctx.translate(CX, CY); ctx.scale(.6 + .4 * pi_, .6 + .4 * pi_); ctx.translate(-CX, -CY)
+                ctx.save(); ctx.translate(CX, CY); ctx.scale(.82 + .18 * pi_, .82 + .18 * pi_); ctx.translate(-CX, -CY)
                 ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(pi_); ctx.restore()
         else:   # wipe: an accent bar sweeps across, revealing the new scene behind it
             xw = lerp(-120, W + 120, p)
@@ -396,7 +420,7 @@ def frame(fi):
         global CAP_SIZE, CAP_Y
         _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40
         caption(ctx, sc, u); CAP_SIZE, CAP_Y = _cs, _cy
-    elif idx == len(SCENES) - 1 and SCENES[-2].get('chunks') and t < SCENES[-2]['vend'] + .8:
+    elif idx == len(SCENES) - 1 and SCENES[-2].get('chunks') and u < .12:
         spoken_caption(ctx, SCENES[-2], t - SCENES[-2]['a'])   # last words keep their caption over the end card
     elif sc.get('chunks'):
         spoken_caption(ctx, sc, u, first=(idx == 0))

@@ -28,3 +28,11 @@ Money maths in each file's `facts` (computed: 7% fixed 30-yr mortgage, amortisat
 
 ## Pronunciation flags
 Numbers spelled out. No "live"/"read"/"lead"/"close". b05 says "math" (US voice), captions/caption say "maths".
+
+## Look per video (Video Maker, owner asked for variety 2026-12-06)
+- b01: background `horizon`, transition `zoom`
+- b02: background `dots`, transition `slide`
+- b03: background `rings`, transition `wipe`
+- b04: background `grid`, transition `zoom`
+- b05: background `horizon`, transition `slide`
+- b06: background `dots`, transition `wipe`

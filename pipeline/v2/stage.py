@@ -13,7 +13,26 @@ def fv(years, pay=5000, r=.07):  # invested at the end of each year
     return v * (1 + r) ** fr + pay * fr if fr else v
 
 # ---------- stage ----------
+FLOOR = __import__('engine')._CFG.get('floor', 'grid')   # owner 2026-12-06: vary backgrounds per video: grid | horizon | dots | rings | none
+
 def floor(ctx, t, a=1.):
+    if FLOOR == 'none': return
+    if FLOOR == 'horizon':              # single glowing horizon line + soft floor glow, no grid
+        g = cairo.LinearGradient(0, YG - 10, 0, H); g.add_color_stop_rgba(0, *ACC, .18 * a); g.add_color_stop_rgba(1, *ACC, 0)
+        ctx.set_source(g); ctx.rectangle(0, YG, W, H - YG); ctx.fill()
+        line(ctx, 0, YG, W, YG, 3, ACC, .55 * a); return
+    if FLOOR == 'dots':                 # drifting dot matrix wall
+        off = (t * 14) % 60
+        for r in range(19):
+            for c in range(34):
+                x, y = c * 60 + off - 30, r * 60 + 15; dd = math.hypot(x - CX, y - CY) / 1100
+                ctx.rectangle(x - 2, y - 2, 4, 4)
+        rgba(ctx, ACC, .16 * a); ctx.fill(); line(ctx, 0, YG, W, YG, 3, WHITE, .35 * a); return
+    if FLOOR == 'rings':                # slow expanding rings from the centre (radar)
+        for k in range(7):
+            r = ((t * 40 + k * 170) % 1190); ctx.new_path(); ctx.arc(CX, CY + 80, r, 0, 7)
+            rgba(ctx, ACC, .12 * a * (1 - r / 1190)); ctx.set_line_width(3); ctx.stroke()
+        line(ctx, 0, YG, W, YG, 3, WHITE, .35 * a); return
     vx = CX + 60 * math.sin(t * .23)            # vanishing point drifts: parallax against the figures
     g = cairo.LinearGradient(0, HZ, 0, H); g.add_color_stop_rgba(0, *ACC, 0); g.add_color_stop_rgba(.35, *ACC, .10 * a); g.add_color_stop_rgba(1, *ACC, .22 * a)
     ctx.set_source(g); ctx.set_line_width(2)

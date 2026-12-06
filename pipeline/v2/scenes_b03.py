@@ -26,8 +26,8 @@ def sc_hook(ctx, u, d, t):
     big(ctx, '=', CX, 330, 70, ACC, eo(seg(u, d * .4, d * .6)))
 
 def sc_s02(ctx, u, d, t):
-    floor(ctx, t); icon(ctx, 'couch', CX, 760, 3.2, eo(seg(u, 0, .5)), WHITE)
-    you(ctx, CX, t, breathe(mix(STAND, SLUMP, .5), t), h=220, light=False)
+    floor(ctx, t); icon(ctx, 'couch', CX + 220, 760, 3.2, eo(seg(u, 0, .5)), WHITE)
+    you(ctx, CX - 320, t, breathe(mix(STAND, SLUMP, eo(seg(u, .2, d * .6))), t), h=250, light=False)
 
 def sc_s03(ctx, u, d, t):
     floor(ctx, t, .6)

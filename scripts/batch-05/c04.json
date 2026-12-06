@@ -1,0 +1,99 @@
+{
+ "id": "c04",
+ "slot": "24 Dec (Wed, Christmas Eve)",
+ "title": "Who you're pretending for at Christmas",
+ "style": "people story, Christmas (35-55 s)",
+ "theme": "grey",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "-2Hz",
+ "total": 39.4,
+ "words": 99,
+ "facts": "Opinion/people story, no statistics.",
+ "cover": "WHO ARE YOU PRETENDING FOR?",
+ "caption": "This Christmas, someone at the table is pretending they're fine. #christmas #mentalhealth #family #mindset #selfimprovement",
+ "pin": "Who are you checking on this Christmas? 👇",
+ "sound": "'I'm With You' slowed edit",
+ "backup": "particles (super slowed)",
+ "volume": "10-15%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Tomorrow, you're going to sit at the table and pretend everything's fine.",
+   "cap": "YOU'LL *PRETEND* YOU'RE FINE",
+   "word": "FINE",
+   "diagram": "long dinner table, grey figures, one figure with a smiling mask",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And honestly, that's okay. It's one day.",
+   "cap": "IT'S *ONE DAY.*",
+   "word": "OKAY",
+   "diagram": "calendar: 25 DEC; tag THAT'S OKAY",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Smile. Eat. Say work's going great. Pass the potatoes.",
+   "cap": "*SMILE.* EAT. PASS.",
+   "word": "SMILE",
+   "diagram": "three cards light up: SMILE, EAT, PASS"
+  },
+  {
+   "scene": "s04",
+   "text": "Nobody wants the heavy stuff at Christmas.",
+   "cap": "NOT *AT CHRISTMAS*",
+   "word": "LIGHT",
+   "diagram": "tree glows; heavy box pushed under the table",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "But who are you actually pretending for?",
+   "cap": "WHO ARE YOU *PRETENDING FOR?*",
+   "word": "WHO",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s06",
+   "text": "Because the person across the table might be doing the exact same thing.",
+   "cap": "THEY MIGHT BE *TOO*",
+   "word": "SAME",
+   "diagram": "second figure across the table lifts the same mask"
+  },
+  {
+   "scene": "s07",
+   "text": "Same smile. Same, yeah, all good.",
+   "cap": "\"YEAH, *ALL GOOD*\"",
+   "word": "ALL GOOD",
+   "diagram": "speech bubbles, both say ALL GOOD",
+   "gap": 0.6
+  },
+  {
+   "scene": "s08",
+   "text": "Two people, an arm's length apart, both struggling, both alone.",
+   "cap": "*BOTH ALONE.*",
+   "word": "ALONE",
+   "diagram": "spotlights isolate the two figures",
+   "gap": 0.7
+  },
+  {
+   "scene": "s09",
+   "text": "So this year, ask one person how they're really doing. And then actually wait for the answer.",
+   "cap": "ASK. *THEN WAIT.*",
+   "word": "ASK",
+   "diagram": "one figure turns to the other; masks lower; both glow"
+  },
+  {
+   "scene": "end",
+   "text": "The best gift you can give someone tomorrow, is the truth.",
+   "cap": "THE BEST GIFT IS *THE TRUTH.*",
+   "word": "TRUTH",
+   "diagram": "gift box opens and light spills out"
+  }
+ ]
+}

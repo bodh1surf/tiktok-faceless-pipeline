@@ -1,0 +1,107 @@
+{
+ "id": "c06",
+ "slot": "spare",
+ "title": "You're not productive, you're busy",
+ "style": "growth (35-55 s)",
+ "theme": "mono",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "total": 45.0,
+ "words": 119,
+ "facts": "Opinion/motivation, no statistics.",
+ "cover": "BUSY ISN'T WORK",
+ "caption": "Busy is how you avoid the one thing that matters. #productivity #discipline #mindset #motivation #focus",
+ "pin": "What's the one thing you keep avoiding? 👇",
+ "sound": "HOPUR (cankick & NEVERLOSE)",
+ "backup": "Vyzee (SOPHIE) slowed",
+ "volume": "15-20%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're not productive. You're just busy.",
+   "cap": "YOU'RE NOT PRODUCTIVE. *JUST BUSY.*",
+   "word": "BUSY",
+   "diagram": "figure spinning between many small task cards",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And that's fine. Busy feels good. People respect busy.",
+   "cap": "PEOPLE *RESPECT* BUSY",
+   "word": "FINE",
+   "diagram": "grey figures nodding; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Inbox zero. Tidy desk. Twelve tabs open. A to-do list with thirty things on it.",
+   "cap": "*30 THINGS* TO DO",
+   "word": "LIST",
+   "diagram": "long checklist scrolling, mostly small ticks"
+  },
+  {
+   "scene": "s04",
+   "text": "You're exhausted by the end of the day. So it must be working.",
+   "cap": "*EXHAUSTED.*",
+   "word": "TIRED",
+   "diagram": "battery icon draining to 5%",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "Then why is nothing important ever finished?",
+   "cap": "THEN WHY IS NOTHING *FINISHED?*",
+   "word": "FINISHED",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s06",
+   "text": "Because busy is easy. The thing that matters is hard.",
+   "cap": "BUSY IS *EASY.*",
+   "word": "EASY",
+   "diagram": "small cards are light; one big heavy card sits untouched"
+  },
+  {
+   "scene": "s07",
+   "text": "So you answer one more email, and tidy one more thing, and push it to tomorrow.",
+   "cap": "PUSH IT TO *TOMORROW*",
+   "word": "TOMORROW",
+   "diagram": "big card slides to the next calendar day, again and again",
+   "gap": 0.5
+  },
+  {
+   "scene": "s08",
+   "text": "Here's the rule. Before you touch anything else, do the one thing you've been avoiding.",
+   "cap": "DO *THE ONE THING*",
+   "word": "ONE",
+   "diagram": "crosshair locks onto the big card",
+   "gap": 0.4
+  },
+  {
+   "scene": "s09",
+   "text": "One hour. Phone in another room. Nothing else.",
+   "cap": "*ONE HOUR.* NOTHING ELSE.",
+   "word": "FOCUS",
+   "diagram": "phone in a different room icon; timer 60:00"
+  },
+  {
+   "scene": "s10",
+   "text": "You'll get less done, and achieve more.",
+   "cap": "LESS DONE. *MORE ACHIEVED.*",
+   "word": "MORE",
+   "diagram": "big card flips to a tick; small cards fade",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "text": "Busy is how you hide from the work that would change your life.",
+   "cap": "BUSY IS HOW YOU *HIDE.*",
+   "word": "HIDE",
+   "diagram": "figure steps out from behind a wall of small cards, glowing"
+  }
+ ]
+}

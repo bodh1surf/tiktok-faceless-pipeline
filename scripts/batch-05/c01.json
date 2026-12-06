@@ -1,0 +1,137 @@
+{
+ "id": "c01",
+ "slot": "21 Dec (Sun)",
+ "title": "Christmas debt",
+ "style": "money explainer, Christmas (61 s+)",
+ "theme": "red",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "-3%",
+ "pitch": "+0Hz",
+ "total": 69.9,
+ "words": 177,
+ "facts": "Illustrative maths: $1,200 on a card at 24% APR (2%/month), paying $50/month: ~33 months (2 y 9 m), ~$1,651 total, ~$451 interest. Paying only $36/month (3%): ~55 months, ~$1,997 total. Paying it off by end of January avoids nearly all interest.",
+ "cover": "STILL PAYING FOR CHRISTMAS",
+ "caption": "Put $1,200 of Christmas on a card at 24%? Here's when it's actually paid off. #christmas #money #creditcard #debt #personalfinance",
+ "pin": "Are you paying for Christmas with a card this year? 👇",
+ "sound": "Inspiring Violins (D'MICHEL LEB)",
+ "backup": "Tuesday (Burak Yeter)",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're going to be paying for this Christmas, two Christmases from now.",
+   "cap": "PAYING FOR THIS *CHRISTMAS*",
+   "word": "CHRISTMAS",
+   "diagram": "gift box with a long receipt unrolling across two calendar years",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And look, that's fine. It's Christmas. You want to make people happy.",
+   "cap": "YOU WANT *PEOPLE HAPPY*",
+   "word": "FINE",
+   "diagram": "glowing tree, grey figures opening gifts; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "A few presents. Dinner. Drinks with friends.",
+   "cap": "PRESENTS. DINNER. *DRINKS.*",
+   "word": "GIFTS",
+   "diagram": "three cards light up: PRESENTS, DINNER, DRINKS"
+  },
+  {
+   "scene": "s04",
+   "text": "Twelve hundred dollars, on the card. You'll sort it out in January.",
+   "cap": "*$1,200* ON THE CARD",
+   "word": "JANUARY",
+   "diagram": "card swipes, counter $1,200; calendar flips to JAN",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "Most people pay fifty dollars a month, and feel responsible.",
+   "cap": "*$50* A MONTH",
+   "word": "RESPONSIBLE",
+   "diagram": "small coin drops each month into a big red bucket"
+  },
+  {
+   "scene": "s06",
+   "text": "But the card charges twenty four percent a year.",
+   "cap": "*24%* A YEAR",
+   "word": "24%",
+   "diagram": "red percent sign grows behind the bucket",
+   "gap": 0.4
+  },
+  {
+   "scene": "s07",
+   "text": "At fifty dollars a month, it takes almost three years to clear.",
+   "cap": "ALMOST *3 YEARS*",
+   "word": "3 YEARS",
+   "diagram": "timeline: DEC 2026 to SEP 2029"
+  },
+  {
+   "scene": "s08",
+   "text": "You pay about sixteen hundred and fifty dollars, for a twelve hundred dollar Christmas.",
+   "cap": "TOTAL: *$1,650*",
+   "word": "$1,650",
+   "diagram": "counter rolls from $1,200 to $1,650; extra $450 in red",
+   "gap": 0.6
+  },
+  {
+   "scene": "s09",
+   "text": "Pay only the minimum, and it's closer to two thousand.",
+   "cap": "MINIMUM: *~$2,000*",
+   "word": "$2,000",
+   "diagram": "second bar, even longer",
+   "gap": 0.5
+  },
+  {
+   "scene": "s10",
+   "text": "So who was that Christmas really for?",
+   "cap": "WHO WAS IT *REALLY FOR?*",
+   "word": "WHO",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s11",
+   "text": "Here's the fix. Set a number before you shop.",
+   "cap": "SET *A NUMBER*",
+   "word": "LIMIT",
+   "diagram": "price tag with a fixed number, padlock icon"
+  },
+  {
+   "scene": "s12",
+   "text": "Spend only what you can clear by the end of January. Then the card costs you nothing.",
+   "cap": "CLEAR IT BY *JANUARY*",
+   "word": "ZERO",
+   "diagram": "red bucket empties; counter shows $0 interest",
+   "gap": 0.5
+  },
+  {
+   "scene": "s13",
+   "text": "And if a present has to go on a card, give something that costs time instead. A day out. A letter. A promise you'll keep.",
+   "cap": "A DAY OUT. *A LETTER.*",
+   "word": "TIME",
+   "diagram": "three cards light up: DAY OUT, LETTER, PROMISE"
+  },
+  {
+   "scene": "s14",
+   "text": "Nobody remembers what you bought them three years ago.",
+   "cap": "NOBODY *REMEMBERS*",
+   "word": "GONE",
+   "diagram": "gift boxes fade to grey one by one",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "text": "But you'll remember every payment. Give them your time, not your debt.",
+   "cap": "GIVE YOUR *TIME*, NOT YOUR *DEBT.*",
+   "word": "TIME",
+   "diagram": "glowing table with people; receipt dissolves"
+  }
+ ]
+}

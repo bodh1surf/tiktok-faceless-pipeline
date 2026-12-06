@@ -8,7 +8,7 @@ G = [0x2B, 0xD9, 0x7C]
 
 def entry(n, vid, still, crop, label, hero, sub, dim=.25):
     items = [{"text": "NO. %02d" % n, "x": 64, "y": 300, "size": 24, "track": 6, "col": "green"},
-             {"text": label, "x": 52, "y": 520, "size": 28, "track": 5, "col": "white", "fit": 980}]
+             {"text": label, "x": 52, "y": 500, "size": 28, "track": 5, "col": "white", "fit": 980}]
     size = min(440, 990 / (0.6 * max(len(h) for h in hero)))
     y = 566 + .73 * size
     for h in hero:
@@ -30,6 +30,11 @@ VIDEOS = [  # posting order = series number
  ("o02-retire-number", "o02.png", {"fx": .188, "fy": .82, "px": .62, "py": .9, "h": .95}, "YOUR RETIREMENT NUMBER", ["×25"], "YEARLY SPENDING × 25"),
  ("b05-house-twice", "b05.png", {"fx": .65, "fy": .83, "px": .5, "py": .95, "h": .8}, "YOU'LL PAY FOR YOUR HOUSE", ["TWICE."], "$300K HOME → $718K PAID"),
  ("b04-never-ready", "b04.png", {"fx": .33, "fy": .83, "px": .75, "py": .9, "h": 1.0}, "YOU'RE NEVER GOING TO FEEL", ["READY."], "START ANYWAY"),
+ ("b06-phone-upgrades", "b06.png", {"fx": .36, "fy": .83, "px": .5, "py": .9, "h": .9}, "YOUR PHONE UPGRADES COULD COST YOU", ["$70,000"], "$750/YR INVESTED AT 7% FOR 30 YRS", .6),
+ ("o03-quiet-millionaires", "o03.png", {"fx": .5, "fy": .825, "px": .5, "py": .9, "h": 1.0}, "MILLIONAIRES WHO INHERITED NOTHING", ["79%"], "MOST MILLIONAIRES DON'T LOOK RICH"),
+ ("o04-time-vs-ownership", "o04.png", {"fx": .395, "fy": .815, "px": .25, "py": .9, "h": 1.0}, "THE RICHEST PERSON YOU KNOW WORKS", ["0 HOURS"], "$2M AT 4% = $80K A YEAR"),
+ ("o05-coffee-myth", "o05.png", {"fx": .246, "fy": .69, "px": .5, "py": .86, "h": .7}, "SKIPPING COFFEE WON'T MAKE YOU RICH", ["$5"], "HOUSING, CAR, FOOD = 63% OF SPENDING"),
+ ("o08-200-days", "o08.png", {"fx": .308, "fy": .825, "px": .7, "py": .9, "h": .95}, "IF YOUR PARENTS ARE 60, YOU HAVE", ["200 DAYS"], "LEFT WITH THEM. MAYBE."),
 ]
 
 if __name__ == "__main__":

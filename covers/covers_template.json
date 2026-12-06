@@ -30,7 +30,7 @@
    {
     "text": "A $5,000 CARD BILL REALLY COSTS",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -95,7 +95,7 @@
    {
     "text": "YOU'RE BUILDING SOMEONE ELSE'S",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -160,7 +160,7 @@
    {
     "text": "TWO BOSSES. ONE BAD MONTH.",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -234,7 +234,7 @@
    {
     "text": "NOT EVERYONE WANTS YOU TO WIN",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -308,7 +308,7 @@
    {
     "text": "DAYS FROM 25 TO 35",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -373,7 +373,7 @@
    {
     "text": "17,000 LOST WALLETS",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -438,7 +438,7 @@
    {
     "text": "YOUR FRIENDS ARE KEEPING YOU THE",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -503,7 +503,7 @@
    {
     "text": "YOUR RETIREMENT NUMBER",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -568,7 +568,7 @@
    {
     "text": "YOU'LL PAY FOR YOUR HOUSE",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -633,7 +633,7 @@
    {
     "text": "YOU'RE NEVER GOING TO FEEL",
     "x": 52,
-    "y": 520,
+    "y": 500,
     "size": 28,
     "track": 5,
     "col": "white",
@@ -660,6 +660,331 @@
     "text": "START ANYWAY",
     "x": 52,
     "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "b06-phone-upgrades",
+  "frame": "covers/stills/b06.png",
+  "crop": {
+   "fx": 0.36,
+   "fy": 0.83,
+   "px": 0.5,
+   "py": 0.9,
+   "h": 0.9,
+   "grey": true,
+   "dim": 0.6
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 11",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "YOUR PHONE UPGRADES COULD COST YOU",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "$70,000",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 798,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "$750/YR INVESTED AT 7% FOR 30 YRS",
+    "x": 52,
+    "y": 848,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o03-quiet-millionaires",
+  "frame": "covers/stills/o03.png",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.825,
+   "px": 0.5,
+   "py": 0.9,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 12",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "MILLIONAIRES WHO INHERITED NOTHING",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "79%",
+    "x": 40,
+    "y": 887,
+    "size": 440,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 947,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "MOST MILLIONAIRES DON'T LOOK RICH",
+    "x": 52,
+    "y": 997,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o04-time-vs-ownership",
+  "frame": "covers/stills/o04.png",
+  "crop": {
+   "fx": 0.395,
+   "fy": 0.815,
+   "px": 0.25,
+   "py": 0.9,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 13",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "THE RICHEST PERSON YOU KNOW WORKS",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "0 HOURS",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 798,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "$2M AT 4% = $80K A YEAR",
+    "x": 52,
+    "y": 848,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o05-coffee-myth",
+  "frame": "covers/stills/o05.png",
+  "crop": {
+   "fx": 0.246,
+   "fy": 0.69,
+   "px": 0.5,
+   "py": 0.86,
+   "h": 0.7,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 14",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "SKIPPING COFFEE WON'T MAKE YOU RICH",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "$5",
+    "x": 40,
+    "y": 887,
+    "size": 440,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 947,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "HOUSING, CAR, FOOD = 63% OF SPENDING",
+    "x": 52,
+    "y": 997,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o08-200-days",
+  "frame": "covers/stills/o08.png",
+  "crop": {
+   "fx": 0.308,
+   "fy": 0.825,
+   "px": 0.7,
+   "py": 0.9,
+   "h": 0.95,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 15",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "IF YOUR PARENTS ARE 60, YOU HAVE",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "200 DAYS",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 777,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "LEFT WITH THEM. MAYBE.",
+    "x": 52,
+    "y": 827,
     "size": 24,
     "track": 3,
     "col": "grey",

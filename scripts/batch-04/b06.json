@@ -1,0 +1,129 @@
+{
+ "id": "b06",
+ "title": "Your phone upgrades cost $70,000",
+ "style": "money explainer with discplined.mind hook (61 s+)",
+ "theme": "grey",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "total": 67.7,
+ "words": 178,
+ "facts": "Illustrative: $1,000 phone every year vs every 4 years = $1,000 vs $250/yr, so $750/yr difference. $750/yr invested at 7% (end of year) for 30 years = ~$70,846; 40 years = ~$149,726. Ignores trade-in value.",
+ "cover": "THE $70,000 PHONE",
+ "caption": "Upgrading your phone every year could cost you $70,000. The maths. #money #iphone #investing #personalfinance #financetips",
+ "pin": "How old is your phone right now? 👇",
+ "sound": "particles (super slowed)",
+ "backup": "Golden Eyes / 'Goldeneye 007 - Slowed' (MBK Killa Tre)",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Your phone is probably going to cost you seventy thousand dollars.",
+   "cap": "YOUR PHONE = *$70,000*",
+   "word": "$70K",
+   "diagram": "glowing phone with a price tag that keeps rolling up",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And look, that's fine. You use it every day. It's your camera, your bank, your whole life.",
+   "cap": "YOUR *WHOLE LIFE*",
+   "word": "FINE",
+   "diagram": "phone surrounded by icons: camera, bank, chat; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "New one comes out, you upgrade. Everyone does.",
+   "cap": "*EVERYONE* UPGRADES",
+   "word": "UPGRADE",
+   "diagram": "row of grey figures all holding up new phones"
+  },
+  {
+   "scene": "s04",
+   "text": "A thousand dollars, every single year.",
+   "cap": "*$1,000* EVERY YEAR",
+   "word": "$1,000",
+   "diagram": "calendar with a phone dropping in every year",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "But be honest. Did last year's phone actually stop working?",
+   "cap": "DID IT *STOP WORKING?*",
+   "word": "HONEST",
+   "diagram": "last year's phone, fully lit, working fine",
+   "gap": 0.4
+  },
+  {
+   "scene": "s06",
+   "text": "Now imagine someone who keeps their phone for four years instead.",
+   "cap": "KEEPS IT *4 YEARS*",
+   "word": "4 YEARS",
+   "diagram": "one phone with 4 year marks on it",
+   "gap": 0.4
+  },
+  {
+   "scene": "s07",
+   "text": "Same phone. Same apps. They spend two hundred and fifty dollars a year instead of a thousand.",
+   "cap": "*$250* VS *$1,000*",
+   "word": "$750",
+   "diagram": "two bars: grey $1,000, white $250"
+  },
+  {
+   "scene": "s08",
+   "text": "And they invest the seven hundred and fifty dollars they didn't spend.",
+   "cap": "INVEST *$750* A YEAR",
+   "word": "INVEST",
+   "diagram": "coins flow from the gap into a growing jar",
+   "gap": 0.5
+  },
+  {
+   "scene": "s09",
+   "text": "At a seven percent average return, after thirty years, that's about seventy thousand dollars.",
+   "cap": "30 YEARS: *$70,800*",
+   "word": "$70,800",
+   "diagram": "counter rolls up as the jar fills",
+   "gap": 0.5
+  },
+  {
+   "scene": "s10",
+   "text": "After forty years, almost a hundred and fifty thousand.",
+   "cap": "40 YEARS: *~$150,000*",
+   "word": "$150K",
+   "diagram": "jar overflows",
+   "gap": 0.6
+  },
+  {
+   "scene": "s11",
+   "text": "Then why are you paying a thousand dollars for a slightly better camera?",
+   "cap": "WHY PAY *$1,000* FOR A BETTER CAMERA?",
+   "word": "WHY",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s12",
+   "text": "Phone companies know this. That's why they release a new one every single year, and make last year's feel old.",
+   "cap": "THEY *WANT* IT TO FEEL OLD",
+   "word": "OLD",
+   "diagram": "conveyor belt of new phones; older phone dims to grey"
+  },
+  {
+   "scene": "s13",
+   "text": "Nobody can tell your phone is three years old. But your bank account can tell the difference.",
+   "cap": "YOUR *BANK ACCOUNT* CAN TELL",
+   "word": "BANK",
+   "diagram": "two futures: grey figure with new phone, white figure with a glowing jar"
+  },
+  {
+   "scene": "end",
+   "text": "The richest people you know aren't upgrading their phone. They're upgrading their life.",
+   "cap": "UPGRADE YOUR *LIFE.*",
+   "word": "LIFE",
+   "diagram": "white figure walks forward, jar glowing behind them"
+  }
+ ]
+}

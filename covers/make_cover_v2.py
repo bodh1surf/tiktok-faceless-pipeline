@@ -47,6 +47,8 @@ def crop_still(img, cr):
     x0 = min(max(0, x0), FW - cw)
     y0 = min(max(0, y0), FH - ch)
     out = img.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.LANCZOS)
+    if cr.get("grey"):  # template: greyscale still so every cover in the grid matches
+        out = out.convert("L").convert("RGB")
     if cr.get("dim"):
         out = Image.blend(Image.new("RGB", (W, H), (7, 10, 8)), out, 1 - cr["dim"])
     return out

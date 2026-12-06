@@ -31,3 +31,7 @@ Videos now use mixed themes (`"theme"` in `pipeline/v2/<id>/script.json`: green 
 Owner wants every video's cover to be different in week 1 so we learn what works. **Current generator: `week1.py`** (16 styles, S01-S16, none repeat; the accent follows each video's theme). It overwrites `out/oNN-*.png` / `out/bNN-*.png`. Don't re-run `layout_b.py` + `make_cover_v2.py` for these ids, or you'll overwrite them with layout B.
 Style per video: `cover-log.csv`, also in `analytics/tracker.csv` (`cover_style`, `cover_file`, `theme` columns). Contact sheet: `out/week1-sheet.jpg`.
 S01 film still + label · S02 editorial number · S03 price tags · S04 pure still · S05 question · S06 split · S07 close-up · S08 serif quote · S09 subtitle still · S10 inverted poster · S11 one word · S12 newspaper headline · S13 vertical text · S14 receipt · S15 dot grid · S16 lowercase minimal.
+
+## THE TEMPLATE (owner, 2026-12-06 evening) — current standard, overrides the test-week styles
+One look on every cover so the grid is one series: greyscale still from the video, giant white JetBrains Mono hero (a number or 1-2 words), short emerald rule, mono label above + sub below, "NO. NN" (posting order) top-left in emerald. Only the text, number and still change.
+Make covers: add a line to `VIDEOS` in `template.py`, then `python covers/template.py`. Grid preview: `out/template-grid-preview.jpg`.

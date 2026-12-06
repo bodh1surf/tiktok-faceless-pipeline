@@ -1,0 +1,17 @@
+id,cover_file,cover_style,theme
+o01,covers/out/o01-credit-card-trap.png,S14 receipt,green
+o02,covers/out/o02-retire-number.png,S02 editorial number,mono
+o03,covers/out/o03-quiet-millionaires.png,S03 price tags,red
+o04,covers/out/o04-time-vs-ownership.png,S06 split,grey
+o05,covers/out/o05-coffee-myth.png,S12 newspaper headline,mono
+o06,covers/out/o06-two-bosses.png,S08 serif quote,mono
+o07,covers/out/o07-who-claps.png,S05 question,grey
+o08,covers/out/o08-200-days.png,S15 dot grid,mono
+o09,covers/out/o09-go-quiet.png,S11 one word,red
+o11,covers/out/o11-lost-wallets.png,S10 inverted poster,grey
+b01,covers/out/b01-someone-elses-dream.png,S04 pure still (no text),mono
+b02,covers/out/b02-twenties-going.png,S13 vertical text,red
+b03,covers/out/b03-same-friends.png,S07 close-up,grey
+b04,covers/out/b04-never-ready.png,S16 lowercase minimal,mono
+b05,covers/out/b05-house-twice.png,S01 film still + label,red
+b06,covers/out/b06-phone-upgrades.png,S09 subtitle still,grey

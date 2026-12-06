@@ -26,3 +26,8 @@ Rule: hero numbers never bleed off the edge (a cut digit changes the number). Fr
 
 ## Colour themes (2026-12-06)
 Videos now use mixed themes (`"theme"` in `pipeline/v2/<id>/script.json`: green | mono | red | grey). `layout_b.py` reads it and sets the cover's accent to match (same colours as `engine.py` `_TH`). Re-grab stills after a theme change: `grab_frame.py` renders with captions off.
+
+## Test week: a different cover per video (owner, 2026-12-06)
+Owner wants every video's cover to be different in week 1 so we learn what works. **Current generator: `week1.py`** (16 styles, S01-S16, none repeat; the accent follows each video's theme). It overwrites `out/oNN-*.png` / `out/bNN-*.png`. Don't re-run `layout_b.py` + `make_cover_v2.py` for these ids, or you'll overwrite them with layout B.
+Style per video: `cover-log.csv`, also in `analytics/tracker.csv` (`cover_style`, `cover_file`, `theme` columns). Contact sheet: `out/week1-sheet.jpg`.
+S01 film still + label · S02 editorial number · S03 price tags · S04 pure still · S05 question · S06 split · S07 close-up · S08 serif quote · S09 subtitle still · S10 inverted poster · S11 one word · S12 newspaper headline · S13 vertical text · S14 receipt · S15 dot grid · S16 lowercase minimal.

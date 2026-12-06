@@ -1,0 +1,129 @@
+{
+ "id": "b05",
+ "title": "You'll pay for your house twice",
+ "style": "money explainer with discplined.mind hook (61 s+)",
+ "theme": "red",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "total": 65.4,
+ "words": 171,
+ "facts": "$300,000 mortgage, 30 years, 7% fixed, monthly: payment ~$1,996; total ~$718,500; interest ~$418,500. Paying $200/month extra: paid off in ~274 months (~22.8 y); total interest ~$301,900; saves ~$116,600 and ~7 years. Illustrative, ignores taxes/insurance; check your loan has no prepayment penalty.",
+ "cover": "YOU PAY TWICE",
+ "caption": "A $300,000 mortgage at 7% costs $718,000. Here's how $200 a month saves $116,000. #mortgage #homebuying #money #personalfinance #debt",
+ "pin": "What's your mortgage rate? 👇",
+ "sound": "Tuesday (Burak Yeter)",
+ "backup": "Inspiring Violins (D'MICHEL LEB)",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're going to pay for your house twice. And nobody at the bank is going to mention it.",
+   "cap": "YOU'LL PAY FOR YOUR HOUSE *TWICE*",
+   "word": "TWICE",
+   "diagram": "glowing white house, a grey copy of the house slides in beside it",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And that's normal. Everyone has a mortgage. It's just how it works.",
+   "cap": "*EVERYONE* HAS ONE",
+   "word": "NORMAL",
+   "diagram": "row of identical grey houses; tag THAT'S NORMAL",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Most people only ever look at the monthly payment. Can I afford it? Yes? Sign here.",
+   "cap": "*CAN I AFFORD IT?*",
+   "word": "SIGN",
+   "diagram": "contract with a pen, monthly payment highlighted"
+  },
+  {
+   "scene": "s04",
+   "text": "Imagine someone who borrows three hundred thousand dollars at seven percent for thirty years.",
+   "cap": "*$300K* AT *7%*",
+   "word": "$300K",
+   "diagram": "loan card: $300,000 · 7% · 30 YEARS",
+   "gap": 0.4
+  },
+  {
+   "scene": "s05",
+   "text": "Their payment is about two thousand dollars a month. Fine.",
+   "cap": "*~$2,000* / MONTH",
+   "word": "$2,000",
+   "diagram": "calendar with a coin dropping each month"
+  },
+  {
+   "scene": "s06",
+   "text": "But over thirty years, they pay back over seven hundred thousand dollars.",
+   "cap": "TOTAL: *$718,000*",
+   "word": "$718K",
+   "diagram": "counter rolls 0 → $718,000",
+   "gap": 0.5
+  },
+  {
+   "scene": "s07",
+   "text": "Four hundred thousand of that is just interest.",
+   "cap": "*$418,000* INTEREST",
+   "word": "INTEREST",
+   "diagram": "bar splits: white $300K house, red $418K interest",
+   "gap": 0.6
+  },
+  {
+   "scene": "s08",
+   "text": "So why does nobody do the math before they sign?",
+   "cap": "WHY DOES NOBODY *DO THE MATHS?*",
+   "word": "MATHS",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s09",
+   "text": "Here's the trick. Pay two hundred dollars extra every month.",
+   "cap": "*+$200* A MONTH",
+   "word": "+$200",
+   "diagram": "small extra coin joins each monthly coin"
+  },
+  {
+   "scene": "s10",
+   "text": "That's it. No new loan. No new job.",
+   "cap": "NO NEW *LOAN*",
+   "word": "SIMPLE",
+   "diagram": "checklist with two ticks",
+   "gap": 0.4
+  },
+  {
+   "scene": "s11",
+   "text": "The house is paid off nearly seven years early.",
+   "cap": "*7 YEARS* EARLY",
+   "word": "7 YEARS",
+   "diagram": "timeline shrinks from 30 to ~23 years",
+   "gap": 0.5
+  },
+  {
+   "scene": "s12",
+   "text": "And they keep about one hundred and sixteen thousand dollars of interest in their pocket.",
+   "cap": "SAVED: *$116,000*",
+   "word": "$116K",
+   "diagram": "red interest bar shrinks; white SAVED bar appears",
+   "gap": 0.6
+  },
+  {
+   "scene": "s13",
+   "text": "Just make sure your lender doesn't charge a fee for paying early.",
+   "cap": "CHECK FOR *FEES*",
+   "word": "CHECK",
+   "diagram": "magnifying glass over the contract small print"
+  },
+  {
+   "scene": "end",
+   "text": "The bank makes money on time. Every extra dollar you pay takes some of that time back.",
+   "cap": "TAKE YOUR *TIME BACK.*",
+   "word": "TIME",
+   "diagram": "hourglass flips; house glows fully white"
+  }
+ ]
+}

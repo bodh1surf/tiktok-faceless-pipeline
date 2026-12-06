@@ -1,0 +1,114 @@
+{
+ "id": "b04",
+ "title": "You're never going to feel ready",
+ "style": "growth: discplined.mind formula",
+ "theme": "mono",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "total": 50.4,
+ "words": 134,
+ "facts": "Behavioural activation idea (action first, motivation follows) is a common finding in psychology; phrased as opinion, no figures.",
+ "cover": "NEVER READY",
+ "caption": "You're never going to feel ready. Start anyway. #discipline #motivation #mindset #selfimprovement #youvsyou",
+ "pin": "What are you waiting to feel ready for? 👇",
+ "sound": "HOPUR (cankick & NEVERLOSE)",
+ "backup": "Vyzee (SOPHIE) slowed",
+ "volume": "15-20%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're never going to feel ready. Not for the gym. Not for the business. Not for anything.",
+   "cap": "YOU'LL NEVER *FEEL READY*",
+   "word": "READY",
+   "diagram": "figure at a start line, loading bar stuck at 99%",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And that's fine. Wait for it.",
+   "cap": "*WAIT* FOR IT.",
+   "word": "WAIT",
+   "diagram": "figure sits down at the start line; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Wait for the motivation. The right mood. The perfect Monday.",
+   "cap": "THE *PERFECT MONDAY*",
+   "word": "MONDAY",
+   "diagram": "Mon-Sun cards, Monday glowing, cards keep cycling",
+   "gap": 0.4
+  },
+  {
+   "scene": "s04",
+   "text": "It'll come eventually. Right?",
+   "cap": "*RIGHT?*",
+   "word": "SOON",
+   "diagram": "loading bar flickers at 99%",
+   "gap": 0.6
+  },
+  {
+   "scene": "s05",
+   "text": "Then why has it been two years?",
+   "cap": "THEN WHY HAS IT BEEN *TWO YEARS?*",
+   "word": "2 YEARS",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s06",
+   "text": "Here's the thing nobody tells you. Motivation doesn't come first.",
+   "cap": "MOTIVATION DOESN'T *COME FIRST*",
+   "word": "FIRST",
+   "diagram": "arrow MOTIVATION → ACTION crosses out and flips"
+  },
+  {
+   "scene": "s07",
+   "text": "Nobody who's in great shape felt like going to the gym every day. They just went.",
+   "cap": "*THEY JUST WENT.*",
+   "word": "WENT",
+   "diagram": "grey figures at the gym door, one walks in anyway",
+   "gap": 0.5
+  },
+  {
+   "scene": "s08",
+   "text": "You start. You hate it. You keep going. And then you start to feel it.",
+   "cap": "START. *THEN* FEEL IT.",
+   "word": "START",
+   "diagram": "figure takes a step; a small flame appears AFTER the step"
+  },
+  {
+   "scene": "s09",
+   "text": "The feeling follows the action. Never the other way round.",
+   "cap": "FEELING *FOLLOWS* ACTION",
+   "word": "ACTION",
+   "diagram": "flame grows with each step along a staircase",
+   "gap": 0.5
+  },
+  {
+   "scene": "s10",
+   "text": "Five minutes in, it gets easier. Ten minutes in, you forget you didn't want to.",
+   "cap": "*5 MINUTES* IN",
+   "word": "EASIER",
+   "diagram": "timer 0:05, 0:10; flame steadies"
+  },
+  {
+   "scene": "s11",
+   "text": "So stop waiting to feel ready. Do it scared. Do it tired. Do it badly.",
+   "cap": "SCARED. TIRED. *BADLY.*",
+   "word": "DO IT",
+   "diagram": "three cards light up one by one: SCARED, TIRED, BADLY",
+   "gap": 0.4
+  },
+  {
+   "scene": "end",
+   "text": "Motivation is the reward for starting. Not the reason.",
+   "cap": "THE *REWARD*, NOT THE REASON.",
+   "word": "REWARD",
+   "diagram": "loading bar jumps to 100% only after the figure is halfway up the stairs"
+  }
+ ]
+}

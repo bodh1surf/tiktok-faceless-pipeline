@@ -37,7 +37,7 @@ def timer_bar(ctx, y, mins, p, col, labl, a=1.):
     rrect(ctx, 520, y, 1100, 70, 14); rgba(ctx, WHITE, .08 * a); ctx.fill()
     if w > 2: rrect(ctx, 520, y, w, 70, 14); rgba(ctx, col, .9 * a); ctx.fill()
     lab(ctx, labl, 520 + 80, y - 26, a, col, 20)
-    big(ctx, f'{mins * p:.0f} MIN', 520 + max(w, 200) - 110, y + 56, 56, (.04, .06, .05), a * eo(p * 4))
+    big(ctx, f'{mins * p:.0f} MIN', 520 + max(w, 200) + 100, y + 56, 56, WHITE, a * eo(p * 4))
 
 def sc_s05(ctx, u, d, t):
     floor(ctx, t, .6); clock(ctx, 300, 620, 100, t * 2, 1, WHITE)
@@ -122,7 +122,7 @@ def sc_cta(ctx, u, d, t):
     you(ctx, CX, t, ARMSUP); ctx.restore(); wash(ctx, p * (1 - seg(u, .3, 1)))
 
 def sc_end(ctx, u, d, t):
-    hook_stage(ctx, 5, t, 1, 1); big(ctx, 'GET TO WORK.', 620, 1000, 64, ACC, eo(seg(u, 0, .3)), 4)
+    hook_stage(ctx, 5, t, 1, 1); end_cmd(ctx, 'GET TO WORK.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('s05', 's06', 's12'), pops=(('hook', .1), ('s02', .05), ('s02', .3), ('s02', .55), ('s03', .2), ('s03', .35), ('s11', .1), ('s11', .55), ('s13', .6), ('s14', .3)),

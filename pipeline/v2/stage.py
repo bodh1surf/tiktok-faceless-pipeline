@@ -13,7 +13,26 @@ def fv(years, pay=5000, r=.07):  # invested at the end of each year
     return v * (1 + r) ** fr + pay * fr if fr else v
 
 # ---------- stage ----------
+FLOOR = __import__('engine')._CFG.get('floor', 'grid')   # owner 2026-12-06: vary backgrounds per video: grid | horizon | dots | rings | none
+
 def floor(ctx, t, a=1.):
+    if FLOOR == 'none': return
+    if FLOOR == 'horizon':              # single glowing horizon line + soft floor glow, no grid
+        g = cairo.LinearGradient(0, YG - 10, 0, H); g.add_color_stop_rgba(0, *ACC, .18 * a); g.add_color_stop_rgba(1, *ACC, 0)
+        ctx.set_source(g); ctx.rectangle(0, YG, W, H - YG); ctx.fill()
+        line(ctx, 0, YG, W, YG, 3, ACC, .55 * a); return
+    if FLOOR == 'dots':                 # drifting dot matrix wall
+        off = (t * 14) % 60
+        for r in range(19):
+            for c in range(34):
+                x, y = c * 60 + off - 30, r * 60 + 15; dd = math.hypot(x - CX, y - CY) / 1100
+                ctx.rectangle(x - 2, y - 2, 4, 4)
+        rgba(ctx, ACC, .16 * a); ctx.fill(); line(ctx, 0, YG, W, YG, 3, WHITE, .35 * a); return
+    if FLOOR == 'rings':                # slow expanding rings from the centre (radar)
+        for k in range(7):
+            r = ((t * 40 + k * 170) % 1190); ctx.new_path(); ctx.arc(CX, CY + 80, r, 0, 7)
+            rgba(ctx, ACC, .12 * a * (1 - r / 1190)); ctx.set_line_width(3); ctx.stroke()
+        line(ctx, 0, YG, W, YG, 3, WHITE, .35 * a); return
     vx = CX + 60 * math.sin(t * .23)            # vanishing point drifts: parallax against the figures
     g = cairo.LinearGradient(0, HZ, 0, H); g.add_color_stop_rgba(0, *ACC, 0); g.add_color_stop_rgba(.35, *ACC, .10 * a); g.add_color_stop_rgba(1, *ACC, .22 * a)
     ctx.set_source(g); ctx.set_line_width(2)
@@ -51,8 +70,8 @@ def you(ctx, x, t, pose=STAND, a=1., h=300, light=True):
 def crowd(ctx, xs, t, a=1., h=220, pose=STAND):
     for i, x in enumerate(xs): person(ctx, x, h * (1 - .04 * (i % 2)), pose, t + i * .7, a * .9, GREYF)
 
-def over(ctx, s, a=1.):   # tiny letter-spaced over-line above the caption
-    text_c(ctx, s, CX, CAP_Y - 92, 18, ACC, .75 * a, 'Inter SemiBold', 9)
+def over(ctx, s, a=1.):   # Reviewer E3/E4 (2026-12-06): tiny over-line removed (unreadable, clashed with captions)
+    return
 
 def counter(ctx, v, x, y, size=150, col=ACC, a=1., neg=False):
     text_c(ctx, ('-' if neg else '') + f'${v:,.0f}', x, y, size, col, a, NUM, 2)
@@ -100,8 +119,8 @@ def door(ctx, x, y, w, h, open_, a=1., col=ACC):
 def mix_col(a, b, p): return tuple(lerp(x, y, cl(p)) for x, y in zip(a, b))
 
 # ---------- generic overnight-batch builders (2026-12-05) ----------
-def lab(ctx, s, x, y, a=1., col=WHITE, size=22, sp=6):        # small letter-spaced label
-    text_c(ctx, s, x, y, size, col, .7 * a, 'Inter ExtraBold', sp)
+def lab(ctx, s, x, y, a=1., col=WHITE, size=22, sp=6):        # label: Reviewer E3, >= 30 px so it reads on a phone
+    text_c(ctx, s, x, y, max(30, size * 1.4), col, .85 * a, 'Inter ExtraBold', min(sp, 3))
 
 def big(ctx, s, x, y, size=120, col=ACC, a=1., sp=2):            # Anton number/word
     text_c(ctx, s, x, y, size, col, a, NUM, sp)
@@ -174,3 +193,33 @@ def wall_chart(ctx, x, y, w, h, p, col=RED, a=1.):
         q = p * i / 40; k = min(3, int(q * 4)); f = q * 4 - k
         yy = lerp(pts[k][1], pts[k + 1][1], f); (ctx.move_to if i == 0 else ctx.line_to)(x - w / 2 + 20 + (w - 40) * q, y - h / 2 + 20 + (h - 40) * yy)
     ctx.stroke()
+
+def end_cmd(ctx, s, u, col=None):
+    """Reviewer E9 (2026-12-06): final command at hero size, <= 75% height, background dims under it."""
+    q = eo(seg(u, .1, .4)); dim(ctx, 1.6 * q)
+    size = min(160, (W - 200) / max(1, len(s)) * 1.75)
+    big(ctx, s, CX, 790, size * lerp(1.15, 1, q), col or ACC, q, 4)
+
+def mirror(ctx, x, y, w, h, a=1.):
+    """Framed wall mirror (Reviewer: the old rounded capsule read as a pill). Returns clip rect for the reflection."""
+    if a <= 0: return
+    ctx.new_path(); ctx.rectangle(x - w / 2 - 18, y - 18, w + 36, h + 36); rgba(ctx, WHITE, .9 * a); ctx.set_line_width(10); ctx.stroke()
+    ctx.rectangle(x - w / 2, y, w, h); rgba(ctx, WHITE, .06 * a); ctx.fill()
+    for k in range(2):   # glass shine
+        ox = x - w / 2 + 40 + k * 46; ctx.move_to(ox, y + 60 + k * 20); ctx.line_to(ox + 90, y - 30 + k * 20 + 60 - 60)
+        ctx.new_path(); ctx.move_to(ox, y + 140); ctx.line_to(ox + 110, y + 30); rgba(ctx, WHITE, .25 * a); ctx.set_line_width(6 - 2 * k); ctx.stroke()
+    line(ctx, x - w / 2 - 30, y + h + 30, x + w / 2 + 30, y + h + 30, 6, WHITE, .5 * a)
+
+def phone(ctx, x, y, msgs, seen_p, a=1., col=None):
+    """Phone with sent messages and grey 'Seen' receipts (Reviewer o07: read-receipt idea, 40 px)."""
+    if a <= 0: return
+    w, h = 420, 600; ctx.new_path(); rrect(ctx, x - w / 2, y - h / 2, w, h, 40); rgba(ctx, (.03, .03, .03), a); ctx.fill_preserve()
+    rgba(ctx, WHITE, .9 * a); ctx.set_line_width(6); ctx.stroke()
+    for i, (m, p) in enumerate(zip(msgs, seen_p)):
+        yy = y - h / 2 + 110 + i * 165; q = eo(cl(p * 3)) * a
+        if q <= 0: continue
+        font(ctx, 34); e = ctx.text_extents(m); bw = e.x_advance + 50
+        ctx.new_path(); rrect(ctx, x + w / 2 - 30 - bw, yy - 40, bw, 70, 8); rgba(ctx, col or ACC, .9 * q); ctx.fill()
+        ctx.move_to(x + w / 2 - 30 - bw + 25, yy + 7); rgba(ctx, (.04, .04, .04), q); ctx.show_text(m)
+        s = eo(seg(p, .5, .8)) * a
+        if s > 0: text_c(ctx, 'Seen', x + w / 2 - 70, yy + 80, 34, GREY, s, 'Inter SemiBold')

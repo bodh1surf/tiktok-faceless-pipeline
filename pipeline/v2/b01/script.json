@@ -1,0 +1,105 @@
+{
+ "id": "b01",
+ "title": "Working for someone else's dream",
+ "style": "growth: discplined.mind formula",
+ "theme": "mono",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+2%",
+ "pitch": "+0Hz",
+ "total": 46.8,
+ "words": 123,
+ "facts": "Opinion/motivation, no statistics.",
+ "cover": "WHOSE DREAM?",
+ "caption": "You'll spend most of your life building someone else's dream. Unless... #motivation #discipline #mindset #business #youvsyou",
+ "pin": "What are you building after work? 👇",
+ "sound": "Vyzee (SOPHIE) slowed",
+ "backup": "HOPUR (cankick & NEVERLOSE)",
+ "volume": "15-20%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're going to spend most of your life building someone else's dream.",
+   "cap": "SOMEONE ELSE'S *DREAM*",
+   "word": "DREAM",
+   "diagram": "grey figure carrying bricks up to a glowing tower with someone else's name on it",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And honestly? That's fine.",
+   "cap": "THAT'S *FINE.*",
+   "word": "FINE",
+   "diagram": "same figure sets brick down, shrugs; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Steady paycheck. Two weeks off a year. Someone else worries about the hard stuff.",
+   "cap": "STEADY *PAYCHECK*",
+   "word": "SAFE",
+   "diagram": "calendar 52 weeks, 2 lit; small safe icon"
+  },
+  {
+   "scene": "s04",
+   "text": "The world needs people who show up and do the job.",
+   "cap": "SHOW UP. *DO THE JOB.*",
+   "word": "JOB",
+   "diagram": "row of identical grey figures at desks",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "So why do you feel sick every Sunday night?",
+   "cap": "WHY DO YOU FEEL *SICK* ON SUNDAY?",
+   "word": "SUNDAY",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.7,
+   "punch": true
+  },
+  {
+   "scene": "s06",
+   "text": "Because part of you knows. You were built for more than clocking in.",
+   "cap": "BUILT FOR *MORE*",
+   "word": "MORE",
+   "diagram": "one grey figure in the row starts to glow white"
+  },
+  {
+   "scene": "s07",
+   "text": "Your boss's dream has deadlines, meetings, and a plan.",
+   "cap": "DEADLINES. MEETINGS. *A PLAN.*",
+   "word": "PLAN",
+   "diagram": "tower blueprint with checkmarks"
+  },
+  {
+   "scene": "s08",
+   "text": "Yours has a maybe one day.",
+   "cap": "YOURS: *\"ONE DAY\"*",
+   "word": "ONE DAY",
+   "diagram": "tiny empty plot of land with a faded sign ONE DAY",
+   "gap": 0.6
+  },
+  {
+   "scene": "s09",
+   "text": "Give yours one hour. Before work. After work. Every day.",
+   "cap": "*ONE HOUR* A DAY",
+   "word": "1 HOUR",
+   "diagram": "clock with one segment lit; small white brick appears on empty plot"
+  },
+  {
+   "scene": "s10",
+   "text": "One hour a day is three hundred and sixty five hours a year. That's enough to build something real.",
+   "cap": "*365 HOURS* A YEAR",
+   "word": "365",
+   "diagram": "bricks stack into a small glowing house over a year timeline",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "text": "If you won't build your dream, don't be surprised when you spend your life building theirs.",
+   "cap": "OR YOU BUILD *THEIRS.*",
+   "word": "THEIRS",
+   "diagram": "camera pulls back: small glowing house beside the huge grey tower"
+  }
+ ]
+}

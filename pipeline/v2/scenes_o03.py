@@ -70,13 +70,13 @@ def sc_imagine(ctx, u, d, t):
     for i in range(3):
         q = eo(seg(u, d * (.4 + .15 * i), d * (.4 + .15 * i) + .3)); y = 480 + i * 110
         rrect(ctx, 1050, y - 35, 70, 70, 12); rgba(ctx, WHITE, .8 * q); ctx.set_line_width(5); ctx.stroke()
-        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, q, WHITE, 22)
+        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, q, WHITE, 28)
 
 def checklist(ctx, u, d, k_done, k_now):
     for i in range(3):
         y = 480 + i * 110; rrect(ctx, 1050, y - 35, 70, 70, 12); rgba(ctx, ACC if i <= k_done else WHITE, .8); ctx.set_line_width(5); ctx.stroke()
         if i < k_done or (i == k_done and k_now): check(ctx, 1085, y, eo(seg(u, .2, .6)) if i == k_done else 1)
-        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, 1, ACC if i <= k_done else WHITE, 22)
+        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, 1, ACC if i <= k_done else WHITE, 28)
 
 def sc_s09(ctx, u, d, t):
     floor(ctx, t); checklist(ctx, u, d, 0, True)
@@ -125,7 +125,7 @@ def sc_lesson(ctx, u, d, t):
     ctx.restore(); wash(ctx, p * (1 - seg(u, .6, 1.3)))
 
 def sc_end(ctx, u, d, t):
-    scan_crowd(ctx, u, t, W + 300, reveal=1); big(ctx, 'STAY QUIET.', CX, 970, 60, WHITE, eo(seg(u, 0, .3)), 4)
+    scan_crowd(ctx, u, t, W + 300, reveal=1); end_cmd(ctx, 'STAY QUIET.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('s03', 's04', 's10'), pops=(('believe', .2), ('believe', .4), ('s05', .05), ('s05', .3), ('s05', .55), ('s06', .4), ('s09', .1), ('s10', .1), ('s11', .1)),

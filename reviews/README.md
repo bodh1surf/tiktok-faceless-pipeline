@@ -1,0 +1,41 @@
+# reviews/ · Quality Reviewer
+
+Owner: **Quality Reviewer** role (see `TEAM.md`). Makes no videos, posts nothing.
+
+**Gate rule (owner, 2026-12-06):** nothing goes into TikTok Studio drafts until this role marks it **APPROVED**. A video that comes back still bad is **DENIED** again, as many times as it takes.
+
+Every finished video comes here before it goes to drafts. The reviewer watches it in **4 passes** before writing anything:
+- Pass 1: whole video, 1 fps contact sheets (story, layout, every UI element).
+- Pass 2: hook (first 3 s at 4 fps) + ending (last 6 s at 2 fps) + scene changes (transitions, ghosting, jumps).
+- Pass 3: timing: caption reveal vs words.json, caption blanks, still holds, audio (loudness, silences, tail).
+- Pass 4: full-res crops of every suspected overlap / tiny label, and re-check of each flaw before it goes in the prompt.
+
+Then:
+1. Extracts frames: `tools/sheets.sh <video> <out>` (1 fps timestamped contact sheets, scene-change sheet, hook 4 fps, ending 2 fps, frame 0 full res). Zooms to full-res crops for any suspected overlap.
+2. Measures: `tools/holds.py` (still holds ≥1.2 s, same 10 fps diff as `research/deep-dive/tools/timing.py`, so numbers compare with the references), `tools/motion.py` (caption change rate, frame-0 brightness), ffmpeg `ebur128` + `silencedetect` for audio.
+3. Checks against `research/style-guide.md` + `research/deep-dive/README.md` ("Do this" list).
+4. Writes `reviews/<batch>/<video-id>.md`: score, timestamped flaws, and a **ready-to-send fix prompt** for Video Maker. Engine-wide issues go in one shared file so each video prompt stays short.
+5. Sends the prompt to the Video Maker thread.
+
+Raw numbers: `data/`.
+
+## Index
+| Batch | Shared fixes | Videos |
+|---|---|---|
+| overnight (2026-12-06) | `overnight/00-shared-engine-fixes.md` | o01-o09, o11 (`overnight/oNN.md`) |
+
+## Verdict log
+| Video | Round | Verdict | Score | File |
+|---|---|---|---|---|
+| o01 credit-card-trap | 1 | DENIED | 6 | overnight/o01.md |
+| o01 credit-card-trap | 2 | DENIED | 7.5 | overnight/o01-r2.md |
+| o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |
+| o03 quiet-millionaires | 1 | DENIED | 6 | overnight/o03.md |
+| o04 time-vs-ownership | 1 | DENIED | 7 | overnight/o04.md |
+| o05 coffee-myth | 1 | DENIED | 5 | overnight/o05.md |
+| o06 two-bosses | 1 | DENIED | 5 | overnight/o06.md |
+| o07 who-claps | 1 | DENIED | 5 | overnight/o07.md |
+| o08 200-days | 1 | DENIED | 6 | overnight/o08.md |
+| o09 go-quiet | 1 | DENIED | 6 | overnight/o09.md |
+| o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
+APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

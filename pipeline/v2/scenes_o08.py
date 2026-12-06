@@ -99,7 +99,7 @@ def sc_lesson(ctx, u, d, t):
 def sc_end(ctx, u, d, t):
     floor(ctx, t); parents(ctx, t); you(ctx, 600, t, STAND)
     big(ctx, '~200', CX, 470, 140, ACC); lab(ctx, 'DAYS LEFT TOGETHER', CX, 530, 1)
-    big(ctx, 'CALL THEM.', CX, 980, 56, WHITE, eo(seg(u, 0, .3)), 4)
+    end_cmd(ctx, 'CALL THEM.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('hook', 's05', 's07'), pops=(('believe', .05), ('believe', .36), ('believe', .69), ('s06', .65), ('imagine', .6), ('s13', .45)),

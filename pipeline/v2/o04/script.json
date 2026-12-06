@@ -6,7 +6,6 @@
  "voice": "en-US-AvaMultilingualNeural",
  "rate": "+3%",
  "pitch": "+0Hz",
- "total": 71.4,
  "words": 195,
  "facts": "$40/hour x 2,000 h/yr = $80,000. $2M at 4% = $80,000/yr. Simplified: yield/withdrawal and taxes ignored.",
  "cover": "THEY WORK LESS",
@@ -100,5 +99,6 @@
    "text": "So ask yourself. How many workers did you hire this month?",
    "cap": "HOW MANY DID *YOU* HIRE?"
   }
- ]
+ ],
+ "theme": "grey"
 }

@@ -1,0 +1,106 @@
+{
+ "id": "b03",
+ "title": "Your friends are keeping you the same",
+ "style": "growth: discplined.mind formula",
+ "theme": "grey",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "-2Hz",
+ "total": 49.3,
+ "words": 128,
+ "facts": "Opinion/motivation, no statistics.",
+ "cover": "SAME FRIENDS. SAME YOU.",
+ "caption": "Some people are your past. Love them. Just don't let them be your future. #mindset #friendship #selfimprovement #discipline #growth",
+ "pin": "Who asks you what you're building? Tag them 👇",
+ "sound": "'I'm With You' slowed edit",
+ "backup": "particles (super slowed)",
+ "volume": "10-15%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're the same person you were five years ago. And your friends like it that way.",
+   "cap": "THEY LIKE YOU *THE SAME*",
+   "word": "SAME",
+   "diagram": "circle of grey figures around you; label 5 YEARS AGO = NOW",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And honestly, that's comfortable.",
+   "cap": "THAT'S *COMFORTABLE.*",
+   "word": "COMFORT",
+   "diagram": "sofa icon; tag COMFORTABLE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "They know you. Same jokes. Same spot. Same weekend. Same conversations about the same plans nobody ever starts.",
+   "cap": "SAME *PLANS*",
+   "word": "EASY",
+   "diagram": "three identical weekend cards, each stamped NEXT TIME",
+   "gap": 0.4
+  },
+  {
+   "scene": "s04",
+   "text": "There's nothing wrong with a little comfort.",
+   "cap": "NOTHING *WRONG*",
+   "word": "FINE",
+   "diagram": "cards glow softly",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "But when did one of them last ask what you're building?",
+   "cap": "WHEN DID THEY ASK WHAT YOU'RE *BUILDING?*",
+   "word": "BUILDING",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s06",
+   "text": "Watch what happens when you change. You go to the gym. You stay in to work.",
+   "cap": "YOU *CHANGE.*",
+   "word": "CHANGE",
+   "diagram": "your figure starts to glow white; steps slightly out of the circle"
+  },
+  {
+   "scene": "s07",
+   "text": "Suddenly, you've changed. You think you're better than us.",
+   "cap": "\"YOU THINK YOU'RE *BETTER*\"",
+   "word": "BETTER",
+   "diagram": "speech bubbles from grey figures",
+   "gap": 0.5
+  },
+  {
+   "scene": "s08",
+   "text": "You don't. You just stopped standing still.",
+   "cap": "YOU STOPPED *STANDING STILL.*",
+   "word": "MOVE",
+   "diagram": "circle stays fixed, you move forward along a line",
+   "gap": 0.6
+  },
+  {
+   "scene": "s09",
+   "text": "Real friends don't need you to stay small so they can feel comfortable.",
+   "cap": "REAL FRIENDS DON'T NEED YOU *SMALL*",
+   "word": "SMALL",
+   "diagram": "your glowing figure grows taller; grey circle looks up"
+  },
+  {
+   "scene": "s10",
+   "text": "Some of them will catch up. Most won't. And that's not your fault.",
+   "cap": "*MOST WON'T.*",
+   "word": "NOT YOUR FAULT",
+   "diagram": "one grey figure follows and lights up; others fade"
+  },
+  {
+   "scene": "end",
+   "text": "Some people are your past. Love them. Just don't let them be your future.",
+   "cap": "DON'T LET THEM BE *YOUR FUTURE.*",
+   "word": "FUTURE",
+   "diagram": "timeline + padlock over THE PAST, open road ahead"
+  }
+ ]
+}

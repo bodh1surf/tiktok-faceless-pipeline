@@ -23,3 +23,6 @@ Run: `python covers/make_cover_v2.py covers/covers_v2.json [id-prefix]` (needs p
 Layout B covers for o01-o09 + o11 in `out/oNN-<slug>.png` (contact sheet `out/overnight-sheet.jpg`). Built by `layout_b.py` (edit SPECS, run it, then `make_cover_v2.py`).
 Series marks: money videos = "MONEY MATH — NN" (best01 = 01, o01-o05 = 02-06); people/psychology videos = "HUMAN NATURE — NN" (o06-o09, o11 = 01-05).
 Rule: hero numbers never bleed off the edge (a cut digit changes the number). Frames picked to avoid in-scene numbers clashing with the hero; top/bottom fades hide in-scene over-lines and labels.
+
+## Colour themes (2026-12-06)
+Videos now use mixed themes (`"theme"` in `pipeline/v2/<id>/script.json`: green | mono | red | grey). `layout_b.py` reads it and sets the cover's accent to match (same colours as `engine.py` `_TH`). Re-grab stills after a theme change: `grab_frame.py` renders with captions off.

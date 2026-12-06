@@ -12,16 +12,16 @@ Every video: **AI-generated content label ON** when uploading (voice is AI).
 
 | ID | File | Voice | Type | Sound to add in TikTok (artist) | Backup | Volume |
 |---|---|---|---|---|---|---|
-| o01 | o01-credit-card-trap | Ava | money explainer | Tuesday (Burak Yeter) | particles (super slowed) (velours) | 10% |
-| o02 | o02-retire-number | Ava | money explainer | Inspiring Violins (D'MICHEL LEB) | Tuesday (Burak Yeter) | 10% |
-| o03 | o03-quiet-millionaires | Ava | money explainer | Goldeneye 007 - Slowed (MBK Killa Tre) | Inspiring Violins (D'MICHEL LEB) | 10% |
-| o04 | o04-time-vs-ownership | Ava | money explainer | Tuesday (Burak Yeter) | Goldeneye 007 - Slowed (MBK Killa Tre) | 10% |
-| o05 | o05-coffee-myth | Emma | money explainer | particles (super slowed) (velours) | Tuesday (Burak Yeter) | 10% |
-| o06 | o06-two-bosses | Ava | people story | Inspiring Violins (D'MICHEL LEB) | "I'm With You" slowed edit | 10% |
+| o01 | o01-credit-card-trap | Ava | money explainer | Interstellar - Leonardo Travensoli (03:04) - in Studio draft | see log | -20 dB |
+| o02 | o02-retire-number | Ava | money explainer | Experience - Ludovico Einaudi (01:29) - in Studio draft | see log | -20 dB |
+| o03 | o03-quiet-millionaires | Ava | money explainer | Another Love (piano) - Simon Clayton & Saymon Guitar & Soft Notes & Revelations (04:11) - in Studio draft | see log | -20 dB |
+| o04 | o04-time-vs-ownership | Ava | money explainer | Dixie(PHONK) - K7K7 (03:07) - in Studio draft | see log | -20 dB |
+| o05 | o05-coffee-myth | Emma | money explainer | Lo-fi hip hop - NAO-K (03:09) - in Studio draft | see log | -20 dB |
+| o06 | o06-two-bosses | Ava | people story | The Champion - Lux-Inspira (03:09) - in Studio draft | see log | -20 dB |
 | o07 | o07-who-claps | Ava | people story | "I'm With You" slowed edit | Goldeneye 007 - Slowed (MBK Killa Tre) | 10% |
-| o08 | o08-200-days | Emma | people story | "I'm With You" slowed edit | Inspiring Violins (D'MICHEL LEB) | 10% |
+| o08 | o08-200-days | Emma | people story | Emotional Piano - Dy Kamylle (03:37) - in Studio draft | see log | -20 dB |
 | o09 | o09-go-quiet | Ava | hype (clean) | Vyzee (SOPHIE), slowed | HOPUR (cankick & NEVERLOSE) | 15-20% |
-| o11 | o11-lost-wallets | Emma | people story + study | particles (super slowed) (velours) | Inspiring Violins (D'MICHEL LEB) | 10% |
+| o11 | o11-lost-wallets | Emma | people story + study | Dark Cinematic - Ember (02:43) - in Studio draft | see log | -20 dB |
 
 7 Ava / 3 Emma (o10 "Max part 1" was skipped tonight: it needs a part 2 after a comment vote).
 

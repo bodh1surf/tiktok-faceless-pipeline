@@ -10,13 +10,12 @@ GX0, GX1, GY0, GY1 = 330, 1620, 830, 470
 
 def hook_stage(ctx, u, t, v, a=1.):
     floor(ctx, t); you(ctx, 380, t, SHRUG)
-    icon(ctx, 'card', 760, 600, 2.2, a, WHITE); lab(ctx, 'THE BILL', 760, 700, a); big(ctx, '$5,000', 760, 790, 70, WHITE, a)
+    lab(ctx, 'THE BILL', 760, 470, a); icon(ctx, 'card', 760, 600, 2.2, a, WHITE); big(ctx, '$5,000', 760, 800, 80, WHITE, a)
     arrow(ctx, 900, 600, 1060, 600, 1, a, WHITE, 5, 18)
-    big(ctx, f'${v:,.0f}', 1380, 640, 170, RED, a); lab(ctx, 'WHAT YOU REALLY PAY', 1380, 700, a)
+    big(ctx, f'${v:,.0f}', 1380, 640, 170, RED, a); lab(ctx, 'WHAT YOU REALLY PAY', 1380, 730, a)
 
 def sc_hook(ctx, u, d, t):
     p = (u + .5) / (d + .2); hook_stage(ctx, u, t, lerp(5000, 13680, eio(cl(p)) ** 1.3))
-    over(ctx, 'THE CREDIT CARD TRAP')
 
 def sc_s02(ctx, u, d, t):
     floor(ctx, t); you(ctx, 520, t, STAND)
@@ -50,7 +49,8 @@ def sc_s05(ctx, u, d, t):
     for i, (s, c) in enumerate(parts):
         big(ctx, s, (360, 660, 920, 1110)[i], 560, 90, c, eo(seg(u, i * d * .1, i * d * .1 + .4)))
     q = eo(seg(u, d * .4, d * .55)); big(ctx, f'${92 * eio(seg(u, d * .4, d * .6)):.0f}', 1400, 580, 150, RED, q)
-    e = eo(seg(u, d * .65, d * .8)); calendar(ctx, CX, 790, 200, 170, 'EVERY MONTH', '', e, WHITE)
+    e = eo(seg(u, d * .65, d * .8)); calendar(ctx, CX, 800, 400, 250, 'EVERY MONTH', '', e, WHITE)
+    you(ctx, 170, t, THINK, h=220)
     float_coins(ctx, 1400, 470, u, q, 4, 200, 90)
 
 def sc_imagine(ctx, u, d, t):
@@ -60,27 +60,27 @@ def sc_imagine(ctx, u, d, t):
     big(ctx, '$100 / MONTH', CX, 400, 80, ACC, eo(seg(u, d * .45, d * .7)))
 
 def split_bar(ctx, u, d, int_p, prin_p, a=1., zoom=0.):
-    x0, w, y, h = 300, 1320, 470, 120
+    x0, w, y, h = 380, 1260, 440, 170
     rrect(ctx, x0, y, w, h, 20); rgba(ctx, WHITE, .1 * a); ctx.fill()
     wi = w * .92 * int_p; wp = w * .08 * prin_p
     if wi > 1: rrect(ctx, x0, y, wi, h, 20); rgba(ctx, RED, .9 * a); ctx.fill()
     if wp > 1: rrect(ctx, x0 + w * .92, y, wp, h, 10); rgba(ctx, ACC, a * (1 + .0 * zoom)); ctx.fill()
-    big(ctx, '$92', x0 + wi / 2, y + 90, 80, WHITE, a * eo(int_p * 3)); lab(ctx, 'INTEREST', x0 + w * .46, y - 26, a * int_p, RED)
-    lab(ctx, 'DEBT', x0 + w * .96, y - 26, a * prin_p, ACC); lab(ctx, 'YOUR $100 PAYMENT', CX, y + h + 60, a)
+    big(ctx, '$92', x0 + wi / 2, y + 120, 100, WHITE, a * eo(int_p * 3)); lab(ctx, 'INTEREST', x0 + w * .46, y - 26, a * int_p, RED)
+    lab(ctx, 'DEBT', x0 + w * .96, y - 26, a * prin_p, ACC); lab(ctx, 'YOUR $100 PAYMENT', x0 + w / 2, y + h + 60, a)
 
 def sc_s07(ctx, u, d, t):
-    floor(ctx, t, .6); split_bar(ctx, u, d, eio(seg(u, d * .3, d * .8)), 0)
-    you(ctx, 240, t, SLUMP if u > d * .7 else STAND, h=200, light=False)
+    floor(ctx, t, .6); split_bar(ctx, u, d, eio(seg(u, .25, d * .55)), 0)
+    you(ctx, 200, t, SLUMP if u > d * .7 else STAND, h=280, light=False)
 
 def sc_s08(ctx, u, d, t):
     floor(ctx, t, .6); split_bar(ctx, u, d, 1, eio(seg(u, 0, d * .4)))
     q = eo(seg(u, d * .3, d * .6)); big(ctx, 'ONLY $8', 1560, 800, 110, ACC, q)
-    ctx.new_path(); ctx.set_line_width(5); rgba(ctx, ACC, q); ctx.arc(300 + 1320 * .96, 530, 90 + 8 * math.sin(t * 5), 0, 7); ctx.stroke()
+    ctx.new_path(); ctx.set_line_width(5); rgba(ctx, ACC, q); ctx.arc(380 + 1260 * .96, 525, 110 + 8 * math.sin(t * 5), 0, 7); ctx.stroke()
 
 def graph(ctx, u, d, t, show300=0., cur100=N100, cur300=0., a=1.):
     axes(ctx, GX0, GX1, GY0, GY1)
     for yr in (0, 4, 8, 12): text_c(ctx, f'{yr}Y', lerp(GX0, GX1, yr * 12 / 145), GY0 + 44, 24, WHITE, .5, 'Inter SemiBold', 2)
-    lab(ctx, 'DEBT LEFT', GX0 + 40, GY1 - 60, a, WHITE, 18)
+    text_c(ctx, '$5K', GX0 - 70, GY1 + 12, 34, WHITE, .7 * a, NUM)
     tip = curve(ctx, lambda m: bal(m, 100), cur100, GX0, GX1, GY0, GY1, 145, 5200, RED, a)
     if show300 > 0: curve(ctx, lambda m: bal(m, 300), cur300, GX0, GX1, GY0, GY1, 145, 5200, ACC, show300)
     return tip
@@ -124,9 +124,9 @@ def sc_s14(ctx, u, d, t):
     floor(ctx, t)
     lead = eio(seg(u, d * .45, d))      # interest pulls ahead once 'minimum' is said
     xi, xy = 1000 + 300 * lead, 900 - 260 * lead
-    person(ctx, xi, 260, walk_pose(t * 9, 26), t, 1, RED); lab(ctx, 'INTEREST', xi, 960, 1, RED, 24)
+    person(ctx, xi, 260, walk_pose(t * 9, 26), t, 1, RED); lab(ctx, 'INTEREST', xi, 570, 1, RED, 24)
     person(ctx, xy, 260, walk_pose(t * 9 + 1, 26 * (1 - .5 * lead)), t, 1, ACC); lab(ctx, 'YOU', xy, 960, 1, ACC, 24)
-    pill(ctx, "IT'S A RACE", CX, 440, eo(seg(u, d * .15, d * .35)), 30, False, WHITE)
+    pill(ctx, "IT'S A RACE", CX, 400, eo(seg(u, d * .15, d * .35)), 30, False, WHITE)
 
 def sc_s15(ctx, u, d, t):
     floor(ctx, t, .7)
@@ -148,7 +148,8 @@ def sc_lesson(ctx, u, d, t):
     ctx.restore()
 
 def sc_end(ctx, u, d, t):
-    hook_stage(ctx, u, t, 13680); big(ctx, 'PAY IT FASTER.', 1380, 860, 60, WHITE, eo(seg(u, 0, .3)), 4)
+    q = eo(seg(u, .1, .4)); ctx.save(); punch(ctx, q * .6); hook_stage(ctx, u, t, 13680, 1 - .9 * q); dim(ctx, 1.6 * q)
+    big(ctx, 'PAY IT FASTER.', CX, 790, 150 * lerp(1.15, 1, q), ACC, q, 4); ctx.restore()   # Reviewer E9: hero size, <= 75% height
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('hook', 's05', 's09', 's10'), pops=(('believe', .55), ('imagine', .5), ('s08', .35), ('s11', .3), ('s15', .4)),

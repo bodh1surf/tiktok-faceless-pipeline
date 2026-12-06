@@ -38,6 +38,10 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 
 ## 4. Decisions made (and why)
 
+- **No reposts (owner, 2026-12-06).** Never post the same video twice, even slightly changed, because TikTok flags it as spam and cuts its views. The same script may only go out twice if the versions look clearly different (e.g. one 2D, one 3D). For now only 2D is made and posted. The o09-3d draft is NOT posted. 3D keeps improving in the background and reaches the owner only once it's the best we can do and the Quality Reviewer has approved it.
+- **Quality gate (owner, 2026-12-06).** Every video passes the Quality Reviewer (reviews/) before it goes into drafts. If it's denied, it's fixed and resubmitted until it's approved.
+- **Never post to fill a slot (owner, 2026-12-06).** Post only videos that passed every check and are genuinely ready. If none is ready, skip the day.
+- **Posting plan (owner, 2026-12-06).** Post every approved video this week, 1-2 a day, at varied UK times (morning/afternoon/evening) and in mixed colour themes. Log each post in analytics/tracker.csv. Run one big analysis at the end of the week.
 - **Original videos only.** Never repost the reference clips: copyright strikes, and Creator Rewards disqualifies unoriginal content.
 - **16:9 landscape on black, not 9:16.** 39 of 48 top competitor videos are 16:9; the vertical ones mostly flopped (except richardknows22). `_.anti_cheat._` went from 1-4k to 150k-690k views by switching to 16:9.
 - **No synthesized music.** Owner rejected it. Export **voice-only**, then add a trending sound in TikTok's sound picker when posting (copyrighted tracks can't be baked in).
@@ -170,3 +174,6 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 ## 2026-12-06 · Researcher: 3D study
 - `research/3d/README.md` + screens. Only 2 accounts do good 3D: @richardknows22 (neon outline geometry + reflective black floor + 3D data bars, 27-298K) and @consumer_vs_creator (toon-shaded costumed characters + game timer, 0.8-2.2M). The rest is low-view AI 3D. If we test 3D again, copy Richard's neon-outline approach and make the rising chart the hero; otherwise stay 2D.
 - Owner 2026-12-06: green is no longer the fixed theme; test many colour themes (white/black/grey, black+red, white+red...).
+
+## 2026-12-06 · Researcher: @discplined.mind deep study
+- `research/accounts/discplined.mind/` (README, videos.csv of all 37 posts, 23 frame screenshots). 1-month-old, 32.5K followers from 3 virals (1.5M / 881K / 485K; 20% like rate, 5-7% saves), median 2.9K otherwise. Same 16:9 pictogram format as ours, in greyscale. Copy: "you + verdict" hook, fake-accept then a profane flip, a metaphor diagram per line, grey others vs glowing-white YOU, giant outline keyword behind scenes, 35-55 s. Their designed covers did not lift views.

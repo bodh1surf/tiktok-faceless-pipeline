@@ -70,13 +70,13 @@ def sc_imagine(ctx, u, d, t):
     for i in range(3):
         q = eo(seg(u, d * (.4 + .15 * i), d * (.4 + .15 * i) + .3)); y = 480 + i * 110
         rrect(ctx, 1050, y - 35, 70, 70, 12); rgba(ctx, WHITE, .8 * q); ctx.set_line_width(5); ctx.stroke()
-        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, q, WHITE, 22)
+        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, q, WHITE, 28)
 
 def checklist(ctx, u, d, k_done, k_now):
     for i in range(3):
         y = 480 + i * 110; rrect(ctx, 1050, y - 35, 70, 70, 12); rgba(ctx, ACC if i <= k_done else WHITE, .8); ctx.set_line_width(5); ctx.stroke()
         if i < k_done or (i == k_done and k_now): check(ctx, 1085, y, eo(seg(u, .2, .6)) if i == k_done else 1)
-        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, 1, ACC if i <= k_done else WHITE, 22)
+        lab(ctx, ('INVEST MONTHLY', 'KEEP THE CAR', "DON'T SHOW OFF")[i], 1330, y + 8, 1, ACC if i <= k_done else WHITE, 28)
 
 def sc_s09(ctx, u, d, t):
     floor(ctx, t); checklist(ctx, u, d, 0, True)

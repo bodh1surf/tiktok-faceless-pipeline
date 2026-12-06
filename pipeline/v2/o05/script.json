@@ -6,7 +6,6 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+3%",
  "pitch": "+0Hz",
- "total": 74.6,
  "words": 192,
  "facts": "BLS Consumer Expenditure Survey 2023: avg US household spending ~$77,280; housing ~$25,436 (33%), transportation ~$13,174 (17%), food ~$9,985 (13%) = ~63%. $5 x 365 = $1,825. 10% of housing = ~$2,500.",
  "cover": "IT'S NOT THE COFFEE",
@@ -95,5 +94,6 @@
    "text": "Rich people aren't cheap. They're careful about the things that matter.",
    "cap": "CAREFUL, *NOT CHEAP*"
   }
- ]
+ ],
+ "theme": "mono"
 }

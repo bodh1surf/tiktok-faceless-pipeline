@@ -6,7 +6,6 @@
  "voice": "en-US-AvaMultilingualNeural",
  "rate": "+0%",
  "pitch": "-2Hz",
- "total": 68.1,
  "words": 181,
  "facts": "Story, no statistics.",
  "cover": "THEY WENT QUIET",
@@ -91,5 +90,6 @@
    "text": "So keep going. The silence is a sign you're getting somewhere.",
    "cap": "THE SILENCE IS *A SIGN*"
   }
- ]
+ ],
+ "theme": "grey"
 }

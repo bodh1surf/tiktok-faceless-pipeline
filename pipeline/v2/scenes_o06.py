@@ -13,11 +13,12 @@ def office(ctx, t, boss_x, boss_col, chart=1., team_a=1., newcol=GREYF, team_pos
     person(ctx, boss_x, boss_h, boss_pose, t, 1, boss_col)
 
 def sc_hook(ctx, u, d, t):
-    floor(ctx, t); wall_chart(ctx, CX, 400, 420, 220, cl((u + .5) / 2.5), RED)
-    person(ctx, 560, 310, mix(STAND, POINT, .0), t, 1, RED); lab(ctx, 'BOSS ONE', 560, 960, 1, RED)
+    floor(ctx, t); wall_chart(ctx, CX, 400, 420, 220, cl((u + .5) / 1.6), RED)   # Reviewer: hook moves from frame 0
+    person(ctx, 560, 310, mix(STAND, POINT, eo(seg(u, .2, .8)) * (.85 + .15 * math.sin(t * 6))), t, 1, RED); lab(ctx, 'BOSS ONE', 560, 960, 1, RED)
+    yr = int(lerp(0, 10, eio(seg(u, 2.0, d * .9)))); big(ctx, f'YEAR {yr}', CX, 760, 70, WHITE, eo(seg(u, 1.8, 2.3)))
     spot(ctx, 1360, .6); person(ctx, 1360, 310, STAND, t, 1, ACC); lab(ctx, 'BOSS TWO', 1360, 960, 1, ACC)
     crowd(ctx, [700, 780, 1220, 1500], t, .5, 180)
-    big(ctx, '10 YEARS LATER?', CX, 620, 60, WHITE, eo(seg(u, d * .6, d * .8)))
+    big(ctx, '10 YEARS LATER?', CX, 660, 80, WHITE, eo(seg(u, d * .55, d * .7)))
     over(ctx, 'A STORY ABOUT BOSSES')
 
 def sc_s02(ctx, u, d, t):

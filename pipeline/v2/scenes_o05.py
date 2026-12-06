@@ -24,7 +24,7 @@ def spend_bar(ctx, u, d, show=1., hi=0., a=1.):
         cx += w * f
     if hi > 0:
         line(ctx, x, y - 30, x + w * .63 * hi, y - 30, 6, ACC, 1); big(ctx, '~60%', x + w * .315, y - 50, 72, ACC, hi)
-    lab(ctx, '← COFFEE', x + w - 10, y - 30, eo(show * 5 - 4) * a, RED, 18)
+    lab(ctx, '← COFFEE ~1%', x + w - 60, y - 40, eo(show * 5 - 4) * a, RED, 30)
 
 def hook_stage(ctx, u, t, v, a=1.):
     floor(ctx, t); cup(ctx, 480, 700, 1.3, a, WHITE, t); big(ctx, '$5', 480, 830, 64, WHITE, a)

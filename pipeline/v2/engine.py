@@ -22,6 +22,7 @@ FPS = _C0.get('fps', 60); SC = int(__import__('os').environ.get('VM_SCALE', _C0.
 _TH = {'green': ((0x2B, 0xD9, 0x7C), (7, 10, 8), (11, 16, 13)), 'mono': ((242, 242, 242), (8, 8, 8), (14, 14, 14)),
        'red': ((0xE5, 0x32, 0x2D), (10, 7, 7), (16, 10, 10)), 'grey': ((0xB8, 0xB8, 0xB8), (9, 9, 9), (13, 13, 13))}[_C0.get('theme', 'green')]
 WHITE = (0.949, 0.949, 0.949); ACCENT = tuple(c / 255 for c in _TH[0]); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
+if _C0.get('theme') == 'red': RED = (0.42, 0.42, 0.42)   # red theme: red is the hero colour, losses go dim grey
 YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
 _CFG = json.load(open(f'{_D}/script.json')) if _D else {}
 CAP_SIZE = _CFG.get('cap_size', 92 if VERT else 74)
@@ -251,7 +252,7 @@ def _chunks(sc, wl):
         if '*' in w[1:] or '^' in w[1:]: on = False
     out, cur = [], []
     for i, w in enumerate(wl):
-        if cur and (len(cur) >= 4 or (len(cur) >= 2 and w['s'] - wl[i - 1]['e'] > .28)): out.append(cur); cur = []
+        if cur and (len(cur) >= _CFG.get('cap_words', 4) or (len(cur) >= 2 and w['s'] - wl[i - 1]['e'] > .28)): out.append(cur); cur = []
         cur.append(dict(t=w['w'].upper(), s=w['s'] - sc['a'], acc=acc.get(_words.norm(w['w']))))
     if cur: out.append(cur)
     if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5: out[-2] += out.pop()   # no orphan last word

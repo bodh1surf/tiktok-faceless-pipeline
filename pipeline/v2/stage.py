@@ -51,8 +51,8 @@ def you(ctx, x, t, pose=STAND, a=1., h=300, light=True):
 def crowd(ctx, xs, t, a=1., h=220, pose=STAND):
     for i, x in enumerate(xs): person(ctx, x, h * (1 - .04 * (i % 2)), pose, t + i * .7, a * .9, GREYF)
 
-def over(ctx, s, a=1.):   # tiny letter-spaced over-line above the caption
-    text_c(ctx, s, CX, CAP_Y - 92, 18, ACC, .75 * a, 'Inter SemiBold', 9)
+def over(ctx, s, a=1.):   # Reviewer E3/E4 (2026-12-06): tiny over-line removed (unreadable, clashed with captions)
+    return
 
 def counter(ctx, v, x, y, size=150, col=ACC, a=1., neg=False):
     text_c(ctx, ('-' if neg else '') + f'${v:,.0f}', x, y, size, col, a, NUM, 2)
@@ -180,3 +180,27 @@ def end_cmd(ctx, s, u, col=None):
     q = eo(seg(u, .1, .4)); dim(ctx, 1.6 * q)
     size = min(160, (W - 200) / max(1, len(s)) * 1.75)
     big(ctx, s, CX, 790, size * lerp(1.15, 1, q), col or ACC, q, 4)
+
+def mirror(ctx, x, y, w, h, a=1.):
+    """Framed wall mirror (Reviewer: the old rounded capsule read as a pill). Returns clip rect for the reflection."""
+    if a <= 0: return
+    ctx.new_path(); ctx.rectangle(x - w / 2 - 18, y - 18, w + 36, h + 36); rgba(ctx, WHITE, .9 * a); ctx.set_line_width(10); ctx.stroke()
+    ctx.rectangle(x - w / 2, y, w, h); rgba(ctx, WHITE, .06 * a); ctx.fill()
+    for k in range(2):   # glass shine
+        ox = x - w / 2 + 40 + k * 46; ctx.move_to(ox, y + 60 + k * 20); ctx.line_to(ox + 90, y - 30 + k * 20 + 60 - 60)
+        ctx.new_path(); ctx.move_to(ox, y + 140); ctx.line_to(ox + 110, y + 30); rgba(ctx, WHITE, .25 * a); ctx.set_line_width(6 - 2 * k); ctx.stroke()
+    line(ctx, x - w / 2 - 30, y + h + 30, x + w / 2 + 30, y + h + 30, 6, WHITE, .5 * a)
+
+def phone(ctx, x, y, msgs, seen_p, a=1., col=None):
+    """Phone with sent messages and grey 'Seen' receipts (Reviewer o07: read-receipt idea, 40 px)."""
+    if a <= 0: return
+    w, h = 420, 600; ctx.new_path(); rrect(ctx, x - w / 2, y - h / 2, w, h, 40); rgba(ctx, (.03, .03, .03), a); ctx.fill_preserve()
+    rgba(ctx, WHITE, .9 * a); ctx.set_line_width(6); ctx.stroke()
+    for i, (m, p) in enumerate(zip(msgs, seen_p)):
+        yy = y - h / 2 + 110 + i * 165; q = eo(cl(p * 3)) * a
+        if q <= 0: continue
+        font(ctx, 34); e = ctx.text_extents(m); bw = e.x_advance + 50
+        ctx.new_path(); rrect(ctx, x + w / 2 - 30 - bw, yy - 40, bw, 70, 8); rgba(ctx, col or ACC, .9 * q); ctx.fill()
+        ctx.move_to(x + w / 2 - 30 - bw + 25, yy + 7); rgba(ctx, (.04, .04, .04), q); ctx.show_text(m)
+        s = eo(seg(p, .5, .8)) * a
+        if s > 0: text_c(ctx, 'Seen', x + w / 2 - 70, yy + 80, 34, GREY, s, 'Inter SemiBold')

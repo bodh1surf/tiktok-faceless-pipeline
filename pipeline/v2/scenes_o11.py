@@ -54,7 +54,7 @@ def chart(ctx, u, d, t, n_on, grow_last=1.):
         rrect(ctx, x - 100, YG - 20 - h, 200, h, 14); rgba(ctx, ACC if i == 2 else WHITE, .9 if i == 2 else .6); ctx.fill()
         big(ctx, f'{v * eio(g):.0f}%', x, YG - 40 - h, 80, ACC if i else WHITE, 1)
         wallet(ctx, x, YG + 70, .55, 1, ACC if i else WHITE, i > 0); lab(ctx, l, x, YG + 150, 1, WHITE, 20)
-    lab(ctx, 'WALLETS RETURNED', 240, 420, 1, WHITE, 18)
+    lab(ctx, 'WALLETS RETURNED', CX, 330, 1, WHITE, 30)
 
 def sc_s06(ctx, u, d, t): chart(ctx, u, d, t, 1, seg(u, .1, d * .8))
 def sc_s07(ctx, u, d, t): chart(ctx, u, d, t, 2, seg(u, .1, d * .8))
@@ -62,7 +62,7 @@ def sc_s08(ctx, u, d, t):
     chart(ctx, u, d, t, 2); wallet(ctx, 1320, 560 + 20 * math.sin(t * 2), 1.6, eo(seg(u, 0, .5)), ACC, True)
     big(ctx, '~$100', 1320, 420, 80, ACC, eo(seg(u, d * .3, d * .6)))
 def sc_s09(ctx, u, d, t):
-    p = eo(seg(u, d * .4, d * .4 + .4)) * (1 - .6 * seg(u, d * .4 + .8, d))
+    p = eo(seg(u, d * .6, d * .6 + .35)) * (1 - .6 * seg(u, d * .6 + .8, d))
     ctx.save(); punch(ctx, p * .5); rays(ctx, 1320, 600, p, t); chart(ctx, u, d, t, 3, seg(u, 0, d * .6)); ctx.restore()
 
 def sc_s10(ctx, u, d, t):
@@ -73,10 +73,10 @@ def sc_s10(ctx, u, d, t):
 def sc_s11(ctx, u, d, t):
     floor(ctx, t); q = eo(seg(u, d * .3, d * .6))
     person(ctx, 720, 280, STAND, t, 1, WHITE); wallet(ctx, 800, 720, .6, 1, ACC, True)
-    rrect(ctx, 1040, 400, 280, 480, 130); rgba(ctx, WHITE, .9); ctx.set_line_width(6); ctx.stroke()
-    ctx.save(); ctx.rectangle(1040, 400, 280, 480); ctx.clip(); person(ctx, 1180, 280, STAND, t, .7, RED, refl=False); ctx.restore()
-    pill(ctx, 'A THIEF?', 1180, 360, q, 26, False, RED)
-    if q > .5: cross(ctx, 1180, 360, 50, seg(u, d * .6, d * .85))
+    mirror(ctx, 1180, 400, 320, 480)
+    ctx.save(); ctx.rectangle(1020, 400, 320, 480); ctx.clip(); person(ctx, 1180, 280, STAND, t, .7, RED, refl=False); ctx.restore()
+    lab(ctx, 'A THIEF?', 1180, 340, q, RED, 30)
+    if q > .5: cross(ctx, 1180, 330, 50, seg(u, d * .6, d * .85))
 
 def open_wallet(ctx, x, y, p, a=1.):
     rrect(ctx, x - 360, y - 170, 720, 340, 22); rgba(ctx, (.05, .07, .06), a); ctx.fill_preserve(); rgba(ctx, WHITE, a); ctx.set_line_width(6); ctx.stroke()

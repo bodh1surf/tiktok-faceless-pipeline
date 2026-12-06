@@ -36,13 +36,13 @@ def sc_s04(ctx, u, d, t):
     lab(ctx, 'FAMILY', 1290, 960, 1)
 
 def sc_s05(ctx, u, d, t):
-    floor(ctx, t, .7); you(ctx, 520, t, SLUMP, light=False)
+    floor(ctx, t, .7); you(ctx, 520, t, SLUMP, h=380, light=False)
     vals = (1, 0, 2)
     for i, v in enumerate(vals):
-        q = eo(seg(u, d * (.15 + .25 * i), d * (.15 + .25 * i) + .4)); x = 980 + i * 220; h = 30 + 60 * v
-        rrect(ctx, x - 60, YG - h * q, 120, h * q, 10); rgba(ctx, WHITE, .7); ctx.fill()
-        big(ctx, str(v), x, YG - h * q - 30, 70, WHITE, q); lab(ctx, f'MONTH {i + 1}', x, 960, q)
-    lab(ctx, 'SALES', 1200, 420, 1, WHITE)
+        q = eo(seg(u, d * (.15 + .25 * i), d * (.15 + .25 * i) + .4)); x = 940 + i * 300; h = 60 + 150 * v
+        ctx.new_path(); ctx.rectangle(x - 100, YG - 40 - h * q, 200, h * q); rgba(ctx, ACC if v == 2 else WHITE, .8); ctx.fill()
+        big(ctx, str(v), x, YG - 40 - h * q - 30, 120, ACC if v == 2 else WHITE, q); lab(ctx, f'MONTH {i + 1}', x, YG + 10, q)
+    lab(ctx, 'SALES', 1240, 330, 1, WHITE, 30)
 
 def sc_s07(ctx, u, d, t):
     floor(ctx, t); p = eio(seg(u, d * .2, d * .9))
@@ -59,15 +59,15 @@ def sc_s09(ctx, u, d, t):
     p = eio(seg(u, d * .1, d * .5))
     for i, x in enumerate((1100, 1280, 1460)):   # they turn and walk away
         person(ctx, x + 300 * p, 240, walk_pose(t * 5 + i, 18) if 0 < p < 1 else STAND, t + i, 1 - .5 * p, GREYF)
-    for k in range(3): pill(ctx, 'SEEN', 900, 420 + k * 90, eo(seg(u, d * (.3 + .1 * k), d * (.4 + .1 * k))), 26, False, GREYF)
+    phone(ctx, 960, 600, ('2 SALES TODAY!', 'BIG MONTH', 'HOW ARE YOU?'), [seg(u, d * (.15 + .18 * k), d * (.45 + .18 * k)) for k in range(3)])
     bubble(ctx, '"MUST BE NICE."', 1450, 450, eo(seg(u, d * .7, d * .85)), RED, 30, -1)
 
 def sc_s10(ctx, u, d, t):
     floor(ctx, t); q = eo(seg(u, d * .4, d * .7))
     person(ctx, 760, 260, mix(STAND, SLUMP, q), t, 1, GREYF)
-    rrect(ctx, 1040, 420, 260, 460, 120); rgba(ctx, WHITE, .9); ctx.set_line_width(6); ctx.stroke()
-    ctx.save(); ctx.rectangle(1040, 420, 260, 460); ctx.clip(); person(ctx, 1170, 260, STAND, t, .6 + .4 * q, ACC, refl=False); ctx.restore()
-    pill(ctx, 'WHAT THEY HAVEN\'T STARTED', 1170, 360, q, 22, True, ACC)
+    mirror(ctx, 1200, 400, 340, 480)
+    ctx.save(); ctx.rectangle(1030, 400, 340, 480); ctx.clip(); person(ctx, 1200, 280, STAND, t, .6 + .4 * q, ACC, refl=False); ctx.restore()
+    lab(ctx, "WHAT THEY HAVEN'T STARTED", 1200, 330, q, ACC, 26)
 
 def sc_s11(ctx, u, d, t):
     floor(ctx, t); you(ctx, CX, t, STAND, h=280)
@@ -86,8 +86,9 @@ def sc_s12(ctx, u, d, t):
 
 def sc_s13(ctx, u, d, t):
     floor(ctx, t); p = eio(seg(u, d * .2, d))
-    rrect(ctx, 1080, 460, 40, 420, 8); rgba(ctx, WHITE, .7 * (1 - p)); ctx.fill(); pill(ctx, 'PERMISSION', 1100, 420, 1 - p, 26, False, WHITE)
-    if p > .3: cross(ctx, 1100, 420, 60, seg(p, .3, .7))
+    door(ctx, 1100, 430, 220, 450, eo(seg(p, .35, .8)), 1, ACC)
+    lab(ctx, 'PERMISSION?', 1100, 380, 1, WHITE, 30)
+    if p > .25: cross(ctx, 1100, 370, 70, seg(p, .25, .55))
     person(ctx, lerp(560, 1500, p), 300, walk_pose(t * 6, 22), t, 1, ACC); crowd(ctx, [300, 400], t, .4)
 
 def sc_lesson(ctx, u, d, t):

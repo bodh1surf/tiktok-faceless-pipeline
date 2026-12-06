@@ -37,7 +37,7 @@ def timer_bar(ctx, y, mins, p, col, labl, a=1.):
     rrect(ctx, 520, y, 1100, 70, 14); rgba(ctx, WHITE, .08 * a); ctx.fill()
     if w > 2: rrect(ctx, 520, y, w, 70, 14); rgba(ctx, col, .9 * a); ctx.fill()
     lab(ctx, labl, 520 + 80, y - 26, a, col, 20)
-    big(ctx, f'{mins * p:.0f} MIN', 520 + max(w, 200) - 110, y + 56, 56, (.04, .06, .05), a * eo(p * 4))
+    big(ctx, f'{mins * p:.0f} MIN', 520 + max(w, 200) + 100, y + 56, 56, WHITE, a * eo(p * 4))
 
 def sc_s05(ctx, u, d, t):
     floor(ctx, t, .6); clock(ctx, 300, 620, 100, t * 2, 1, WHITE)

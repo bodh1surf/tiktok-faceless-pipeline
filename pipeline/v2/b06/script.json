@@ -22,7 +22,10 @@
    "cap": "YOUR PHONE = *$70,000*",
    "word": "$70K",
    "diagram": "glowing phone with a price tag that keeps rolling up",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    9
+   ]
   },
   {
    "scene": "s02",
@@ -53,7 +56,11 @@
    "cap": "DID IT *STOP WORKING?*",
    "word": "HONEST",
    "diagram": "last year's phone, fully lit, working fine",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    3,
+    7
+   ]
   },
   {
    "scene": "s06",
@@ -61,14 +68,25 @@
    "cap": "KEEPS IT *4 YEARS*",
    "word": "4 YEARS",
    "diagram": "one phone with 4 year marks on it",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    3,
+    4,
+    4
+   ]
   },
   {
    "scene": "s07",
    "text": "Same phone. Same apps. They spend two hundred and fifty dollars a year instead of a thousand.",
    "cap": "*$250* VS *$1,000*",
    "word": "$750",
-   "diagram": "two bars: grey $1,000, white $250"
+   "diagram": "two bars: grey $1,000, white $250",
+   "split": [
+    2,
+    2,
+    5,
+    3
+   ]
   },
   {
    "scene": "s08",
@@ -122,7 +140,12 @@
    "text": "The richest people you know aren't upgrading their phone. They're upgrading their life.",
    "cap": "UPGRADE YOUR *LIFE.*",
    "word": "LIFE",
-   "diagram": "white figure walks forward, jar glowing behind them"
+   "diagram": "white figure walks forward, jar glowing behind them",
+   "split": [
+    5,
+    4,
+    4
+   ]
   }
  ],
  "floor": "dots",

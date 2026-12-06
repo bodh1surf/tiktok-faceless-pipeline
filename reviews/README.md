@@ -38,6 +38,7 @@ Raw numbers: `data/`.
 | b02 wish-you-started | 2 | DENIED | 7.5 | batch-04/b02-r2.md |
 | b02 wish-you-started | 3 | **APPROVED** | 8.5 | batch-04/b02-r3.md |
 | b03 same-friends | 1 | DENIED | 8 | batch-04/b03.md |
+| b03 same-friends | 2 | **APPROVED** | 8.5 | batch-04/b03-r2.md |
 | b04 never-ready | 1 | DENIED | 7.5 | batch-04/b04.md |
 | o06 two-bosses | 3 | DENIED | 8.5 | overnight/o06-r3.md |
 | o06 two-bosses | 4 | APPROVED | 8.5 | overnight/o06-r4.md |

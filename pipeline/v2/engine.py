@@ -392,12 +392,12 @@ DUST = np.random.RandomState(1).rand(110, 4)
 
 def draw_scene(ctx, i, t):
     sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
-    z = BASE_Z * (1.0 + .06 * (u / max(d, .1)) + .012 * math.sin(t * .9))   # Reviewer E7: never fully still
+    z = BASE_Z * (1.0 + .09 * (u / max(d, .1)) + .015 * math.sin(t * .9))   # Reviewer E7: never fully still
     if sc.get('word'): giant_word(ctx, sc['word'], u, d)
     if sc.get('punch'):                 # punch line: full-screen caption over an optional small visual (Reviewer b01 r2)
         ctx.save(); FN[sc['name']](ctx, u, d, t); ctx.restore(); return
     ox, oy = CX, CY + 60
-    ctx.save(); ctx.translate(ox, oy); ctx.scale(z, z); ctx.translate(-ox + 14 * math.sin(t * .55), -oy + 6 * math.sin(t * .7) - LIFT)
+    ctx.save(); ctx.translate(ox, oy); ctx.scale(z, z); ctx.translate(-ox + 24 * math.sin(t * .8), -oy + 10 * math.sin(t * .95) - LIFT)   # Reviewer b02 r2 (4): stronger idle camera drift
     FN[sc['name']](ctx, u, d, t); ctx.restore()
 
 def giant_word(ctx, w, u, d):
@@ -450,7 +450,9 @@ def frame(fi):
     if sc.get('punch'):                 # full-screen punch line: big centred caption
         global CAP_SIZE, CAP_Y
         _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40
-        caption(ctx, sc, u); CAP_SIZE, CAP_Y = _cs, _cy
+        pz = 1 + .07 * eio(u / max(sc['b'] - sc['a'], .1))   # Reviewer b02 r2 (4): punch line slowly pushes in, never a still frame
+        ctx.save(); ctx.translate(CX, CY + 40); ctx.scale(pz, pz); ctx.translate(-CX, -CY - 40)
+        caption(ctx, sc, u); ctx.restore(); CAP_SIZE, CAP_Y = _cs, _cy
     elif idx == len(SCENES) - 1 and SCENES[-2].get('chunks') and u < .12:
         spoken_caption(ctx, SCENES[-2], t - SCENES[-2]['a'])   # last words keep their caption over the end card
     elif sc.get('chunks'):

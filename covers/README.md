@@ -5,7 +5,7 @@ Cover images (1080x1920) so the TikTok profile grid reads as a series. Rules com
 ## Current style (v2, 2026-12-05)
 Film still from the video (clean 4K frame, captions off), cropped 9:16 like an editorial poster. One hero number in emerald, tiny JetBrains Mono labels, sharp hairline tags, a fixed series mark top-left ("MONEY MATH — 01"), grain + vignette. **No** pills, rounded boxes, centred Anton headlines, glow on text, or second accent. Everything inside the grid-safe box y 240-1680.
 
-Three layouts to rate (best01 samples in `out/`, side by side in `out/best01-variants-sheet.jpg`):
+**Chosen standard (2026-12-06, owner let Claude pick): layout B.** Earlier options (best01 samples in `out/`, side by side in `out/best01-variants-sheet.jpg`):
 - **A film still:** figure off-centre, small label + "$472,000".
 - **B editorial number:** giant cropped "472K", tiny labels, small figure.
 - **C price tags:** two sharp mono tags with leader lines, no headline.

@@ -35,6 +35,7 @@ Raw numbers: `data/`.
 | b01 someone-elses-dream | 2 | DENIED | 8 | batch-04/b01-r2.md |
 | b01 someone-elses-dream | 3 | **APPROVED** | 8.5 | batch-04/b01-r3.md |
 | b02 wish-you-started | 1 | DENIED | 7 | batch-04/b02.md |
+| b02 wish-you-started | 2 | DENIED | 7.5 | batch-04/b02-r2.md |
 | o06 two-bosses | 3 | DENIED | 8.5 | overnight/o06-r3.md |
 | o06 two-bosses | 4 | APPROVED | 8.5 | overnight/o06-r4.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |

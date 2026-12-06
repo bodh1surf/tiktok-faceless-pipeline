@@ -23,6 +23,7 @@ Raw numbers: `data/`.
 | Batch | Shared fixes | Videos |
 |---|---|---|
 | overnight (2026-12-06) | `overnight/00-shared-engine-fixes.md` | o01-o09, o11 (`overnight/oNN.md`) |
+| batch-04 (2026-12-06) | see overnight file + N1-N4 in `overnight/o01-r2.md` | `batch-04/bNN.md` |
 
 ## Verdict log
 | Video | Round | Verdict | Score | File |
@@ -30,6 +31,7 @@ Raw numbers: `data/`.
 | o01 credit-card-trap | 1 | DENIED | 6 | overnight/o01.md |
 | o01 credit-card-trap | 2 | DENIED | 7.5 | overnight/o01-r2.md |
 | o01 credit-card-trap | 3 | **APPROVED** | 8.5 | overnight/o01-r3.md |
+| b01 someone-elses-dream | 1 | DENIED | 7 | batch-04/b01.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |
 | o03 quiet-millionaires | 1 | DENIED | 6 | overnight/o03.md |
 | o04 time-vs-ownership | 1 | DENIED | 7 | overnight/o04.md |

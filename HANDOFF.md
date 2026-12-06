@@ -177,3 +177,6 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 
 ## 2026-12-06 · Researcher: @discplined.mind deep study
 - `research/accounts/discplined.mind/` (README, videos.csv of all 37 posts, 23 frame screenshots). 1-month-old, 32.5K followers from 3 virals (1.5M / 881K / 485K; 20% like rate, 5-7% saves), median 2.9K otherwise. Same 16:9 pictogram format as ours, in greyscale. Copy: "you + verdict" hook, fake-accept then a profane flip, a metaphor diagram per line, grey others vs glowing-white YOU, giant outline keyword behind scenes, 35-55 s. Their designed covers did not lift views.
+
+## 2026-12-06 · Hook test B on hold
+B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, never post the same video twice even slightly changed. Future hook tests = different videos with different hook styles. Every video passes the Quality Reviewer before drafts.

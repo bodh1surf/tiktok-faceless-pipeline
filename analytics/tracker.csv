@@ -1,6 +1,22 @@
-id,file,style,voice,length_s,aspect,hook,sound,post_time_local,url,views_24h,likes_24h,comments_24h,shares_24h,saves_24h,avg_watch_s_24h,full_watch_pct_24h,views_48h,likes_48h,comments_48h,shares_48h,saves_48h,avg_watch_s_48h,full_watch_pct_48h,fyp_pct_48h,new_followers_48h,verdict,notes
-T1,test-02-ten-dollars-a-day.mp4,1 calm money explainer,Andrew +5%,54,16:9,Ten dollars a day can make you a millionaire.,,,,,,,,,,,,,,,,,,,,,
-T2,test-03-your-year.mp4,2 deadline hype,Guy +10%,26,16:9,Less than a month until twenty twenty seven.,,,,,,,,,,,,,,,,,,,,,
-T3,style3-get-off-your-phone.mp4,3 profane insult hook,Guy +10%,24,16:9,Get off your f*cking phone.,,,,,,,,,,,,,,,,,,,,,
-T4,style4-why-billionaires-borrow.mp4,4 why-billionaires + Max,Andrew +5%,34,9:16,Why do billionaires borrow money instead of selling their stock?,,,,,,,,,,,,,,,,,,,,,
-T5,style5-one-percent.mp4,5 same-start who-wins,Andrew +5%,34,16:9,Two people. Same start. Who wins after one year?,,,,,,,,,,,,,,,,,,,,,
+id,file,style,voice,length_s,aspect,hook,sound,post_time_local,url,views_24h,likes_24h,comments_24h,shares_24h,saves_24h,avg_watch_s_24h,full_watch_pct_24h,views_48h,likes_48h,comments_48h,shares_48h,saves_48h,avg_watch_s_48h,full_watch_pct_48h,fyp_pct_48h,new_followers_48h,verdict,notes,cover_style,cover_file,theme
+T1,test-02-ten-dollars-a-day.mp4,1 calm money explainer,Andrew +5%,54,16:9,Ten dollars a day can make you a millionaire.,,,,,,,,,,,,,,,,,,,,,,,,
+T2,test-03-your-year.mp4,2 deadline hype,Guy +10%,26,16:9,Less than a month until twenty twenty seven.,,,,,,,,,,,,,,,,,,,,,,,,
+T3,style3-get-off-your-phone.mp4,3 profane insult hook,Guy +10%,24,16:9,Get off your f*cking phone.,,,,,,,,,,,,,,,,,,,,,,,,
+T4,style4-why-billionaires-borrow.mp4,4 why-billionaires + Max,Andrew +5%,34,9:16,Why do billionaires borrow money instead of selling their stock?,,,,,,,,,,,,,,,,,,,,,,,,
+T5,style5-one-percent.mp4,5 same-start who-wins,Andrew +5%,34,16:9,Two people. Same start. Who wins after one year?,,,,,,,,,,,,,,,,,,,,,,,,
+o01,videos/ours/overnight/o01-credit-card-trap.mp4,,,,16:9,A five thousand dollar credit card bill can cost you almost fourteen thousand dollars.,,,,,,,,,,,,,,,,,,,,,,S14 receipt,covers/out/o01-credit-card-trap.png,green
+o02,videos/ours/overnight/o02-retire-number.mp4,,,,16:9,"You don't need to be a millionaire to retire. You need one number, times twenty five.",,,,,,,,,,,,,,,,,,,,,,S02 editorial number,covers/out/o02-retire-number.png,mono
+o03,videos/ours/overnight/o03-quiet-millionaires.mp4,,,,16:9,Most millionaires don't look rich. And a study of ten thousand of them shows why.,,,,,,,,,,,,,,,,,,,,,,S03 price tags,covers/out/o03-quiet-millionaires.png,red
+o04,videos/ours/overnight/o04-time-vs-ownership.mp4,,,,16:9,The richest person you know probably works fewer hours than you do.,,,,,,,,,,,,,,,,,,,,,,S06 split,covers/out/o04-time-vs-ownership.png,grey
+o05,videos/ours/overnight/o05-coffee-myth.mp4,,,,16:9,Skipping your morning coffee will not make you rich. And here's the math that proves it.,,,,,,,,,,,,,,,,,,,,,,S12 newspaper headline,covers/out/o05-coffee-myth.png,mono
+o06,videos/ours/overnight/o06-two-bosses.mp4,,,,16:9,"Two bosses. Same team. Same terrible month. Ten years later, only one of them has people who'd follow him anywhere.",,,,,,,,,,,,,,,,,,,,,,S08 serif quote,covers/out/o06-two-bosses.png,mono
+o07,videos/ours/overnight/o07-who-claps.mp4,,,,16:9,Not everyone who smiles at you wants you to make it. And you usually find out at the worst possible time.,,,,,,,,,,,,,,,,,,,,,,S05 question,covers/out/o07-who-claps.png,grey
+o08,videos/ours/overnight/o08-200-days.mp4,,,,16:9,"If your parents are sixty, you might only have around two hundred days left with them.",,,,,,,,,,,,,,,,,,,,,,S15 dot grid,covers/out/o08-200-days.png,mono
+o09,videos/ours/overnight/o09-go-quiet.mp4,,,,16:9,Stop telling people your plans. A study found it can make you work less.,,,,,,,,,,,,,,,,,,,,,,S11 one word,covers/out/o09-go-quiet.png,red
+o11,videos/ours/overnight/o11-lost-wallets.mp4,,,,16:9,"Scientists dropped seventeen thousand wallets in forty countries, to see who would give them back.",,,,,,,,,,,,,,,,,,,,,,S10 inverted poster,covers/out/o11-lost-wallets.png,grey
+b01,videos/ours/batch-04/b01-someone-elses-dream.mp4,,,,16:9,You're going to spend most of your life building someone else's dream.,,,,,,,,,,,,,,,,,,,,,,S04 pure still (no text),covers/out/b01-someone-elses-dream.png,mono
+b02,videos/ours/batch-04/b02-twenties-going.mp4,,,,16:9,You're going to look back at these years and wish you'd started.,,,,,,,,,,,,,,,,,,,,,,S13 vertical text,covers/out/b02-twenties-going.png,red
+b03,videos/ours/batch-04/b03-same-friends.mp4,,,,16:9,You're the same person you were five years ago. And your friends like it that way.,,,,,,,,,,,,,,,,,,,,,,S07 close-up,covers/out/b03-same-friends.png,grey
+b04,videos/ours/batch-04/b04-never-ready.mp4,,,,16:9,You're never going to feel ready. Not for the gym. Not for the business. Not for anything.,,,,,,,,,,,,,,,,,,,,,,S16 lowercase minimal,covers/out/b04-never-ready.png,mono
+b05,videos/ours/batch-04/b05-house-twice.mp4,,,,16:9,You're going to pay for your house twice. And nobody at the bank is going to mention it.,,,,,,,,,,,,,,,,,,,,,,S01 film still + label,covers/out/b05-house-twice.png,red
+b06,videos/ours/batch-04/b06-phone-upgrades.mp4,,,,16:9,Your phone is probably going to cost you seventy thousand dollars.,,,,,,,,,,,,,,,,,,,,,,S09 subtitle still,covers/out/b06-phone-upgrades.png,grey

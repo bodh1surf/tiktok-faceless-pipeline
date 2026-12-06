@@ -307,14 +307,15 @@ def _split(c, mx):
     best = None
     def bad(ch):   # Reviewer N5: never end on a glue word or an adjective; avoid starting on glue
         e = _words.norm(ch[-1]['t']); b0 = _words.norm(ch[0]['t'])
-        return (2 if b0 in _GLUE and b0 not in ('you', 'not', 'the', 'a', 'an', 'your', 'their', 'his', 'her', 'my') else 0) + (6 if e in _GLUE or e in _ADJ or e in ('these', 'those', 'this', 'he', 'she', 'they', 'we', 'i', 'do', 'does', 'so', 'but', 'if', 'when', 'what', 'how', 'just', 'can', 'will', 'would') or e.endswith(('ican', 'ful', 'ous', 'ive')) else 0) + abs(len(ch) - 3) * .3
-    k = -(-n // mx)
+        return (2 if b0 in _GLUE and b0 not in ('you', 'not', 'the', 'a', 'an', 'your', 'their', 'his', 'her', 'my') else 0) + (6 if e in _GLUE or e in _ADJ or e in ('who\'d', 'whod', 'who\'ll', 'wholl', 'about', 'than', 'like', 'into', 'onto', 'over', 'these', 'those', 'this', 'he', 'she', 'they', 'we', 'i', 'do', 'does', 'so', 'but', 'if', 'when', 'what', 'how', 'just', 'can', 'will', 'would') or e.endswith(('ican', 'ful', 'ous', 'ive')) else 0) + abs(len(ch) - 3) * .3
     import itertools
-    for cuts in itertools.combinations(range(2, n - 1), k - 1):
+    for cuts in (cu for k in range(-(-n // (mx + 2)), -(-n // mx) + 1) for cu in itertools.combinations(range(2, n - 1), k - 1)):
+        k = len(cuts) + 1
         b = (0,) + cuts + (n,); chs = [c[b[i]:b[i + 1]] for i in range(k)]
-        if any(len(x) > mx + 1 or len(x) < 2 for x in chs): continue
-        sc_ = sum(bad(x) for x in chs) + sum(.8 for x in chs if len(x) > mx)
+        if any(len(x) > mx + 2 or len(x) < 2 for x in chs): continue
+        sc_ = sum(bad(x) for x in chs) + sum(.8 * (len(x) - mx) for x in chs if len(x) > mx)
         if best is None or sc_ < best[0]: best = (sc_, chs)
+    if best and best[0] >= 6 and n <= 6: return [c]   # Reviewer o06 r3: no clean cut -> keep the clause whole
     return best[1] if best else [c[i:i + mx] for i in range(0, n, mx)]
 
 def _chunks(sc, wl):
@@ -438,7 +439,7 @@ def frame(fi):
         spoken_caption(ctx, SCENES[-2], t - SCENES[-2]['a'])   # last words keep their caption over the end card
     elif sc.get('chunks'):
         spoken_caption(ctx, sc, u, first=(idx == 0))
-    else:
+    elif not sc.get('nocap'):
         caption(ctx, sc, u, instant=(idx == 0))
     buf = np.ndarray((OH, OW, 4), np.uint8, surf.get_data()).astype(np.float32)
     rgb = buf[..., [2, 1, 0]]; a = buf[..., 3:4] / 255.

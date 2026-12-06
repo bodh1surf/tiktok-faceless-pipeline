@@ -191,6 +191,8 @@ def spoken_caption(ctx, sc, u, first=False):
     words = ch[k]; size = CAP_SIZE; font(ctx, size, CAP_FONT); sp = ctx.text_extents(' ').x_advance
     pad = [28 if (w['acc'] and BOXED) else 0 for w in words]
     ws = [ctx.text_extents(w['t']).x_advance for w in words]; tw = sum(ws) + sum(pad) + sp * (len(ws) - 1)
+    if tw > W - 160:   # long hook line: shrink to fit
+        f = (W - 160) / tw; size *= f; font(ctx, size, CAP_FONT); sp *= f; ws = [x * f for x in ws]; pad = [x * f for x in pad]; tw = (W - 160)
     x = CX - tw / 2; y = CAP_Y
     if VERT is False:   # Reviewer b01 (1): dark scrim behind the caption so scene shapes never fight it
         g = cairo.LinearGradient(0, 0, 0, CAP_Y + 110); g.add_color_stop_rgba(0, 0, 0, 0, .8); g.add_color_stop_rgba(.7, 0, 0, 0, .6); g.add_color_stop_rgba(1, 0, 0, 0, 0)
@@ -305,7 +307,7 @@ def _split(c, mx):
     best = None
     def bad(ch):   # Reviewer N5: never end on a glue word or an adjective; avoid starting on glue
         e = _words.norm(ch[-1]['t']); b0 = _words.norm(ch[0]['t'])
-        return (2 if b0 in _GLUE and b0 not in ('you', 'not', 'the', 'a', 'an', 'your', 'their', 'his', 'her', 'my') else 0) + (6 if e in _GLUE or e in _ADJ or e in ('he', 'she', 'they', 'we', 'i', 'do', 'does', 'so', 'but', 'if', 'when', 'what', 'how', 'just', 'can', 'will', 'would') or e.endswith(('ican', 'ful', 'ous', 'ive')) else 0) + abs(len(ch) - 3) * .3
+        return (2 if b0 in _GLUE and b0 not in ('you', 'not', 'the', 'a', 'an', 'your', 'their', 'his', 'her', 'my') else 0) + (6 if e in _GLUE or e in _ADJ or e in ('these', 'those', 'this', 'he', 'she', 'they', 'we', 'i', 'do', 'does', 'so', 'but', 'if', 'when', 'what', 'how', 'just', 'can', 'will', 'would') or e.endswith(('ican', 'ful', 'ous', 'ive')) else 0) + abs(len(ch) - 3) * .3
     k = -(-n // mx)
     import itertools
     for cuts in itertools.combinations(range(2, n - 1), k - 1):
@@ -324,6 +326,7 @@ def _chunks(sc, wl):
         if '*' in w[1:] or '^' in w[1:]: on = False
     toks = _numify(wl, sc.get('text', ''), sc.get('cap', ''))
     mx = _CFG.get('cap_words', 4)
+    first_line = sc is SCENES[0]
     items = [dict(t=w['t'], s=w['s'] - sc['a'], acc=True if w['num'] else acc.get(_words.norm(w['raw'])), end=w['end'], comma=w['comma']) for w in toks]
     clauses, cur = [], []                      # N2: break at sentence ends / commas first
     for w in items:
@@ -335,9 +338,16 @@ def _chunks(sc, wl):
         if merged and not merged[-1][-1]['end'] and len(merged[-1]) + len(c) <= mx and (len(c) <= 2 or len(merged[-1]) <= 2): merged[-1] = merged[-1] + c
         else: merged.append(c)
     out = []
-    for c in merged:                           # then balanced chunks of <= mx words
-        out += _split(c, mx)
-    if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5: last = out.pop(); out[-1] += last   # no orphan last word
+    for ci, c in enumerate(merged):            # then balanced chunks of <= mx words (hook: one long line, Reviewer b02 (4))
+        out += _split(c, 7 if (first_line and ci == 0) else mx)
+    if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5 and not out[-2][-1]['end'] and not out[-1][0]['t'][:1].isdigit() and not out[-1][0]['t'][:1] == '$': last = out.pop(); out[-1] += last   # no orphan last word
+    assert sum(len(c) for c in out) == len(toks), ('caption lost words', sc['name'])   # Reviewer b02 (3): every spoken word lands in a chunk
+    seen = False
+    for c in out:                              # Reviewer b02 (8): one accent per caption
+        hit = False
+        for w in c:
+            if w['acc'] and hit: w['acc'] = None
+            elif w['acc']: hit = True
     return out
 if os.path.exists(f'{D}/words.json') and _CFG.get('captions', 'spoken') == 'spoken':
     import words as _words
@@ -379,7 +389,7 @@ def giant_word(ctx, w, u, d):
     ctx.save(); font(ctx, size, 'Anton'); e = ctx.text_extents(w)
     z = 1.0 + .06 * (u / max(d, .1)); ctx.translate(CX, CY + 40); ctx.scale(z, z)
     ctx.move_to(-e.x_advance / 2, e.height / 2); ctx.text_path(w)
-    a = .15 * eo(u / .5) * (1 - eo(seg(u, d - .3, d)))   # Reviewer b01 (5): 8% was invisible on a phone
+    a = .2 * eo(u / .5) * (1 - eo(seg(u, d - .3, d)))   # Reviewer b01 (5): 8% was invisible on a phone
     ctx.set_line_width(3); rgba(ctx, WHITE, a); ctx.stroke(); ctx.restore()
 
 def frame(fi):

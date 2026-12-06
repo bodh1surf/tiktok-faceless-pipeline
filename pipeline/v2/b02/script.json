@@ -68,7 +68,6 @@
    "scene": "s07",
    "text": "From twenty five to thirty five is ten years. Three thousand six hundred and fifty days.",
    "cap": "*3,650 DAYS*",
-   "word": "3650",
    "diagram": "grid of 3,650 small dots; red fills them quickly"
   },
   {
@@ -83,7 +82,6 @@
    "scene": "s09",
    "text": "Nobody's going to give you a warning before they're gone.",
    "cap": "NO *WARNING.*",
-   "word": "GONE",
    "diagram": "dots go dark row by row",
    "gap": 0.6
   },
@@ -91,7 +89,6 @@
    "scene": "s10",
    "text": "You don't need a perfect plan. You need a first day.",
    "cap": "YOU NEED A *FIRST DAY*",
-   "word": "DAY 1",
    "diagram": "one single dot lights up white"
   },
   {

@@ -35,16 +35,16 @@ def dots(ctx, fill, a=1., dark_rows=0., one=0.):
     for i in range(n):
         r, c = divmod(i, cols)
         if r < dark_rows * rows: continue
-        ctx.rectangle(x0 + c * s, y0 + r * s * .9, 9, 9)
+        ctx.rectangle(x0 + c * s, y0 + r * s * .75, 9, 9)
     rgba(ctx, WHITE, .16 * a); ctx.fill()
     if nf:
         for i in range(nf):
             r, c = divmod(i, cols)
             if r < dark_rows * rows: continue
-            ctx.rectangle(x0 + c * s, y0 + r * s * .9, 9, 9)
+            ctx.rectangle(x0 + c * s, y0 + r * s * .75, 9, 9)
         rgba(ctx, ACC, .85 * a); ctx.fill()
     if one > 0:
-        x, y = x0 + 36 * s, y0 + 25 * s * .9; glow_dot(ctx, x + 4, y + 4, 60 * one, WHITE, one); ctx.rectangle(x - 4, y - 4, 17, 17); rgba(ctx, WHITE, one); ctx.fill()
+        x, y = x0 + 36 * s, y0 + 25 * s * .75; glow_dot(ctx, x + 4, y + 4, 60 * one, WHITE, one); ctx.rectangle(x - 4, y - 4, 17, 17); rgba(ctx, WHITE, one); ctx.fill()
 
 def sc_hook(ctx, u, d, t):
     floor(ctx, t, .5); timeline(ctx)
@@ -75,13 +75,13 @@ def sc_s05(ctx, u, d, t):   # punch line + small visual under it
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t, .5)
-    for i, yr in enumerate((2025, 2026)):
+    for i, yr in enumerate((2026, 2025)):   # Reviewer: cross out last year first
         x = 700 + i * 520; q = eo(seg(u, i * d * .3, i * d * .3 + .4))
         page(ctx, x, 540, yr, q, eo(seg(u, i * d * .3 + .35, i * d * .3 + .6)))
 
 def sc_s07(ctx, u, d, t):
     dots(ctx, eio(seg(u, d * .3, d * .95)))
-    big(ctx, f'{3650 * eio(seg(u, d * .3, d * .95)):,.0f}', CX, 1010, 70, ACC)
+    big(ctx, f'{3650 * eio(seg(u, d * .3, d * .95)):,.0f}', 1715, 590, 90, ACC); lab(ctx, 'DAYS', 1715, 650, 1)
 
 def sc_s08(ctx, u, d, t):
     floor(ctx, t, .5); p = eio(seg(u, .1, d * .8)); timeline(ctx, prog=p)
@@ -91,8 +91,13 @@ def sc_s08(ctx, u, d, t):
 def sc_s09(ctx, u, d, t):
     dots(ctx, 1, 1, eio(seg(u, .1, d * .9)))
 
-def sc_s10(ctx, u, d, t):
-    dots(ctx, 0, .6 * (1 - eo(seg(u, 0, d * .3))) + .25, 0, eo(seg(u, d * .4, d * .6)))
+def sc_s10(ctx, u, d, t):   # Reviewer b02 (1): a real visual: path of grey days, one lights up, you step onto it
+    floor(ctx, t, .5); line(ctx, 300, YG, 1620, YG, 6, WHITE, .3)
+    for k in range(9):
+        x = 420 + k * 140; on = k == 4; q = eo(seg(u, d * .35, d * .55)) if on else 0
+        ctx.new_path(); ctx.rectangle(x - 50, YG - 20, 100, 40); rgba(ctx, ACC if on else WHITE, (.95 * q) if on else .18); ctx.fill()
+    p = eio(seg(u, d * .5, d * .9)); person(ctx, lerp(300, 980, p), 260, walk_pose(t * 6, 18) if 0 < p < 1 else STAND, t, 1, ACC, yg=YG - 20)
+    big(ctx, 'DAY 1', 980, 560, 120, ACC, eo(seg(u, d * .4, d * .6))); glow_dot(ctx, 980, YG, 140, ACC, eo(seg(u, d * .35, d * .55)))
 
 def clock2(ctx, x, y, r, q, a=1.):
     ctx.new_path(); ctx.arc(x, y, r, 0, 7); rgba(ctx, WHITE, .85 * a); ctx.set_line_width(8); ctx.stroke()

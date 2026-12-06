@@ -241,7 +241,7 @@ def caption(ctx, sc, u, instant=False):
 # ---------- loading ----------
 D = _D
 S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
-SCENES = [dict(name=l['scene'], cap=l['cap'], text=l.get('text', ''), a=t['start'], b=t['next'], vend=t['end'], word=l.get('word'), punch=l.get('punch')) for l, t in zip(S['lines'], T)]
+SCENES = [dict(name=l['scene'], cap=l['cap'], text=l.get('text', ''), a=t['start'], b=t['next'], vend=t['end'], word=l.get('word'), punch=l.get('punch'), nocap=l.get('nocap')) for l, t in zip(S['lines'], T)]
 # Exact caption timing (2026-12-05): each caption word pops in when its word is spoken (words.py -> words.json).
 # CAP_LEAD starts the pop slightly early so the word is fully on screen as it is heard.
 CAP_LEAD = _CFG.get('cap_lead', 0.05); CAP_POP = _CFG.get('cap_pop', 0.12)
@@ -296,19 +296,22 @@ def _numify(wl, text, cap=''):
         i += 1
     return out
 
-_GLUE = {'of', 'the', 'a', 'an', 'to', 'you', 'it', 'that', 'than', 'and', 'or', 'in', 'on', 'for', 'with', 'is', 'are', 'your', 'their', 'my', 'his', 'her', 'at', 'by', 'from', 'be', 'not'}
+_ADJ = {'own', 'good', 'bad', 'new', 'old', 'big', 'small', 'same', 'real', 'best', 'worst', 'first', 'last', 'next', 'other', 'every', 'each', 'most', 'more', 'less', 'whole', 'only', 'one', 'two', 'easy', 'hard', 'who\'s', 'whos', 'american', 'average', 'typical', 'single', 'extra', 'true', 'great'}
+_GLUE = {'who', 'whos', 'his', 'her', 'its', 'of', 'the', 'a', 'an', 'to', 'you', 'it', 'that', 'than', 'and', 'or', 'in', 'on', 'for', 'with', 'is', 'are', 'your', 'their', 'my', 'his', 'her', 'at', 'by', 'from', 'be', 'not'}
 def _split(c, mx):
     """Reviewer b01 (2): a 5-word clause stays whole; longer ones split where no chunk starts with a glue word ('of', 'you', ...)."""
     n = len(c)
-    if n <= mx + 1: return [c]
+    if n <= mx + 1 and not (n == mx + 1 and False): return [c]
     best = None
-    def bad(ch): return (2 if _words.norm(ch[0]['t']) in _GLUE and _words.norm(ch[0]['t']) not in ('you', 'not') else 0) + (1 if _words.norm(ch[-1]['t']) in _GLUE else 0) + abs(len(ch) - 3) * .2
+    def bad(ch):   # Reviewer N5: never end on a glue word or an adjective; avoid starting on glue
+        e = _words.norm(ch[-1]['t']); b0 = _words.norm(ch[0]['t'])
+        return (2 if b0 in _GLUE and b0 not in ('you', 'not', 'the', 'a', 'an', 'your', 'their', 'his', 'her', 'my') else 0) + (6 if e in _GLUE or e in _ADJ or e in ('he', 'she', 'they', 'we', 'i', 'do', 'does', 'so', 'but', 'if', 'when', 'what', 'how', 'just', 'can', 'will', 'would') or e.endswith(('ican', 'ful', 'ous', 'ive')) else 0) + abs(len(ch) - 3) * .3
     k = -(-n // mx)
     import itertools
     for cuts in itertools.combinations(range(2, n - 1), k - 1):
         b = (0,) + cuts + (n,); chs = [c[b[i]:b[i + 1]] for i in range(k)]
-        if any(len(x) > mx or len(x) < 2 for x in chs): continue
-        sc_ = sum(bad(x) for x in chs)
+        if any(len(x) > mx + 1 or len(x) < 2 for x in chs): continue
+        sc_ = sum(bad(x) for x in chs) + sum(.8 for x in chs if len(x) > mx)
         if best is None or sc_ < best[0]: best = (sc_, chs)
     return best[1] if best else [c[i:i + mx] for i in range(0, n, mx)]
 
@@ -339,7 +342,7 @@ def _chunks(sc, wl):
 if os.path.exists(f'{D}/words.json') and _CFG.get('captions', 'spoken') == 'spoken':
     import words as _words
     for sc, wl in zip(SCENES, json.load(open(f'{D}/words.json'))):
-        if wl and sc['cap'] is not None and not sc.get('punch'): sc['chunks'] = _chunks(sc, wl)
+        if wl and sc['cap'] is not None and not sc.get('punch') and not sc.get('nocap'): sc['chunks'] = _chunks(sc, wl)
 # E1 fallback for summary captions: never let a partial caption sit; fully shown by 70% of the line
 for sc in SCENES:
     if sc.get('wt'):

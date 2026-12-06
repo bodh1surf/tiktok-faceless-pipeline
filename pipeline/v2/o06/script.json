@@ -82,7 +82,8 @@
    "scene": "s13",
    "text": "People don't really quit jobs. They quit people.",
    "cap": "PEOPLE QUIT *PEOPLE*",
-   "gap": 0.7
+   "gap": 0.7,
+   "nocap": true
   },
   {
    "scene": "lesson",

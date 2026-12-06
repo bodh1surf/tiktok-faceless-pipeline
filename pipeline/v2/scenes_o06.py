@@ -18,45 +18,44 @@ def sc_hook(ctx, u, d, t):
     yr = int(lerp(0, 10, eio(seg(u, 2.0, d * .9)))); big(ctx, f'YEAR {yr}', CX, 760, 70, WHITE, eo(seg(u, 1.8, 2.3)))
     spot(ctx, 1360, .6); person(ctx, 1360, 310, STAND, t, 1, ACC); lab(ctx, 'BOSS TWO', 1360, 960, 1, ACC)
     crowd(ctx, [700, 780, 1220, 1500], t, .5, 180)
-    big(ctx, '10 YEARS LATER?', CX, 660, 80, WHITE, eo(seg(u, d * .55, d * .7)))
     over(ctx, 'A STORY ABOUT BOSSES')
 
 def sc_s02(ctx, u, d, t):
     bx = lerp(250, 760, eio(seg(u, 0, d * .8)))
     office(ctx, t, bx, RED, 1, 1, GREYF, STAND, walk_pose(t * 6, 22) if u < d * .8 else STAND)
-    bubble(ctx, 'NUMBERS ARE DOWN.', 760, 420, eo(seg(u, d * .7, d)), RED, 26, 1)
+    bubble(ctx, 'NUMBERS ARE DOWN.', 760, 420, eo(seg(u, d * .7, d)), RED, 34, 1)
 
 def sc_s03(ctx, u, d, t):
     q = eo(seg(u, d * .35, d * .6))
     if q > 0: spot(ctx, TEAM[NEW], q, RED, 140)
     office(ctx, t, 760, RED, 1, 1, mix_col(GREYF, RED, q), STAND, POINT)
     if q > 0: line(ctx, 840, 640, lerp(840, TEAM[NEW] - 60, q), 640, 3, RED, .5 * q)
-    bubble(ctx, '"THIS IS YOUR FAULT."', 760, 420, eo(seg(u, d * .55, d * .75)), RED, 30, 1)
+    bubble(ctx, '"THIS IS YOUR FAULT."', 760, 420, eo(seg(u, d * .55, d * .75)), RED, 34, 1)
 
 def sc_s05(ctx, u, d, t):
     bx = lerp(250, 760, eio(seg(u, 0, d * .8)))
     office(ctx, t, bx, ACC, 1, 1, GREYF, STAND, walk_pose(t * 6, 22) if u < d * .8 else STAND)
-    lab(ctx, 'SAME NUMBERS. SAME MEETING.', 1340, 560, eo(seg(u, d * .3, d * .7)), WHITE, 20)
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t, .7); wall_chart(ctx, CX, 380, 380, 190, 1, RED)
     person(ctx, 1350, 360, mix(STAND, POINT, eo(seg(u, 0, d * .3))), t, 1, WHITE); lab(ctx, 'HIS BOSS', 1350, 960, 1)
-    bubble(ctx, 'WHAT WENT WRONG?', 1350, 420, eo(seg(u, d * .1, d * .35)) * (1 - seg(u, d * .6, d * .7)), WHITE, 26, -1)
+    bubble(ctx, 'WHAT WENT WRONG?', 1350, 420, eo(seg(u, d * .1, d * .35)) * (1 - seg(u, d * .6, d * .7)), WHITE, 34, -1)
     q = eo(seg(u, d * .6, d * .8)); spot(ctx, 640, q); person(ctx, 640, 310, STAND, t, 1, ACC)
-    bubble(ctx, '"THAT\'S ON ME."', 640, 440, q, ACC, 32, 1)
+    bubble(ctx, '"THAT\'S ON ME."', 640, 440, q, ACC, 36, 1)
     crowd(ctx, [880, 960, 1040], t, .5, 200)
 
 def sc_s07(ctx, u, d, t):
     floor(ctx, t); spot(ctx, 900, .6, ACC, 320)
     x = lerp(700, 820, eio(seg(u, 0, d * .5))); person(ctx, x, 310, walk_pose(t * 5, 18) if u < d * .5 else STAND, t, 1, ACC)
     q = eo(seg(u, d * .3, d * .6)); person(ctx, 1040, 220, mix(SLUMP, STAND, q), t, 1, mix_col(GREYF, WHITE, q))
-    bubble(ctx, '"WHAT DO YOU NEED FROM ME?"', 900, 420, eo(seg(u, d * .5, d * .7)), ACC, 28, -1)
+    bubble(ctx, '"WHAT DO YOU NEED FROM ME?"', 900, 420, eo(seg(u, d * .5, d * .7)), ACC, 34, -1)
     lab(ctx, 'QUIETLY. ONE ON ONE.', 900, 960, eo(seg(u, d * .2, d * .5)), ACC)
 
 def sc_s08(ctx, u, d, t):
     floor(ctx, t); crowd(ctx, [560, 760, 1160, 1360], t, .9)
     pill(ctx, 'EASY ON YOU', 700, 460, eo(seg(u, d * .2, d * .5)), 30, False, WHITE)
-    big(ctx, '≠', CX, 480, 90, RED, eo(seg(u, d * .5, d * .7)))
+    q = eo(seg(u, d * .5, d * .7)); big(ctx, '=', CX, 490, 110, WHITE, q)   # Anton has no ≠ glyph: draw the slash
+    if u > d * .85: line(ctx, CX + 34, 400, CX + 34 - 68 * eo(seg(u, d * .85, d)), 400 + 110 * eo(seg(u, d * .85, d)), 10, RED, 1)
     pill(ctx, 'A GOOD BOSS', 1220, 460, eo(seg(u, d * .6, d * .8)), 30, True, ACC)
 
 def sc_s09(ctx, u, d, t):
@@ -69,7 +68,7 @@ def sc_s09(ctx, u, d, t):
 
 def sc_s10(ctx, u, d, t):
     floor(ctx, t)
-    person(ctx, 560, 310, mix(STAND, SLUMP, eo(seg(u, 0, d))), t, 1, RED); lab(ctx, '10 YEARS LATER', 560, 960, 1, RED)
+    person(ctx, 560, 310, mix(STAND, SLUMP, eo(seg(u, 0, d))), t, 1, RED)
     for k in range(4):   # people keep walking out the door
         c = (u * .35 + k / 4) % 1; person(ctx, lerp(900, 1900, c), 210, walk_pose(t * 6 + k, 20), t, .8 * math.sin(c * math.pi), GREYF)
     door(ctx, 1500, 480, 170, 400, .7, 1, WHITE)
@@ -81,7 +80,6 @@ def sc_s11(ctx, u, d, t):
     person(ctx, lerp(500, 1250, p), 300, walk_pose(t * 6, 22), t, 1, ACC)
     for k in range(4):
         person(ctx, lerp(320 - k * 120, 1100 - k * 140, p), 220, walk_pose(t * 6 + k, 20), t, 1, mix_col(GREYF, ACC, p))
-    pill(ctx, 'HALF HIS TEAM FOLLOWED', 900, 440, eo(seg(u, d * .55, d * .8)), 26, True, ACC)
 
 def sc_s12(ctx, u, d, t):
     floor(ctx, t); p = eio(seg(u, d * .3, d))

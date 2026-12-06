@@ -33,7 +33,8 @@ def dots(ctx, u, d, n_on, green_frac=0., a=1.):
         if k >= n_on: break
         x, y = x0 + (k % cols) * s, y0 + (k // cols) * s
         c = ACC if (k % 100) < green_frac * 100 else WHITE
-        ctx.new_path(); ctx.arc(x, y, 5.5, 0, 7); rgba(ctx, c, (.9 if c == ACC else .45) * a); ctx.fill()
+        w = max(0., math.sin(x * .012 - u * 3.5)) ** 4   # Reviewer o03 r3: a slow wave keeps the grid alive after the count lands
+        ctx.new_path(); ctx.arc(x, y, 5.5 + 3 * w, 0, 7); rgba(ctx, c, min(1, (.9 if c == ACC else .45) + .35 * w) * a); ctx.fill()
 
 def sc_s03(ctx, u, d, t):
     floor(ctx, t, .5); p = eio(seg(u, .1, d * .8)); dots(ctx, u, d, int(1000 * p))
@@ -41,7 +42,7 @@ def sc_s03(ctx, u, d, t):
     lab(ctx, 'EACH DOT = 10 PEOPLE', CX, 300, eo(seg(u, .5, 1)), GREYF, 16)
 
 def sc_s04(ctx, u, d, t):
-    floor(ctx, t, .5); g = .79 * eio(seg(u, .05, .8))   # Reviewer o03 r2: lands on 79% within 0.8 s of the spoken word; dots(ctx, u, d, 1000, g)
+    floor(ctx, t, .5); g = .79 * eio(seg(u, .05, .8)); dots(ctx, u, d, 1000, g)   # Reviewer o03 r2: lands on 79% within 0.8 s of the spoken word
     big(ctx, f'{100 * g:.0f}%', CX, 800, 110, ACC); lab(ctx, 'INHERITED NOTHING', CX, 850, eo(seg(u, d * .5, d * .8)), ACC)
 
 def sc_s05(ctx, u, d, t):

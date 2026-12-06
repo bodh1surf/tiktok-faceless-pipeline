@@ -8,6 +8,7 @@ Owned by the **Researcher** role (see `TEAM.md`). Research only: no videos made 
 |---|---|---|
 | `style-guide.md` | What a winning video is made of, from colours to animation. **Read this before scripting or rendering.** | 2026-12-05 |
 | `reference-breakdown.md` | Table of all 23 owner reference clips: account, colour, cuts, motion, caption style, visual system | 2026-12-05 |
+| `accounts/` | **Deep studies of single accounts**: `discplined.mind/` (32.5K in 1 month; scripts, visuals, stats, screenshots, what to copy) | 2026-12-06 |
 | `3d/` | **Who does good 3D in our niche** (richardknows22 neon wireframe, consumer_vs_creator toon 3D) + how to do ours better | 2026-12-06 |
 | `covers/` | **Cover research**: 5 competitor grids + Pinterest, why our sample looks like slop, DO/AVOID rules, 3 variants to rate | 2026-12-05 |
 | `trends/` | **Rolling trend sweeps** (dated). Newest = what's hot/stale right now | 2026-12-05 |

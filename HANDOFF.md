@@ -170,3 +170,6 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 ## 2026-12-06 · Researcher: 3D study
 - `research/3d/README.md` + screens. Only 2 accounts do good 3D: @richardknows22 (neon outline geometry + reflective black floor + 3D data bars, 27-298K) and @consumer_vs_creator (toon-shaded costumed characters + game timer, 0.8-2.2M). The rest is low-view AI 3D. If we test 3D again, copy Richard's neon-outline approach and make the rising chart the hero; otherwise stay 2D.
 - Owner 2026-12-06: green is no longer the fixed theme; test many colour themes (white/black/grey, black+red, white+red...).
+
+## 2026-12-06 · Researcher: @discplined.mind deep study
+- `research/accounts/discplined.mind/` (README, videos.csv of all 37 posts, 23 frame screenshots). 1-month-old, 32.5K followers from 3 virals (1.5M / 881K / 485K; 20% like rate, 5-7% saves), median 2.9K otherwise. Same 16:9 pictogram format as ours, in greyscale. Copy: "you + verdict" hook, fake-accept then a profane flip, a metaphor diagram per line, grey others vs glowing-white YOU, giant outline keyword behind scenes, 35-55 s. Their designed covers did not lift views.

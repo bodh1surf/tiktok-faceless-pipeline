@@ -214,7 +214,7 @@ def caption(ctx, sc, u, instant=False):
 # ---------- loading ----------
 D = _D
 S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
-SCENES = [dict(name=l['scene'], cap=l['cap'], a=t['start'], b=t['next'], vend=t['end']) for l, t in zip(S['lines'], T)]
+SCENES = [dict(name=l['scene'], cap=l['cap'], a=t['start'], b=t['next'], vend=t['end'], word=l.get('word'), punch=l.get('punch')) for l, t in zip(S['lines'], T)]
 # Exact caption timing (2026-12-05): each caption word pops in when its word is spoken (words.py -> words.json).
 # CAP_LEAD starts the pop slightly early so the word is fully on screen as it is heard.
 CAP_LEAD = _CFG.get('cap_lead', 0.05); CAP_POP = _CFG.get('cap_pop', 0.12)
@@ -238,8 +238,19 @@ DUST = np.random.RandomState(1).rand(110, 4)
 def draw_scene(ctx, i, t):
     sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
     z = 1.0 + .035 * eio(u / d) + .01 * math.sin(t * .4)
+    if sc.get('word'): giant_word(ctx, sc['word'], u, d)
+    if sc.get('punch'): return          # punch line: nothing on screen but the full-screen caption
     ctx.save(); ctx.translate(CX, CY); ctx.scale(z, z); ctx.translate(-CX + 6 * math.sin(t * .3), -CY)
     FN[sc['name']](ctx, u, d, t); ctx.restore()
+
+def giant_word(ctx, w, u, d):
+    """Owner-approved 2026-12-06 (discplined.mind 881K look): huge outline keyword behind the scene, slow drift."""
+    size = min(460, (W - 120) / max(1, len(w)) * 1.9)
+    ctx.save(); font(ctx, size, 'Anton'); e = ctx.text_extents(w)
+    z = 1.0 + .06 * (u / max(d, .1)); ctx.translate(CX, CY + 40); ctx.scale(z, z)
+    ctx.move_to(-e.x_advance / 2, e.height / 2); ctx.text_path(w)
+    a = .10 * eo(u / .5) * (1 - eo(seg(u, d - .3, d)))
+    ctx.set_line_width(3); rgba(ctx, WHITE, a); ctx.stroke(); ctx.restore()
 
 def frame(fi):
     t = fi / FPS
@@ -253,7 +264,12 @@ def frame(fi):
         ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(eio(u / XFADE))
     else:
         draw_scene(ctx, idx, t)
-    caption(ctx, sc, u, instant=(idx == 0))
+    if sc.get('punch'):                 # full-screen punch line: big centred caption
+        global CAP_SIZE, CAP_Y
+        _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40
+        caption(ctx, sc, u); CAP_SIZE, CAP_Y = _cs, _cy
+    else:
+        caption(ctx, sc, u, instant=(idx == 0))
     buf = np.ndarray((OH, OW, 4), np.uint8, surf.get_data()).astype(np.float32)
     rgb = buf[..., [2, 1, 0]]; a = buf[..., 3:4] / 255.
     img = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8))

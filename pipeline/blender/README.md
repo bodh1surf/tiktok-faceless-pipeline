@@ -34,3 +34,15 @@ On the owner's PC (GTX 1060, Blender 5.2):
 python pipeline\blender\finish_video.py OUT_DIR pipeline\v2\o09 master.mp4 videos\ours\overnight\o09-3d-go-quiet.mp4
 ```
 Stills only: set env `ONLY=1.0,9.0,20.5` (seconds).
+
+## 3D v2: neon look (2026-12-06) — PAUSED, resume here
+- Kit `neon3d.py` (Richard-style glowing outlines, mirror floor, stars, bloom). Scene `b02_01_car_3d.py` (car payment script, gold theme). Look test `lookdev_neon.py`. Stills in `previews/b02_01_3d/` (cloud Cycles + PC Eevee).
+- **Never render on the owner's PC** until they say the GPU is fixed (driver 0x116 crashes, 2026-12-06).
+- Cloud render (bpy 5.3 venv + `apt install libegl1 libegl-mesa0 libgl1-mesa-dri`, `EGL_PLATFORM=surfaceless`), 720p30, ~6 s/frame:
+  ```
+  EGL_PLATFORM=surfaceless ENGINE=CYCLES SAMPLES=6 python b02_01_car_3d.py FRAMES 1280 720 30
+  ```
+  Frames already on disk are skipped. Frames 1-347 of 2,086 are saved in project files
+  `renders/b02_01_3d_720p30/frames_0001-0347.tar` (untar into FRAMES first).
+- Then: `python finish_video.py FRAMES ../v2/b02_01 master.mp4 upload.mp4 --fps 30 --accent FFC94A --cap-y 0.80`
+  -> Quality Reviewer (internal 3D test, NOT for posting; owner sees 3D only after Reviewer APPROVED).

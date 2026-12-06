@@ -14,6 +14,13 @@ Evidence: `posting/screenshots/scheduled-time-test.png` (Studio Posts list, all 
 
 Follower data for reference (Studio > Analytics > Followers, 7 days, 880 followers): peak 22:00, high 15:00-23:00; UK 23.8%, US 14.0%, DE 7.7% (`posting/screenshots/analytics-followers-2026-12-06.png`).
 
+
+## Auto-schedule queue (Video Maker, owner rule 6 Dec 13:56; see AUTO-SCHEDULE.md)
+| Day | Date | Time (UK) | Video | Upload file | Cover | Caption | Sound (Studio) | Status |
+|---|---|---|---|---|---|---|---|---|
+| 4 | Wed 9 Dec | **20:00** | o07 who claps (r3, APPROVED 8.5, 66 s, grey) | videos/ours/overnight/o07-who-claps.mp4 | covers/out/o07-who-claps.png (S05 question) | Not everyone who smiles at you wants you to make it. #mindset #selfimprovement #motivation #success #friendship | Inspiring Violins - D'MICHEL LEB & soul frequency (03:51 covers 66 s), 8% | READY, waiting for PC |
+| 5 | Thu 10 Dec | **17:00** | b02 twenties going (r3, APPROVED 8.5, 47 s, red) | videos/ours/batch-04/b02-twenties-going.mp4 | covers/out/b02-twenties-going.png (S13 vertical text) | You'll look back at this year and wish you'd started. #motivation #discipline #selfimprovement #mindset #lockedin | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE, 15-20% | READY, waiting for PC |
+
 ---
 
 # (Earlier plan, superseded)

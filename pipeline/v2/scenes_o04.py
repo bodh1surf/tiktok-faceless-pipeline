@@ -73,7 +73,7 @@ def sc_s09(ctx, u, d, t):
 
 def sc_s10(ctx, u, d, t):
     hook_stage(ctx, u, t)
-    pill(ctx, 'TRADES TIME', 560, 480, eo(seg(u, d * .3, d * .5)), 24, False, RED)
+    pill(ctx, 'TRADES TIME', 560, 510, eo(seg(u, d * .3, d * .5)), 24, True, RED)   # Reviewer o04 r2: below the clock, white on red
     pill(ctx, 'OWNS THINGS', 1360, 480, eo(seg(u, d * .55, d * .75)), 24, True, ACC)
     big(ctx, 'SAME $80K', CX, 560, 70, WHITE, eo(seg(u, 0, .4)))
 

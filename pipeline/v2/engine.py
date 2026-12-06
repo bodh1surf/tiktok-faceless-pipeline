@@ -272,7 +272,7 @@ _vend = SCENES[-1]['vend']
 TOTAL = round(max(_vend + .9, 61.2 if _vend > 58.5 else 0), 2) if _CFG.get('tight_end', True) else (S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD)
 SCENES[-1]['b'] = min(SCENES[-1]['b'], TOTAL)
 if _CFG.get('tight_end', True): SCENES[-1]['b'] = max(SCENES[-1]['a'] + 1.0, min(SCENES[-1]['b'], _vend - 1.2))   # end card overlaps the last words   # 'total' in script.json pins exact length
-SCENES.append(dict(name='end', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
+SCENES.append(dict(name='end' if SCENES[-1]['name'] != 'end' else 'outro', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
 MOD = importlib.import_module(f'scenes_{D}')
 FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
 
@@ -321,7 +321,7 @@ def frame(fi):
         global CAP_SIZE, CAP_Y
         _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40
         caption(ctx, sc, u); CAP_SIZE, CAP_Y = _cs, _cy
-    elif sc['name'] == 'end' and SCENES[-2].get('chunks') and t < SCENES[-2]['vend'] + .3:
+    elif idx == len(SCENES) - 1 and SCENES[-2].get('chunks') and t < SCENES[-2]['vend'] + .3:
         spoken_caption(ctx, SCENES[-2], t - SCENES[-2]['a'])   # last words keep their caption over the end card
     elif sc.get('chunks'):
         spoken_caption(ctx, sc, u, first=(idx == 0))

@@ -38,6 +38,9 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 
 ## 4. Decisions made (and why)
 
+- **No reposts (owner, 2026-12-06).** Never post the same video twice, even slightly changed, because TikTok flags it as spam and cuts its views. The same script may only go out twice if the versions look clearly different (e.g. one 2D, one 3D). For now only 2D is made and posted. The o09-3d draft is NOT posted. 3D keeps improving in the background and reaches the owner only once it's the best we can do and the Quality Reviewer has approved it.
+- **Quality gate (owner, 2026-12-06).** Every video passes the Quality Reviewer (reviews/) before it goes into drafts. If it's denied, it's fixed and resubmitted until it's approved.
+- **Posting plan (owner, 2026-12-06).** Post every approved video this week, 1-2 a day, at varied UK times (morning/afternoon/evening) and in mixed colour themes. Log each post in analytics/tracker.csv. Run one big analysis at the end of the week.
 - **Original videos only.** Never repost the reference clips: copyright strikes, and Creator Rewards disqualifies unoriginal content.
 - **16:9 landscape on black, not 9:16.** 39 of 48 top competitor videos are 16:9; the vertical ones mostly flopped (except richardknows22). `_.anti_cheat._` went from 1-4k to 150k-690k views by switching to 16:9.
 - **No synthesized music.** Owner rejected it. Export **voice-only**, then add a trending sound in TikTok's sound picker when posting (copyrighted tracks can't be baked in).

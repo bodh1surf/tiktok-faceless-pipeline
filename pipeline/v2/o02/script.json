@@ -18,13 +18,21 @@
    "scene": "hook",
    "text": "You don't need to be a millionaire to retire. You need one number, times twenty five.",
    "cap": "YOUR NUMBER *× 25*",
-   "gap": 0.4
+   "gap": 0.4,
+   "split": [
+    9,
+    6
+   ]
   },
   {
    "scene": "believe",
    "text": "Most people think retiring early is only for the rich.",
    "cap": "\"ONLY FOR *THE RICH*\"",
-   "gap": 0.3
+   "gap": 0.3,
+   "split": [
+    3,
+    7
+   ]
   },
   {
    "scene": "s03",
@@ -35,7 +43,12 @@
   {
    "scene": "s04",
    "text": "But there's a rule that's been tested on almost a hundred years of market history.",
-   "cap": "TESTED ON *~100 YEARS*"
+   "cap": "TESTED ON *~100 YEARS*",
+   "split": [
+    4,
+    3,
+    7
+   ]
   },
   {
    "scene": "s05",
@@ -52,7 +65,12 @@
    "scene": "s07",
    "text": "Flip that around, and you get the magic number. Twenty five times what you spend in a year.",
    "cap": "SPENDING *× 25*",
-   "gap": 0.45
+   "gap": 0.45,
+   "split": [
+    3,
+    6,
+    7
+   ]
   },
   {
    "scene": "imagine",
@@ -92,7 +110,13 @@
   {
    "scene": "s14",
    "text": "So tonight, work out what you really spend in a year, and multiply it by twenty five.",
-   "cap": "YOUR SPENDING *× 25*"
+   "cap": "YOUR SPENDING *× 25*",
+   "split": [
+    2,
+    6,
+    3,
+    5
+   ]
   },
   {
    "scene": "lesson",

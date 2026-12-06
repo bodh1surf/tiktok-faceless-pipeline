@@ -37,7 +37,13 @@
    "text": "Most people only ever look at the monthly payment. Can I afford it? Yes? Sign here.",
    "cap": "*CAN I AFFORD IT?*",
    "word": "SIGN",
-   "diagram": "contract with a pen, monthly payment highlighted"
+   "diagram": "contract with a pen, monthly payment highlighted",
+   "split": [
+    5,
+    4,
+    4,
+    3
+   ]
   },
   {
    "scene": "s04",
@@ -52,7 +58,11 @@
    "text": "Their payment is about two thousand dollars a month. Fine.",
    "cap": "*~$2,000* / MONTH",
    "word": "$2,000",
-   "diagram": "calendar with a coin dropping each month"
+   "diagram": "calendar with a coin dropping each month",
+   "split": [
+    7,
+    1
+   ]
   },
   {
    "scene": "s06",
@@ -100,7 +110,11 @@
    "cap": "*7 YEARS* EARLY",
    "word": "7 YEARS",
    "diagram": "timeline shrinks from 30 to ~23 years",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    5,
+    4
+   ]
   },
   {
    "scene": "s12",
@@ -115,14 +129,23 @@
    "text": "Just make sure your lender doesn't charge a fee for paying early.",
    "cap": "CHECK FOR *FEES*",
    "word": "CHECK",
-   "diagram": "magnifying glass over the contract small print"
+   "diagram": "magnifying glass over the contract small print",
+   "split": [
+    5,
+    7
+   ]
   },
   {
    "scene": "end",
    "text": "The bank makes money on time. Every extra dollar you pay takes some of that time back.",
    "cap": "TAKE YOUR *TIME BACK.*",
    "word": "TIME",
-   "diagram": "hourglass flips; house glows fully white"
+   "diagram": "hourglass flips; house glows fully white",
+   "split": [
+    6,
+    5,
+    6
+   ]
   }
  ],
  "floor": "horizon",

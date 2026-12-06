@@ -342,6 +342,15 @@ def _chunks(sc, wl):
     for ci, c in enumerate(merged):            # then balanced chunks of <= mx words (hook: one long line, Reviewer b02 (4))
         out += _split(c, 7 if (first_line and ci == 0) else mx)
     if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5 and not out[-2][-1]['end'] and not out[-1][0]['t'][:1].isdigit() and not out[-1][0]['t'][:1] == '$': last = out.pop(); out[-1] += last   # no orphan last word
+    sc_len = sc['vend'] - sc['a']
+    def _dur(j): return (out[j + 1][0]['s'] if j + 1 < len(out) else sc_len) - out[j][0]['s']
+    j = 0
+    while len(out) > 1 and j < len(out):       # Reviewer o06 r4: no flash chunks; anything on screen < 0.7 s merges into a neighbour
+        if _dur(j) < 0.7:
+            nb = j + 1 if j + 1 < len(out) and (j == 0 or len(out[j + 1]) <= len(out[j - 1])) else j - 1
+            a_, b_ = min(j, nb), max(j, nb)
+            if len(out[a_]) + len(out[b_]) <= mx + 3: out[a_:b_ + 1] = [out[a_] + out[b_]]; j = max(0, a_ - 1); continue
+        j += 1
     assert sum(len(c) for c in out) == len(toks), ('caption lost words', sc['name'])   # Reviewer b02 (3): every spoken word lands in a chunk
     seen = False
     for c in out:                              # Reviewer b02 (8): one accent per caption

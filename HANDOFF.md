@@ -154,3 +154,5 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - Voices made on the PC (Edge, 7 Ava / 3 Emma). Fixed o08 maths ("one more day a year = +10%").
 - Drafts: the PC Remote Control session saves each video as a TikTok Studio draft (caption, hashtags, cover, AI label, sound). Log: `posting/draft-uploads-log.csv`. Nothing posted or scheduled.
 - Blender thread is making a 3D version of o09 as an A/B extra (`o09-3d`).
+- Status 03:40 UTC: 9 of 10 saved as Studio drafts (o01-o08, o11) with cover, caption, AI label, music at -20 dB. o09 file is on main, draft pending (PC session hit its usage limit). 4K master done for o01 only (on PC); rest continue at idle priority.
+- Sound reality: most README sounds aren't in Studio's library (Goldeneye/MBK, particles/velours, "I'm With You" slowed) and Tuesday is a 1:00 clip there, so 8 drafts use Inspiring Violins (D'MICHEL LEB) and o07 uses Moment Of Reflection. Owner can swap sounds in the app before posting. Pinned comments must be added after posting.

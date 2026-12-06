@@ -1,3 +1,18 @@
+# LIVE SCHEDULE (set 6 Dec 2026, owner approved: 3 days, 1/day, checker-approved videos only)
+
+**Time: 21:00 UK (GMT) every day.**
+Why: TikTok Studio > Analytics > Followers (last 7 days, 880 followers) shows activity high from about 15:00 to 23:00, with a peak at **22:00** (busiest hour: 4 Dec 22:00). Posting about 1 hour before the peak means the first hour of views lands while most followers are coming online. Top territories: UK 23.8%, US 14.0%, Germany 7.7%, Netherlands 2.5%. At 21:00 GMT it is 16:00 on the US East Coast and 22:00 in Germany/NL, both active.
+Evidence: `posting/screenshots/analytics-followers-2026-12-06.png`.
+
+| Day | Date | Time (UK) | Draft | Status |
+|---|---|---|---|---|
+| 1 | Mon 7 Dec | 21:00 | o01 credit card trap (r3, approved 8.5/10), sound Interstellar (Leonardo Travensoli) | scheduling |
+| 2 | Tue 8 Dec | 21:00 | b01 someone else's dream (r3, approved), sound VYZEE (SOPHIE) | scheduling |
+| 3 | Wed 9 Dec | 21:00 | reserved for o06 (re-check in progress) | waiting |
+
+---
+
+# (Earlier plan, superseded)
 # Test schedule: 5 styles, one a day (UK time)
 
 **Goal:** a fair test of the 5 styles. Same time every day so time-of-day doesn't skew results.

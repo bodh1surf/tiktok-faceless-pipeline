@@ -191,7 +191,7 @@ def spoken_caption(ctx, sc, u, first=False):
     words = ch[k]; size = CAP_SIZE; font(ctx, size, CAP_FONT); sp = ctx.text_extents(' ').x_advance
     ws = [ctx.text_extents(w['t']).x_advance for w in words]; tw = sum(ws) + sp * (len(ws) - 1)
     x = CX - tw / 2; y = CAP_Y
-    fade_out = 1 - eo(seg(u, sc['b'] - sc['a'] - .12, sc['b'] - sc['a'])) if sc is not SCENES[-2] else 1 - eo(seg(u, sc['vend'] - sc['a'], sc['vend'] - sc['a'] + .3))
+    fade_out = 1 - eo(seg(u, sc['b'] - sc['a'] - .12, sc['b'] - sc['a'])) if sc is not SCENES[-2] else 1 - eo(seg(u, sc['vend'] - sc['a'] + .5, sc['vend'] - sc['a'] + .8))
     for w, ww in zip(words, ws):
         p = 1. if (first and k == 0) else eo((u - (w['s'] - CAP_LEAD)) / CAP_POP)
         if p > 0:
@@ -247,9 +247,11 @@ _N1 = dict(zip('zero one two three four five six seven eight nine ten eleven twe
 _N10 = dict(zip('twenty thirty forty fifty sixty seventy eighty ninety'.split(), range(20, 100, 10)))
 _NM = {'hundred': 100, 'thousand': 1000, 'million': 10 ** 6, 'billion': 10 ** 9}
 _UNITS = {'percent', 'years', 'year', 'months', 'month', 'days', 'day', 'hours', 'hour', 'minutes', 'minute', 'weeks', 'week', 'dollars', 'dollar', 'times', 'people', 'wallets'}
-def _numify(wl, text):
+def _k(v): return f'${v // 1000}K' if v >= 1000 and v % 1000 == 0 else f'${v:,}'
+def _numify(wl, text, cap=''):
     """Reviewer N1/N2 (2026-12-06): spoken number phrases -> digits ($5,000 / 22% / 365), keep sentence punctuation for chunk breaks."""
     tt = text.split()
+    _capd = cap.replace('*', '').replace('^', '').replace('~', '')
     raw = [(tt[i] if len(tt) == len(wl) else w['w']) for i, w in enumerate(wl)]
     out, i = [], 0
     def nw(k): return _words.norm(raw[k]) if k < len(raw) else ''
@@ -276,6 +278,8 @@ def _numify(wl, text):
                 t = f'{v:,}'; k = j
                 if unit and nxt in ('dollars', 'dollar'): t = '$' + t; last = raw[j]; k = j + 1
                 elif unit and nxt == 'percent': t = t + '%'; last = raw[j]; k = j + 1
+                elif not unit and (f'${v:,}' in _capd or _k(v) in _capd): t = '$' + t   # Reviewer r3 (a): unit carried from the script caption
+                elif not unit and f'{v}%' in _capd: t = t + '%'
                 elif unit: t = t + ' ' + raw[j].strip('",').rstrip('.?!;:').upper(); last = raw[j]; k = j + 1   # "11 YEARS" stays together
                 out.append(dict(t=t, raw=t, s=wl[i]['s'], e=wl[k - 1]['e'], num=True, end=last[-1:] in '.?!', comma=last[-1:] in ',;:'))
                 i = k; continue
@@ -290,7 +294,7 @@ def _chunks(sc, wl):
         if w[:1] in '*^': on = 'red' if w[0] == '^' else True
         if on: acc[_words.norm(w.replace('*', '').replace('^', '').replace(',', '').lstrip('$'))] = on
         if '*' in w[1:] or '^' in w[1:]: on = False
-    toks = _numify(wl, sc.get('text', ''))
+    toks = _numify(wl, sc.get('text', ''), sc.get('cap', ''))
     mx = _CFG.get('cap_words', 4)
     items = [dict(t=w['t'], s=w['s'] - sc['a'], acc=True if w['num'] else acc.get(_words.norm(w['raw'])), end=w['end'], comma=w['comma']) for w in toks]
     clauses, cur = [], []                      # N2: break at sentence ends / commas first
@@ -392,7 +396,7 @@ def frame(fi):
         global CAP_SIZE, CAP_Y
         _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40
         caption(ctx, sc, u); CAP_SIZE, CAP_Y = _cs, _cy
-    elif idx == len(SCENES) - 1 and SCENES[-2].get('chunks') and t < SCENES[-2]['vend'] + .3:
+    elif idx == len(SCENES) - 1 and SCENES[-2].get('chunks') and t < SCENES[-2]['vend'] + .8:
         spoken_caption(ctx, SCENES[-2], t - SCENES[-2]['a'])   # last words keep their caption over the end card
     elif sc.get('chunks'):
         spoken_caption(ctx, sc, u, first=(idx == 0))

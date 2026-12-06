@@ -74,11 +74,11 @@ def sc_s08(ctx, u, d, t):
 
 def sc_s09(ctx, u, d, t):
     floor(ctx, t); stairs(ctx, 520); p = eio(seg(u, .1, d * .9)); x, yg = on_stairs(p)
-    person(ctx, x, 240, walk_pose(t * 6, 18), t, 1, ACC, refl=False, yg=yg); flame(ctx, x, yg - 280, .4 + .8 * p, t)
+    person(ctx, x, 240, walk_pose(t * 6, 18), t, 1, ACC, refl=False, yg=yg); flame(ctx, x + 120, max(330, yg - 110), .3 + .5 * p, t)   # Reviewer b04 (2): beside the head, never in the caption band
 
 def sc_s10(ctx, u, d, t):
     floor(ctx, t); stairs(ctx, 520); x, yg = on_stairs(.7)
-    person(ctx, x, 240, breathe(STAND, t), t, 1, ACC, refl=False, yg=yg); flame(ctx, x, yg - 280, 1.1, t)
+    person(ctx, x, 240, breathe(STAND, t), t, 1, ACC, refl=False, yg=yg); flame(ctx, x + 120, max(330, yg - 110), .75, t)
     m = 5 if u < d * .5 else 10; big(ctx, f'0:{m:02d}', 560, 400, 120, ACC, eo(seg(u, 0, .4)))
 
 def sc_s11(ctx, u, d, t):
@@ -92,7 +92,7 @@ def sc_s11(ctx, u, d, t):
 def sc_end(ctx, u, d, t):
     floor(ctx, t); stairs(ctx, 520); p = eio(seg(u, 0, d * .8)); x, yg = on_stairs(lerp(.3, 1, p))
     person(ctx, x, 240, walk_pose(t * 6, 18) if p < 1 else ARMSUP, t, 1, ACC, refl=False, yg=yg)
-    loadbar(ctx, 680, 300, .99 if p < .5 else 1., t, 1, p < .5)
+    loadbar(ctx, 680, 400, .99 if p < .5 else 1., t, 1, p < .5)   # Reviewer b04 (3): 100% label well below the caption
 
 def sc_outro(ctx, u, d, t):
     sc_hook(ctx, 3, 4, t); end_cmd(ctx, 'START SCARED.', u)

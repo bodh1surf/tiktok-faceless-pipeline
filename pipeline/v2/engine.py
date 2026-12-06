@@ -393,9 +393,8 @@ DUST = np.random.RandomState(1).rand(110, 4)
 def draw_scene(ctx, i, t):
     sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
     z = BASE_Z * (1.0 + .09 * (u / max(d, .1)) + .015 * math.sin(t * .9))   # Reviewer E7: never fully still
+    if sc.get('punch'): return          # Reviewer b03/b04: a punch line is always alone (no visual, no outline word)
     if sc.get('word'): giant_word(ctx, sc['word'], u, d)
-    if sc.get('punch'):                 # punch line: full-screen caption over an optional small visual (Reviewer b01 r2)
-        ctx.save(); FN[sc['name']](ctx, u, d, t); ctx.restore(); return
     ox, oy = CX, CY + 60
     ctx.save(); ctx.translate(ox, oy); ctx.scale(z, z); ctx.translate(-ox + 24 * math.sin(t * .8), -oy + 10 * math.sin(t * .95) - LIFT)   # Reviewer b02 r2 (4): stronger idle camera drift
     FN[sc['name']](ctx, u, d, t); ctx.restore()
@@ -447,6 +446,9 @@ def frame(fi):
             ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(pi_); ctx.restore()
     else:
         draw_scene(ctx, idx, t)
+    if fi % 15 == 0 and not sc.get('punch') and u >= .42 and sc['name'] != 'outro':   # Reviewer b04: report visuals entering the caption band (top 12%)
+        _al = np.ndarray((OH, OW, 4), np.uint8, surf.get_data())[:int(OH * .12), :, 3]
+        if (_al > 140).mean() > .002: sys.stderr.write(f'CAPTION-BAND HIT {t:.1f}s\n')
     if sc.get('punch'):                 # full-screen punch line: big centred caption
         global CAP_SIZE, CAP_Y
         _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40

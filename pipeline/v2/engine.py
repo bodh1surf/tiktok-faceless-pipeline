@@ -232,7 +232,7 @@ def caption(ctx, sc, u, instant=False):
 # ---------- loading ----------
 D = _D
 S = json.load(open(f'{D}/script.json')); T = json.load(open(f'{D}/timing.json'))
-SCENES = [dict(name=l['scene'], cap=l['cap'], a=t['start'], b=t['next'], vend=t['end'], word=l.get('word'), punch=l.get('punch')) for l, t in zip(S['lines'], T)]
+SCENES = [dict(name=l['scene'], cap=l['cap'], text=l.get('text', ''), a=t['start'], b=t['next'], vend=t['end'], word=l.get('word'), punch=l.get('punch')) for l, t in zip(S['lines'], T)]
 # Exact caption timing (2026-12-05): each caption word pops in when its word is spoken (words.py -> words.json).
 # CAP_LEAD starts the pop slightly early so the word is fully on screen as it is heard.
 CAP_LEAD = _CFG.get('cap_lead', 0.05); CAP_POP = _CFG.get('cap_pop', 0.12)
@@ -243,6 +243,46 @@ if os.path.exists(f'{D}/words.json') and not _CFG.get('even_captions'):
             sc['wt'] = [x - sc['a'] for x in _words.caption_times(sc['cap'].replace('*', '').replace('^', '').split(' '), wl, t['start'], t['end'])]
 elif __name__ == '__main__' and not _CFG.get('even_captions'):
     print('no words.json: captions use estimated timing (run: python words.py', D + ')')
+_N1 = dict(zip('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(), range(20)))
+_N10 = dict(zip('twenty thirty forty fifty sixty seventy eighty ninety'.split(), range(20, 100, 10)))
+_NM = {'hundred': 100, 'thousand': 1000, 'million': 10 ** 6, 'billion': 10 ** 9}
+_UNITS = {'percent', 'years', 'year', 'months', 'month', 'days', 'day', 'hours', 'hour', 'minutes', 'minute', 'weeks', 'week', 'dollars', 'dollar', 'times', 'people', 'wallets'}
+def _numify(wl, text):
+    """Reviewer N1/N2 (2026-12-06): spoken number phrases -> digits ($5,000 / 22% / 365), keep sentence punctuation for chunk breaks."""
+    tt = text.split()
+    raw = [(tt[i] if len(tt) == len(wl) else w['w']) for i, w in enumerate(wl)]
+    out, i = [], 0
+    def nw(k): return _words.norm(raw[k]) if k < len(raw) else ''
+    while i < len(wl):
+        w0 = nw(i); j, total, cur, isnum = i, 0, 0, False
+        while j < len(wl):
+            x = nw(j)
+            if x in _N1: cur += _N1[x]
+            elif x in _N10: cur += _N10[x]
+            elif x in _NM and (isnum or x != 'hundred' or True) and (isnum or j > i):
+                m = _NM[x]
+                if m == 100: cur = (cur or 1) * 100
+                else: total += (cur or 1) * m; cur = 0
+            elif x == 'a' and j == i and nw(j + 1) in _NM: cur = 0
+            elif x == 'and' and isnum and (nw(j + 1) in _N1 or nw(j + 1) in _N10): pass
+            else: break
+            if x != 'a' and x != 'and': isnum = True
+            if raw[j][-1:] in '.,?!;:': j += 1; break
+            j += 1
+        if isnum and j > i:
+            v = total + cur; last = raw[j - 1]; nxt = nw(j); n_words = j - i
+            unit = nxt in _UNITS and last[-1:] not in '.,?!;:'
+            if v >= 10 or n_words > 1 or unit:
+                t = f'{v:,}'; k = j
+                if unit and nxt in ('dollars', 'dollar'): t = '$' + t; last = raw[j]; k = j + 1
+                elif unit and nxt == 'percent': t = t + '%'; last = raw[j]; k = j + 1
+                elif unit: t = t + ' ' + raw[j].strip('",').rstrip('.?!;:').upper(); last = raw[j]; k = j + 1   # "11 YEARS" stays together
+                out.append(dict(t=t, raw=t, s=wl[i]['s'], e=wl[k - 1]['e'], num=True, end=last[-1:] in '.?!', comma=last[-1:] in ',;:'))
+                i = k; continue
+        r = raw[i]; out.append(dict(t=r.strip('",').rstrip('.?!;:').upper(), raw=r, s=wl[i]['s'], e=wl[i]['e'], num=False, end=r.rstrip('"')[-1:] in '.?!', comma=r.rstrip('"')[-1:] in ',;:'))
+        i += 1
+    return out
+
 def _chunks(sc, wl):
     acc = {}
     on = False
@@ -250,11 +290,22 @@ def _chunks(sc, wl):
         if w[:1] in '*^': on = 'red' if w[0] == '^' else True
         if on: acc[_words.norm(w.replace('*', '').replace('^', '').replace(',', '').lstrip('$'))] = on
         if '*' in w[1:] or '^' in w[1:]: on = False
-    out, cur = [], []
-    for i, w in enumerate(wl):
-        if cur and (len(cur) >= _CFG.get('cap_words', 4) or (len(cur) >= 2 and w['s'] - wl[i - 1]['e'] > .28)): out.append(cur); cur = []
-        cur.append(dict(t=w['w'].upper(), s=w['s'] - sc['a'], acc=acc.get(_words.norm(w['w']))))
-    if cur: out.append(cur)
+    toks = _numify(wl, sc.get('text', ''))
+    mx = _CFG.get('cap_words', 4)
+    items = [dict(t=w['t'], s=w['s'] - sc['a'], acc=True if w['num'] else acc.get(_words.norm(w['raw'])), end=w['end'], comma=w['comma']) for w in toks]
+    clauses, cur = [], []                      # N2: break at sentence ends / commas first
+    for w in items:
+        cur.append(w)
+        if w['end'] or w['comma']: clauses.append(cur); cur = []
+    if cur: clauses.append(cur)
+    merged = []
+    for c in clauses:                          # tiny clauses join their neighbour inside the same sentence
+        if merged and not merged[-1][-1]['end'] and len(merged[-1]) + len(c) <= mx and (len(c) <= 2 or len(merged[-1]) <= 2): merged[-1] = merged[-1] + c
+        else: merged.append(c)
+    out = []
+    for c in merged:                           # then balanced chunks of <= mx words
+        k = -(-len(c) // mx); n = len(c); b = [round(i * n / k) for i in range(k + 1)]
+        out += [c[b[i]:b[i + 1]] for i in range(k)]
     if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5: last = out.pop(); out[-1] += last   # no orphan last word
     return out
 if os.path.exists(f'{D}/words.json') and _CFG.get('captions', 'spoken') == 'spoken':

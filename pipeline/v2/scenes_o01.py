@@ -49,7 +49,7 @@ def sc_s05(ctx, u, d, t):
     for i, (s, c) in enumerate(parts):
         big(ctx, s, (360, 660, 920, 1110)[i], 560, 90, c, eo(seg(u, i * d * .1, i * d * .1 + .4)))
     q = eo(seg(u, d * .4, d * .55)); big(ctx, f'${92 * eio(seg(u, d * .4, d * .6)):.0f}', 1400, 580, 150, RED, q)
-    e = eo(seg(u, d * .65, d * .8)); calendar(ctx, CX, 790, 200, 170, 'EVERY MONTH', '', e, WHITE)
+    e = eo(seg(u, d * .65, d * .8)); calendar(ctx, CX, 800, 400, 250, 'EVERY MONTH', '', e, WHITE)
     you(ctx, 170, t, THINK, h=220)
     float_coins(ctx, 1400, 470, u, q, 4, 200, 90)
 
@@ -69,7 +69,7 @@ def split_bar(ctx, u, d, int_p, prin_p, a=1., zoom=0.):
     lab(ctx, 'DEBT', x0 + w * .96, y - 26, a * prin_p, ACC); lab(ctx, 'YOUR $100 PAYMENT', x0 + w / 2, y + h + 60, a)
 
 def sc_s07(ctx, u, d, t):
-    floor(ctx, t, .6); split_bar(ctx, u, d, eio(seg(u, d * .3, d * .8)), 0)
+    floor(ctx, t, .6); split_bar(ctx, u, d, eio(seg(u, .25, d * .55)), 0)
     you(ctx, 200, t, SLUMP if u > d * .7 else STAND, h=280, light=False)
 
 def sc_s08(ctx, u, d, t):
@@ -80,7 +80,7 @@ def sc_s08(ctx, u, d, t):
 def graph(ctx, u, d, t, show300=0., cur100=N100, cur300=0., a=1.):
     axes(ctx, GX0, GX1, GY0, GY1)
     for yr in (0, 4, 8, 12): text_c(ctx, f'{yr}Y', lerp(GX0, GX1, yr * 12 / 145), GY0 + 44, 24, WHITE, .5, 'Inter SemiBold', 2)
-    lab(ctx, 'DEBT LEFT', GX0 + 40, GY1 - 60, a, WHITE, 18)
+    text_c(ctx, '$5K', GX0 - 70, GY1 + 12, 34, WHITE, .7 * a, NUM)
     tip = curve(ctx, lambda m: bal(m, 100), cur100, GX0, GX1, GY0, GY1, 145, 5200, RED, a)
     if show300 > 0: curve(ctx, lambda m: bal(m, 300), cur300, GX0, GX1, GY0, GY1, 145, 5200, ACC, show300)
     return tip
@@ -148,7 +148,7 @@ def sc_lesson(ctx, u, d, t):
     ctx.restore()
 
 def sc_end(ctx, u, d, t):
-    q = eo(seg(u, .1, .4)); ctx.save(); punch(ctx, q * .6); hook_stage(ctx, u, t, 13680, 1 - .88 * q)
+    q = eo(seg(u, .1, .4)); ctx.save(); punch(ctx, q * .6); hook_stage(ctx, u, t, 13680, 1 - .9 * q); dim(ctx, 1.6 * q)
     big(ctx, 'PAY IT FASTER.', CX, 790, 150 * lerp(1.15, 1, q), ACC, q, 4); ctx.restore()   # Reviewer E9: hero size, <= 75% height
 
 def sfx_events(scenes, total):

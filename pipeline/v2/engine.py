@@ -61,10 +61,13 @@ def rrect(ctx, x, y, w, h, r):
 
 def pill(ctx, s, x, y, a=1., size=26, filled=True, col=WHITE):
     if a <= 0: return                  # Reviewer E3 + owner: sharp-corner tag (no rounded pills), >= 30 px text
-    size = max(30, size); font(ctx, size); e = ctx.text_extents(s); pw, ph = e.x_advance + size * 1.0, size * 1.6
+    size = max(34, size); font(ctx, size); e = ctx.text_extents(s); pw, ph = e.x_advance + size * 1.0, size * 1.6   # Reviewer o03 r2: tag text >= 34 px
     rrect(ctx, x - pw / 2, y - ph / 2, pw, ph, 2)
     if filled:
-        rgba(ctx, col, a); ctx.fill(); ctx.move_to(x - e.x_advance / 2, y + size * .36); ctx.set_source_rgba(.05, .05, .05, a); ctx.show_text(s)
+        rgba(ctx, col, a); ctx.fill(); ctx.move_to(x - e.x_advance / 2, y + size * .36)
+        if tuple(col[:3]) == (1, 1, 1) or sum(col[:3]) > 2.4: ctx.set_source_rgba(.05, .05, .05, a)
+        else: ctx.set_source_rgba(1, 1, 1, a)   # Reviewer o03 r2: white text on an accent/red fill
+        ctx.show_text(s)
     else:
         rgba(ctx, col, a); ctx.set_line_width(3.5); ctx.stroke(); ctx.move_to(x - e.x_advance / 2, y + size * .36); ctx.show_text(s)
     ctx.new_path()

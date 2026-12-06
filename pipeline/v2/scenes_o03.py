@@ -41,7 +41,7 @@ def sc_s03(ctx, u, d, t):
     lab(ctx, 'EACH DOT = 10 PEOPLE', CX, 300, eo(seg(u, .5, 1)), GREYF, 16)
 
 def sc_s04(ctx, u, d, t):
-    floor(ctx, t, .5); g = .79 * eio(seg(u, .2, d * .7)); dots(ctx, u, d, 1000, g)
+    floor(ctx, t, .5); g = .79 * eio(seg(u, .05, .8))   # Reviewer o03 r2: lands on 79% within 0.8 s of the spoken word; dots(ctx, u, d, 1000, g)
     big(ctx, f'{100 * g:.0f}%', CX, 800, 110, ACC); lab(ctx, 'INHERITED NOTHING', CX, 850, eo(seg(u, d * .5, d * .8)), ACC)
 
 def sc_s05(ctx, u, d, t):
@@ -81,9 +81,10 @@ def checklist(ctx, u, d, k_done, k_now):
 def sc_s09(ctx, u, d, t):
     floor(ctx, t); checklist(ctx, u, d, 0, True)
     jar(ctx, 560, 470, 200, 300, .2 + .6 * eio(seg(u, 0, d)), 1, WHITE, ACC); lab(ctx, '401(K)', 560, 820, 1)
-    for k in range(3):
-        c = (u * .8 + k / 3) % 1; coin(ctx, 560 + 30 * math.sin(k * 2), 330 + 140 * c, 20, math.sin(c * math.pi))
-    pill(ctx, '8 IN 10 DID THIS', 560, 400, eo(seg(u, d * .5, d * .75)), 22, True, ACC)
+    tq = eo(seg(u, d * .5, d * .75))
+    for k in range(3):   # Reviewer o03 r2: coins fade out as the tag lands, never over it
+        c = (u * .8 + k / 3) % 1; coin(ctx, 560 + 30 * math.sin(k * 2), 330 + 140 * c, 20, math.sin(c * math.pi) * (1 - tq))
+    pill(ctx, '8 IN 10 DID THIS', 560, 400, tq, 22, True, ACC)
 
 def sc_s10(ctx, u, d, t):
     floor(ctx, t); checklist(ctx, u, d, 1, True)

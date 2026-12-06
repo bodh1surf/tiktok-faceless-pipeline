@@ -18,7 +18,7 @@ FLOOR = __import__('engine')._CFG.get('floor', 'grid')   # owner 2026-12-06: var
 def floor(ctx, t, a=1.):
     if FLOOR == 'none': return
     if FLOOR == 'horizon':              # single glowing horizon line + soft floor glow, no grid
-        g = cairo.LinearGradient(0, YG - 10, 0, H); g.add_color_stop_rgba(0, *ACC, .18 * a); g.add_color_stop_rgba(1, *ACC, 0)
+        g = cairo.LinearGradient(0, YG, 0, YG + 160); g.add_color_stop_rgba(0, *ACC, .07 * a); g.add_color_stop_rgba(1, *ACC, 0)
         ctx.set_source(g); ctx.rectangle(0, YG, W, H - YG); ctx.fill()
         line(ctx, 0, YG, W, YG, 3, ACC, .55 * a); return
     if FLOOR == 'dots':                 # drifting dot matrix wall

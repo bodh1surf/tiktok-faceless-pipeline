@@ -7,7 +7,6 @@
  "voice": "en-US-AvaMultilingualNeural",
  "rate": "+2%",
  "pitch": "+0Hz",
- "total": 49.3,
  "words": 127,
  "facts": "Opinion/motivation. 25 to 35 = 10 years = 3,650 days (simple maths).",
  "cover": "TEN YEARS GONE?",
@@ -117,5 +116,7 @@
    "word": "WAIT",
    "diagram": "older figure at the end of the timeline, looking back at you"
   }
- ]
+ ],
+ "floor": "dots",
+ "transition": "slide"
 }

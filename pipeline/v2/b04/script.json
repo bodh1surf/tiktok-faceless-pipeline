@@ -7,7 +7,6 @@
  "voice": "en-US-AvaMultilingualNeural",
  "rate": "+3%",
  "pitch": "+0Hz",
- "total": 50.4,
  "words": 134,
  "facts": "Behavioural activation idea (action first, motivation follows) is a common finding in psychology; phrased as opinion, no figures.",
  "cover": "NEVER READY",
@@ -110,5 +109,7 @@
    "word": "REWARD",
    "diagram": "loading bar jumps to 100% only after the figure is halfway up the stairs"
   }
- ]
+ ],
+ "floor": "grid",
+ "transition": "zoom"
 }

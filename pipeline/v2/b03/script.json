@@ -7,7 +7,6 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "pitch": "-2Hz",
- "total": 49.3,
  "words": 128,
  "facts": "Opinion/motivation, no statistics.",
  "cover": "SAME FRIENDS. SAME YOU.",
@@ -102,5 +101,7 @@
    "word": "FUTURE",
    "diagram": "timeline + padlock over THE PAST, open road ahead"
   }
- ]
+ ],
+ "floor": "rings",
+ "transition": "wipe"
 }

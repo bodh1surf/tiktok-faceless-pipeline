@@ -7,7 +7,6 @@
  "voice": "en-US-AvaMultilingualNeural",
  "rate": "+0%",
  "pitch": "+0Hz",
- "total": 67.7,
  "words": 178,
  "facts": "Illustrative: $1,000 phone every year vs every 4 years = $1,000 vs $250/yr, so $750/yr difference. $750/yr invested at 7% (end of year) for 30 years = ~$70,846; 40 years = ~$149,726. Ignores trade-in value.",
  "cover": "THE $70,000 PHONE",
@@ -125,5 +124,7 @@
    "word": "LIFE",
    "diagram": "white figure walks forward, jar glowing behind them"
   }
- ]
+ ],
+ "floor": "dots",
+ "transition": "wipe"
 }

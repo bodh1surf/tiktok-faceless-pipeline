@@ -7,7 +7,6 @@
  "voice": "en-US-AvaMultilingualNeural",
  "rate": "+2%",
  "pitch": "+0Hz",
- "total": 46.8,
  "words": 123,
  "facts": "Opinion/motivation, no statistics.",
  "cover": "WHOSE DREAM?",
@@ -101,5 +100,7 @@
    "word": "THEIRS",
    "diagram": "camera pulls back: small glowing house beside the huge grey tower"
   }
- ]
+ ],
+ "floor": "horizon",
+ "transition": "zoom"
 }

@@ -7,7 +7,6 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "pitch": "+0Hz",
- "total": 65.4,
  "words": 171,
  "facts": "$300,000 mortgage, 30 years, 7% fixed, monthly: payment ~$1,996; total ~$718,500; interest ~$418,500. Paying $200/month extra: paid off in ~274 months (~22.8 y); total interest ~$301,900; saves ~$116,600 and ~7 years. Illustrative, ignores taxes/insurance; check your loan has no prepayment penalty.",
  "cover": "YOU PAY TWICE",
@@ -125,5 +124,7 @@
    "word": "TIME",
    "diagram": "hourglass flips; house glows fully white"
   }
- ]
+ ],
+ "floor": "horizon",
+ "transition": "slide"
 }

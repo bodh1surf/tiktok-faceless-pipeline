@@ -183,3 +183,21 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 
 ## 2026-12-06 · Researcher: sound list
 - `research/sounds/README.md`: 21 sounds checked in TikTok Studio's picker (13 calm voice beds, 8 phonk hype) with exact name/artist, length, mood, video type, volume, evidence. Caveat: Studio gives most as 1:00 clips. For videos over 60 s use Inspiring Violins (3:51) or add the sound in the app.
+
+## RESUME PLAN after the usage reset (Video Maker, 2026-12-06 ~10:25 UK)
+**State when paused**
+- Approved by Quality Reviewer + saved as Studio drafts: **o01** (money explainer, 8.5/10, sound Interstellar) and **b01** (growth/discplined style, 8.5/10, sound VYZEE). Owner approved scheduling 3 days (1/day): o01 Mon 7 Dec, b01 Tue 8 Dec (time from Studio follower analytics, fallback 19:00 UK; see posting/test-schedule.md). Wed 9 Dec reserved for **o06** (people story) if its round 4 passes.
+- Rendered, waiting for review: o06 r4 (chunk fixes), b02 r2 (twenties, red theme), o07 needs r3 (only chunking, scenes approved).
+- Not yet re-rendered with the fixed engine: b03, b04, b05, b06, o02, o03, o04, o05, o08, o09, o11. Scene files are done (pipeline/v2/scenes_*.py); voices exist for all.
+- Old pre-fix overnight drafts (o02-o11 with sound swaps) are still in Studio. Replace each one only when its fixed version is approved. Never post the old ones (no-repost rule).
+
+**How to resume (cloud)**
+1. `cp pipeline/v2/fonts/*.ttf ~/.fonts && fc-cache -f` (otherwise Anton falls back).
+2. Render: `pipeline/v2/engine.py <id>` with `VM_SCALE=1 VM_PRESET=medium` (~9 min for a 60 s video). Then make the <10 MB copy: hqdn3d + single-pass x264 at 9.4*8*1024/dur-128 kbps (see the render2.sh logic in this file's history / posting notes). Run `python3 reviews/tools/holds.py <mp4>`.
+3. Commit the mp4 straight away, then message the Quality Reviewer. Only approved videos go to drafts (PC Remote Control, Chrome, one page at a time; TikTok rate-limited us once).
+4. Order: o07 r3 (should pass) → b02 r2 → b03 → b04 → b05/b06 (money, 61 s+) → o11 → o02 → o03 → o04 → o05 → o08 → o09.
+5. The container restarts when idle and kills background renders. Run renders while a turn is active, or check them and relaunch.
+
+**Engine (pipeline/v2/engine.py) features now** — spoken-word captions (digits for data/money, $/% inherited from the script caption, chunks never end on glue words/adjectives, one accent per caption, boxed key words on mono/grey, hook as one long line), caption scrim, labels ≥28 px, exit/enter, slide, zoom and wipe transitions (`"transition"`), floors grid/horizon/dots/rings/none (`"floor"`), themes green/mono/red/grey (`"theme"`), giant outline word per line (`"word"`), full-screen punch line (`"punch": true`, with an optional small visual), `"nocap": true`, end command via stage.end_cmd at ≤75 % height, tail ≈1 s.
+
+**After the reset (owner asked)**: deep account analysis of all posted videos (time, colours, style, covers, sounds) once the 3 scheduled posts have 48 h of data.

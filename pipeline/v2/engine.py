@@ -306,7 +306,27 @@ def frame(fi):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(surf); ctx.set_antialias(cairo.ANTIALIAS_BEST); ctx.scale(SC, SC)
     for dx, dy, ds, dp in DUST:
         ctx.arc((dx * W + t * 8 * (dp - .5)) % W, (dy * H - t * 9 * dp) % H, 1 + ds * 1.8, 0, 7); ctx.set_source_rgba(1, 1, 1, .1 + .16 * dp); ctx.fill()
-    if idx > 0 and u < .42:  # Reviewer E5: old scene exits first (0.25 s), new one enters after; no double exposure
+    TR = SCENES[idx].get('tr') or _CFG.get('transition', 'exit')
+    if idx > 0 and u < .42 and TR in ('slide', 'zoom', 'wipe'):   # owner 2026-12-06: more transition styles, still no double exposure
+        p = eio(u / .42)
+        if TR == 'slide':
+            ctx.save(); ctx.translate(-W * p, 0); draw_scene(ctx, idx - 1, t); ctx.restore()
+            ctx.save(); ctx.translate(W * (1 - p), 0); draw_scene(ctx, idx, t); ctx.restore()
+        elif TR == 'zoom':
+            po = eio(u / .24)
+            if po < 1:
+                ctx.save(); ctx.translate(CX, CY); ctx.scale(1 + .9 * po, 1 + .9 * po); ctx.translate(-CX, -CY)
+                ctx.push_group(); draw_scene(ctx, idx - 1, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(1 - po); ctx.restore()
+            pi_ = eio((u - .14) / .28)
+            if pi_ > 0:
+                ctx.save(); ctx.translate(CX, CY); ctx.scale(.6 + .4 * pi_, .6 + .4 * pi_); ctx.translate(-CX, -CY)
+                ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(pi_); ctx.restore()
+        else:   # wipe: an accent bar sweeps across, revealing the new scene behind it
+            xw = lerp(-120, W + 120, p)
+            ctx.save(); ctx.rectangle(xw, -50, W + 200, H + 100); ctx.clip(); draw_scene(ctx, idx - 1, t); ctx.restore()
+            ctx.save(); ctx.rectangle(-50, -50, xw + 50, H + 100); ctx.clip(); draw_scene(ctx, idx, t); ctx.restore()
+            ctx.new_path(); ctx.rectangle(xw - 14, -50, 28, H + 100); rgba(ctx, ACC, .9); ctx.fill()
+    elif idx > 0 and u < .42:  # Reviewer E5: old scene exits first (0.25 s), new one enters after; no double exposure
         po = eio(u / .25)
         if po < 1:
             ctx.save(); ctx.translate(CX, CY); ctx.scale(1 - .06 * po, 1 - .06 * po); ctx.translate(-CX, -CY)

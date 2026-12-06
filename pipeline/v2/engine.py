@@ -255,7 +255,7 @@ def _chunks(sc, wl):
         if cur and (len(cur) >= _CFG.get('cap_words', 4) or (len(cur) >= 2 and w['s'] - wl[i - 1]['e'] > .28)): out.append(cur); cur = []
         cur.append(dict(t=w['w'].upper(), s=w['s'] - sc['a'], acc=acc.get(_words.norm(w['w']))))
     if cur: out.append(cur)
-    if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5: out[-2] += out.pop()   # no orphan last word
+    if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5: last = out.pop(); out[-1] += last   # no orphan last word
     return out
 if os.path.exists(f'{D}/words.json') and _CFG.get('captions', 'spoken') == 'spoken':
     import words as _words

@@ -418,7 +418,7 @@ def frame(fi):
             xw = lerp(-120, W + 120, p)
             ctx.save(); ctx.rectangle(xw, -50, W + 200, H + 100); ctx.clip(); draw_scene(ctx, idx - 1, t); ctx.restore()
             ctx.save(); ctx.rectangle(-50, -50, xw + 50, H + 100); ctx.clip(); draw_scene(ctx, idx, t); ctx.restore()
-            ctx.new_path(); ctx.rectangle(xw - 14, -50, 28, H + 100); rgba(ctx, ACC, .9); ctx.fill()
+            ctx.new_path(); ctx.rectangle(xw - 14, -50, 28, H + 100); rgba(ctx, GOLD, .9); ctx.fill()
     elif idx > 0 and u < .42:  # Reviewer E5: old scene exits first (0.25 s), new one enters after; no double exposure
         po = eio(u / .25)
         if po < 1:

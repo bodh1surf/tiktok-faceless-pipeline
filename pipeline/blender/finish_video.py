@@ -15,7 +15,7 @@ import words as W
 
 ap = argparse.ArgumentParser()
 ap.add_argument("frames"); ap.add_argument("vdir"); ap.add_argument("master"); ap.add_argument("upload", nargs="?")
-ap.add_argument("--fps", type=int, default=60); ap.add_argument("--mb", type=float, default=9.3)
+ap.add_argument("--fps", type=int, default=60); ap.add_argument("--accent", default="2BD97C"); ap.add_argument("--cap-y", type=float, default=0.065); ap.add_argument("--mb", type=float, default=9.3)
 a = ap.parse_args()
 
 def ffmpeg():
@@ -32,7 +32,7 @@ first = Image.open(frames[0]); FW, FH = first.size
 TOTAL = len(frames) / a.fps
 
 FONT = ImageFont.truetype(os.path.join(HERE, "..", "v2", "fonts", "Anton-Regular.ttf"), int(FH * 0.085))
-GREEN, WHITE = (0x2B, 0xD9, 0x7C), (0xF2, 0xF2, 0xF2)
+GREEN, WHITE = tuple(int(a.accent[i:i + 2], 16) for i in (0, 2, 4)), (0xF2, 0xF2, 0xF2)
 
 # caption states: each line's words pop in when spoken, line stays until the next line starts
 caps = []
@@ -50,19 +50,22 @@ for i, (ln, tm) in enumerate(zip(S["lines"], T)):
 
 def caption_layer(cap, t):
     img = Image.new("RGBA", (FW, FH), (0, 0, 0, 0)); glow = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", (FW, FH), (0, 0, 0, 0)); sd = ImageDraw.Draw(shadow)
     d = ImageDraw.Draw(img); g = ImageDraw.Draw(glow)
     gap = int(FONT.size * 0.25)
     wd = [d.textlength(w, font=FONT) for w in cap["words"]]
-    x = (FW - (sum(wd) + gap * (len(wd) - 1))) / 2; y = int(FH * 0.065)
+    x = (FW - (sum(wd) + gap * (len(wd) - 1))) / 2; y = int(FH * a.cap_y)
     any_acc = False
     for w, ww, ac, t0 in zip(cap["words"], wd, cap["acc"], cap["times"]):
         p = min(1.0, max(0.0, (t - t0) / 0.12))
         if p > 0:
             col = (GREEN if ac else WHITE) + (int(255 * p),)
             dy = int((1 - p) * FONT.size * 0.25)
+            sd.text((x, y + dy + FONT.size * 0.04), w, font=FONT, fill=(0, 0, 0, int(210 * p)))
             d.text((x, y + dy), w, font=FONT, fill=col)
             if ac: g.text((x, y + dy), w, font=FONT, fill=GREEN + (int(200 * p),)); any_acc = True
         x += ww + gap
+    img = Image.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(FONT.size * 0.12)), img)
     if any_acc:
         img = Image.alpha_composite(glow.filter(ImageFilter.GaussianBlur(FONT.size * 0.16)), img)
     return img

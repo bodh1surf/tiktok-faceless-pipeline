@@ -1,0 +1,121 @@
+{
+ "id": "b02",
+ "title": "Your twenties are already going",
+ "style": "growth: discplined.mind formula",
+ "theme": "red",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+2%",
+ "pitch": "+0Hz",
+ "total": 49.3,
+ "words": 127,
+ "facts": "Opinion/motivation. 25 to 35 = 10 years = 3,650 days (simple maths).",
+ "cover": "TEN YEARS GONE?",
+ "caption": "You'll look back at this year and wish you'd started. #motivation #discipline #selfimprovement #mindset #lockedin",
+ "pin": "What would you tell yourself 5 years ago? 👇",
+ "sound": "S0N6F0RMYD34TH (Fatal Slowed)",
+ "backup": "two faced (purc)",
+ "volume": "15-20%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're going to look back at these years and wish you'd started.",
+   "cap": "YOU'LL *WISH* YOU STARTED",
+   "word": "WISH",
+   "diagram": "older grey figure looking back along a timeline at a younger white figure",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And that's okay. Everyone needs time to figure things out.",
+   "cap": "EVERYONE NEEDS *TIME*",
+   "word": "OKAY",
+   "diagram": "hourglass, sand falling slowly; tag THAT'S OKAY",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Go out. Have fun. Sleep in. You're young.",
+   "cap": "YOU'RE *YOUNG.*",
+   "word": "YOUNG",
+   "diagram": "weekend calendar cards: PARTY, SLEEP, SCROLL"
+  },
+  {
+   "scene": "s04",
+   "text": "There's always next year.",
+   "cap": "*NEXT YEAR.*",
+   "word": "LATER",
+   "diagram": "calendar page flips to next year",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "That's what you said last year.",
+   "cap": "THAT'S WHAT YOU SAID *LAST YEAR.*",
+   "word": "LAST YEAR",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s06",
+   "text": "And the year before that.",
+   "cap": "AND THE YEAR *BEFORE.*",
+   "word": "AGAIN",
+   "diagram": "calendar flips back twice, each page stamped NEXT YEAR in red",
+   "gap": 0.5
+  },
+  {
+   "scene": "s07",
+   "text": "From twenty five to thirty five is ten years. Three thousand six hundred and fifty days.",
+   "cap": "*3,650 DAYS*",
+   "word": "3650",
+   "diagram": "grid of 3,650 small dots; red fills them quickly"
+  },
+  {
+   "scene": "s08",
+   "text": "You'll blink, and you'll be thirty five, telling someone younger to start early.",
+   "cap": "YOU'LL *BLINK.*",
+   "word": "BLINK",
+   "diagram": "timeline fast-forwards; white figure turns grey and older",
+   "gap": 0.5
+  },
+  {
+   "scene": "s09",
+   "text": "Nobody's going to give you a warning before they're gone.",
+   "cap": "NO *WARNING.*",
+   "word": "GONE",
+   "diagram": "dots go dark row by row",
+   "gap": 0.6
+  },
+  {
+   "scene": "s10",
+   "text": "You don't need a perfect plan. You need a first day.",
+   "cap": "YOU NEED A *FIRST DAY*",
+   "word": "DAY 1",
+   "diagram": "one single dot lights up white"
+  },
+  {
+   "scene": "s11",
+   "text": "Ten minutes of the thing you keep putting off. That's day one.",
+   "cap": "*10 MINUTES.* DAY ONE.",
+   "word": "10 MIN",
+   "diagram": "small clock, one sliver lit"
+  },
+  {
+   "scene": "s12",
+   "text": "Start badly. Start small. But start today.",
+   "cap": "START *TODAY.*",
+   "word": "TODAY",
+   "diagram": "white figure steps off the timeline's grey path onto a new line",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "text": "The older you is watching right now. Don't make them watch you wait.",
+   "cap": "DON'T MAKE THEM *WATCH YOU WAIT.*",
+   "word": "WAIT",
+   "diagram": "older figure at the end of the timeline, looking back at you"
+  }
+ ]
+}

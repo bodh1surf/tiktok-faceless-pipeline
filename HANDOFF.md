@@ -156,3 +156,8 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - Blender thread is making a 3D version of o09 as an A/B extra (`o09-3d`).
 - Status 03:40 UTC: 9 of 10 saved as Studio drafts (o01-o08, o11) with cover, caption, AI label, music at -20 dB. o09 file is on main, draft pending (PC session hit its usage limit). 4K master done for o01 only (on PC); rest continue at idle priority.
 - Sound reality: most README sounds aren't in Studio's library (Goldeneye/MBK, particles/velours, "I'm With You" slowed) and Tuesday is a 1:00 clip there, so 8 drafts use Inspiring Violins (D'MICHEL LEB) and o07 uses Moment Of Reflection. Owner can swap sounds in the app before posting. Pinned comments must be added after posting.
+
+## 2026-12-06 · Video Maker: o09 in 3D (Blender)
+- Full 61.4 s 3D version of o09 "Stop telling people your plans": `videos/ours/overnight/o09-3d-go-quiet.mp4` (1080p60, 9.2 MB). Handed to the overnight batch as the o09-3d A/B against the 2D o09.
+- Rendered with Eevee on the owner's PC GTX 1060 (~2 s/frame, ~80 min for 3684 frames). Master stays on the PC: `renders\o09-3d\o09-3d-go-quiet-master.mp4`. Code: `pipeline/blender/` (kit3d.py, o09_go_quiet.py, finish_video.py).
+- Known nit: the second ("kept quiet") bar shows as a flat slab before it grows (around 20 s). Fix next time by hiding bars until they start growing.

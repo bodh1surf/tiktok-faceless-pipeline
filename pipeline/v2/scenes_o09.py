@@ -15,8 +15,8 @@ def sc_hook(ctx, u, d, t):
 def sc_s02(ctx, u, d, t):
     floor(ctx, t); you(ctx, 420, t, POINT, h=260)
     for i, (k, l) in enumerate((('dumbbell', 'THE GYM'), ('briefcase', 'THE BUSINESS'), ('book', 'THE BOOK'))):
-        x = 820 + i * 360; q = eo(seg(u, d * .25 * i, d * .25 * i + .3))
-        ctx.save(); ctx.translate(x, 680); s_ = .6 + .4 * q; ctx.scale(s_, s_); ctx.translate(-x, -680); icon(ctx, k, x, 680, 2.4, q, WHITE); ctx.restore()
+        x = 780 + i * 400; q = eo(seg(u, d * .25 * i, d * .25 * i + .3))
+        ctx.save(); ctx.translate(x, 680); s_ = .6 + .4 * q; ctx.scale(s_, s_); ctx.translate(-x, -680); icon(ctx, k, x, 680, 1.8, q, WHITE); ctx.restore()
         lab(ctx, l, x, 860, q)
 
 def sc_s03(ctx, u, d, t):

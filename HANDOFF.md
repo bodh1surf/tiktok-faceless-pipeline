@@ -166,3 +166,7 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 - **2D beats 3D by a lot.** Blender figures look blocky/basic with little animation; only the rising 28-vs-39 chart worked. **No more Blender videos for now.** Researcher checks whether any good 3D accounts exist; if not, drop 3D.
 - **Green is no longer the fixed theme.** Next videos test colour schemes to see what performs: black/white, white/grey, black/red, white/red and others. `engine.py` now takes `"theme"` in script.json (`green`, `mono`, `red`, `grey`, all dark backgrounds); light/white-background themes still need building (inverted ink, no glow).
 - Don't make new videos until the owner says.
+
+## 2026-12-06 · Researcher: 3D study
+- `research/3d/README.md` + screens. Only 2 accounts do good 3D: @richardknows22 (neon outline geometry + reflective black floor + 3D data bars, 27-298K) and @consumer_vs_creator (toon-shaded costumed characters + game timer, 0.8-2.2M). The rest is low-view AI 3D. If we test 3D again, copy Richard's neon-outline approach and make the rising chart the hero; otherwise stay 2D.
+- Owner 2026-12-06: green is no longer the fixed theme; test many colour themes (white/black/grey, black+red, white+red...).

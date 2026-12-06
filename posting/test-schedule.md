@@ -6,7 +6,7 @@ Evidence: `posting/screenshots/analytics-followers-2026-12-06.png`.
 
 | Day | Date | Time (UK) | Draft | Status |
 |---|---|---|---|---|
-| 1 | Mon 7 Dec | 21:00 | o01 credit card trap (r3, approved 8.5/10), sound Interstellar (Leonardo Travensoli) | scheduling |
+| 1 | Mon 7 Dec | 21:00 | o01 credit card trap (r3, approved 8.5/10), sound Interstellar (Leonardo Travensoli) | **SCHEDULED** (confirmed in Studio) |
 | 2 | Tue 8 Dec | 21:00 | b01 someone else's dream (r3, approved), sound VYZEE (SOPHIE) | scheduling |
 | 3 | Wed 9 Dec | 21:00 | reserved for o06 (re-check in progress) | waiting |
 

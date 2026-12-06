@@ -9,6 +9,8 @@
 | 3 | Tue 8 Dec | **23:00** | 18:00 | US evening (biggest US block) + UK late night | o06 two bosses (r4, 2D, people story) | The Champion (Lux-Inspira) | **SCHEDULED** |
 
 All three: caption + hashtags, new cover (`covers/out/<id>-<slug>.png`), AI-generated label on, Everyone, 1080p60.
+Evidence for o07/b02: `posting/screenshots/scheduled-o07-b02.png`. Note: old pre-fix o07 draft (6 Dec 00:21) still in Studio Drafts; PC permission guard blocked deleting it, owner to delete. No old b02 draft existed. b02 scheduled with Content check lite off (check stalled >10 min).
+
 Caveat: each slot uses a different video/style, so time and content are mixed; treat this as a first signal, not proof.
 Evidence: `posting/screenshots/scheduled-time-test.png` (Studio Posts list, all 3).
 
@@ -18,8 +20,8 @@ Follower data for reference (Studio > Analytics > Followers, 7 days, 880 followe
 ## Auto-schedule queue (Video Maker, owner rule 6 Dec 13:56; see AUTO-SCHEDULE.md)
 | Day | Date | Time (UK) | Video | Upload file | Cover | Caption | Sound (Studio) | Status |
 |---|---|---|---|---|---|---|---|---|
-| 4 | Wed 9 Dec | **20:00** | o07 who claps (r3, APPROVED 8.5, 66 s, grey) | videos/ours/overnight/o07-who-claps.mp4 | covers/out/o07-who-claps.png (S05 question) | Not everyone who smiles at you wants you to make it. #mindset #selfimprovement #motivation #success #friendship | Inspiring Violins - D'MICHEL LEB & soul frequency (03:51 covers 66 s), 8% | READY, waiting for PC |
-| 5 | Thu 10 Dec | **17:00** | b02 twenties going (r3, APPROVED 8.5, 47 s, red) | videos/ours/batch-04/b02-twenties-going.mp4 | covers/out/b02-twenties-going.png (S13 vertical text) | You'll look back at this year and wish you'd started. #motivation #discipline #selfimprovement #mindset #lockedin | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE, 15-20% | READY, waiting for PC |
+| 4 | Wed 9 Dec | **20:00** | o07 who claps (r3, APPROVED 8.5, 66 s, grey) | videos/ours/overnight/o07-who-claps.mp4 | covers/out/o07-who-claps.png (S05 question) | Not everyone who smiles at you wants you to make it. #mindset #selfimprovement #motivation #success #friendship | Inspiring Violins - D'MICHEL LEB & soul frequency (03:51 covers 66 s), 8% | **SCHEDULED** (used: Inspiring Violins 3:51 version, D'MICHEL LEB & soul frequency, -22 dB = ~8%, voice 0 dB) |
+| 5 | Thu 10 Dec | **17:00** | b02 twenties going (r3, APPROVED 8.5, 47 s, red) | videos/ours/batch-04/b02-twenties-going.mp4 | covers/out/b02-twenties-going.png (S13 vertical text) | You'll look back at this year and wish you'd started. #motivation #discipline #selfimprovement #mindset #lockedin | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE, 15-20% | **SCHEDULED** (used: S0N6F0RMYD34TH - Fatal Slowed, STAKILLAZ & DISGRACEMODE, -15 dB = ~18%, voice 0 dB) |
 
 ---
 

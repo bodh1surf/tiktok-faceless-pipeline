@@ -38,6 +38,7 @@ Raw numbers: `data/`.
 | o04 time-vs-ownership | 1 | DENIED | 7 | overnight/o04.md |
 | o05 coffee-myth | 1 | DENIED | 5 | overnight/o05.md |
 | o06 two-bosses | 1 | DENIED | 5 | overnight/o06.md |
+| o06 two-bosses | 2 | DENIED | 8 | overnight/o06-r2.md |
 | o07 who-claps | 1 | DENIED | 5 | overnight/o07.md |
 | o08 200-days | 1 | DENIED | 6 | overnight/o08.md |
 | o09 go-quiet | 1 | DENIED | 6 | overnight/o09.md |

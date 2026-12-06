@@ -364,6 +364,7 @@ if only:
         sc.render.filepath = os.path.join(OUT, f"still_{float(s):06.2f}.jpg")
         bpy.ops.render.render(write_still=True)
 else:
+    sc.render.use_overwrite = False; sc.render.use_placeholder = True   # resume: skip frames already on disk
     if os.environ.get("FS"): sc.frame_start = int(os.environ["FS"])
     if os.environ.get("FE"): sc.frame_end = int(os.environ["FE"])
     bpy.ops.render.render(animation=True)

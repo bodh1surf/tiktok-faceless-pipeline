@@ -26,7 +26,7 @@ YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
 _CFG = json.load(open(f'{_D}/script.json')) if _D else {}
 CAP_SIZE = _CFG.get('cap_size', 92 if VERT else 74)
 CAP_FONT = _CFG.get('cap_font', 'Inter ExtraBold')   # e.g. 'Montserrat' (fonts/ has the free TTFs)
-END_HOLD = 2.2; XFADE = _CFG.get('xfade', 0.35); FADE_OUT = _CFG.get('fade_out', 0.5)
+END_HOLD = 2.2; BASE_Z = _CFG.get('base_zoom', 1.0); LIFT = _CFG.get('lift', 0); XFADE = _CFG.get('xfade', 0.35); FADE_OUT = _CFG.get('fade_out', 0.7)
 
 # ---------- maths ----------
 def cl(x, a=0., b=1.): return max(a, min(b, x))
@@ -45,7 +45,7 @@ def font(ctx, size, w='Inter ExtraBold'):
     ctx.select_font_face(fam, cairo.FONT_SLANT_NORMAL, wt); ctx.set_font_size(size)
 
 def text_c(ctx, s, x, y, size, col=WHITE, a=1., w='Inter ExtraBold', spacing=0):
-    font(ctx, size, w)
+    size = max(28, size); font(ctx, size, w)   # Reviewer E3: nothing under 28 px
     if spacing:
         widths = [ctx.text_extents(ch).x_advance + spacing for ch in s]; tw = sum(widths) - spacing; cx = x - tw / 2
         for ch, wd in zip(s, widths):
@@ -59,9 +59,9 @@ def rrect(ctx, x, y, w, h, r):
     ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi); ctx.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); ctx.close_path()
 
 def pill(ctx, s, x, y, a=1., size=26, filled=True, col=WHITE):
-    if a <= 0: return
-    font(ctx, size); e = ctx.text_extents(s); pw, ph = e.x_advance + size * 1.3, size * 1.75
-    rrect(ctx, x - pw / 2, y - ph / 2, pw, ph, ph / 2)
+    if a <= 0: return                  # Reviewer E3 + owner: sharp-corner tag (no rounded pills), >= 30 px text
+    size = max(30, size); font(ctx, size); e = ctx.text_extents(s); pw, ph = e.x_advance + size * 1.0, size * 1.6
+    rrect(ctx, x - pw / 2, y - ph / 2, pw, ph, 2)
     if filled:
         rgba(ctx, col, a); ctx.fill(); ctx.move_to(x - e.x_advance / 2, y + size * .36); ctx.set_source_rgba(.05, .05, .05, a); ctx.show_text(s)
     else:
@@ -182,6 +182,23 @@ def cross(ctx, x, y, s, p, a=1.):
     if p > .5: line(ctx, x + s, y - s, lerp(x + s, x - s, eo(p * 2 - 1)), lerp(y - s, y + s, eo(p * 2 - 1)), 10, RED, a)
 
 # ---------- captions ----------
+def spoken_caption(ctx, sc, u, first=False):
+    """Reviewer fix E1/E2 (2026-12-06): captions are the spoken words, max 4 per chunk, split on pauses.
+    A chunk stays until the next one starts, so the caption area is never blank while the voice plays."""
+    ch = sc['chunks']
+    k = max([i for i, c in enumerate(ch) if c[0]['s'] - CAP_LEAD <= u] or [0])
+    words = ch[k]; size = CAP_SIZE; font(ctx, size, CAP_FONT); sp = ctx.text_extents(' ').x_advance
+    ws = [ctx.text_extents(w['t']).x_advance for w in words]; tw = sum(ws) + sp * (len(ws) - 1)
+    x = CX - tw / 2; y = CAP_Y
+    fade_out = 1 - eo(seg(u, sc['b'] - sc['a'] - .12, sc['b'] - sc['a'])) if sc is not SCENES[-2] else 1 - eo(seg(u, sc['vend'] - sc['a'], sc['vend'] - sc['a'] + .3))
+    for w, ww in zip(words, ws):
+        p = 1. if (first and k == 0) else eo((u - (w['s'] - CAP_LEAD)) / CAP_POP)
+        if p > 0:
+            s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, y - size * .35); ctx.scale(s_, s_)
+            font(ctx, size, CAP_FONT); ctx.move_to(-ww / 2, size * .35)
+            rgba(ctx, RED if w['acc'] == 'red' else GOLD if w['acc'] else WHITE, p * fade_out); ctx.show_text(w['t']); ctx.restore()
+        x += ww + sp
+
 def caption(ctx, sc, u, instant=False):
     cap = sc['cap']
     if not cap: return
@@ -225,7 +242,35 @@ if os.path.exists(f'{D}/words.json') and not _CFG.get('even_captions'):
             sc['wt'] = [x - sc['a'] for x in _words.caption_times(sc['cap'].replace('*', '').replace('^', '').split(' '), wl, t['start'], t['end'])]
 elif __name__ == '__main__' and not _CFG.get('even_captions'):
     print('no words.json: captions use estimated timing (run: python words.py', D + ')')
-TOTAL = S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD   # 'total' in script.json pins exact length
+def _chunks(sc, wl):
+    acc = {}
+    on = False
+    for w in sc['cap'].split(' '):
+        if w[:1] in '*^': on = 'red' if w[0] == '^' else True
+        if on: acc[_words.norm(w.replace('*', '').replace('^', '').replace(',', '').lstrip('$'))] = on
+        if '*' in w[1:] or '^' in w[1:]: on = False
+    out, cur = [], []
+    for i, w in enumerate(wl):
+        if cur and (len(cur) >= 4 or (len(cur) >= 2 and w['s'] - wl[i - 1]['e'] > .28)): out.append(cur); cur = []
+        cur.append(dict(t=w['w'].upper(), s=w['s'] - sc['a'], acc=acc.get(_words.norm(w['w']))))
+    if cur: out.append(cur)
+    if len(out) > 1 and len(out[-1]) == 1 and len(out[-2]) < 5: out[-2] += out.pop()   # no orphan last word
+    return out
+if os.path.exists(f'{D}/words.json') and _CFG.get('captions', 'spoken') == 'spoken':
+    import words as _words
+    for sc, wl in zip(SCENES, json.load(open(f'{D}/words.json'))):
+        if wl and sc['cap'] is not None and not sc.get('punch'): sc['chunks'] = _chunks(sc, wl)
+# E1 fallback for summary captions: never let a partial caption sit; fully shown by 70% of the line
+for sc in SCENES:
+    if sc.get('wt'):
+        lim = .7 * (sc['vend'] - sc['a']); wt = [min(x, lim) for x in sc['wt']]
+        for i in range(1, len(wt)): wt[i] = min(wt[i], wt[i - 1] + .6)
+        sc['wt'] = wt
+# E9: end <= 1 s after the last word (money videos keep >= 61.2 s for Creator Rewards)
+_vend = SCENES[-1]['vend']
+TOTAL = round(max(_vend + .9, 61.2 if _vend > 58.5 else 0), 2) if _CFG.get('tight_end', True) else (S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD)
+SCENES[-1]['b'] = min(SCENES[-1]['b'], TOTAL)
+if _CFG.get('tight_end', True): SCENES[-1]['b'] = max(SCENES[-1]['a'] + 1.0, min(SCENES[-1]['b'], _vend - 1.2))   # end card overlaps the last words   # 'total' in script.json pins exact length
 SCENES.append(dict(name='end', cap='', a=SCENES[-1]['b'], b=TOTAL, vend=TOTAL))
 MOD = importlib.import_module(f'scenes_{D}')
 FN = {k[3:]: v for k, v in vars(MOD).items() if k.startswith('sc_')}
@@ -237,10 +282,11 @@ DUST = np.random.RandomState(1).rand(110, 4)
 
 def draw_scene(ctx, i, t):
     sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
-    z = 1.0 + .035 * eio(u / d) + .01 * math.sin(t * .4)
+    z = BASE_Z * (1.0 + .06 * (u / max(d, .1)) + .012 * math.sin(t * .9))   # Reviewer E7: never fully still
     if sc.get('word'): giant_word(ctx, sc['word'], u, d)
     if sc.get('punch'): return          # punch line: nothing on screen but the full-screen caption
-    ctx.save(); ctx.translate(CX, CY); ctx.scale(z, z); ctx.translate(-CX + 6 * math.sin(t * .3), -CY)
+    ox, oy = CX, CY + 60
+    ctx.save(); ctx.translate(ox, oy); ctx.scale(z, z); ctx.translate(-ox + 14 * math.sin(t * .55), -oy + 6 * math.sin(t * .7) - LIFT)
     FN[sc['name']](ctx, u, d, t); ctx.restore()
 
 def giant_word(ctx, w, u, d):
@@ -259,15 +305,25 @@ def frame(fi):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(surf); ctx.set_antialias(cairo.ANTIALIAS_BEST); ctx.scale(SC, SC)
     for dx, dy, ds, dp in DUST:
         ctx.arc((dx * W + t * 8 * (dp - .5)) % W, (dy * H - t * 9 * dp) % H, 1 + ds * 1.8, 0, 7); ctx.set_source_rgba(1, 1, 1, .1 + .16 * dp); ctx.fill()
-    if idx > 0 and u < XFADE:  # crossfade from previous scene: no hard cuts
-        ctx.push_group(); draw_scene(ctx, idx - 1, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(1 - eio(u / XFADE))
-        ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(eio(u / XFADE))
+    if idx > 0 and u < .42:  # Reviewer E5: old scene exits first (0.25 s), new one enters after; no double exposure
+        po = eio(u / .25)
+        if po < 1:
+            ctx.save(); ctx.translate(CX, CY); ctx.scale(1 - .06 * po, 1 - .06 * po); ctx.translate(-CX, -CY)
+            ctx.push_group(); draw_scene(ctx, idx - 1, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(1 - po); ctx.restore()
+        pi_ = eio((u - .17) / .25)
+        if pi_ > 0:
+            ctx.save(); ctx.translate(CX, CY); ctx.scale(1.05 - .05 * pi_, 1.05 - .05 * pi_); ctx.translate(-CX, -CY)
+            ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(pi_); ctx.restore()
     else:
         draw_scene(ctx, idx, t)
     if sc.get('punch'):                 # full-screen punch line: big centred caption
         global CAP_SIZE, CAP_Y
         _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40
         caption(ctx, sc, u); CAP_SIZE, CAP_Y = _cs, _cy
+    elif sc['name'] == 'end' and SCENES[-2].get('chunks') and t < SCENES[-2]['vend'] + .3:
+        spoken_caption(ctx, SCENES[-2], t - SCENES[-2]['a'])   # last words keep their caption over the end card
+    elif sc.get('chunks'):
+        spoken_caption(ctx, sc, u, first=(idx == 0))
     else:
         caption(ctx, sc, u, instant=(idx == 0))
     buf = np.ndarray((OH, OW, 4), np.uint8, surf.get_data()).astype(np.float32)

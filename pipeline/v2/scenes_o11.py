@@ -117,7 +117,7 @@ def sc_lesson(ctx, u, d, t):
 def sc_end(ctx, u, d, t):
     floor(ctx, t); rain(ctx, u + 3, t)
     big(ctx, '17,000', CX, 500, 150, ACC); lab(ctx, 'WALLETS · 40 COUNTRIES', CX, 560, 1)
-    big(ctx, 'WOULD YOU?', CX, 980, 56, WHITE, eo(seg(u, 0, .3)), 4)
+    end_cmd(ctx, 'WOULD YOU?', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('hook', 's06', 's07', 's09'), pops=(('s02', .1), ('s02', .5), ('believe', .45), ('s04', .1), ('s04', .3), ('imagine', .25), ('imagine', .5), ('imagine', .75), ('s11', .4)),

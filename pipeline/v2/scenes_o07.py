@@ -97,7 +97,7 @@ def sc_lesson(ctx, u, d, t):
     dim(ctx, 0); ctx.restore(); wash(ctx, p * (1 - seg(u, .7, 1.4)))
 
 def sc_end(ctx, u, d, t):
-    hook_stage(ctx, u, t, 1); big(ctx, 'KEEP GOING.', CX, 420, 64, ACC, eo(seg(u, 0, .3)), 4)
+    hook_stage(ctx, u, t, 1); end_cmd(ctx, 'KEEP GOING.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('imagine', 's07'), pops=(('s03', .45), ('s04', .35), ('s05', .2), ('s05', .45), ('s05', .7), ('s09', .35), ('s09', .45), ('s09', .75), ('s11', .25), ('s11', .45)),

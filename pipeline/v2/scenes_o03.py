@@ -125,7 +125,7 @@ def sc_lesson(ctx, u, d, t):
     ctx.restore(); wash(ctx, p * (1 - seg(u, .6, 1.3)))
 
 def sc_end(ctx, u, d, t):
-    scan_crowd(ctx, u, t, W + 300, reveal=1); big(ctx, 'STAY QUIET.', CX, 970, 60, WHITE, eo(seg(u, 0, .3)), 4)
+    scan_crowd(ctx, u, t, W + 300, reveal=1); end_cmd(ctx, 'STAY QUIET.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('s03', 's04', 's10'), pops=(('believe', .2), ('believe', .4), ('s05', .05), ('s05', .3), ('s05', .55), ('s06', .4), ('s09', .1), ('s10', .1), ('s11', .1)),

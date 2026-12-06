@@ -122,7 +122,7 @@ def sc_cta(ctx, u, d, t):
     you(ctx, CX, t, ARMSUP); ctx.restore(); wash(ctx, p * (1 - seg(u, .3, 1)))
 
 def sc_end(ctx, u, d, t):
-    hook_stage(ctx, 5, t, 1, 1); big(ctx, 'GET TO WORK.', 620, 1000, 64, ACC, eo(seg(u, 0, .3)), 4)
+    hook_stage(ctx, 5, t, 1, 1); end_cmd(ctx, 'GET TO WORK.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('s05', 's06', 's12'), pops=(('hook', .1), ('s02', .05), ('s02', .3), ('s02', .55), ('s03', .2), ('s03', .35), ('s11', .1), ('s11', .55), ('s13', .6), ('s14', .3)),

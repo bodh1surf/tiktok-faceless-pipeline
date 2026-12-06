@@ -102,7 +102,7 @@ def sc_lesson(ctx, u, d, t):
     ctx.restore(); wash(ctx, p * (1 - seg(u, .6, 1.3)))
 
 def sc_end(ctx, u, d, t):
-    sc_hook(ctx, 0, 3, t); dim(ctx, .3); big(ctx, 'BE BOSS TWO.', CX, 630, 64, ACC, eo(seg(u, 0, .3)), 4)
+    sc_hook(ctx, 0, 3, t); end_cmd(ctx, 'BE BOSS TWO.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('s10',), pops=(('s02', .7), ('s03', .55), ('s06', .15), ('s06', .6), ('s07', .5), ('s08', .2), ('s08', .6), ('s11', .55)),

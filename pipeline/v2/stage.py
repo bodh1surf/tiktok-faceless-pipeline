@@ -100,8 +100,8 @@ def door(ctx, x, y, w, h, open_, a=1., col=ACC):
 def mix_col(a, b, p): return tuple(lerp(x, y, cl(p)) for x, y in zip(a, b))
 
 # ---------- generic overnight-batch builders (2026-12-05) ----------
-def lab(ctx, s, x, y, a=1., col=WHITE, size=22, sp=6):        # small letter-spaced label
-    text_c(ctx, s, x, y, size, col, .7 * a, 'Inter ExtraBold', sp)
+def lab(ctx, s, x, y, a=1., col=WHITE, size=22, sp=6):        # label: Reviewer E3, >= 30 px so it reads on a phone
+    text_c(ctx, s, x, y, max(30, size * 1.4), col, .85 * a, 'Inter ExtraBold', min(sp, 3))
 
 def big(ctx, s, x, y, size=120, col=ACC, a=1., sp=2):            # Anton number/word
     text_c(ctx, s, x, y, size, col, a, NUM, sp)
@@ -174,3 +174,9 @@ def wall_chart(ctx, x, y, w, h, p, col=RED, a=1.):
         q = p * i / 40; k = min(3, int(q * 4)); f = q * 4 - k
         yy = lerp(pts[k][1], pts[k + 1][1], f); (ctx.move_to if i == 0 else ctx.line_to)(x - w / 2 + 20 + (w - 40) * q, y - h / 2 + 20 + (h - 40) * yy)
     ctx.stroke()
+
+def end_cmd(ctx, s, u, col=None):
+    """Reviewer E9 (2026-12-06): final command at hero size, <= 75% height, background dims under it."""
+    q = eo(seg(u, .1, .4)); dim(ctx, 1.6 * q)
+    size = min(160, (W - 200) / max(1, len(s)) * 1.75)
+    big(ctx, s, CX, 790, size * lerp(1.15, 1, q), col or ACC, q, 4)

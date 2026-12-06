@@ -52,6 +52,7 @@ Raw numbers: `data/`.
 | o03 quiet-millionaires | 2 | DENIED | 8 | overnight/o03-r2.md |
 | o03 quiet-millionaires | 4 | APPROVED once tag fixed (62-65 s) | 8.5 | overnight/o03-r4.md |
 | o04 time-vs-ownership | 1 | DENIED | 7 | overnight/o04.md |
+| o04 time-vs-ownership | 2 | DENIED | 7.5 | overnight/o04-r2.md |
 | o05 coffee-myth | 1 | DENIED | 5 | overnight/o05.md |
 | o06 two-bosses | 1 | DENIED | 5 | overnight/o06.md |
 | o06 two-bosses | 2 | DENIED | 8 | overnight/o06-r2.md |

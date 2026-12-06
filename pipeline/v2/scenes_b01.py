@@ -66,8 +66,9 @@ def desks(ctx, t, glow_i=-1, g=0., a=1.):
 def sc_s04(ctx, u, d, t):
     floor(ctx, t); desks(ctx, t, a=eo(seg(u, 0, .5)))
 
-def sc_s05(ctx, u, d, t):   # punch line: engine shows only the full-screen caption
-    pass
+def sc_s05(ctx, u, d, t):   # punch line: caption is full-screen; small Sunday-night visual underneath
+    q = eo(seg(u, .2, .7)); calendar(ctx, 1380, 850, 240, 170, 'SUNDAY', '', q, WHITE)
+    person(ctx, 560, 200, breathe(SLUMP, t), t, q, ACC, yg=900)
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t); desks(ctx, t, 3, eo(seg(u, d * .2, d * .6)))
@@ -82,14 +83,14 @@ def sc_s07(ctx, u, d, t):
 def sc_s08(ctx, u, d, t):
     floor(ctx, t); plot(ctx, PX, 1, eo(seg(u, .3, 1.)))
     you(ctx, PX - 300, t, mix(STAND, SLUMP, eo(seg(u, d * .3, d * .7))), h=240, light=False)
-    tower(ctx, TX + 160, 620, .5, WHITE, 1)
+    tower(ctx, TX, 620, .5, WHITE, 1)
 
 def sc_s09(ctx, u, d, t):
-    floor(ctx, t); plot(ctx, PX, 1, 1 - eo(seg(u, d * .4, d * .7)), 4 * eo(seg(u, d * .5, d)), 0)
+    floor(ctx, t); ctx.save(); ctx.translate(0, -100); plot(ctx, PX, 1, 1 - eo(seg(u, d * .4, d * .7)), 4 * eo(seg(u, d * .5, d)), 0); ctx.restore()
     you(ctx, PX - 300, t, mix(STAND, POINT, eo(seg(u, d * .3, d * .5))), h=260)
     cx, cy, r = 1330, 540, 180; ctx.new_path(); ctx.arc(cx, cy, r, 0, 7); rgba(ctx, WHITE, .8); ctx.set_line_width(8); ctx.stroke()
     q = eo(seg(u, .2, d * .6)); ctx.move_to(cx, cy); ctx.arc(cx, cy, r - 14, -math.pi / 2, -math.pi / 2 + 2 * math.pi / 24 * q); ctx.close_path()
-    rgba(ctx, ACC, .9); ctx.fill(); big(ctx, '1 HOUR', cx + 330, cy + 30, 90, ACC, q)
+    rgba(ctx, ACC, .9); ctx.fill(); big(ctx, '1 HOUR', 980, 470, 90, ACC, q)
 
 def house(ctx, x, p, a=1., s=1.):
     if p <= 0: return
@@ -110,7 +111,7 @@ def sc_s10(ctx, u, d, t):
 
 def sc_end(ctx, u, d, t):   # last line: pull back, small glowing house beside the giant grey tower
     z = 1 - .25 * eio(seg(u, 0, d * .7)); ctx.save(); ctx.translate(CX, YG); ctx.scale(z, z); ctx.translate(-CX, -YG)
-    floor(ctx, t); tower(ctx, TX, 900, .7, WHITE, 1); house(ctx, PX, 1); you(ctx, PX - 260, t, STAND, h=260)
+    floor(ctx, t); tower(ctx, TX, 780, .7, WHITE, 1); house(ctx, PX, 1); you(ctx, PX - 260, t, STAND, h=260)
     carrier(ctx, u, t, 900, TX - 190, GREYF, .6); ctx.restore()
 
 def sc_outro(ctx, u, d, t):

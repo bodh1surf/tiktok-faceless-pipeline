@@ -38,7 +38,9 @@ def sc_s04(ctx, u, d, t):
     floor(ctx, t, .6)
     for i in range(3): card(ctx, 560 + i * 400, 540, 'SAT', 1, 1, .5 + .5 * math.sin(t * 2 + i))
 
-def sc_s05(ctx, u, d, t): pass       # punch line: full-screen caption only
+def sc_s05(ctx, u, d, t):   # punch line + small visual under it
+    q = eo(seg(u, .2, .7)); crowd(ctx, [380, 470, 560], t, .6 * q, 170)
+    person(ctx, 1400, 200, breathe(THINK, t), t, q, ACC, yg=900)
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t); circle_friends(ctx, t, a=.8); g = eo(seg(u, .2, d * .7))

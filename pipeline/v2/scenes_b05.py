@@ -70,7 +70,9 @@ def split(ctx, u, d, p_int, saved=0., a=1.):
 def sc_s07(ctx, u, d, t):
     floor(ctx, t, .5); split(ctx, u, d, eio(seg(u, .2, d * .7)))
 
-def sc_s08(ctx, u, d, t): pass   # punch line
+def sc_s08(ctx, u, d, t):   # punch line + small visual under it
+    q = eo(seg(u, .2, .7)); house(ctx, 1420, .55, q, ACC, q)
+    person(ctx, 480, 200, breathe(THINK, t), t, q, WHITE, yg=900)
 
 def sc_s09(ctx, u, d, t):
     floor(ctx, t, .5); calendar(ctx, 680, 560, 360, 320, 'EVERY MONTH', '', 1, WHITE)

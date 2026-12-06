@@ -69,7 +69,9 @@ def sc_s04(ctx, u, d, t):
     page(ctx, CX, 540, 2026 if f < .5 else 2027, 1, 0, f)
     you(ctx, 520, t, mix(STAND, SHRUG, eo(seg(u, 0, .6))), h=240, light=False)
 
-def sc_s05(ctx, u, d, t): pass        # punch line: full-screen caption only
+def sc_s05(ctx, u, d, t):   # punch line + small visual under it
+    q = eo(seg(u, .2, .7)); page(ctx, 1400, 800, 2025, q * .8, eo(seg(u, d * .4, d * .6)))
+    person(ctx, 520, 200, breathe(SHRUG, t), t, q, ACC, yg=900)
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t, .5)

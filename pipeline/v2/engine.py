@@ -364,7 +364,8 @@ def draw_scene(ctx, i, t):
     sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
     z = BASE_Z * (1.0 + .06 * (u / max(d, .1)) + .012 * math.sin(t * .9))   # Reviewer E7: never fully still
     if sc.get('word'): giant_word(ctx, sc['word'], u, d)
-    if sc.get('punch'): return          # punch line: nothing on screen but the full-screen caption
+    if sc.get('punch'):                 # punch line: full-screen caption over an optional small visual (Reviewer b01 r2)
+        ctx.save(); FN[sc['name']](ctx, u, d, t); ctx.restore(); return
     ox, oy = CX, CY + 60
     ctx.save(); ctx.translate(ox, oy); ctx.scale(z, z); ctx.translate(-ox + 14 * math.sin(t * .55), -oy + 6 * math.sin(t * .7) - LIFT)
     FN[sc['name']](ctx, u, d, t); ctx.restore()

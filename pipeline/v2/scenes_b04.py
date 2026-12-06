@@ -50,7 +50,9 @@ def sc_s04(ctx, u, d, t):
     floor(ctx, t, .6); loadbar(ctx, CX, 480, .99, t, 1, True)
     you(ctx, 360, t, SLUMP, h=200, light=False)
 
-def sc_s05(ctx, u, d, t): pass   # punch line
+def sc_s05(ctx, u, d, t):   # punch line + small visual under it
+    q = eo(seg(u, .2, .7)); loadbar(ctx, 1380, 790, .99, t, .7 * q, True)
+    person(ctx, 480, 200, breathe(SLUMP, t), t, q, ACC, yg=900)
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t, .6); f = eio(seg(u, d * .45, d * .8)); q = eo(seg(u, 0, .4))

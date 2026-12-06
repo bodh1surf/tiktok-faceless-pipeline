@@ -77,7 +77,9 @@ def sc_s10(ctx, u, d, t):
     jar_fill(ctx, 1320, .7 + .3 * (y - 30) / 10 + .05, t, 1, eo(seg(u, d * .6, d * .8)))
     big(ctx, f'${v:,.0f}', 620, 560, 150, ACC); lab(ctx, f'YEAR {y:.0f}', 620, 640, 1)
 
-def sc_s11(ctx, u, d, t): pass   # punch line
+def sc_s11(ctx, u, d, t):   # punch line + small visual under it
+    q = eo(seg(u, .2, .7)); handset(ctx, 1400, 800, .55, q, WHITE, 1, '$1,000')
+    person(ctx, 480, 200, breathe(SHRUG, t), t, q, GREYF, yg=900)
 
 def sc_s12(ctx, u, d, t):
     floor(ctx, t, .6); line(ctx, 200, 720, 1720, 720, 8, WHITE, .5)

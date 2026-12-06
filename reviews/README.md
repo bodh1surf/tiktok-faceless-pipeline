@@ -43,6 +43,7 @@ Raw numbers: `data/`.
 | b04 never-ready | 3 | **APPROVED** | 8.5 | batch-04/b04-r3.md |
 | b05 house-twice | 1 | DENIED | 8 | batch-04/b05.md |
 | b05 house-twice | 2 | **APPROVED** | 8.5 | batch-04/b05-r2.md |
+| b06 phone-upgrades | 1 | **APPROVED** | 8.5 | batch-04/b06.md |
 | o06 two-bosses | 3 | DENIED | 8.5 | overnight/o06-r3.md |
 | o06 two-bosses | 4 | APPROVED | 8.5 | overnight/o06-r4.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |

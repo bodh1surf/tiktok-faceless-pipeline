@@ -180,3 +180,6 @@ See `references/` for examples and `research/competitor-report.md` for the full 
 
 ## 2026-12-06 · Hook test B on hold
 B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, never post the same video twice even slightly changed. Future hook tests = different videos with different hook styles. Every video passes the Quality Reviewer before drafts.
+
+## 2026-12-06 · Researcher: sound list
+- `research/sounds/README.md`: 21 sounds checked in TikTok Studio's picker (13 calm voice beds, 8 phonk hype) with exact name/artist, length, mood, video type, volume, evidence. Caveat: Studio gives most as 1:00 clips. For videos over 60 s use Inspiring Violins (3:51) or add the sound in the app.

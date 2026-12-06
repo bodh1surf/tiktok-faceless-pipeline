@@ -446,9 +446,9 @@ def frame(fi):
             ctx.push_group(); draw_scene(ctx, idx, t); ctx.pop_group_to_source(); ctx.paint_with_alpha(pi_); ctx.restore()
     else:
         draw_scene(ctx, idx, t)
-    if fi % 15 == 0 and not sc.get('punch') and u >= .42 and sc['name'] != 'outro':   # Reviewer b04: report visuals entering the caption band (top 12%)
-        _al = np.ndarray((OH, OW, 4), np.uint8, surf.get_data())[:int(OH * .12), :, 3]
-        if (_al > 140).mean() > .002: sys.stderr.write(f'CAPTION-BAND HIT {t:.1f}s\n')
+    if fi % 15 == 0 and not sc.get('punch') and (u >= .42 or idx == 0) and sc['name'] != 'outro':   # Reviewer b04: report visuals entering the caption band (top 12%)
+        _al = np.ndarray((OH, OW, 4), np.uint8, surf.get_data())[:int(OH * .19), :, 3]
+        if (_al > 110).mean() > .0003: sys.stderr.write(f'CAPTION-BAND HIT {t:.1f}s\n')
     if sc.get('punch'):                 # full-screen punch line: big centred caption
         global CAP_SIZE, CAP_Y
         _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40

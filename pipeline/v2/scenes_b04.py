@@ -23,11 +23,11 @@ def flame(ctx, x, y, s, t, a=1.):
 
 def stairs(ctx, x0, n=6, a=1.):
     ctx.new_path(); ctx.move_to(x0, YG)
-    for i in range(n): ctx.line_to(x0 + i * 160, YG - (i + 1) * 70); ctx.line_to(x0 + (i + 1) * 160, YG - (i + 1) * 70)
+    for i in range(n): ctx.line_to(x0 + i * 160, YG - (i + 1) * 55); ctx.line_to(x0 + (i + 1) * 160, YG - (i + 1) * 55)
     rgba(ctx, WHITE, .8 * a); ctx.set_line_width(6); ctx.stroke()
 
 def on_stairs(p, x0=520, n=6):
-    k = p * n; i = min(n - 1, int(k)); return x0 + 80 + k * 160, YG - (i + 1) * 70
+    k = p * n; i = min(n - 1, int(k)); return x0 + 80 + k * 160, YG - (i + 1) * 55
 
 def sc_hook(ctx, u, d, t):
     floor(ctx, t); startline(ctx, 760); you(ctx, 640, t, breathe(STAND, t), h=260)

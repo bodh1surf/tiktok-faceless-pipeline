@@ -27,7 +27,7 @@ def contract(ctx, x, y, a=1., hi=0., pen=0., t=0.):
 def sc_hook(ctx, u, d, t):
     floor(ctx, t); house(ctx, 720, 1.4, 1, WHITE, 1)
     p = eo(seg(u, 0, 1.2)); house(ctx, lerp(1900, 1220, p), 1.4, .9, ACC, .6)
-    big(ctx, '×2', 1220, 300, 110, ACC, eo(seg(u, 1.0, 1.4)))
+    big(ctx, '×2', 1220, YG - 95, 110, ACC, eo(seg(u, 1.0, 1.4)))   # Reviewer b05 (1): inside the red house, out of the caption band
 
 def sc_s02(ctx, u, d, t):
     floor(ctx, t, .7)
@@ -61,8 +61,8 @@ def split(ctx, u, d, p_int, saved=0., a=1.):
     wh = w * 300000 / tot; wi = w * (418500 - 116600 * saved) / tot * p_int
     ctx.new_path(); ctx.rectangle(x0, y, wh, h); rgba(ctx, WHITE, .85 * a); ctx.fill()
     if wi > 1: ctx.rectangle(x0 + wh, y, wi, h); rgba(ctx, ACC, .9 * a); ctx.fill()
-    text_c(ctx, 'HOUSE $300K', x0 + wh / 2, y + h + 60, 34, WHITE, a)
-    if p_int > .3: text_c(ctx, f'INTEREST ${(418500 - 116600 * saved) / 1000:,.0f}K', x0 + wh + wi / 2, y + h + 60, 34, ACC, a * eo(p_int))
+    text_c(ctx, 'HOUSE $300K', x0 + wh / 2, y + h + 60, 38, WHITE, a)
+    if p_int > .3: text_c(ctx, f'INTEREST ${(418500 - 116600 * saved) / 1000:,.0f}K', x0 + wh + wi / 2, y + h + 60, 38, ACC, a * eo(p_int))
     if saved > 0:
         ws = w * 116600 / tot * saved; ctx.new_path(); ctx.rectangle(x0 + wh + wi, y, ws, h); rgba(ctx, WHITE, .9 * a); ctx.set_line_width(5); ctx.stroke()
         text_c(ctx, 'SAVED', x0 + wh + wi + ws / 2, y - 30, 40, WHITE, a * eo(saved))

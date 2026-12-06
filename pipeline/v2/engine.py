@@ -65,8 +65,8 @@ def pill(ctx, s, x, y, a=1., size=26, filled=True, col=WHITE):
     rrect(ctx, x - pw / 2, y - ph / 2, pw, ph, 2)
     if filled:
         rgba(ctx, col, a); ctx.fill(); ctx.move_to(x - e.x_advance / 2, y + size * .36)
-        if tuple(col[:3]) == (1, 1, 1) or sum(col[:3]) > 2.4: ctx.set_source_rgba(.05, .05, .05, a)
-        else: ctx.set_source_rgba(1, 1, 1, a)   # Reviewer o03 r2: white text on an accent/red fill
+        if .3 * col[0] + .59 * col[1] + .11 * col[2] > .45: ctx.set_source_rgba(.067, .067, .067, a)   # Reviewer o03 r4: light/white/grey fill -> #111 text
+        else: ctx.set_source_rgba(1, 1, 1, a)   # dark accent/red fill -> white text
         ctx.show_text(s)
     else:
         rgba(ctx, col, a); ctx.set_line_width(3.5); ctx.stroke(); ctx.move_to(x - e.x_advance / 2, y + size * .36); ctx.show_text(s)

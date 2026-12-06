@@ -43,7 +43,7 @@ def sc_s03(ctx, u, d, t):
 
 def sc_s04(ctx, u, d, t):
     floor(ctx, t, .5); g = .79 * eio(seg(u, .05, .8)); dots(ctx, u, d, 1000, g)   # Reviewer o03 r2: lands on 79% within 0.8 s of the spoken word
-    big(ctx, f'{100 * g:.0f}%', CX, 800, 110, ACC); lab(ctx, 'INHERITED NOTHING', CX, 850, eo(seg(u, d * .5, d * .8)), ACC)
+    big(ctx, f'{100 * g:.0f}%', CX, 800, 110, ACC); lab(ctx, 'INHERITED NOTHING', CX, 850, eo(seg(u, d * .5, d * .8)), WHITE)
 
 def sc_s05(ctx, u, d, t):
     floor(ctx, t)
@@ -118,7 +118,7 @@ def sc_s14(ctx, u, d, t):
     x = lerp(1900, 1000, eio(seg(u, 0, d * .6))); icon(ctx, 'car', x, 760, 2.8, 1, RED)
     for k in range(5): line(ctx, x + 180 + k * 30, 700 + k * 18, x + 260 + k * 50, 700 + k * 18, 4, RED, .4 * (1 - seg(u, d * .5, d * .6)))
     person(ctx, 520, 280, THINK, t, 1, ACC)
-    pill(ctx, "CAN'T AFFORD IT", x, 560, eo(seg(u, d * .5, d * .75)), 24, True, RED)
+    pill(ctx, "CAN'T AFFORD IT", x, 560, eo(seg(u, d * .5, d * .75)), 24, True, ACC)   # Reviewer o03 r4: accent fill + white text
 
 def sc_lesson(ctx, u, d, t):
     p = eo(seg(u, .3, .9)) * (1 - .7 * seg(u, 1.2, 2.6))

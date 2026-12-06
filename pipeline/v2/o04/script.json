@@ -24,13 +24,22 @@
    "scene": "s02",
    "text": "And it's not because they're lazy. It's because of what they get paid for.",
    "cap": "IT'S WHAT THEY'RE *PAID FOR*",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    6,
+    8
+   ]
   },
   {
    "scene": "believe",
    "text": "Most people believe money comes from hard work. More hours, more money.",
    "cap": "MORE HOURS = *MORE MONEY?*",
-   "gap": 0.3
+   "gap": 0.3,
+   "split": [
+    3,
+    5,
+    4
+   ]
   },
   {
    "scene": "s04",
@@ -41,7 +50,11 @@
    "scene": "s05",
    "text": "But there's a ceiling. There are only so many hours in a day.",
    "cap": "THERE'S A *CEILING*",
-   "gap": 0.6
+   "gap": 0.6,
+   "split": [
+    4,
+    9
+   ]
   },
   {
    "scene": "imagine",
@@ -52,24 +65,42 @@
   {
    "scene": "s07",
    "text": "Now imagine someone who owns two million dollars in investments.",
-   "cap": "OWNS *$2M* INVESTED"
+   "cap": "OWNS *$2M* INVESTED",
+   "split": [
+    3,
+    5
+   ]
   },
   {
    "scene": "s08",
    "text": "At a four percent return, that pays them the same eighty thousand.",
    "cap": "4% = *$80K*",
-   "gap": 0.45
+   "gap": 0.45,
+   "split": [
+    4,
+    6
+   ]
   },
   {
    "scene": "s09",
    "text": "Number of hours worked? Zero.",
    "cap": "HOURS WORKED: *0*",
-   "gap": 0.7
+   "gap": 0.7,
+   "split": [
+    4,
+    1
+   ]
   },
   {
    "scene": "s10",
    "text": "Same money. One trades their time. The other one owns things that work for them.",
-   "cap": "TIME *VS* OWNERSHIP"
+   "cap": "TIME *VS* OWNERSHIP",
+   "split": [
+    2,
+    4,
+    3,
+    6
+   ]
   },
   {
    "scene": "s11",
@@ -80,7 +111,14 @@
   {
    "scene": "s12",
    "text": "Every dollar you invest is a tiny worker that never gets tired, never calls in sick, and works while you sleep.",
-   "cap": "A WORKER THAT *NEVER SLEEPS*"
+   "cap": "A WORKER THAT *NEVER SLEEPS*",
+   "split": [
+    4,
+    4,
+    4,
+    4,
+    5
+   ]
   },
   {
    "scene": "s13",
@@ -97,7 +135,12 @@
   {
    "scene": "lesson",
    "text": "So ask yourself. How many workers did you hire this month?",
-   "cap": "HOW MANY DID *YOU* HIRE?"
+   "cap": "HOW MANY DID *YOU* HIRE?",
+   "split": [
+    3,
+    6,
+    2
+   ]
   }
  ],
  "theme": "grey"

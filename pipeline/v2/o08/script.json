@@ -18,7 +18,12 @@
    "scene": "hook",
    "text": "If your parents are sixty, you might only have around two hundred days left with them.",
    "cap": "*~200 DAYS* LEFT",
-   "gap": 0.45
+   "gap": 0.45,
+   "split": [
+    5,
+    4,
+    6
+   ]
   },
   {
    "scene": "s02",
@@ -47,7 +52,15 @@
    "scene": "s06",
    "text": "Then you moved out. Now maybe it's a few weekends and a couple of holidays. Ten days a year, if you're lucky.",
    "cap": "NOW: *10 DAYS* A YEAR",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    4,
+    3,
+    3,
+    5,
+    3,
+    3
+   ]
   },
   {
    "scene": "s07",
@@ -59,12 +72,25 @@
    "scene": "s08",
    "text": "About two hundred days. Less than seven months, spread over the rest of their life.",
    "cap": "LESS THAN *7 MONTHS*",
-   "gap": 0.7
+   "gap": 0.7,
+   "split": [
+    2,
+    3,
+    9
+   ]
   },
   {
    "scene": "s09",
    "text": "One writer worked out that by the time most people finish high school, they've already used up about ninety percent of the time they'll ever spend with their parents.",
-   "cap": "*90%* ALREADY USED"
+   "cap": "*90%* ALREADY USED",
+   "split": [
+    4,
+    4,
+    5,
+    4,
+    5,
+    6
+   ]
   },
   {
    "scene": "imagine",
@@ -82,7 +108,11 @@
    "scene": "s13",
    "text": "One more day together each year is ten percent more time with them.",
    "cap": "+1 DAY = *+10%*",
-   "gap": 0.5
+   "gap": 0.5,
+   "split": [
+    6,
+    6
+   ]
   },
   {
    "scene": "lesson",

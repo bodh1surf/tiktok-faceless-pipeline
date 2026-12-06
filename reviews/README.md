@@ -33,6 +33,7 @@ Raw numbers: `data/`.
 | o01 credit-card-trap | 3 | **APPROVED** | 8.5 | overnight/o01-r3.md |
 | b01 someone-elses-dream | 1 | DENIED | 7 | batch-04/b01.md |
 | b01 someone-elses-dream | 2 | DENIED | 8 | batch-04/b01-r2.md |
+| b01 someone-elses-dream | 3 | **APPROVED** | 8.5 | batch-04/b01-r3.md |
 | b02 wish-you-started | 1 | DENIED | 7 | batch-04/b02.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |
 | o03 quiet-millionaires | 1 | DENIED | 6 | overnight/o03.md |

@@ -37,6 +37,8 @@ Raw numbers: `data/`.
 | b02 wish-you-started | 1 | DENIED | 7 | batch-04/b02.md |
 | b02 wish-you-started | 2 | DENIED | 7.5 | batch-04/b02-r2.md |
 | b02 wish-you-started | 3 | **APPROVED** | 8.5 | batch-04/b02-r3.md |
+| b03 same-friends | 1 | DENIED | 8 | batch-04/b03.md |
+| b04 never-ready | 1 | DENIED | 7.5 | batch-04/b04.md |
 | o06 two-bosses | 3 | DENIED | 8.5 | overnight/o06-r3.md |
 | o06 two-bosses | 4 | APPROVED | 8.5 | overnight/o06-r4.md |
 | o02 retire-number | 1 | DENIED | 6 | overnight/o02.md |
@@ -51,4 +53,5 @@ Raw numbers: `data/`.
 | o08 200-days | 1 | DENIED | 6 | overnight/o08.md |
 | o09 go-quiet | 1 | DENIED | 6 | overnight/o09.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
+| o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

@@ -15,8 +15,9 @@ def card(ctx, x, y, title, a=1., stamp=0., glow=0.):
     if glow > 0: ctx.rectangle(x - 150, y - 110, 300, 220); rgba(ctx, ACC, .12 * glow * a); ctx.fill()
     text_c(ctx, title, x, y + 14, 44, WHITE, a, NUM, 2)
     if stamp > 0:
-        ctx.save(); ctx.translate(x, y + 60); ctx.rotate(-.15); ctx.new_path(); ctx.rectangle(-120, -26, 240, 52); rgba(ctx, GREY, stamp * a); ctx.set_line_width(4); ctx.stroke()
-        text_c(ctx, 'NEXT TIME', 0, 13, 30, GREY, stamp * a, 'Inter ExtraBold', 2); ctx.restore()
+        ctx.save(); ctx.translate(x, y + 60); ctx.rotate(-.15); ctx.scale(lerp(1.3, 1, stamp), lerp(1.3, 1, stamp))   # Reviewer b03 (1): readable on a phone
+        ctx.new_path(); ctx.rectangle(-140, -34, 280, 68); ctx.set_source_rgba(.04, .04, .04, .92 * stamp * a); ctx.fill_preserve(); rgba(ctx, WHITE, stamp * a); ctx.set_line_width(3); ctx.stroke()
+        text_c(ctx, 'NEXT TIME', 0, 16, 42, WHITE, stamp * a, 'Inter ExtraBold', 2); ctx.restore()
 
 def sc_hook(ctx, u, d, t):
     floor(ctx, t); circle_friends(ctx, t); you(ctx, CX, t, breathe(STAND, t), h=260)
@@ -36,11 +37,12 @@ def sc_s03(ctx, u, d, t):
 
 def sc_s04(ctx, u, d, t):
     floor(ctx, t, .6)
-    for i in range(3): card(ctx, 560 + i * 400, 540, 'SAT', 1, 1, .5 + .5 * math.sin(t * 2 + i))
+    for k in range(5):   # Reviewer b03 (3): weeks keep sliding past, a new SAT every week, all stamped NEXT TIME
+        x = 560 + 400 * (k - eio(seg(u, 0, d)) * 2.2)
+        if -200 < x < W + 200: card(ctx, x, 540, 'SAT', 1, eo(1 - seg(x, 1300, 1500)) if k > 2 else 1, .5 + .5 * math.sin(t * 2 + k))
 
-def sc_s05(ctx, u, d, t):   # punch line + small visual under it
-    q = eo(seg(u, .2, .7)); crowd(ctx, [380, 470, 560], t, .6 * q, 170)
-    person(ctx, 1400, 200, breathe(THINK, t), t, q, ACC, yg=900)
+def sc_s05(ctx, u, d, t):   # Reviewer b03 (2): punch alone, nothing behind it
+    pass
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t); circle_friends(ctx, t, a=.8); g = eo(seg(u, .2, d * .7))

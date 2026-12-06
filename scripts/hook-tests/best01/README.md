@@ -7,7 +7,7 @@ Original hook is 12 words / 3.36 s; B and C are also 12 words, so length should 
 | Var | Spoken line 1 | Caption (frame 0) | Opening visual | Why it might win |
 |---|---|---|---|---|
 | **A** control | Your next pay rise could be worth nearly half a million dollars. | YOUR NEXT RAISE = **$472,000** | Emerald $ counter rolls 0 → 472,000 (as rendered) | Big concrete number in sentence 1 (cryothum formula, top data) |
-| **B** loss | Spending your next pay rise could cost you nearly half a million dollars. | SPENDING YOUR RAISE = **-$472,000** (red) | Counter starts at $472,000 and drains to $0 in red, coins falling | Loss aversion: "cost you" beats "worth" on money hooks; red used only for loss (theme rule) |
+| **B** loss | Spending your next pay rise could cost you nearly half a million dollars. | SPENDING YOUR RAISE = **-$472,000** (red, `^…^` markup) | Counter starts at $472,000 and drains to $0 in red, coins falling | Loss aversion: "cost you" beats "worth" on money hooks; red used only for loss (theme rule) |
 | **C** curiosity | Here's what one five thousand dollar raise turns into after thirty years. | $5,000 RAISE + 30 YEARS = **?** | $5,000 tag, counter spinning blurred digits, "?" pulses | Open loop: number withheld until the 30-year reveal (~40 s), pulls watch time |
 
 ## Order (one per test slot, 19:30 UK, same weekday if possible)

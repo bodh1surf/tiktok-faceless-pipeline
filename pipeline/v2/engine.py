@@ -185,11 +185,11 @@ def cross(ctx, x, y, s, p, a=1.):
 def caption(ctx, sc, u, instant=False):
     cap = sc['cap']
     if not cap: return
-    out, on = [], False
+    out, on = [], False                # *word* = accent colour, ^word^ = red (losses only)
     for w in cap.split(' '):
-        if w.startswith('*'): on = True
-        out.append((w.replace('*', ''), on))
-        if '*' in w[1:]: on = False
+        if w[:1] in '*^': on = 'red' if w[0] == '^' else True
+        out.append((w.replace('*', '').replace('^', ''), on))
+        if '*' in w[1:] or '^' in w[1:]: on = False
     size = CAP_SIZE; font(ctx, size, CAP_FONT); sp = ctx.text_extents(' ').x_advance
     widths = [ctx.text_extents(w).x_advance for w, _ in out]
     rows, cur, cw = [], [], 0          # wrap into lines that fit the frame
@@ -208,7 +208,7 @@ def caption(ctx, sc, u, instant=False):
             p = 1. if instant else eo((u - t0) / CAP_POP)
             if p > 0:
                 s_ = lerp(.85, 1, p); ctx.save(); ctx.translate(x + ww / 2, y - size * .35); ctx.scale(s_, s_)
-                font(ctx, size, CAP_FONT); ctx.move_to(-ww / 2, size * .35); rgba(ctx, GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
+                font(ctx, size, CAP_FONT); ctx.move_to(-ww / 2, size * .35); rgba(ctx, RED if acc == 'red' else GOLD if acc else WHITE, p * fade_out); ctx.show_text(w); ctx.restore()
             x += ww + sp
 
 # ---------- loading ----------
@@ -222,7 +222,7 @@ if os.path.exists(f'{D}/words.json') and not _CFG.get('even_captions'):
     import words as _words
     for sc, wl, t in zip(SCENES, json.load(open(f'{D}/words.json')), T):
         if sc['cap']:
-            sc['wt'] = [x - sc['a'] for x in _words.caption_times(sc['cap'].replace('*', '').split(' '), wl, t['start'], t['end'])]
+            sc['wt'] = [x - sc['a'] for x in _words.caption_times(sc['cap'].replace('*', '').replace('^', '').split(' '), wl, t['start'], t['end'])]
 elif __name__ == '__main__' and not _CFG.get('even_captions'):
     print('no words.json: captions use estimated timing (run: python words.py', D + ')')
 TOTAL = S['total'] if 'total' in S else SCENES[-1]['b'] + END_HOLD   # 'total' in script.json pins exact length

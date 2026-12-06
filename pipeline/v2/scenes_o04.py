@@ -114,7 +114,7 @@ def sc_lesson(ctx, u, d, t):
     ctx.restore(); wash(ctx, p * (1 - seg(u, .6, 1.3)))
 
 def sc_end(ctx, u, d, t):
-    hook_stage(ctx, u, t); big(ctx, 'HIRE ONE TODAY.', CX, 560, 56, WHITE, eo(seg(u, 0, .3)), 4)
+    hook_stage(ctx, u, t); end_cmd(ctx, 'HIRE ONE TODAY.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('hook', 'imagine', 's08', 's13'), pops=(('s02', .5), ('s02', .7), ('believe', .55), ('s04', .45), ('s04', .55), ('s10', .4), ('s10', .65), ('s14', .4)),

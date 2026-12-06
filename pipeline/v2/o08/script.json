@@ -6,7 +6,6 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "pitch": "-2Hz",
- "total": 65.9,
  "words": 178,
  "facts": "Tim Urban, 'The Tail End' (Wait But Why, 2015): by the end of high school you've used ~93% of your in-person time with parents. Example math: parents 60, live to ~80, 10 days/yr together = ~200 days left. Illustrative.",
  "cover": "200 DAYS LEFT",
@@ -90,5 +89,6 @@
    "text": "So don't wait for next summer. Call them today.",
    "cap": "CALL THEM *TODAY*"
   }
- ]
+ ],
+ "theme": "mono"
 }

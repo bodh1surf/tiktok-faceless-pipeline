@@ -120,6 +120,8 @@ def finish(img, grain=7, vig=0.55, seed=11, fade_bottom=None, fade_top=None):
 
 
 def make(c):
+    # per-video accent (matches the video's theme); "green" items use it
+    COLS["green"] = tuple(v / 255 for v in c.get("accent", (0x2B, 0xD9, 0x7C)))
     bg = crop_still(load_frame(c), c["crop"])
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     ctx = cairo.Context(surf)

@@ -6,7 +6,6 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "-2%",
  "pitch": "-2Hz",
- "total": 62.4,
  "words": 159,
  "facts": "Cohn, Maréchal, Tannenbaum & Zünd, Science (2019): 17,303 'lost' wallets, 355 cities, 40 countries. Return rate ~40% with no money vs ~51% with ~$13.45. Big-money follow-up (US, UK, Poland): ~$94 wallets returned ~72%. Most economists surveyed predicted the opposite.",
  "cover": "17,000 WALLETS",
@@ -108,5 +107,6 @@
    "text": "So be honest. Would you give it back?",
    "cap": "WOULD YOU *GIVE IT BACK?*"
   }
- ]
+ ],
+ "theme": "grey"
 }

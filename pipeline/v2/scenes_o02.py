@@ -53,7 +53,7 @@ def sc_s05(ctx, u, d, t):
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t, .7); yr = int(1 + 29 * eio(seg(u, .2, d * .9)))
-    jar(ctx, 760, 420, 260, 400, .92 + .04 * math.sin(t * 2), 1, WHITE, ACC)
+    jar(ctx, 760, 420, 260, 400, .92 + .04 * math.sin(t * 2), 1, WHITE, ACC); big(ctx, '$1,000,000', 760, 380, 64, ACC)
     for k in range(3):
         c = (u * .9 + k / 3) % 1; coin(ctx, lerp(900, 1180, c), 600 + 60 * c, 20, math.sin(c * math.pi))
     pill(ctx, '4% / YEAR', 1040, 520, eo(seg(u, .2, .6)), 26, False, ACC)
@@ -127,7 +127,7 @@ def sc_lesson(ctx, u, d, t):
     ctx.restore(); wash(ctx, p * (1 - seg(u, .7, 1.4)))
 
 def sc_end(ctx, u, d, t):
-    hook_stage(ctx, u, t, 1_000_000); big(ctx, 'DO THE MATH.', 1440, 860, 60, WHITE, eo(seg(u, 0, .3)), 4)
+    hook_stage(ctx, u, t, 1_000_000); end_cmd(ctx, 'DO THE MATH.', u)
 
 def sfx_events(scenes, total):
     return standard_sfx(scenes, ticks=('hook', 's04', 's06', 's09', 's10'), pops=(('believe', .55), ('imagine', .5), ('s07', .3), ('s07', .6), ('s13', .6)),

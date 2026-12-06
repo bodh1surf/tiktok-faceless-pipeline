@@ -1,0 +1,670 @@
+[
+ {
+  "id": "o01-credit-card-trap",
+  "frame": "covers/stills/o01.png",
+  "crop": {
+   "fx": 0.193,
+   "fy": 0.82,
+   "px": 0.62,
+   "py": 0.9,
+   "h": 0.95,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 01",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "A $5,000 CARD BILL REALLY COSTS",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "$13.7K",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "22% APR, PAYING $100 A MONTH",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "b01-someone-elses-dream",
+  "frame": "covers/stills/b01.png",
+  "crop": {
+   "fx": 0.52,
+   "fy": 0.83,
+   "px": 0.5,
+   "py": 0.9,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 02",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "YOU'RE BUILDING SOMEONE ELSE'S",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "DREAM.",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "40 HOURS A WEEK. FOR THEM.",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o06-two-bosses",
+  "frame": "covers/stills/o06.png",
+  "crop": {
+   "fx": 0.713,
+   "fy": 0.81,
+   "px": 0.3,
+   "py": 0.97,
+   "h": 0.9,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 03",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "TWO BOSSES. ONE BAD MONTH.",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "THAT'S",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "ON ME.",
+    "x": 40,
+    "y": 1036,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1096,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "THE ONE PEOPLE STAY FOR",
+    "x": 52,
+    "y": 1146,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o07-who-claps",
+  "frame": "covers/stills/o07.png",
+  "crop": {
+   "fx": 0.502,
+   "fy": 0.825,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.9,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 04",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "NOT EVERYONE WANTS YOU TO WIN",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "WHO",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "CLAPS?",
+    "x": 40,
+    "y": 1036,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1096,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "WATCH WHO GOES QUIET",
+    "x": 52,
+    "y": 1146,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "b02-twenties-going",
+  "frame": "covers/stills/b02.png",
+  "crop": {
+   "fx": 0.27,
+   "fy": 0.83,
+   "px": 0.55,
+   "py": 0.9,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 05",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "DAYS FROM 25 TO 35",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "3,650",
+    "x": 40,
+    "y": 807,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 867,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "YOUR TWENTIES ARE ALREADY GOING",
+    "x": 52,
+    "y": 917,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o11-lost-wallets",
+  "frame": "covers/stills/o11.png",
+  "crop": {
+   "fx": 0.77,
+   "fy": 0.8,
+   "px": 0.5,
+   "py": 0.9,
+   "h": 0.75,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 06",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "17,000 LOST WALLETS",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "72%",
+    "x": 40,
+    "y": 887,
+    "size": 440,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 947,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "CAME BACK WITH $94 INSIDE",
+    "x": 52,
+    "y": 997,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "b03-same-friends",
+  "frame": "covers/stills/b03.png",
+  "crop": {
+   "fx": 0.506,
+   "fy": 0.83,
+   "px": 0.5,
+   "py": 0.9,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.6
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 07",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "YOUR FRIENDS ARE KEEPING YOU THE",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "SAME.",
+    "x": 40,
+    "y": 807,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 867,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "5 YEARS AGO = NOW",
+    "x": 52,
+    "y": 917,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "o02-retire-number",
+  "frame": "covers/stills/o02.png",
+  "crop": {
+   "fx": 0.188,
+   "fy": 0.82,
+   "px": 0.62,
+   "py": 0.9,
+   "h": 0.95,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 08",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "YOUR RETIREMENT NUMBER",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "×25",
+    "x": 40,
+    "y": 887,
+    "size": 440,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 947,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "YEARLY SPENDING × 25",
+    "x": 52,
+    "y": 997,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "b05-house-twice",
+  "frame": "covers/stills/b05.png",
+  "crop": {
+   "fx": 0.65,
+   "fy": 0.83,
+   "px": 0.5,
+   "py": 0.95,
+   "h": 0.8,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 09",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "YOU'LL PAY FOR YOUR HOUSE",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "TWICE.",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "$300K HOME → $718K PAID",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "b04-never-ready",
+  "frame": "covers/stills/b04.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.83,
+   "px": 0.75,
+   "py": 0.9,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 10",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "YOU'RE NEVER GOING TO FEEL",
+    "x": 52,
+    "y": 520,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "READY.",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "START ANYWAY",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ }
+]

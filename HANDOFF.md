@@ -1,101 +1,84 @@
 # HANDOFF: read this first
 
-Everything a new person or AI agent needs to pick up this project with zero context.
+Everything a new person or AI agent needs to pick up this project with zero context. Sections 0-8 are the **current** rules (rewritten 2026-12-06 18:45 UK, Repo Updater). Below them is the dated work log. Project memory holds the same rules in topic files (owner-and-comms, goal-and-plan, team-roles, tiktok-video-pipeline, quality-reviewer, sounds, covers-and-profile, posting, scriptwriting, research, analytics, pc-and-limits, blender-3d). **Newest owner rule always wins.**
+
+## 0. The owner and how to work with him
+- Owner: **Bodhi** (UK time). TikTok **@xnqds**. Treat him as a business partner and teammate.
+- **Talk:** brief, to the point, no over-explaining, no going off topic. Lead with the result. Business-partner tone ("Good morning Bodhi..." for briefings).
+- He types fast with typos: read for intent ("bios" on videos = the video captions).
+- **No lazy swaps.** Never use an easier option (e.g. a random sound) because the right one was hard to find. Find it, or say plainly it's blocked.
+- **Be independent:** if Claude can do a step (Chrome on his PC, Remote Control), do it. Only hand him what truly needs him (sign-in, passwords).
+- **Usage:** be frugal (hit 95% session / 76% weekly on 6 Dec). No duplicate threads, no subagents. Long thread → new thread with summary, old one renamed "DELETE: ..." and resolved.
+- **Repo:** commit every working artifact to `main` immediately, clear messages, organised folders + READMEs, keep this file and `TEAM.md` current. Free tools only (no ElevenLabs).
 
 ## 1. The goal
+- Grow @xnqds (personal/creator account, ~880-1k followers, old Sept 2026 trading clips) to **monetisation**: Creator Rewards = 10k followers + 100k views in 30 days, original videos over 60 s.
+- **Owner target (6 Dec):** a video ready for **every day up to Christmas (25 Dec)**, hoping for **~10k followers** by then. Make as many as possible, all through the rules + Reviewer gate.
+- Loop: make → Reviewer gate → auto-schedule → measure 24 h/48 h → double down on winners, drop losers.
+- Output must be "exactly like the references or better".
 
-Grow an existing TikTok account (~1k followers, faceless motivation / money / self-improvement niche) to **monetization** (TikTok Creator Rewards: 10k followers + 100k views in 30 days, videos must be original and over 60 s to earn).
+## 2. How a video is made
+1. **Script** (Scriptwriter): `scripts/<batch>/<id>.json` with hook, lines + `visual`, `facts` with exact sources, short catchy caption, sound, cover. Hook formula from @discplined.mind: "you" + verdict on your life → fake acceptance → one punch flip at 10-25 s → one mechanism → quotable end line. Lengths: 35-55 s growth videos, 61-79 s money explainers. Rules: `scripts/WRITING-RULES.md`.
+2. **Voice** on the owner's PC via Remote Control (Edge TTS is blocked in the cloud): `pipeline/v2/tts2.py` engine=edge → `voice.wav` + `words.json`. **~75% `en-US-AvaMultilingualNeural`, ~25% `en-US-EmmaMultilingualNeural`.** No other voices. Sound human: rate -4%..+8%, pitch ±2 Hz, contractions, varied gaps. Fixes in `pronunciations.json`. See `docs/voices.md`.
+3. **Render** in the cloud: `pipeline/v2/engine.py <id>` (VM_SCALE=1, fonts installed first). **16:9, 1080p60**, dark background, voice-only (no music baked in). Voice at 0.0 s, hook moving in frame 0, word-synced captions never blank while voice plays, continuous motion (no still > 0.8 s, no hard cuts), a diagram per line (others grey, YOU glowing white), giant outline keyword, full-screen punch line. Vary theme (green/mono/red/grey), floor and transition per video.
+4. **Upload copy** < 10 MB (hqdn3d + single-pass x264). Run `reviews/tools/holds.py`. Commit straight away.
+5. **Quality Reviewer** gate (§3). Fix + resubmit until APPROVED.
+6. **Cover** from the one template (§5).
+7. **Upload + schedule** in Studio by the Video Maker (§6).
 
-The loop:
-1. **Make** original faceless videos in the style of the top accounts in the niche.
-2. **Post** them (ideally automatically).
-3. **Measure** views, retention, likes, shares per video.
-4. **Double down** on formats/topics that win, drop what doesn't.
-5. Repeat daily until monetized.
+## 3. Quality Reviewer gate
+- Every finished video is reviewed in **4 passes** (1 fps sheets; hook + ending + scene changes; caption/voice timing + holds + audio; full-res crops) before any verdict. Details: `reviews/README.md`.
+- **APPROVED** needs: score ~8.5/10 (every approval so far is 8.5), no E1-E10 flaw, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.
+- DENIED → fix prompt to Video Maker → resubmit → review again. Repeat until APPROVED. Owner trusts the checker: approved videos are scheduled without his preview.
 
-The owner wants output "exactly like the references or better".
+## 4. Sounds (owner, strict, 6 Dec 16:12)
+- **Only** sounds from the researched list: `research/sounds/README.md` (21 sounds verified in Studio's picker) + `references/sounds.md` (Shazam of the owner's reference clips). Never random or "close enough".
+- **Instrumental only, no singing.** Avoid Tuesday (Burak Yeter feat. Danelle Sandoval) and After Dark (Mr.Kitty); listen to anything else before use.
+- Volumes: voice 0 dB; bed ~-20 to -22 dB (8-10%); hype phonk ~-15 dB (15-20%). Studio clips are 1:00: for videos > 60 s use Inspiring Violins (3:51) or the phone app.
+- Don't repeat a sound on back-to-back posts; land a swell on the punch line; log it in `analytics/tracker.csv`.
+- **To fix:** o01 (Interstellar, Leonardo Travensoli) and o06 (The Champion, Lux-Inspira) used off-list sounds; b05 uses Tuesday (vocals). Swap to listed sounds. **To find:** Golden Eyes (MBK Killa Tre) — not in Studio's picker, try the phone app; also particles (velours), Dunkin (Hoper Lopez).
 
-## 2. The style (what we're copying)
+## 5. Covers, captions, profile
+- **One consistent dark cover template for every video** (owner 6 Dec; overrides "every cover different"): greyscale still + giant white mono hero + emerald rule + "NO. NN" (posting order). `covers/template.py`. Never "AI slop" (pills, rounded boxes, centred bold headlines, glowing text).
+- **Captions:** one short catchy line + 3-5 hashtags, no paragraphs.
+- **Profile:** remove the bio; restore the owner's ORIGINAL profile picture (our `brand/pfp-xnqds.png` must go; no copy of the original is in the repo). Owner wants a dark-themed banner if TikTok allows one. Nothing may hint at how videos are made.
 
-Faceless videos on a **black background** with **glowing white line-art / stick-figure animation**, one accent colour (gold), **bold captions synced to a deep AI voiceover**, and a **slowed phonk** or emotive trending sound underneath.
-See `references/` for examples and `research/competitor-report.md` for the full breakdown.
+## 6. Posting rules
+- **Auto-schedule (owner 6 Dec 13:56):** every APPROVED video is uploaded and scheduled without asking, but only when fully finished: caption + hashtags, template cover, AI-generated label on, Everyone, 1080p60 < 10 MB, listed sound. Rule file: `posting/AUTO-SCHEDULE.md`.
+- **1 per day** on the next free day, times rotating **20:00 / 17:00 / 23:00 UK** (time test; global peak, not follower peak). 2/day only if views hold, max 3/day.
+- **Quality over quota:** skip a day rather than post something not ready.
+- **No reposts**, even slightly changed. Same script twice only if visibly very different (2D vs 3D). Never post the old pre-fix drafts. **2D only** for now.
+- Log in `posting/test-schedule.md` + `analytics/tracker.csv`, screenshot to `posting/screenshots/`.
+- How: Remote Control on the PC drives Chrome → TikTok Studio, **one page at a time** (bulk fetches got us blocked once).
+- Week 1 (6-12 Dec) = **explore** (vary type, style, colours, animation, time). Weekly deep analysis **Sat 12 Dec 10:00 UK**.
 
-## 3. What has been done (timeline)
+## 7. Limits
+- Owner's PC: GTX 1060, driver crashes (0x116). **No rendering on the PC** until he says it's fixed (PC Fixer thread). Use it for voices, Chrome, uploads.
+- Cloud: 4 cores, CPU only (~9-10 min per 60 s video at 1080p60); kills background jobs when idle. Blocked: HuggingFace, Edge TTS, ElevenLabs, Whisper downloads, Shazam, TikTok.
+- 3D (Blender) paused; improves in the background in Richard-style neon outlines, shown only when it's the best possible and APPROVED.
 
-| Date (2026) | What happened |
-|---|---|
-| Dec 1 | Owner uploaded 23 reference clips (`references/`). Analysed them: all same style, 34-88 s. Built **pipeline v1** (`pipeline/v1/`): Kokoro TTS voice + synthesized music/SFX + pycairo stick-figure renderer + ffmpeg, 9:16, 61 s. Made `videos/ours/sample-01-war-for-attention.mp4`. |
-| Dec 3 | Owner's feedback: the synthesized music sounds like "AI slop"; references use real TikTok sounds. |
-| Dec 4 | Ran Shazam (from owner's PC, cloud is blocked) on 15 references: all identified, mostly slowed phonk. See `references/sounds.md`. |
-| Dec 4 | Competitor research on 8 accounts: 390 videos' stats, 48 top/worst videos downloaded, frame-by-frame analysis, transcripts, sound ID. See `research/`. |
-| Dec 5 | Built **pipeline v2** (`pipeline/v2/`): 16:9, voice-only export. Made two test videos: `test-02-ten-dollars-a-day.mp4` (62 s calm explainer, cryothum style) and `test-03-your-year.mp4` (24 s hype, noaudiences style). Posting notes in `videos/posting-notes.md`. |
-| Dec 5 | Created this repo with everything in it. |
-| Dec 5 | Owner: Kokoro voice is flat/boring and mispronounced "live". Switched to **free Microsoft Edge neural voices** (`tts2.py --engine edge`, generated on the owner's PC since the cloud can't reach Edge) + `pronunciations.json`. Re-rendered all 5 test videos. |
-| Dec 5 | Poster: made `posting/` (5-day test schedule at 19:30 UK, auto-posting research). |
-| Dec 5 | Owner decided: **no ElevenLabs** (stay on free Kokoro voice); Claude picks the account type (personal/creator); **test 5 styles**. Made styles 3-5 (`videos/ours/style3..5`), added 9:16 support to the engine for the vertical style. |
-| Dec 5 | Scriptwriter wrote **batch 02**: 10 scripts (2 per style, Emma voice, explainers 64-78 s) in `scripts/batch-02/`, ready for the Video Maker. |
-| Dec 5 | Scriptwriter wrote the **overnight batch** (`scripts/overnight/` o01-o11) from the Dec 5 trend sweep: explainers + people/emotion stories, no split-screen or 2027 hype. batch-02 hype/insult scripts now count as stale. |
-
-## 4. Decisions made (and why)
-
-- **No reposts (owner, 2026-12-06).** Never post the same video twice, even slightly changed, because TikTok flags it as spam and cuts its views. The same script may only go out twice if the versions look clearly different (e.g. one 2D, one 3D). For now only 2D is made and posted. The o09-3d draft is NOT posted. 3D keeps improving in the background and reaches the owner only once it's the best we can do and the Quality Reviewer has approved it.
-- **Quality gate (owner, 2026-12-06).** Every video passes the Quality Reviewer (reviews/) before it goes into drafts. If it's denied, it's fixed and resubmitted until it's approved.
-- **Never post to fill a slot (owner, 2026-12-06).** Post only videos that passed every check and are genuinely ready. If none is ready, skip the day.
-- **Posting plan (owner, 2026-12-06).** Post every approved video this week, 1-2 a day, at varied UK times (morning/afternoon/evening) and in mixed colour themes. Log each post in analytics/tracker.csv. Run one big analysis at the end of the week.
-- **Original videos only.** Never repost the reference clips: copyright strikes, and Creator Rewards disqualifies unoriginal content.
-- **16:9 landscape on black, not 9:16.** 39 of 48 top competitor videos are 16:9; the vertical ones mostly flopped (except richardknows22). `_.anti_cheat._` went from 1-4k to 150k-690k views by switching to 16:9.
-- **No synthesized music.** Owner rejected it. Export **voice-only**, then add a trending sound in TikTok's sound picker when posting (copyrighted tracks can't be baked in).
-- **Voice starts at 0.0 s and the hook is on screen, moving, in frame 0.**
-- **Concrete numbers and names beat vague quotes** (lucerum: named facts 100k-350k views vs quotes ~300).
-- **No hard cuts:** continuous animation, morphs, camera moves.
-- **Two formats to test:** calm explainer 60-80 s (cryothum: median 322k views) and short shouty/profane hype 17-31 s (noaudiences, anti_cheat).
-- **Free tools only:** owner declined ElevenLabs. Voice = Microsoft Edge neural voices via edge-tts (free, expressive); Kokoro is the offline fallback only (owner found it flat).
-- **Channel voice (owner pick):** main `en-US-EmmaMultilingualNeural` (#17), backup `en-US-AvaMultilingualNeural` (#16). See `docs/voices.md`.
-- **Pronunciation fixes** go in `pipeline/v2/pronunciations.json` (spoken text only).
-- **Personal (creator) account, not Business:** Business accounts can't use trending sounds.
-- **Test 5 styles** (table in `videos/posting-notes.md`), then double down on the winner.
-
-## 5. Current status
-
-- Pipeline v2 works end to end (~3 min render per video).
-- Five test videos (one per style) are ready but **not yet posted**.
-- Auto-posting: **drafts uploader built** (`posting/tiktok_api/`, official API, inbox drafts only). Waiting on owner to create the TikTok developer app (sandbox) and run `login` on their PC.
-- Owner hasn't given the TikTok handle yet.
-
-## 6. To-do (in order)
-
-1. **Post the 5 style videos**, one a day at 19:30 UK (Sat 5 to Wed 9 Dec), per `posting/test-schedule.md`.
-2. Log each post in `analytics/tracker.csv` and fill stats at 24 h and 48 h (guide + winner/loser rules in `analytics/README.md`).
-3. Pick the winning format and make a batch (5-10) in that style. Topic ideas: cryothum formula "surprising money claim -> Most people believe... -> Imagine someone who... -> one-line lesson".
-4. **Set up auto-posting.** See `posting/auto-posting-options.md`. Fully automatic posting can't add trending sounds, so the plan is: test TikTok Studio desktop scheduling, then the Content Posting API inbox upload (`video.upload`, video lands in TikTok, owner adds sound + posts). Direct post needs an audit TikTok is likely to refuse. **Status 5 Dec:** uploader script done (`posting/tiktok_api/tiktok_drafts.py`); owner is setting up the developer app.
-5. **Analytics loop:** `analytics/track.py pull` (yt-dlp) + TikTok Studio watch time, then `score`; double down per `analytics/README.md`.
-6. Post daily (top accounts post 1-3/day).
-7. Optional upgrades: ElevenLabs voice; a recurring character (richardknows22 style); more scene primitives in `pipeline/v2/engine.py`.
-
-## 7. Repo map
-
+## 8. Repo map
 | Path | What |
 |---|---|
-| `HANDOFF.md` | This file. |
-| `TEAM.md` | Team roles (who owns what). |
-| `README.md` | Setup and how to render a video. |
-| `scripts/` | Video scripts (Scriptwriter). Latest: `scripts/batch-02/`. |
-| `pipeline/v2/` | **Current renderer** (16:9, voice-only). |
-| `pipeline/v1/` | Old 9:16 renderer with synth music (kept for scene primitives). |
-| `videos/ours/` | Videos we made. `videos/posting-notes.md` = captions, hashtags, sounds. |
-| `posting/` | Post Scheduler role: test schedule (UK times, captions, hashtags, sounds), auto-posting options, `tiktok_api/` drafts uploader. |
-| `references/` | The owner's reference clips (other creators' videos, for study only, never repost), Shazam results, sound-ID clips. |
-| `research/` | Researcher role. **`research/style-guide.md` = visual/audio spec for every video.** Also competitor research: report, stats CSV, transcripts, downloaded top/worst videos with frames, contact sheets. |
-| `brand/` | Profile picture + bio. |
-| `covers/` | Cover Designer role: series cover images (`make_cover.py`, `covers.json`, `out/`). |
-| `analytics/` | Posted-video tracker, stats puller/scorer, weekly analytics bot (`bot.py`, trend chart `trend.svg`, `report.md`), winner/loser and spam/drop rules. |
-| `docs/pipeline-notes.md` | Tooling constraints and environment notes. |
+| `TEAM.md` | Roles, owners, threads. |
+| `scripts/` | Scripts (overnight o01-o11, batch-04 b01-b06, hook-tests). |
+| `pipeline/v2/` | Current renderer (engine.py, kit.py, stage.py, tts2.py, fonts). `pipeline/blender/` = 3D. |
+| `videos/ours/` | Our videos by batch. |
+| `reviews/` | Quality Reviewer verdicts + tools. |
+| `covers/`, `brand/` | Cover template + outputs, profile assets. |
+| `posting/` | Schedule, auto-schedule rule, screenshots, API uploader. |
+| `analytics/` | Tracker, scorer, weekly bot. |
+| `research/` | Style guide, deep dive, competitors, accounts, trends, sounds, covers, 3D. |
+| `references/` | Owner's reference clips (study only, never repost) + Shazam sounds. |
+| `docs/` | Voices, pipeline notes. |
 
-## 8. Gotchas
+---
+# Work log (dated, older entries may be superseded by §0-8)
 
-- Claude's cloud sandbox can't reach HuggingFace, edge-tts, ElevenLabs, Shazam or TikTok; it used the owner's Windows PC (`C:\repo\tikok auto account`) for Shazam and yt-dlp. On a normal PC everything works.
-- Kokoro model files (~350 MB) aren't in the repo; the README has download links.
-- Nobody (human or bot) should log into TikTok on the owner's behalf without asking.
+## Earlier history (Dec 1-5)
+- Dec 1: 23 reference clips; pipeline v1 (9:16, synth music) → owner called the music "AI slop".
+- Dec 4: Shazam of references (slowed phonk); competitor research on 8 accounts (390 videos) → switch to 16:9.
+- Dec 5: pipeline v2 (16:9, voice-only); Edge voices replace Kokoro; repo created; 5 style tests; batch 02; overnight batch o01-o11; posting via Studio drafts in Chrome.
 
 ## 2026-12-05 · Batch 02 rendered
 - Owner: only Emma (main) and Ava (backup) voices; lineup round 2 rejected.
@@ -204,3 +187,7 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 - 13:32 UK update (old Video Maker thread, handing over): o06 r4 is on main (b1c0c49) and was sent to the OLD Quality Reviewer thread. Resend it to "Quality Reviewer: review queue" if that thread hasn't picked it up. Posting time is set to 21:00 UK (posting/test-schedule.md). The PC Remote Control is scheduling o01 (Mon 7) and b01 (Tue 8) and reports when it's done. b02 r2 is on main, not reviewed yet.
 
 - 14:05 UK (Video Maker, new thread): **AUTO-SCHEDULE RULE (owner)**: every Reviewer-APPROVED video gets uploaded fully finished (caption, unique cover, AI label, best-fit researched sound) and scheduled by the Video Maker, 1/day from Wed 9 Dec, times rotating 20:00/17:00/23:00 UK. Details: posting/AUTO-SCHEDULE.md. Engine now: per-line "split" chunk overrides in script.json, chunks <0.7 s merge, stronger idle drift, punch push-in. Render: pipeline/v2/render_upload.sh <id> <dest> (~7 min per 50 s video when nothing else runs).
+
+## 2026-12-06 18:45 UK · Repo Updater: memory + handoff rewrite
+- Owner (16:12) asked for far more detailed memory. Rewrote HANDOFF §0-8 and TEAM.md; project memory split into 13 topic files.
+- New owner rules captured: researched instrumental sounds only; one dark cover template; short catchy captions; bio removed + original pfp back; dark banner if possible; a video every day to Christmas, ~10k followers.

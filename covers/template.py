@@ -1,0 +1,38 @@
+"""THE cover template (owner 2026-12-06): one look on every video so the grid reads as one series.
+Greyscale film still from the video + giant white mono hero (number or 1-2 words) + one emerald rule,
+small mono label above, small mono sub below, "NO. NN" series mark top-left. Only text/number/still change.
+No pills, no rounded shapes. Edit VIDEOS, then: python covers/template.py  (writes covers_template.json + out/<id>.png)"""
+import json, os, subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+G = [0x2B, 0xD9, 0x7C]
+
+def entry(n, vid, still, crop, label, hero, sub, dim=.25):
+    items = [{"text": "NO. %02d" % n, "x": 64, "y": 300, "size": 24, "track": 6, "col": "green"},
+             {"text": label, "x": 52, "y": 520, "size": 28, "track": 5, "col": "white", "fit": 980}]
+    size = min(440, 990 / (0.6 * max(len(h) for h in hero)))
+    y = 566 + .73 * size
+    for h in hero:
+        items.append({"text": h, "x": 40, "y": round(y), "size": round(size), "weight": "xbold", "col": "white", "fit": 990}); y += size * .98
+    y = y - size * .98 + 60
+    items.append({"kind": "line", "x0": 52, "x1": 252, "y": round(y), "col": "green", "a": 1})
+    items.append({"text": sub, "x": 52, "y": round(y + 50), "size": 24, "track": 3, "col": "grey", "fit": 980})
+    return {"id": vid, "frame": f"covers/stills/{still}", "crop": dict(crop, grey=True, dim=dim), "accent": G,
+            "fade_top": 330, "fade_bottom": 1600, "items": items}
+
+VIDEOS = [  # posting order = series number
+ ("o01-credit-card-trap", "o01.png", {"fx": .193, "fy": .82, "px": .62, "py": .9, "h": .95}, "A $5,000 CARD BILL REALLY COSTS", ["$13.7K"], "22% APR, PAYING $100 A MONTH"),
+ ("b01-someone-elses-dream", "b01.png", {"fx": .52, "fy": .83, "px": .5, "py": .9, "h": 1.0}, "YOU'RE BUILDING SOMEONE ELSE'S", ["DREAM."], "40 HOURS A WEEK. FOR THEM."),
+ ("o06-two-bosses", "o06.png", {"fx": .713, "fy": .81, "px": .3, "py": .97, "h": .9}, "TWO BOSSES. ONE BAD MONTH.", ["THAT'S", "ON ME."], "THE ONE PEOPLE STAY FOR"),
+ ("o07-who-claps", "o07.png", {"fx": .502, "fy": .825, "px": .5, "py": .97, "h": .9}, "NOT EVERYONE WANTS YOU TO WIN", ["WHO", "CLAPS?"], "WATCH WHO GOES QUIET"),
+ ("b02-twenties-going", "b02.png", {"fx": .27, "fy": .83, "px": .55, "py": .9, "h": 1.0}, "DAYS FROM 25 TO 35", ["3,650"], "YOUR TWENTIES ARE ALREADY GOING"),
+ ("o11-lost-wallets", "o11.png", {"fx": .77, "fy": .8, "px": .5, "py": .9, "h": .75}, "17,000 LOST WALLETS", ["72%"], "CAME BACK WITH $94 INSIDE"),
+ ("b03-same-friends", "b03.png", {"fx": .506, "fy": .83, "px": .5, "py": .9, "h": 1.0}, "YOUR FRIENDS ARE KEEPING YOU THE", ["SAME."], "5 YEARS AGO = NOW", .6),
+ ("o02-retire-number", "o02.png", {"fx": .188, "fy": .82, "px": .62, "py": .9, "h": .95}, "YOUR RETIREMENT NUMBER", ["×25"], "YEARLY SPENDING × 25"),
+ ("b05-house-twice", "b05.png", {"fx": .65, "fy": .83, "px": .5, "py": .95, "h": .8}, "YOU'LL PAY FOR YOUR HOUSE", ["TWICE."], "$300K HOME → $718K PAID"),
+ ("b04-never-ready", "b04.png", {"fx": .33, "fy": .83, "px": .75, "py": .9, "h": 1.0}, "YOU'RE NEVER GOING TO FEEL", ["READY."], "START ANYWAY"),
+]
+
+if __name__ == "__main__":
+    cfg = [entry(i + 1, *v) for i, v in enumerate(VIDEOS)]
+    p = os.path.join(HERE, "covers_template.json"); json.dump(cfg, open(p, "w"), indent=1, ensure_ascii=False)
+    subprocess.run([sys.executable, os.path.join(HERE, "make_cover_v2.py"), p], check=True)

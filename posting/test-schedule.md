@@ -1,14 +1,18 @@
-# LIVE SCHEDULE (set 6 Dec 2026, owner approved: 3 days, 1/day, checker-approved videos only)
+# LIVE SCHEDULE: TIME TEST (set 6 Dec 2026, owner approved: 3 days, 1/day, checker-approved videos only)
 
-**Time: 21:00 UK (GMT) every day.**
-Why: TikTok Studio > Analytics > Followers (last 7 days, 880 followers) shows activity high from about 15:00 to 23:00, with a peak at **22:00** (busiest hour: 4 Dec 22:00). Posting about 1 hour before the peak means the first hour of views lands while most followers are coming online. Top territories: UK 23.8%, US 14.0%, Germany 7.7%, Netherlands 2.5%. At 21:00 GMT it is 16:00 on the US East Coast and 22:00 in Germany/NL, both active.
-Evidence: `posting/screenshots/analytics-followers-2026-12-06.png`.
+**This is a time test: 20:00 / 17:00 / 23:00 UK.** The owner wants the global peak (when the most users worldwide are on, e.g. right after school), not just our followers' peak, and wants to try different times and see what works. Each video goes out at a different slot; compare 24h/48h stats in `analytics/tracker.csv` (post_time_local).
 
-| Day | Date | Time (UK) | Draft | Status |
-|---|---|---|---|---|
-| 1 | Mon 7 Dec | 21:00 | o01 credit card trap (r3, approved 8.5/10), sound Interstellar (Leonardo Travensoli) | **SCHEDULED** (confirmed in Studio) |
-| 2 | Tue 8 Dec | 21:00 | b01 someone else's dream (r3, approved), sound VYZEE (SOPHIE) | scheduling |
-| 3 | Wed 9 Dec | 21:00 | reserved for o06 (re-check in progress) | waiting |
+| Day | Date | Time (UK, GMT) | US East | Why this slot | Video | Sound (-20 dB, voice 0 dB) | Status |
+|---|---|---|---|---|---|---|---|
+| 1 | Sun 6 Dec | **20:00** | 15:00 | US after school + UK evening | o01 credit card trap (r3, 2D, money explainer) | Interstellar (Leonardo Travensoli) | **SCHEDULED** |
+| 2 | Mon 7 Dec | **17:00** | 12:00 | US lunch break + UK after school/work | b01 someone else's dream (r3, 2D, hype) | VYZEE (SOPHIE) | **SCHEDULED** |
+| 3 | Tue 8 Dec | **23:00** | 18:00 | US evening (biggest US block) + UK late night | o06 two bosses (r4, 2D, people story) | The Champion (Lux-Inspira) | **SCHEDULED** |
+
+All three: caption + hashtags, new cover (`covers/out/<id>-<slug>.png`), AI-generated label on, Everyone, 1080p60.
+Caveat: each slot uses a different video/style, so time and content are mixed; treat this as a first signal, not proof.
+Evidence: `posting/screenshots/scheduled-time-test.png` (Studio Posts list, all 3).
+
+Follower data for reference (Studio > Analytics > Followers, 7 days, 880 followers): peak 22:00, high 15:00-23:00; UK 23.8%, US 14.0%, DE 7.7% (`posting/screenshots/analytics-followers-2026-12-06.png`).
 
 ---
 

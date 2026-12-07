@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
 <rect width="960" height="560" fill="#ffffff"/>
 <text x="24" y="32" font-size="19" font-weight="700" fill="#191919">Are our TikToks getting better?</text>
-<text x="24" y="52" font-size="12" fill="#666666">Each dot = one video in post order, measured at 48h. Blue line = median of the last 3 posts. Updated 2026-12-05.</text>
+<text x="24" y="52" font-size="12" fill="#666666">Each dot = one video in post order, measured at 48h. Blue line = median of the last 3 posts. Updated 2026-12-07.</text>
 <text x="24" y="86" font-size="15" font-weight="600" fill="#191919">Views</text>
 <text x="24" y="104" font-size="12" fill="#666666">Trend: not enough posts yet</text>
 <text x="76" y="190.0" font-size="12" fill="#666666">No data yet</text>

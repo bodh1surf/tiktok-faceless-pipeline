@@ -29,6 +29,12 @@ Follower data for reference (Studio > Analytics > Followers, 7 days, 880 followe
 | 10 | Wed 16 Dec | **17:00** | b04 never ready (r3, APPROVED 8.5, 50.6 s, mono) | videos/ours/batch-04/b04-never-ready.mp4 | covers/out/b04-never-ready.png (template NO. 10) | You're never going to feel ready. Start anyway. #discipline #motivation #mindset #selfimprovement #youvsyou | HOPUR - Slowed - cankick & NEVERLOSE, 15% | READY (Tue 15 kept free for o01 if it has to move) |
 | 11 | Thu 17 Dec | **23:00** | b06 phone upgrades (r1, APPROVED 8.5, 67.4 s, grey, money) | videos/ours/batch-04/b06-phone-upgrades.mp4 | covers/out/b06-phone-upgrades.png (template, pending from Cover Designer) | Upgrading your phone every year could cost you $70,000. The maths. #money #iphone #investing #personalfinance #financetips | Cornfield Chase - Hans Zimmer, 8% | READY once template cover exists |
 
+| 12 | Tue 15 Dec | **20:00** | o04 time vs ownership (APPROVED, 69.8 s, grey, money) | videos/ours/overnight/o04-time-vs-ownership.mp4 | covers/out/o04-time-vs-ownership.png | The richest person you know works fewer hours than you. #money #passiveincome #investing #wealth #mindset | Inspiring Violins - D'MICHEL LEB & soul frequency, 10% | QUEUED (Video Maker, batch-05 thread) |
+| 13 | Fri 18 Dec | **20:00** | o03 quiet millionaires (APPROVED, 68.4 s, red, money) | videos/ours/overnight/o03-quiet-millionaires.mp4 | covers/out/o03-quiet-millionaires.png | 79% of millionaires inherited nothing. #millionaire #money #wealth #investing #mindset | Can You Hear The Music - Ludwig Göransson, 10% (phone app if Studio clip < 1:09) | QUEUED |
+| 14 | Sat 19 Dec | **17:00** | o05 coffee myth (r4, APPROVED 8.5, 72.6 s, mono, money) | videos/ours/overnight/o05-coffee-myth.mp4 | covers/out/o05-coffee-myth.png | Your coffee isn't why you're broke. #money #budgeting #personalfinance #saving | Time - Hans Zimmer, 10% (needs full length: phone app if Studio clip is 1:00) | QUEUED |
+| 15 | Sun 20 Dec | **23:00** | o08 200 days (r4, APPROVED 8.5, 63.9 s, mono, people) | videos/ours/overnight/o08-200-days.mp4 | covers/out/o08-200-days.png | You may have ~200 days left with your parents. #parents #family #perspective #mindset | Inspiring Violins - D'MICHEL LEB & soul frequency, 10% | QUEUED |
+| 16-21 | 21-25 Dec + spare | 20:00/17:00/23:00 | batch-05 c01-c06 | renders pending (voices on PC) | template | see scripts/batch-05/cXX.json | see JSON (vocal picks replaced 8 Dec) | SCENES READY, NEEDS VOICES |
+
 ---
 
 # (Earlier plan, superseded)

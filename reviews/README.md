@@ -65,6 +65,7 @@ Raw numbers: `data/`.
 | o07 who-claps | 3 | **APPROVED** | 8.5 | overnight/o07-r3.md |
 | o08 200-days | 1 | DENIED | 6 | overnight/o08.md |
 | o08 200-days | 2 | DENIED | 8 | overnight/o08-r2.md |
+| o08 200-days | 4 | **APPROVED** | 8.5 | overnight/o08-r4.md |
 | o09 go-quiet | 1 | DENIED | 6 | overnight/o09.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |

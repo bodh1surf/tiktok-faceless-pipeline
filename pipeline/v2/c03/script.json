@@ -1,0 +1,123 @@
+{
+ "id": "c03",
+ "slot": "23 Dec (Tue)",
+ "title": "The 1% fee that eats your retirement",
+ "style": "money explainer (61 s+)",
+ "theme": "grey",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "-2%",
+ "pitch": "+0Hz",
+ "words": 163,
+ "facts": "Illustrative: $100,000 lump sum, 7% gross annual return, 30 years. 1% annual fee -> 6% net -> ~$574,349. 0.05% fee (low-cost index fund) -> 6.95% net -> ~$750,626. Difference ~$176,277. Fees compound like returns. Not advice.",
+ "cover": "THE 1% THAT COSTS $176K",
+ "caption": "A 1% fee sounds tiny. Over 30 years it can cost you $176,000. #investing #indexfunds #money #retirement #financetips",
+ "pin": "Do you know what fees you're paying? 👇",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "Einaudi: Experience, add in phone app for 61 s+",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You could be paying someone a hundred and seventy thousand dollars, and never notice.",
+   "cap": "*$176,000* YOU NEVER NOTICE",
+   "word": "FEES",
+   "diagram": "glowing jar of savings with a tiny hidden straw draining it",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And that's fine. Investing is complicated. You let a professional handle it.",
+   "cap": "LET A *PRO* HANDLE IT",
+   "word": "TRUST",
+   "diagram": "grey figure in a suit holding a folder; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "They charge one percent a year. One percent sounds like nothing.",
+   "cap": "*1%* A YEAR",
+   "word": "1%",
+   "diagram": "tiny 1% label, barely visible",
+   "gap": 0.5
+  },
+  {
+   "scene": "s04",
+   "text": "Imagine someone who invests one hundred thousand dollars for thirty years.",
+   "cap": "*$100,000* FOR *30 YEARS*",
+   "word": "$100K",
+   "diagram": "jar labelled $100,000, timeline 30 years"
+  },
+  {
+   "scene": "s05",
+   "text": "The market returns seven percent a year, on average.",
+   "cap": "*7%* A YEAR",
+   "word": "7%",
+   "diagram": "line chart rising"
+  },
+  {
+   "scene": "s06",
+   "text": "With a one percent fee, they end up with about five hundred and seventy four thousand.",
+   "cap": "1% FEE: *$574,000*",
+   "word": "$574K",
+   "diagram": "counter rolls to $574,349",
+   "gap": 0.5
+  },
+  {
+   "scene": "s07",
+   "text": "Now, the same money, in a low cost index fund, charging point zero five percent.",
+   "cap": "*0.05%* FEE",
+   "word": "0.05%",
+   "diagram": "second jar beside the first, fee label almost invisible"
+  },
+  {
+   "scene": "s08",
+   "text": "That one ends up at about seven hundred and fifty thousand.",
+   "cap": "*$750,000*",
+   "word": "$750K",
+   "diagram": "second counter rolls past the first to $750,626",
+   "gap": 0.6
+  },
+  {
+   "scene": "s09",
+   "text": "Same money. Same market. A hundred and seventy six thousand dollars, gone to fees.",
+   "cap": "*$176,000* GONE",
+   "word": "GONE",
+   "diagram": "gap between the jars fills red",
+   "gap": 0.6
+  },
+  {
+   "scene": "s10",
+   "text": "So why did nobody ever show you this number?",
+   "cap": "WHY DID NOBODY *SHOW YOU?*",
+   "word": "WHY",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s11",
+   "text": "Because fees compound, just like returns. Every year, they take one percent of a bigger pile.",
+   "cap": "FEES *COMPOUND* TOO",
+   "word": "COMPOUND",
+   "diagram": "straw gets thicker as the jar grows"
+  },
+  {
+   "scene": "s12",
+   "text": "Check what you pay. It's in your account, usually called the expense ratio.",
+   "cap": "CHECK THE *EXPENSE RATIO*",
+   "word": "CHECK",
+   "diagram": "magnifying glass over a statement line",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "text": "The smallest number on your statement, can be the most expensive one.",
+   "cap": "THE *MOST EXPENSIVE* NUMBER",
+   "word": "SMALL",
+   "diagram": "tiny 1% grows huge behind the scene"
+  }
+ ],
+ "floor": "horizon",
+ "transition": "zoom"
+}

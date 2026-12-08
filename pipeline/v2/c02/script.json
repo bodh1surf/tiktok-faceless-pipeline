@@ -1,0 +1,139 @@
+{
+ "id": "c02",
+ "slot": "22 Dec (Mon)",
+ "title": "What your hourly pay really is",
+ "style": "money explainer (61 s+)",
+ "theme": "mono",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "words": 171,
+ "facts": "Illustrative: $50,000 / 2,080 h (40 h x 52) = $24.04/h. Add 1 h/day commute (250 workdays = 250 h) + 2 h/week unpaid extra (~100 h) = 2,430 h -> $20.58/h. Assume ~20% total tax -> $40,000 take-home -> $16.46/h. Tax rate varies by country/state.",
+ "cover": "YOU EARN $16/HOUR",
+ "caption": "You think you earn $24 an hour. Do the real maths. #money #salary #work #personalfinance #career",
+ "pin": "What's your real hourly rate? 👇",
+ "sound": "particles (super slowed)",
+ "backup": "Golden Eyes (slowed)",
+ "volume": "8-12%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You probably get paid a lot less than you think.",
+   "cap": "PAID *LESS* THAN YOU THINK",
+   "word": "LESS",
+   "diagram": "payslip with a big number; a shadow number behind it, smaller",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And that's fine. You've got a salary. It's steady. It pays the bills.",
+   "cap": "IT *PAYS THE BILLS*",
+   "word": "STEADY",
+   "diagram": "pay cheque card, bills icons ticked; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Say it's fifty thousand dollars a year. Forty hours a week.",
+   "cap": "*$50,000* A YEAR",
+   "word": "$50K",
+   "diagram": "salary card $50,000 · 40 H/WEEK"
+  },
+  {
+   "scene": "s04",
+   "text": "That works out at about twenty four dollars an hour. Not bad.",
+   "cap": "*$24* AN HOUR",
+   "word": "$24",
+   "diagram": "clock with $24 label",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "But you don't just work forty hours, do you?",
+   "cap": "NOT JUST *40 HOURS*",
+   "word": "HOURS",
+   "diagram": "clock hands keep spinning past 5 pm",
+   "gap": 0.5
+  },
+  {
+   "scene": "s06",
+   "text": "There's an hour a day getting there, and back. That's two hundred and fifty hours a year.",
+   "cap": "COMMUTE: *250 HOURS*",
+   "word": "COMMUTE",
+   "diagram": "line-art car on a loop road, hour counter ticking"
+  },
+  {
+   "scene": "s07",
+   "text": "Then the emails at night, the extra half hour here and there. Another hundred hours.",
+   "cap": "UNPAID: *100 HOURS*",
+   "word": "EMAILS",
+   "diagram": "phone with late-night notification cards"
+  },
+  {
+   "scene": "s08",
+   "text": "Now your twenty four dollars is closer to twenty.",
+   "cap": "CLOSER TO *$20*",
+   "word": "$20",
+   "diagram": "$24 label slides down to $20",
+   "gap": 0.5
+  },
+  {
+   "scene": "s09",
+   "text": "Then take out tax. Say twenty percent.",
+   "cap": "MINUS *20%* TAX",
+   "word": "TAX",
+   "diagram": "red slice cut from the payslip",
+   "gap": 0.4
+  },
+  {
+   "scene": "s10",
+   "text": "Your real pay is about sixteen dollars an hour.",
+   "cap": "REAL PAY: *$16* AN HOUR",
+   "word": "$16",
+   "diagram": "big $16 in white, $24 crossed out in grey",
+   "gap": 0.7
+  },
+  {
+   "scene": "s11",
+   "text": "So why are you spending like you earn twenty four?",
+   "cap": "WHY SPEND LIKE YOU EARN *$24?*",
+   "word": "WHY",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s12",
+   "text": "Here's a trick. Before you buy something, divide the price by your real hourly pay.",
+   "cap": "PRICE ÷ *REAL PAY*",
+   "word": "DIVIDE",
+   "diagram": "price tag ÷ $16 = hours"
+  },
+  {
+   "scene": "s13",
+   "text": "A hundred and sixty dollar pair of shoes? That's ten hours of your life.",
+   "cap": "$160 SHOES = *10 HOURS*",
+   "word": "10 HOURS",
+   "diagram": "shoes on a scale balanced by ten clocks",
+   "gap": 0.5
+  },
+  {
+   "scene": "s14",
+   "text": "Still worth it? Sometimes, yes. But now you're choosing.",
+   "cap": "NOW YOU'RE *CHOOSING*",
+   "word": "CHOOSE",
+   "diagram": "figure stands at a fork, glowing",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "text": "You don't spend money. You spend hours. Spend them on purpose.",
+   "cap": "YOU SPEND *HOURS.*",
+   "word": "PURPOSE",
+   "diagram": "hourglass with coins instead of sand"
+  }
+ ],
+ "floor": "grid",
+ "transition": "slide"
+}

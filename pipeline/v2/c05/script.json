@@ -1,0 +1,100 @@
+{
+ "id": "c05",
+ "slot": "25 Dec (Thu, Christmas Day)",
+ "title": "You got your money habits from your parents",
+ "style": "growth/people (35-55 s)",
+ "theme": "red",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+2%",
+ "pitch": "+0Hz",
+ "words": 134,
+ "facts": "Whitebread & Bingham, University of Cambridge (2013), 'Habit formation and learning in young children', for the UK Money Advice Service: children's money habits are formed by around age 7.",
+ "cover": "YOUR PARENTS' MONEY",
+ "caption": "Your money habits were set by age 7. Here's how to break the cycle. #money #parents #mindset #personalfinance #habits",
+ "pin": "What money habit did you get from your parents? 👇",
+ "sound": "Golden Eyes (slowed)",
+ "backup": "Inspiring Violins (D'MICHEL LEB)",
+ "volume": "10-15%",
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "You're spending money exactly like your parents did. And you don't even know it.",
+   "cap": "YOU SPEND LIKE *YOUR PARENTS*",
+   "word": "PARENTS",
+   "diagram": "your glowing figure, two grey parent figures behind casting the same shadow",
+   "gap": 0.4
+  },
+  {
+   "scene": "s02",
+   "text": "And that's fine. They did their best. They kept a roof over your head.",
+   "cap": "THEY DID *THEIR BEST*",
+   "word": "ROOF",
+   "diagram": "line-art house; tag THAT'S FINE",
+   "gap": 0.5
+  },
+  {
+   "scene": "s03",
+   "text": "Researchers at Cambridge found most of our money habits are set by about age seven.",
+   "cap": "SET BY *AGE 7*",
+   "word": "AGE 7",
+   "diagram": "small child figure, money icons orbiting; label AGE 7"
+  },
+  {
+   "scene": "s04",
+   "text": "Before you ever had a bank account, you were watching.",
+   "cap": "YOU WERE *WATCHING*",
+   "word": "WATCH",
+   "diagram": "child figure watching from a doorway",
+   "gap": 0.5
+  },
+  {
+   "scene": "s05",
+   "text": "If money meant stress and arguments, you learned that. If it meant just spend it, you learned that too.",
+   "cap": "STRESS. *ARGUMENTS.* SPEND IT.",
+   "word": "LEARNED",
+   "diagram": "three cards: STRESS, ARGUMENTS, SPEND IT"
+  },
+  {
+   "scene": "s06",
+   "text": "Then why are you surprised you're getting the same results?",
+   "cap": "WHY ARE YOU SURPRISED BY *THE SAME RESULTS?*",
+   "word": "SAME",
+   "diagram": "full-screen text only, no visuals",
+   "gap": 0.8,
+   "punch": true
+  },
+  {
+   "scene": "s07",
+   "text": "It's not your fault. But it is your job now.",
+   "cap": "NOT YOUR FAULT. *YOUR JOB.*",
+   "word": "JOB",
+   "diagram": "shadow behind you starts to separate",
+   "gap": 0.6
+  },
+  {
+   "scene": "s08",
+   "text": "Notice the habit. Ask where it came from. Then choose a different one.",
+   "cap": "NOTICE. ASK. *CHOOSE.*",
+   "word": "CHOOSE",
+   "diagram": "three steps light up one by one"
+  },
+  {
+   "scene": "s09",
+   "text": "Somewhere, a kid is going to watch you, the same way you watched them.",
+   "cap": "SOMEONE IS *WATCHING YOU*",
+   "word": "NEXT",
+   "diagram": "small figure in a doorway watching your glowing figure",
+   "gap": 0.5
+  },
+  {
+   "scene": "end",
+   "text": "You can't choose the habits you were given. You can choose the ones you give.",
+   "cap": "CHOOSE THE ONES *YOU GIVE.*",
+   "word": "GIVE",
+   "diagram": "your figure hands a glowing coin to the small figure"
+  }
+ ],
+ "floor": "horizon",
+ "transition": "wipe"
+}

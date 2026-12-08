@@ -5,4 +5,5 @@ Each sweep: live check of competitor profiles (recent views), new trends and sou
 
 | Sweep | Headline |
 |---|---|
+| [2026-12-08](2026-12-08.md) | Web-only (PC off). New fit: "nobody else is locked in, except me" trend; earlier stale flags stand |
 | [2026-12-05](2026-12-05.md) | Plain "same salary" splits and "2027 lock in" hype are cooling; calm explainer still works; people/emotion stories and vote-in-comments serials rising |

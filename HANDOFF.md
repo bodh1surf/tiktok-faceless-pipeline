@@ -191,3 +191,6 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 ## 2026-12-06 18:45 UK · Repo Updater: memory + handoff rewrite
 - Owner (16:12) asked for far more detailed memory. Rewrote HANDOFF §0-8 and TEAM.md; project memory split into 13 topic files.
 - New owner rules captured: researched instrumental sounds only; one dark cover template; short catchy captions; bio removed + original pfp back; dark banner if possible; a video every day to Christmas, ~10k followers.
+
+## 2026-12-08 · Researcher: trend sweep
+- `research/trends/2026-12-08.md` (web only; Chrome offline). New trend that fits us: "In this town, nobody else is locked in… except me" (grey crowd vs glowing YOU). The 5 Dec stale flags stand.

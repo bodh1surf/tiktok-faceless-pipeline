@@ -68,6 +68,7 @@ Raw numbers: `data/`.
 | o08 200-days | 4 | **APPROVED** | 8.5 | overnight/o08-r4.md |
 | o09 go-quiet | 1 | DENIED | 6 | overnight/o09.md |
 | o09 go-quiet | 2 | DENIED | 8.0 | overnight/o09-r2.md |
+| o09 go-quiet | 3 | APPROVED | 8.5 | overnight/o09-r3.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

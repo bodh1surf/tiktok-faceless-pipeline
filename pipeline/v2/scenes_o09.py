@@ -1,6 +1,7 @@
 """o09 'Stop telling people your plans' (hype, no swearing). Script: scripts/overnight/o09.json.
 Fact: Gollwitzer et al. 2009 (Psych. Science) study 2/4: committed students whose goal was noticed worked ~28 min vs ~39 min when unnoticed; they quit sooner but felt closer to the goal."""
 from stage import *
+LT = (0.902, 0.902, 0.902)   # Reviewer o09 r2: diagram labels #E6E6E6, >= 34 px
 
 def hook_stage(ctx, u, t, a=1., cross_p=0.):
     floor(ctx, t); you(ctx, 620, t, mix(POINT, STAND, cross_p))
@@ -29,20 +30,20 @@ def sc_s03(ctx, u, d, t):
 def sc_s04(ctx, u, d, t):
     floor(ctx, t, .7); icon(ctx, 'brain', 520, 640, 2.6, 1, ACC)
     rays(ctx, 520, 600, .5 * eo(seg(u, 0, .6)), t)
-    bar(ctx, 860, 480, 760, 50, eio(seg(u, .1, d * .5)), ACC, 'FEELS LIKE PROGRESS', 1, '100%')
-    bar(ctx, 860, 660, 760, 50, 0, RED, 'WORK DONE', 1, '0%')
+    bar(ctx, 860, 480, 760, 50, eio(seg(u, .1, d * .5)), ACC, '', 1, '100%'); lab(ctx, 'FEELS LIKE PROGRESS', 1240, 455, 1, LT, 24)
+    bar(ctx, 860, 660, 760, 50, 0, RED, '', 1, '0%'); lab(ctx, 'WORK DONE', 1240, 635, 1, LT, 24)
 
 def timer_bar(ctx, y, mins, p, col, labl, a=1.):
     w = 1100 * mins / 39 * p
     rrect(ctx, 520, y, 1100, 70, 14); rgba(ctx, WHITE, .08 * a); ctx.fill()
     if w > 2: rrect(ctx, 520, y, w, 70, 14); rgba(ctx, col, .9 * a); ctx.fill()
-    lab(ctx, labl, 520 + 80, y - 26, a, col, 20)
+    lab(ctx, labl, 520 + 80, y - 26, a, LT, 24)
     big(ctx, f'{mins * p:.0f} MIN', 520 + max(w, 200) + 100, y + 56, 56, WHITE, a * eo(p * 4))
 
 def sc_s05(ctx, u, d, t):
     floor(ctx, t, .6); clock(ctx, 300, 620, 100, t * 2, 1, WHITE)
     timer_bar(ctx, 480, 28, eio(seg(u, d * .3, d * .9)), RED, 'GOAL NOTICED BY OTHERS')
-    lab(ctx, 'STUDY · 2009', CX, 400, 1, WHITE, 18)
+    lab(ctx, 'STUDY · 2009', CX, 350, 1, WHITE, 18)
 
 def sc_s06(ctx, u, d, t):
     floor(ctx, t, .6); clock(ctx, 300, 620, 100, t * 2, 1, ACC)
@@ -65,8 +66,8 @@ def sc_s08(ctx, u, d, t):
 
 def sc_s09(ctx, u, d, t):
     floor(ctx, t, .7); p = eio(seg(u, .1, d * .8))
-    bar(ctx, 560, 480, 900, 54, .2 + .8 * p, WHITE, 'TALKING', 1)
-    bar(ctx, 560, 660, 900, 54, .8 * (1 - p), ACC, 'DOING', 1)
+    bar(ctx, 560, 480, 900, 54, .2 + .8 * p, WHITE, '', 1); lab(ctx, 'TALKING', 1010, 455, 1, LT, 24)
+    bar(ctx, 560, 660, 900, 54, .8 * (1 - p), ACC, '', 1); lab(ctx, 'DOING', 1010, 635, 1, LT, 24)
     you(ctx, 330, t, mix(POINT, SHRUG, p), h=240, light=False)
 
 def sc_s10(ctx, u, d, t):

@@ -95,7 +95,8 @@
    "scene": "s10",
    "text": "So go quiet.",
    "cap": "*GO QUIET.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "nocap": true
   },
   {
    "scene": "s11",
@@ -140,7 +141,8 @@
    "scene": "s17",
    "text": "Close your mouth. Open your laptop.",
    "cap": "*CLOSE YOUR MOUTH.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "nocap": true
   },
   {
    "scene": "cta",

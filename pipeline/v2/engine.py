@@ -59,15 +59,17 @@ def rrect(ctx, x, y, w, h, r):
     ctx.new_sub_path(); ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0); ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
     ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi); ctx.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); ctx.close_path()
 
+import builtins as _bi
+POST_TEXT = _bi.__dict__.setdefault('_VM_POST_TEXT', [])   # shared by __main__ and the 'engine' module the scenes import
 def pill(ctx, s, x, y, a=1., size=26, filled=True, col=WHITE):
     if a <= 0: return                  # Reviewer E3 + owner: sharp-corner tag (no rounded pills), >= 30 px text
     size = max(34, size); font(ctx, size); e = ctx.text_extents(s); pw, ph = e.x_advance + size * 1.0, size * 1.6   # Reviewer o03 r2: tag text >= 34 px
     rrect(ctx, x - pw / 2, y - ph / 2, pw, ph, 2)
     if filled:
         rgba(ctx, col, a); ctx.fill(); ctx.move_to(x - e.x_advance / 2, y + size * .36)
-        if .3 * col[0] + .59 * col[1] + .11 * col[2] > .45: ctx.set_source_rgba(.067, .067, .067, a)   # Reviewer o03 r4: light/white/grey fill -> #111 text
-        else: ctx.set_source_rgba(1, 1, 1, a)   # dark accent/red fill -> white text
-        ctx.show_text(s)
+        if .3 * col[0] + .59 * col[1] + .11 * col[2] > .45:   # Reviewer o03 r4 / o05 r3: light fill -> solid #111 text, drawn AFTER the bloom
+            POST_TEXT.append((ctx.get_matrix(), x - e.x_advance / 2, y + size * .36, size, s, a))
+        else: ctx.set_source_rgba(1, 1, 1, a); ctx.show_text(s)   # dark accent/red fill -> white text
     else:
         rgba(ctx, col, a); ctx.set_line_width(3.5); ctx.stroke(); ctx.move_to(x - e.x_advance / 2, y + size * .36); ctx.show_text(s)
     ctx.new_path()
@@ -412,7 +414,7 @@ def giant_word(ctx, w, u, d):
     ctx.set_line_width(3); rgba(ctx, WHITE, a); ctx.stroke(); ctx.restore()
 
 def frame(fi):
-    t = fi / FPS
+    POST_TEXT.clear(); t = fi / FPS
     idx = max(i for i, s in enumerate(SCENES) if s['a'] <= t) if t < TOTAL else len(SCENES) - 1
     sc = SCENES[idx]; u = t - sc['a']
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); ctx = cairo.Context(surf); ctx.set_antialias(cairo.ANTIALIAS_BEST); ctx.scale(SC, SC)
@@ -470,6 +472,13 @@ def frame(fi):
     g1 = np.asarray(img.resize((W // 4, H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((OW, OH), Image.BILINEAR), np.float32)
     g2 = np.asarray(img.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5)).resize((OW, OH), Image.BILINEAR), np.float32)
     out = BG * (1 - a) + rgb + g1 * .75 + g2 * .45
+    if POST_TEXT:   # tag text on light fills, sharp and solid (no glow)
+        ps = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH); pc = cairo.Context(ps); pc.set_antialias(cairo.ANTIALIAS_BEST)
+        for m, tx, ty, size, s, al in POST_TEXT:
+            pc.set_matrix(m); font(pc, size); pc.move_to(tx, ty); pc.set_source_rgba(.067, .067, .067, al); pc.show_text(s)
+        POST_TEXT.clear()
+        pb = np.ndarray((OH, OW, 4), np.uint8, ps.get_data()).astype(np.float32); pa = pb[..., 3:4] / 255.
+        out = out * (1 - pa) + pb[..., [2, 1, 0]]
     out *= cl((TOTAL - t) / FADE_OUT)
     noise = np.random.RandomState(fi).randint(-4, 5, (OH // (2 * SC), OW // (2 * SC), 1)).repeat(2 * SC, 0).repeat(2 * SC, 1).astype(np.float32)
     return np.clip(out + noise, 0, 255).astype(np.uint8).tobytes()

@@ -56,6 +56,7 @@ Raw numbers: `data/`.
 | o04 time-vs-ownership | 3 | **APPROVED** | 8.5 | overnight/o04-r3.md |
 | o05 coffee-myth | 1 | DENIED | 5 | overnight/o05.md |
 | o05 coffee-myth | 2 | DENIED | 7.5 | overnight/o05-r2.md |
+| o05 coffee-myth | 3 | DENIED | 8 | overnight/o05-r3.md |
 | o06 two-bosses | 1 | DENIED | 5 | overnight/o06.md |
 | o06 two-bosses | 2 | DENIED | 8 | overnight/o06-r2.md |
 | o07 who-claps | 1 | DENIED | 5 | overnight/o07.md |

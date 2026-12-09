@@ -201,3 +201,8 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 - In review: o08 r4. Rendering: o09, b02_01, b02_05 (old batch-02 scripts on the new engine; kit.py scenes look sparse, Reviewer may deny). Skipped batch-02: 03/04 (2027 hype), 07/08 (vertical Max), 09/10 (split who-wins).
 - Next: batch-05 scripts c01-c06 (scripts/batch-05/, slots 21-25 Dec + spare) need voices on the PC (Edge TTS, one batch) and new scenes_cXX.py files, then render -> Reviewer -> schedule.
 - 21:40 update: o08 r4 APPROVED (8.5), o05 r4 APPROVED; both need scheduling. o09 rendered (949b2ab) and sent to the Reviewer. b02_01 and b02_05 were NOT rendered (stopped at handover): render them in the new thread with pipeline/v2/render_upload.sh.
+
+## Video Maker status (9 Dec 17:10 UK, thread "Video Maker: batch-05 and scheduling")
+- PAUSED by owner: switching video type to copy the motivxmab style (Researcher studying). All re-render + batch-05 work stopped.
+- Done: c01-c06 scenes (old look) + voices (PC, c676766), regapped in cloud (pipeline/v2/regap.py, 0.2 s gaps, originals *_orig). o09 r3 APPROVED. Engine "look":"v3" (quality-gap fixes) gated per video, only c06 set to v3 (pilot render failed KeyError 'outro', unfinished).
+- Studio: only b02 10, o11 11, b03 12, b05 14 Dec were scheduled (o07 9 Dec and o02 13 Dec never were). Unscheduling those 4 waits on the owner's "yes unschedule" in the thread (PC session needs his own words).

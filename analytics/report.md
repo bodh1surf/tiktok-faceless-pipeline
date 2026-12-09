@@ -1,6 +1,6 @@
 # Weekly analytics report
 
-_Updated 2026-12-07 22:21 by `analytics/bot.py`._
+_Updated 2026-12-09 16:56 by `analytics/bot.py`._
 
 ![trend](trend.svg)
 
@@ -15,6 +15,9 @@ _Updated 2026-12-07 22:21 by `analytics/bot.py`._
 
 ## Styles
 
-No posted videos with stats yet.
+| Style | Posts | Avg signals (of 5) | Median views | Winners | Call |
+|---|---|---|---|---|---|
+| money explainer (2D, r3 approved) | 1 | 1.0 | 243 | 0 | keep testing (needs 2+ posts to judge) |
+|  | 2 | 0.0 | 226 | 0 | DROP or change it (new hook / format) |
 
 Rules: `analytics/README.md` (signals) and the bot section there (spam / drop calls).

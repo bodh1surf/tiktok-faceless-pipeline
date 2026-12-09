@@ -3,4 +3,4 @@
 set -e
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$1/out.mp4"); KB=$(python3 -c "print(int(9.4*8*1024/$DUR-128))")
 ffmpeg -y -v error -i "$1/out.mp4" -vf hqdn3d=2:2:3:3 -c:v libx264 -preset slow -b:v ${KB}k -maxrate $((KB*2))k -bufsize $((KB*2))k -pix_fmt yuv420p -r 60 \
-  -af loudnorm=I=-15:TP=-2.2:LRA=11,aresample=48000 -c:a aac -b:a 128k -movflags +faststart "$2"
+  -af loudnorm=I=-15:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.76:level=false:attack=1 -c:a aac -b:a 128k -movflags +faststart "$2"

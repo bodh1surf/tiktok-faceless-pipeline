@@ -62,18 +62,24 @@ class EdgeTTS:
     def say(self, text):
         """Returns audio and the voice's own word boundaries [(word, start_s, end_s)] (used for exact captions)."""
         path = os.path.join(self.tmp, 'line.mp3')
-        try:   # edge-tts >= 7 only sends word boundaries when asked
-            c = self.edge_tts.Communicate(text, self.voice, rate=self.rate, pitch=self.pitch, boundary='WordBoundary')
-        except TypeError:
-            c = self.edge_tts.Communicate(text, self.voice, rate=self.rate, pitch=self.pitch)
-        self.words = []
         async def run():
+            try:   # edge-tts >= 7 only sends word boundaries when asked
+                c = self.edge_tts.Communicate(text, self.voice, rate=self.rate, pitch=self.pitch, boundary='WordBoundary')
+            except TypeError:
+                c = self.edge_tts.Communicate(text, self.voice, rate=self.rate, pitch=self.pitch)
             with open(path, 'wb') as f:
                 async for ch in c.stream():
                     if ch['type'] == 'audio': f.write(ch['data'])
                     elif ch['type'] == 'WordBoundary':
                         self.words.append((ch['text'], ch['offset'] / 1e7, (ch['offset'] + ch['duration']) / 1e7))
-        self.asyncio.run(run())
+        # The Edge service sometimes returns no audio at random (seen with Andrew, Dec 2026): retry.
+        for attempt in range(6):
+            self.words = []
+            try:
+                self.asyncio.run(run()); break
+            except self.edge_tts.exceptions.NoAudioReceived:
+                if attempt == 5: raise
+                import time; time.sleep(1 + attempt)
         return decode(path)
 
 def main():

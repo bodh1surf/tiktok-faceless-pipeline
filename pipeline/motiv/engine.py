@@ -32,6 +32,8 @@ def eb(x):  # back ease out (pop)
 def lerp(a, b, u): return a + (b - a) * u
 
 # ---------- painter state ----------
+_T = [0.0]
+
 class P:
     c = None        # current cairo context
     glow = False    # True during the glow pass: only glowing things draw
@@ -64,6 +66,7 @@ def pawn_path(x, yf, h, hdx=0.0, hdy=0.0):
 def pawn(x, yf, h, kind='white', a=1.0, hdx=0.0, hdy=0.0, arm=0.0, arm_side=1):
     """kind: you (glowing cyan) | white | grey | dim. arm 0..1 raises a hand."""
     if a <= 0.01: return
+    h *= 1 + 0.018 * math.sin(_T[0] * 3.2 + x * 0.013)   # idle breathing: nothing is ever still
     c = P.c; you = kind == 'you'
     if P.glow and not you: return
     c.save()
@@ -164,7 +167,7 @@ def background(t, camx):
 
 def grid(camx):
     """faint perspective floor grid below the floor line."""
-    c = P.c; vx, vy = 960 - camx * 0.3, 440
+    c = P.c; vx, vy = 960 - camx * 0.3 + 90 * math.sin(_T[0] * 0.7), 440
     for i in range(-14, 15):
         ang = math.atan2(1, i * 0.22); x1 = vx + math.cos(ang) * 2000; y1 = vy + math.sin(ang) * 2000
         g = cairo.LinearGradient(0, FLOOR, 0, H)
@@ -230,7 +233,7 @@ def setup(vdir, mod):
     return total
 
 def draw(t, glow):
-    S = CTX['S']; P.glow = glow; c = P.c
+    S = CTX['S']; P.glow = glow; c = P.c; _T[0] = t
     camx = S.camera_x(t)
     if not glow:
         background(t, camx); grid(camx)

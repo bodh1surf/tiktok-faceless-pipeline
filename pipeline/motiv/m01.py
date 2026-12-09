@@ -98,7 +98,7 @@ def s0(t):
 
 def s0_cam(t):
     tr = wt(0, 'richest'); u = eio(seg(t, 0.3, tr + 0.5))
-    return lerp(1.0, 1.3, u) + 0.02 * seg(t, 0, E(0)), (960, lerp(470, 525, u))
+    return lerp(1.0, 1.3, u) + 0.05 * seg(t, 0, E(0)), (960 - 20 * math.sin(t * 1.1), lerp(470, 525, u) - 8 * math.sin(t * 0.8))
 
 def s1(t):
     s = S(1); tb = wt(1, 'because')
@@ -167,7 +167,7 @@ def gate(x, label, t, t0):
 def s4(t):
     s = S(4)
     pill('+10 YEARS', 960, 225, t, s + 0.03, 36, BLUE_L, glow=True)
-    gate(560, 'JOB', t, wt(4, 'doing')); gate(960, 'WAIT FOR A RAISE', t, wt(4, 'exactly')); gate(1360, 'PAY FULL PRICE', t, wt(4, 'told'))
+    gate(560, 'JOB', t, wt(4, 'class')); gate(960, 'WAIT FOR A RAISE', t, wt(4, 'doing')); gate(1360, 'PAY FULL PRICE', t, wt(4, 'exactly'))
     for i in range(8):
         x = (150 * (t - s) + 270 * i) % 2160 - 120
         pawn(x, FLOOR, 180, 'grey', 1, hdy=-4 * abs(math.sin((t - s) * 5 + i)))
@@ -277,17 +277,17 @@ def s10(t):
         if a <= 0: continue
         latest = i == 2 or t < ts[i + 1]
         a *= 1.0 if latest else 0.5
-        with at(x, 425, k * (1.04 if latest else 1.0)):
+        with at(x, 425, k * (1.04 if latest else 1.0), 0.05 * math.sin(t * 2.2 + i) if latest else 0):
             card(x, 425, 290, 340, a)
-            if i == 0: hourglass(x, 395, a)
+            if i == 0:
+                with at(x, 395, 1.0, math.pi * eio(((t - ts[0]) % 1.6) / 0.5) if (t - ts[0]) % 1.6 < 0.5 else 0): hourglass(x, 395, a)
             elif i == 1: tag(x, 395, a)
             else: text('$', x, 395, 120, BLUE_L, a, 0, glow=True)
             text(labels[i], x, 545, 30, WHITE, a, 0.1)
             qmark(x + 115, 285, 30, a)
 
 def s11(t):
-    s = S(11); tm = wt(11, 'most'); tp = wt(11, 'past'); topn = wt(11, 'it') + 0.05
-    if topn < tp: topn = tp + 0.3
+    s = S(11); tm = wt(11, 'most'); tp = wt(11, 'past'); topn = wt(11, 'straight')
     xs = (380, 700, 1300, 1620)
     for i, x in enumerate(xs):
         k, a = pop(t, s + 0.03 + 0.08 * i)
@@ -327,8 +327,9 @@ def _cam(i, t):
     if i == len(SCENES):    # outro: opening classroom state
         return s0_cam(0.5)
     s, e = S(i), E(i)
-    z = 1.0 + (0.08 if i == 12 else 0.045) * eo(seg(t, s, e + 0.3))
-    return z, (960 - 12 * math.sin(t * 0.7 + i), 470 - 6 * math.sin(t * 0.5 + i))
+    u = seg(t, s - 0.25, e + 0.25); d = 1 if i % 2 else -1
+    z = 1.0 + (0.16 if i == 12 else 0.12) * u
+    return z, (960 + d * 140 * (u - 0.5) - 22 * math.sin(t * 1.3 + i), 470 - 12 * math.sin(t * 0.9 + i))
 
 def _draw(i, t, dx):
     c = P.c; z, (fx, fy) = _cam(i, t)

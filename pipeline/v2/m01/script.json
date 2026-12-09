@@ -13,59 +13,73 @@
  "lines": [
   {
    "text": "The kid who asked why in every lesson is probably going to be the richest one in your class.",
-   "gap": 0.25
+   "gap": 0.25,
+   "caps": "THE KID WHO ASKED *WHY*|IN EVERY LESSON|IS PROBABLY GOING TO BE|THE *RICHEST* ONE|IN YOUR CLASS."
   },
   {
    "text": "Teacher hated it. Because I said so.",
-   "gap": 0.2
+   "gap": 0.2,
+   "caps": "TEACHER *HATED* IT.|\"BECAUSE I *SAID SO*.\""
   },
   {
    "text": "Everyone rolled their eyes.",
-   "gap": 0.2
+   "gap": 0.2,
+   "caps": "EVERYONE ROLLED|THEIR *EYES*."
   },
   {
    "text": "So he stopped asking out loud. But he never stopped asking.",
-   "gap": 0.3
+   "gap": 0.3,
+   "caps": "SO HE STOPPED|ASKING OUT *LOUD*.|BUT HE *NEVER*|STOPPED ASKING."
   },
   {
    "text": "Ten years later, the class is doing exactly what they were told.",
-   "gap": 0.2
+   "gap": 0.2,
+   "caps": "*TEN YEARS* LATER,|THE CLASS IS DOING|EXACTLY WHAT|THEY WERE *TOLD*."
   },
   {
    "text": "And he's asking: why does my boss make more from my work than I do?",
-   "gap": 0.25
+   "gap": 0.25,
+   "caps": "AND HE'S ASKING:|WHY DOES MY *BOSS*|MAKE MORE FROM MY WORK|THAN I DO?"
   },
   {
    "text": "Was he smarter? No. Was he luckier? Not even close.",
-   "gap": 0.25
+   "gap": 0.25,
+   "caps": "WAS HE *SMARTER*?|*NO*.|WAS HE *LUCKIER*?|NOT EVEN *CLOSE*."
   },
   {
    "text": "He just never learned what school trains into you.",
-   "gap": 0.2
+   "gap": 0.2,
+   "caps": "HE JUST NEVER LEARNED|WHAT *SCHOOL*|TRAINS INTO YOU."
   },
   {
    "text": "In school, the right answer gets you a gold star. So you stop asking and start copying.",
-   "gap": 0.25
+   "gap": 0.25,
+   "caps": "IN SCHOOL,|THE RIGHT ANSWER|GETS YOU A *GOLD STAR*.|SO YOU STOP ASKING|AND START *COPYING*."
   },
   {
    "text": "But money doesn't pay you for copying. It pays you for the questions nobody bothered to ask.",
-   "gap": 0.25
+   "gap": 0.25,
+   "caps": "BUT MONEY DOESN'T|PAY YOU FOR COPYING.|IT PAYS YOU FOR|THE *QUESTIONS*|NOBODY BOTHERED TO ASK."
   },
   {
    "text": "Why am I selling my time by the hour? Why does this cost so much? Who's really getting paid?",
-   "gap": 0.25
+   "gap": 0.25,
+   "caps": "WHY AM I SELLING|MY *TIME* BY THE HOUR?|WHY DOES THIS|*COST* SO MUCH?|WHO'S REALLY|GETTING *PAID*?"
   },
   {
    "text": "Every question is a door. Most people walk straight past it.",
-   "gap": 0.25
+   "gap": 0.25,
+   "caps": "EVERY QUESTION|IS A *DOOR*.|MOST PEOPLE WALK|STRAIGHT *PAST* IT."
   },
   {
    "text": "So if you were the annoying kid who asked why, don't stop now.",
-   "gap": 0.3
+   "gap": 0.3,
+   "caps": "SO IF YOU WERE|THE ANNOYING KID|WHO ASKED WHY,|*DON'T STOP* NOW."
   },
   {
    "text": "School paid you for the right answer. Life pays you for the right question.",
-   "gap": 0.3
+   "gap": 0.3,
+   "caps": "SCHOOL PAID YOU|FOR THE RIGHT *ANSWER*.|LIFE PAYS YOU|FOR THE RIGHT *QUESTION*."
   }
  ]
 }

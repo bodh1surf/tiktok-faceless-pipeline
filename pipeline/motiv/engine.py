@@ -240,7 +240,7 @@ def draw(t, glow):
     S.draw_scenes(t)
     c.identity_matrix()
     if glow: c.scale(1 / GS, 1 / GS)
-    draw_caption(t, CTX['caps'], CTX['voice_end'] + S.LOOP_AT + 0.2)
+    if not os.environ.get('NOCAP'): draw_caption(t, CTX['caps'], CTX['voice_end'] + S.LOOP_AT + 0.2)   # NOCAP=1: clean stills for covers
 
 def frame_bytes(i):
     t = i / FPS

@@ -29,3 +29,4 @@ Owned by the **Researcher** role (see `TEAM.md`). Research only: no videos made 
 | `sheets/` | Contact sheet per competitor video | 2026-12-04 |
 
 Re-check `trends-2026-12.md` monthly (sounds and trends go stale fast). Add new studies as new dated files and list them here.
+- **@motivxmab deep study + build brief (2026-12-09):** `motivxmab/README.md`, `motivxmab/BRIEF.md` (new house style: glowing blue figure on black).

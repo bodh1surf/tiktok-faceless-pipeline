@@ -249,7 +249,8 @@ def frame_bytes(i):
     gi = Image.fromarray(np.ascontiguousarray(gb))
     g1 = np.asarray(gi.filter(ImageFilter.GaussianBlur(9)).resize((W, H), Image.BILINEAR), np.uint16)
     g2 = np.asarray(gi.filter(ImageFilter.GaussianBlur(2.5)).resize((W, H), Image.BILINEAR), np.uint16)
-    A += (g1 * 10 + g2 * 2) // 8
+    G = (g1 * 12 + g2 * 3) // 8
+    A = np.maximum(A, G) + G // 6   # halo without bleaching the cyan core to white
     return np.minimum(A, 255).astype(np.uint8).tobytes()   # bgr24
 
 def _init_worker(vdir, mod): setup(vdir, mod)

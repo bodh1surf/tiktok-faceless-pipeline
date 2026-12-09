@@ -292,11 +292,11 @@ def s11(t):
     for i, x in enumerate(xs):
         k, a = pop(t, s + 0.03 + 0.08 * i)
         with at(x, FLOOR, k): door(x, a=a, openu=eo(seg(t, topn, topn + 0.35)) if i == 2 else 0)
-    for j in range(3):
-        x = 2050 - 560 * (t - tm) - 230 * j
-        if t > tm and -200 < x < 2100: pawn(x, FLOOR, 190, 'grey', 1, hdy=-5 * abs(math.sin((t - tm) * 9 + j)))
-    u = eo(seg(t, s, tp + 0.15))
-    yx = lerp(-150, 1110, u); bob = -6 * abs(math.sin(t * 9)) * (1 - seg(t, tp, tp + 0.15))
+    for j in range(4):   # the crowd walks straight past every door (behind YOU)
+        x = -150 + 620 * (t - tm) - 260 * j
+        if t > tm and -200 < x < 2100: pawn(x, FLOOR, 165, 'dim', 0.9, hdy=-5 * abs(math.sin((t - tm) * 9 + j)))
+    u = eo(seg(t, s, s + 0.9))
+    yx = lerp(-150, 1110, u); bob = -6 * abs(math.sin(t * 9)) * (1 - seg(t, s + 0.75, s + 0.9))
     pawn(yx, FLOOR, 300, 'you', 1, hdy=bob)
     ring(1110, FLOOR - 150, 170, t, topn)
 

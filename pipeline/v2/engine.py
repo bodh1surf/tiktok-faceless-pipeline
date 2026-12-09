@@ -21,13 +21,18 @@ FPS = _C0.get('fps', 60); SC = int(__import__('os').environ.get('VM_SCALE', _C0.
 # Light (white-background) themes need inverted ink + no glow: not built yet.
 _TH = {'green': ((0x2B, 0xD9, 0x7C), (7, 10, 8), (11, 16, 13)), 'mono': ((242, 242, 242), (8, 8, 8), (14, 14, 14)),
        'red': ((0xE5, 0x32, 0x2D), (10, 7, 7), (16, 10, 10)), 'grey': ((0xB8, 0xB8, 0xB8), (9, 9, 9), (13, 13, 13))}[_C0.get('theme', 'green')]
+# Quality-gap look v3 (9 Dec 2026, research/quality-gap): "look": "v3" in script.json. One warm gold accent #F5B82E on every
+# video (theme ignored), red only for losses, huge 3-word Anton captions, no ghost words / floors, everything above 62% height.
+V3 = _C0.get('look') == 'v3'
+if V3: _TH = ((0xF5, 0xB8, 0x2E), (8, 8, 8), (20, 17, 12))
 WHITE = (0.949, 0.949, 0.949); ACCENT = tuple(c / 255 for c in _TH[0]); GOLD = ACCENT; RED = (0xE5 / 255, 0x32 / 255, 0x2D / 255); GREY = (0.45, 0.45, 0.45)
-if _C0.get('theme') == 'red': RED = (0.42, 0.42, 0.42)   # red theme: red is the hero colour, losses go dim grey
+if _C0.get('theme') == 'red' and not V3: RED = (0.42, 0.42, 0.42)   # red theme: red is the hero colour, losses go dim grey
 YG, CX, CY, CAP_Y = (1330, 540, 1000, 520) if VERT else (880, 960, 560, 190)
+if V3 and not VERT: YG, CY, CAP_Y = 660, 420, 175   # safe area: TikTok UI covers the bottom ~35%
 _CFG = json.load(open(f'{_D}/script.json')) if _D else {}
-CAP_SIZE = _CFG.get('cap_size', 92 if VERT else 74)
-CAP_FONT = _CFG.get('cap_font', 'Inter ExtraBold')   # e.g. 'Montserrat' (fonts/ has the free TTFs)
-END_HOLD = 2.2; BOXED = _C0.get('theme') in ('mono', 'grey'); BASE_Z = _CFG.get('base_zoom', 1.0); LIFT = _CFG.get('lift', 0); XFADE = _CFG.get('xfade', 0.35); FADE_OUT = _CFG.get('fade_out', 0.7)
+CAP_SIZE = _CFG.get('cap_size', 165 if V3 else 92 if VERT else 74)
+CAP_FONT = _CFG.get('cap_font', 'Anton' if V3 else 'Inter ExtraBold')   # e.g. 'Montserrat' (fonts/ has the free TTFs)
+END_HOLD = 2.2; BOXED = _C0.get('theme') in ('mono', 'grey') and not V3; BASE_Z = _CFG.get('base_zoom', 1.0); LIFT = _CFG.get('lift', 0); XFADE = _CFG.get('xfade', 0.35); FADE_OUT = _CFG.get('fade_out', 0.7)
 
 # ---------- maths ----------
 def cl(x, a=0., b=1.): return max(a, min(b, x))
@@ -131,7 +136,7 @@ def vec(a, l): r = math.radians(a); return math.sin(r) * l, math.cos(r) * l
 def figure(ctx, x, yg, h, pose, a=1., col=WHITE, dashed=False, lw=None, hip_y=None):
     if a <= 0: return
     thigh, shin, torso, upa, fore, hr = .24 * h, .23 * h, .30 * h, .17 * h, .16 * h, .085 * h
-    lw = lw or max(4, h * .026); feet = []
+    lw = lw or (max(10, h * .085) if V3 else max(4, h * .026)); feet = []   # v3: solid, thick silhouettes
     for s in ('l', 'r'):
         t1 = vec(pose[s + 't1'], thigh); t2 = vec(pose[s + 't2'], shin); feet.append((t1, (t1[0] + t2[0], t1[1] + t2[1])))
     hy = hip_y if hip_y is not None else yg - max(f[1][1] for f in feet)
@@ -145,7 +150,9 @@ def figure(ctx, x, yg, h, pose, a=1., col=WHITE, dashed=False, lw=None, hip_y=No
         u = vec(pose[s + 'a1'], upa); f = vec(pose[s + 'a2'], fore)
         ctx.move_to(sx, sy + 6); ctx.line_to(sx + u[0], sy + 6 + u[1]); ctx.line_to(sx + u[0] + f[0], sy + 6 + u[1] + f[1]); ctx.stroke()
     ha = math.radians(pose['lean'] * .6 + pose.get('head', 0) * .5)
-    ctx.arc(sx + math.sin(ha) * (hr + lw * 1.2), sy - math.cos(ha) * (hr + lw * 1.2), hr, 0, 2 * math.pi); ctx.stroke()
+    ctx.arc(sx + math.sin(ha) * (hr + lw * 1.2), sy - math.cos(ha) * (hr + lw * 1.2), hr, 0, 2 * math.pi)
+    if V3: ctx.fill_preserve()
+    ctx.stroke()
     ctx.restore(); return hy
 
 def person_icon(ctx, x, yg, s, col=GREY, a=1.):
@@ -200,8 +207,8 @@ def spoken_caption(ctx, sc, u, first=False):
         f = (W - 160) / tw; size *= f; font(ctx, size, CAP_FONT); sp *= f; ws = [x * f for x in ws]; pad = [x * f for x in pad]; tw = (W - 160)
     x = CX - tw / 2; y = CAP_Y
     if VERT is False:   # Reviewer b01 (1): dark scrim behind the caption so scene shapes never fight it
-        g = cairo.LinearGradient(0, 0, 0, CAP_Y + 110); g.add_color_stop_rgba(0, 0, 0, 0, .8); g.add_color_stop_rgba(.7, 0, 0, 0, .6); g.add_color_stop_rgba(1, 0, 0, 0, 0)
-        ctx.rectangle(0, 0, W, CAP_Y + 110); ctx.set_source(g); ctx.fill()
+        g = cairo.LinearGradient(0, 0, 0, CAP_Y + (60 if V3 else 110)); g.add_color_stop_rgba(0, 0, 0, 0, .8); g.add_color_stop_rgba(.7, 0, 0, 0, .6); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        ctx.rectangle(0, 0, W, CAP_Y + (60 if V3 else 110)); ctx.set_source(g); ctx.fill()
     fade_out = 1 - eo(seg(u, sc['b'] - sc['a'] - .12, sc['b'] - sc['a'])) if sc is not SCENES[-2] else 1 - eo(seg(u, sc['vend'] - sc['a'] + .5, sc['vend'] - sc['a'] + .8))
     for w, ww, pd in zip(words, ws, pad):
         x += pd / 2
@@ -331,7 +338,7 @@ def _chunks(sc, wl):
         if on and _words.norm(w.replace('*', '').replace('^', '')) not in _GLUE: acc[_words.norm(w.replace('*', '').replace('^', '').replace(',', '').lstrip('$'))] = on
         if '*' in w[1:] or '^' in w[1:]: on = False
     toks = _numify(wl, sc.get('text', ''), sc.get('cap', ''))
-    mx = _CFG.get('cap_words', 4)
+    mx = _CFG.get('cap_words', 3 if V3 else 4)
     first_line = sc is SCENES[0]
     items = [dict(t=w['t'], s=w['s'] - sc['a'], acc=True if w['num'] else acc.get(_words.norm(w['raw'])), end=w['end'], comma=w['comma']) for w in toks]
     clauses, cur = [], []                      # N2: break at sentence ends / commas first
@@ -399,7 +406,7 @@ def draw_scene(ctx, i, t):
     sc = SCENES[i]; u, d = t - sc['a'], sc['b'] - sc['a']
     z = BASE_Z * (1.0 + .09 * (u / max(d, .1)) + .015 * math.sin(t * .9))   # Reviewer E7: never fully still
     if sc.get('punch'): return          # Reviewer b03/b04: a punch line is always alone (no visual, no outline word)
-    if sc.get('word'): giant_word(ctx, sc['word'], u, d)
+    if sc.get('word') and not V3: giant_word(ctx, sc['word'], u, d)
     ox, oy = CX, CY + 60
     ctx.save(); ctx.translate(ox, oy); ctx.scale(z, z); ctx.translate(-ox + 24 * math.sin(t * .8), -oy + 10 * math.sin(t * .95) - LIFT)   # Reviewer b02 r2 (4): stronger idle camera drift
     FN[sc['name']](ctx, u, d, t); ctx.restore()
@@ -452,11 +459,11 @@ def frame(fi):
     else:
         draw_scene(ctx, idx, t)
     if fi % 15 == 0 and not sc.get('punch') and (u >= .42 or idx == 0) and sc['name'] != 'outro':   # Reviewer b04: report visuals entering the caption band (top 12%)
-        _al = np.ndarray((OH, OW, 4), np.uint8, surf.get_data())[:int(OH * .19), :, 3]
+        _al = np.ndarray((OH, OW, 4), np.uint8, surf.get_data())[:int(OH * (.27 if V3 else .19)), :, 3]
         if (_al > 110).mean() > .0003: sys.stderr.write(f'CAPTION-BAND HIT {t:.1f}s\n')
     if sc.get('punch'):                 # full-screen punch line: big centred caption
         global CAP_SIZE, CAP_Y
-        _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (150 if not VERT else 130), CY + 40
+        _cs, _cy = CAP_SIZE, CAP_Y; CAP_SIZE, CAP_Y = (200 if V3 else 150 if not VERT else 130), CY + 40
         pz = 1 + .07 * eio(u / max(sc['b'] - sc['a'], .1))   # Reviewer b02 r2 (4): punch line slowly pushes in, never a still frame
         ctx.save(); ctx.translate(CX, CY + 40); ctx.scale(pz, pz); ctx.translate(-CX, -CY - 40)
         caption(ctx, sc, u); ctx.restore(); CAP_SIZE, CAP_Y = _cs, _cy

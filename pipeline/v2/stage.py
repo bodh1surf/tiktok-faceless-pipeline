@@ -13,7 +13,8 @@ def fv(years, pay=5000, r=.07):  # invested at the end of each year
     return v * (1 + r) ** fr + pay * fr if fr else v
 
 # ---------- stage ----------
-FLOOR = __import__('engine')._CFG.get('floor', 'grid')   # owner 2026-12-06: vary backgrounds per video: grid | horizon | dots | rings | none
+V3 = __import__('engine').V3
+FLOOR = 'none' if V3 else __import__('engine')._CFG.get('floor', 'grid')   # owner 2026-12-06: vary backgrounds per video: grid | horizon | dots | rings | none
 
 def floor(ctx, t, a=1.):
     if FLOOR == 'none': return
@@ -58,6 +59,7 @@ def spot(ctx, x, a=1., col=ACC, spread=230):
 
 def person(ctx, x, h, pose, t, a=1., col=WHITE, refl=True, yg=YG):
     if a <= 0: return
+    refl = refl and not V3
     p = breathe(pose, t + x * .01)
     figure(ctx, x, yg, h, p, a, col)
     if refl:   # faint mirror on the glossy floor
@@ -198,7 +200,7 @@ def end_cmd(ctx, s, u, col=None):
     """Reviewer E9 (2026-12-06): final command at hero size, <= 75% height, background dims under it."""
     q = eo(seg(u, .1, .4)); dim(ctx, 1.95 * q)
     size = min(160, (W - 200) / max(1, len(s)) * 1.75)
-    big(ctx, s, CX, 790, size * lerp(1.15, 1, q), col or ACC, q, 4)
+    big(ctx, s, CX, 470 if V3 else 790, size * lerp(1.15, 1, q) * (1.25 if V3 else 1), col or ACC, q, 4)   # v3: above the TikTok UI
 
 def mirror(ctx, x, y, w, h, a=1.):
     """Framed wall mirror (Reviewer: the old rounded capsule read as a pill). Returns clip rect for the reflection."""

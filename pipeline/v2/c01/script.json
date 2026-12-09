@@ -23,7 +23,7 @@
    "cap": "PAYING FOR THIS *CHRISTMAS*",
    "word": "CHRISTMAS",
    "diagram": "gift box with a long receipt unrolling across two calendar years",
-   "gap": 0.4
+   "gap": 0.2
   },
   {
    "scene": "s02",
@@ -31,14 +31,15 @@
    "cap": "YOU WANT *PEOPLE HAPPY*",
    "word": "FINE",
    "diagram": "glowing tree, grey figures opening gifts; tag THAT'S FINE",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s03",
    "text": "A few presents. Dinner. Drinks with friends.",
    "cap": "PRESENTS. DINNER. *DRINKS.*",
    "word": "GIFTS",
-   "diagram": "three cards light up: PRESENTS, DINNER, DRINKS"
+   "diagram": "three cards light up: PRESENTS, DINNER, DRINKS",
+   "gap": 0.2
   },
   {
    "scene": "s04",
@@ -46,14 +47,15 @@
    "cap": "*$1,200* ON THE CARD",
    "word": "JANUARY",
    "diagram": "card swipes, counter $1,200; calendar flips to JAN",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s05",
    "text": "Most people pay fifty dollars a month, and feel responsible.",
    "cap": "*$50* A MONTH",
    "word": "RESPONSIBLE",
-   "diagram": "small coin drops each month into a big red bucket"
+   "diagram": "small coin drops each month into a big red bucket",
+   "gap": 0.2
   },
   {
    "scene": "s06",
@@ -61,14 +63,15 @@
    "cap": "*24%* A YEAR",
    "word": "24%",
    "diagram": "red percent sign grows behind the bucket",
-   "gap": 0.4
+   "gap": 0.2
   },
   {
    "scene": "s07",
    "text": "At fifty dollars a month, it takes almost three years to clear.",
    "cap": "ALMOST *3 YEARS*",
    "word": "3 YEARS",
-   "diagram": "timeline: DEC 2026 to SEP 2029"
+   "diagram": "timeline: DEC 2026 to SEP 2029",
+   "gap": 0.2
   },
   {
    "scene": "s08",
@@ -76,7 +79,7 @@
    "cap": "TOTAL: *$1,650*",
    "word": "$1,650",
    "diagram": "counter rolls from $1,200 to $1,650; extra $450 in red",
-   "gap": 0.6
+   "gap": 0.2
   },
   {
    "scene": "s09",
@@ -92,7 +95,7 @@
    "cap": "WHO WAS IT *REALLY FOR?*",
    "word": "WHO",
    "diagram": "full-screen text only, no visuals",
-   "gap": 0.8,
+   "gap": 0.5,
    "punch": true
   },
   {
@@ -100,7 +103,8 @@
    "text": "Here's the fix. Set a number before you shop.",
    "cap": "SET *A NUMBER*",
    "word": "LIMIT",
-   "diagram": "price tag with a fixed number, padlock icon"
+   "diagram": "price tag with a fixed number, padlock icon",
+   "gap": 0.2
   },
   {
    "scene": "s12",
@@ -108,14 +112,15 @@
    "cap": "CLEAR IT BY *JANUARY*",
    "word": "ZERO",
    "diagram": "red bucket empties; counter shows $0 interest",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s13",
    "text": "And if a present has to go on a card, give something that costs time instead. A day out. A letter. A promise you'll keep.",
    "cap": "A DAY OUT. *A LETTER.*",
    "word": "TIME",
-   "diagram": "three cards light up: DAY OUT, LETTER, PROMISE"
+   "diagram": "three cards light up: DAY OUT, LETTER, PROMISE",
+   "gap": 0.2
   },
   {
    "scene": "s14",
@@ -123,7 +128,7 @@
    "cap": "NOBODY *REMEMBERS*",
    "word": "GONE",
    "diagram": "gift boxes fade to grey one by one",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "end",

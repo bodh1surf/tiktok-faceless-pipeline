@@ -23,7 +23,7 @@
    "cap": "PAID *LESS* THAN YOU THINK",
    "word": "LESS",
    "diagram": "payslip with a big number; a shadow number behind it, smaller",
-   "gap": 0.4
+   "gap": 0.2
   },
   {
    "scene": "s02",
@@ -31,14 +31,15 @@
    "cap": "IT *PAYS THE BILLS*",
    "word": "STEADY",
    "diagram": "pay cheque card, bills icons ticked; tag THAT'S FINE",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s03",
    "text": "Say it's fifty thousand dollars a year. Forty hours a week.",
    "cap": "*$50,000* A YEAR",
    "word": "$50K",
-   "diagram": "salary card $50,000 · 40 H/WEEK"
+   "diagram": "salary card $50,000 · 40 H/WEEK",
+   "gap": 0.2
   },
   {
    "scene": "s04",
@@ -46,7 +47,7 @@
    "cap": "*$24* AN HOUR",
    "word": "$24",
    "diagram": "clock with $24 label",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s05",
@@ -54,21 +55,23 @@
    "cap": "NOT JUST *40 HOURS*",
    "word": "HOURS",
    "diagram": "clock hands keep spinning past 5 pm",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s06",
    "text": "There's an hour a day getting there, and back. That's two hundred and fifty hours a year.",
    "cap": "COMMUTE: *250 HOURS*",
    "word": "COMMUTE",
-   "diagram": "line-art car on a loop road, hour counter ticking"
+   "diagram": "line-art car on a loop road, hour counter ticking",
+   "gap": 0.2
   },
   {
    "scene": "s07",
    "text": "Then the emails at night, the extra half hour here and there. Another hundred hours.",
    "cap": "UNPAID: *100 HOURS*",
    "word": "EMAILS",
-   "diagram": "phone with late-night notification cards"
+   "diagram": "phone with late-night notification cards",
+   "gap": 0.2
   },
   {
    "scene": "s08",
@@ -76,7 +79,7 @@
    "cap": "CLOSER TO *$20*",
    "word": "$20",
    "diagram": "$24 label slides down to $20",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s09",
@@ -84,7 +87,7 @@
    "cap": "MINUS *20%* TAX",
    "word": "TAX",
    "diagram": "red slice cut from the payslip",
-   "gap": 0.4
+   "gap": 0.2
   },
   {
    "scene": "s10",
@@ -92,7 +95,7 @@
    "cap": "REAL PAY: *$16* AN HOUR",
    "word": "$16",
    "diagram": "big $16 in white, $24 crossed out in grey",
-   "gap": 0.7
+   "gap": 0.5
   },
   {
    "scene": "s11",
@@ -100,7 +103,7 @@
    "cap": "WHY SPEND LIKE YOU EARN *$24?*",
    "word": "WHY",
    "diagram": "full-screen text only, no visuals",
-   "gap": 0.8,
+   "gap": 0.5,
    "punch": true
   },
   {
@@ -108,7 +111,8 @@
    "text": "Here's a trick. Before you buy something, divide the price by your real hourly pay.",
    "cap": "PRICE ÷ *REAL PAY*",
    "word": "DIVIDE",
-   "diagram": "price tag ÷ $16 = hours"
+   "diagram": "price tag ÷ $16 = hours",
+   "gap": 0.2
   },
   {
    "scene": "s13",
@@ -116,7 +120,7 @@
    "cap": "$160 SHOES = *10 HOURS*",
    "word": "10 HOURS",
    "diagram": "shoes on a scale balanced by ten clocks",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s14",
@@ -124,7 +128,7 @@
    "cap": "NOW YOU'RE *CHOOSING*",
    "word": "CHOOSE",
    "diagram": "figure stands at a fork, glowing",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "end",

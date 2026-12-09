@@ -23,7 +23,7 @@
    "cap": "YOU SPEND LIKE *YOUR PARENTS*",
    "word": "PARENTS",
    "diagram": "your glowing figure, two grey parent figures behind casting the same shadow",
-   "gap": 0.4
+   "gap": 0.2
   },
   {
    "scene": "s02",
@@ -31,14 +31,15 @@
    "cap": "THEY DID *THEIR BEST*",
    "word": "ROOF",
    "diagram": "line-art house; tag THAT'S FINE",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s03",
    "text": "Researchers at Cambridge found most of our money habits are set by about age seven.",
    "cap": "SET BY *AGE 7*",
    "word": "AGE 7",
-   "diagram": "small child figure, money icons orbiting; label AGE 7"
+   "diagram": "small child figure, money icons orbiting; label AGE 7",
+   "gap": 0.2
   },
   {
    "scene": "s04",
@@ -46,14 +47,15 @@
    "cap": "YOU WERE *WATCHING*",
    "word": "WATCH",
    "diagram": "child figure watching from a doorway",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s05",
    "text": "If money meant stress and arguments, you learned that. If it meant just spend it, you learned that too.",
    "cap": "STRESS. *ARGUMENTS.* SPEND IT.",
    "word": "LEARNED",
-   "diagram": "three cards: STRESS, ARGUMENTS, SPEND IT"
+   "diagram": "three cards: STRESS, ARGUMENTS, SPEND IT",
+   "gap": 0.5
   },
   {
    "scene": "s06",
@@ -61,7 +63,7 @@
    "cap": "WHY ARE YOU SURPRISED BY *THE SAME RESULTS?*",
    "word": "SAME",
    "diagram": "full-screen text only, no visuals",
-   "gap": 0.8,
+   "gap": 0.5,
    "punch": true
   },
   {
@@ -70,14 +72,15 @@
    "cap": "NOT YOUR FAULT. *YOUR JOB.*",
    "word": "JOB",
    "diagram": "shadow behind you starts to separate",
-   "gap": 0.6
+   "gap": 0.2
   },
   {
    "scene": "s08",
    "text": "Notice the habit. Ask where it came from. Then choose a different one.",
    "cap": "NOTICE. ASK. *CHOOSE.*",
    "word": "CHOOSE",
-   "diagram": "three steps light up one by one"
+   "diagram": "three steps light up one by one",
+   "gap": 0.2
   },
   {
    "scene": "s09",
@@ -85,7 +88,7 @@
    "cap": "SOMEONE IS *WATCHING YOU*",
    "word": "NEXT",
    "diagram": "small figure in a doorway watching your glowing figure",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "end",

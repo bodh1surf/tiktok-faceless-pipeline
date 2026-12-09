@@ -23,7 +23,7 @@
    "cap": "YOU'LL *PRETEND* YOU'RE FINE",
    "word": "FINE",
    "diagram": "long dinner table, grey figures, one figure with a smiling mask",
-   "gap": 0.4
+   "gap": 0.2
   },
   {
    "scene": "s02",
@@ -31,14 +31,15 @@
    "cap": "IT'S *ONE DAY.*",
    "word": "OKAY",
    "diagram": "calendar: 25 DEC; tag THAT'S OKAY",
-   "gap": 0.5
+   "gap": 0.2
   },
   {
    "scene": "s03",
    "text": "Smile. Eat. Say work's going great. Pass the potatoes.",
    "cap": "*SMILE.* EAT. PASS.",
    "word": "SMILE",
-   "diagram": "three cards light up: SMILE, EAT, PASS"
+   "diagram": "three cards light up: SMILE, EAT, PASS",
+   "gap": 0.2
   },
   {
    "scene": "s04",
@@ -46,7 +47,7 @@
    "cap": "NOT *AT CHRISTMAS*",
    "word": "LIGHT",
    "diagram": "tree glows; heavy box pushed under the table",
-   "gap": 0.6
+   "gap": 0.5
   },
   {
    "scene": "s05",
@@ -54,7 +55,7 @@
    "cap": "WHO ARE YOU *PRETENDING FOR?*",
    "word": "WHO",
    "diagram": "full-screen text only, no visuals",
-   "gap": 0.8,
+   "gap": 0.5,
    "punch": true
   },
   {
@@ -62,7 +63,8 @@
    "text": "Because the person across the table might be doing the exact same thing.",
    "cap": "THEY MIGHT BE *TOO*",
    "word": "SAME",
-   "diagram": "second figure across the table lifts the same mask"
+   "diagram": "second figure across the table lifts the same mask",
+   "gap": 0.2
   },
   {
    "scene": "s07",
@@ -70,7 +72,7 @@
    "cap": "\"YEAH, *ALL GOOD*\"",
    "word": "ALL GOOD",
    "diagram": "speech bubbles, both say ALL GOOD",
-   "gap": 0.6
+   "gap": 0.2
   },
   {
    "scene": "s08",
@@ -78,14 +80,15 @@
    "cap": "*BOTH ALONE.*",
    "word": "ALONE",
    "diagram": "spotlights isolate the two figures",
-   "gap": 0.7
+   "gap": 0.2
   },
   {
    "scene": "s09",
    "text": "So this year, ask one person how they're really doing. And then actually wait for the answer.",
    "cap": "ASK. *THEN WAIT.*",
    "word": "ASK",
-   "diagram": "one figure turns to the other; masks lower; both glow"
+   "diagram": "one figure turns to the other; masks lower; both glow",
+   "gap": 0.2
   },
   {
    "scene": "end",

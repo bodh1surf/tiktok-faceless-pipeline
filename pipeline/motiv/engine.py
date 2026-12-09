@@ -116,9 +116,9 @@ def rrect(x, y, w, h, r):
     c.arc(x + w - r, y + r, r, -math.pi / 2, 0); c.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
     c.arc(x + r, y + h - r, r, math.pi / 2, math.pi); c.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); c.close_path()
 
-def pill(label, x, y, t=9, t0=-9, size=30, col=WHITE, glow=False):
-    """outlined pill label centred at (x, y)."""
-    k, a = pop(t, t0)
+def pill(label, x, y, t=9, t0=-9, size=30, col=WHITE, glow=False, out=1e9):
+    """outlined pill label centred at (x, y); fades out from t=out."""
+    k, a = pop(t, t0); a *= 1 - seg(t, out, out + 0.2)
     if a <= 0 or (P.glow and not glow): return
     tw = text_w(label, size, 0.08); w, h = tw + size * 1.5, size * 1.9
     with at(x, y, k):
@@ -271,7 +271,7 @@ def main():
     n = int(total * FPS)
     out = f'{vdir}/out.mp4'
     ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', f'{vdir}/voice.wav', '-af', 'apad', '-c:v', 'libx264', '-preset', os.environ.get('VM_PRESET', 'medium'), '-crf', '16',
+                           '-i', f'{vdir}/voice.wav', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,apad', '-c:v', 'libx264', '-preset', os.environ.get('VM_PRESET', 'medium'), '-crf', '16',
                            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     with Pool(int(os.environ.get('JOBS', os.cpu_count())), _init_worker, (vdir, mod)) as pool:
         for k, b in enumerate(pool.imap(frame_bytes, range(n), chunksize=6)):

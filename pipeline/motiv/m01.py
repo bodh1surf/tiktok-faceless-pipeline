@@ -2,8 +2,8 @@
 import math
 from engine import *
 
-TAIL = 1.7          # seconds after the last word: hold, then slide back to the opening classroom (loop)
-LOOP_AT = 1.05      # outro slide starts this long after the voice ends
+TAIL = 1.0          # seconds after the last word: hold, then slide back to the opening classroom (loop)
+LOOP_AT = 0.5       # outro slide starts this long after the voice ends
 T = {}
 
 def init(cfg, words, timing):
@@ -72,33 +72,34 @@ def door(x, w=130, h=260, a=1.0, openu=0.0):
 def s0(t):
     a = 0.35 + 0.65 * eo(t / 0.4)
     tw = wt(0, 'why'); tr = wt(0, 'richest')
-    dimb = 1 - 0.55 * eo(seg(t, tr - 0.1, tr + 0.2))
-    for i in range(7):
-        x = 960 + 280 * (i - 3); pawn(x, 410, 88, 'dim', a * dimb); desk(x, 410, 88, a * 0.7 * dimb)
+    dimb = 1 - 0.75 * eo(seg(t, tr - 0.1, tr + 0.2))
+    # (back row dropped: at this zoom it ran into the caption)
     for i in range(6):
-        x = 960 + 280 * (i - 2.5); pawn(x, 515, 116, 'grey', a); desk(x, 515, 116, a * 0.8)
+        x = 960 + 280 * (i - 2.5); pawn(x, 515, 116, 'grey', a * dimb); desk(x, 515, 116, a * 0.8 * dimb)
     for i in range(5):
         x = 960 + 280 * (i - 2)
         if i == 2:
-            k = 0.9 + 0.1 * eb(seg(t, 0.2, 0.45))
+            k = 0.92 + 0.08 * eb(seg(t, 0.2, 0.45))
             with at(x, FLOOR, k):
-                pawn(x, FLOOR, 160, 'you', a, arm=eb(seg(t, tw, tw + 0.28)))
-            ring(x, FLOOR - 80, 115, t, tw + 0.05)
+                pawn(x, FLOOR, 160, 'you', 1, arm=eb(seg(t, tw, tw + 0.28)))
+            ring(x, FLOOR - 80, 115, t, 0.2); ring(x, FLOOR - 80, 115, t, tw + 0.05)
         else:
             pawn(x, FLOOR, 160, 'grey', a)
         desk(x, FLOOR, 160, a)
-    pill('WHY?', 960, 690, t, tw + 0.05, glow=True, col=BLUE_L)
+    pill('WHY?', 1075, 452, t, tw + 0.05, 22, glow=True, col=BLUE_L, out=tr - 0.15)
     k, al = pop(t, tr)
     if al > 0:
-        with at(960, 395, k):
-            card(960, 395, 300, 104, al, 0.25)
-            text('NET WORTH', 960, 368, 15, WHITE, al * 0.8, 0.15)
+        with at(960, 432, k * 0.62):   # sits above YOU's head, opaque so no kid shows through
+            rrect(810, 380, 300, 104, 16); rgba((0, 0, 0), al)
+            if not P.glow: P.c.fill()
+            card(960, 432, 300, 104, al, 0.3)
+            text('NET WORTH', 960, 405, 15, WHITE, al * 0.8, 0.15)
             v = int(1_000_000 * eo(seg(t, tr + 0.05, tr + 1.1)))
-            text(f'${v:,}', 960, 410, 36, BLUE_L, al, 0.04, glow=True)
+            text(f'${v:,}', 960, 447, 36, BLUE_L, al, 0.04, glow=True)
 
 def s0_cam(t):
-    tr = wt(0, 'richest'); u = eio(seg(t, 0.3, tr + 0.5))
-    return lerp(1.0, 1.3, u) + 0.05 * seg(t, 0, E(0)), (960 - 20 * math.sin(t * 1.1), lerp(470, 525, u) - 8 * math.sin(t * 0.8))
+    tr = wt(0, 'richest'); u = eio(seg(t, 0.0, tr + 0.5))
+    return lerp(1.75, 1.92, u), (960 - 14 * math.sin(t * 1.1), lerp(548, 535, u) - 6 * math.sin(t * 0.8))
 
 def s1(t):
     s = S(1); tb = wt(1, 'because')
@@ -233,15 +234,16 @@ def paper(x, y, w, h, a=1.0, rot=0.0):
 
 def s8(t):
     s = S(8); tst = wt(8, 'star'); tsp = wt(8, 'stop'); tco = wt(8, 'copying')
-    paper(620, 450, 240, 310, 1, -0.05)
+    pawn(470, FLOOR, 300, 'you', 1, arm=1.0)
+    paper(690, 360, 260, 330, 1, -0.06)
     k, a = pop(t, tst, 0.3)
-    if a > 0: star(715, 320, 52, a, k)
-    for i, x in enumerate((1100, 1300, 1500, 1700)):
+    if a > 0: star(795, 225, 60, a, k)
+    for i, x in enumerate((1120, 1310, 1500, 1690)):
         k, a = pop(t, tsp + 0.07 * i)
         with at(x, FLOOR, k): pawn(x, FLOOR, 200, 'grey', a)
         if t > tco + 0.08 * i:
             u = eo(seg(t, tco + 0.08 * i, tco + 0.08 * i + 0.3))
-            x0, y0, x1, y1 = 760, 420, x + 40, FLOOR - 160
+            x0, y0, x1, y1 = 820, 400, x + 40, FLOOR - 160
             line([(x0, y0), (lerp(x0, x1, u), lerp(y0, y1, u))], BLUE_L, 1, 3, glow=True)
             if u > 0.95: paper(x + 62, FLOOR - 120, 46, 60, 1, 0.12)
     pill('COPYING', 1400, 690, t, tco + 0.2)
@@ -292,9 +294,9 @@ def s11(t):
     for i, x in enumerate(xs):
         k, a = pop(t, s + 0.03 + 0.08 * i)
         with at(x, FLOOR, k): door(x, a=a, openu=eo(seg(t, topn, topn + 0.35)) if i == 2 else 0)
-    for j in range(4):   # the crowd walks straight past every door (behind YOU)
-        x = -150 + 620 * (t - tm) - 260 * j
-        if t > tm and -200 < x < 2100: pawn(x, FLOOR, 165, 'dim', 0.9, hdy=-5 * abs(math.sin((t - tm) * 9 + j)))
+    for j in range(4):   # the crowd walks straight past every door (behind YOU), same scale as YOU
+        x = 250 + 700 * (t - tm) - 340 * j
+        if t > tm - 0.5 and -200 < x < 2150: pawn(x, FLOOR, 290, 'grey', 1, hdy=-7 * abs(math.sin((t - tm) * 8 + j)))
     u = eo(seg(t, s, s + 0.9))
     yx = lerp(-150, 1110, u); bob = -6 * abs(math.sin(t * 9)) * (1 - seg(t, s + 0.75, s + 0.9))
     pawn(yx, FLOOR, 300, 'you', 1, hdy=bob)

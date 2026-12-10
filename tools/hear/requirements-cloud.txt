@@ -1,0 +1,4 @@
+librosa
+pyloudnorm
+pyacoustid
+matplotlib

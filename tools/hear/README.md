@@ -18,7 +18,7 @@ python3 tools/hear/hear.py FILE --no-refs  # skip reference matching (faster)
 ```
 Reference match: >=0.85 same recording, 0.75-0.85 possible, <0.75 no match (noise floor ~0.67).
 
-## PC (Remote Control, repo at C:\repo\tikok auto account)
+## PC (Remote Control, repo at C:\repo\tikok auto account\tiktok-faceless-pipeline)
 ```
 py -3.11 -m pip install -r tools/hear/requirements-pc.txt
 py -3.11 tools/hear/pc_hear.py all FILE           # transcript + Shazam
@@ -35,3 +35,10 @@ First transcribe downloads the Whisper "small" model (~460 MB) once, then works 
 faster-whisper 1.2.1 (SYSTRAN, MIT), shazamio 0.9.0 (MIT, unofficial Shazam API), SoundCard 0.4.6 (bastibe, BSD),
 librosa, pyloudnorm, pyacoustid/libchromaprint (beets project). All on PyPI, maintained, no install hooks or network
 calls beyond model download / Shazam lookup.
+
+## Tested 10 Dec 2026 (PC)
+- ref07 clip: Shazam = "VYZEE (SOPHIE slowed)" by Murat; transcript caught the competitor's voiceover.
+- m01 render: full voiceover transcribed word for word (23 segments).
+- Live listen (ref01 playing in Media Player, 12 s): Shazam = "S0N6F0RMYD34TH (Fatal Slowed)" by STAKILLAZ & DISGRACEMODE.
+Limits: Shazam IDs the song even under voiceover, but the transcript can't separate sung vocals from our voiceover, so check
+the bare sound for vocals. Live listen records everything playing: mute other audio. Harmless shazamio connection warnings.

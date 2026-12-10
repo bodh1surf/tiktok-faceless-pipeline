@@ -195,7 +195,7 @@ def s6(t):
     pill('+10 YEARS', 960, 690, t, ty, 28, BLUE_L, glow=True)
 
 def s7(t):
-    tc = wt(7, 'calls'); tr = wt(7, 'risks')
+    tc = wt(7, 'calls'); tr = wt(7, 'take')
     pawn(700, FLOOR, 320, 'you', 1, arm=eb(seg(t, tc - 0.1, tc + 0.2)) * (1 - seg(t, tr, tr + 0.2)))
     # big button
     k, a = pop(t, S(7) + 0.05)

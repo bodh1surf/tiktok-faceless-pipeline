@@ -4,3 +4,4 @@
 | m01 | m01-kid-who-asked-why.mp4 | 46.5 s, 1080p60, 9.4 MB, -15 LUFS | Andrew +14% (233 wpm) | Studio: "vyzee - SLOWED" by minxto sxn at -12 dB (~25%), swapped 10 Dec from VYZEE - SOPHIE (owner: sounded random). His exact VYZEEE (Slowed) is not in Studio | r1 DENIED 7.5, r2 sent |
 Post caption: "The kid who asked why in every lesson might end up the richest. #succes #mindset #selfimprovement #entrepreneur #fyp". Draft only (owner judges it).
 Self-checks: holds.py still_share 0.12, no holds >= 1.2 s; nothing important below y=720; captions 64 px top.
+| m02 | m02-ignore-anyone-who-judges-you.mp4 | 41.1 s, 1080p60, 9.5 MB, -15.8 LUFS | Andrew +14% | Studio: "vyzee - SLOWED" (minxto sxn) -12 dB | beats of his 482K video in our words (owner pick 10 Dec), new pictures; sent to Reviewer r1 |

@@ -1,0 +1,74 @@
+{
+ "id": "m02",
+ "title": "Ignore anyone who judges you",
+ "style": "motivxmab look; beats of his 482K video, our words (owner chose 10 Dec)",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "caption": "Stop living for people who won't remember your name. #succes #mindset #selfimprovement #motivation #fyp",
+ "sound": "vyzee - SLOWED (minxto sxn), Studio",
+ "volume": "-12 dB",
+ "lines": [
+  {
+   "text": "Ignore anyone who judges you.",
+   "caps": "IGNORE ANYONE|WHO *JUDGES* YOU.",
+   "gap": 0.15
+  },
+  {
+   "text": "Ignore anyone who doubts you.",
+   "caps": "IGNORE ANYONE|WHO *DOUBTS* YOU.",
+   "gap": 0.15
+  },
+  {
+   "text": "And ignore anyone who thinks they get a say in how you live your life.",
+   "caps": "AND IGNORE ANYONE|WHO THINKS THEY GET|A *SAY*|IN HOW YOU LIVE YOUR LIFE.",
+   "gap": 0.25
+  },
+  {
+   "text": "Here's the truth. The people judging you the loudest are usually too scared to try anything themselves.",
+   "caps": "HERE'S THE *TRUTH*.|THE PEOPLE JUDGING YOU|THE *LOUDEST*|ARE USUALLY TOO *SCARED*|TO TRY ANYTHING THEMSELVES.",
+   "gap": 0.25
+  },
+  {
+   "text": "They laugh when you start, go quiet when you struggle, then ask how you did it when you win.",
+   "caps": "THEY *LAUGH*|WHEN YOU START,|GO *QUIET*|WHEN YOU STRUGGLE,|THEN ASK HOW YOU DID IT|WHEN YOU *WIN*.",
+   "gap": 0.25
+  },
+  {
+   "text": "So why are you still waiting for their permission?",
+   "caps": "SO WHY ARE YOU|STILL WAITING|FOR THEIR *PERMISSION*?",
+   "gap": 0.25
+  },
+  {
+   "text": "Every time you shrink yourself to fit in, you trade a piece of your future for people who won't even remember your name in ten years.",
+   "caps": "EVERY TIME YOU *SHRINK*|YOURSELF TO FIT IN,|YOU TRADE A PIECE|OF YOUR *FUTURE*|FOR PEOPLE WHO WON'T|EVEN REMEMBER YOUR NAME|IN *TEN YEARS*.",
+   "gap": 0.25
+  },
+  {
+   "text": "Make your own calls. Take your own risks.",
+   "caps": "MAKE YOUR OWN *CALLS*.|TAKE YOUR OWN *RISKS*.",
+   "gap": 0.2
+  },
+  {
+   "text": "Look stupid in front of everyone and keep going anyway.",
+   "caps": "LOOK *STUPID*|IN FRONT OF EVERYONE|AND *KEEP GOING* ANYWAY.",
+   "gap": 0.25
+  },
+  {
+   "text": "Because one day you'll be old, thinking about everything you never tried.",
+   "caps": "BECAUSE ONE DAY|YOU'LL BE *OLD*,|THINKING ABOUT EVERYTHING|YOU *NEVER* TRIED.",
+   "gap": 0.25
+  },
+  {
+   "text": "And not one of those people will be there.",
+   "caps": "AND NOT *ONE*|OF THOSE PEOPLE|WILL BE *THERE*.",
+   "gap": 0.3
+  },
+  {
+   "text": "Forget the judgement. Forget the excuses. Live your life before the clock runs out.",
+   "caps": "FORGET THE *JUDGEMENT*.|FORGET THE *EXCUSES*.|LIVE YOUR LIFE|BEFORE THE *CLOCK* RUNS OUT.",
+   "gap": 0.3
+  }
+ ]
+}

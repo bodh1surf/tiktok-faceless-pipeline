@@ -1056,5 +1056,70 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m02-ignore-anyone-who-judges-you",
+  "frame": "covers/stills/m02.png",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.703,
+   "px": 0.5,
+   "py": 0.95,
+   "h": 0.514,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 17",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "ANYONE WHO JUDGES YOU",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "IGNORE.",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 798,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "THEY WON'T REMEMBER YOUR NAME",
+    "x": 52,
+    "y": 848,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

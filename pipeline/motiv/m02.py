@@ -85,10 +85,14 @@ def s0(t):
     with at(960, FLOOR, k): pawn(960, FLOOR, 330, 'you', 1)
     ring(960, FLOOR - 165, 190, t, 0.2)
     headphones(960, FLOOR, 330, seg(t, ti + 0.1, ti + 0.45))
-    tags = ['CRINGE', 'WEIRD', 'NO WAY', 'LOL']
     for i, x in enumerate((340, 560, 1360, 1580)):
-        pawn(x, FLOOR, 220, 'grey', 1)
-        pill(tags[i], x, FLOOR - 262, t, tj + 0.05 + 0.07 * i, 22)
+        sgn = 1 if x < 960 else -1; u = eo(seg(t, tj + 0.05 * i, tj + 0.05 * i + 0.25))
+        pawn(x, FLOOR, 220, 'grey', 1, hdx=sgn * 14 * u)
+        k, a = pop(t, tj + 0.05 + 0.07 * i)
+        if a > 0:
+            with at(x, FLOOR - 268, k):
+                c = P.c; c.new_path(); c.arc(x, FLOOR - 268, 22, 0, 2 * math.pi); rgba(WHITE, a); c.set_line_width(2.5); c.stroke()
+                line([(x - 9, FLOOR - 277), (x + 9, FLOOR - 259)], WHITE, a, 3); line([(x + 9, FLOOR - 277), (x - 9, FLOOR - 259)], WHITE, a, 3)
 
 def s1(t):
     td = wt(1, 'doubts')
@@ -142,21 +146,26 @@ def s3(t):
     pill('THE TRUTH', 330, 690, t, tt, 26, BLUE_L, glow=True)
 
 def s4(t):
-    t1 = wt(4, 'laugh'); t2 = wt(4, 'quiet'); t3 = wt(4, 'win')
-    xs = (420, 960, 1500); ys = (FLOOR, FLOOR - 90, FLOOR - 180)
-    line([(260, FLOOR), (690, FLOOR), (690, FLOOR - 90), (1230, FLOOR - 90), (1230, FLOOR - 180), (1700, FLOOR - 180)], WHITE, 0.9, 3)
-    for i, lab in enumerate(('START', 'STRUGGLE', 'WIN')):
-        text(lab, xs[i], ys[i] + 32, 22, WHITE, 0.8, 0.12)
-    st = 0 if t < t2 else 1 if t < t3 else 2
-    u = eio(seg(t, (t1, t2, t3)[st], (t1, t2, t3)[st] + 0.45))
-    px = lerp(xs[max(0, st - 1)], xs[st], u) if st else xs[0]; py = lerp(ys[max(0, st - 1)], ys[st], u) if st else ys[0]
-    pawn(px, py, 230, 'you', 1)
-    for i, (lab, t0) in enumerate((('HAHA', t1), ('...', t2), ('HOW?!', t3))):
-        x = 1720 - 0; y = 300 + 0
-        k, a = pop(t, t0)
-        if a > 0 and (i == st):
-            pawn(1760, FLOOR, 200, 'grey', 1); pawn(1600, FLOOR, 180, 'grey', 1) if i < 2 else None
-            pill(lab, 1690, FLOOR - 245, t, t0, 26)
+    t1 = wt(4, 'laugh'); t2 = wt(4, 'quiet'); t3 = wt(4, 'win'); s = S(4)
+    pawn(560, FLOOR, 300, 'you', 1)
+    # YOU builds a tower: fast at the start, wobbly + slow in the struggle, full at the win
+    n = 1 + int(2 * seg(t, s, t2) + 2 * seg(t, t2, t3) + 4 * seg(t, t3, t3 + 0.5))
+    wob = 6 * math.sin(t * 7) * (t2 <= t < t3)
+    for i in range(n):
+        y = FLOOR - 52 * (i + 1); xx = 800 + wob * i / 4
+        k, a = pop(t, s + i * 0.05) if i == 0 else (1.0, 1.0)
+        c = P.c; c.rectangle(xx - 60, y, 120, 50)
+        if not P.glow: rgba(BLUE, 0.85 if t >= t3 else 0.5); c.fill_preserve()
+        rgba(BLUE_L, 1); c.set_line_width(2.5); c.stroke()
+    text(f'{int(100 * (n - 1) / 7)}%', 800, FLOOR - 52 * n - 34, 30, BLUE_L, 1, 0.04, glow=True)
+    for i, x in enumerate((1340, 1520, 1700)):
+        pointing = eo(seg(t, t3 + 0.05 * i, t3 + 0.05 * i + 0.25))
+        pawn(x, FLOOR, 210, 'grey', 1, arm=pointing, arm_side=-1)
+        if pointing < 0.5: line([(x - 45, FLOOR - 95), (x + 45, FLOOR - 60)], (0.75, 0.75, 0.75), 1 - 2 * pointing, 9); line([(x + 45, FLOOR - 95), (x - 45, FLOOR - 60)], (0.75, 0.75, 0.75), 1 - 2 * pointing, 9)
+    pill('ARMS CROSSED', 1520, 690, t, t1, 24, out=t3 - 0.15)
+    k, a = pop(t, t3 + 0.1)
+    with at(1520, 300, k): qmark(1520, 300, 70, a)
+    ring(1520, 300, 70, t, t3 + 0.1)
 
 def s5(t):
     tp = wt(5, 'permission'); s = S(5)
@@ -176,23 +185,25 @@ def s5(t):
 def s6(t):
     tsh = wt(6, 'shrink'); tf = wt(6, 'future'); ty = wt(6, 'ten')
     sh = 1 - 0.45 * eo(seg(t, tsh, tsh + 0.4))
-    for i, x in enumerate((560, 760, 1160, 1360)):
+    drain = eo(seg(t, tf - 0.2, ty))
+    xs = (560, 760, 1160, 1360)
+    for i, x in enumerate(xs):
         pawn(x, FLOOR, 230, 'grey', 1 - 0.85 * eo(seg(t, ty, ty + 0.6)))
-        if t > ty: pill('???', x, FLOOR - 270, t, ty + 0.1 + 0.05 * i, 20)
-    pawn(960, FLOOR, 330 * sh, 'you', 1)
-    # future bar: 10 glowing blocks, pieces fly to the crowd
-    k, a = pop(t, tf - 0.25)
+    pawn(960, FLOOR, 330 * sh, 'you', 1 - 0.55 * drain)
+    # glow particles flow from YOU into the crowd
+    if tf - 0.2 < t < ty + 0.3 and not P.glow is None:
+        for j in range(18):
+            u = ((t - tf) * 0.9 + j / 18) % 1; x = xs[j % 4]
+            px = lerp(960, x, u); py = lerp(FLOOR - 120 * sh, FLOOR - 150, u) - 60 * math.sin(math.pi * u)
+            c = P.c; c.new_path(); c.arc(px, py, 7, 0, 2 * math.pi); rgba(CYAN_E, 0.9 * (1 - u)); c.fill()
+    k, a = pop(t, tf - 0.2)
     if a > 0:
-        text('YOUR FUTURE', 960, 248, 26, WHITE, a, 0.15)
-        for i in range(10):
-            x0 = 640 + i * 66; y0 = 285
-            gone = seg(t, tf + 0.12 * i, tf + 0.12 * i + 0.45) if i >= 4 else 0
-            tx = (560, 760, 1160, 1360)[i % 4]
-            x = lerp(x0, tx, eio(gone)); y = lerp(y0, FLOOR - 240, eio(gone))
-            c = P.c; c.rectangle(x, y, 56, 38)
-            if not P.glow: rgba(BLUE, a * (1 - 0.6 * gone)); c.fill_preserve()
-            rgba(BLUE_L, a * (1 - 0.7 * gone)); c.set_line_width(2); c.stroke()
-    pill('+10 YEARS', 960, 690, t, ty, 28, BLUE_L, glow=True)
+        text('YOU', 960, 250, 22, WHITE, a, 0.15)
+        c = P.c; c.rectangle(800, 272, 320, 26); rgba(WHITE, a * 0.7); c.set_line_width(2); c.stroke()
+        c.rectangle(803, 275, 314 * (1 - 0.6 * drain), 20)
+        rgba(CYAN_E, a); c.fill()
+        text(f'{int(100 - 60 * drain)}%', 1170, 285, 24, BLUE_L, a, 0.04, glow=True)
+    pill('2036', 960, 690, t, ty, 28, BLUE_L, glow=True)
 
 def s7(t):
     tc = wt(7, 'calls'); tr = wt(7, 'take')
@@ -209,7 +220,7 @@ def s7(t):
     # dice roll at risks
     if t > tr - 0.1:
         u = seg(t, tr - 0.1, tr + 0.7)
-        x = lerp(1100, 1400, eo(u)); y = FLOOR - 70 - 160 * abs(math.sin(u * math.pi * 2.2)) * (1 - u)
+        x = lerp(1250, 1420, eo(u)); y = FLOOR - 70 - 160 * abs(math.sin(u * math.pi * 2.2)) * (1 - u)
         dice(x, y, 130, (1 - eo(u)) * 7)
     pill('YOUR CALL', 700, 690, t, tc, 26, BLUE_L, glow=True)
 
@@ -237,24 +248,34 @@ def s9(t):
     line([(900, FLOOR - 170), (930, FLOOR)], WHITE, 0.8 * seg(t, to, to + 0.3), 5)
     k, a = pop(t, tn - 0.3)
     if a > 0:
-        with at(1300, 380, k):
-            card(1300, 380, 400, 300, a)
-            text('NEVER TRIED', 1300, 265, 24, WHITE, a, 0.15)
-            for i, item in enumerate(('THE BUSINESS', 'THE TRIP', 'THE IDEA')):
-                yy = 330 + i * 60
-                text(item, 1300, yy, 26, WHITE, a * (1 - 0.6 * seg(t, tn + 0.15 * i, tn + 0.15 * i + 0.4)), 0.08)
-                xmark(1300, yy, 130, 8, seg(t, tn + 0.15 * i, tn + 0.15 * i + 0.4))
+        with at(1300, 380, k):   # film strip of blank frames: the life you never shot
+            c = P.c; c.rectangle(1040, 300, 520, 170)
+            if not P.glow: rgba((0.05, 0.05, 0.05), a); c.fill_preserve()
+            rgba(WHITE, a); c.set_line_width(3); c.stroke()
+            for i in range(13):
+                if not P.glow:
+                    c.rectangle(1052 + i * 39, 308, 20, 12); c.rectangle(1052 + i * 39, 450, 20, 12); rgba(WHITE, a * 0.7); c.fill()
+            for i in range(4):
+                lit = 1 - seg(t, tn + 0.15 * i, tn + 0.15 * i + 0.35)
+                c.rectangle(1060 + i * 125, 330, 110, 110)
+                if not P.glow: rgba(CYAN_E, 0.35 * lit * a); c.fill_preserve()
+                rgba(WHITE, a * 0.8); c.set_line_width(2); c.stroke()
+            text('NEVER TRIED', 1300, 270, 24, WHITE, a, 0.15)
     pill('OLD', 760, 690, t, to, 26, BLUE_L, glow=True)
 
 def s10(t):
     to = wt(10, 'one'); tt = wt(10, 'there')
     with at(560, FLOOR, 1.0, 0.04 * math.sin(t * 2.2)):
         chair(620, FLOOR, 1.6, 0.6); pawn(560, FLOOR, 280, 'you', 0.6, hdx=18)
-    for i, x in enumerate((900, 1120, 1340, 1560)):
-        chair(x, FLOOR, 1.4, 0.9)
-        u = eo(seg(t, tt - 0.25 + 0.08 * i, tt + 0.1 + 0.08 * i))
-        pawn(x - 5, FLOOR - 4, 220, 'grey', 0.8 * (1 - u), hdy=-60 * u)
-    pill('0 OF THEM', 1230, 690, t, tt, 28, BLUE_L, glow=True)
+    for i, x in enumerate((960, 1180, 1400, 1620)):
+        u = seg(t, to + 0.1 * i, to + 0.1 * i + 0.8)
+        pawn(x, FLOOR, 230, 'grey', 1 - eo(u))
+        if 0 < u < 1 and not P.glow:   # dissolve into dust drifting up
+            for j in range(14):
+                r = (j * 37 % 100) / 100
+                px = x + (r - 0.5) * 120 + 30 * u * math.sin(j); py = FLOOR - 230 * r - 160 * u
+                c = P.c; c.new_path(); c.arc(px, py, 3 + 3 * r, 0, 2 * math.pi); rgba(WHITE, 0.7 * (1 - u)); c.fill()
+    pill('GONE', 1290, 690, t, tt, 28, BLUE_L, glow=True)
 
 def s11(t):
     tj = wt(11, 'judgement'); te = wt(11, 'excuses'); tl = wt(11, 'live'); tc = wt(11, 'clock')
@@ -262,10 +283,10 @@ def s11(t):
     run = seg(t, tl, E(11) + 0.3)
     x = lerp(560, 900, eo(run)) if t > tl else 560
     pawn(x, FLOOR, 330, 'you', 1, hdy=-8 * abs(math.sin(t * 10)) * (t > tl))
-    for lab, t0, dx in (('JUDGEMENT', tj, -150), ('EXCUSES', te, 150)):
+    for lab, t0, dx in (('JUDGEMENT', tj, -290), ('EXCUSES', te, 290)):
         k, a = pop(t, t0)
         u = eo(seg(t, t0 + 0.45, t0 + 0.9))
-        if a > 0: pill(lab, x + dx, 300 + 260 * u, t, t0, 26, out=t0 + 0.7)
+        if a > 0: pill(lab, x + dx, 240 + 300 * u, t, t0, 26, out=t0 + 0.7)
     ring(1340, 360, 190, t, tc)
 
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11]

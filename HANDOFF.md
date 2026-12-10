@@ -206,3 +206,6 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 - PAUSED by owner: switching video type to copy the motivxmab style (Researcher studying). All re-render + batch-05 work stopped.
 - Done: c01-c06 scenes (old look) + voices (PC, c676766), regapped in cloud (pipeline/v2/regap.py, 0.2 s gaps, originals *_orig). o09 r3 APPROVED. Engine "look":"v3" (quality-gap fixes) gated per video, only c06 set to v3 (pilot render failed KeyError 'outro', unfinished).
 - Studio: only b02 10, o11 11, b03 12, b05 14 Dec were scheduled (o07 9 Dec and o02 13 Dec never were). Unscheduling those 4 waits on the owner's "yes unschedule" in the thread (PC session needs his own words).
+
+## 2026-12-10 · Researcher: trend sweep
+- `research/trends/2026-12-10.md`: discplined.mind 32.5K→43.5K ("Pick your price" 213K), now selling a course in bio. moneyinmono split format confirmed stale (flat followers, 11-57K). Rovo's "degree vs skills" 101K: values debates beat money-maths splits.

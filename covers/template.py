@@ -36,6 +36,7 @@ VIDEOS = [  # posting order = series number
  ("o05-coffee-myth", "o05.png", {"fx": .246, "fy": .69, "px": .5, "py": .86, "h": .7}, "SKIPPING COFFEE WON'T MAKE YOU RICH", ["$5"], "HOUSING, CAR, FOOD = 63% OF SPENDING"),
  ("o08-200-days", "o08.png", {"fx": .308, "fy": .825, "px": .7, "py": .9, "h": .95}, "IF YOUR PARENTS ARE 60, YOU HAVE", ["200 DAYS"], "LEFT WITH THEM. MAYBE."),
  ("m01-kid-who-asked-why", "m01.png", {"fx": .5, "fy": .5, "px": .5, "py": .78, "h": .62}, "THE KID WHO ASKED", ["WHY?"], "MIGHT END UP THE RICHEST ONE"),
+ ("m02-ignore-anyone-who-judges-you", "m02.png", {"fx": .5, "fy": .703, "px": .5, "py": .95, "h": .514}, "ANYONE WHO JUDGES YOU", ["IGNORE."], "THEY WON'T REMEMBER YOUR NAME"),
 ]
 
 if __name__ == "__main__":

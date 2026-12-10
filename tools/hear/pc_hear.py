@@ -15,7 +15,13 @@ Setup once:  py -3.11 -m pip install -r tools/hear/requirements-pc.txt
   py -3.11 tools/hear/pc_hear.py all FILE      transcribe + shazam
 Prints JSON. Push any WAV you want deep-checked so the cloud hear.py can analyse it.
 """
-import argparse, asyncio, json, os, sys, time
+import argparse, asyncio, json, os, sys, time, warnings
+
+# Windows console is cp1252: song titles with non-ASCII chars would crash print().
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+# soundcard loopback warns "data discontinuity" on Windows; harmless, keep output clean.
+warnings.filterwarnings("ignore", message="data discontinuity")
 
 
 def transcribe(path, model="small"):

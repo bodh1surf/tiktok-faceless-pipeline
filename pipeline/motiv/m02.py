@@ -217,7 +217,7 @@ def s8(t):
     ts = wt(8, 'stupid'); tk = wt(8, 'keep')
     fall = eo(seg(t, ts, ts + 0.3)) * (1 - eio(seg(t, tk, tk + 0.4)))
     walk = seg(t, tk, E(8) + 0.2)
-    x = lerp(700, 1150, walk) if t > tk else 700
+    x = lerp(860, 1200, walk) if t > tk else 860
     for i, gx in enumerate((300, 470, 1500, 1680)):
         pawn(gx, FLOOR, 220, 'grey', 1)
         pill('LOL' if i % 2 else 'HAHA', gx, FLOOR - 262, t, ts + 0.1 + 0.06 * i, 22)

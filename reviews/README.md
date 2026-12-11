@@ -74,6 +74,8 @@ Raw numbers: `data/`.
 | m02 ignore-anyone | 1 | DENIED | 7.0 | motiv/m02.md |
 | m02 ignore-anyone | 2 | APPROVED | 8.5 | motiv/m02-r2.md |
 | m03 detention-friend | 1 | APPROVED | 8.5 | motiv/m03.md |
+| m04 rich-alone-is-dumb | 1 | APPROVED | 8.5 | motiv/m04.md |
+| m05 fails-the-most-tests | 1 | APPROVED | 8.5 | motiv/m05.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

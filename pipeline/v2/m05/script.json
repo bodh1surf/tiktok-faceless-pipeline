@@ -1,0 +1,84 @@
+{
+ "id": "m05",
+ "title": "The student who fails the most",
+ "style": "motivxmab look; beats of his 325K video, our words",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "caption": "The kid who failed the most might end up the richest. #succes #mindset #selfimprovement #entrepreneur #fyp",
+ "sound": "TBD from researched list",
+ "volume": "-12 dB",
+ "lines": [
+  {
+   "text": "The student who fails the most tests could end up the richest one in the room.",
+   "caps": "THE STUDENT WHO|*FAILS* THE MOST TESTS|COULD END UP|THE *RICHEST* ONE|IN THE ROOM.",
+   "gap": 0.15
+  },
+  {
+   "text": "School teaches you one thing about failure.",
+   "caps": "SCHOOL TEACHES YOU|ONE THING|ABOUT *FAILURE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Every mistake comes back in red ink, so you learn that being wrong is dangerous.",
+   "caps": "EVERY MISTAKE|COMES BACK|IN *RED* INK,|SO YOU LEARN THAT|BEING WRONG|IS *DANGEROUS*.",
+   "gap": 0.15
+  },
+  {
+   "text": "But fail enough times, and something strange happens.",
+   "caps": "BUT FAIL|ENOUGH TIMES,|AND SOMETHING|*STRANGE* HAPPENS.",
+   "gap": 0.15
+  },
+  {
+   "text": "Failing stops feeling like the end.",
+   "caps": "FAILING STOPS|FEELING LIKE|THE *END*.",
+   "gap": 0.15
+  },
+  {
+   "text": "You get it wrong, you learn, and you go again.",
+   "caps": "YOU GET IT *WRONG*,|YOU LEARN,|AND YOU GO *AGAIN*.",
+   "gap": 0.15
+  },
+  {
+   "text": "And you start taking the risks everyone else is too scared to take.",
+   "caps": "AND YOU START|TAKING THE *RISKS*|EVERYONE ELSE|IS TOO *SCARED*|TO TAKE.",
+   "gap": 0.15
+  },
+  {
+   "text": "In school, a mistake costs you marks.",
+   "caps": "IN SCHOOL,|A MISTAKE|COSTS YOU *MARKS*.",
+   "gap": 0.15
+  },
+  {
+   "text": "In business, a mistake shows you where the money is.",
+   "caps": "IN BUSINESS,|A MISTAKE SHOWS YOU|WHERE THE *MONEY* IS.",
+   "gap": 0.15
+  },
+  {
+   "text": "A failed idea tells you what doesn't work.",
+   "caps": "A *FAILED* IDEA|TELLS YOU WHAT|DOESN'T WORK.",
+   "gap": 0.15
+  },
+  {
+   "text": "A bad decision tells you what to change.",
+   "caps": "A BAD *DECISION*|TELLS YOU|WHAT TO *CHANGE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "And once you've failed a hundred times, one more doesn't scare you.",
+   "caps": "AND ONCE YOU'VE|FAILED A *HUNDRED* TIMES,|ONE MORE|DOESN'T *SCARE* YOU.",
+   "gap": 0.15
+  },
+  {
+   "text": "The kids who were never allowed to fail often grow up too scared to try.",
+   "caps": "THE KIDS WHO WERE|NEVER ALLOWED|TO *FAIL*|OFTEN GROW UP|TOO SCARED TO *TRY*.",
+   "gap": 0.15
+  },
+  {
+   "text": "School grades your answers. Life pays for your attempts.",
+   "caps": "SCHOOL GRADES|YOUR *ANSWERS*.|LIFE PAYS FOR|YOUR *ATTEMPTS*.",
+   "gap": 0.15
+  }
+ ]
+}

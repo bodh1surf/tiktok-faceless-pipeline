@@ -1325,5 +1325,144 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m06-best-friend-edge",
+  "frame": "covers/stills/m06.png",
+  "crop": {
+   "fx": 0.36,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 21",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "THE BIGGEST EDGE IN BUSINESS",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "BEST",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "FRIEND.",
+    "x": 40,
+    "y": 969,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1029,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "DIFFERENT SKILLS. SAME HUNGER.",
+    "x": 52,
+    "y": 1079,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m07-talk-to-her",
+  "frame": "covers/stills/m07.png",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 22",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "WHAT HAPPENS WHEN SHE SAYS NO",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "NOTHING.",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 777,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "ONE WORD. NOT A LIFE SENTENCE.",
+    "x": 52,
+    "y": 827,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

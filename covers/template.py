@@ -40,6 +40,8 @@ VIDEOS = [  # posting order = series number
  ("m03-detention-friend", "m03.png", {"fx": .72, "fy": .714, "px": .5, "py": .97, "h": .85}, "FIRST MILLION WITH YOUR", ["DETENTION", "FRIEND."], "FROM SENT OUT OF CLASS TO THE BOARDROOM"),
  ("m04-rich-alone-is-dumb", "m04.png", {"fx": .5, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE DUMBEST WAY TO GET RICH", ["ALONE."], "GET RICH WITH YOUR PEOPLE"),
  ("m05-fails-the-most-tests", "m05.png", {"fx": .5, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE STUDENT WHO FAILS THE MOST", ["RICHEST?"], "SCHOOL GRADES ANSWERS. LIFE PAYS ATTEMPTS."),
+ ("m06-best-friend-edge", "m06.png", {"fx": .36, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE BIGGEST EDGE IN BUSINESS", ["BEST", "FRIEND."], "DIFFERENT SKILLS. SAME HUNGER."),
+ ("m07-talk-to-her", "m07.png", {"fx": .5, "fy": .714, "px": .5, "py": .97, "h": .85}, "WHAT HAPPENS WHEN SHE SAYS NO", ["NOTHING."], "ONE WORD. NOT A LIFE SENTENCE."),
 ]
 
 if __name__ == "__main__":

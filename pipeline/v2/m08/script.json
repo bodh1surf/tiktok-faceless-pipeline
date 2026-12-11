@@ -1,0 +1,75 @@
+{
+ "id": "m08",
+ "title": "What are you so afraid of",
+ "style": "motivxmab look; his 49.7K hook 'What are you so afraid of?', our script",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "TBD",
+ "caption": "What are you so afraid of? #selfimprovement #mindset #motivation #fear #fyp",
+ "lines": [
+  {
+   "text": "What are you actually so afraid of?",
+   "caps": "WHAT ARE YOU|ACTUALLY SO|*AFRAID* OF?",
+   "gap": 0.15
+  },
+  {
+   "text": "You've had the same idea in your head for two years.",
+   "caps": "YOU'VE HAD|THE SAME *IDEA*|IN YOUR HEAD|FOR *TWO* YEARS.",
+   "gap": 0.15
+  },
+  {
+   "text": "The business, the channel, the gym, the big move.",
+   "caps": "THE *BUSINESS*,|THE CHANNEL,|THE GYM,|THE BIG *MOVE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "And every single time, you talk yourself out of it.",
+   "caps": "AND EVERY SINGLE TIME,|YOU TALK YOURSELF|*OUT* OF IT.",
+   "gap": 0.15
+  },
+  {
+   "text": "What if it fails? What if people laugh?",
+   "caps": "WHAT IF IT *FAILS*?|WHAT IF|PEOPLE *LAUGH*?",
+   "gap": 0.15
+  },
+  {
+   "text": "Here's the truth. Most people won't even notice.",
+   "caps": "HERE'S THE TRUTH.|MOST PEOPLE|WON'T EVEN *NOTICE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "They're too busy worrying about themselves.",
+   "caps": "THEY'RE TOO BUSY|WORRYING ABOUT|*THEMSELVES*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Worst case, you fail, and learn more in one month than in two years of thinking.",
+   "caps": "*WORST* CASE,|YOU FAIL,|AND LEARN MORE|IN ONE *MONTH*|THAN IN TWO YEARS|OF THINKING.",
+   "gap": 0.15
+  },
+  {
+   "text": "Best case, it works, and your whole life changes.",
+   "caps": "*BEST* CASE,|IT WORKS,|AND YOUR WHOLE LIFE|*CHANGES*.",
+   "gap": 0.15
+  },
+  {
+   "text": "But if you never start, there is no best case.",
+   "caps": "BUT IF YOU|NEVER *START*,|THERE IS|NO BEST CASE.",
+   "gap": 0.15,
+   "punch": true
+  },
+  {
+   "text": "Just the same day, on repeat, for the next ten years.",
+   "caps": "JUST THE SAME DAY,|ON *REPEAT*,|FOR THE NEXT|*TEN* YEARS.",
+   "gap": 0.15
+  },
+  {
+   "text": "Fear keeps you safe. It also keeps you exactly where you are.",
+   "caps": "FEAR KEEPS YOU *SAFE*.|IT ALSO KEEPS YOU|EXACTLY|WHERE YOU *ARE*.",
+   "gap": 0.15
+  }
+ ]
+}

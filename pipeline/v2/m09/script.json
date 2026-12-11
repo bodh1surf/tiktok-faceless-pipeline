@@ -1,0 +1,70 @@
+{
+ "id": "m09",
+ "title": "Don't count the quiet friend out",
+ "style": "motivxmab look; his 43.5K hook 'Dont count the quiet friend out', our script",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "TBD",
+ "caption": "Don't count the quiet friend out. #selfimprovement #mindset #success #entrepreneur #fyp",
+ "lines": [
+  {
+   "text": "Don't count out the quiet friend in your group.",
+   "caps": "DON'T COUNT OUT|THE *QUIET* FRIEND|IN YOUR *GROUP*.",
+   "gap": 0.15
+  },
+  {
+   "text": "The one who never brags, never posts, and barely talks about their plans.",
+   "caps": "THE ONE WHO|NEVER *BRAGS*,|NEVER POSTS,|AND BARELY TALKS|ABOUT THEIR *PLANS*.",
+   "gap": 0.15
+  },
+  {
+   "text": "While everyone else announces every goal, they just disappear for a while.",
+   "caps": "WHILE EVERYONE ELSE|*ANNOUNCES*|EVERY GOAL,|THEY JUST *DISAPPEAR*|FOR A WHILE.",
+   "gap": 0.15
+  },
+  {
+   "text": "No updates. No hype.",
+   "caps": "NO *UPDATES*.|NO *HYPE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Then one day, you hear they bought a house.",
+   "caps": "THEN ONE DAY,|YOU HEAR THEY|BOUGHT A *HOUSE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Or they're running a business with ten people working for them.",
+   "caps": "OR THEY'RE RUNNING|A *BUSINESS*|WITH *TEN* PEOPLE|WORKING FOR THEM.",
+   "gap": 0.15
+  },
+  {
+   "text": "Nobody saw it coming, because they never asked for an audience.",
+   "caps": "NOBODY SAW IT|*COMING*,|BECAUSE THEY|NEVER ASKED FOR|AN *AUDIENCE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Quiet people don't need applause to keep going.",
+   "caps": "QUIET PEOPLE|DON'T NEED|*APPLAUSE*|TO KEEP GOING.",
+   "gap": 0.15
+  },
+  {
+   "text": "They learn, they save, they build, while everyone else is still talking.",
+   "caps": "THEY *LEARN*,|THEY *SAVE*,|THEY *BUILD*,|WHILE EVERYONE ELSE|IS STILL TALKING.",
+   "gap": 0.15
+  },
+  {
+   "text": "So the friend who says the least might be the one planning the most.",
+   "caps": "SO THE FRIEND|WHO SAYS THE *LEAST*|MIGHT BE THE ONE|PLANNING THE *MOST*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Loud people announce. Quiet people arrive.",
+   "caps": "LOUD PEOPLE|*ANNOUNCE*.|QUIET PEOPLE|*ARRIVE*.",
+   "gap": 0.15,
+   "punch": true
+  }
+ ]
+}

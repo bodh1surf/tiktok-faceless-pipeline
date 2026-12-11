@@ -65,7 +65,7 @@ def s0(t):
 def s1(t):
     ti = wt(1, 'idea'); ty = wt(1, 'two'); s = S(1)
     pawn(700, FLOOR, 320, 'you', 1)
-    k, a = pop(t, ti - 0.15)
+    k, a = pop(t, S(1) + 0.1)
     with at(880, 300, k): bulb(880, 290, 50, a, 0.5 + 0.5 * math.sin(t * 9) * (t > ty), t)
     d = int(730 * eo(seg(t, ty - 0.3, E(1))))
     k2, a2 = pop(t, ty - 0.3)
@@ -74,7 +74,8 @@ def s1(t):
 
 def s2(t):
     tb = wt(2, 'business'); tc = wt(2, 'channel'); tg = wt(2, 'gym'); tm = wt(2, 'move')
-    xs = (480, 800, 1120, 1440)
+    xs = (520, 840, 1160, 1480)
+    pawn(300, FLOOR, 250, 'you', 1)
     k, a = pop(t, tb - 0.1)
     with at(xs[0], 360, k): building(xs[0], 470, 120, 200, 1, 1, a)
     k, a = pop(t, tc - 0.1)
@@ -119,7 +120,7 @@ def s6(t):
 def s7(t):
     tw = wt(7, 'watching'); tth = wt(7, 'think'); s = S(7)
     pawn(620, FLOOR, 330, 'you', 1)
-    k, a = pop(t, tw - 0.1)
+    k, a = pop(t, S(7) + 0.1)
     with at(1220, 360, k): eye(1220, 360, 130, a)
     xmark(1220, 360, 120, 90, seg(t, tth, tth + 0.35))
 
@@ -127,14 +128,14 @@ def s8(t):
     tw = wt(8, 'worst'); tm = wt(8, 'month'); s = S(8)
     pawn(520, FLOOR, 300, 'you', 1, hdy=8 * eo(seg(t, tw, tw + 0.2)) * (1 - seg(t, tw + 0.5, tw + 0.9)))
     xmark(520, 260, 40, 40, seg(t, tw + 0.1, tw + 0.4))
-    hb = 300 * eo(seg(t, tm - 0.2, tm + 0.5)); hs = 60 * seg(t, tm, tm + 0.5)
+    hb = 40 + 260 * eo(seg(t, tm - 0.2, tm + 0.5)); hs = 40 + 20 * seg(t, tm, tm + 0.5)
     c = P.c
     c.rectangle(1020, FLOOR - hb, 120, hb)
     if not P.glow: rgba(BLUE, 0.9); c.fill_preserve()
     rgba(BLUE_L, 1); c.set_line_width(3); c.stroke()
     c.rectangle(1300, FLOOR - hs, 120, hs); rgba(GREY, 0.8); c.stroke()
-    text('1 MONTH', 1080, 690, 28, BLUE_L, seg(t, tm, tm + 0.2), 0.1, glow=True)
-    text('2 YEARS THINKING', 1360, 690, 24, GREY, seg(t, tm + 0.2, tm + 0.4), 0.1)
+    text('1 MONTH', 1080, 690, 28, BLUE_L, seg(t, S(8), S(8) + 0.3), 0.1, glow=True)
+    text('2 YEARS THINKING', 1360, 690, 24, GREY, seg(t, S(8) + 0.2, S(8) + 0.5), 0.1)
 
 def s9(t):
     tb = wt(9, 'best'); tc = wt(9, 'changes'); s = S(9)
@@ -161,7 +162,7 @@ def s11(t):
 
 def s12(t):
     tt = wt(12, 'today'); tt2 = wt(12, 'today', 1); s = S(12)
-    k, a = pop(t, tt - 0.2)
+    k, a = pop(t, S(12) + 0.1)
     with at(1200, 360, k):
         card(1200, 360, 380, 240, a); text('TODAY', 1200, 300, 54, WHITE, a, 0.1)
         checkbox(1200, 400, 70, seg(t, tt2, tt2 + 0.35), a)

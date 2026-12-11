@@ -106,7 +106,7 @@ def s4(t):
 
 def s5(t):
     th = wt(5, 'house'); s = S(5)
-    k, a = pop(t, th - 0.15, 0.35)
+    k, a = pop(t, S(5) + 0.1, 0.35)
     with at(1200, FLOOR, k): house(1200, FLOOR, 1.5, a, seg(t, th, th + 0.3))
     pawn(760, FLOOR, 330, 'you', 1, arm=eo(seg(t, th + 0.1, th + 0.4)), arm_side=1)
     ring(1200, FLOOR - 160, 230, t, th + 0.1)
@@ -145,7 +145,7 @@ def s8(t):
 
 def s9(t):
     tw = wt(9, 'watching'); twk = wt(9, 'working'); s = S(9)
-    k, a = pop(t, tw - 0.15)
+    k, a = pop(t, S(9) + 0.1)
     with at(1000, 340, k): eye(1000, 340, 110, a)
     xmark(1000, 340, 100, 80, seg(t, tw + 0.15, tw + 0.5))
     k2, a2 = pop(t, twk - 0.15)
@@ -169,7 +169,7 @@ def s11(t):
     pawn(620, FLOOR, 330, 'you', 1)
     k, a = pop(t, tl - 0.1)
     bubble(780, 280, '...', a, k)
-    k2, a2 = pop(t, tm - 0.25, 0.35)
+    k2, a2 = pop(t, S(11) + 0.2, 0.35)
     with at(1250, 360, k2):
         card(1250, 360, 480, 300, a2, 0.18)
         for i in range(5): line([(1050 + i * 100, 240), (1050 + i * 100, 480)], BLUE_L, a2 * 0.35, 1.5)

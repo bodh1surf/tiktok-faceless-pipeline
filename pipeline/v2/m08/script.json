@@ -46,6 +46,11 @@
    "gap": 0.15
   },
   {
+   "text": "Nobody is watching you as closely as you think they are.",
+   "caps": "NOBODY IS *WATCHING* YOU|AS CLOSELY|AS YOU *THINK*|THEY ARE.",
+   "gap": 0.15
+  },
+  {
    "text": "Worst case, you fail, and learn more in one month than in two years of thinking.",
    "caps": "*WORST* CASE,|YOU FAIL,|AND LEARN MORE|IN ONE *MONTH*|THAN IN TWO YEARS|OF THINKING.",
    "gap": 0.15
@@ -64,6 +69,11 @@
   {
    "text": "Just the same day, on repeat, for the next ten years.",
    "caps": "JUST THE SAME DAY,|ON *REPEAT*,|FOR THE NEXT|*TEN* YEARS.",
+   "gap": 0.15
+  },
+  {
+   "text": "One day you'll wish you'd started today, so why not actually start today?",
+   "caps": "ONE DAY YOU'LL WISH|YOU'D STARTED *TODAY*,|SO WHY NOT|ACTUALLY START|*TODAY*?",
    "gap": 0.15
   },
   {

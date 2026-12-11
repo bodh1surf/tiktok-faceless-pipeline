@@ -26,6 +26,11 @@
    "gap": 0.15
   },
   {
+   "text": "Their phone isn't full of selfies. It's full of notes and plans.",
+   "caps": "THEIR PHONE ISN'T|FULL OF *SELFIES*.|IT'S FULL OF|*NOTES* AND PLANS.",
+   "gap": 0.15
+  },
+  {
    "text": "No updates. No hype.",
    "caps": "NO *UPDATES*.|NO *HYPE*.",
    "gap": 0.15
@@ -48,6 +53,11 @@
   {
    "text": "Quiet people don't need applause to keep going.",
    "caps": "QUIET PEOPLE|DON'T NEED|*APPLAUSE*|TO KEEP GOING.",
+   "gap": 0.15
+  },
+  {
+   "text": "They don't care who's watching. They only care about what's working.",
+   "caps": "THEY DON'T CARE|WHO'S *WATCHING*.|THEY ONLY CARE|ABOUT WHAT'S *WORKING*.",
    "gap": 0.15
   },
   {

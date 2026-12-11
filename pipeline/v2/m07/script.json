@@ -1,0 +1,90 @@
+{
+ "id": "m07",
+ "title": "Talk to her",
+ "style": "motivxmab look; beats of his 114K video, our words (clean)",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "caption": "It's one word, not a life sentence. #selfimprovement #mindset #motivation #confidence #fyp",
+ "sound": "TBD",
+ "lines": [
+  {
+   "text": "Talk to the prettiest girl you see today.",
+   "caps": "*TALK* TO THE|PRETTIEST GIRL|YOU SEE *TODAY*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Seriously. What's actually stopping you?",
+   "caps": "SERIOUSLY.|WHAT'S ACTUALLY|*STOPPING* YOU?",
+   "gap": 0.15
+  },
+  {
+   "text": "You see her, and suddenly all your confidence is gone.",
+   "caps": "YOU SEE HER,|AND SUDDENLY|ALL YOUR *CONFIDENCE*|IS *GONE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Your brain starts making excuses.",
+   "caps": "YOUR BRAIN|STARTS MAKING|*EXCUSES*.",
+   "gap": 0.15
+  },
+  {
+   "text": "She's out of my league. What if she laughs? What if she says no?",
+   "caps": "SHE'S OUT OF|MY *LEAGUE*.|WHAT IF SHE *LAUGHS*?|WHAT IF|SHE SAYS *NO*?",
+   "gap": 0.15
+  },
+  {
+   "text": "But say you walk over anyway and introduce yourself.",
+   "caps": "BUT SAY YOU|*WALK* OVER ANYWAY|AND INTRODUCE|*YOURSELF*.",
+   "gap": 0.15
+  },
+  {
+   "text": "You talk for a minute, and she tells you she's not interested.",
+   "caps": "YOU TALK|FOR A MINUTE,|AND SHE TELLS YOU|SHE'S *NOT* INTERESTED.",
+   "gap": 0.15
+  },
+  {
+   "text": "So what? You smile, say no worries, and walk away.",
+   "caps": "SO WHAT?|YOU *SMILE*,|SAY NO WORRIES,|AND WALK *AWAY*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Maybe you feel awkward for five minutes.",
+   "caps": "MAYBE YOU FEEL|*AWKWARD*|FOR *FIVE* MINUTES.",
+   "gap": 0.15
+  },
+  {
+   "text": "Maybe you replay it in your head all night.",
+   "caps": "MAYBE YOU *REPLAY* IT|IN YOUR HEAD|ALL *NIGHT*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Then it hits you. Nothing happened.",
+   "caps": "THEN IT HITS YOU.|*NOTHING*|HAPPENED.",
+   "gap": 0.15,
+   "punch": true
+  },
+  {
+   "text": "The world didn't end. Nobody remembers it tomorrow.",
+   "caps": "THE WORLD|DIDN'T *END*.|NOBODY REMEMBERS IT|*TOMORROW*.",
+   "gap": 0.15
+  },
+  {
+   "text": "And next time, you're not half as scared.",
+   "caps": "AND NEXT TIME,|YOU'RE NOT|HALF AS *SCARED*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Rejection doesn't get easier by avoiding it. It gets easier when you prove you can take it.",
+   "caps": "*REJECTION* DOESN'T|GET EASIER|BY *AVOIDING* IT.|IT GETS EASIER|WHEN YOU PROVE|YOU CAN *TAKE* IT.",
+   "gap": 0.15
+  },
+  {
+   "text": "No is one word. Not a life sentence.",
+   "caps": "*NO* IS ONE WORD.|NOT A LIFE|*SENTENCE*.",
+   "gap": 0.15
+  }
+ ]
+}

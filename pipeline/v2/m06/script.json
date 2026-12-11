@@ -1,0 +1,80 @@
+{
+ "id": "m06",
+ "title": "Your best friend is your edge",
+ "style": "motivxmab look; beats of his 146K video, our words",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "caption": "Lock in with your best friend. #succes #mindset #selfimprovement #entrepreneur #fyp",
+ "sound": "TBD",
+ "lines": [
+  {
+   "text": "Your best friend might be the biggest edge you'll ever have in business.",
+   "caps": "YOUR BEST *FRIEND*|MIGHT BE THE|BIGGEST *EDGE*|YOU'LL EVER HAVE|IN BUSINESS.",
+   "gap": 0.15
+  },
+  {
+   "text": "Picture two friends who turn one idea into real money.",
+   "caps": "PICTURE TWO FRIENDS|WHO TURN|ONE *IDEA*|INTO REAL *MONEY*.",
+   "gap": 0.15
+  },
+  {
+   "text": "One of them could sell anything to anyone.",
+   "caps": "ONE OF THEM|COULD *SELL*|ANYTHING|TO ANYONE.",
+   "gap": 0.15
+  },
+  {
+   "text": "The other tracks every dollar and actually gets the work done.",
+   "caps": "THE OTHER TRACKS|EVERY *DOLLAR*|AND ACTUALLY GETS|THE WORK *DONE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Alone, they'd both be stuck.",
+   "caps": "*ALONE*,|THEY'D BOTH|BE *STUCK*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Together, they split the jobs and cover each other's gaps.",
+   "caps": "*TOGETHER*,|THEY SPLIT THE JOBS|AND COVER|EACH OTHER'S *GAPS*.",
+   "gap": 0.15
+  },
+  {
+   "text": "When the first sale comes in, they don't spend it. They put it straight back in.",
+   "caps": "WHEN THE FIRST|*SALE* COMES IN,|THEY DON'T SPEND IT.|THEY PUT IT|STRAIGHT *BACK* IN.",
+   "gap": 0.15
+  },
+  {
+   "text": "But the real advantage isn't skill. It's trust.",
+   "caps": "BUT THE REAL|ADVANTAGE|ISN'T *SKILL*.|IT'S *TRUST*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Nobody's wondering if the other one is slacking off.",
+   "caps": "NOBODY'S WONDERING|IF THE OTHER ONE|IS *SLACKING* OFF.",
+   "gap": 0.15
+  },
+  {
+   "text": "They can pitch crazy ideas, argue about decisions, and say it straight when something isn't working.",
+   "caps": "THEY CAN PITCH|*CRAZY* IDEAS,|ARGUE ABOUT|*DECISIONS*,|AND SAY IT STRAIGHT|WHEN SOMETHING|ISN'T *WORKING*.",
+   "gap": 0.15
+  },
+  {
+   "text": "And when one of them has a bad week, the other keeps it moving.",
+   "caps": "AND WHEN ONE OF THEM|HAS A *BAD* WEEK,|THE OTHER|KEEPS IT *MOVING*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Nobody carries the whole thing alone.",
+   "caps": "NOBODY *CARRIES*|THE WHOLE THING|*ALONE*.",
+   "gap": 0.15,
+   "punch": true
+  },
+  {
+   "text": "Different skills. Same hunger. That's how you build something big.",
+   "caps": "DIFFERENT *SKILLS*.|SAME *HUNGER*.|THAT'S HOW YOU BUILD|SOMETHING *BIG*.",
+   "gap": 0.15
+  }
+ ]
+}

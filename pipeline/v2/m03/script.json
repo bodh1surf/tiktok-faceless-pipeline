@@ -12,7 +12,7 @@
  "lines": [
   {
    "text": "Imagine making your first million with the friend you used to get detention with.",
-   "caps": "IMAGINE MAKING|YOUR FIRST *MILLION*|WITH THE FRIEND|YOU GOT *DETENTION* WITH.",
+   "caps": "IMAGINE MAKING|YOUR FIRST *MILLION*|WITH THE FRIEND|YOU USED TO GET|*DETENTION* WITH.",
    "gap": 0.15
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "text": "You two already know each other better than most business partners ever will.",
-   "caps": "YOU TWO ALREADY|KNOW EACH OTHER|BETTER THAN MOST|*PARTNERS* EVER WILL.",
+   "caps": "YOU TWO ALREADY|KNOW EACH OTHER|BETTER THAN MOST|BUSINESS *PARTNERS*|EVER WILL.",
    "gap": 0.15
   },
   {
@@ -62,12 +62,12 @@
   },
   {
    "text": "You split the work, split the money, and celebrate every small win together.",
-   "caps": "YOU SPLIT THE WORK,|SPLIT THE *MONEY*,|AND CELEBRATE|EVERY SMALL *WIN*.",
+   "caps": "YOU SPLIT THE WORK,|SPLIT THE *MONEY*,|AND CELEBRATE EVERY|SMALL *WIN* TOGETHER.",
    "gap": 0.15
   },
   {
    "text": "And the best part? One day you'll be sitting in a boardroom,",
-   "caps": "AND THE BEST PART?|ONE DAY YOU'LL BE|IN A *BOARDROOM*,",
+   "caps": "AND THE BEST PART?|ONE DAY YOU'LL BE|SITTING IN A *BOARDROOM*,",
    "gap": 0.15
   },
   {

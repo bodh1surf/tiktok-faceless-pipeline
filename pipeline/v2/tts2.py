@@ -73,12 +73,12 @@ class EdgeTTS:
                     elif ch['type'] == 'WordBoundary':
                         self.words.append((ch['text'], ch['offset'] / 1e7, (ch['offset'] + ch['duration']) / 1e7))
         # The Edge service sometimes returns no audio at random (seen with Andrew, Dec 2026): retry.
-        for attempt in range(6):
+        for attempt in range(12):
             self.words = []
             try:
                 self.asyncio.run(run()); break
             except self.edge_tts.exceptions.NoAudioReceived:
-                if attempt == 5: raise
+                if attempt == 11: raise
                 import time; time.sleep(1 + attempt)
         return decode(path)
 

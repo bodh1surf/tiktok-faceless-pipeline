@@ -92,7 +92,7 @@ def s3(t):
 def s4(t):
     tl = wt(4, 'league'); tla = wt(4, 'laughs'); tn = wt(4, 'no'); s = S(4)
     pawn(600, FLOOR, 330, 'you', 1, hdx=-8 * seg(t, tn, tn + 0.3))
-    for i, (x, y, lb, t0) in enumerate(((1100, 260, 'OUT OF MY LEAGUE', tl), (1300, 370, 'SHE\'LL LAUGH', tla), (1100, 480, 'SHE\'LL SAY NO', tn))):
+    for i, (x, y, lb, t0) in enumerate(((1100, 260, 'OUT OF MY LEAGUE', tl), (1300, 370, 'SHE\'LL LAUGH', tla), (1100, 480, 'SHE\'LL SAY NO', wt(4, 'says')))):
         k, a = pop(t, t0 - 0.1)
         thought(x, y, lb, a, k)
 
@@ -110,7 +110,7 @@ def s6(t):
     pawn(780, FLOOR, 320, 'you', 1, hdy=6 * eo(seg(t, tn, tn + 0.3)))
     her(1180, 310, t)
     k, a = pop(t, tn - 0.1)
-    bubble(1420, 300, 'NOT INTERESTED', a, k)
+    bubble(1250, 255, 'NOT INTERESTED', a, k)
 
 def s7(t):
     ts = wt(7, 'smile'); ta = wt(7, 'away'); s = S(7)
@@ -128,7 +128,7 @@ def s8(t):
     for i in range(3):
         u = ((t - s) * 1.5 + i / 3) % 1
         text('.', 760 + i * 26, FLOOR - 330 - 6 * math.sin(t * 8 + i), 60, WHITE, 0.8, 0)
-    k, a = pop(t, tf - 0.2)
+    k, a = pop(t, S(8) + 0.1)
     with at(1220, 360, k):
         sweep = -math.pi / 2 + 2 * math.pi * eo(seg(t, tf, E(8))) * (5 / 60)
         clockface(1220, 360, 120, -math.pi / 2 + (t - tf) * 2.5 if t > tf else -math.pi / 2, a)
@@ -185,11 +185,10 @@ def s13(t):
     grow = eo(seg(t, tk, tk + 0.5))
     pawn(lerp(700, 760, 1 - hide), FLOOR, 300 - 60 * hide + 50 * grow, 'you', 1)
     for i in range(3):
-        t0 = tr + 0.25 * i if t < tk - 0.4 else tk - 0.3 + 0.2 * i
-        u = seg(t, t0, t0 + 0.6)
-        if 0 < u < 1:
-            bx = lerp(1500, 900, min(u * 1.6, 1)) + (300 * max(0, u * 1.6 - 1) if t > tk - 0.4 else 0)
-            text('NO', bx, 300 + i * 90, 64, WHITE, 1 - seg(u, 0.8, 1), 0.06)
+        u = ((t - s) / 1.1 + i / 3) % 1
+        bx = lerp(1350, 880, min(u * 1.5, 1))
+        if u * 1.5 > 1: bx += 260 * (u * 1.5 - 1) * (1 if t > tk else -0.2)
+        text('NO', bx, 280 + i * 90, 64, WHITE, (1 - seg(u, 0.85, 1)) * seg(t, s, s + 0.2), 0.06)
     ring(760, FLOOR - 170, 220, t, tk)
 
 def s14(t):

@@ -67,7 +67,7 @@ def s0(t):
 def s1(t):
     ti = wt(1, 'idea'); tm = wt(1, 'money'); s = S(1)
     duo(620, 1300, 320, t)
-    k, a = pop(t, ti - 0.15)
+    k, a = pop(t, S(1) + 0.1)
     with at(960, 340, k * (1 + 0.04 * math.sin(t * 7))): bulb(960, 330, 64, a, seg(t, ti, ti + 0.2), t)
     if t > tm - 0.1:
         coin_stack(960, FLOOR, int(1 + 7 * eo(seg(t, tm - 0.1, tm + 0.5))), seg(t, tm - 0.1, tm + 0.1))
@@ -115,11 +115,11 @@ def s4(t):
 def s5(t):
     tt = wt(5, 'together'); tg = wt(5, 'gaps'); s = S(5)
     j = eio(seg(t, tt - 0.1, tt + 0.5))
-    duo(lerp(420, 640, j), lerp(1500, 1280, j), 310, t)
+    duo(lerp(420, 640, j), lerp(1500, 1280, j), 270, t)
     snap = eio(seg(t, tg - 0.3, tg + 0.1))
-    piece(lerp(760, 960, snap), 330, 150, -1, 1, glow=True)
-    piece(lerp(1160, 960, snap), 330, 150, 1, 1)
-    ring(960, 330, 170, t, tg + 0.1)
+    piece(lerp(800, 960, snap), 290, 120, -1, 1, glow=True)
+    piece(lerp(1120, 960, snap), 290, 120, 1, 1)
+    ring(960, 290, 150, t, tg + 0.1)
 
 def s6(t):
     ts = wt(6, 'sale'); tb = wt(6, 'back'); s = S(6)
@@ -134,7 +134,7 @@ def s6(t):
 
 def s7(t):
     tsk = wt(7, 'skill'); ttr = wt(7, 'trust')
-    pill('SKILL', 640, 300, t, tsk - 0.1, 40)
+    pill('SKILL', 640, 300, t, S(7) + 0.1, 40)
     xmark(640, 300, 120, 44, seg(t, ttr - 0.2, ttr + 0.1))
     pill('TRUST', 1280, 300, t, ttr, 48, BLUE_L, glow=True)
     duo(1180, 1400, 280, t)
@@ -153,9 +153,11 @@ def s8(t):
 
 def s9(t):
     tc = wt(9, 'crazy'); tdc = wt(9, 'decisions'); tw = wt(9, 'working'); s = S(9)
-    duo(520, 1420, 300, t)
-    k, a = pop(t, tc - 0.1)
-    with at(720, 340, k): bulb(720, 330, 62, a, 1, t)
+    ta = wt(9, 'argue')
+    pawn(1420, FLOOR, 282, 'white', 1, hdx=10 * math.sin(t * 9) * (ta < t < tdc + 0.5), arm=0.5 + 0.3 * math.sin(t * 7), arm_side=-1)
+    pawn(520, FLOOR, 300, 'you', 1, arm=0.5 + 0.35 * math.sin(t * 6), arm_side=1, hdy=-6 * abs(math.sin(t * 5)))
+    k, a = pop(t, S(9) + 0.1)
+    with at(720, 340, k * (1 + 0.06 * math.sin(t * 6))): bulb(720, 330 + 8 * math.sin(t * 3), 62, a, 1, t)
     k2, a2 = pop(t, tdc - 0.1)
     if a2 > 0:
         with at(960, 340, k2):

@@ -62,7 +62,7 @@ def s0(t):
     pawn(900, FLOOR, 350, 'you', 1)
     ring(900, FLOOR - 175, 200, t, 0.15)
     k, a = pop(t, tf - 0.1)
-    test(1110, 330, 'F', a, 0.12, k)
+    test(1160, 300, 'F', a, 0.12, k)
     n = int(1 + 9 * eo(seg(t, tr - 0.1, tr + 0.6)))
     if t > tr - 0.1:
         coin_stack(1170, FLOOR, n, seg(t, tr - 0.1, tr + 0.1))
@@ -129,7 +129,7 @@ def s6(t):
     for i, x in enumerate((640, 780, 900)):
         pawn(x, FLOOR, 240, 'grey', 1, hdx=5 * math.sin(t * 30) * (t > ts))
     j = seg(t, tr - 0.1, tr + 0.6)
-    jx = lerp(820, 1420, eio(j)); jy = FLOOR - 220 * math.sin(math.pi * j)
+    jx = lerp(950, 1420, eio(j)); jy = FLOOR - 220 * math.sin(math.pi * j)
     pawn(jx, jy, 300, 'you', 1)
     pill('RISK', 1100, 300, t, tr, 34, BLUE_L, glow=True)
 
@@ -201,7 +201,7 @@ def s12(t):
         star(x, FLOOR - 290, 24, seg(t, s + 0.1 * i, s + 0.2 + 0.1 * i))
     wx = lerp(1180, 1560, eo(seg(t, tf, E(12))))
     pawn(wx, FLOOR, 300, 'you', 1, hdy=-6 * abs(math.sin(t * 9)))
-    pill('TOO SCARED', 800, 260, t, tt - 0.1, 30)
+    pill('TOO SCARED', 800, 690, t, tf, 30)
 
 def s13(t):
     ta = wt(13, 'answers'); tat = wt(13, 'attempts'); s = S(13)
@@ -214,9 +214,9 @@ def s13(t):
         sx = 1100 + i * 110; sy = FLOOR - i * 60
         line([(sx, sy), (sx, sy - 60), (sx + 110, sy - 60)], WHITE, seg(t, ta + 0.1 * i, ta + 0.1 * i + 0.2), 3)
     up = eio(seg(t, tat - 0.2, tat + 0.6))
-    i = up * 3.5
+    i = up * 3.2
     pawn(1150 + i * 110, FLOOR - 60 * int(i + 0.5) , 230, 'you', 1)
-    coin_stack(1600, FLOOR - 240, int(1 + 5 * eo(seg(t, tat, tat + 0.5))), seg(t, tat - 0.2, tat))
+    coin_stack(1680, FLOOR - 240, int(1 + 5 * eo(seg(t, tat, tat + 0.5))), seg(t, tat - 0.2, tat))
     pill('ATTEMPTS', 1350, 690, t, tat - 0.05, 30, BLUE_L, glow=True)
     ring(1350, FLOOR - 200, 140, t, tat)
 

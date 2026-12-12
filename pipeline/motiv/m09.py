@@ -157,12 +157,12 @@ def s10(t):
     tl = wt(10, 'learn'); ts = wt(10, 'save'); tb = wt(10, 'build'); tk = wt(10, 'talking')
     loud(t, a=0.35)
     k, a = pop(t, tl - 0.1)
-    with at(520, 330, k): paper(520, 330, 120, 150, a)
+    with at(460, 330, k): paper(460, 330, 120, 150, a)
     k, a = pop(t, ts - 0.1)
-    if a > 0: coin_stack(760, 420, int(1 + 4 * eo(seg(t, ts, ts + 0.4))), a)
+    if a > 0: coin_stack(640, 420, int(1 + 4 * eo(seg(t, ts, ts + 0.4))), a)
     k, a = pop(t, tb - 0.1)
-    if a > 0: building(980, 420, 110, 180, 1, seg(t, tb, tb + 0.4), a)
-    pawn(760, FLOOR, 200, 'you', 1)
+    if a > 0: building(820, 420, 110, 180, 1, seg(t, tb, tb + 0.4), a)
+    pawn(640, FLOOR, 200, 'you', 1)
 
 def s11(t):
     tl = wt(11, 'least'); tm = wt(11, 'most'); s = S(11)

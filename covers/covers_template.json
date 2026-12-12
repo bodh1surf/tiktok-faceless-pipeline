@@ -1464,5 +1464,144 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m08-what-are-you-afraid-of",
+  "frame": "covers/stills/m08.png",
+  "crop": {
+   "fx": 0.38,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 23",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "WHAT ARE YOU SO AFRAID OF",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "NOBODY",
+    "x": 40,
+    "y": 700,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "WATCHING.",
+    "x": 40,
+    "y": 880,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 940,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "FEAR KEEPS YOU EXACTLY WHERE YOU ARE",
+    "x": 52,
+    "y": 990,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m09-quiet-friend",
+  "frame": "covers/stills/m09.png",
+  "crop": {
+   "fx": 0.44,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 24",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "DON'T COUNT OUT THE QUIET FRIEND",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "QUIET.",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "LOUD PEOPLE ANNOUNCE. QUIET PEOPLE ARRIVE.",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

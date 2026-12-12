@@ -10,4 +10,4 @@ Self-checks: holds.py still_share 0.12, no holds >= 1.2 s; nothing important bel
 | m06 | m06-best-friend-edge.mp4 | 40.0 s, 1080p60, 9.4 MB, -15.5 LUFS | Andrew +14% | TBD after review | beats of his 146K video, our words, own pictures; still 0.06; sent to Reviewer r1 |
 | m07 | m07-talk-to-her.mp4 | 39.2 s, 1080p60, 9.3 MB, -15.5 LUFS | Andrew +14% | TBD after review | beats of his 114K video (clean, no swears), our words; still 0.03; sent to Reviewer r1 |
 | m08 | m08-what-are-you-afraid-of.mp4 | 37.8 s, 1080p60, 9.0 MB, -15.5 LUFS | Andrew +14% | TBD | his 49.7K hook, our script + pictures; still 0.07; sent to Reviewer r1 |
-| m09 | m09-quiet-friend.mp4 | 38.4 s, 1080p60, 9.0 MB, -15.5 LUFS | Andrew +14% | TBD | his 43.5K hook, our script + pictures; still 0.06; sent to Reviewer r1 |
+| m09 | m09-quiet-friend.mp4 | 38.4 s, 1080p60, 9.0 MB, -15.5 LUFS | Andrew +14% | TBD | his 43.5K hook, our script + pictures; still 0.06; APPROVED r2 8.5 |

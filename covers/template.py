@@ -42,6 +42,8 @@ VIDEOS = [  # posting order = series number
  ("m05-fails-the-most-tests", "m05.png", {"fx": .5, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE STUDENT WHO FAILS THE MOST", ["RICHEST?"], "SCHOOL GRADES ANSWERS. LIFE PAYS ATTEMPTS."),
  ("m06-best-friend-edge", "m06.png", {"fx": .36, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE BIGGEST EDGE IN BUSINESS", ["BEST", "FRIEND."], "DIFFERENT SKILLS. SAME HUNGER."),
  ("m07-talk-to-her", "m07.png", {"fx": .5, "fy": .714, "px": .5, "py": .97, "h": .85}, "WHAT HAPPENS WHEN SHE SAYS NO", ["NOTHING."], "ONE WORD. NOT A LIFE SENTENCE."),
+ ("m08-what-are-you-afraid-of", "m08.png", {"fx": .38, "fy": .714, "px": .5, "py": .97, "h": .85}, "WHAT ARE YOU SO AFRAID OF", ["NOBODY", "WATCHING."], "FEAR KEEPS YOU EXACTLY WHERE YOU ARE"),
+ ("m09-quiet-friend", "m09.png", {"fx": .44, "fy": .714, "px": .5, "py": .97, "h": .85}, "DON'T COUNT OUT THE QUIET FRIEND", ["QUIET."], "LOUD PEOPLE ANNOUNCE. QUIET PEOPLE ARRIVE."),
 ]
 
 if __name__ == "__main__":

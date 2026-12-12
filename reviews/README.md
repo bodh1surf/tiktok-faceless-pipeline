@@ -78,6 +78,8 @@ Raw numbers: `data/`.
 | m05 fails-the-most-tests | 1 | APPROVED | 8.5 | motiv/m05.md |
 | m06 best-friend-edge | 1 | APPROVED | 8.5 | motiv/m06.md |
 | m07 talk-to-her | 1 | APPROVED | 8.5 | motiv/m07.md |
+| m08 what-are-you-afraid-of | 1 | APPROVED | 8.5 | motiv/m08.md |
+| m09 quiet-friend | 1 | DENIED | 8.0 | motiv/m09.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

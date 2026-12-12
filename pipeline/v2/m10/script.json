@@ -1,0 +1,90 @@
+{
+ "id": "m10",
+ "title": "Or we can go up",
+ "style": "motivxmab look; his 151.5K hook 'Or we can go up.', our script",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "TBD",
+ "caption": "Stay where you are, or go up. #selfimprovement #mindset #discipline #success #fyp",
+ "lines": [
+  {
+   "text": "You can stay where you are, or we can go up.",
+   "caps": "YOU CAN *STAY*|WHERE YOU ARE,|OR WE CAN *GO UP*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Same job, same excuses, same conversations every weekend.",
+   "caps": "SAME *JOB*,|SAME EXCUSES,|SAME CONVERSATIONS|EVERY *WEEKEND*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Everyone around you says this is just how life is.",
+   "caps": "EVERYONE AROUND YOU|SAYS THIS IS|JUST HOW *LIFE* IS.",
+   "gap": 0.15
+  },
+  {
+   "text": "Bills, traffic, and waiting for Friday.",
+   "caps": "*BILLS*, TRAFFIC,|AND WAITING|FOR *FRIDAY*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Five years later, nothing has changed except your age.",
+   "caps": "*FIVE YEARS* LATER,|NOTHING HAS CHANGED|EXCEPT YOUR *AGE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "But look at the people who actually made it.",
+   "caps": "BUT LOOK AT|THE PEOPLE WHO|ACTUALLY *MADE IT*.",
+   "gap": 0.15
+  },
+  {
+   "text": "They weren't smarter or luckier. They just decided to climb.",
+   "caps": "THEY WEREN'T *SMARTER*|OR LUCKIER.|THEY JUST DECIDED|TO *CLIMB*.",
+   "gap": 0.15
+  },
+  {
+   "text": "One extra hour a day. One skill at a time.",
+   "caps": "ONE EXTRA *HOUR*|A DAY.|ONE *SKILL*|AT A TIME.",
+   "gap": 0.15
+  },
+  {
+   "text": "Gym in the morning. Building at night.",
+   "caps": "*GYM* IN|THE MORNING.|*BUILDING*|AT NIGHT.",
+   "gap": 0.15
+  },
+  {
+   "text": "Saving instead of spending everything you make.",
+   "caps": "*SAVING* INSTEAD|OF SPENDING|EVERYTHING YOU *MAKE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "Your friends might laugh at first. That's fine.",
+   "caps": "YOUR FRIENDS MIGHT|*LAUGH* AT FIRST.|THAT'S *FINE*.",
+   "gap": 0.15
+  },
+  {
+   "text": "The ones who matter will climb with you.",
+   "caps": "THE ONES WHO *MATTER*|WILL CLIMB|WITH *YOU*.",
+   "gap": 0.15
+  },
+  {
+   "text": "The ones who don't will watch from the bottom.",
+   "caps": "THE ONES WHO DON'T|WILL *WATCH*|FROM THE *BOTTOM*.",
+   "gap": 0.15
+  },
+  {
+   "text": "The bottom is crowded. The top has room.",
+   "caps": "THE BOTTOM IS *CROWDED*.|THE TOP HAS *ROOM*.",
+   "gap": 0.15,
+   "punch": true
+  },
+  {
+   "text": "So you can stay where you are. Or we can go up.",
+   "caps": "SO YOU CAN *STAY*|WHERE YOU ARE.|OR WE CAN *GO UP*.",
+   "gap": 0.15
+  }
+ ]
+}

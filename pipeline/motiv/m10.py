@@ -82,7 +82,7 @@ def s2(t):
     for i, lb in enumerate(("THAT'S LIFE", 'BE REALISTIC')):
         k, a = pop(t, S(2) + 0.25 + 0.35 * i)
         bubble(1150 + 330 * i, 250 + 50 * i, lb, a, k, grey=True)
-    pawn(600, FLOOR, 320, 'you', 1 - 0.3 * seg(t, tl, tl + 0.4))
+    pawn(600, FLOOR, 320, 'you', 1, hdy=4 * seg(t, tl, tl + 0.4))
 
 def s3(t):
     tb = wt(3, 'bills'); ttr = wt(3, 'traffic'); tf = wt(3, 'friday')
@@ -185,7 +185,7 @@ def s12(t):
 def s13(t):
     tc = wt(13, 'crowded'); tr = wt(13, 'room')
     stairs(X0 - 150, 5, 1, seg(t, tr - 0.1, tr + 0.1))
-    k, a = pop(t, tc - 0.2)
+    k, a = pop(t, S(13) + 0.05)
     crowd(260, 860, 7, 200, 'grey', a, t)
     xt, yt = X0 - 150 + 4.5 * SW, FLOOR - 5 * SH
     pawn(xt, yt, 165, 'you', seg(t, S(13) + 0.2, S(13) + 0.5))

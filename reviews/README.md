@@ -1,5 +1,7 @@
 # reviews/ · Quality Reviewer
 
+**Creators: read [STANDARDS.md](STANDARDS.md) before building. It is the exact bar the Reviewer applies.**
+
 Owner: **Quality Reviewer** role (see `TEAM.md`). Makes no videos, posts nothing.
 
 **Gate rule (owner, 2026-12-06):** nothing goes into TikTok Studio drafts until this role marks it **APPROVED**. A video that comes back still bad is **DENIED** again, as many times as it takes.

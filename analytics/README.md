@@ -4,6 +4,10 @@ Owned by the **Analytics** role. Tracks every posted video and says what to doub
 
 | File | What |
 |---|---|
+| `RULES-FROM-DATA.md` | **Every role reads this.** Live do-more / stop rules from our own numbers, updated every 2-3 days. |
+| `analyser.py` | **Analyser bot.** Breaks our Studio numbers down by post time, type, length, hook, sound, cover, theme; checks if views hold and how many posts/day. Writes `latest.md`. |
+| `studio/snapshots.csv` | Every Studio pull (views, watch time, full %, follows, traffic source) per video. |
+| `latest.md` | Latest analyser output. |
 | `tracker.csv` | One row per posted video: what it is (style, voice, length, aspect, hook, sound, post time, URL) and its stats at 24 h and 48 h. |
 | `track.py` | `pull` fills public counts automatically with yt-dlp; `score` labels each video and ranks styles. |
 | `bot.py` | **Analytics bot.** `weekly` = pull + score + chart + report. `report` = same without the pull. |

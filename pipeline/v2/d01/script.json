@@ -13,10 +13,10 @@
  "facts": "Opinion, no statistics.",
  "lines": [
   {
-   "text": "Nobody's locked in.",
-   "caps": "NOBODY'S *LOCKED IN*.",
+   "text": "Nobody here is locked in.",
+   "caps": "NOBODY HERE|IS *LOCKED IN*.",
    "gap": 0.15,
-   "picture": "frame 0: line-art street at night, rows of windows with grey pawns; one far window with cyan YOU, ring pulse"
+   "picture": "frame 0: line-art street, grey pawns in windows each with a red ✕; one far window with cyan YOU and a '?' ring (tension). Pop at 0.4 s: ✕s stamp one by one; 1.2 s: YOU's window lights up"
   },
   {
    "text": "Not in this town. Except you.",
@@ -104,6 +104,6 @@
    "punch": true
   }
  ],
- "words": 122,
- "total": 37.9
+ "words": 124,
+ "total": 38.5
 }

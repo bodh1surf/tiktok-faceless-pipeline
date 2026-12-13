@@ -27,6 +27,11 @@ Source: `research/accounts/discplined.mind/README.md` (1-month-old account, 32.5
 - **No new people-story scripts for now** (weakest likes).
 - **TikTok caption starts with the plain search phrase** people would type (e.g. "How to be more disciplined: ...").
 
+## 2c. Reviewer gate 0: first 2 s scored alone, need 8.5 (`reviews/STANDARDS.md`, 2026-12-13)
+- Hook = a direct "you" line or a bold claim with a curiosity gap, **≤8 words**. Read `analytics/RULES-FROM-DATA.md` before every script.
+- First `caps` chunk (up to the first `|`) is **2-5 words**, fully spoken by 1.5 s.
+- Line 1 `picture` puts a **tension object at frame 0 next to YOU** (number, crossed-out thing, rival, ✕ or ? ring). No empty stage, title card or slow zoom. Note a pop by 0.5 s and a second change by 1.5 s.
+
 ## 3. Standing rules
 - Format: `scripts/hook-tests/best01` / `scripts/overnight` JSON (title, facts, voice, rate, pitch, total, lines with scene/text/cap/gap, + cover, caption, pin, sound, volume). Add `visual` per line.
 - Voice: ~75% Ava, ~25% Emma; rate -4%..+8%, pitch ±2Hz. Numbers spelled out in spoken text; avoid "live" (verb), "read" (past), "lead".

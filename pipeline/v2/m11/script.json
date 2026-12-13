@@ -13,10 +13,10 @@
  "facts": "Opinion/story, no statistics.",
  "lines": [
   {
-   "text": "Watch who leaves early.",
-   "caps": "WATCH WHO|*LEAVES EARLY*.",
+   "text": "The one who leaves early wins.",
+   "caps": "THE ONE WHO|*LEAVES EARLY* WINS.",
    "gap": 0.15,
-   "picture": "frame 0: party room, grey pawns dancing; cyan YOU already at the door, ring pulse"
+   "picture": "frame 0: party room, grey pawns dancing; cyan YOU at the open door with a big '?' ring and a clock 11:00 beside him (tension). Pop at 0.4 s: ring pulse; 1.2 s: clock hand jumps"
   },
   {
    "text": "That friend is usually the one who makes it.",
@@ -98,6 +98,6 @@
    "picture": "back to the opening: YOU at the door of the party, ring pulse, walks out"
   }
  ],
- "words": 135,
- "total": 41.6
+ "words": 137,
+ "total": 42.2
 }

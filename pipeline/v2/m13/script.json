@@ -16,7 +16,7 @@
    "text": "He's not listening to music.",
    "caps": "HE'S NOT LISTENING|TO *MUSIC*.",
    "gap": 0.15,
-   "picture": "frame 0: bus interior, cyan YOU with headphones, ring pulse; grey pawns asleep or on phones"
+   "picture": "frame 0: bus seat, cyan YOU with headphones; a music note crossed out ✕ next to his head (tension). Pop at 0.4 s: ✕ stamps; 1.2 s: note turns into a book icon"
   },
   {
    "text": "The guy with headphones on the bus every morning is learning.",

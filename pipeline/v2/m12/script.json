@@ -13,10 +13,10 @@
  "facts": "Opinion/story. Selling-sweets maths: bought for 1, sold for 2 = 100% markup (illustrative).",
  "lines": [
   {
-   "text": "He sold sweets at school.",
-   "caps": "HE SOLD *SWEETS*|AT SCHOOL.",
+   "text": "The sweets kid is richer than you.",
+   "caps": "THE SWEETS KID|IS *RICHER* THAN YOU.",
    "gap": 0.15,
-   "picture": "frame 0: school corridor, cyan YOU with an open backpack full of sweets, grey kids queueing, ring pulse"
+   "picture": "frame 0: cyan YOU with an open backpack of sweets next to a rising coin counter; a grey 'you' pawn with an empty ✕ wallet beside (tension). Pop at 0.4 s: counter ticks; 1.2 s: ✕ stamps"
   },
   {
    "text": "Now he's probably the richest one from your year.",
@@ -98,6 +98,6 @@
    "picture": "back to the opening corridor: YOU with the backpack, ring pulse, a grey kid writes in a notebook"
   }
  ],
- "words": 144,
- "total": 44.2
+ "words": 146,
+ "total": 44.8
 }

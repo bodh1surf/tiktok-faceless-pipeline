@@ -19,10 +19,10 @@
    "picture": "frame 0: cyan YOU with an open backpack of sweets next to a rising coin counter; a grey 'you' pawn with an empty ✕ wallet beside (tension). Pop at 0.4 s: counter ticks; 1.2 s: ✕ stamps"
   },
   {
-   "text": "Now he's probably the richest one from your year.",
-   "caps": "NOW HE'S PROBABLY|THE *RICHEST* ONE|FROM YOUR YEAR.",
+   "text": "Yes, the one who got in trouble for it.",
+   "caps": "YES, THE ONE WHO|GOT IN *TROUBLE* FOR IT.",
    "gap": 0.15,
-   "picture": "coin stack rises beside YOU; grey classmates in a row"
+   "picture": "grey teacher pawn wags a finger at YOU; YOU keeps smiling, backpack still full"
   },
   {
    "text": "He bought them for one and sold them for two.",

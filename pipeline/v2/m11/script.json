@@ -9,14 +9,20 @@
  "volume": "-12 dB",
  "sound": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
  "backup": "two faced (purc)",
- "caption": "The friend who leaves the party early might be the one who makes it. #selfimprovement #mindset #discipline #success #fyp",
+ "caption": "How to be more disciplined: be the friend who leaves the party early. #discipline #selfimprovement #mindset #success #fyp",
  "facts": "Opinion/story, no statistics.",
  "lines": [
   {
-   "text": "The friend who always leaves the party early is probably going to be the one who makes it.",
-   "caps": "THE FRIEND WHO ALWAYS|LEAVES THE PARTY *EARLY*|IS PROBABLY GOING|TO BE THE ONE|WHO *MAKES IT*.",
+   "text": "Watch who leaves early.",
+   "caps": "WATCH WHO|*LEAVES EARLY*.",
    "gap": 0.15,
-   "picture": "party room: grey pawns dancing under a disco ball; cyan YOU at the door, ring pulse"
+   "picture": "frame 0: party room, grey pawns dancing; cyan YOU already at the door, ring pulse"
+  },
+  {
+   "text": "That friend is usually the one who makes it.",
+   "caps": "THAT FRIEND IS USUALLY|THE ONE WHO *MAKES IT*.",
+   "gap": 0.15,
+   "picture": "camera pushes on YOU in the doorway, others blur"
   },
   {
    "text": "Everyone else is staying till three. He's gone by eleven.",
@@ -92,6 +98,6 @@
    "picture": "back to the opening: YOU at the door of the party, ring pulse, walks out"
   }
  ],
- "words": 140,
- "total": 42.9
+ "words": 135,
+ "total": 41.6
 }

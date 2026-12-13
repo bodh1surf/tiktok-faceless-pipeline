@@ -9,14 +9,20 @@
  "volume": "-12 dB",
  "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "The guy with headphones on the bus isn't listening to music. #selfimprovement #learning #mindset #discipline #fyp",
+ "caption": "How to use your commute: the guy with headphones on the bus isn't listening to music. #selfimprovement #learning #productivity #audiobooks #fyp",
  "facts": "45 min each way x 2 x 5 days = 7.5 h/week; x 48 weeks = 360 h/year (simple maths).",
  "lines": [
   {
-   "text": "The guy with headphones in on the bus every morning isn't listening to music.",
-   "caps": "THE GUY WITH HEADPHONES IN|ON THE *BUS* EVERY MORNING|ISN'T LISTENING|TO *MUSIC*.",
+   "text": "He's not listening to music.",
+   "caps": "HE'S NOT LISTENING|TO *MUSIC*.",
    "gap": 0.15,
-   "picture": "bus interior side view; grey pawns asleep or on phones; cyan YOU with headphones, ring pulse"
+   "picture": "frame 0: bus interior, cyan YOU with headphones, ring pulse; grey pawns asleep or on phones"
+  },
+  {
+   "text": "The guy with headphones on the bus every morning is learning.",
+   "caps": "THE GUY WITH HEADPHONES|ON THE *BUS*|EVERY MORNING|IS *LEARNING*.",
+   "gap": 0.15,
+   "picture": "sound waves from YOU's headphones turn into small book icons"
   },
   {
    "text": "Everyone else is scrolling, sleeping, or staring out the window.",
@@ -92,6 +98,6 @@
    "picture": "back to the opening bus: YOU with headphones, ring pulse, a grey pawn beside him puts headphones in too"
   }
  ],
- "words": 146,
- "total": 44.6
+ "words": 148,
+ "total": 45.4
 }

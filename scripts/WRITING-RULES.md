@@ -21,6 +21,12 @@ Source: `research/accounts/discplined.mind/README.md` (1-month-old account, 32.5
 - Write straight into `pipeline/v2/<id>/script.json` and add a row to `production/voice-queue.md`. Aim 3+ scripts a day, more each day.
 - Sounds: only from the researched list (memory `sounds`), instrumental, state sound + backup.
 
+## 2b. Analytics rules (2026-12-13, `analytics/RULES-FROM-DATA.md`): posts stall at ~230 views, viewers leave at 0:01
+- **First spoken line finishes by ~1.5 s** (≤5 words at Andrew +14%) and works as on-screen text at frame 0.
+- **At least 1 in 3 scripts is a money explainer** (best watch time, only saves).
+- **No new people-story scripts for now** (weakest likes).
+- **TikTok caption starts with the plain search phrase** people would type (e.g. "How to be more disciplined: ...").
+
 ## 3. Standing rules
 - Format: `scripts/hook-tests/best01` / `scripts/overnight` JSON (title, facts, voice, rate, pitch, total, lines with scene/text/cap/gap, + cover, caption, pin, sound, volume). Add `visual` per line.
 - Voice: ~75% Ava, ~25% Emma; rate -4%..+8%, pitch ±2Hz. Numbers spelled out in spoken text; avoid "live" (verb), "read" (past), "lead".

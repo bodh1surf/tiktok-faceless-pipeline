@@ -9,14 +9,20 @@
  "volume": "-12 dB",
  "sound": "vyzee - SLOWED (minxto sxn)",
  "backup": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
- "caption": "In this town, nobody's locked in. Except you. #lockedin #discipline #motivation #youvsyou #fyp",
+ "caption": "How to stay motivated when nobody around you is: in this town, nobody's locked in. Except you. #lockedin #discipline #motivation #youvsyou #fyp",
  "facts": "Opinion, no statistics.",
  "lines": [
   {
-   "text": "In this town, nobody's locked in. Except you.",
-   "caps": "IN THIS *TOWN*,|NOBODY'S LOCKED IN.|EXCEPT YOU.",
+   "text": "Nobody's locked in.",
+   "caps": "NOBODY'S *LOCKED IN*.",
    "gap": 0.15,
-   "picture": "wide line-art street at night, rows of windows; cyan YOU visible in one far window, ring pulse; camera starts sliding right"
+   "picture": "frame 0: line-art street at night, rows of windows with grey pawns; one far window with cyan YOU, ring pulse"
+  },
+  {
+   "text": "Not in this town. Except you.",
+   "caps": "NOT IN THIS *TOWN*.|EXCEPT YOU.",
+   "gap": 0.15,
+   "picture": "camera slides right along the street toward YOU's window"
   },
   {
    "text": "You're probably going to be the odd one out for a while. And that's fine.",
@@ -98,6 +104,6 @@
    "punch": true
   }
  ],
- "words": 121,
- "total": 37.5
+ "words": 122,
+ "total": 37.9
 }

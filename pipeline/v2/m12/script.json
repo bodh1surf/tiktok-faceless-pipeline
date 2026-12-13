@@ -9,14 +9,20 @@
  "volume": "-12 dB",
  "sound": "two faced (purc)",
  "backup": "THE NIGHT - Slowed (nevermore)",
- "caption": "The kid who got in trouble for selling sweets at school might be the richest one now. #entrepreneur #business #mindset #success #fyp",
+ "caption": "How to start a business young: the kid who sold sweets at school knew. #entrepreneur #business #sidehustle #mindset #fyp",
  "facts": "Opinion/story. Selling-sweets maths: bought for 1, sold for 2 = 100% markup (illustrative).",
  "lines": [
   {
-   "text": "The kid who got in trouble for selling sweets at school is probably the richest one from your year.",
-   "caps": "THE KID WHO GOT|IN TROUBLE FOR SELLING|*SWEETS* AT SCHOOL IS|PROBABLY THE *RICHEST* ONE|FROM YOUR YEAR.",
+   "text": "He sold sweets at school.",
+   "caps": "HE SOLD *SWEETS*|AT SCHOOL.",
    "gap": 0.15,
-   "picture": "school corridor; cyan YOU with an open backpack full of sweets, grey kids queueing, ring pulse"
+   "picture": "frame 0: school corridor, cyan YOU with an open backpack full of sweets, grey kids queueing, ring pulse"
+  },
+  {
+   "text": "Now he's probably the richest one from your year.",
+   "caps": "NOW HE'S PROBABLY|THE *RICHEST* ONE|FROM YOUR YEAR.",
+   "gap": 0.15,
+   "picture": "coin stack rises beside YOU; grey classmates in a row"
   },
   {
    "text": "He bought them for one and sold them for two.",
@@ -92,6 +98,6 @@
    "picture": "back to the opening corridor: YOU with the backpack, ring pulse, a grey kid writes in a notebook"
   }
  ],
- "words": 149,
- "total": 45.5
+ "words": 144,
+ "total": 44.2
 }

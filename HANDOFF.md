@@ -8,8 +8,16 @@ Everything a new person or AI agent needs to pick up this project with zero cont
 - He types fast with typos: read for intent ("bios" on videos = the video captions).
 - **No lazy swaps.** Never use an easier option (e.g. a random sound) because the right one was hard to find. Find it, or say plainly it's blocked.
 - **Be independent:** if Claude can do a step (Chrome on his PC, Remote Control), do it. Only hand him what truly needs him (sign-in, passwords).
-- **Usage:** be frugal (hit 95% session / 76% weekly on 6 Dec). No duplicate threads, no subagents. Long thread → new thread with summary, old one renamed "DELETE: ..." and resolved.
+- **Usage (owner 13 Dec, replaces the 6 Dec frugality rule):** run flat out for max output, avoid waste. No duplicate threads, no subagents. Long thread → new thread with summary, old one renamed "DELETE: ..." and resolved.
 - **Repo:** commit every working artifact to `main` immediately, clear messages, organised folders + READMEs, keep this file and `TEAM.md` current. Free tools only (no ElevenLabs).
+
+## 0b. Full automation (owner, 13 Dec 2026, newest)
+- Make as many top-quality videos a day as possible; beat yesterday's count every day by efficiency, never by lowering quality. No permission or input from the owner.
+- Bar: `reviews/STANDARDS.md` (Reviewer owns + raises it, changelog). Creators build to it and run `tools/selfcheck.sh <mp4> <words.json>` before submitting. Goal: APPROVED first time.
+- Every APPROVED video -> `ready/NNN-<id>/POST.md` (file, cover, caption, exact sound + volume, AI label, slot) + line in `ready/QUEUE.md`.
+- PC off -> make + bank. PC on -> batch voices (`production/voice-queue.md`), then schedule the queue until Studio is full 30 days ahead (Studio's max). Max 3 posts/day only if views hold; extras fill later days.
+- Owner dream: videos scheduled up to a year ahead -> keep Studio full 30 days ahead and grow the ready/ bank toward a year. Bank videos must be timeless (no dates/years/holidays).
+- Daily count: `production/daily-log.md`.
 
 ## 1. The goal
 - Grow @xnqds (personal/creator account, ~880-1k followers, old Sept 2026 trading clips) to **monetisation**: Creator Rewards = 10k followers + 100k views in 30 days, original videos over 60 s.

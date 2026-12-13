@@ -8,6 +8,8 @@ Mirror of project memory file `team-roles`. Keep the two identical. Last full re
 
 **Flow:** Researcher → Scriptwriter → Video Maker → Quality Reviewer (loop until APPROVED) → Cover Designer cover → Video Maker uploads + schedules → Analytics measures → Boss decides what to double down on.
 
+**Full automation (owner, 13 Dec 2026):** max videos/day, beat yesterday's count without lowering quality, no owner input. Loop + tracking: `production/README.md`, `production/daily-log.md`. Bar: `reviews/STANDARDS.md` (Reviewer raises it there first; creators self-check with `tools/selfcheck.sh` before submitting). Every APPROVED video gets `ready/NNN-<id>/POST.md` + a line in `ready/QUEUE.md`. PC on = voice batch (`production/voice-queue.md`) + schedule the queue 30 days ahead; PC off = make.
+
 | Role | Job | Owns | Current thread |
 |---|---|---|---|
 | Scriptwriter | Scripts, hooks, short catchy captions, facts with sources (`scripts/WRITING-RULES.md`) | `scripts/` | Scriptwriter (cmsg_0153Ns7NoqJxko3h3uuC2QYg9FifSrsyugj8gVnsKfSXpy) |

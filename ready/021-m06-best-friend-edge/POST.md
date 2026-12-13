@@ -1,5 +1,5 @@
 # POST m06: Your best friend is your edge  (NO. 21)
-Status: **READY**  ·  Target slot: **Fri 25 Dec 2026 23:00 UK**  ·  Studio DRAFT exists (saved 11 Dec, no sound): open that draft, don't re-upload
+Status: **SCHEDULED** 13 Dec 20:05 by Video Maker  ·  Slot: **Fri 25 Dec 2026 17:00 UK** (two faced - purc, -12 dB, AI label on). A stale m06 draft copy is still in Studio: never post it  ·  Studio DRAFT exists (saved 11 Dec, no sound): open that draft, don't re-upload
 
 | Field | Value |
 |---|---|

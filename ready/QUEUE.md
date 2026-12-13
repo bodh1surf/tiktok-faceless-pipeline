@@ -6,7 +6,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 
 | NO. | id | title | slot (UK) | sound | status | post note |
 |---|---|---|---|---|---|---|
-| 21 | m06 | Your best friend is your edge | Fri 25 Dec 2026 23:00 | two faced - purc | READY | `ready/021-m06-best-friend-edge/POST.md` |
+| 21 | m06 | Your best friend is your edge | Fri 25 Dec 2026 17:00 | two faced - purc -12 dB | **SCHEDULED** 13 Dec 20:05 (Video Maker; stale m06 draft left in Studio: NEVER post it) | `ready/021-m06-best-friend-edge/POST.md` |
 | 22 | m07 | Talk to her | Sat 26 Dec 2026 17:00 | vyzee - SLOWED - minxto sxn | READY | `ready/022-m07-talk-to-her/POST.md` |
 | 23 | m08 | What are you so afraid of | Sun 27 Dec 2026 20:00 | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE | READY | `ready/023-m08-what-are-you-afraid-of/POST.md` |
 | 24 | m09 | Don't count the quiet friend out | Mon 28 Dec 2026 23:00 | two faced - purc | READY | `ready/024-m09-quiet-friend/POST.md` |

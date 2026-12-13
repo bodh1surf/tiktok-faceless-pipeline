@@ -4,6 +4,9 @@ The Quality Reviewer approves only what meets every line below. Run the self-che
 **The bar only goes up.** Every raise is added here first (see the changelog), so creators know before the next video.
 
 ## Hard gates (any miss = DENIED)
+0. **First 2 seconds, scored on their own (needs 8.5/10 by itself, or DENIED).** Why: viewers leave at 0:01 on every post (analytics/RULES-FROM-DATA.md, read it before every build).
+   - Measured (`python3 reviews/tools/first2s.py V words.json`, must PASS): hook caption fully on screen at frame 0 with no fade-in; picture moving at frame 0; voice starts by 0.10 s with no silent lead; hook phrase (first caption chunk) fully spoken by 1.5 s.
+   - Judged: frame 0 is a *picture you'd stop for*, not an empty stage. YOU is big and glowing **plus a tension object already in shot** (a number, a crossed-out thing, a rival, a ✕/? ring). The first pop or change lands by 0.5 s and a second by 1.5 s. The hook is a direct "you"/bold claim with a curiosity gap, ≤8 words. No logo, title card or slow zoom-in start.
 1. **Hook:** frame 0 has the caption on screen and YOU at ≥25% of the frame height, at full glow, with a ring or pop by 0.3 s. Nothing still for more than 0.8 s, ever.
 2. **Motion:** `python3 reviews/tools/holds.py V` gives still_share ≤0.10 and no holds ≥1.2 s.
 3. **Captions:** word-synced, readable at phone size (64 px caps), one blue keyword. `python3 reviews/tools/capscan.py V words.json` shows nothing longer than a 1-2 frame crossfade. The next caption starts on its first word.
@@ -30,4 +33,5 @@ ffmpeg -i V -af silencedetect=n=-40dB:d=0.4 -f null - 2>&1 | grep silence_
 ```
 
 ## Changelog (raises)
+- 2026-12-13 20:20: gate 0 (first 2 seconds) scored separately; measured part + judged part; tool first2s.py. Linked analytics/RULES-FROM-DATA.md.
 - 2026-12-13: first version, collected from all review rounds to date (o01-m09).

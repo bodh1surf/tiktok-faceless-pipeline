@@ -1,5 +1,5 @@
 # POST m09: Don't count the quiet friend out  (NO. 24)
-Status: **READY**  ·  Target slot: **Mon 28 Dec 2026 23:00 UK**  ·  new upload
+Status: **READY**  ·  Target slot: **Wed 16 Dec 2026 23:00 UK (2nd slot; b04 at 17:00)**  ·  Video Maker's PC session may already have uploaded a draft: check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

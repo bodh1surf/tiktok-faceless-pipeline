@@ -1,5 +1,5 @@
 # POST m08: What are you so afraid of  (NO. 23)
-Status: **READY**  ·  Target slot: **Sun 27 Dec 2026 20:00 UK**  ·  new upload (file re-mastered 13 Dec: true peak was 0.0 dB, now -3.4)
+Status: **READY**  ·  Target slot: **Thu 17 Dec 2026 17:00 UK (2nd slot; b06 at 23:00)**  ·  Video Maker's PC session may already have uploaded a draft: check Drafts first, never upload twice (file re-mastered 13 Dec: true peak was 0.0 dB, now -3.4)
 
 | Field | Value |
 |---|---|

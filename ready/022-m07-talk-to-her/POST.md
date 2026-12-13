@@ -1,5 +1,5 @@
 # POST m07: Talk to her  (NO. 22)
-Status: **READY**  ·  Target slot: **Sat 26 Dec 2026 17:00 UK**  ·  Studio DRAFT exists (saved 11 Dec, no sound): open that draft, don't re-upload
+Status: **READY**  ·  Target slot: **Mon 14 Dec 2026 17:00 UK (2nd slot; b05 at 23:00)**  ·  Studio DRAFT exists (vyzee - SLOWED was being added when PC dropped, not saved): open that draft, don't re-upload
 
 | Field | Value |
 |---|---|

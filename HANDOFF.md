@@ -209,3 +209,6 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 
 ## 2026-12-10 · Researcher: trend sweep
 - `research/trends/2026-12-10.md`: discplined.mind 32.5K→43.5K ("Pick your price" 213K), now selling a course in bio. moneyinmono split format confirmed stale (flat followers, 11-57K). Rovo's "degree vs skills" 101K: values debates beat money-maths splits.
+
+## 2026-12-13 · Researcher: trend sweep
+- `research/trends/2026-12-13.md` (web only). Two live trends share one idea, "you locked in while others coast" ("Huss Huss Huss" animated chant + "except me"). Recommend one short trend-sound video: grey crowd coasting, glowing YOU working.

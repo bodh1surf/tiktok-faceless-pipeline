@@ -24,7 +24,7 @@ jobs:
         run: |
           IDS="${{ github.event.inputs.ids }}"
           if [ -z "$IDS" ]; then IDS=$(grep -E '\| *QUEUED *\|' production/voice-queue.md | awk -F'|' '{gsub(/ /,"",$2); print $2}'); fi
-          echo "ids: $IDS"
+          IDS=$(echo $IDS); echo "ids: $IDS"
           cd pipeline/v2
           for id in $IDS; do
             python tts2.py "$id"

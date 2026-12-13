@@ -1,0 +1,29 @@
+{
+ "id": "d01",
+ "title": "Nobody else is locked in. Except you.",
+ "style": "trend piece: 'Huss Huss Huss' / 'nobody else is locked in, except me' (Researcher, research/trends/2026-12-13.md). 15-25 s, minimal voice, trend sound added in the app",
+ "theme": "mono",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "-4%",
+ "pitch": "-2Hz",
+ "voice_optional": true,
+ "total": 20.0,
+ "words": 17,
+ "facts": "No facts or statistics.",
+ "cover": "EXCEPT YOU.",
+ "caption": "In this town, nobody's locked in. Except you. #lockedin #discipline #motivation #youvsyou #grind",
+ "pin": "Tag the one person in your town who's actually locked in 👇",
+ "sound": "'Huss Huss Huss' trend sound (pick the current top version in the TikTok sound picker)",
+ "backup": "Vyzee (SOPHIE) slowed",
+ "volume": "60-80% (sound leads; voice, if kept, is quiet and sparse)",
+ "notes": "Sound-led piece. If voice is dropped, keep the same timings with captions only (nocap false, text kept for timing). Camera slides left to right along one street of grey figures, then stops on the glowing YOU. No hard cuts.",
+ "lines": [
+  {"scene": "town", "text": "In this town,", "cap": "IN THIS *TOWN*,", "word": "TOWN", "diagram": "wide line-art street at night, rows of small grey windows; camera starts sliding right", "gap": 0.6},
+  {"scene": "scroll", "text": "nobody saves.", "cap": "NOBODY *SAVES.*", "word": "NOBODY", "diagram": "grey figure on a sofa, phone glow on face, scrolling", "gap": 0.7},
+  {"scene": "sleep", "text": "Nobody trains.", "cap": "NOBODY *TRAINS.*", "word": "SLEEP", "diagram": "next window: grey figure asleep, clock 11:42 AM", "gap": 0.7},
+  {"scene": "party", "text": "Nobody builds.", "cap": "NOBODY *BUILDS.*", "word": "PARTY", "diagram": "next window: grey figures partying, bottles, flashing lights", "gap": 0.8},
+  {"scene": "you", "text": "Nobody's locked in.", "cap": "NOBODY'S *LOCKED IN.*", "word": "LOCKED IN", "diagram": "camera slows; last window is dark except a desk lamp", "gap": 1.0},
+  {"scene": "except", "text": "Except you.", "cap": "*EXCEPT YOU.*", "word": "YOU", "diagram": "camera stops on the glowing white YOU working at the desk, lamp light, everything else fades darker; hold 3 s", "punch": true}
+ ]
+}

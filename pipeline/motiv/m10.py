@@ -61,9 +61,11 @@ def s0(t):
     stairs(X0, 5, 1, seg(t, tu - 0.1, tu + 0.2))
     pawn(520, FLOOR, 300, 'white', 1)
     pawn(760, FLOOR, 330, 'you', 1, arm=eo(seg(t, tu - 0.1, tu + 0.3)), arm_side=1)
-    k, a = pop(t, tu - 0.05)
-    with at(1560, 260, k): arrow_up(1560, 260, 1.0, a)
-    ring(760, FLOOR - 170, 200, t, ts)
+    arrow_up(1560, 320 - 10 * math.sin(t * 4), 0.9, 1)
+    ring(760, FLOOR - 170, 200, t, 0.05)
+    k, a = pop(t, 0.35)
+    if a > 0: qmark(520, 250, 80, a)
+    ring(1560, 320, 90, t, min(tu, 1.4))
 
 def s1(t):
     tj = wt(1, 'job'); te = wt(1, 'excuses'); tw = wt(1, 'weekend')
@@ -158,7 +160,7 @@ def s10(t):
     crowd(1150, 1600, 3, 240, 'grey', 1, t)
     for i in range(2):
         k, a = pop(t, tl - 0.1 + 0.2 * i)
-        bubble(1250 + 300 * i, 260 + 40 * i, 'HA HA', a * (1 - 0.6 * seg(t, tf, tf + 0.3)), k, grey=True)
+        bubble(1250 + 300 * i, 260 + 40 * i, ('GOOD LUCK', 'SURE...')[i], a * (1 - 0.6 * seg(t, tf, tf + 0.3)), k, grey=True)
     pawn(600, FLOOR, 320, 'you', 1)
     ring(600, FLOOR - 170, 200, t, tf)
 
@@ -198,7 +200,7 @@ def s14(t):
     else: x, yf = 760, FLOOR
     pawn(x, yf, 330 - 40 * min(1, u), 'you', 1, arm=eo(seg(t, tu - 0.1, tu + 0.3)) * (u < 0.3))
     k, a = pop(t, tu - 0.05)
-    with at(1560, 260, k): arrow_up(1560, 260, 1.0, a)
+    with at(1560, 320, k): arrow_up(1560, 320, 0.9, a)
 
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14]
 TR_A, TR_B = 0.22, 0.23

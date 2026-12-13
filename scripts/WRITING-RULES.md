@@ -14,7 +14,14 @@ Source: `research/accounts/discplined.mind/README.md` (1-month-old account, 32.5
 8. Short spoken lines (~2-3 s each), second person, contractions, rhythmic. Pure identity and emotion; numbers optional.
 9. Punch line goes full-screen text with nothing else on screen; one giant outline keyword behind each scene.
 
-## 2. Standing rules
+## 2. Full-automation production (owner rule, 2026-12-13)
+- **Timeless only:** no dates, years, holidays or seasons (bank videos may post months later).
+- **Build to `reviews/STANDARDS.md`** so it passes first time: every line has its own picture (`picture` field), numbers in voice = numbers on screen, ending loops back to the opening picture, no reference-video pictures/list words.
+- **Motiv look format** (`pipeline/v2/mNN/script.json`): Andrew +14%, `gap` 0.15, `caps` = the SAME words as `text`, `|` breaks into 2-5 word chunks, max 1 `*blue*` keyword per chunk (≤2 per line), one `punch` line. Length 35-55 s (~120-165 words).
+- Write straight into `pipeline/v2/<id>/script.json` and add a row to `production/voice-queue.md`. Aim 3+ scripts a day, more each day.
+- Sounds: only from the researched list (memory `sounds`), instrumental, state sound + backup.
+
+## 3. Standing rules
 - Format: `scripts/hook-tests/best01` / `scripts/overnight` JSON (title, facts, voice, rate, pitch, total, lines with scene/text/cap/gap, + cover, caption, pin, sound, volume). Add `visual` per line.
 - Voice: ~75% Ava, ~25% Emma; rate -4%..+8%, pitch ±2Hz. Numbers spelled out in spoken text; avoid "live" (verb), "read" (past), "lead".
 - Facts: exact source figure in `facts`, lines worded to match it. Researcher fact-checks before posting (`research/fact-checks/`).

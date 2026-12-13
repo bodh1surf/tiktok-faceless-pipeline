@@ -1,0 +1,97 @@
+{
+ "id": "m13",
+ "title": "The guy with headphones on the bus",
+ "style": "motivxmab look; our script (Scriptwriter, discplined.mind formula, timeless)",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "The guy with headphones on the bus isn't listening to music. #selfimprovement #learning #mindset #discipline #fyp",
+ "facts": "45 min each way x 2 x 5 days = 7.5 h/week; x 48 weeks = 360 h/year (simple maths).",
+ "lines": [
+  {
+   "text": "The guy with headphones in on the bus every morning isn't listening to music.",
+   "caps": "THE GUY WITH HEADPHONES IN|ON THE *BUS* EVERY MORNING|ISN'T LISTENING|TO *MUSIC*.",
+   "gap": 0.15,
+   "picture": "bus interior side view; grey pawns asleep or on phones; cyan YOU with headphones, ring pulse"
+  },
+  {
+   "text": "Everyone else is scrolling, sleeping, or staring out the window.",
+   "caps": "EVERYONE ELSE IS *SCROLLING*,|SLEEPING,|OR STARING OUT THE WINDOW.",
+   "gap": 0.15,
+   "picture": "three grey pawns light up one by one: phone glow, ZZZ, window"
+  },
+  {
+   "text": "And that's fine. It's a long ride. You've earned a break.",
+   "caps": "AND THAT'S *FINE*.|IT'S A *LONG* RIDE.|YOU'VE EARNED A BREAK.",
+   "gap": 0.15,
+   "picture": "road line moving past the window, clock ticking"
+  },
+  {
+   "text": "But he's halfway through his third book this month.",
+   "caps": "BUT HE'S HALFWAY THROUGH|HIS *THIRD* BOOK THIS MONTH.",
+   "gap": 0.15,
+   "picture": "sound waves from YOU's headphones form a book icon with 3 stacked behind"
+  },
+  {
+   "text": "Forty five minutes there. Forty five back. Five days a week.",
+   "caps": "FORTY FIVE *MINUTES* THERE.|FORTY FIVE BACK.|FIVE DAYS A *WEEK*.",
+   "gap": 0.15,
+   "picture": "Mon-Fri cards, two bus icons on each"
+  },
+  {
+   "text": "That's seven and a half hours, every single week.",
+   "caps": "THAT'S *SEVEN AND A HALF*|HOURS,|EVERY SINGLE WEEK.",
+   "gap": 0.15,
+   "picture": "hour counter rolls to 7.5"
+  },
+  {
+   "text": "Over a year, that's more than three hundred hours. On a bus.",
+   "caps": "OVER A YEAR,|THAT'S MORE THAN|THREE HUNDRED *HOURS*.|ON A BUS.",
+   "gap": 0.15,
+   "picture": "counter rolls to 360; bus drives along a long timeline"
+  },
+  {
+   "text": "Same bus. Same traffic. Same seat.",
+   "caps": "SAME BUS.|SAME *TRAFFIC*.|SAME SEAT.",
+   "gap": 0.15,
+   "picture": "camera slides down the aisle: identical grey pawns"
+  },
+  {
+   "text": "Then why does he get off smarter, every single day?",
+   "caps": "THEN WHY DOES HE|GET OFF *SMARTER*,|EVERY SINGLE DAY?",
+   "gap": 0.15,
+   "picture": "bus doors open; YOU steps off glowing brighter, grey pawns unchanged"
+  },
+  {
+   "text": "Because he decided the ride wasn't dead time. It was class.",
+   "caps": "BECAUSE HE DECIDED|THE RIDE WASN'T|DEAD TIME.|IT WAS *CLASS*.",
+   "gap": 0.15,
+   "picture": "bus window turns into a blackboard with a lightbulb"
+  },
+  {
+   "text": "Languages. Money. History. Sales. All in the time everyone else wastes.",
+   "caps": "LANGUAGES.|*MONEY*.|HISTORY.|SALES.|ALL IN THE *TIME*|EVERYONE ELSE WASTES.",
+   "gap": 0.15,
+   "picture": "icons orbit YOU: speech bubble, coin, scroll, handshake"
+  },
+  {
+   "text": "You don't need more hours. You need to stop throwing away the ones you've got.",
+   "caps": "YOU DON'T NEED *MORE* HOURS.|YOU NEED TO STOP|THROWING AWAY THE ONES|YOU'VE GOT.",
+   "gap": 0.15,
+   "picture": "hourglass; the sand that was spilling on the floor gets caught in a jar",
+   "punch": true
+  },
+  {
+   "text": "So tomorrow, on the bus, put your headphones in. And press play on something that changes you.",
+   "caps": "SO TOMORROW,|ON THE BUS,|PUT YOUR HEADPHONES IN.|AND PRESS *PLAY* ON|SOMETHING THAT CHANGES YOU.",
+   "gap": 0.15,
+   "picture": "back to the opening bus: YOU with headphones, ring pulse, a grey pawn beside him puts headphones in too"
+  }
+ ],
+ "words": 146,
+ "total": 44.6
+}

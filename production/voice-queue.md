@@ -6,4 +6,7 @@ Voices: motiv look = Andrew +14% (as m01-m09, owner-approved look); all other fo
 | id | script | voice | status |
 |---|---|---|---|
 | m10 | pipeline/v2/m10/script.json | as script.json | QUEUED |
-| d01 | scripts/batch-06/d01.json | Ava -4% | QUEUED (needs copying into pipeline/v2/d01 first) |
+| d01 | pipeline/v2/d01/script.json | as script.json (Andrew +14%, motiv look, extended to ~38 s) | QUEUED |
+| m11 | pipeline/v2/m11/script.json | as script.json | QUEUED |
+| m12 | pipeline/v2/m12/script.json | as script.json | QUEUED |
+| m13 | pipeline/v2/m13/script.json | as script.json | QUEUED |

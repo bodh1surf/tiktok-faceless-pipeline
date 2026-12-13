@@ -1,0 +1,97 @@
+{
+ "id": "m12",
+ "title": "The kid who sold sweets at school",
+ "style": "motivxmab look; our script (Scriptwriter, discplined.mind formula, timeless)",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "THE NIGHT - Slowed (nevermore)",
+ "caption": "The kid who got in trouble for selling sweets at school might be the richest one now. #entrepreneur #business #mindset #success #fyp",
+ "facts": "Opinion/story. Selling-sweets maths: bought for 1, sold for 2 = 100% markup (illustrative).",
+ "lines": [
+  {
+   "text": "The kid who got in trouble for selling sweets at school is probably the richest one from your year.",
+   "caps": "THE KID WHO GOT|IN TROUBLE FOR SELLING|*SWEETS* AT SCHOOL IS|PROBABLY THE *RICHEST* ONE|FROM YOUR YEAR.",
+   "gap": 0.15,
+   "picture": "school corridor; cyan YOU with an open backpack full of sweets, grey kids queueing, ring pulse"
+  },
+  {
+   "text": "He bought them for one and sold them for two.",
+   "caps": "HE BOUGHT THEM|FOR *ONE*|AND SOLD THEM|FOR *TWO*.",
+   "gap": 0.15,
+   "picture": "two price tags: 1 and 2, an arrow between them"
+  },
+  {
+   "text": "Every break time, there was a queue at his locker.",
+   "caps": "EVERY *BREAK* TIME,|THERE WAS A QUEUE|AT HIS *LOCKER*.",
+   "gap": 0.15,
+   "picture": "line of grey pawns at a locker, coins hopping into YOU's bag"
+  },
+  {
+   "text": "Then the teachers found out. Detention. Backpack confiscated.",
+   "caps": "THEN THE TEACHERS|FOUND OUT.|*DETENTION*.|BACKPACK CONFISCATED.",
+   "gap": 0.15,
+   "picture": "white teacher pawn takes the backpack; red cross over it"
+  },
+  {
+   "text": "And everyone agreed. Just focus on your grades. That's fine.",
+   "caps": "AND EVERYONE AGREED.|JUST FOCUS ON YOUR *GRADES*.|THAT'S *FINE*.",
+   "gap": 0.15,
+   "picture": "report card with an A; grey kids nod"
+  },
+  {
+   "text": "So the other kids learned the lesson. Do as you're told. Don't make waves.",
+   "caps": "SO THE OTHER KIDS|LEARNED THE LESSON.|DO AS YOU'RE *TOLD*.|DON'T MAKE *WAVES*.",
+   "gap": 0.15,
+   "picture": "grey pawns sitting in perfect rows, identical"
+  },
+  {
+   "text": "He learned a different one.",
+   "caps": "HE LEARNED A *DIFFERENT* ONE.",
+   "gap": 0.15,
+   "picture": "YOU alone, a thought bubble with a coin and an arrow"
+  },
+  {
+   "text": "People will pay for what they want. You just have to be the one who brings it.",
+   "caps": "PEOPLE WILL *PAY*|FOR WHAT THEY WANT.|YOU JUST HAVE TO BE|THE ONE WHO *BRINGS* IT.",
+   "gap": 0.15,
+   "picture": "arrow from a crowd of grey pawns to a box, coins flowing back to YOU"
+  },
+  {
+   "text": "Schools give grades for remembering answers. Life pays you for solving problems.",
+   "caps": "SCHOOLS GIVE GRADES FOR|REMEMBERING *ANSWERS*.|LIFE PAYS YOU FOR|SOLVING *PROBLEMS*.",
+   "gap": 0.15,
+   "picture": "left: test paper with ticks; right: a padlock opening, coins pop out"
+  },
+  {
+   "text": "Then why are you still waiting for someone to give you permission?",
+   "caps": "THEN WHY ARE YOU|STILL WAITING FOR SOMEONE|TO GIVE YOU *PERMISSION*?",
+   "gap": 0.15,
+   "picture": "grey pawn standing at a closed door with a PERMISSION sign, waiting"
+  },
+  {
+   "text": "He never waited. He got told no, and kept selling.",
+   "caps": "HE NEVER WAITED.|HE GOT TOLD *NO*,|AND KEPT *SELLING*.",
+   "gap": 0.15,
+   "picture": "YOU walks past the closed door through a side gate, carrying boxes"
+  },
+  {
+   "text": "The rule-followers got good grades. The rule-bender got a business.",
+   "caps": "THE RULE-FOLLOWERS|GOT GOOD *GRADES*.|THE RULE-BENDER|GOT A *BUSINESS*.",
+   "gap": 0.15,
+   "picture": "split row: grey pawns with A+ papers vs YOU in front of a small glowing shop",
+   "punch": true
+  },
+  {
+   "text": "So next time someone sells sweets at school, don't laugh. Take notes.",
+   "caps": "SO NEXT TIME SOMEONE|SELLS SWEETS AT SCHOOL,|DON'T *LAUGH*.|TAKE *NOTES*.",
+   "gap": 0.15,
+   "picture": "back to the opening corridor: YOU with the backpack, ring pulse, a grey kid writes in a notebook"
+  }
+ ],
+ "words": 149,
+ "total": 45.5
+}

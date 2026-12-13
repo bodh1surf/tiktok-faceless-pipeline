@@ -1,0 +1,97 @@
+{
+ "id": "m11",
+ "title": "The one who leaves the party early",
+ "style": "motivxmab look; our script (Scriptwriter, discplined.mind formula, timeless)",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
+ "backup": "two faced (purc)",
+ "caption": "The friend who leaves the party early might be the one who makes it. #selfimprovement #mindset #discipline #success #fyp",
+ "facts": "Opinion/story, no statistics.",
+ "lines": [
+  {
+   "text": "The friend who always leaves the party early is probably going to be the one who makes it.",
+   "caps": "THE FRIEND WHO ALWAYS|LEAVES THE PARTY *EARLY*|IS PROBABLY GOING|TO BE THE ONE|WHO *MAKES IT*.",
+   "gap": 0.15,
+   "picture": "party room: grey pawns dancing under a disco ball; cyan YOU at the door, ring pulse"
+  },
+  {
+   "text": "Everyone else is staying till three. He's gone by eleven.",
+   "caps": "EVERYONE ELSE IS STAYING|TILL *THREE*.|HE'S GONE BY *ELEVEN*.",
+   "gap": 0.15,
+   "picture": "two clock faces: 3:00 over the grey crowd, 11:00 over YOU walking out"
+  },
+  {
+   "text": "They call him boring. And honestly? That's fine.",
+   "caps": "THEY CALL HIM *BORING*.|AND HONESTLY?|THAT'S *FINE*.",
+   "gap": 0.15,
+   "picture": "grey pawns point; speech bubbles with ZZZ; YOU shrugs"
+  },
+  {
+   "text": "Nobody misses the guy who went home.",
+   "caps": "NOBODY *MISSES* THE GUY|WHO WENT *HOME*.",
+   "gap": 0.15,
+   "picture": "empty spot by the door where YOU stood, the party carries on"
+  },
+  {
+   "text": "But here's what they don't see.",
+   "caps": "BUT HERE'S WHAT|THEY DON'T *SEE*.",
+   "gap": 0.15,
+   "picture": "camera slides right, away from the party, into the dark street"
+  },
+  {
+   "text": "He's up at six while they're asleep.",
+   "caps": "HE'S UP AT *SIX*|WHILE THEY'RE *ASLEEP*.",
+   "gap": 0.15,
+   "picture": "row of dark windows with sleeping grey pawns; one lit window, YOU at a desk"
+  },
+  {
+   "text": "Training. Reading. Building the thing he never talks about.",
+   "caps": "*TRAINING*.|READING.|BUILDING THE THING HE|NEVER *TALKS* ABOUT.",
+   "gap": 0.15,
+   "picture": "three quick icons pop next to YOU: dumbbell, open book, laptop"
+  },
+  {
+   "text": "One night out doesn't cost much. Two hundred of them a year does.",
+   "caps": "ONE NIGHT OUT|DOESN'T COST *MUCH*.|TWO HUNDRED OF THEM|A YEAR *DOES*.",
+   "gap": 0.15,
+   "picture": "one coin, then a calendar grid of 200 small coins draining away"
+  },
+  {
+   "text": "Then why are you still there at three in the morning, asking why nothing changes?",
+   "caps": "THEN WHY ARE YOU|STILL THERE AT *THREE*|IN THE MORNING,|ASKING WHY NOTHING CHANGES?",
+   "gap": 0.15,
+   "picture": "the party room again, camera pushes in on one tired grey pawn holding a phone"
+  },
+  {
+   "text": "Years later, the party's the same. Same room. Same people. Same stories.",
+   "caps": "YEARS LATER,|THE PARTY'S THE SAME.|SAME *ROOM*.|SAME PEOPLE.|SAME *STORIES*.",
+   "gap": 0.15,
+   "picture": "the same party scene, now dimmer, pawns slightly greyer"
+  },
+  {
+   "text": "And the one who left early? Nobody can believe how far he got.",
+   "caps": "AND THE ONE WHO|LEFT *EARLY*?|NOBODY CAN BELIEVE HOW|*FAR* HE GOT.",
+   "gap": 0.15,
+   "picture": "camera pulls up: YOU on a tall glowing staircase above the city"
+  },
+  {
+   "text": "Fun isn't the problem. Staying when you should be leaving is.",
+   "caps": "FUN ISN'T THE *PROBLEM*.|STAYING WHEN YOU|SHOULD BE *LEAVING* IS.",
+   "gap": 0.15,
+   "picture": "the door again, open, blue light outside",
+   "punch": true
+  },
+  {
+   "text": "So be the friend who leaves early. Everyone will understand eventually.",
+   "caps": "SO BE THE FRIEND|WHO *LEAVES* EARLY.|EVERYONE WILL UNDERSTAND EVENTUALLY.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU at the door of the party, ring pulse, walks out"
+  }
+ ],
+ "words": 140,
+ "total": 42.9
+}

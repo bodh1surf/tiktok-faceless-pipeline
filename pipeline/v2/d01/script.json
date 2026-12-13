@@ -1,0 +1,103 @@
+{
+ "id": "d01",
+ "title": "Nobody else is locked in. Except you.",
+ "style": "motivxmab look; 'nobody else is locked in, except you' trend (Researcher 2026-12-13), our script, timeless",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "vyzee - SLOWED (minxto sxn)",
+ "backup": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
+ "caption": "In this town, nobody's locked in. Except you. #lockedin #discipline #motivation #youvsyou #fyp",
+ "facts": "Opinion, no statistics.",
+ "lines": [
+  {
+   "text": "In this town, nobody's locked in. Except you.",
+   "caps": "IN THIS *TOWN*,|NOBODY'S LOCKED IN.|EXCEPT YOU.",
+   "gap": 0.15,
+   "picture": "wide line-art street at night, rows of windows; cyan YOU visible in one far window, ring pulse; camera starts sliding right"
+  },
+  {
+   "text": "You're probably going to be the odd one out for a while. And that's fine.",
+   "caps": "YOU'RE PROBABLY GOING|TO BE THE *ODD ONE OUT*|FOR A WHILE.|AND THAT'S *FINE*.",
+   "gap": 0.15,
+   "picture": "one window with YOU, all other windows show grey pawns"
+  },
+  {
+   "text": "Look around. Nobody saves.",
+   "caps": "LOOK *AROUND*.|NOBODY *SAVES*.",
+   "gap": 0.15,
+   "picture": "first window: grey pawn with shopping bags, card swiping, coins flying out"
+  },
+  {
+   "text": "Nobody trains.",
+   "caps": "NOBODY *TRAINS*.",
+   "gap": 0.15,
+   "picture": "next window: dumbbell gathering dust, grey pawn on the sofa"
+  },
+  {
+   "text": "Nobody reads. Nobody builds. Nobody wakes up early.",
+   "caps": "NOBODY *READS*.|NOBODY BUILDS.|NOBODY WAKES UP *EARLY*.",
+   "gap": 0.15,
+   "picture": "three windows in quick slide: closed book, empty desk, alarm being snoozed"
+  },
+  {
+   "text": "They scroll till two, sleep till noon, and party every weekend.",
+   "caps": "THEY *SCROLL* TILL TWO,|SLEEP TILL *NOON*,|AND PARTY EVERY WEEKEND.",
+   "gap": 0.15,
+   "picture": "window: phone glow at 2:00; next: sleeping pawn at 12:00; next: party lights"
+  },
+  {
+   "text": "And every Monday, they say this week will be different.",
+   "caps": "AND EVERY *MONDAY*,|THEY SAY THIS WEEK|WILL BE *DIFFERENT*.",
+   "gap": 0.15,
+   "picture": "calendar flips Mon, Mon, Mon, Mon, each stamped THIS WEEK"
+  },
+  {
+   "text": "It never is.",
+   "caps": "IT *NEVER* IS.",
+   "gap": 0.15,
+   "picture": "calendar keeps flipping, nothing changes"
+  },
+  {
+   "text": "But there's one light still on at midnight.",
+   "caps": "BUT THERE'S ONE LIGHT|STILL ON AT *MIDNIGHT*.",
+   "gap": 0.15,
+   "picture": "camera slows; all windows dark except one at the end of the street"
+  },
+  {
+   "text": "Then why does it feel so lonely, being the only one doing it right?",
+   "caps": "THEN WHY DOES IT|FEEL SO *LONELY*,|BEING THE ONLY ONE|DOING IT RIGHT?",
+   "gap": 0.15,
+   "picture": "close on YOU's window, rain on the glass, everything else dark"
+  },
+  {
+   "text": "Because it's supposed to. If everyone did it, everyone would have it.",
+   "caps": "BECAUSE IT'S SUPPOSED TO.|IF *EVERYONE* DID IT,|EVERYONE WOULD *HAVE IT*.",
+   "gap": 0.15,
+   "picture": "grey crowd on a flat floor; YOU on a rising staircase"
+  },
+  {
+   "text": "Being alone in the work is the price. The results are the reward.",
+   "caps": "BEING ALONE IN THE WORK|IS THE *PRICE*.|THE RESULTS|ARE THE *REWARD*.",
+   "gap": 0.15,
+   "picture": "price tag ALONE on one side, glowing trophy on the other"
+  },
+  {
+   "text": "So keep the light on. In this town, nobody's locked in.",
+   "caps": "SO KEEP THE *LIGHT* ON.|IN THIS TOWN,|NOBODY'S LOCKED IN.",
+   "gap": 0.15,
+   "picture": "street again, slow push toward YOU's window"
+  },
+  {
+   "text": "Except you.",
+   "caps": "EXCEPT *YOU*.",
+   "gap": 0.15,
+   "picture": "camera stops on the glowing YOU at the desk, ring pulse, everything else dark; hold",
+   "punch": true
+  }
+ ],
+ "words": 121,
+ "total": 37.5
+}

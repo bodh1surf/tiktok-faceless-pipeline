@@ -44,6 +44,7 @@ VIDEOS = [  # posting order = series number
  ("m07-talk-to-her", "m07.png", {"fx": .5, "fy": .714, "px": .5, "py": .97, "h": .85}, "WHAT HAPPENS WHEN SHE SAYS NO", ["NOTHING."], "ONE WORD. NOT A LIFE SENTENCE."),
  ("m08-what-are-you-afraid-of", "m08.png", {"fx": .38, "fy": .714, "px": .5, "py": .97, "h": .85}, "WHAT ARE YOU SO AFRAID OF", ["NOBODY", "WATCHING."], "FEAR KEEPS YOU EXACTLY WHERE YOU ARE"),
  ("m09-quiet-friend", "m09.png", {"fx": .44, "fy": .714, "px": .5, "py": .97, "h": .85}, "DON'T COUNT OUT THE QUIET FRIEND", ["QUIET."], "LOUD PEOPLE ANNOUNCE. QUIET PEOPLE ARRIVE."),
+ ("m10-or-we-can-go-up", "m10.png", {"fx": .80, "fy": .714, "px": .5, "py": .97, "h": .85}, "STAY WHERE YOU ARE, OR", ["GO UP."], "THE BOTTOM IS CROWDED. THE TOP HAS ROOM."),
 ]
 
 if __name__ == "__main__":

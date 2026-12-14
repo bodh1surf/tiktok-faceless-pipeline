@@ -113,13 +113,20 @@ def s4(t):
 
 def s5(t):
     tf = wt(5, 'forty'); tb = wt(5, 'back'); td = wt(5, 'days')
-    pawn(500, FLOOR, 280, 'you', 1); headphones(500, FLOOR, 280, 1)
-    pill('45 MIN THERE', 900, 300, t, tf - 0.05, 30, WHITE)
-    pill('45 MIN BACK', 900, 390, t, tb - 0.15, 30, WHITE)
+    pawn(460, FLOOR, 280, 'you', 1); headphones(460, FLOOR, 280, 1)
+    line([(820, 440), (1640, 440)], WHITE, 0.8, 4)
+    text('HOME', 780, 500, 34, WHITE, 1, 0.08); text('WORK', 1680, 500, 34, BLUE_L, 1, 0.08, glow=True)
+    u = (seg(t, S(5), tb) if t < tb else 1 - seg(t, tb, td))
+    bx = lerp(860, 1600, eio(u))
+    c = P.c; rrect(bx - 60, 400, 120, 50, 12)
+    if not P.glow: rgba(BLUE, 0.5); c.fill_preserve()
+    rgba(BLUE_L, 1); c.set_line_width(3); c.stroke()
+    pill('45 MIN THERE', 1230, 330, t, tf - 0.05, 30, WHITE, out=tb - 0.1)
+    pill('45 MIN BACK', 1230, 330, t, tb - 0.05, 30, WHITE)
     for i, d in enumerate(('MON', 'TUE', 'WED', 'THU', 'FRI')):
         k, a = pop(t, td - 0.3 + 0.07 * i)
-        with at(1200 + i * 130, 520, k):
-            card(1200 + i * 130, 520, 115, 90, a); text(d, 1200 + i * 130, 520, 30, WHITE, a, 0.06)
+        with at(970 + i * 130, 600, k):
+            card(970 + i * 130, 600, 115, 80, a); text(d, 970 + i * 130, 600, 30, WHITE, a, 0.06)
 
 def s6(t):
     ts = wt(6, 'seven'); tw = wt(6, 'week')
@@ -133,17 +140,17 @@ def s6(t):
 
 def s7(t):
     ty = wt(7, 'year'); tth = wt(7, 'three'); tb = wt(7, 'bus')
-    line([(300, 560), (1700, 560)], WHITE, 0.4, 2)
-    for i in range(12): line([(320 + i * 115, 550), (320 + i * 115, 570)], WHITE, 0.4, 2)
-    u = eio(seg(t, S(7), E(7)))
-    bx = lerp(340, 1600, u)
-    c = P.c; rrect(bx - 80, 470, 160, 70, 14)
-    if not P.glow: rgba(BLUE, 0.4); c.fill_preserve()
-    rgba(BLUE_L, 1); c.set_line_width(3); c.stroke()
+    pawn(420, FLOOR, 280, 'you', 1); headphones(420, FLOOR, 280, 1)
+    line([(640, 560), (1760, 560)], WHITE, 0.5, 2)
+    n = int(48 * eo(seg(t, S(7), tth + 0.5)))
+    for i in range(n):
+        x = 650 + (i % 24) * 46; y = 540 - (i // 24) * 30
+        P.c.rectangle(x, y - 22, 40, 24); rgba(CYAN_E, 0.75); P.c.fill()
+    text('1 YEAR', 1200, 600, 30, WHITE, seg(t, S(7), S(7) + 0.3), 0.1)
     k, a = pop(t, tth - 0.2)
-    with at(1000, 330, k):
-        card(1000, 330, 380, 180, a); text('300+ HRS', 1000, 310, 60, BLUE_L, a, 0.04, glow=True)
-        text('A YEAR', 1000, 375, 30, WHITE, a, 0.1)
+    with at(1200, 330, k):
+        card(1200, 330, 380, 180, a); text('300+ HRS', 1200, 310, 60, BLUE_L, a, 0.04, glow=True)
+        text('A YEAR', 1200, 375, 30, WHITE, a, 0.1)
 
 def s8(t):
     tb = wt(8, 'bus'); ttr = wt(8, 'traffic'); ts = wt(8, 'seat')
@@ -164,13 +171,30 @@ def s9(t):
 def s10(t):
     td = wt(10, 'dead'); tc = wt(10, 'class')
     bus_window(200, 1800, t)
-    k, a = pop(t, S(10) + 0.05)
-    with at(1200, 340, k):
-        c = P.c; c.rectangle(1000, 220, 400, 240)
-        if not P.glow: rgba((0.05, 0.1, 0.08), a); c.fill_preserve()
-        rgba(WHITE, a * 0.8); c.set_line_width(3); c.stroke()
-    k2, a2 = pop(t, tc - 0.1)
-    if a2 > 0: bulb(1200, 330, 50, a2, 1.0, t)
+    u = seg(t, tc - 0.15, tc + 0.15)
+    c = P.c; x0, y0, w, h = 950, 200, 520, 300
+    rrect(x0, y0, w, h, 24)
+    if not P.glow: rgba((0.03, 0.05, 0.07), 1); c.fill_preserve()
+    rgba(WHITE, 0.85); c.set_line_width(4); c.stroke()
+    if u < 1:   # town sliding past the bus window
+        c.save(); rrect(x0, y0, w, h, 24); c.clip()
+        gy = y0 + h * 0.78
+        line([(x0, gy), (x0 + w, gy)], WHITE, 0.7 * (1 - u), 3)
+        for i in range(6):
+            bx = x0 + ((i * 130 - t * 300) % (w + 130)) - 65
+            bh = 60 + 45 * ((i * 7) % 3)
+            c.rectangle(bx, gy - bh, 80, bh); rgba(BLUE_L, 0.9 * (1 - u)); c.set_line_width(3); c.stroke()
+            for r in range(int(bh // 30)):
+                c.rectangle(bx + 14, gy - bh + 12 + r * 30, 18, 12); c.rectangle(bx + 48, gy - bh + 12 + r * 30, 18, 12)
+                rgba(CYAN_E, 0.6 * (1 - u)); c.fill()
+        for i in range(4):
+            px = x0 + ((i * 150 - t * 700) % (w + 150)) - 75
+            line([(px, gy + 34), (px + 70, gy + 34)], WHITE, 0.8 * (1 - u), 5)
+        c.restore()
+    if u > 0:
+        text('CLASS', x0 + w / 2, y0 + 80, 56, WHITE, u, 0.12)
+        bulb(x0 + w / 2, y0 + 175, 42, u, 1.0, t)
+    ring(x0 + w / 2, y0 + h / 2, 160, t, tc)
     you_hp(600, 320)
 
 def s11(t):

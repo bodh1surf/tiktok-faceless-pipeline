@@ -38,9 +38,14 @@ def backpack(x, y, s, a=1.0, full=1.0, t=0.0):
             c.new_path(); c.arc(sx, sy, 11 * s, 0, 2 * math.pi); rgba(WHITE if i % 2 else CYAN_E, a * full); c.fill()
 
 def wallet(x, y, s, a=1.0):
-    c = P.c; rrect(x - 70 * s, y - 45 * s, 140 * s, 90 * s, 12 * s)
-    if not P.glow: rgba((0.15, 0.15, 0.15), a); c.fill_preserve()
-    rgba(WHITE, a * 0.8); c.set_line_width(2.5); c.stroke()
+    """near-white folded wallet with a card slot (reads as a wallet at phone size)."""
+    c = P.c; w, h = 130 * s, 90 * s
+    rrect(x - w / 2, y - h / 2, w, h, 12 * s)
+    if not P.glow: rgba((0.22, 0.22, 0.22), a); c.fill_preserve()
+    rgba(WHITE, a); c.set_line_width(4); c.stroke()
+    line([(x - w / 2, y - h * 0.12), (x + w / 2, y - h * 0.12)], WHITE, a * 0.8, 3)          # fold
+    rrect(x + w * 0.12, y - h * 0.05, w * 0.42, h * 0.32, 6 * s); rgba(WHITE, a); c.set_line_width(3); c.stroke()  # clasp
+    c.new_path(); c.arc(x + w * 0.33, y + h * 0.11, 5 * s, 0, 2 * math.pi); rgba(WHITE, a); c.fill()
 
 def tag(x, y, label, a=1.0, k=1.0, col=WHITE):
     with at(x, y, k):
@@ -73,16 +78,15 @@ def kids(xs, h=220, a=1.0, t=0.0, nod=0.0):
 def opening(t, t0=0.0):
     pawn(600, FLOOR, 330, 'you', 1)
     backpack(800, 470, 1.0, 1, 1, t)
-    pawn(1250, FLOOR, 260, 'grey', 1)
-    wallet(1560, 420, 1.0, 1)
+    pawn(1250, FLOOR, 260, 'grey', 1, arm=0.35, arm_side=1)
+    wallet(1450, 470, 1.0, 1)
 
 def s0(t):
     opening(t)
     ring(600, FLOOR - 170, 200, t, 0.05)
     k, a = pop(t, 0.4)
     if a > 0: coin_stack(980, FLOOR, int(1 + 5 * eo(seg(t, 0.4, 2.0))), a)
-    xmark(1560, 420, 150, 100, seg(t, 1.2, 1.45))
-    ring(1560, 420, 80, t, 1.2)
+    xmark(1450, 470, 140, 100, seg(t, 1.2, 1.45))
 
 def s1(t):
     tt = wt(1, 'trouble')

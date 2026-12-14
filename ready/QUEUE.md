@@ -11,3 +11,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 23 | m08 | What are you so afraid of | Thu 17 Dec 2026 17:00 (2nd slot; b06 at 23:00) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE | READY | `ready/023-m08-what-are-you-afraid-of/POST.md` |
 | 24 | m09 | Don't count the quiet friend out | Wed 16 Dec 2026 23:00 (2nd slot; b04 at 17:00) | two faced - purc | READY | `ready/024-m09-quiet-friend/POST.md` |
 | 25 | m10 | Or we can go up | Sat 19 Dec 2026 23:00 (2nd slot; o05 at 17:00) | vyzee - SLOWED - minxto sxn | READY | `ready/025-m10-or-we-can-go-up/POST.md` |
+| 26 | d01 | Nobody else is locked in. Except you. | Sun 20 Dec 2026 17:00 (2nd slot; o08 at 23:00) | two faced - purc | READY | `ready/026-d01-except-you/POST.md` |
+| 27 | m11 | The one who leaves the party early | Tue 22 Dec 2026 23:00 (2nd slot; m03 at 17:00) | THE NIGHT - Slowed - nevermore | READY | `ready/027-m11-leaves-party-early/POST.md` |
+| 28 | m12 | The kid who sold sweets at school | Wed 23 Dec 2026 17:00 (2nd slot; m04 at 23:00) | addiction - Slowed - LONOWN & Asenssia | READY | `ready/028-m12-sweets-kid/POST.md` |
+| 29 | m13 | The guy with headphones on the bus | Fri 25 Dec 2026 23:00 (2nd slot; m06 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (bed) | READY | `ready/029-m13-headphones-bus/POST.md` |

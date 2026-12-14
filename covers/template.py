@@ -45,6 +45,10 @@ VIDEOS = [  # posting order = series number
  ("m08-what-are-you-afraid-of", "m08.png", {"fx": .38, "fy": .714, "px": .5, "py": .97, "h": .85}, "WHAT ARE YOU SO AFRAID OF", ["NOBODY", "WATCHING."], "FEAR KEEPS YOU EXACTLY WHERE YOU ARE"),
  ("m09-quiet-friend", "m09.png", {"fx": .44, "fy": .714, "px": .5, "py": .97, "h": .85}, "DON'T COUNT OUT THE QUIET FRIEND", ["QUIET."], "LOUD PEOPLE ANNOUNCE. QUIET PEOPLE ARRIVE."),
  ("m10-or-we-can-go-up", "m10.png", {"fx": .80, "fy": .714, "px": .5, "py": .97, "h": .85}, "STAY WHERE YOU ARE, OR", ["GO UP."], "THE BOTTOM IS CROWDED. THE TOP HAS ROOM."),
+ ("d01-except-you", "d01.png", {"fx": .70, "fy": .714, "px": .5, "py": .97, "h": .85}, "NOBODY HERE IS LOCKED IN", ["EXCEPT", "YOU."], "KEEP THE LIGHT ON."),
+ ("m11-leaves-party-early", "m11.png", {"fx": .25, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE ONE WHO LEAVES THE PARTY", ["EARLY."], "FUN ISN'T THE PROBLEM. STAYING IS."),
+ ("m12-sweets-kid", "m12.png", {"fx": .36, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE KID WHO SOLD SWEETS AT SCHOOL", ["RICHER."], "THE RULE-BENDER GOT A BUSINESS."),
+ ("m13-headphones-bus", "m13.png", {"fx": .38, "fy": .714, "px": .5, "py": .97, "h": .85}, "HEADPHONES ON THE BUS. NOT MUSIC.", ["LEARNING."], "300+ HOURS A YEAR. ON A BUS."),
 ]
 
 if __name__ == "__main__":

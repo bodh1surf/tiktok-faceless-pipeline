@@ -1668,5 +1668,274 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "d01-except-you",
+  "frame": "covers/stills/d01.png",
+  "crop": {
+   "fx": 0.7,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 26",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "NOBODY HERE IS LOCKED IN",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "EXCEPT",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "YOU.",
+    "x": 40,
+    "y": 1036,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1096,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "KEEP THE LIGHT ON.",
+    "x": 52,
+    "y": 1146,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m11-leaves-party-early",
+  "frame": "covers/stills/m11.png",
+  "crop": {
+   "fx": 0.25,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 27",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "THE ONE WHO LEAVES THE PARTY",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "EARLY.",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "FUN ISN'T THE PROBLEM. STAYING IS.",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m12-sweets-kid",
+  "frame": "covers/stills/m12.png",
+  "crop": {
+   "fx": 0.36,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 28",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "THE KID WHO SOLD SWEETS AT SCHOOL",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "RICHER.",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 798,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "THE RULE-BENDER GOT A BUSINESS.",
+    "x": 52,
+    "y": 848,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m13-headphones-bus",
+  "frame": "covers/stills/m13.png",
+  "crop": {
+   "fx": 0.38,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 29",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "HEADPHONES ON THE BUS. NOT MUSIC.",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "LEARNING.",
+    "x": 40,
+    "y": 700,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 760,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "300+ HOURS A YEAR. ON A BUS.",
+    "x": 52,
+    "y": 810,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

@@ -103,6 +103,7 @@ def s3(t):
 
 def s4(t):
     tth = wt(4, 'third'); tb = wt(4, 'book')
+    bus_window(200, 1800, t)
     you_hp(560, 320)
     waves(640, 260, t)
     for i in range(3):
@@ -122,6 +123,7 @@ def s5(t):
 
 def s6(t):
     ts = wt(6, 'seven'); tw = wt(6, 'week')
+    bus_window(200, 1800, t)
     you_hp(560, 320)
     v = 7.5 * eo(seg(t, ts - 0.2, ts + 0.6))
     k, a = pop(t, ts - 0.25)
@@ -161,6 +163,7 @@ def s9(t):
 
 def s10(t):
     td = wt(10, 'dead'); tc = wt(10, 'class')
+    bus_window(200, 1800, t)
     k, a = pop(t, S(10) + 0.05)
     with at(1200, 340, k):
         c = P.c; c.rectangle(1000, 220, 400, 240)
@@ -172,6 +175,7 @@ def s10(t):
 
 def s11(t):
     words = ('languages', 'money', 'history', 'sales')
+    bus_window(200, 1800, t)
     you_hp(900, 320)
     for i, w in enumerate(words):
         t0 = wt(11, w); k, a = pop(t, t0 - 0.1)
@@ -187,14 +191,14 @@ def s11(t):
 def s12(t):
     th = wt(12, 'hours'); tth = wt(12, 'throwing')
     k, a = pop(t, S(12) + 0.05)
-    with at(900, 360, 1.6 * k): hourglass(900, 360, a)
+    with at(900, 360, 1.6 * k, 0.12 * math.sin(t * 2.2)): hourglass(900, 360, a)
     u = seg(t, tth, E(12))
     for i in range(6):
         y = 480 + ((t * 2 + i / 6) % 1) * 120 * (1 - u)
         P.c.new_path(); P.c.arc(900 + 6 * math.sin(i), y, 5, 0, 2 * math.pi); rgba(CYAN_E, 0.8 * (1 - u)); P.c.fill()
     c = P.c; c.rectangle(1150, 430, 120, 150); rgba(BLUE_L, u); c.set_line_width(3); c.stroke()
     c.rectangle(1155, 580 - 140 * u, 110, 140 * u); rgba(CYAN_E, 0.5 * u); c.fill()
-    pawn(560, FLOOR, 300, 'you', 1)
+    pawn(560, FLOOR, 300, 'you', 1, hdy=-6 * abs(math.sin(t * 3)))
 
 def s13(t):
     th = wt(13, 'headphones'); tp = wt(13, 'play'); tc = wt(13, 'changes')
@@ -211,7 +215,7 @@ def _cam(i, t):
     if i == len(SCENES): return 1.0, (960, 470)
     s, e = S(i), E(i)
     u = seg(t, s - 0.25, e + 0.25); d = 1 if i % 2 else -1
-    return 1.0 + 0.12 * u, (960 + d * 140 * (u - 0.5) - 22 * math.sin(t * 1.3 + i), 470 - 12 * math.sin(t * 0.9 + i))
+    return 1.0 + 0.12 * u, (960 + d * 140 * (u - 0.5) - 45 * math.sin(t * 1.6 + i), 470 - 22 * math.sin(t * 1.1 + i))
 
 def _draw(i, t, dx):
     c = P.c; z, (fx, fy) = _cam(i, t)

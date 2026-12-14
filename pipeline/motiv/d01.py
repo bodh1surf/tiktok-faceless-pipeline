@@ -124,7 +124,10 @@ def s9(t):
 def s10(t):
     tl = wt(10, 'lonely'); tr = wt(10, 'right')
     for x in (1100, 1300, 1500): pawn(x, FLOOR, 220, 'dim', 0.6)
-    pawn(640, FLOOR, 330, 'you', 1)
+    for i in range(40):
+        rx = (i * 97) % 1700 + 120; ry = ((t * 700 + i * 53) % 700) - 60
+        line([(rx, ry + 200), (rx - 8, ry + 236)], BLUE_L, 0.35, 2)
+    pawn(640, FLOOR, 330, 'you', 1, hdx=6 * math.sin(t * 1.5))
     ring(640, FLOOR - 170, 200, t, tr)
 
 def s11(t):
@@ -137,9 +140,10 @@ def s11(t):
 def s12(t):
     tp = wt(12, 'price'); tr = wt(12, 'reward')
     pawn(900, FLOOR, 300, 'you', 1)
-    k, a = pop(t, tp - 0.1)
+    k, a = pop(t, S(12) + 0.1)
     with at(560, 360, k):
         card(560, 360, 240, 120, a); text('ALONE', 560, 360, 42, WHITE, a, 0.1)
+    ring(560, 360, 120, t, tp)
     k2, a2 = pop(t, tr - 0.1)
     with at(1300, 340, k2): star(1300, 340, 70, a2)
     ring(1300, 340, 110, t, tr)
@@ -160,7 +164,7 @@ def _cam(i, t):
     if i == len(SCENES): return 1.0, (960, 470)
     s, e = S(i), E(i)
     u = seg(t, s - 0.25, e + 0.25); d = 1 if i % 2 else -1
-    return 1.0 + 0.12 * u, (960 + d * 140 * (u - 0.5) - 22 * math.sin(t * 1.3 + i), 470 - 12 * math.sin(t * 0.9 + i))
+    return 1.0 + 0.12 * u, (960 + d * 140 * (u - 0.5) - 45 * math.sin(t * 1.6 + i), 470 - 22 * math.sin(t * 1.1 + i))
 
 def _draw(i, t, dx):
     c = P.c; z, (fx, fy) = _cam(i, t)

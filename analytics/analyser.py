@@ -28,22 +28,27 @@ def load():
     meta = {r['id']: r for r in csv.DictReader(open(os.path.join(HERE, 'tracker.csv'), encoding='utf-8'))}
     latest = {}
     for r in csv.DictReader(open(os.path.join(HERE, 'studio', 'snapshots.csv'), encoding='utf-8')):
-        prev = latest.get(r['tid'])
-        if not prev or r['pulled_utc'] > prev['pulled_utc']:
-            latest[r['tid']] = r
+        # merge pulls: newer non-empty values win, so a public-count pull keeps older Studio-only fields
+        prev = latest.get(r['tid'], {})
+        newer = not prev or r['pulled_utc'] >= prev['pulled_utc']
+        merged = dict(prev)
+        for k, v in r.items():
+            if v not in ('', None) and (newer or merged.get(k) in ('', None)):
+                merged[k] = v
+        latest[r['tid']] = merged
     rows = []
     for tid, s in latest.items():
         m = meta.get(tid, {})
         v = f(s['views']) or 0
         L = f(m.get('length_s'))
-        aw = f(s['avg_watch_s'])
+        aw = f(s.get('avg_watch_s', ''))
         rows.append(dict(
             tid=tid, posted=s['posted_local'], age=f(s['age_h']) or 0, views=v,
             like_pct=100 * (f(s['likes']) or 0) / v if v else None,
-            save_pct=100 * (f(s['saves']) or 0) / v if v and s['saves'] else None,
-            share_pct=100 * (f(s['shares']) or 0) / v if v and s['shares'] else None,
+            save_pct=100 * (f(s.get('saves', '')) or 0) / v if v and s.get('saves', '') else None,
+            share_pct=100 * (f(s.get('shares', '')) or 0) / v if v and s.get('shares', '') else None,
             avg_watch=aw, watch_pct=100 * aw / L if aw and L else None,
-            full=f(s['full_watch_pct']), follows=f(s['new_followers']), fyp=f(s['fyp_pct']),
+            full=f(s.get('full_watch_pct', '')), follows=f(s.get('new_followers', '')), fyp=f(s.get('fyp_pct', '')),
             slot=s['posted_local'][-5:], length=L,
             length_b=None if L is None else ('<35s' if L < 35 else '35-55s' if L <= 55 else '56s+'),
             type=family(m.get('style', '')), sound=(m.get('sound') or '?').split(' @')[0][:40],

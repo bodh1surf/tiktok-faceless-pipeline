@@ -3,7 +3,9 @@
 Owned by **Analytics**. Every role reads this before making, reviewing or scheduling a video.
 Updated after every analyser run (every 2-3 days). Newest run wins. Full numbers: `analytics/latest.md`.
 
-_Last run: Sun 13 Dec 2026, 20:10 UK. 8 posts live (7 judged at 24 h+)._
+_Last run: Tue 15 Dec 2026, 10:55 UK. 9 posts live (8 judged at 24 h+). Owner's Chrome offline, so public counts only (GitHub bot 05:56 UTC); watch time not refreshed._
+
+**15 Dec change:** m01 (motiv blue look) at 37 h = 213 views, so it FAILED the 450-view promotion gate (same ceiling as everything). But it has the best likes (16.9%) and saves (3.3%) of any post: people who stay love it. Call: keep the blue look in the mix, don't make it the only format; the hook/first second is still the lever. Ceiling unchanged: 8 judged posts 210-250 views.
 
 ## What the data says
 - **Flat ceiling.** All 7 judged posts got 207-248 views (best/worst only 1.2x). 91-96% of views come from For You,
@@ -25,7 +27,7 @@ _Last run: Sun 13 Dec 2026, 20:10 UK. 8 posts live (7 judged at 24 h+)._
 3. **Keep money explainers in the mix** (at least 1 in 3): best watch, only saves, >60 s for Creator Rewards.
 4. **Searchable captions:** one short catchy line that contains the plain search phrase people type
    (e.g. "credit card minimum payment"), then 3-5 hashtags.
-5. **Motiv blue look (m01-m05):** keep making it; promote to main format if m01 hits >= 450 views or >= 10 s avg watch at 48 h.
+5. **Motiv blue look:** keep making it (best likes + saves) alongside money explainers. Not promoted to the only format: m01 missed the 450-view gate (213 at 37 h).
 
 ## STOP
 1. Stop testing colour themes, cover styles, sounds and post times as levers: no signal until a post beats ~500 views.

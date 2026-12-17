@@ -3,9 +3,10 @@
 Owned by **Analytics**. Every role reads this before making, reviewing or scheduling a video.
 Updated after every analyser run (every 2-3 days). Newest run wins. Full numbers: `analytics/latest.md`.
 
-_Last run: Tue 15 Dec 2026, 10:55 UK. 9 posts live (8 judged at 24 h+). Owner's Chrome offline, so public counts only (GitHub bot 05:56 UTC); watch time not refreshed._
+_Last run: Thu 17 Dec 2026, 10:55 UK. 11 posts live (10 judged at 24 h+). Owner's Chrome offline again: public counts only (GitHub bot run 10:50 UTC); watch time not refreshed since 13 Dec._
 
-**15 Dec change:** m01 (motiv blue look) at 37 h = 213 views, so it FAILED the 450-view promotion gate (same ceiling as everything). But it has the best likes (16.9%) and saves (3.3%) of any post: people who stay love it. Call: keep the blue look in the mix, don't make it the only format; the hook/first second is still the lever. Ceiling unchanged: 8 judged posts 210-250 views.
+**17 Dec:** ceiling unchanged (10 judged posts 207-251 views, best/worst 1.2x). Views still hold (last 3 median 223 vs 219), so the 2/day call stands, but it has NOT happened yet: the 2nd slots on 14 and 16 Dec were missed (videos READY in ready/, PC offline). Early likes are up on the newest posts: b04 15.4% at 18 h, o04 13.5%, m01 16.1% (older posts 3-10%). Likes do not lift views yet; the first second is still the lever.
+m01 final at 90 h: 223 views (missed the 450 gate, confirmed).
 
 ## What the data says
 - **Flat ceiling.** All 7 judged posts got 207-248 views (best/worst only 1.2x). 91-96% of views come from For You,

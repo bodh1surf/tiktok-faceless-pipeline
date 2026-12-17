@@ -8,13 +8,13 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 |---|---|---|---|---|---|---|
 | 21 | m06 | Your best friend is your edge | Fri 25 Dec 2026 17:00 | two faced - purc -12 dB | **SCHEDULED** 13 Dec 20:05 (Video Maker; stale m06 draft left in Studio: NEVER post it) | `ready/021-m06-best-friend-edge/POST.md` |
 | 22 | m07 | Talk to her | Sat 26 Dec 2026 23:00 (moved; 14 Dec missed) | vyzee - SLOWED - minxto sxn (-12 dB) | SCHEDULED 17 Dec | `ready/022-m07-talk-to-her/POST.md` |
-| 23 | m08 | What are you so afraid of | Sat 26 Dec 2026 17:00 (moved; 17 Dec missed) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE | READY | `ready/023-m08-what-are-you-afraid-of/POST.md` |
-| 24 | m09 | Don't count the quiet friend out | Sun 27 Dec 2026 17:00 (moved; 16 Dec missed) | two faced - purc | READY | `ready/024-m09-quiet-friend/POST.md` |
+| 23 | m08 | What are you so afraid of | Sat 26 Dec 2026 17:00 (moved; 17 Dec missed) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE | SCHEDULED 17 Dec | `ready/023-m08-what-are-you-afraid-of/POST.md` |
+| 24 | m09 | Don't count the quiet friend out | Sun 27 Dec 2026 17:00 (moved; 16 Dec missed) | two faced - purc | SCHEDULED 17 Dec | `ready/024-m09-quiet-friend/POST.md` |
 | 25 | m10 | Or we can go up | Sat 19 Dec 2026 23:00 (2nd slot; o05 at 17:00) | vyzee - SLOWED - minxto sxn (-12 dB) | SCHEDULED 17 Dec | `ready/025-m10-or-we-can-go-up/POST.md` |
 | 26 | d01 | Nobody else is locked in. Except you. | Sun 20 Dec 2026 17:00 (2nd slot; o08 at 23:00) | two faced - purc (-12 dB) | SCHEDULED 17 Dec | `ready/026-d01-except-you/POST.md` |
 | 27 | m11 | The one who leaves the party early | Tue 22 Dec 2026 23:00 (2nd slot; m03 at 17:00) | THE NIGHT - Slowed - nevermore (-12 dB) | SCHEDULED 17 Dec | `ready/027-m11-leaves-party-early/POST.md` |
 | 28 | m12 | The kid who sold sweets at school | Wed 23 Dec 2026 17:00 (2nd slot; m04 at 23:00) | addiction - Slowed - LONOWN & Asenssia (-12 dB) | SCHEDULED 17 Dec | `ready/028-m12-sweets-kid/POST.md` |
-| 29 | m13 | The guy with headphones on the bus | Fri 25 Dec 2026 23:00 (2nd slot; m06 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (bed) | READY | `ready/029-m13-headphones-bus/POST.md` |
+| 29 | m13 | The guy with headphones on the bus | Fri 25 Dec 2026 23:00 (2nd slot; m06 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (bed) | SCHEDULED 17 Dec | `ready/029-m13-headphones-bus/POST.md` |
 | 30 | m14 | The kid who never raised his hand | Sun 27 Dec 2026 23:00 (2nd slot; m09 at 17:00) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | READY | `ready/030-m14-never-raised-his-hand/POST.md` |
 | 31 | m15 | The guy who ran past his whole street | Mon 28 Dec 2026 17:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | READY | `ready/031-m15-their-opinions/POST.md` |
 | 32 | m16 | The guy who always texted first | Mon 28 Dec 2026 23:00 (2nd slot; m15 at 17:00) | vyzee - SLOWED - minxto sxn (-12 dB) | READY | `ready/032-m16-stop-begging/POST.md` |

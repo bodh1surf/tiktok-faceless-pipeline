@@ -90,17 +90,30 @@ def s2(t):
             q = (t * 0.7 + i / 3) % 1
             P.c.new_path(); P.c.arc(1420 + 30 * math.sin(t * 3 + i), 340 - 70 * q, 5, 0, 2 * math.pi); rgba(GREY, 1 - q); P.c.fill()
 
+def openbook(x, y, a=1.0):
+    for sg in (-1, 1):
+        line([(x, y + 10), (x + sg * 110, y - 5), (x + sg * 110, y - 85), (x, y - 70)], WHITE, a, 3, close=True, fill=((0.06, 0.08, 0.10), 1.0))
+        for i in range(3):
+            yy = y - 55 + 18 * i; line([(x + sg * 20, yy + 3), (x + sg * 90, yy - 6)], BLUE_L, a, 2)
+
+def briefcase(x, y, a=1.0):
+    line([(x - 80, y - 45), (x + 80, y - 45), (x + 80, y + 55), (x - 80, y + 55)], WHITE, a, 4, close=True, fill=((0.08, 0.10, 0.12), 1.0))
+    line([(x - 30, y - 45), (x - 30, y - 75), (x + 30, y - 75), (x + 30, y - 45)], WHITE, a, 4)
+    line([(x - 80, y), (x + 80, y)], CYAN_E, a, 3, glow=True)
+
 def s3(t):
     tc = wt(3, 'ceo'); ta = wt(3, 'athlete')
-    pawn(560, FLOOR, 330, 'you', 1)
-    for i in range(3):
-        k, a = pop(t, tc - 0.4 + 0.12 * i)
-        with at(850, 560 - 75 * i, k): book(850, 560 - 75 * i, 0.7, a)
+    pawn(500, FLOOR, 340, 'you', 1)
+    k, a = pop(t, S(3) + 0.05)
+    with at(680, FLOOR - 120, 1.2 * k): openbook(680, FLOOR - 120, a)
+    k1, a1 = pop(t, tc - 0.15)
+    with at(950, 330, 1.3 * k1): briefcase(950, 330, a1)
+    pill('CEO', 950, 450, t, tc - 0.1, 40, BLUE_L, glow=True)
     k2, a2 = pop(t, ta - 0.3)
-    with at(1250, 340, 1.2 * k2): clockface(1250, 340, 70, t * 2, a2)
-    text('5:30', 1250, 450, 40, BLUE_L, a2, 0.08, glow=True)
+    with at(1300, 340, 1.2 * k2): clockface(1300, 340, 70, t * 2, a2)
+    text('5:30', 1300, 450, 40, BLUE_L, a2, 0.08, glow=True)
     k3, a3 = pop(t, ta - 0.1)
-    with at(1500, 560, 1.3 * k3): shoe(1500, 560, a3)
+    with at(1550, 560, 1.3 * k3): shoe(1550, 560, a3)
 
 def s4(t):
     tl = wt(4, 'laughed')
@@ -164,10 +177,13 @@ def s8(t):
 
 def s9(t):
     te = wt(9, 'exactly'); tw = wt(9, 'walk')
-    u = eio(seg(t, S(9), te + 0.4))
-    future(1000, 430, 1 - 0.7 * seg(t, te + 0.3, tw), t)
-    walker(lerp(600, 1000, u), lerp(330, 430, seg(t, te + 0.2, tw)), t)
-    ring(1000, FLOOR - 215, 240, t, tw)
+    for i, x in enumerate((840, 1060, 1280)):
+        pawn(x, FLOOR - 30, 210, 'grey', 0.8, hdx=14 * seg(t, tw + 0.1 * i, tw + 0.4 + 0.1 * i) - 14 * seg(t, tw - 0.3, tw - 0.1))
+    u = eio(seg(t, S(9), te + 0.4)); st = eo(seg(t, tw - 0.3, tw + 0.8))
+    future(lerp(820, 1350, st), 430, 1 - seg(t, te + 0.3, tw), t)
+    x = lerp(lerp(420, 620, u), 1350, st)
+    pawn(x, FLOOR - 10 * abs(math.sin(t * 7)) * (st > 0) * (st < 1), lerp(330, 400, seg(t, te + 0.2, tw)), 'you', 1, hdy=-8 * st)
+    ring(x, FLOOR - 200, 230, t, tw + 0.8)
 
 def s10(t):
     tb = wt(10, 'become'); tf = wt(10, 'first')

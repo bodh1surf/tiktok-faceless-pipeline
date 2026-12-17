@@ -1,0 +1,89 @@
+{
+ "id": "m17",
+ "title": "The guy who went quiet for a year",
+ "style": "motivxmab look; hook beat from @motivxmab 21.3K 'Focus on yourself only.' Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "THE NIGHT - Slowed (nevermore)",
+ "backup": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
+ "caption": "Go quiet. Get to work. #selfimprovement #focus #discipline #mindset #fyp",
+ "facts": "No stats (story only; 365 = days in a year).",
+ "lines": [
+  {
+   "text": "Focus on yourself. Only yourself.",
+   "caps": "FOCUS ON *YOURSELF*.|ONLY YOURSELF.",
+   "gap": 0.15,
+   "picture": "frame 0: cyan YOU big centre under a spotlight cone; grey pawns around fade back into darkness; pop 0.4 s spotlight ring, 1.2 s greys dim"
+  },
+  {
+   "text": "The guy who went quiet for a year didn't disappear.",
+   "caps": "THE GUY WHO WENT *QUIET*|FOR A YEAR|DIDN'T *DISAPPEAR*.",
+   "gap": 0.15,
+   "picture": "YOU behind a closed door, a lit window, a 365 day counter"
+  },
+  {
+   "text": "No parties. No drama. No posting where he was.",
+   "caps": "NO *PARTIES*.|NO DRAMA.|NO POSTING|WHERE HE *WAS*.",
+   "gap": 0.15,
+   "picture": "three icons crossed out one by one: music note, speech bubbles, pin"
+  },
+  {
+   "text": "People said he'd changed. That he'd gotten boring.",
+   "caps": "PEOPLE SAID HE'D *CHANGED*.|THAT HE'D GOTTEN *BORING*.",
+   "gap": 0.15,
+   "picture": "grey pawns with bubbles 'CHANGED' 'BORING'"
+  },
+  {
+   "text": "Meanwhile, he was up at six, every single day.",
+   "caps": "MEANWHILE,|HE WAS UP AT *SIX*,|EVERY SINGLE DAY.",
+   "gap": 0.15,
+   "picture": "alarm clock 6:00 ringing, sunrise behind YOU"
+  },
+  {
+   "text": "Training. Reading. Saving half of every paycheck.",
+   "caps": "*TRAINING*.|READING.|SAVING *HALF*|OF EVERY PAYCHECK.",
+   "gap": 0.15,
+   "picture": "dumbbell, book, a jar filling half"
+  },
+  {
+   "text": "Three hundred and sixty five days of nobody clapping.",
+   "caps": "THREE HUNDRED AND|SIXTY FIVE *DAYS*|OF NOBODY *CLAPPING*.",
+   "gap": 0.15,
+   "picture": "day counter rolls to 365; empty seats"
+  },
+  {
+   "text": "Then one day he comes back. Different body. Different bank account. Different mind.",
+   "caps": "THEN ONE DAY|HE COMES *BACK*.|DIFFERENT BODY.|DIFFERENT BANK ACCOUNT.|DIFFERENT *MIND*.",
+   "gap": 0.15,
+   "picture": "door opens, YOU steps out taller and brighter; three labels pop"
+  },
+  {
+   "text": "And suddenly everyone wants to know his secret.",
+   "caps": "AND SUDDENLY EVERYONE|WANTS TO KNOW|HIS *SECRET*.",
+   "gap": 0.15,
+   "picture": "grey pawns crowd toward YOU with ? marks"
+  },
+  {
+   "text": "There's no secret. He just stopped watching everyone else.",
+   "caps": "THERE'S NO *SECRET*.|HE JUST STOPPED|WATCHING|EVERYONE *ELSE*.",
+   "gap": 0.15,
+   "picture": "eye icon over grey crowd gets closed"
+  },
+  {
+   "text": "Every hour you spend on other people's lives is an hour stolen from yours.",
+   "caps": "EVERY HOUR YOU SPEND|ON OTHER PEOPLE'S LIVES|IS AN HOUR|*STOLEN* FROM YOURS.",
+   "gap": 0.15,
+   "picture": "hourglass: sand flows out of YOU's glass into a grey phone",
+   "punch": true
+  },
+  {
+   "text": "So go quiet. Get to work. Let them see the results.",
+   "caps": "SO GO *QUIET*.|GET TO *WORK*.|LET THEM SEE|THE *RESULTS*.",
+   "gap": 0.15,
+   "picture": "back to the opening spotlight: YOU glowing, greys turn to look"
+  }
+ ]
+}

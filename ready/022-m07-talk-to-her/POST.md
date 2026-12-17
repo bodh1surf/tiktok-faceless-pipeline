@@ -12,3 +12,6 @@ Status: **READY**  ·  Target slot: **Mon 14 Dec 2026 17:00 UK (2nd slot; b05 at
 | AI-generated label | ON |
 | Who can view | Everyone |
 | After scheduling | final watch in Studio, tick Status DONE here, log row in posting/test-schedule.md + analytics/tracker.csv, move folder line in ready/QUEUE.md to SCHEDULED |
+
+## Status 17 Dec
+SCHEDULED in Studio: Sat 26 Dec 2026 23:00 UK, vyzee - SLOWED (minxto sxn) at -12 dB, AI label ON. Stale Studio draft copy dated 17 Dec 4:28pm: never post.

@@ -15,67 +15,67 @@
   {
    "text": "Act like it until you become it.",
    "caps": "ACT LIKE IT|UNTIL YOU *BECOME* IT.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "frame 0: cyan YOU big walking tall, a faint taller outline of future-YOU ahead of him; pop 0.4 s outline glows, 1.2 s arrow from YOU to outline"
   },
   {
    "text": "The broke kid at school walked like he already owned the place.",
    "caps": "THE *BROKE* KID AT SCHOOL|WALKED LIKE HE ALREADY|*OWNED* THE PLACE.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "school building outline, YOU striding past grey pawns, chin up"
   },
   {
    "text": "Same old shoes. Same bus pass. Same empty wallet.",
    "caps": "SAME OLD *SHOES*.|SAME BUS PASS.|SAME EMPTY *WALLET*.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "three icons pop: worn shoe, pass card, wallet opening empty (moth)"
   },
   {
    "text": "But he read like a CEO. He woke up like an athlete.",
    "caps": "BUT HE READ|LIKE A *CEO*.|HE WOKE UP|LIKE AN *ATHLETE*.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "book stack beside YOU; alarm 5:30 + running shoe"
   },
   {
    "text": "People laughed. Who does he think he is?",
    "caps": "PEOPLE *LAUGHED*.|WHO DOES HE|THINK HE IS?",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "grey pawns with HA bubbles"
   },
   {
    "text": "He wasn't pretending to be rich. He was practising.",
    "caps": "HE WASN'T *PRETENDING*|TO BE RICH.|HE WAS *PRACTISING*.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "YOU next to the faint future outline, copying its pose"
   },
   {
    "text": "Every habit he copied was a vote for who he'd become.",
    "caps": "EVERY *HABIT* HE COPIED|WAS A *VOTE*|FOR WHO HE'D BECOME.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "ballot slips drop into a box labelled FUTURE YOU, counter rising"
   },
   {
    "text": "Read for twenty minutes. Train for thirty. Save a little first.",
    "caps": "READ FOR *TWENTY* MINUTES.|TRAIN FOR *THIRTY*.|SAVE A LITTLE *FIRST*.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "three cards: 20 MIN book, 30 MIN dumbbell, jar with coin"
   },
   {
    "text": "Ten years later, nobody's laughing.",
    "caps": "TEN YEARS LATER,|NOBODY'S *LAUGHING*.",
-   "gap": 0.15,
+   "gap": 0.45,
    "picture": "grey pawns silent, bubbles gone; YOU taller"
   },
   {
    "text": "He's exactly who he acted like. Down to the walk.",
    "caps": "HE'S *EXACTLY* WHO|HE ACTED LIKE.|DOWN TO THE *WALK*.",
-   "gap": 0.15,
+   "gap": 0.58,
    "picture": "YOU steps into the future outline and they merge, ring"
   },
   {
    "text": "You don't become someone and then act like them. You act like them first.",
    "caps": "YOU DON'T *BECOME* SOMEONE|AND THEN ACT LIKE THEM.|YOU ACT LIKE THEM|*FIRST*.",
-   "gap": 0.15,
+   "gap": 0.58,
    "picture": "arrow order flips: ACT -> BECOME",
    "punch": true
   },

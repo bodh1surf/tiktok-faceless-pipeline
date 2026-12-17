@@ -1,0 +1,95 @@
+{
+ "id": "m14",
+ "title": "The kid who never raised his hand",
+ "style": "motivxmab look; hook beat from @motivxmab 39.7K 'Your future is on the other side of that fear.' Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
+ "backup": "addiction - Slowed (LONOWN & Asenssia)",
+ "caption": "Your future is on the other side of that fear. #selfimprovement #confidence #mindset #discipline #fyp",
+ "facts": "No stats used (story only).",
+ "lines": [
+  {
+   "text": "Your future is on the other side of that fear.",
+   "caps": "YOUR *FUTURE* IS ON|THE OTHER SIDE|OF THAT *FEAR*.",
+   "gap": 0.15,
+   "picture": "frame 0: cyan YOU big at left facing a tall dark wall labelled FEAR; behind the wall a glowing door/sun. Pop 0.4 s: wall shakes; 1.2 s: light leaks over the top"
+  },
+  {
+   "text": "The kid at the back of the class knew every answer.",
+   "caps": "THE KID AT THE BACK|OF THE *CLASS*|KNEW EVERY ANSWER.",
+   "gap": 0.15,
+   "picture": "classroom rows of desks, grey pawns; YOU in back row, small ticks ✓ pop above his head"
+  },
+  {
+   "text": "But he never raised his hand. Not once.",
+   "caps": "BUT HE NEVER|RAISED HIS *HAND*.|NOT ONCE.",
+   "gap": 0.15,
+   "picture": "YOU's arm lifts a little then drops; ✕ stamp"
+  },
+  {
+   "text": "Because what if he was wrong? What if they laughed?",
+   "caps": "BECAUSE WHAT IF|HE WAS *WRONG*?|WHAT IF THEY *LAUGHED*?",
+   "gap": 0.15,
+   "picture": "grey pawns turn their heads toward YOU; speech bubbles '?' around"
+  },
+  {
+   "text": "So he stayed quiet. And someone else got the credit.",
+   "caps": "SO HE STAYED *QUIET*.|AND SOMEONE ELSE|GOT THE *CREDIT*.",
+   "gap": 0.15,
+   "picture": "front-row grey pawn raises hand, a star pops over it; YOU dims"
+  },
+  {
+   "text": "Years later. Same guy. Same fear. Different room.",
+   "caps": "YEARS LATER.|SAME GUY.|SAME *FEAR*.|DIFFERENT ROOM.",
+   "gap": 0.15,
+   "picture": "camera slides: desks morph into a meeting table, YOU taller"
+  },
+  {
+   "text": "A meeting. A great idea. And a hand that won't go up.",
+   "caps": "A MEETING.|A GREAT *IDEA*.|AND A HAND|THAT WON'T GO UP.",
+   "gap": 0.15,
+   "picture": "lightbulb over YOU's head flickers; arm stays down"
+  },
+  {
+   "text": "Someone else says it first. Someone else gets promoted.",
+   "caps": "SOMEONE ELSE SAYS IT *FIRST*.|SOMEONE ELSE|GETS *PROMOTED*.",
+   "gap": 0.15,
+   "picture": "the bulb floats to a grey pawn; that pawn rises up a step with an arrow up"
+  },
+  {
+   "text": "He kept telling himself, next time. Next time never came.",
+   "caps": "HE KEPT TELLING HIMSELF,|*NEXT* TIME.|NEXT TIME|*NEVER* CAME.",
+   "gap": 0.15,
+   "picture": "calendar pages flip past YOU; each page says NEXT TIME and drops away"
+  },
+  {
+   "text": "Fear never protected him. It just kept him small.",
+   "caps": "FEAR NEVER *PROTECTED* HIM.|IT JUST KEPT HIM *SMALL*.",
+   "gap": 0.15,
+   "picture": "the FEAR wall from the hook returns, YOU shrinks behind it",
+   "punch": true
+  },
+  {
+   "text": "Nobody remembers your wrong answer. They remember that you spoke.",
+   "caps": "NOBODY REMEMBERS|YOUR *WRONG* ANSWER.|THEY REMEMBER|THAT YOU *SPOKE*.",
+   "gap": 0.15,
+   "picture": "a ✕ fades away fast; a speech bubble from YOU stays and glows"
+  },
+  {
+   "text": "So next time your heart is pounding, that's not a stop sign.",
+   "caps": "SO NEXT TIME|YOUR HEART IS *POUNDING*,|THAT'S NOT A|*STOP* SIGN.",
+   "gap": 0.15,
+   "picture": "heart pulse line beating next to YOU; a stop sign gets crossed out"
+  },
+  {
+   "text": "That's the door. Walk through it.",
+   "caps": "THAT'S THE *DOOR*.|WALK THROUGH IT.",
+   "gap": 0.15,
+   "picture": "back to the opening wall: it cracks into a door, YOU walks through into the light, rings pulse"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "m19",
+ "title": "The kid nobody saw at school",
+ "style": "motivxmab look; hook beat from @motivxmab 11.7K 'The kid nobody saw at school'. Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "The kid nobody saw at school is about to surprise everyone. #selfimprovement #coding #mindset #success #fyp",
+ "facts": "No stats (story only).",
+ "lines": [
+  {
+   "text": "The kid nobody saw at school is about to surprise everyone.",
+   "caps": "THE KID *NOBODY* SAW|AT SCHOOL IS ABOUT|TO *SURPRISE* EVERYONE.",
+   "gap": 0.15,
+   "picture": "frame 0: cyan YOU big but faint (half transparent) among bright grey crowd; pop 0.4 s YOU flickers brighter, 1.2 s ring"
+  },
+  {
+   "text": "No awards. No cool group. Never picked first.",
+   "caps": "NO *AWARDS*.|NO COOL GROUP.|NEVER PICKED *FIRST*.",
+   "gap": 0.15,
+   "picture": "trophy crossed, group circle without him, team pick line"
+  },
+  {
+   "text": "He sat at the same lunch table, alone, every single day.",
+   "caps": "HE SAT AT THE SAME|LUNCH *TABLE*,|ALONE,|EVERY SINGLE DAY.",
+   "gap": 0.15,
+   "picture": "long table, YOU at the far end, tray"
+  },
+  {
+   "text": "Teachers forgot his name. The yearbook? One tiny photo.",
+   "caps": "TEACHERS FORGOT|HIS *NAME*.|THE YEARBOOK?|ONE *TINY* PHOTO.",
+   "gap": 0.15,
+   "picture": "name tag with ???; yearbook grid with one tiny square"
+  },
+  {
+   "text": "But at home, he was building something.",
+   "caps": "BUT AT *HOME*,|HE WAS *BUILDING*|SOMETHING.",
+   "gap": 0.15,
+   "picture": "house, lit window; YOU at a laptop glowing"
+  },
+  {
+   "text": "Teaching himself to code. One video at a time.",
+   "caps": "TEACHING HIMSELF|TO *CODE*.|ONE VIDEO|AT A TIME.",
+   "gap": 0.15,
+   "picture": "code brackets </> on laptop, play buttons stacking"
+  },
+  {
+   "text": "First app? Broken. Second? Ten downloads.",
+   "caps": "FIRST APP? *BROKEN*.|SECOND?|*TEN* DOWNLOADS.",
+   "gap": 0.15,
+   "picture": "app icon cracks; second icon with counter 10"
+  },
+  {
+   "text": "Third one? Ten thousand.",
+   "caps": "THIRD ONE?|*TEN THOUSAND*.",
+   "gap": 0.15,
+   "picture": "third icon, counter rolls to 10,000, ring"
+  },
+  {
+   "text": "Now the people who never saw him are asking him for a job.",
+   "caps": "NOW THE PEOPLE|WHO NEVER *SAW* HIM|ARE ASKING HIM|FOR A *JOB*.",
+   "gap": 0.15,
+   "picture": "grey pawns line up toward YOU holding paper CVs"
+  },
+  {
+   "text": "Being invisible wasn't a curse. It was time to work with nobody watching.",
+   "caps": "BEING *INVISIBLE*|WASN'T A CURSE.|IT WAS TIME TO WORK|WITH NOBODY *WATCHING*.",
+   "gap": 0.15,
+   "picture": "YOU in the dark working, clock spinning"
+  },
+  {
+   "text": "The ones nobody sees are the ones nobody can stop.",
+   "caps": "THE ONES NOBODY *SEES*|ARE THE ONES|NOBODY CAN *STOP*.",
+   "gap": 0.15,
+   "picture": "YOU walks forward, grey barrier lines fade",
+   "punch": true
+  },
+  {
+   "text": "So if nobody sees you right now, good. Keep building.",
+   "caps": "SO IF NOBODY SEES YOU|RIGHT NOW, *GOOD*.|KEEP *BUILDING*.",
+   "gap": 0.15,
+   "picture": "back to the opening crowd: YOU now the brightest, ring"
+  }
+ ]
+}

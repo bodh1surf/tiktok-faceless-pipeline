@@ -49,6 +49,8 @@ VIDEOS = [  # posting order = series number
  ("m11-leaves-party-early", "m11.png", {"fx": .25, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE ONE WHO LEAVES THE PARTY", ["EARLY."], "FUN ISN'T THE PROBLEM. STAYING IS."),
  ("m12-sweets-kid", "m12.png", {"fx": .36, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE KID WHO SOLD SWEETS AT SCHOOL", ["RICHER."], "THE RULE-BENDER GOT A BUSINESS."),
  ("m13-headphones-bus", "m13.png", {"fx": .38, "fy": .714, "px": .5, "py": .97, "h": .85}, "HEADPHONES ON THE BUS. NOT MUSIC.", ["LEARNING."], "300+ HOURS A YEAR. ON A BUS."),
+ ("m14-never-raised-his-hand", "m14.png", {"fx": .45, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE KID WHO NEVER RAISED HIS HAND", ["FEAR."], "THE FUTURE IS ON THE OTHER SIDE."),
+ ("m15-their-opinions", "m15.png", {"fx": .45, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE GUY WHO RAN PAST HIS WHOLE STREET", ["LET THEM", "TALK."], "0.0 MILES VS 10."),
 ]
 
 if __name__ == "__main__":

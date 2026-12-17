@@ -15,3 +15,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 27 | m11 | The one who leaves the party early | Tue 22 Dec 2026 23:00 (2nd slot; m03 at 17:00) | THE NIGHT - Slowed - nevermore (-12 dB) | SCHEDULED 17 Dec | `ready/027-m11-leaves-party-early/POST.md` |
 | 28 | m12 | The kid who sold sweets at school | Wed 23 Dec 2026 17:00 (2nd slot; m04 at 23:00) | addiction - Slowed - LONOWN & Asenssia (-12 dB) | SCHEDULED 17 Dec | `ready/028-m12-sweets-kid/POST.md` |
 | 29 | m13 | The guy with headphones on the bus | Fri 25 Dec 2026 23:00 (2nd slot; m06 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (bed) | READY | `ready/029-m13-headphones-bus/POST.md` |
+| 30 | m14 | The kid who never raised his hand | Sun 27 Dec 2026 23:00 (2nd slot; m09 at 17:00) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | READY | `ready/030-m14-never-raised-his-hand/POST.md` |
+| 31 | m15 | The guy who ran past his whole street | Mon 28 Dec 2026 17:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | READY | `ready/031-m15-their-opinions/POST.md` |

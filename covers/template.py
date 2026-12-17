@@ -53,6 +53,7 @@ VIDEOS = [  # posting order = series number
  ("m15-their-opinions", "m15.png", {"fx": .45, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE GUY WHO RAN PAST HIS WHOLE STREET", ["LET THEM", "TALK."], "0.0 MILES VS 10."),
  ("m16-stop-begging", "m16.png", {"fx": .40, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE GUY WHO ALWAYS TEXTED FIRST", ["STOP", "BEGGING."], "LOVE YOU BEG FOR WAS NEVER YOURS."),
  ("m17-went-quiet", "m17.png", {"fx": .47, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE GUY WHO WENT QUIET FOR A YEAR", ["365", "DAYS."], "NOBODY CLAPPING. THEN RESULTS."),
+ ("m18-act-like-it", "m18.png", {"fx": .60, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE BROKE KID WHO WALKED LIKE A CEO", ["ACT", "LIKE IT."], "UNTIL YOU BECOME IT."),
 ]
 
 if __name__ == "__main__":

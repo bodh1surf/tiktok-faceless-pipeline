@@ -25,7 +25,7 @@ def wt(li, w, n=0):
 def S(li): return T['st'][li]
 def E(li): return T['st'][li + 1] if li + 1 < len(T['st']) else T['end'] + 1.0
 
-def wall(x, a=1.0, shake=0.0, t=0.0, crack=0.0, h=430, w=150):
+def wall(x, a=1.0, shake=0.0, t=0.0, crack=0.0, h=380, w=300):
     """tall dark brick wall labelled FEAR standing on the floor."""
     if a <= 0.01: return
     dx = shake * 6 * math.sin(t * 40)
@@ -37,20 +37,21 @@ def wall(x, a=1.0, shake=0.0, t=0.0, crack=0.0, h=430, w=150):
         y = y0 + r * 54; line([(x0, y), (x0 + w, y)], GREY, 0.5 * a, 2)
         off = 0 if r % 2 else w / 2
         line([(x0 + off + w / 4, y - 54), (x0 + off + w / 4, y)], GREY, 0.35 * a, 2)
-    text('FEAR', x + dx, y0 + h * 0.42, 40, WHITE, a, 0.12)
+    text('FEAR', x + dx, y0 + h * 0.42, 60, WHITE, a, 0.12)
     if crack > 0:
         pts = [(x + dx, y0), (x + dx - 20, y0 + h * 0.25), (x + dx + 18, y0 + h * 0.45), (x + dx - 12, y0 + h * 0.7), (x + dx + 6, FLOOR)]
         n = max(2, int(len(pts) * crack + 0.999))
         line(pts[:n], CYAN_E, crack, 5, glow=True)
 
-def light_beyond(x, t, a=1.0):
-    """glow + sun rising behind the wall (the future)."""
-    c = P.c; r = 90 + 6 * math.sin(t * 2)
-    c.new_path(); c.arc(x, FLOOR - 470, r, 0, 2 * math.pi); rgba(CYAN_E, 0.55 * a); c.fill()
+def light_beyond(x, t, a=1.0, top=FLOOR - 380):
+    """glow + sun peeking over the top of the wall (the future)."""
+    c = P.c; r = 80 + 6 * math.sin(t * 2); cy = top + 30
+    c.new_path(); c.arc(x, cy, r, 0, 2 * math.pi); rgba(CYAN_E, 0.55 * a); c.fill()
     for i in range(10):
         ang = i * math.pi / 5 + t * 0.3
-        line([(x + math.cos(ang) * (r + 20), FLOOR - 470 + math.sin(ang) * (r + 20)),
-              (x + math.cos(ang) * (r + 55), FLOOR - 470 + math.sin(ang) * (r + 55))], CYAN_E, 0.8 * a, 4, glow=True)
+        if math.sin(ang) > 0.2: continue
+        line([(x + math.cos(ang) * (r + 20), cy + math.sin(ang) * (r + 20)),
+              (x + math.cos(ang) * (r + 45), cy + math.sin(ang) * (r + 45))], CYAN_E, 0.8 * a, 4, glow=True)
 
 def classroom(t, you_x=1450, a=1.0, ticks=0.0, arm=0.0, dim=1.0, turn=0.0):
     """back-row YOU at right, grey classmates at desks, a board at left."""
@@ -76,24 +77,24 @@ def s1(t):
     tk = wt(1, 'answer')
     for i in range(3):
         k, a = pop(t, tk - 0.35 + 0.12 * i)
-        x = 1330 + i * 120
-        with at(x, 200, k): line([(x - 22, 200), (x - 6, 218), (x + 24, 178)], BLUE_L, a, 7, glow=True)
+        x = 1250 + i * 90; y = 270 - 20 * i
+        with at(x, y, k): line([(x - 22, y), (x - 6, y + 18), (x + 24, y - 22)], BLUE_L, a, 7, glow=True)
     ring(1450, FLOOR - 160, 180, t, S(1) + 0.1)
 
 def s2(t):
     tn = wt(2, 'never'); th = wt(2, 'hand'); to = wt(2, 'once')
     up = seg(t, S(2), th) * (1 - seg(t, th, th + 0.35))
     classroom(t, arm=0.7 * eo(up))
-    xmark(1450, 220, 60, 60, seg(t, to - 0.25, to + 0.1))
+    xmark(1290, 270, 55, 55, seg(t, to - 0.25, to + 0.1))
 
 def s3(t):
     tw = wt(3, 'wrong'); tl = wt(3, 'laughed')
     classroom(t, turn=eo(seg(t, S(3), S(3) + 0.4)))
     k, a = pop(t, tw - 0.15)
-    with at(1300, 240, k): text('WRONG?', 1300, 240, 44, BLUE_L, a, 0.08, glow=True)
+    with at(1290, 280, k): text('WRONG?', 1290, 280, 48, BLUE_L, a, 0.08, glow=True)
     for i, x in enumerate((720, 920, 1120)):
         k, a = pop(t, tl - 0.15 + 0.1 * i)
-        with at(x, 300, k): bubble(x, 300, 'HA', a, 1, grey=True)
+        with at(x, 320, 1.4 * k): bubble(x, 320, 'HA', a, 1, grey=True)
 
 def s4(t):
     tq = wt(4, 'quiet'); tc = wt(4, 'credit')
@@ -115,7 +116,7 @@ def s5(t):
     k, a = pop(t, ty - 0.1)
     with at(960, 260, k):
         card(960, 260, 300, 90, a); text('10 YEARS', 960, 260, 40, WHITE, a, 0.1)
-    pill('SAME FEAR', 1450, 230, t, wt(5, 'fear') - 0.1, 30, BLUE_L, glow=True, out=td - 0.2)
+    pill('SAME FEAR', 1200, 300, t, wt(5, 'fear') - 0.1, 40, BLUE_L, glow=True, out=td - 0.2)
 
 def meeting(t, bulb_on=1.0, bulb_x=None, arm=0.0, a=1.0):
     table(960, 560, 900, a)
@@ -128,17 +129,17 @@ def s6(t):
     meeting(t, arm=0.35 * (0.5 + 0.5 * math.sin(t * 6)) * seg(t, tw - 0.2, tw))
     on = 0.6 + 0.4 * math.sin(t * 14) if t > tw else 1.0
     k, a = pop(t, ti - 0.15)
-    with at(1360, 190, k): bulb(1360, 190, 46, a, on, t)
+    with at(1150, 250, k): bulb(1150, 250, 46, a, on, t)
 
 def s7(t):
     tf = wt(7, 'first'); tp = wt(7, 'promoted')
     u = eio(seg(t, S(7), tf + 0.2))
     meeting(t)
-    bx, by = lerp(1360, 640, u), lerp(190, 250, u) - 60 * math.sin(math.pi * u)
+    bx, by = lerp(1150, 640, u), lerp(250, 225, u) - 40 * math.sin(math.pi * u)
     bulb(bx, by, 46, 1, 1, t)
     k, a = pop(t, tp - 0.15)
     with at(560, 330, k): arrow_up(560, 330, 1.1, a)
-    pill('PROMOTED', 640, 160, t, tp - 0.05, 30, WHITE)
+    pill('PROMOTED', 900, 290, t, tp - 0.05, 36, WHITE)
 
 def calendar(x, y, label, a=1.0, rot=0.0):
     if a <= 0.01: return
@@ -157,26 +158,29 @@ def s8(t):
     for i in range(min(n + 1, 6)):
         t0 = S(8) + i * 0.45
         u = seg(t, t0 + 0.35, t0 + 0.75)
-        calendar(1150, 330 + 420 * eo(u) ** 2, 'NEXT TIME', 1 - u, 0.5 * u)
-    xmark(1150, 330, 120, 90, seg(t, tv - 0.1, tv + 0.25))
+        with at(1150, 340, 1.5): calendar(1150, 340 + 300 * eo(u) ** 2, 'NEXT TIME', 1 - u, 0.5 * u)
+    xmark(1150, 340, 150, 120, seg(t, tv - 0.1, tv + 0.25))
 
 def s9(t):
     tp = wt(9, 'protected'); ts = wt(9, 'small')
     u = eo(seg(t, ts - 0.3, ts + 0.2))
-    light_beyond(1150, t, 0.6)
-    wall(1150, 1, h=430 + 120 * u, w=170)
+    light_beyond(1150, t, 0.6 * (1 - u), top=FLOOR - 380 - 90 * u)
+    wall(1150, 1, h=380 + 90 * u, w=300 + 60 * u)
     pawn(760, FLOOR, 330 * (1 - 0.45 * u), 'you', 1)
     ring(1150, FLOOR - 260, 260, t, ts)
 
 def s10(t):
-    tw = wt(10, 'wrong'); ts = wt(10, 'spoke')
+    tr = wt(10, 'remember'); ts = wt(10, 'spoke')
     pawn(560, FLOOR, 330, 'you', 1)
-    k, a = pop(t, tw - 0.15)
-    xmark(1050, 300, 60, 60, seg(t, tw - 0.1, tw + 0.2) * (1 - seg(t, tw + 0.5, tw + 0.9)))
-    k2, a2 = pop(t, ts - 0.15)
-    with at(900, 300, k2): bubble(900, 300, 'I THINK...', a2, 1)
+    fade = 1 - seg(t, tr - 0.3, tr + 0.1)
+    k, a = pop(t, S(10) + 0.05)
+    with at(1000, 320, 1.6 * k): bubble(1000, 320, 'WRONG ANSWER', a * fade, 1, grey=True)
+    xmark(1000, 320, 200, 70, seg(t, S(10) + 0.3, S(10) + 0.6) * fade)
+    k2, a2 = pop(t, tr - 0.1)
+    with at(900, 330, 1.7 * k2): bubble(900, 330, 'I THINK...', a2, 1)
+    ring(900, 330, 150, t, ts)
     for i, x in enumerate((1250, 1450, 1650)):
-        pawn(x, FLOOR, 230, 'grey', 1, hdx=-12 * eo(seg(t, ts, ts + 0.4)))
+        pawn(x, FLOOR, 230, 'grey', 1, hdx=-12 * eo(seg(t, tr, tr + 0.4)))
 
 def heartline(x0, x1, y, t, a=1.0):
     pts = []

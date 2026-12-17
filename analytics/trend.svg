@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
 <rect width="960" height="560" fill="#ffffff"/>
 <text x="24" y="32" font-size="19" font-weight="700" fill="#191919">Are our TikToks getting better?</text>
-<text x="24" y="52" font-size="12" fill="#666666">Each dot = one video in post order, measured at 48h. Blue line = median of the last 3 posts. Updated 2026-12-15.</text>
+<text x="24" y="52" font-size="12" fill="#666666">Each dot = one video in post order, measured at 48h. Blue line = median of the last 3 posts. Updated 2026-12-17.</text>
 <text x="24" y="86" font-size="15" font-weight="600" fill="#191919">Views</text>
-<text x="24" y="104" font-size="12" fill="#666666">Trend: flat (-4%)</text>
+<text x="24" y="104" font-size="12" fill="#666666">Trend: flat (-2%)</text>
 <line x1="76" x2="446" y1="264.0" y2="264.0" stroke="#666666" stroke-width="1"/>
 <text x="70" y="268.0" font-size="11" fill="#666666" text-anchor="end">0</text>
 <line x1="76" x2="446" y1="227.0" y2="227.0" stroke="#e6e6e6" stroke-width="1"/>
@@ -15,49 +15,57 @@
 <line x1="76" x2="446" y1="116.0" y2="116.0" stroke="#e6e6e6" stroke-width="1"/>
 <text x="70" y="120.0" font-size="11" fill="#666666" text-anchor="end">279</text>
 <text x="76.0" y="280" font-size="11" fill="#666666" text-anchor="middle">o01</text>
-<text x="137.7" y="280" font-size="11" fill="#666666" text-anchor="middle">b01</text>
-<text x="199.3" y="280" font-size="11" fill="#666666" text-anchor="middle">o06</text>
-<text x="261.0" y="280" font-size="11" fill="#666666" text-anchor="middle">o09</text>
-<text x="322.7" y="280" font-size="11" fill="#666666" text-anchor="middle">b02</text>
-<text x="384.3" y="280" font-size="11" fill="#666666" text-anchor="middle">o11</text>
-<text x="446.0" y="280" font-size="11" fill="#666666" text-anchor="middle">b03</text>
-<polyline points="76.0,135.3 137.7,139.5 199.3,140.1 261.0,143.2 322.7,142.7 384.3,143.2 446.0,148.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<text x="122.2" y="280" font-size="11" fill="#666666" text-anchor="middle">b01</text>
+<text x="168.5" y="280" font-size="11" fill="#666666" text-anchor="middle">o06</text>
+<text x="214.8" y="280" font-size="11" fill="#666666" text-anchor="middle">o09</text>
+<text x="261.0" y="280" font-size="11" fill="#666666" text-anchor="middle">b02</text>
+<text x="307.2" y="280" font-size="11" fill="#666666" text-anchor="middle">o11</text>
+<text x="353.5" y="280" font-size="11" fill="#666666" text-anchor="middle">b03</text>
+<text x="399.8" y="280" font-size="11" fill="#666666" text-anchor="middle">m01</text>
+<text x="446.0" y="280" font-size="11" fill="#666666" text-anchor="middle">b05</text>
+<polyline points="76.0,135.3 122.2,139.5 168.5,140.1 214.8,143.2 261.0,142.7 307.2,143.2 353.5,148.0 399.8,148.0 446.0,145.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
 <g><title>o01 · money explainer (2D, r3 approved) · posted 2026-12-06 20:00 · Views: 243 (at 48h)</title><circle cx="76.0" cy="135.3" r="12" fill="transparent"/><circle cx="76.0" cy="135.3" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Views: 227 (at 48h)</title><circle cx="137.7" cy="143.8" r="12" fill="transparent"/><circle cx="137.7" cy="143.8" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Views: 234 (at 151h)</title><circle cx="199.3" cy="140.1" r="12" fill="transparent"/><circle cx="199.3" cy="140.1" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Views: 228 (at 127h)</title><circle cx="261.0" cy="143.2" r="12" fill="transparent"/><circle cx="261.0" cy="143.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Views: 229 (at 109h)</title><circle cx="322.7" cy="142.7" r="12" fill="transparent"/><circle cx="322.7" cy="142.7" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Views: 219 (at 48h)</title><circle cx="384.3" cy="148.0" r="12" fill="transparent"/><circle cx="384.3" cy="148.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Views: 210 (at 48h)</title><circle cx="446.0" cy="152.8" r="12" fill="transparent"/><circle cx="446.0" cy="152.8" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<text x="446.0" y="142.8" font-size="11" fill="#191919" text-anchor="middle">210</text>
+<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Views: 227 (at 48h)</title><circle cx="122.2" cy="143.8" r="12" fill="transparent"/><circle cx="122.2" cy="143.8" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Views: 234 (at 151h)</title><circle cx="168.5" cy="140.1" r="12" fill="transparent"/><circle cx="168.5" cy="140.1" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Views: 228 (at 127h)</title><circle cx="214.8" cy="143.2" r="12" fill="transparent"/><circle cx="214.8" cy="143.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Views: 229 (at 109h)</title><circle cx="261.0" cy="142.7" r="12" fill="transparent"/><circle cx="261.0" cy="142.7" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Views: 219 (at 48h)</title><circle cx="307.2" cy="148.0" r="12" fill="transparent"/><circle cx="307.2" cy="148.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Views: 210 (at 48h)</title><circle cx="353.5" cy="152.8" r="12" fill="transparent"/><circle cx="353.5" cy="152.8" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>m01 · motivxmab blue look (2D, r2 approved 8.5) · posted 2026-12-13 17:00 · Views: 223 (at 48h)</title><circle cx="399.8" cy="145.9" r="12" fill="transparent"/><circle cx="399.8" cy="145.9" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b05 · money explainer with discplined.mind hook (2D, r2 approved 8.5) · posted 2026-12-14 23:00 · Views: 223 (at 48h)</title><circle cx="446.0" cy="145.9" r="12" fill="transparent"/><circle cx="446.0" cy="145.9" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<text x="446.0" y="135.9" font-size="11" fill="#191919" text-anchor="middle">223</text>
 <text x="500" y="86" font-size="15" font-weight="600" fill="#191919">Likes, % of views</text>
-<text x="500" y="104" font-size="12" fill="#666666">Trend: getting worse (-37%)</text>
+<text x="500" y="104" font-size="12" fill="#666666">Trend: getting worse (-17%)</text>
 <line x1="552" x2="922" y1="264.0" y2="264.0" stroke="#666666" stroke-width="1"/>
 <text x="546" y="268.0" font-size="11" fill="#666666" text-anchor="end">0.0%</text>
 <line x1="552" x2="922" y1="227.0" y2="227.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="546" y="231.0" font-size="11" fill="#666666" text-anchor="end">2.9%</text>
+<text x="546" y="231.0" font-size="11" fill="#666666" text-anchor="end">4.6%</text>
 <line x1="552" x2="922" y1="190.0" y2="190.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="546" y="194.0" font-size="11" fill="#666666" text-anchor="end">5.8%</text>
+<text x="546" y="194.0" font-size="11" fill="#666666" text-anchor="end">9.3%</text>
 <line x1="552" x2="922" y1="153.0" y2="153.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="546" y="157.0" font-size="11" fill="#666666" text-anchor="end">8.7%</text>
+<text x="546" y="157.0" font-size="11" fill="#666666" text-anchor="end">13.9%</text>
 <line x1="552" x2="922" y1="116.0" y2="116.0" stroke="#e6e6e6" stroke-width="1"/>
-<text x="546" y="120.0" font-size="11" fill="#666666" text-anchor="end">11.7%</text>
+<text x="546" y="120.0" font-size="11" fill="#666666" text-anchor="end">18.6%</text>
 <text x="552.0" y="280" font-size="11" fill="#666666" text-anchor="middle">o01</text>
-<text x="613.7" y="280" font-size="11" fill="#666666" text-anchor="middle">b01</text>
-<text x="675.3" y="280" font-size="11" fill="#666666" text-anchor="middle">o06</text>
-<text x="737.0" y="280" font-size="11" fill="#666666" text-anchor="middle">o09</text>
-<text x="798.7" y="280" font-size="11" fill="#666666" text-anchor="middle">b02</text>
-<text x="860.3" y="280" font-size="11" fill="#666666" text-anchor="middle">o11</text>
-<text x="922.0" y="280" font-size="11" fill="#666666" text-anchor="middle">b03</text>
-<polyline points="552.0,154.2 613.7,144.8 675.3,154.2 737.0,158.2 798.7,166.3 860.3,175.3 922.0,197.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
-<g><title>o01 · money explainer (2D, r3 approved) · posted 2026-12-06 20:00 · Likes, % of views: 8.6% (at 48h)</title><circle cx="552.0" cy="154.2" r="12" fill="transparent"/><circle cx="552.0" cy="154.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Likes, % of views: 10.1% (at 48h)</title><circle cx="613.7" cy="135.3" r="12" fill="transparent"/><circle cx="613.7" cy="135.3" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Likes, % of views: 7.7% (at 151h)</title><circle cx="675.3" cy="166.3" r="12" fill="transparent"/><circle cx="675.3" cy="166.3" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Likes, % of views: 8.3% (at 127h)</title><circle cx="737.0" cy="158.2" r="12" fill="transparent"/><circle cx="737.0" cy="158.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Likes, % of views: 7.0% (at 109h)</title><circle cx="798.7" cy="175.3" r="12" fill="transparent"/><circle cx="798.7" cy="175.3" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Likes, % of views: 2.7% (at 48h)</title><circle cx="860.3" cy="229.2" r="12" fill="transparent"/><circle cx="860.3" cy="229.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Likes, % of views: 5.2% (at 48h)</title><circle cx="922.0" cy="197.5" r="12" fill="transparent"/><circle cx="922.0" cy="197.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<text x="922.0" y="187.5" font-size="11" fill="#191919" text-anchor="middle">5.2%</text>
+<text x="598.2" y="280" font-size="11" fill="#666666" text-anchor="middle">b01</text>
+<text x="644.5" y="280" font-size="11" fill="#666666" text-anchor="middle">o06</text>
+<text x="690.8" y="280" font-size="11" fill="#666666" text-anchor="middle">o09</text>
+<text x="737.0" y="280" font-size="11" fill="#666666" text-anchor="middle">b02</text>
+<text x="783.2" y="280" font-size="11" fill="#666666" text-anchor="middle">o11</text>
+<text x="829.5" y="280" font-size="11" fill="#666666" text-anchor="middle">b03</text>
+<text x="875.8" y="280" font-size="11" fill="#666666" text-anchor="middle">m01</text>
+<text x="922.0" y="280" font-size="11" fill="#666666" text-anchor="middle">b05</text>
+<polyline points="552.0,195.1 598.2,189.2 644.5,195.1 690.8,197.6 737.0,202.7 783.2,208.3 829.5,222.2 875.8,222.2 922.0,217.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<g><title>o01 · money explainer (2D, r3 approved) · posted 2026-12-06 20:00 · Likes, % of views: 8.6% (at 48h)</title><circle cx="552.0" cy="195.1" r="12" fill="transparent"/><circle cx="552.0" cy="195.1" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Likes, % of views: 10.1% (at 48h)</title><circle cx="598.2" cy="183.2" r="12" fill="transparent"/><circle cx="598.2" cy="183.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Likes, % of views: 7.7% (at 151h)</title><circle cx="644.5" cy="202.7" r="12" fill="transparent"/><circle cx="644.5" cy="202.7" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Likes, % of views: 8.3% (at 127h)</title><circle cx="690.8" cy="197.6" r="12" fill="transparent"/><circle cx="690.8" cy="197.6" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Likes, % of views: 7.0% (at 109h)</title><circle cx="737.0" cy="208.3" r="12" fill="transparent"/><circle cx="737.0" cy="208.3" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Likes, % of views: 2.7% (at 48h)</title><circle cx="783.2" cy="242.2" r="12" fill="transparent"/><circle cx="783.2" cy="242.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Likes, % of views: 5.2% (at 48h)</title><circle cx="829.5" cy="222.2" r="12" fill="transparent"/><circle cx="829.5" cy="222.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>m01 · motivxmab blue look (2D, r2 approved 8.5) · posted 2026-12-13 17:00 · Likes, % of views: 16.1% (at 48h)</title><circle cx="875.8" cy="135.3" r="12" fill="transparent"/><circle cx="875.8" cy="135.3" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b05 · money explainer with discplined.mind hook (2D, r2 approved 8.5) · posted 2026-12-14 23:00 · Likes, % of views: 5.8% (at 48h)</title><circle cx="922.0" cy="217.5" r="12" fill="transparent"/><circle cx="922.0" cy="217.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<text x="922.0" y="207.5" font-size="11" fill="#191919" text-anchor="middle">5.8%</text>
 <text x="24" y="326" font-size="15" font-weight="600" fill="#191919">Comments, % of views</text>
 <text x="24" y="344" font-size="12" fill="#666666">Trend: flat</text>
 <line x1="76" x2="446" y1="504.0" y2="504.0" stroke="#666666" stroke-width="1"/>
@@ -71,23 +79,27 @@
 <line x1="76" x2="446" y1="356.0" y2="356.0" stroke="#e6e6e6" stroke-width="1"/>
 <text x="70" y="360.0" font-size="11" fill="#666666" text-anchor="end">1.00%</text>
 <text x="76.0" y="520" font-size="11" fill="#666666" text-anchor="middle">o01</text>
-<text x="137.7" y="520" font-size="11" fill="#666666" text-anchor="middle">b01</text>
-<text x="199.3" y="520" font-size="11" fill="#666666" text-anchor="middle">o06</text>
-<text x="261.0" y="520" font-size="11" fill="#666666" text-anchor="middle">o09</text>
-<text x="322.7" y="520" font-size="11" fill="#666666" text-anchor="middle">b02</text>
-<text x="384.3" y="520" font-size="11" fill="#666666" text-anchor="middle">o11</text>
-<text x="446.0" y="520" font-size="11" fill="#666666" text-anchor="middle">b03</text>
-<polyline points="76.0,504.0 137.7,504.0 199.3,504.0 261.0,504.0 322.7,504.0 384.3,504.0 446.0,504.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<text x="122.2" y="520" font-size="11" fill="#666666" text-anchor="middle">b01</text>
+<text x="168.5" y="520" font-size="11" fill="#666666" text-anchor="middle">o06</text>
+<text x="214.8" y="520" font-size="11" fill="#666666" text-anchor="middle">o09</text>
+<text x="261.0" y="520" font-size="11" fill="#666666" text-anchor="middle">b02</text>
+<text x="307.2" y="520" font-size="11" fill="#666666" text-anchor="middle">o11</text>
+<text x="353.5" y="520" font-size="11" fill="#666666" text-anchor="middle">b03</text>
+<text x="399.8" y="520" font-size="11" fill="#666666" text-anchor="middle">m01</text>
+<text x="446.0" y="520" font-size="11" fill="#666666" text-anchor="middle">b05</text>
+<polyline points="76.0,504.0 122.2,504.0 168.5,504.0 214.8,504.0 261.0,504.0 307.2,504.0 353.5,504.0 399.8,504.0 446.0,504.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
 <g><title>o01 · money explainer (2D, r3 approved) · posted 2026-12-06 20:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="76.0" cy="504.0" r="12" fill="transparent"/><circle cx="76.0" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="137.7" cy="504.0" r="12" fill="transparent"/><circle cx="137.7" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Comments, % of views: 0.00% (at 151h)</title><circle cx="199.3" cy="504.0" r="12" fill="transparent"/><circle cx="199.3" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Comments, % of views: 0.00% (at 127h)</title><circle cx="261.0" cy="504.0" r="12" fill="transparent"/><circle cx="261.0" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Comments, % of views: 0.00% (at 109h)</title><circle cx="322.7" cy="504.0" r="12" fill="transparent"/><circle cx="322.7" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="384.3" cy="504.0" r="12" fill="transparent"/><circle cx="384.3" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="446.0" cy="504.0" r="12" fill="transparent"/><circle cx="446.0" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="122.2" cy="504.0" r="12" fill="transparent"/><circle cx="122.2" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Comments, % of views: 0.00% (at 151h)</title><circle cx="168.5" cy="504.0" r="12" fill="transparent"/><circle cx="168.5" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Comments, % of views: 0.00% (at 127h)</title><circle cx="214.8" cy="504.0" r="12" fill="transparent"/><circle cx="214.8" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Comments, % of views: 0.00% (at 109h)</title><circle cx="261.0" cy="504.0" r="12" fill="transparent"/><circle cx="261.0" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="307.2" cy="504.0" r="12" fill="transparent"/><circle cx="307.2" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="353.5" cy="504.0" r="12" fill="transparent"/><circle cx="353.5" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>m01 · motivxmab blue look (2D, r2 approved 8.5) · posted 2026-12-13 17:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="399.8" cy="504.0" r="12" fill="transparent"/><circle cx="399.8" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b05 · money explainer with discplined.mind hook (2D, r2 approved 8.5) · posted 2026-12-14 23:00 · Comments, % of views: 0.00% (at 48h)</title><circle cx="446.0" cy="504.0" r="12" fill="transparent"/><circle cx="446.0" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
 <text x="446.0" y="494.0" font-size="11" fill="#191919" text-anchor="middle">0.00%</text>
 <text x="500" y="326" font-size="15" font-weight="600" fill="#191919">Saves, % of views</text>
-<text x="500" y="344" font-size="12" fill="#666666">Trend: flat (+11%)</text>
+<text x="500" y="344" font-size="12" fill="#666666">Trend: getting worse (-46%)</text>
 <line x1="552" x2="922" y1="504.0" y2="504.0" stroke="#666666" stroke-width="1"/>
 <text x="546" y="508.0" font-size="11" fill="#666666" text-anchor="end">0.0%</text>
 <line x1="552" x2="922" y1="467.0" y2="467.0" stroke="#e6e6e6" stroke-width="1"/>
@@ -99,19 +111,23 @@
 <line x1="552" x2="922" y1="356.0" y2="356.0" stroke="#e6e6e6" stroke-width="1"/>
 <text x="546" y="360.0" font-size="11" fill="#666666" text-anchor="end">4.3%</text>
 <text x="552.0" y="520" font-size="11" fill="#666666" text-anchor="middle">o01</text>
-<text x="613.7" y="520" font-size="11" fill="#666666" text-anchor="middle">b01</text>
-<text x="675.3" y="520" font-size="11" fill="#666666" text-anchor="middle">o06</text>
-<text x="737.0" y="520" font-size="11" fill="#666666" text-anchor="middle">o09</text>
-<text x="798.7" y="520" font-size="11" fill="#666666" text-anchor="middle">b02</text>
-<text x="860.3" y="520" font-size="11" fill="#666666" text-anchor="middle">o11</text>
-<text x="922.0" y="520" font-size="11" fill="#666666" text-anchor="middle">b03</text>
-<polyline points="552.0,375.3 613.7,439.7 675.3,489.2 737.0,489.2 798.7,473.5 860.3,473.5 922.0,487.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<text x="598.2" y="520" font-size="11" fill="#666666" text-anchor="middle">b01</text>
+<text x="644.5" y="520" font-size="11" fill="#666666" text-anchor="middle">o06</text>
+<text x="690.8" y="520" font-size="11" fill="#666666" text-anchor="middle">o09</text>
+<text x="737.0" y="520" font-size="11" fill="#666666" text-anchor="middle">b02</text>
+<text x="783.2" y="520" font-size="11" fill="#666666" text-anchor="middle">o11</text>
+<text x="829.5" y="520" font-size="11" fill="#666666" text-anchor="middle">b03</text>
+<text x="875.8" y="520" font-size="11" fill="#666666" text-anchor="middle">m01</text>
+<text x="922.0" y="520" font-size="11" fill="#666666" text-anchor="middle">b05</text>
+<polyline points="552.0,375.3 598.2,439.7 644.5,489.2 690.8,489.2 737.0,473.5 783.2,473.5 829.5,487.5 875.8,487.5 922.0,487.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
 <g><title>o01 · money explainer (2D, r3 approved) · posted 2026-12-06 20:00 · Saves, % of views: 3.7% (at 48h)</title><circle cx="552.0" cy="375.3" r="12" fill="transparent"/><circle cx="552.0" cy="375.3" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Saves, % of views: 0.0% (at 48h)</title><circle cx="613.7" cy="504.0" r="12" fill="transparent"/><circle cx="613.7" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Saves, % of views: 0.4% (at 151h)</title><circle cx="675.3" cy="489.2" r="12" fill="transparent"/><circle cx="675.3" cy="489.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Saves, % of views: 0.9% (at 127h)</title><circle cx="737.0" cy="473.5" r="12" fill="transparent"/><circle cx="737.0" cy="473.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Saves, % of views: 1.3% (at 109h)</title><circle cx="798.7" cy="458.5" r="12" fill="transparent"/><circle cx="798.7" cy="458.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Saves, % of views: 0.0% (at 48h)</title><circle cx="860.3" cy="504.0" r="12" fill="transparent"/><circle cx="860.3" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Saves, % of views: 0.5% (at 48h)</title><circle cx="922.0" cy="487.5" r="12" fill="transparent"/><circle cx="922.0" cy="487.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
-<text x="922.0" y="477.5" font-size="11" fill="#191919" text-anchor="middle">0.5%</text>
+<g><title>b01 · growth hype (2D) · posted 2026-12-07 17:00 · Saves, % of views: 0.0% (at 48h)</title><circle cx="598.2" cy="504.0" r="12" fill="transparent"/><circle cx="598.2" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o06 · people story (2D) · posted 2026-12-08 23:00 · Saves, % of views: 0.4% (at 151h)</title><circle cx="644.5" cy="489.2" r="12" fill="transparent"/><circle cx="644.5" cy="489.2" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o09 · growth + study (2D, r3 approved 8.5) · posted 2026-12-09 23:00 · Saves, % of views: 0.9% (at 127h)</title><circle cx="690.8" cy="473.5" r="12" fill="transparent"/><circle cx="690.8" cy="473.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b02 · growth hype (2D, r3 approved 8.5) · posted 2026-12-10 17:00 · Saves, % of views: 1.3% (at 109h)</title><circle cx="737.0" cy="458.5" r="12" fill="transparent"/><circle cx="737.0" cy="458.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>o11 · people/emotion story + real study (2D, r2 approved 8.5) · posted 2026-12-11 23:00 · Saves, % of views: 0.0% (at 48h)</title><circle cx="783.2" cy="504.0" r="12" fill="transparent"/><circle cx="783.2" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b03 · growth: discplined.mind formula (2D, r2 approved 8.5) · posted 2026-12-12 20:00 · Saves, % of views: 0.5% (at 48h)</title><circle cx="829.5" cy="487.5" r="12" fill="transparent"/><circle cx="829.5" cy="487.5" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>m01 · motivxmab blue look (2D, r2 approved 8.5) · posted 2026-12-13 17:00 · Saves, % of views: 3.1% (at 48h)</title><circle cx="875.8" cy="394.9" r="12" fill="transparent"/><circle cx="875.8" cy="394.9" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<g><title>b05 · money explainer with discplined.mind hook (2D, r2 approved 8.5) · posted 2026-12-14 23:00 · Saves, % of views: 0.0% (at 48h)</title><circle cx="922.0" cy="504.0" r="12" fill="transparent"/><circle cx="922.0" cy="504.0" r="4.5" fill="#9c9c9c" stroke="#ffffff" stroke-width="2"/></g>
+<text x="922.0" y="494.0" font-size="11" fill="#191919" text-anchor="middle">0.0%</text>
 </svg>

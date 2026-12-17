@@ -130,7 +130,7 @@ def pill(label, x, y, t=9, t0=-9, size=30, col=WHITE, glow=False, out=1e9):
 def ring(x, y, r0, t, t0, d=0.7):
     """emphasis: two concentric blue rings with ticks expanding from (x, y)."""
     if not (t0 <= t <= t0 + d): return
-    u = (t - t0) / d; a = (1 - u) ** 1.5; c = P.c
+    u = min(1.0, (t - t0) / d); a = (1 - u) ** 1.5; c = P.c
     for i, rr in enumerate((r0 * (0.9 + 0.7 * eo(u)), r0 * (1.25 + 0.9 * eo(u)))):
         rgba(BLUE_L, a * (0.9 - 0.3 * i)); c.set_line_width(3 - i); c.new_path(); c.arc(x, y, rr, 0, 2 * math.pi); c.stroke()
         for k in range(36):

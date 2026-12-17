@@ -1,0 +1,89 @@
+{
+ "id": "m16",
+ "title": "The guy who always texted first",
+ "style": "motivxmab look; hook beat from @motivxmab 32.2K 'Stop begging to be loved.' Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "vyzee - SLOWED (minxto sxn)",
+ "backup": "THE NIGHT - Slowed (nevermore)",
+ "caption": "Stop begging to be loved. #selfimprovement #selfrespect #mindset #glowup #fyp",
+ "facts": "No stats (story only).",
+ "lines": [
+  {
+   "text": "Stop begging to be loved.",
+   "caps": "STOP *BEGGING*|TO BE LOVED.",
+   "gap": 0.15,
+   "picture": "frame 0: cyan YOU big at left holding a phone, a chain of blue 'sent' bubbles flying right to grey pawns who turn away; pop 0.4 s bubble; 1.2 s grey ✕ 'seen'"
+  },
+  {
+   "text": "The guy who always texted first wondered why nobody ever texted back.",
+   "caps": "THE GUY WHO ALWAYS|TEXTED *FIRST*|WONDERED WHY NOBODY|EVER TEXTED *BACK*.",
+   "gap": 0.15,
+   "picture": "phone screen: YOU's blue bubbles stacked, no grey replies"
+  },
+  {
+   "text": "He planned every hangout. Paid for every round. Remembered every birthday.",
+   "caps": "HE PLANNED EVERY *HANGOUT*.|PAID FOR EVERY *ROUND*.|REMEMBERED EVERY *BIRTHDAY*.",
+   "gap": 0.15,
+   "picture": "three icons pop one per phrase: calendar, glass with $, cake"
+  },
+  {
+   "text": "And when he stopped? Silence.",
+   "caps": "AND WHEN HE *STOPPED*?|*SILENCE*.",
+   "gap": 0.15,
+   "picture": "YOU puts the phone down; the stage goes quiet, one ring"
+  },
+  {
+   "text": "Not one message. For three weeks.",
+   "caps": "NOT ONE *MESSAGE*.|FOR THREE *WEEKS*.",
+   "gap": 0.15,
+   "picture": "calendar cards flip 1-21 days, empty inbox 0"
+  },
+  {
+   "text": "It hurt. But it showed him who was really there.",
+   "caps": "IT *HURT*.|BUT IT SHOWED HIM|WHO WAS *REALLY* THERE.",
+   "gap": 0.15,
+   "picture": "grey pawns fade away one by one; one white pawn stays beside YOU"
+  },
+  {
+   "text": "So he put all that energy somewhere else.",
+   "caps": "SO HE PUT ALL|THAT *ENERGY*|SOMEWHERE ELSE.",
+   "gap": 0.15,
+   "picture": "energy bolt leaves the phone and goes into YOU"
+  },
+  {
+   "text": "The gym. His work. His own goals.",
+   "caps": "THE *GYM*.|HIS *WORK*.|HIS OWN *GOALS*.",
+   "gap": 0.15,
+   "picture": "dumbbell, laptop, target icons orbit YOU"
+  },
+  {
+   "text": "Six months later, his phone won't stop buzzing.",
+   "caps": "SIX MONTHS LATER,|HIS PHONE WON'T|STOP *BUZZING*.",
+   "gap": 0.15,
+   "picture": "phone on the floor shaking, grey bubbles stacking up"
+  },
+  {
+   "text": "Same people. They just noticed he got busy.",
+   "caps": "SAME *PEOPLE*.|THEY JUST NOTICED|HE GOT *BUSY*.",
+   "gap": 0.15,
+   "picture": "grey pawns come back toward YOU, YOU keeps lifting"
+  },
+  {
+   "text": "Love you have to beg for was never yours.",
+   "caps": "LOVE YOU HAVE|TO *BEG* FOR|WAS NEVER *YOURS*.",
+   "gap": 0.15,
+   "picture": "the sent-bubble chain from the hook snaps, falls",
+   "punch": true
+  },
+  {
+   "text": "Build a life so full, you don't have time to chase anyone.",
+   "caps": "BUILD A LIFE|SO *FULL*,|YOU DON'T HAVE TIME|TO *CHASE* ANYONE.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU glowing, phone pocketed, icons orbit, grey pawns now turning toward him"
+  }
+ ]
+}

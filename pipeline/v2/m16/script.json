@@ -31,14 +31,14 @@
    "picture": "three icons pop one per phrase: calendar, glass with $, cake"
   },
   {
-   "text": "And when he stopped? Silence.",
-   "caps": "AND WHEN HE *STOPPED*?|*SILENCE*.",
+   "text": "And the day he stopped reaching out? Silence.",
+   "caps": "AND THE DAY HE STOPPED|*REACHING* OUT?|*SILENCE*.",
    "gap": 0.15,
    "picture": "YOU puts the phone down; the stage goes quiet, one ring"
   },
   {
-   "text": "Not one message. For three weeks.",
-   "caps": "NOT ONE *MESSAGE*.|FOR THREE *WEEKS*.",
+   "text": "Not one message. Not one call. For three whole weeks.",
+   "caps": "NOT ONE *MESSAGE*.|NOT ONE CALL.|FOR THREE WHOLE *WEEKS*.",
    "gap": 0.15,
    "picture": "calendar cards flip 1-21 days, empty inbox 0"
   },
@@ -61,14 +61,14 @@
    "picture": "dumbbell, laptop, target icons orbit YOU"
   },
   {
-   "text": "Six months later, his phone won't stop buzzing.",
-   "caps": "SIX MONTHS LATER,|HIS PHONE WON'T|STOP *BUZZING*.",
+   "text": "Six months later, he's stronger, he's earning more, and his phone won't stop buzzing.",
+   "caps": "SIX MONTHS LATER,|HE'S *STRONGER*,|HE'S EARNING MORE,|AND HIS PHONE WON'T|STOP *BUZZING*.",
    "gap": 0.15,
-   "picture": "phone on the floor shaking, grey bubbles stacking up"
+   "picture": "YOU lifting a dumbbell, a rising bar; then phone on the floor shaking, grey bubbles stacking up"
   },
   {
-   "text": "Same people. They just noticed he got busy.",
-   "caps": "SAME *PEOPLE*.|THEY JUST NOTICED|HE GOT *BUSY*.",
+   "text": "Same people. Funny how they only noticed once he stopped chasing them.",
+   "caps": "SAME *PEOPLE*.|FUNNY HOW THEY|ONLY NOTICED|ONCE HE STOPPED|*CHASING* THEM.",
    "gap": 0.15,
    "picture": "grey pawns come back toward YOU, YOU keeps lifting"
   },

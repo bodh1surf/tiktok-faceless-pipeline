@@ -17,3 +17,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 29 | m13 | The guy with headphones on the bus | Fri 25 Dec 2026 23:00 (2nd slot; m06 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (bed) | READY | `ready/029-m13-headphones-bus/POST.md` |
 | 30 | m14 | The kid who never raised his hand | Sun 27 Dec 2026 23:00 (2nd slot; m09 at 17:00) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | READY | `ready/030-m14-never-raised-his-hand/POST.md` |
 | 31 | m15 | The guy who ran past his whole street | Mon 28 Dec 2026 17:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | READY | `ready/031-m15-their-opinions/POST.md` |
+| 32 | m16 | The guy who always texted first | Mon 28 Dec 2026 23:00 (2nd slot; m15 at 17:00) | vyzee - SLOWED - minxto sxn (-12 dB) | READY | `ready/032-m16-stop-begging/POST.md` |

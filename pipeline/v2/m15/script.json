@@ -1,0 +1,89 @@
+{
+ "id": "m15",
+ "title": "The guy who ran past his whole street",
+ "style": "motivxmab look; hook beat from @motivxmab 32.5K 'Their opinions mean nothing.' Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "HOPUR - Slowed (cankick & NEVERLOSE) if in Studio, else two faced (purc)",
+ "backup": "two faced (purc)",
+ "caption": "Their opinions mean nothing. #selfimprovement #running #mindset #discipline #fyp",
+ "facts": "No stats (story only).",
+ "lines": [
+  {
+   "text": "Their opinions mean nothing. And here's why.",
+   "caps": "THEIR *OPINIONS*|MEAN NOTHING.|AND HERE'S WHY.",
+   "gap": 0.15,
+   "picture": "frame 0: cyan YOU big centre in running pose; three grey pawns at right with speech bubbles '...' aimed at him; pop 0.4 s bubbles; 1.2 s bubbles fade to grey"
+  },
+  {
+   "text": "The guy who started running at six AM got laughed at by his whole street.",
+   "caps": "THE GUY WHO STARTED|*RUNNING* AT SIX AM|GOT LAUGHED AT|BY HIS WHOLE *STREET*.",
+   "gap": 0.15,
+   "picture": "street of houses, 6:00 clock, YOU jogging past windows, grey heads pop in windows"
+  },
+  {
+   "text": "Who does he think he is? He'll quit in a week.",
+   "caps": "WHO DOES HE|THINK HE IS?|HE'LL *QUIT*|IN A WEEK.",
+   "gap": 0.15,
+   "picture": "grey pawns with bubbles; a 7-day countdown card"
+  },
+  {
+   "text": "A week passed. Then a month. He kept going.",
+   "caps": "A *WEEK* PASSED.|THEN A *MONTH*.|HE KEPT GOING.",
+   "gap": 0.15,
+   "picture": "calendar cards flip 1 WEEK -> 1 MONTH; YOU keeps running on the floor line, road dashes"
+  },
+  {
+   "text": "The people laughing? Same sofa. Same takeaway. Same complaints.",
+   "caps": "THE PEOPLE LAUGHING?|SAME *SOFA*.|SAME TAKEAWAY.|SAME COMPLAINTS.",
+   "gap": 0.15,
+   "picture": "grey pawns on a sofa; food box; grey bubbles"
+  },
+  {
+   "text": "None of them ever ran a single mile.",
+   "caps": "NONE OF THEM|EVER RAN|A SINGLE *MILE*.",
+   "gap": 0.15,
+   "picture": "distance counter at 0.0 MI next to the sofa"
+  },
+  {
+   "text": "A year later, he runs ten miles before they wake up.",
+   "caps": "A YEAR LATER,|HE RUNS *TEN MILES*|BEFORE THEY WAKE UP.",
+   "gap": 0.15,
+   "picture": "counter rolls 0 -> 10 MI; sunrise; houses dark with ZZZ"
+  },
+  {
+   "text": "And now they ask him how he did it.",
+   "caps": "AND NOW THEY ASK HIM|*HOW* HE DID IT.",
+   "gap": 0.15,
+   "picture": "grey pawns turn toward YOU with '?' bubbles"
+  },
+  {
+   "text": "Think about that. The people judging you aren't doing anything.",
+   "caps": "THINK ABOUT THAT.|THE PEOPLE *JUDGING* YOU|AREN'T DOING ANYTHING.",
+   "gap": 0.15,
+   "picture": "grey pawns frozen still; YOU moving"
+  },
+  {
+   "text": "They don't pay your bills. They don't live your life.",
+   "caps": "THEY DON'T PAY|YOUR *BILLS*.|THEY DON'T LIVE|YOUR *LIFE*.",
+   "gap": 0.15,
+   "picture": "bill paper with ✕; YOU's house lit"
+  },
+  {
+   "text": "Their opinion costs them nothing. Listening to it costs you everything.",
+   "caps": "THEIR OPINION|COSTS THEM *NOTHING*.|LISTENING TO IT|COSTS YOU *EVERYTHING*.",
+   "gap": 0.15,
+   "picture": "scale: grey bubble side weightless vs YOU's future (sun) side",
+   "punch": true
+  },
+  {
+   "text": "So let them talk. Lace up. And go.",
+   "caps": "SO LET THEM *TALK*.|LACE UP.|AND *GO*.",
+   "gap": 0.15,
+   "picture": "back to the opening: bubbles shrink to nothing, YOU sprints off right with a ring"
+  }
+ ]
+}

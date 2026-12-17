@@ -9,6 +9,6 @@ Status: **READY**  ·  Target slot: **Wed 16 Dec 2026 23:00 UK (2nd slot; b04 at
 | Caption (paste exactly) | `Don't count the quiet friend out. #selfimprovement #mindset #success #entrepreneur #fyp` |
 | Sound (Studio picker, exact) | **two faced - purc**, volume -12 dB (~25%), voice 0 dB, sound covers the whole video |
 | Backup sound | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE |
-| AI-generated label | ON |
+| AI-generated label | OFF (owner 17 Dec) |
 | Who can view | Everyone |
 | After scheduling | final watch in Studio, tick Status DONE here, log row in posting/test-schedule.md + analytics/tracker.csv, move folder line in ready/QUEUE.md to SCHEDULED |

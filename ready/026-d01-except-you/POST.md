@@ -9,6 +9,6 @@ Status: **READY**  ·  Target slot: **Sun 20 Dec 2026 17:00 UK (2nd slot; o08 at
 | Caption (paste exactly) | `How to stay motivated when nobody around you is: in this town, nobody's locked in. Except you. #lockedin #discipline #motivation #youvsyou #fyp` |
 | Sound (Studio picker, exact) | **two faced - purc**, volume -12 dB, voice 0 dB, sound covers the whole video (script picked vyzee; m10 has vyzee the day before) |
 | Backup sound | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE |
-| AI-generated label | ON |
+| AI-generated label | OFF (owner 17 Dec) |
 | Who can view | Everyone |
 | After scheduling | final watch in Studio, tick Status DONE here, log row in posting/test-schedule.md + analytics/tracker.csv, move folder line in ready/QUEUE.md to SCHEDULED |

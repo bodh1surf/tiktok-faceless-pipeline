@@ -9,7 +9,7 @@ Status: **READY**  ·  Target slot: **Mon 14 Dec 2026 17:00 UK (2nd slot; b05 at
 | Caption (paste exactly) | `It's one word, not a life sentence. #selfimprovement #mindset #motivation #confidence #fyp` |
 | Sound (Studio picker, exact) | **vyzee - SLOWED - minxto sxn**, volume -12 dB (~25%), voice 0 dB, sound covers the whole video |
 | Backup sound | two faced - purc |
-| AI-generated label | ON |
+| AI-generated label | OFF (owner 17 Dec) |
 | Who can view | Everyone |
 | After scheduling | final watch in Studio, tick Status DONE here, log row in posting/test-schedule.md + analytics/tracker.csv, move folder line in ready/QUEUE.md to SCHEDULED |
 

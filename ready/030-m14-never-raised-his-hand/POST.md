@@ -9,6 +9,6 @@ Status: **READY**  ·  Target slot: **Sun 27 Dec 2026 23:00 UK (2nd slot; m09 at
 | Caption (paste exactly) | `Your future is on the other side of that fear. #selfimprovement #confidence #mindset #discipline #fyp` |
 | Sound (Studio picker, exact) | **S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE**, volume -12 dB, voice 0 dB, sound covers the whole video |
 | Backup sound | addiction - Slowed - LONOWN & Asenssia |
-| AI-generated label | ON |
+| AI-generated label | OFF (owner 17 Dec) |
 | Who can view | Everyone |
 | After scheduling | final watch in Studio, tick Status DONE here, log row in posting/test-schedule.md + analytics/tracker.csv, move folder line in ready/QUEUE.md to SCHEDULED |

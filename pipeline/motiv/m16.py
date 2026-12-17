@@ -188,13 +188,14 @@ def s8(t):
             with at(bx2, by2, 1.4 * k2): bubble(bx2, by2, '...', a2, 1, grey=True)
 
 def s9(t):
-    tp = wt(9, 'people'); tc = wt(9, 'chasing')
+    tp = wt(9, 'people'); tn = wt(9, 'noticed'); tc = wt(9, 'chasing')
     pawn(560, FLOOR, 340, 'you', 1)
-    u = eio(seg(t, tp - 0.2, tc))
+    u = eio(seg(t, tp - 0.2, tn - 0.1)); v = eio(seg(t, tn - 0.1, tn + 0.3))
     for i, x in enumerate((1300, 1500, 1700)):
-        pawn(x - 300 * u, FLOOR, 240, 'grey', 1, hdx=-12)
+        with at(x - 260 * u - 35 * v, FLOOR, 1, -0.08 * v):
+            pawn(x - 260 * u - 35 * v, FLOOR, 240, 'grey', 1, hdx=-14 * v)
     k, a = pop(t, tc - 0.15)
-    with at(560, 260, k): text('BUSY.', 560, 230, 48, BLUE_L, a, 0.1, glow=True)
+    with at(790, 430, k): text('BUSY.', 790, 430, 52, BLUE_L, a, 0.1, glow=True)
 
 def s10(t):
     tb = wt(10, 'beg'); ty = wt(10, 'yours')
@@ -213,7 +214,7 @@ def s11(t):
     for i, f in enumerate((lambda x, y, a: dumbbell(x, y, 1.0, a), laptop, target)):
         x, y = ((250, 400), (880, 320), (880, 520))[i]
         y += 12 * math.sin(t * 2 + i)
-        k, a = pop(t, tf - 0.3 + 0.1 * i)
+        k, a = pop(t, S(11) + 0.15 + 0.3 * i)
         with at(x, y, 0.9 * k): f(x, y, a)
     turned((1300, 1500, 1700), t, 1.0, -1.0 * eo(seg(t, tc - 0.3, tc + 0.3)))
     ring(560, FLOOR - 170, 200, t, tc)

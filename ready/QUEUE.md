@@ -20,3 +20,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 32 | m16 | The guy who always texted first | Mon 28 Dec 2026 23:00 (2nd slot; m15 at 17:00) | vyzee - SLOWED - minxto sxn (-12 dB) | READY | `ready/032-m16-stop-begging/POST.md` |
 | 33 | m17 | The guy who went quiet for a year | Tue 29 Dec 2026 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/033-m17-went-quiet/POST.md` |
 | 34 | m18 | The broke kid who walked like he owned the place | Tue 29 Dec 2026 23:00 (2nd slot; m17 at 17:00) | two faced - purc (-12 dB) | READY | `ready/034-m18-act-like-it/POST.md` |
+| 35 | m19 | The kid nobody saw at school | Wed 30 Dec 2026 17:00 | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | READY | `ready/035-m19-nobody-saw/POST.md` |

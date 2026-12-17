@@ -97,6 +97,7 @@ Raw numbers: `data/`.
 | m17 went-quiet | 1 | APPROVED | 8.5 | motiv/m17.md |
 | m18 act-like-it | 1 | DENIED | 8.0 | motiv/m18.md |
 | m18 act-like-it | 2 | APPROVED | 8.5 | motiv/m18-r2.md |
+| m19 nobody-saw | 1 | DENIED | 8.0 | motiv/m19.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

@@ -2150,5 +2150,79 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m17-went-quiet",
+  "frame": "covers/stills/m17.png",
+  "crop": {
+   "fx": 0.47,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 33",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "THE GUY WHO WENT QUIET FOR A YEAR",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "365",
+    "x": 40,
+    "y": 807,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "DAYS.",
+    "x": 40,
+    "y": 1130,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1190,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "NOBODY CLAPPING. THEN RESULTS.",
+    "x": 52,
+    "y": 1240,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

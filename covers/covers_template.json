@@ -2076,5 +2076,79 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m16-stop-begging",
+  "frame": "covers/stills/m16.png",
+  "crop": {
+   "fx": 0.4,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.85,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 32",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "THE GUY WHO ALWAYS TEXTED FIRST",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "STOP",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "BEGGING.",
+    "x": 40,
+    "y": 919,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 979,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "LOVE YOU BEG FOR WAS NEVER YOURS.",
+    "x": 52,
+    "y": 1029,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

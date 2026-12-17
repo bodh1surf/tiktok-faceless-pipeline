@@ -6,6 +6,7 @@ from m01 import card, xmark, star, paper, qmark
 from m02 import clockface
 from m03 import tray
 from m16 import laptop
+from m04 import bubble
 
 TAIL = 1.0
 LOOP_AT = 0.5
@@ -43,8 +44,8 @@ def s1(t):
     ta = wt(1, 'awards'); tg = wt(1, 'group'); tp = wt(1, 'picked')
     pawn(400, FLOOR, 320, 'you', 0.6)
     k, a = pop(t, ta - 0.2)
-    with at(780, 360, 1.4 * k): star(780, 360, 70, a)
-    xmark(780, 360, 70, 70, seg(t, ta + 0.1, ta + 0.5))
+    with at(780, 360, 1.4 * k): star(780, 360, 70, a * 0.35)
+    xmark(780, 360, 70, 70, seg(t, ta - 0.05, ta + 0.3))
     for i in range(3):
         x = 1150 + 150 * i; pawn(x, FLOOR, 230, 'grey', seg(t, tg - 0.3, tg))
     if t > tg:
@@ -145,26 +146,29 @@ def s8(t):
         pawn(xx, FLOOR, 240, 'grey', 1, hdx=-12)
         k, a = pop(t, tj - 0.3 + 0.1 * i)
         with at(xx - 70, FLOOR - 120, k): paper(xx - 70, FLOOR - 120, 60, 80, a, -0.1)
-    pill('HIRING?', 500, 260, t, tj - 0.1, 36, BLUE_L, glow=True)
+        k3, a3 = pop(t, tj - 0.2 + 0.12 * i)
+        bubble(xx - 10, FLOOR - 330, ['HIRING?', 'JOB?', 'HELP?', 'JOB?'][i], a3, k3, grey=True)
 
 def s9(t):
     ti = wt(9, 'invisible'); tc = wt(9, 'curse'); tw = wt(9, 'work')
-    pawn(620, FLOOR, 340, 'you', 0.5 + 0.5 * seg(t, tw - 0.2, tw + 0.3))
+    pawn(620, FLOOR, 340, 'you', 0.7 + 0.3 * seg(t, tw - 0.2, tw + 0.3))
     with at(900, 450, 1.2): laptop(900, 450, 1)
     k, a = pop(t, ti - 0.1)
     with at(1300, 340, k): clockface(1300, 340, 90, t * 4, a)
-    xmark(620, FLOOR - 170, 60, 60, seg(t, tc, tc + 0.4) * (1 - seg(t, tw - 0.3, tw)))
     pill('NOBODY WATCHING', 1300, 500, t, tw, 30, WHITE)
 
 def s10(t):
     ts = wt(10, 'sees'); tp = wt(10, 'stop')
-    u = eio(seg(t, S(10), tp + 0.3))
-    for i, x in enumerate((900, 1150, 1400)):
-        px = lerp(500, 1600, eio(seg(t, S(10), tp + 0.3)))
-        hh = 320 * (1 - eo(seg(px, x - 140, x - 40)))
-        if hh > 2: line([(x - 20, FLOOR), (x - 20, FLOOR - hh), (x + 20, FLOOR - hh), (x + 20, FLOOR)], GREY, 1, 4, close=True, fill=((0.12, 0.12, 0.12), 1.0))
-    pawn(lerp(500, 1600, u), FLOOR, 360, 'you', 1)
-    ring(lerp(500, 1600, u), FLOOR - 180, 200, t, tp)
+    px = lerp(480, 1020, eio(seg(t, S(10), tp + 0.3)))
+    for i, x in enumerate((1350, 1500, 1650)):
+        pawn(x, FLOOR, 230, 'grey', 0.9, hdx=-14 * seg(t, tp - 0.3, tp + 0.2))
+    for i, x in enumerate((640, 780, 920)):
+        hh = 320 * (1 - eo(seg(px, x - 140, x - 50)))
+        lean = 120 * eo(seg(px, x - 140, x - 50))
+        if hh > 4: line([(x - 20, FLOOR), (x - 20 + lean, FLOOR - hh), (x + 20 + lean, FLOOR - hh), (x + 20, FLOOR)], GREY, 1, 4, close=True, fill=((0.12, 0.12, 0.12), 1.0))
+        else: line([(x - 20, FLOOR - 8), (x + 300, FLOOR - 8)], GREY, 0.8, 10)
+    pawn(px, FLOOR, 360, 'you', 1)
+    ring(1020, FLOOR - 180, 200, t, tp + 0.25)
 
 def s11(t):
     tg = wt(11, 'good'); tb = wt(11, 'building')

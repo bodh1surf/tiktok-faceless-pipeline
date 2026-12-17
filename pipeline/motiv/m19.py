@@ -58,19 +58,19 @@ def s2(t):
     line([(560, FLOOR - 110), (1600, FLOOR - 110)], BLUE_L, seg(t, S(2), tl), 5)
     for x in (620, 1540): line([(x, FLOOR - 110), (x, FLOOR)], BLUE_L, seg(t, S(2), tl), 4)
     for i, x in enumerate((760, 900, 1040, 1180)):
-        pawn(x, FLOOR, 200, 'dim', 0.35 * (1 - seg(t, ta - 0.3, ta)))
-    pawn(1420, FLOOR, 260, 'you', 0.75)
+        pawn(x - 250 * eo(seg(t, ta - 0.3, ta + 0.3)), FLOOR, 220, 'grey', 0.8, hdx=-10)
+    pawn(1560, FLOOR, 280, 'you', 0.75)
     k, a = pop(t, tl - 0.1)
-    with at(1420, FLOOR - 140, k): tray(1420, FLOOR - 140, seg(t, tl, E(2)), a)
+    with at(1360, FLOOR - 150, k): tray(1360, FLOOR - 150, seg(t, tl, E(2)), a)
     for i in range(5):
         k2, a2 = pop(t, wt(2, 'every') + 0.12 * i)
-        text(['MON', 'TUE', 'WED', 'THU', 'FRI'][i], 760 + 120 * i, 290, 28, WHITE if i < 4 else BLUE_L, a2, 0.1)
+        text(['MON', 'TUE', 'WED', 'THU', 'FRI'][i], 820 + 150 * i, 300, 34, WHITE if i < 4 else BLUE_L, a2, 0.1)
 
 def s3(t):
     tt = wt(3, 'teachers'); ty = wt(3, 'yearbook'); tn = wt(3, 'tiny')
     pawn(430, FLOOR, 320, 'you', 0.7)
     k, a = pop(t, tt)
-    with at(760, 330, k):
+    with at(760, 330, 1.5 * k):
         card(760, 330, 240, 130, a); text('HELLO, I AM', 760, 300, 22, WHITE, a, 0.1); text('???', 760, 350, 44, BLUE_L, a, 0.1, glow=True)
     k, a = pop(t, ty - 0.2)
     if a > 0:
@@ -122,17 +122,19 @@ def s6(t):
     tf = wt(6, 'first'); tb = wt(6, 'broken'); ts = wt(6, 'second'); tt = wt(6, 'ten')
     pawn(380, FLOOR, 300, 'you', 1)
     k, a = pop(t, tf - 0.2)
-    with at(800, 360, k): appicon(800, 360, a, seg(t, tb, tb + 0.4), 'BROKEN' if t > tb else '')
+    with at(800, 360, 1.3 * k): appicon(800, 360, a, seg(t, tb, tb + 0.4), 'BROKEN' if t > tb else '')
     k, a = pop(t, ts - 0.2)
     n = int(10 * seg(t, tt - 0.2, tt + 0.3))
-    with at(1250, 360, k): appicon(1250, 360, a, 0, f'{n}' if t > tt - 0.2 else '')
+    with at(1300, 360, 1.3 * k): appicon(1300, 360, a, 0, f'{n}' if t > tt - 0.2 else '')
 
 def s7(t):
     tt = wt(7, 'third'); th = wt(7, 'thousand')
     pawn(420, FLOOR, 330, 'you', 1)
     k, a = pop(t, S(7))
     n = int(10000 * eo(seg(t, tt, th + 0.2)) ** 2)
-    with at(1050, 360, 1.25 * k): appicon(1050, 360, a, 0, f'{n:,}', BLUE_L)
+    with at(1050, 360, 1.6 * k): appicon(1050, 360, a, 0, f'{n:,}', BLUE_L)
+    for i, x in enumerate((1450, 1600)):
+        with at(x, 420, 0.7): appicon(x, 420, 0.5, 0, '')
     ring(1050, 360, 140, t, th)
 
 def s8(t):
@@ -158,8 +160,9 @@ def s10(t):
     ts = wt(10, 'sees'); tp = wt(10, 'stop')
     u = eio(seg(t, S(10), tp + 0.3))
     for i, x in enumerate((900, 1150, 1400)):
-        a = 1 - seg(t, tp - 0.2 + 0.1 * i, tp + 0.2 + 0.1 * i)
-        line([(x, FLOOR), (x, FLOOR - 300)], GREY, a, 6)
+        px = lerp(500, 1600, eio(seg(t, S(10), tp + 0.3)))
+        hh = 320 * (1 - eo(seg(px, x - 140, x - 40)))
+        if hh > 2: line([(x - 20, FLOOR), (x - 20, FLOOR - hh), (x + 20, FLOOR - hh), (x + 20, FLOOR)], GREY, 1, 4, close=True, fill=((0.12, 0.12, 0.12), 1.0))
     pawn(lerp(500, 1600, u), FLOOR, 360, 'you', 1)
     ring(lerp(500, 1600, u), FLOOR - 180, 200, t, tp)
 

@@ -1,0 +1,8 @@
+# AI-label redo (owner chose "Delete + redo all scheduled", 18 Dec)
+
+Studio can't edit scheduled posts ("Scheduled posts cannot be edited"), so each one is re-uploaded with AI-generated content OFF, the old post is deleted, and the new one is scheduled in the same slot with the same caption, cover and sound.
+
+| id | slot (UK) | status |
+|---|---|---|
+| o03 | 18 Dec 20:00 | SKIPPED: already posted before the PC was back (label ON) |
+| o05 | 19 Dec 17:00 | REDONE 18 Dec, AI off (Experience - Ludovico Einaudi 1:29, -20 dB; old post deleted) |

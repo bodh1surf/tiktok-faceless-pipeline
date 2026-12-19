@@ -1,0 +1,89 @@
+{
+ "id": "m30",
+ "title": "The waiter who learned every name",
+ "style": "motivxmab look; people story (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "How to stand out at work: the waiter who learned every name. #career #mindset #selfimprovement #business #fyp",
+ "facts": "No stats (fictional story).",
+ "lines": [
+  {
+   "text": "The waiter who knew names owns the restaurant.",
+   "caps": "THE WAITER WHO KNEW|*NAMES* OWNS THE RESTAURANT.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU in a waiter apron next to a restaurant sign OWNER with a ? ring; pop 0.4 s name tag flips, 1.2 s ring"
+  },
+  {
+   "text": "Other waiters just took the order and walked away.",
+   "caps": "OTHER WAITERS JUST TOOK|THE ORDER AND *WALKED* AWAY.",
+   "gap": 0.3,
+   "picture": "grey waiters with notepads turning their backs"
+  },
+  {
+   "text": "He learned names. Kids' names. How you like your coffee.",
+   "caps": "HE LEARNED NAMES.|KIDS' NAMES.|HOW YOU LIKE YOUR *COFFEE*.",
+   "gap": 0.3,
+   "picture": "name cards fly around YOU, a coffee cup icon"
+  },
+  {
+   "text": "The other staff laughed. It's just a job. Why bother?",
+   "caps": "THE OTHER STAFF LAUGHED.|IT'S JUST A JOB.|WHY *BOTHER*?",
+   "gap": 0.3,
+   "picture": "grey pawns shrug, speech bubble WHY BOTHER?"
+  },
+  {
+   "text": "Regulars started asking for his table.",
+   "caps": "REGULARS STARTED ASKING FOR|HIS *TABLE*.",
+   "gap": 0.3,
+   "picture": "line of customer pawns pointing at YOU's table"
+  },
+  {
+   "text": "Then one regular, a business owner, asked him something.",
+   "caps": "THEN ONE REGULAR,|A BUSINESS OWNER,|ASKED HIM *SOMETHING*.",
+   "gap": 0.3,
+   "picture": "a pawn in a suit leans in, ? bubble"
+  },
+  {
+   "text": "Ever thought about opening your own place?",
+   "caps": "EVER THOUGHT ABOUT OPENING|YOUR *OWN* PLACE?",
+   "gap": 0.55,
+   "picture": "thought bubble with a small restaurant icon"
+  },
+  {
+   "text": "He did. And all those regulars followed him there.",
+   "caps": "HE DID.|AND ALL THOSE REGULARS|*FOLLOWED* HIM THERE.",
+   "gap": 0.3,
+   "picture": "a crowd of pawns walks from the old restaurant to a new glowing one"
+  },
+  {
+   "text": "People forget what you served them. They never forget how you made them feel.",
+   "caps": "PEOPLE FORGET WHAT YOU|SERVED THEM.|THEY NEVER FORGET HOW|YOU MADE THEM *FEEL*.",
+   "gap": 0.55,
+   "picture": "plate fades to grey; a glowing heart stays",
+   "punch": true
+  },
+  {
+   "text": "No money. No connections. Just attention.",
+   "caps": "NO MONEY.|NO CONNECTIONS.|JUST *ATTENTION*.",
+   "gap": 0.3,
+   "picture": "spotlight icon on YOU"
+  },
+  {
+   "text": "Small things done every day, for years, become the big thing.",
+   "caps": "SMALL THINGS DONE EVERY DAY,|FOR YEARS,|BECOME THE *BIG* THING.",
+   "gap": 0.3,
+   "picture": "tiny name cards stack into a tall tower"
+  },
+  {
+   "text": "So learn the names. That's how a waiter ends up owning the place.",
+   "caps": "SO LEARN THE NAMES.|THAT'S HOW A WAITER|ENDS UP *OWNING* THE PLACE.",
+   "gap": 0.3,
+   "picture": "back to the opening: YOU in apron beside the OWNER sign, ring"
+  }
+ ]
+}

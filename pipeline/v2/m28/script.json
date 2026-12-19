@@ -1,0 +1,89 @@
+{
+ "id": "m28",
+ "title": "Your car loan costs you a second car",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Car loan interest: a $30,000 car at 9% for 6 years costs $38,935. #carloan #cars #money #personalfinance #fyp",
+ "facts": "Illustrative: $30,000 auto loan, 9% APR, 72 months, monthly payments ~$541; total paid ~$38,935; interest ~$8,935. Cars lose value: new cars commonly drop sharply in the first years (general, not a figure in the video). Not advice.",
+ "lines": [
+  {
+   "text": "Your car loan is buying you a second car.",
+   "caps": "YOUR CAR LOAN IS|BUYING YOU A *SECOND* CAR.",
+   "gap": 0.3,
+   "picture": "frame 0: glowing white car with a grey ghost car behind it marked ✕ and a $ sign; pop 0.4 s ghost car slides in, 1.2 s ring"
+  },
+  {
+   "text": "Thirty thousand dollars, six years, nine percent. The dealer says it's only five hundred and forty a month.",
+   "caps": "THIRTY THOUSAND DOLLARS,|SIX YEARS,|NINE PERCENT.|THE DEALER SAYS IT'S|ONLY FIVE HUNDRED AND|FORTY A *MONTH*.",
+   "gap": 0.3,
+   "picture": "loan card: $30,000 · 72 MONTHS · 9%; dealer pawn points at $541"
+  },
+  {
+   "text": "Everyone does it, so it feels normal. And honestly, that's fine. You need a car.",
+   "caps": "EVERYONE DOES IT,|SO IT FEELS *NORMAL*.|AND HONESTLY,|THAT'S FINE.|YOU NEED A CAR.",
+   "gap": 0.3,
+   "picture": "row of grey pawns each with a car key; tag THAT'S FINE"
+  },
+  {
+   "text": "But nobody ever adds up the whole thing.",
+   "caps": "BUT NOBODY EVER ADDS|UP THE *WHOLE* THING.",
+   "gap": 0.55,
+   "picture": "calculator icon appears, blinking"
+  },
+  {
+   "text": "Five hundred and forty a month, for seventy two months, is almost thirty nine thousand dollars.",
+   "caps": "FIVE HUNDRED AND FORTY|A MONTH,|FOR SEVENTY TWO MONTHS,|IS ALMOST *THIRTY* NINE|THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "counter rolls 0 → $38,935, coins stacking in 72 small piles"
+  },
+  {
+   "text": "Nearly nine thousand of that is just interest. That's enough to buy a decent used car.",
+   "caps": "NEARLY NINE THOUSAND OF|THAT IS JUST INTEREST.|THAT'S ENOUGH TO BUY|A DECENT *USED* CAR.",
+   "gap": 0.3,
+   "picture": "the ghost car fills in red: $8,935"
+  },
+  {
+   "text": "And while you pay, month after month, the car itself is quietly losing value every single year you own it.",
+   "caps": "AND WHILE YOU PAY,|MONTH AFTER MONTH,|THE CAR ITSELF IS|QUIETLY *LOSING* VALUE EVERY|SINGLE YEAR YOU OWN IT.",
+   "gap": 0.3,
+   "picture": "car icon greys a little more each year on a timeline"
+  },
+  {
+   "text": "By the time it's finally yours, it's worth a small fraction of what you paid for it.",
+   "caps": "BY THE TIME IT'S|FINALLY YOURS,|IT'S WORTH A SMALL|*FRACTION* OF WHAT YOU|PAID FOR IT.",
+   "gap": 0.3,
+   "picture": "final car small and grey, price tag tiny"
+  },
+  {
+   "text": "You didn't buy one car. You bought one, and paid for another you'll never drive.",
+   "caps": "YOU DIDN'T BUY ONE CAR.|YOU BOUGHT ONE,|AND PAID FOR *ANOTHER*|YOU'LL NEVER DRIVE.",
+   "gap": 0.55,
+   "picture": "two cars: one you drive, the red ghost one locked away",
+   "punch": true
+  },
+  {
+   "text": "So put down more up front, pick a cheaper car, or take a shorter loan. Even one of those helps.",
+   "caps": "SO PUT DOWN MORE|UP FRONT,|PICK A CHEAPER CAR,|OR TAKE A *SHORTER* LOAN.|EVEN ONE OF THOSE HELPS.",
+   "gap": 0.3,
+   "picture": "three cards light up: BIGGER DEPOSIT, CHEAPER CAR, SHORTER LOAN"
+  },
+  {
+   "text": "Every dollar of interest you don't pay is a dollar that stays yours, and keeps working for you instead of the bank.",
+   "caps": "EVERY DOLLAR OF INTEREST|YOU DON'T PAY IS|A DOLLAR THAT STAYS *YOURS*,|AND KEEPS WORKING FOR|YOU INSTEAD OF THE BANK.",
+   "gap": 0.3,
+   "picture": "coins drop into YOU's jar instead of the dealer's"
+  },
+  {
+   "text": "Before you sign, ask for the total cost. Not the monthly payment.",
+   "caps": "BEFORE YOU SIGN,|ASK FOR THE *TOTAL* COST.|NOT THE MONTHLY PAYMENT.",
+   "gap": 0.3,
+   "picture": "back to the opening: white car, red ghost car, YOU circles TOTAL on the contract, ring"
+  }
+ ]
+}

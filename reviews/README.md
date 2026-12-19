@@ -116,6 +116,7 @@ Raw numbers: `data/`.
 | m29 janitor-eight-million | 2 | APPROVED | 8.5 | motiv/m29-r2.md |
 | m30 waiter-every-name | 1 | DENIED | 8.0 | motiv/m30.md |
 | m30 waiter-every-name | 2 | APPROVED | 8.5 | motiv/m30-r2.md |
+| m27 tax-refund-loan | 1 | DENIED | 8.0 | motiv/m27.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

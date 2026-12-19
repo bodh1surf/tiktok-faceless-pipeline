@@ -1,5 +1,5 @@
 # POST m28: Your car loan costs you a second car  (NO. 46)
-Status: **READY**  ·  Target slot: **Mon 4 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Mon 4 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

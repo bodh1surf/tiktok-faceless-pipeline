@@ -36,3 +36,4 @@ Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m
 ## New batch scheduled 19 Dec (m20-m31), AI off
 | m20 | 30 Dec 23:00, addiction - Slowed -12 dB |
 | m21 | 31 Dec 17:00, snowfall - Øneheart & reidenshi -20 dB |
+| m22 | 31 Dec 23:00, METAMORPHOSIS - INTERWORLD -12 dB |

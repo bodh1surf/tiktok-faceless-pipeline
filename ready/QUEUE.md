@@ -23,7 +23,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 35 | m19 | The kid nobody saw at school | Wed 30 Dec 2026 17:00 | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | SCHEDULED (AI off) | `ready/035-m19-nobody-saw/POST.md` |
 | 36 | m20 | The smartest kid you know is probably broke | Wed 30 Dec 2026 23:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | SCHEDULED (AI off) | `ready/036-m20-smartest-kid-broke/POST.md` |
 | 37 | m21 | Find yourself before you find your soulmate | Thu 31 Dec 2026 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | SCHEDULED (AI off) | `ready/037-m21-find-yourself-first/POST.md` |
-| 38 | m22 | Stop caring what they think | Thu 31 Dec 2026 23:00 | METAMORPHOSIS - INTERWORLD (-12 dB) | READY | `ready/038-m22-stop-caring/POST.md` |
+| 38 | m22 | Stop caring what they think | Thu 31 Dec 2026 23:00 | METAMORPHOSIS - INTERWORLD (-12 dB) | SCHEDULED (AI off) | `ready/038-m22-stop-caring/POST.md` |
 | 39 | m23 | The friend who always says next time | Fri 1 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-20 dB) | READY | `ready/039-m23-next-time/POST.md` |
 | 40 | m24 | The choice is yours | Fri 1 Jan 2027 23:00 (2nd slot; m23 at 17:00) | Memory Reboot - VØJ & Narvent (-12 dB) | READY | `ready/040-m24-choice-is-yours/POST.md` |
 | 41 | m25 | The kid who got told no fifty times | Sat 2 Jan 2027 17:00 | Destroy it All / YUJI! (Slowed) (-15 dB) | READY | `ready/041-m25-told-no-fifty/POST.md` |

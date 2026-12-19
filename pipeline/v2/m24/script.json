@@ -1,0 +1,89 @@
+{
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "id": "m24",
+ "title": "The choice is yours",
+ "style": "motivxmab look; hook from own (ideas list). Our words, our pictures. Timeless.",
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Both are hard. Pick your hard. #selfimprovement #mindset #discipline #choices #fyp",
+ "facts": "No stats (story only).",
+ "lines": [
+  {
+   "text": "Every morning you pick one of two lives. The choice is yours.",
+   "caps": "EVERY MORNING YOU PICK|ONE OF TWO LIVES.|THE *CHOICE* IS YOURS.",
+   "gap": 0.3,
+   "picture": "frame 0: YOU between two doors; 0.4 s doors glow, 1.2 s ring"
+  },
+  {
+   "text": "Door one. Snooze. Scroll. Tell yourself tomorrow.",
+   "caps": "DOOR ONE.|SNOOZE. SCROLL.|TELL YOURSELF *TOMORROW*.",
+   "gap": 0.3,
+   "picture": "left door: phone + bed icons"
+  },
+  {
+   "text": "It feels easy. That's exactly why almost everyone takes it.",
+   "caps": "IT FEELS EASY.|THAT'S EXACTLY WHY ALMOST|*EVERYONE* TAKES IT.",
+   "gap": 0.3,
+   "picture": "grey pawns walk into door one"
+  },
+  {
+   "text": "Door two. Get up. Train. Do the work nobody sees.",
+   "caps": "DOOR TWO.|GET UP.|TRAIN. DO THE *WORK*|NOBODY SEES.",
+   "gap": 0.3,
+   "picture": "right door: dumbbell + laptop"
+  },
+  {
+   "text": "It feels hard. That's exactly why it's always empty.",
+   "caps": "IT FEELS HARD.|THAT'S EXACTLY WHY IT'S|ALWAYS *EMPTY*.",
+   "gap": 0.3,
+   "picture": "no one at door two"
+  },
+  {
+   "text": "Here's the trick. Both doors are hard.",
+   "caps": "HERE'S THE TRICK.|*BOTH* DOORS ARE HARD.",
+   "gap": 0.3,
+   "picture": "both doors flash HARD"
+  },
+  {
+   "text": "One is hard now. The other is hard later.",
+   "caps": "ONE IS HARD NOW.|THE OTHER IS HARD *LATER*.",
+   "gap": 0.3,
+   "picture": "two timers NOW / LATER"
+  },
+  {
+   "text": "Hard now is a few early mornings and some sore legs.",
+   "caps": "HARD NOW IS A|FEW EARLY *MORNINGS* AND|SOME SORE LEGS.",
+   "gap": 0.3,
+   "picture": "sunrise, alarm icon"
+  },
+  {
+   "text": "Hard later is waking up at forty with nothing to show.",
+   "caps": "HARD LATER IS WAKING|UP AT FORTY WITH|*NOTHING* TO SHOW.",
+   "gap": 0.3,
+   "picture": "empty jar, calendar 40"
+  },
+  {
+   "text": "You don't get to pick easy. Nobody does.",
+   "caps": "YOU DON'T GET TO|PICK *EASY*.|NOBODY DOES.",
+   "gap": 0.3,
+   "picture": "EASY pill crossed out"
+  },
+  {
+   "text": "You only get to pick your hard.",
+   "caps": "YOU ONLY GET TO|PICK YOUR *HARD*.",
+   "gap": 0.3,
+   "picture": "YOU walks to door two",
+   "punch": true
+  },
+  {
+   "text": "Pick it every morning. The choice is still yours.",
+   "caps": "PICK IT EVERY MORNING.|THE CHOICE IS STILL *YOURS*.",
+   "gap": 0.3,
+   "picture": "door two opens, light, ring"
+  }
+ ]
+}

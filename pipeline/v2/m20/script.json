@@ -1,0 +1,89 @@
+{
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "id": "m20",
+ "title": "The smartest kid you know is probably broke",
+ "style": "motivxmab look; hook from motivxmab 480K 'dumbest kid' beat, flipped. Our words, our pictures. Timeless.",
+ "sound": "HOPUR - Slowed (cankick & NEVERLOSE)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Smart doesn't pay. Doing does. #selfimprovement #mindset #success #entrepreneur #fyp",
+ "facts": "No stats (story only).",
+ "lines": [
+  {
+   "text": "The smartest kid you know is probably going to be broke.",
+   "caps": "THE *SMARTEST* KID YOU|KNOW IS PROBABLY GOING|TO BE BROKE.",
+   "gap": 0.3,
+   "picture": "frame 0: YOU (cyan) with a giant brain icon; empty wallet pops 0.4 s; ring 1.2 s"
+  },
+  {
+   "text": "Straight A's. Every answer right. Every teacher's favourite kid.",
+   "caps": "STRAIGHT A'S.|EVERY ANSWER RIGHT.|EVERY TEACHER'S *FAVOURITE* KID.",
+   "gap": 0.3,
+   "picture": "report card with A A A stamps popping"
+  },
+  {
+   "text": "But he never started anything. He was waiting to be sure.",
+   "caps": "BUT HE NEVER STARTED|ANYTHING. HE WAS WAITING|TO BE *SURE*.",
+   "gap": 0.3,
+   "picture": "YOU at a start line, the start line never moves, hourglass"
+  },
+  {
+   "text": "Sure the idea was perfect. Sure the timing was right. Sure nobody would laugh.",
+   "caps": "SURE THE IDEA WAS|*PERFECT*. SURE THE TIMING|WAS RIGHT.|SURE NOBODY WOULD LAUGH.",
+   "gap": 0.3,
+   "picture": "two checkboxes stay empty, question marks"
+  },
+  {
+   "text": "Meanwhile the kid who failed maths started a business at sixteen.",
+   "caps": "MEANWHILE THE KID WHO|FAILED MATHS STARTED A|*BUSINESS* AT SIXTEEN.",
+   "gap": 0.3,
+   "picture": "grey pawn with a small shop stall rising"
+  },
+  {
+   "text": "It flopped. Everyone laughed. He started another one the next week.",
+   "caps": "IT FLOPPED.|EVERYONE LAUGHED.|HE STARTED *ANOTHER* ONE|THE NEXT WEEK.",
+   "gap": 0.3,
+   "picture": "stall collapses, a second stall rises"
+  },
+  {
+   "text": "School pays you for being right.",
+   "caps": "SCHOOL PAYS YOU FOR|BEING *RIGHT*.",
+   "gap": 0.3,
+   "picture": "coins only drop on a check mark"
+  },
+  {
+   "text": "Life pays you for trying.",
+   "caps": "LIFE PAYS YOU FOR *TRYING*.",
+   "gap": 0.3,
+   "picture": "coins drop on every attempt, a pile grows"
+  },
+  {
+   "text": "Ten years later, one of them is still planning the perfect move.",
+   "caps": "TEN YEARS LATER,|ONE OF THEM IS|STILL *PLANNING* THE PERFECT MOVE.",
+   "gap": 0.3,
+   "picture": "YOU at a desk with a stack of plans"
+  },
+  {
+   "text": "The other one is hiring.",
+   "caps": "THE OTHER ONE IS *HIRING*.",
+   "gap": 0.3,
+   "picture": "grey pawn with HIRING sign, pawns lining up"
+  },
+  {
+   "text": "Being smart is the start line, not the finish.",
+   "caps": "BEING SMART IS THE|START LINE,|NOT THE *FINISH*.",
+   "gap": 0.3,
+   "picture": "start line vs finish flag, YOU stands still on start",
+   "punch": true
+  },
+  {
+   "text": "So stop waiting to be sure. Start before you're ready.",
+   "caps": "SO STOP WAITING TO|BE SURE.|START BEFORE YOU'RE *READY*.",
+   "gap": 0.3,
+   "picture": "YOU steps over the start line, ring"
+  }
+ ]
+}

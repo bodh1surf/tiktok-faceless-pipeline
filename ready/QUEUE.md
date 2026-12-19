@@ -27,3 +27,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 39 | m23 | The friend who always says next time | Fri 1 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-20 dB) | READY | `ready/039-m23-next-time/POST.md` |
 | 40 | m24 | The choice is yours | Fri 1 Jan 2027 23:00 (2nd slot; m23 at 17:00) | Memory Reboot - VØJ & Narvent (-12 dB) | READY | `ready/040-m24-choice-is-yours/POST.md` |
 | 41 | m25 | The kid who got told no fifty times | Sat 2 Jan 2027 17:00 | Destroy it All / YUJI! (Slowed) (-15 dB) | READY | `ready/041-m25-told-no-fifty/POST.md` |
+| 42 | m26 | The friend who never pays | Sat 2 Jan 2027 23:00 (2nd slot; m25 at 17:00) | two faced - purc (-12 dB) | READY | `ready/042-m26-friend-never-pays/POST.md` |

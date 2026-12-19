@@ -1,5 +1,5 @@
 # POST m27: Your tax refund isn't a bonus  (NO. 45)
-Status: **READY**  ·  Target slot: **Mon 4 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Mon 4 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

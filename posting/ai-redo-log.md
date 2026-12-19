@@ -43,3 +43,4 @@ Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m
 | m26 | 2 Jan 23:00, two faced - purc -12 dB |
 | m29 | 3 Jan 17:00, Time - Hans Zimmer (1:00 version) -20 dB |
 | m30 | 3 Jan 23:00, Solas - Jamie Duffy -20 dB |
+| m27 | 4 Jan 17:00, FOCUS 3 (Ultra Slowed) - quietshadow -12 dB; NOTE track is 1:00, video 1:01.4 so last ~1.4 s no music |

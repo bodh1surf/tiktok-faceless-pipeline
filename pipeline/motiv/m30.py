@@ -152,16 +152,23 @@ def s9(t):
     tm = wt(9, 'money'); tc = wt(9, 'connections'); ta = wt(9, 'attention')
     spotlight(560, seg(t, ta - 0.3, ta + 0.3))
     waiter(560, 340)
-    pill('MONEY', 1100, 280, t, tm - 0.2, 30, GREY); xmark(1100, 280, 100, 35, seg(t, tm + 0.1, tm + 0.4))
-    pill('CONNECTIONS', 1450, 380, t, tc - 0.2, 30, GREY); xmark(1450, 380, 140, 35, seg(t, tc + 0.2, tc + 0.5))
-    stamp('ATTENTION', 1250, 520, t, ta, BLUE_L, 36)
+    k, a = pop(t, S(9) - 0.25)
+    with at(950, 360, 1.3 * k): wallet(950, 360, 1.0, a)
+    text('EMPTY', 950, 480, 26, GREY, a, 0.12)
+    xmark(950, 360, 95, 70, seg(t, tm + 0.05, tm + 0.35))
+    k, a = pop(t, tc - 0.35)
+    with at(1350, 370, k):
+        phone(1350, 370, 140, 240, a); text('0', 1350, 345, 64, WHITE, a, 0); text('CONTACTS', 1350, 405, 20, GREY, a, 0.12)
+    xmark(1350, 370, 95, 130, seg(t, tc + 0.15, tc + 0.45))
+    stamp('ATTENTION', 1150, 560, t, ta, BLUE_L, 36)
 
 def s10(t):
     ts = wt(10, 'small'); tb = wt(10, 'big')
     waiter(420, 330)
     n = int(1 + 9 * eo(seg(t, ts - 0.2, tb)))
     for i in range(n):
-        namecard(1000 + (8 if i % 2 else -8), FLOOR - 40 - 52 * i, ['ANNA', 'MIKE', 'LILY', 'LEO', 'JO', 'SAM', 'RAY', 'MIA', 'BEN', 'EVA'][i], 1, 0.03 * (-1) ** i)
+        col, row = i % 2, i // 2
+        namecard(900 + 165 * col, FLOOR - 40 - 66 * row, ['ANNA', 'MIKE', 'LILY', 'LEO', 'JO', 'SAM', 'RAY', 'MIA', 'BEN', 'EVA'][i], 1, 0.03 * (-1) ** i)
     k, a = pop(t, tb - 0.2)
     with at(1450, FLOOR, k): resto(1450, 'HIS PLACE', a, 1, 360, 240)
 

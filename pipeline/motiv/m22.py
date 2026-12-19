@@ -38,6 +38,7 @@ def s2(t):
     ts = wt(2, 'stare'); tg = wt(2, 'gym')
     pawn(520, FLOOR, 350, 'you', 1, hdx=-8 * seg(t, ts - 0.2, ts + 0.2))
     door2(900, 'GYM', seg(t, tg - 0.3, tg))
+    with at(900, FLOOR - 190, 1.2): dumbbell(900, FLOOR - 190, 1.0, 1)
     k, a = pop(t, ts - 0.2)
     with at(1300, 330, k):
         for dx in (-45, 45):
@@ -113,10 +114,34 @@ def s8(t):
     pawn(380, FLOOR, 300, 'you', 1)
     xmark(960, 250, 40, 40, seg(t, tt + 0.3, tt + 0.6))
 
+def note(x, y, a):
+    P.c.new_path(); P.c.arc(x, y, 14, 0, 2 * math.pi); rgba(BLUE_L, a); P.c.fill()
+    line([(x + 13, y), (x + 13, y - 60), (x + 40, y - 45)], BLUE_L, a, 4)
+
+def cap(x, y, a):
+    line([(x - 70, y), (x + 40, y), (x + 40, y - 45), (x - 40, y - 55), (x - 70, y - 30)], CYAN_E, a, 4, close=True, fill=((0.05, 0.25, 0.35), 1.0), glow=True)
+    line([(x + 40, y), (x + 110, y + 8)], CYAN_E, a, 5, glow=True)
+
 def s9(t):
-    pawn(460, FLOOR, 340, 'you', 1, hdy=-6 * abs(math.sin(t * 6)))
+    tw = wt(9, 'weird'); tr = wt(9, 'wear'); ts = wt(9, 'start')
+    h = 350; x = 560
+    dance = seg(t, tw - 0.1, tr - 0.2)
+    pawn(x, FLOOR - 10 * abs(math.sin(t * 8)) * (dance > 0), h, 'you', 1, arm=dance * (0.6 + 0.4 * math.sin(t * 8)), arm_side=1, hdx=12 * math.sin(t * 8) * (dance > 0) * (t < tr))
+    for i in range(2):
+        k, a = pop(t, tw + 0.15 * i)
+        note(780 + 70 * i, 300 + 40 * i - 20 * math.sin(t * 4 + i), a * (1 - seg(t, ts, ts + 0.3)))
+    k, a = pop(t, tr - 0.1)
+    yh = FLOOR - h * 1.0 + 8 - 120 * (1 - eo(seg(t, tr - 0.1, tr + 0.25)))
+    if a > 0: cap(x, yh, a)
+    k2, a2 = pop(t, ts - 0.2)
+    pr = seg(t, ts, ts + 0.15) * (1 - seg(t, ts + 0.3, ts + 0.5))
+    with at(1250, 420, 1.3 * k2):
+        rrect(1110, 380 + 8 * pr, 280, 90, 45); rgba((0.05, 0.25 + 0.4 * pr, 0.35 + 0.4 * pr), a2)
+        if not P.glow: P.c.fill_preserve()
+        rgba(CYAN_E, a2); P.c.set_line_width(4); P.c.stroke()
+        text('START', 1250, 425 + 8 * pr, 44, WHITE, a2, 0.12, glow=True)
     for i, w in enumerate(('weird', 'wear', 'start')):
-        pill(['DO IT', 'WEAR IT', 'START IT'][i], 900 + 300 * i, 330 + 40 * (i % 2), t, wt(9, w) - 0.15, 40, BLUE_L if i == 2 else WHITE, glow=i == 2)
+        pill(['DO IT', 'WEAR IT', 'START IT'][i], 950 + 330 * i, 300, t, wt(9, w) - 0.15, 28, BLUE_L if i == 2 else WHITE, glow=i == 2)
 
 def s10(t):
     tw = wt(10, 'watching')
@@ -125,15 +150,24 @@ def s10(t):
     for i, x in enumerate((1200, 1380, 1560)):
         pawn(x, FLOOR, 230, 'grey', 1, hdx=14 * seg(t, tw - 0.2 + 0.1 * i, tw + 0.2 + 0.1 * i))
 
+def seat(x, y, a=1.0):
+    line([(x - 40, y), (x + 40, y)], GREY, a, 6)
+    line([(x - 40, y), (x - 40, y - 60), (x + 40, y - 60), (x + 40, y)], GREY, a, 4)
+    line([(x - 30, y), (x - 30, y + 30)], GREY, a, 4); line([(x + 30, y), (x + 30, y + 30)], GREY, a, 4)
+
 def s11(t):
     th = wt(11, 'home')
+    line([(300, FLOOR - 60), (820, FLOOR - 60), (820, FLOOR), (300, FLOOR)], WHITE, 0.9, 4, close=True, fill=((0.08, 0.09, 0.1), 1.0))
+    off = seg(t, th, th + 0.08)
+    spotlight(560, 1 - off)
+    pawn(560, FLOOR - 60, 340, 'you', 1, arm=0.6 * (1 - off), arm_side=1)
     for r in range(2):
-        for c in range(5):
-            x, y = 1000 + 130 * c, FLOOR - 30 - 90 * r
-            line([(x - 45, y), (x - 45, y - 60), (x + 45, y - 60), (x + 45, y)], GREY, 0.7, 3)
-    x = lerp(460, 760, eo(seg(t, th - 0.4, th + 0.6)))
-    pawn(x, FLOOR - 6 * abs(math.sin(t * 7)), 360, 'you', 1)
-    ring(760, FLOOR - 180, 210, t, th + 0.3)
+        for c in range(4):
+            seat(1050 + 160 * c + 50 * r, FLOOR - 40 - 120 * r * 0.6 - 30 * r, 0.8)
+    k, a = pop(t, th)
+    with at(1500, 260, k):
+        line([(1420, 230), (1580, 230), (1580, 290), (1420, 290)], (0.2, 0.9, 0.5), a, 4, close=True, glow=True)
+        text('EXIT', 1500, 260, 36, (0.2, 0.9, 0.5), a, 0.15, glow=True)
 
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11]
 register(SCENES)

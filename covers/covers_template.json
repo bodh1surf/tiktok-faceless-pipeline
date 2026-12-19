@@ -3038,5 +3038,79 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m27-tax-refund-loan",
+  "frame": "covers/stills/m27.png",
+  "crop": {
+   "fx": 0.43,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 45",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "YOUR TAX REFUND",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "NOT A BONUS.",
+    "x": 40,
+    "y": 666,
+    "size": 138,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "A LOAN.",
+    "x": 40,
+    "y": 801,
+    "size": 138,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 861,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "YOUR OWN MONEY, PAID LATE.",
+    "x": 52,
+    "y": 911,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

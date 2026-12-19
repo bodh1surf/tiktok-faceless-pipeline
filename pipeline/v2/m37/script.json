@@ -80,6 +80,12 @@
    "picture": "phone placed behind a door icon, YOU sits with a book"
   },
   {
+   "text": "Do it for seven nights, and watch what comes back.",
+   "caps": "DO IT FOR *SEVEN* NIGHTS,|AND WATCH WHAT COMES BACK.",
+   "gap": 0.3,
+   "picture": "a week of calendar squares lights one by one, an hourglass refills"
+  },
+  {
    "text": "Your phone is winning. Take your hours back.",
    "caps": "YOUR PHONE IS *WINNING*.|TAKE YOUR HOURS BACK.",
    "gap": 0.15,

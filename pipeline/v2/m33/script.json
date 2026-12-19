@@ -73,6 +73,12 @@
    "picture": "hourglass over the jar, coins appear by themselves"
   },
   {
+   "text": "That's the quiet power of doubling: it starts slow, then it speeds up.",
+   "caps": "THAT'S THE QUIET POWER|OF DOUBLING: IT STARTS SLOW,|THEN IT *SPEEDS* UP.",
+   "gap": 0.3,
+   "picture": "jar bars of 10, 20, 40, 80 get taller each step, the last jumps up fast"
+  },
+  {
    "text": "But the rule works against you too.",
    "caps": "BUT THE RULE WORKS|*AGAINST* YOU TOO.",
    "gap": 0.55,

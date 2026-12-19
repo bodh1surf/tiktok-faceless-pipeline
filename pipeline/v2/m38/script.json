@@ -31,6 +31,12 @@
    "picture": "word MATCH in big letters, grey pawns walk past a closed envelope"
   },
   {
+   "text": "Employers offer it to attract and keep staff, so using it isn't a favor.",
+   "caps": "EMPLOYERS OFFER IT TO|ATTRACT AND KEEP STAFF,|SO USING IT ISN'T|A *FAVOR*.",
+   "gap": 0.3,
+   "picture": "a building hands a coin to YOU with a smile, tag NOT A FAVOR"
+  },
+  {
    "text": "Say you earn sixty thousand dollars, and your employer matches half of the first six percent.",
    "caps": "SAY YOU EARN *SIXTY*|THOUSAND DOLLARS,|AND YOUR EMPLOYER MATCHES|HALF OF THE FIRST|SIX PERCENT.",
    "gap": 0.3,

@@ -1,5 +1,5 @@
 # POST m31: You're paying for apps you forgot  (NO. 47)
-Status: **READY**  ·  Target slot: **Tue 5 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Tue 5 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

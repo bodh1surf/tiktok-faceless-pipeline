@@ -1,0 +1,101 @@
+{
+ "id": "m34",
+ "title": "Your coffee costs a fortune",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "How much does a daily coffee really cost? Five dollars a day can become $172,000. #coffee #money #investing #compoundinterest #fyp",
+ "facts": "Illustrative: $5/day x 365 = $1,825/year. Invested at 7% average annual return (end of year): 10 years = ~$25,215; 20 years = ~$74,800 (not spoken); 30 years = 1,825 x ((1.07^30 - 1)/0.07) = ~$172,391. Not advice; buy the coffee if you love it.",
+ "lines": [
+  {
+   "text": "Your coffee costs a fortune.",
+   "caps": "YOUR *COFFEE* COSTS A FORTUNE.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a coffee cup next to a jar with a ? ring and a red $5 tag; pop 0.4 s tag stamps, 1.2 s ring"
+  },
+  {
+   "text": "Not the coffee itself. What the money could become.",
+   "caps": "NOT THE COFFEE ITSELF.|WHAT THE MONEY COULD *BECOME*.",
+   "gap": 0.3,
+   "picture": "cup turns into coins that flow into a jar"
+  },
+  {
+   "text": "Five dollars a day doesn't feel like anything, so nobody ever counts it.",
+   "caps": "*FIVE* DOLLARS A DAY|DOESN'T FEEL LIKE ANYTHING,|SO NOBODY EVER COUNTS IT.",
+   "gap": 0.3,
+   "picture": "tiny $5 coin on a grey table, grey pawns shrug"
+  },
+  {
+   "text": "But five dollars a day is eighteen hundred and twenty five dollars a year.",
+   "caps": "BUT FIVE DOLLARS A|DAY IS *EIGHTEEN* HUNDRED|AND TWENTY FIVE DOLLARS|A YEAR.",
+   "gap": 0.55,
+   "picture": "calendar year, coin stack counter rolls to 1,825"
+  },
+  {
+   "text": "And honestly, that's fine. A good coffee is a small joy.",
+   "caps": "AND HONESTLY,|THAT'S FINE.|A GOOD COFFEE IS|A SMALL *JOY*.",
+   "gap": 0.3,
+   "picture": "cup with a heart steam, tag THAT'S FINE"
+  },
+  {
+   "text": "Now imagine someone who invests that same money every year instead.",
+   "caps": "NOW IMAGINE SOMEONE WHO|*INVESTS* THAT SAME MONEY|EVERY YEAR INSTEAD.",
+   "gap": 0.3,
+   "picture": "coin stack drops into a growing jar each year"
+  },
+  {
+   "text": "At a seven percent average return, after ten years, that's about twenty five thousand dollars.",
+   "caps": "AT A SEVEN PERCENT|AVERAGE RETURN,|AFTER TEN YEARS,|THAT'S ABOUT *TWENTY* FIVE|THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "jar counter rolls to 25,215, ring"
+  },
+  {
+   "text": "After twenty years, it's about seventy five thousand.",
+   "caps": "AFTER *TWENTY* YEARS,|IT'S ABOUT SEVENTY FIVE THOUSAND.",
+   "gap": 0.3,
+   "picture": "jar grows bigger, counter 74,800"
+  },
+  {
+   "text": "After thirty years, it's about one hundred and seventy two thousand dollars.",
+   "caps": "AFTER *THIRTY* YEARS,|IT'S ABOUT ONE HUNDRED|AND SEVENTY TWO THOUSAND DOLLARS.",
+   "gap": 0.55,
+   "picture": "jar overflows, counter rolls to 172,391"
+  },
+  {
+   "text": "That's more than the price of many cars, from one habit you never even noticed.",
+   "caps": "THAT'S MORE THAN THE|PRICE OF MANY CARS,|FROM ONE HABIT YOU|NEVER EVEN *NOTICED*.",
+   "gap": 0.3,
+   "picture": "a car icon appears beside the jar, smaller than the pile"
+  },
+  {
+   "text": "The small things you do every day are the biggest decisions you make.",
+   "caps": "THE SMALL THINGS YOU|DO EVERY DAY ARE|THE *BIGGEST* DECISIONS YOU MAKE.",
+   "gap": 0.55,
+   "picture": "small daily coin drops merge into a huge pile",
+   "punch": true
+  },
+  {
+   "text": "You don't have to give up coffee. Just pick one daily habit and put the money to work.",
+   "caps": "YOU DON'T HAVE TO|GIVE UP COFFEE.|JUST PICK ONE DAILY|*HABIT* AND PUT THE|MONEY TO WORK.",
+   "gap": 0.3,
+   "picture": "YOU picks one coin from a row of daily coin icons and drops it in the jar"
+  },
+  {
+   "text": "Do the maths before you swipe, and tomorrow's coffee might be a year of freedom.",
+   "caps": "DO THE MATHS BEFORE|YOU SWIPE,|AND TOMORROW'S COFFEE MIGHT|BE A YEAR OF *FREEDOM*.",
+   "gap": 0.3,
+   "picture": "calendar year with a glowing open door"
+  },
+  {
+   "text": "Your coffee costs a fortune, only if you never invest the change.",
+   "caps": "YOUR COFFEE COSTS A FORTUNE,|ONLY IF YOU NEVER|INVEST THE *CHANGE*.",
+   "gap": 0.15,
+   "picture": "back to the opening: cup, jar and tag, YOU taps the cup, coins go to the jar, ring"
+  }
+ ]
+}

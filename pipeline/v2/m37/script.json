@@ -1,0 +1,89 @@
+{
+ "id": "m37",
+ "title": "Your phone is winning",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Destroy it All / YUJI! (Slowed) (Ryutqc & NORWXXD REAPER & SMAIL)",
+ "backup": "two faced (purc)",
+ "caption": "How to stop scrolling: your phone is winning. Take your hours back. #screentime #phoneaddiction #discipline #mindset #fyp",
+ "facts": "Illustrative maths: 3 hours/day x 365 = 1,095 hours/year = ~45.6 days. 1 hour/day x 365 = 365 hours = ~9.1 forty-hour work weeks (365/40). Not a statistic about anyone's real usage.",
+ "lines": [
+  {
+   "text": "Your phone is winning.",
+   "caps": "YOUR PHONE IS *WINNING*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU facing a giant glowing phone with a score tag PHONE 1 · YOU 0 and a ? ring; pop 0.4 s score flips, 1.2 s ring"
+  },
+  {
+   "text": "Say you spend three hours a day on it.",
+   "caps": "SAY YOU SPEND *THREE*|HOURS A DAY ON IT.",
+   "gap": 0.3,
+   "picture": "a clock with 3 hours lit up beside a phone"
+  },
+  {
+   "text": "Three hours a day is over a thousand hours a year.",
+   "caps": "THREE HOURS A DAY|IS OVER A *THOUSAND*|HOURS A YEAR.",
+   "gap": 0.3,
+   "picture": "calendar year, hour counter rolls to 1,095"
+  },
+  {
+   "text": "That's forty five full days. Gone.",
+   "caps": "THAT'S *FORTY* FIVE FULL DAYS.|GONE.",
+   "gap": 0.3,
+   "picture": "forty five calendar squares turn dark"
+  },
+  {
+   "text": "And that's fine. You deserve to relax.",
+   "caps": "AND THAT'S FINE.|YOU DESERVE TO *RELAX*.",
+   "gap": 0.3,
+   "picture": "sofa with a soft glow, tag THAT'S FINE"
+  },
+  {
+   "text": "But nobody built that app to help you relax.",
+   "caps": "BUT NOBODY *BUILT* THAT|APP TO HELP YOU RELAX.",
+   "gap": 0.3,
+   "picture": "app icon with a hook and a coin on a fishing line"
+  },
+  {
+   "text": "Whole teams of engineers are paid to keep you scrolling.",
+   "caps": "WHOLE TEAMS OF ENGINEERS|ARE *PAID* TO KEEP|YOU SCROLLING.",
+   "gap": 0.3,
+   "picture": "grey pawns at desks pull a thread toward YOU's phone"
+  },
+  {
+   "text": "Every swipe is a tiny win for them, and a tiny loss for you.",
+   "caps": "EVERY SWIPE IS A|TINY WIN FOR THEM,|AND A TINY *LOSS*|FOR YOU.",
+   "gap": 0.4,
+   "picture": "score ticks: PHONE +1, YOU -1, repeating"
+  },
+  {
+   "text": "One hour back a day is three hundred and sixty five hours a year.",
+   "caps": "ONE *HOUR* BACK A|DAY IS THREE HUNDRED|AND SIXTY FIVE HOURS|A YEAR.",
+   "gap": 0.3,
+   "picture": "one clock segment peels off and joins a pile of 365"
+  },
+  {
+   "text": "That's nine full work weeks to build something real.",
+   "caps": "THAT'S NINE FULL WORK|WEEKS TO *BUILD* SOMETHING REAL.",
+   "gap": 0.55,
+   "picture": "nine calendar weeks glow beside a laptop and a small shop",
+   "punch": true
+  },
+  {
+   "text": "So tonight, put your phone in another room and see what happens.",
+   "caps": "SO TONIGHT,|PUT YOUR PHONE IN|ANOTHER *ROOM* AND SEE|WHAT HAPPENS.",
+   "gap": 0.3,
+   "picture": "phone placed behind a door icon, YOU sits with a book"
+  },
+  {
+   "text": "Your phone is winning. Take your hours back.",
+   "caps": "YOUR PHONE IS *WINNING*.|TAKE YOUR HOURS BACK.",
+   "gap": 0.15,
+   "picture": "back to the opening: score flips to YOU 1 · PHONE 0, ring"
+  }
+ ]
+}

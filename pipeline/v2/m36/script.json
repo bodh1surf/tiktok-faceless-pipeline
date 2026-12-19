@@ -1,0 +1,89 @@
+{
+ "id": "m36",
+ "title": "Stop waiting for motivation",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "THE NIGHT - Slowed (nevermore)",
+ "caption": "How to get motivated when you don't feel like it: stop waiting for motivation. #motivation #discipline #mindset #selfimprovement #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Stop waiting for motivation.",
+   "caps": "STOP WAITING FOR *MOTIVATION*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU sitting next to an empty battery icon marked MOTIVATION 0% with a ✕; pop 0.4 s battery blinks, 1.2 s ring"
+  },
+  {
+   "text": "It's not coming. Nobody wakes up excited to do hard things, not even the people you admire.",
+   "caps": "IT'S NOT COMING.|NOBODY WAKES UP *EXCITED*|TO DO HARD THINGS,|NOT EVEN THE PEOPLE|YOU ADMIRE.",
+   "gap": 0.3,
+   "picture": "grey pawns yawning in beds, alarm clocks ringing"
+  },
+  {
+   "text": "You think the people ahead of you feel ready every morning.",
+   "caps": "YOU THINK THE PEOPLE|AHEAD OF YOU FEEL|*READY* EVERY MORNING.",
+   "gap": 0.3,
+   "picture": "a glowing pawn on a podium with a READY tag crossed ✕"
+  },
+  {
+   "text": "They don't. They just do it anyway.",
+   "caps": "THEY DON'T.|THEY JUST DO IT *ANYWAY*.",
+   "gap": 0.3,
+   "picture": "the same pawn yawns and still laces his shoes"
+  },
+  {
+   "text": "And that's fine. Waiting feels safe.",
+   "caps": "AND THAT'S FINE.|WAITING FEELS *SAFE*.",
+   "gap": 0.3,
+   "picture": "sofa with a safe lock icon, tag THAT'S FINE"
+  },
+  {
+   "text": "But safe is how a whole year disappears.",
+   "caps": "BUT SAFE IS HOW|A WHOLE *YEAR* DISAPPEARS.",
+   "gap": 0.3,
+   "picture": "calendar pages peel away one by one"
+  },
+  {
+   "text": "Motivation is a result, not a starting point.",
+   "caps": "MOTIVATION IS A *RESULT*,|NOT A STARTING POINT.",
+   "gap": 0.3,
+   "picture": "arrow ACTION → MOTIVATION lights up, reversed arrow crossed ✕"
+  },
+  {
+   "text": "You lace your shoes. You walk out the door. Then the feeling shows up.",
+   "caps": "YOU LACE YOUR SHOES.|YOU WALK OUT THE DOOR.|THEN THE *FEELING* SHOWS UP.",
+   "gap": 0.4,
+   "picture": "shoes, door, then a flame icon appears above YOU"
+  },
+  {
+   "text": "Five minutes of action beats five months of planning.",
+   "caps": "FIVE MINUTES OF *ACTION*|BEATS FIVE MONTHS OF PLANNING.",
+   "gap": 0.3,
+   "picture": "tiny 5 MIN bar outgrows a long PLANNING bar"
+  },
+  {
+   "text": "Action comes first. Motivation is the receipt.",
+   "caps": "ACTION COMES FIRST.|MOTIVATION IS THE *RECEIPT*.",
+   "gap": 0.55,
+   "picture": "a receipt printing out under a glowing START button",
+   "punch": true
+  },
+  {
+   "text": "So don't wait to feel like it. Just begin badly, and keep going.",
+   "caps": "SO DON'T WAIT TO|FEEL LIKE IT.|JUST BEGIN *BADLY*,|AND KEEP GOING.",
+   "gap": 0.3,
+   "picture": "YOU takes a wobbly first step, the battery icon charges"
+  },
+  {
+   "text": "Stop waiting for motivation. Become the reason it shows up.",
+   "caps": "STOP WAITING FOR *MOTIVATION*.|BECOME THE REASON IT|SHOWS UP.",
+   "gap": 0.15,
+   "picture": "back to the opening: battery now full, YOU walks away, ring"
+  }
+ ]
+}

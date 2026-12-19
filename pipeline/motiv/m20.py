@@ -22,9 +22,10 @@ def stall(x, u, a=1.0, broken=0.0):
 def s0(t):
     pawn(560, FLOOR, 370, 'you', 1)
     stamp('A+', 800, 330, t, -0.5, BLUE_L, 48)
-    k, a = pop(t, 0.4)
-    with at(1250, 400, 1.8 * k): wallet(1250, 400, 1.0, a)
-    text('EMPTY', 1250, 540, 34, WHITE, a, 0.12)
+    k, a = pop(t, -0.3)
+    g = 1.4 + 0.5 * eo(seg(t, 0.4, 0.65))
+    with at(1250, 400, g * k): wallet(1250, 400, 1.0, a)
+    text('EMPTY', 1250, 550, 40, WHITE, a, 0.12)
     ring(560, FLOOR - 185, 210, t, 1.2)
 
 def s1(t):
@@ -45,14 +46,17 @@ def s2(t):
     pill('WAITING', 1150, 520, t, ts, 30, WHITE)
 
 def s3(t):
-    pawn(460, FLOOR, 330, 'you', 1)
-    labs = ['IDEA', 'TIMING', 'NOBODY LAUGHS']
-    for i, w in enumerate(('perfect', 'right', 'laugh')):
-        t0 = wt(3, w) - 0.15; k, a = pop(t, t0); y = 270 + 130 * i
-        with at(900, y, k):
-            line([(860, y - 35), (930, y - 35), (930, y + 35), (860, y + 35)], WHITE, a, 4, close=True)
-            text(labs[i], 980, y, 32, WHITE, a, 0.1, anchor='l')
-            qmark(895, y, 50, a * (0.5 + 0.5 * math.sin(t * 5 + i)))
+    pawn(400, FLOOR, 330, 'you', 1, hdx=6 * math.sin(t * 2))
+    startline(580)
+    with at(1450, 440, 1.2): hourglass(1450, 440, 1)
+    pill('WAITING', 1450, 570, t, -9, 30, WHITE)
+    labs = ['IDEA PERFECT', 'TIMING RIGHT', 'NOBODY LAUGHS']
+    for i in range(3):
+        t0 = wt(3, 'sure', i) - 0.1; k, a = pop(t, t0); y = 290 + 110 * i
+        with at(760, y, k):
+            line([(730, y - 32), (790, y - 32), (790, y + 32), (730, y + 32)], WHITE, a, 4, close=True)
+            text(labs[i], 830, y, 36, WHITE, a, 0.1, anchor='l')
+            qmark(760, y, 44, a * (0.6 + 0.4 * math.sin(t * 5 + i)))
 
 def s4(t):
     tb = wt(4, 'business')

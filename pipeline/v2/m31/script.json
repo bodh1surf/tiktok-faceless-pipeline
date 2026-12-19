@@ -15,68 +15,68 @@
   {
    "text": "You're paying for apps you forgot.",
    "caps": "YOU'RE PAYING FOR APPS|YOU *FORGOT*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "frame 0: cyan YOU with a phone, six app icons around it each with a red $ and ✕; pop 0.4 s a coin drains out, 1.2 s counter starts"
   },
   {
    "text": "A streaming app you watched once. A gym you never go to. A free trial you meant to cancel, three months ago.",
    "caps": "A STREAMING APP YOU|WATCHED ONCE.|A GYM YOU NEVER|GO TO.|A FREE *TRIAL* YOU|MEANT TO CANCEL,|THREE MONTHS AGO.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "icons pop: TV, dumbbell, gift box with a clock"
   },
   {
    "text": "Fifteen dollars each. On its own, that doesn't feel like much, so you never check.",
    "caps": "*FIFTEEN* DOLLARS EACH.|ON ITS OWN,|THAT DOESN'T FEEL LIKE MUCH,|SO YOU NEVER CHECK.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "price tag $15 on each icon"
   },
   {
    "text": "But add them up. Six of them is ninety dollars, every single month, on autopay.",
    "caps": "BUT ADD THEM UP.|SIX OF THEM IS|*NINETY* DOLLARS,|EVERY SINGLE MONTH,|ON AUTOPAY.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "six tags add up: counter rolls to $90"
   },
   {
    "text": "That's over a thousand dollars a year. One thousand and eighty, to be exact.",
    "caps": "THAT'S OVER A *THOUSAND*|DOLLARS A YEAR.|ONE *THOUSAND* AND EIGHTY,|TO BE EXACT.",
-   "gap": 0.55,
+   "gap": 0.5,
    "picture": "calendar year, counter rolls to $1,080, ring"
   },
   {
    "text": "Gone on things you don't even open, while you tell yourself you can't afford to invest.",
    "caps": "*GONE* ON THINGS YOU|DON'T EVEN OPEN,|WHILE YOU TELL YOURSELF|YOU CAN'T AFFORD TO INVEST.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "coins fall through a hole in the phone"
   },
   {
    "text": "Now imagine you cancel all six tonight, and invest that same ninety dollars a month instead.",
    "caps": "NOW IMAGINE YOU CANCEL|ALL SIX TONIGHT,|AND *INVEST* THAT SAME|NINETY DOLLARS A MONTH INSTEAD.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "YOU taps ✕ on each icon; coins flow into a jar"
   },
   {
    "text": "At a seven percent average return, after ten years, that's about fifteen thousand dollars. After twenty, over forty four thousand.",
    "caps": "AT A SEVEN PERCENT|AVERAGE RETURN,|AFTER TEN YEARS,|THAT'S ABOUT *FIFTEEN* THOUSAND DOLLARS.|AFTER TWENTY,|OVER FORTY FOUR THOUSAND.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "jar fills, counter rolls to $14,922"
   },
   {
    "text": "All from apps you forgot you even had.",
    "caps": "ALL FROM APPS YOU|*FORGOT* YOU EVEN HAD.",
-   "gap": 0.3,
+   "gap": 0.58,
    "picture": "the six faded icons beside the full jar"
   },
   {
    "text": "Companies don't make their money when you use it. They make it when you forget it.",
    "caps": "COMPANIES DON'T MAKE THEIR|MONEY WHEN YOU USE IT.|THEY MAKE IT WHEN|YOU *FORGET* IT.",
-   "gap": 0.55,
+   "gap": 0.58,
    "picture": "grey company building with a funnel of coins from sleeping pawns",
    "punch": true
   },
   {
    "text": "So open your bank app tonight. Scroll back three months. Check every charge that repeats.",
    "caps": "SO OPEN YOUR BANK|APP *TONIGHT*.|SCROLL BACK THREE MONTHS.|CHECK EVERY CHARGE THAT REPEATS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "bank app list with highlighted lines"
   },
   {

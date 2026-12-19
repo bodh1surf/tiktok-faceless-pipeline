@@ -1,0 +1,89 @@
+{
+ "id": "m47",
+ "title": "Open a book tonight",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "How to build a reading habit: ten pages a day is twelve books a year. #reading #books #habits #selfimprovement #fyp",
+ "facts": "Illustrative maths: 10 pages/day x 365 = 3,650 pages/year = ~12 books of 300 pages (3,650/300 = 12.2); over 5 years = ~61 books (about sixty).",
+ "lines": [
+  {
+   "text": "Open a book tonight.",
+   "caps": "OPEN A *BOOK* TONIGHT.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a closed glowing book with a 10 PAGES tag and a dusty shelf behind him, ? ring; pop 0.4 s book opens, 1.2 s ring"
+  },
+  {
+   "text": "Not a whole book. Just ten pages.",
+   "caps": "NOT A WHOLE BOOK.|JUST *TEN* PAGES.",
+   "gap": 0.3,
+   "picture": "book with 10 pages highlighted"
+  },
+  {
+   "text": "Ten pages a day is three thousand six hundred and fifty pages a year.",
+   "caps": "TEN PAGES A DAY|IS *THREE* THOUSAND SIX|HUNDRED AND FIFTY PAGES|A YEAR.",
+   "gap": 0.3,
+   "picture": "daily tick calendar, page counter rolls to 3,650"
+  },
+  {
+   "text": "That's about twelve books, if each one is three hundred pages.",
+   "caps": "THAT'S ABOUT *TWELVE* BOOKS,|IF EACH ONE IS|THREE HUNDRED PAGES.",
+   "gap": 0.3,
+   "picture": "twelve books stack up"
+  },
+  {
+   "text": "And that's fine if you've never been a reader. Everybody starts at zero.",
+   "caps": "AND THAT'S FINE IF|YOU'VE NEVER BEEN A READER.|EVERYBODY STARTS AT *ZERO*.",
+   "gap": 0.3,
+   "picture": "empty shelf with a 0 counter, tag THAT'S FINE"
+  },
+  {
+   "text": "Imagine someone who does it for five years.",
+   "caps": "IMAGINE SOMEONE WHO DOES|IT FOR *FIVE* YEARS.",
+   "gap": 0.3,
+   "picture": "five year calendar pages flip fast"
+  },
+  {
+   "text": "That's sixty books. On money, people, health, how the world works.",
+   "caps": "THAT'S *SIXTY* BOOKS.|ON MONEY, PEOPLE, HEALTH,|HOW THE WORLD WORKS.",
+   "gap": 0.3,
+   "picture": "shelf fills to sixty books with small topic icons"
+  },
+  {
+   "text": "Plenty of people finish school and never finish another book.",
+   "caps": "PLENTY OF PEOPLE *FINISH*|SCHOOL AND NEVER *FINISH*|ANOTHER BOOK.",
+   "gap": 0.3,
+   "picture": "grey pawns throw graduation caps and walk away from a book"
+  },
+  {
+   "text": "So sixty books is an unfair advantage, hiding in plain sight.",
+   "caps": "SO SIXTY BOOKS IS|AN *UNFAIR* ADVANTAGE,|HIDING IN PLAIN SIGHT.",
+   "gap": 0.3,
+   "picture": "YOU with a tall glowing book stack beside grey pawns"
+  },
+  {
+   "text": "Ten pages is small enough to do tonight and big enough to change you.",
+   "caps": "TEN PAGES IS SMALL|ENOUGH TO DO TONIGHT|AND BIG ENOUGH TO|*CHANGE* YOU.",
+   "gap": 0.55,
+   "picture": "a tiny page grows into a huge glowing door",
+   "punch": true
+  },
+  {
+   "text": "No app. No plan. A book and a lamp.",
+   "caps": "NO APP.|NO PLAN.|A BOOK AND A *LAMP*.",
+   "gap": 0.3,
+   "picture": "book and desk lamp, soft circle of light"
+  },
+  {
+   "text": "Open a book tonight. Ten pages. That's it.",
+   "caps": "OPEN A BOOK *TONIGHT*.|TEN PAGES.|THAT'S IT.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU opens the book, the shelf glows, ring"
+  }
+ ]
+}

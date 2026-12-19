@@ -1,0 +1,95 @@
+{
+ "id": "m46",
+ "title": "Do it tired",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "THE NIGHT - Slowed (nevermore)",
+ "backup": "two faced (purc)",
+ "caption": "How to stay consistent when you're exhausted: do it tired. #discipline #motivation #consistency #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Do it tired.",
+   "caps": "DO IT *TIRED*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU with drooping posture beside a glowing laptop, a 0% battery tag and a ? ring; pop 0.4 s battery blinks, 1.2 s ring"
+  },
+  {
+   "text": "You'll never feel rested enough to start.",
+   "caps": "YOU'LL NEVER FEEL *RESTED*|ENOUGH TO START.",
+   "gap": 0.3,
+   "picture": "a full-battery icon always one step out of reach"
+  },
+  {
+   "text": "Work, school, family. There's always a reason you're exhausted.",
+   "caps": "WORK, SCHOOL, FAMILY.|THERE'S ALWAYS A REASON|YOU'RE *EXHAUSTED*.",
+   "gap": 0.3,
+   "picture": "three icons pile onto YOU's shoulders: briefcase, book, house"
+  },
+  {
+   "text": "And that's fine. Being tired is real.",
+   "caps": "AND THAT'S FINE.|BEING TIRED IS *REAL*.",
+   "gap": 0.3,
+   "picture": "tag THAT'S FINE, a yawning face"
+  },
+  {
+   "text": "But your dream doesn't care how you slept.",
+   "caps": "BUT YOUR *DREAM* DOESN'T|CARE HOW YOU SLEPT.",
+   "gap": 0.3,
+   "picture": "a glowing star waits unmoved above a bed"
+  },
+  {
+   "text": "The people you envy aren't less tired than you.",
+   "caps": "THE PEOPLE YOU *ENVY*|AREN'T LESS TIRED THAN YOU.",
+   "gap": 0.3,
+   "picture": "a podium pawn with dark circles under his eyes"
+  },
+  {
+   "text": "They trained after the long shift. They wrote after the long, dull day.",
+   "caps": "THEY *TRAINED* AFTER THE|LONG SHIFT.|THEY WROTE AFTER THE LONG,|DULL DAY.",
+   "gap": 0.3,
+   "picture": "dumbbell, laptop, clock showing 10 PM"
+  },
+  {
+   "text": "They did twenty minutes when they wanted to do none.",
+   "caps": "THEY DID *TWENTY* MINUTES|WHEN THEY WANTED TO|DO NONE.",
+   "gap": 0.3,
+   "picture": "timer 20:00 over a glowing START"
+  },
+  {
+   "text": "Twenty minutes tired is still twenty minutes closer.",
+   "caps": "TWENTY MINUTES TIRED IS|STILL TWENTY MINUTES *CLOSER*.",
+   "gap": 0.3,
+   "picture": "path with 20 MIN step lighting, finish line nearer"
+  },
+  {
+   "text": "Tired is a feeling. Quitting is a choice.",
+   "caps": "TIRED IS A FEELING.|QUITTING IS A *CHOICE*.",
+   "gap": 0.55,
+   "picture": "two cards: FEELING grey, CHOICE glowing",
+   "punch": true
+  },
+  {
+   "text": "So tonight, when the couch calls, do one small thing first, before you sit down.",
+   "caps": "SO TONIGHT,|WHEN THE *COUCH* CALLS,|DO ONE SMALL THING FIRST,|BEFORE YOU SIT DOWN.",
+   "gap": 0.3,
+   "picture": "couch icon with a speech bubble, YOU does one small task"
+  },
+  {
+   "text": "Then rest. You'll have earned it.",
+   "caps": "THEN REST.|YOU'LL HAVE *EARNED* IT.",
+   "gap": 0.3,
+   "picture": "YOU relaxes under a soft lamp, glow around him"
+  },
+  {
+   "text": "Do it tired.",
+   "caps": "DO IT *TIRED*.",
+   "gap": 0.15,
+   "picture": "back to the opening: the laptop now open, battery 100%, ring"
+  }
+ ]
+}

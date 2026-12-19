@@ -1,0 +1,107 @@
+{
+ "id": "m43",
+ "title": "Your bank pays you nothing",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Is your savings account rate too low? A 4% account can double what 0.5% gives you. #savings #money #personalfinance #banking #fyp",
+ "facts": "Illustrative rates: $10,000 at 0.5%/yr compounded yearly = $10,511 after 10 y, $11,049 after 20 y; at 4%/yr = $14,802 after 10 y, $21,911 after 20 y. Difference after 10 y ~$4,291. Rates change; both are insured-deposit style accounts in the example. Not advice.",
+ "lines": [
+  {
+   "text": "Your bank pays you nothing.",
+   "caps": "YOUR *BANK* PAYS YOU NOTHING.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a savings book with 0.5% in red and a grey bank building with a shrugging pawn; ? ring; pop 0.4 s 0.5% flashes, 1.2 s ring"
+  },
+  {
+   "text": "That sounds dramatic, but go and look at the actual rate on your savings account.",
+   "caps": "THAT SOUNDS DRAMATIC,|BUT GO AND LOOK|AT THE ACTUAL *RATE*|ON YOUR SAVINGS ACCOUNT.",
+   "gap": 0.3,
+   "picture": "phone screen with a savings app, percent field circled"
+  },
+  {
+   "text": "Say it pays half a percent a year.",
+   "caps": "SAY IT PAYS *HALF*|A PERCENT A YEAR.",
+   "gap": 0.3,
+   "picture": "0.5% sign on a bank building, tiny coin drops"
+  },
+  {
+   "text": "That feels like free money for doing nothing. So you leave it there, year after year.",
+   "caps": "THAT FEELS LIKE FREE|MONEY FOR DOING NOTHING.|SO YOU *LEAVE* IT THERE,|YEAR AFTER YEAR.",
+   "gap": 0.3,
+   "picture": "jar sits still on a shelf while calendar pages flip"
+  },
+  {
+   "text": "And that's fine. It's safe, and it's easy.",
+   "caps": "AND THAT'S FINE.|IT'S SAFE,|AND IT'S *EASY*.",
+   "gap": 0.3,
+   "picture": "padlock and a tick, tag THAT'S FINE"
+  },
+  {
+   "text": "Now imagine someone with the same ten thousand dollars, in an online savings account paying four percent.",
+   "caps": "NOW IMAGINE SOMEONE WITH|THE SAME TEN THOUSAND DOLLARS,|IN AN ONLINE SAVINGS|ACCOUNT PAYING *FOUR* PERCENT.",
+   "gap": 0.3,
+   "picture": "second jar with a 4% sign on a laptop"
+  },
+  {
+   "text": "After ten years, you have about ten thousand five hundred dollars. They have about fourteen thousand eight hundred.",
+   "caps": "AFTER TEN YEARS,|YOU HAVE ABOUT TEN|THOUSAND FIVE HUNDRED DOLLARS.|THEY HAVE ABOUT *FOURTEEN*|THOUSAND EIGHT HUNDRED.",
+   "gap": 0.4,
+   "picture": "two jar counters: 10,511 vs 14,802"
+  },
+  {
+   "text": "That's over four thousand dollars more, for moving the money once.",
+   "caps": "THAT'S OVER FOUR THOUSAND|DOLLARS MORE,|FOR *MOVING* THE MONEY ONCE.",
+   "gap": 0.3,
+   "picture": "gap fills white between the jars, an arrow moves coins across"
+  },
+  {
+   "text": "After twenty years, the gap is bigger.",
+   "caps": "AFTER TWENTY YEARS,|THE *GAP* IS BIGGER.",
+   "gap": 0.4,
+   "picture": "timeline extends, the gap widens"
+  },
+  {
+   "text": "You have about eleven thousand. They have about twenty two thousand.",
+   "caps": "YOU HAVE ABOUT ELEVEN THOUSAND.|THEY HAVE ABOUT *TWENTY*|TWO THOUSAND.",
+   "gap": 0.3,
+   "picture": "counters 11,049 vs 21,911"
+  },
+  {
+   "text": "Double the money, from the same kind of safe account.",
+   "caps": "*DOUBLE* THE MONEY,|FROM THE SAME KIND|OF SAFE ACCOUNT.",
+   "gap": 0.3,
+   "picture": "the second jar doubles the first, ring"
+  },
+  {
+   "text": "Loyalty to a bank that pays you nothing is just a donation.",
+   "caps": "LOYALTY TO A BANK|THAT PAYS YOU NOTHING|IS JUST A *DONATION*.",
+   "gap": 0.55,
+   "picture": "a coin drops into a donation box on a bank building",
+   "punch": true
+  },
+  {
+   "text": "So check your rate this week. Compare it with an online savings account.",
+   "caps": "SO CHECK YOUR RATE|THIS WEEK.|*COMPARE* IT WITH AN|ONLINE SAVINGS ACCOUNT.",
+   "gap": 0.3,
+   "picture": "two rate cards side by side, a tick on the higher one"
+  },
+  {
+   "text": "Moving your money takes one evening. Staying costs thousands.",
+   "caps": "MOVING YOUR MONEY TAKES|ONE EVENING.|STAYING COSTS *THOUSANDS*.",
+   "gap": 0.3,
+   "picture": "evening moon icon vs a pile of lost coins"
+  },
+  {
+   "text": "Your bank pays you nothing. Make it pay you more.",
+   "caps": "YOUR BANK PAYS YOU NOTHING.|MAKE IT PAY YOU *MORE*.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU switches the savings book to 4%, ring"
+  }
+ ]
+}

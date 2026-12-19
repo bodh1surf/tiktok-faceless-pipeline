@@ -1,0 +1,113 @@
+{
+ "id": "m44",
+ "title": "Your money is quietly shrinking",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "How inflation shrinks your savings: $50,000 in a drawer buys about $28,000 of stuff in 20 years. #inflation #money #investing #savings #fyp",
+ "facts": "Illustrative: 3%/yr inflation. After 20 y prices x 1.03^20 = 1.806 (almost double). $50,000 / 1.806 = ~$27,684 of today's buying power (~$28,000), a loss of ~44% (nearly half). A $4 coffee x 1.806 = ~$7.22. Inflation varies by year and country; not advice.",
+ "lines": [
+  {
+   "text": "Your money is quietly shrinking.",
+   "caps": "YOUR MONEY IS *QUIETLY* SHRINKING.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a cash stack that is visibly shrinking with a down arrow and a ? ring; pop 0.4 s stack shrinks, 1.2 s ring"
+  },
+  {
+   "text": "The number in your account stays the same. What it buys doesn't.",
+   "caps": "THE NUMBER IN YOUR|ACCOUNT STAYS THE SAME.|WHAT IT *BUYS* DOESN'T.",
+   "gap": 0.3,
+   "picture": "balance card steady at 50,000, a shopping basket slowly emptying"
+  },
+  {
+   "text": "Prices rise a little every year, almost everywhere. That's called inflation.",
+   "caps": "PRICES RISE A LITTLE|EVERY YEAR,|ALMOST EVERYWHERE.|THAT'S CALLED *INFLATION*.",
+   "gap": 0.3,
+   "picture": "price tags on shelf items tick up one by one"
+  },
+  {
+   "text": "Say it's three percent a year. That sounds tiny.",
+   "caps": "SAY IT'S *THREE* PERCENT|A YEAR.|THAT SOUNDS TINY.",
+   "gap": 0.3,
+   "picture": "3% tag, grey pawns shrug"
+  },
+  {
+   "text": "A coffee that costs four dollars today costs about seven dollars in twenty years.",
+   "caps": "A *COFFEE* THAT COSTS|FOUR DOLLARS TODAY COSTS|ABOUT SEVEN DOLLARS IN|TWENTY YEARS.",
+   "gap": 0.3,
+   "picture": "coffee cup, price tag 4 rolls to 7"
+  },
+  {
+   "text": "And honestly, that's fine. Three percent barely changes a week.",
+   "caps": "AND HONESTLY,|THAT'S FINE.|THREE PERCENT *BARELY* CHANGES|A WEEK.",
+   "gap": 0.3,
+   "picture": "one week calendar, tag THAT'S FINE"
+  },
+  {
+   "text": "But imagine someone who puts fifty thousand dollars in a drawer and forgets it.",
+   "caps": "BUT IMAGINE SOMEONE WHO|PUTS FIFTY THOUSAND DOLLARS|IN A *DRAWER* AND|FORGETS IT.",
+   "gap": 0.3,
+   "picture": "cash stack goes into a drawer that slides shut"
+  },
+  {
+   "text": "After twenty years, they still have fifty thousand dollars.",
+   "caps": "AFTER TWENTY YEARS,|THEY *STILL* HAVE FIFTY|THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "drawer opens, same 50,000 inside"
+  },
+  {
+   "text": "But prices are almost double what they were.",
+   "caps": "BUT PRICES ARE ALMOST|*DOUBLE* WHAT THEY WERE.",
+   "gap": 0.4,
+   "picture": "price tags doubled on shelf items"
+  },
+  {
+   "text": "Those fifty thousand dollars now buy what about twenty eight thousand bought back then.",
+   "caps": "THOSE FIFTY THOUSAND DOLLARS|NOW BUY WHAT ABOUT|*TWENTY* EIGHT THOUSAND BOUGHT|BACK THEN.",
+   "gap": 0.3,
+   "picture": "the cash stack is cut down to 28,000 beside a full basket"
+  },
+  {
+   "text": "They didn't spend a cent. And they lost nearly half.",
+   "caps": "THEY DIDN'T SPEND A CENT.|AND THEY LOST NEARLY *HALF*.",
+   "gap": 0.55,
+   "picture": "the stack halves with a red bite taken out"
+  },
+  {
+   "text": "Doing nothing with money is the same as losing it slowly.",
+   "caps": "DOING NOTHING WITH MONEY|IS THE SAME AS|LOSING IT *SLOWLY*.",
+   "gap": 0.55,
+   "picture": "snail walks away carrying coins",
+   "punch": true
+  },
+  {
+   "text": "So your savings need to grow faster than prices do.",
+   "caps": "SO YOUR SAVINGS NEED|TO GROW *FASTER* THAN|PRICES DO.",
+   "gap": 0.3,
+   "picture": "two lines race: PRICES slower, YOUR MONEY rising above it"
+  },
+  {
+   "text": "That's why people invest, even a small amount, even in boring index funds.",
+   "caps": "THAT'S WHY PEOPLE *INVEST*,|EVEN A SMALL AMOUNT,|EVEN IN BORING INDEX FUNDS.",
+   "gap": 0.3,
+   "picture": "coin drops into a jar linked to an index chart"
+  },
+  {
+   "text": "You don't need to be an expert. You just need to not stand still.",
+   "caps": "YOU DON'T NEED TO|BE AN *EXPERT*.|YOU JUST NEED TO|NOT STAND STILL.",
+   "gap": 0.3,
+   "picture": "YOU steps forward on a moving walkway"
+  },
+  {
+   "text": "Your money is quietly shrinking. Give it somewhere to grow.",
+   "caps": "YOUR MONEY IS QUIETLY SHRINKING.|GIVE IT SOMEWHERE TO *GROW*.",
+   "gap": 0.15,
+   "picture": "back to the opening: the stack moves from the drawer to a growing jar, ring"
+  }
+ ]
+}

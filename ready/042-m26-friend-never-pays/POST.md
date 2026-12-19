@@ -1,5 +1,5 @@
 # POST m26: The friend who never pays  (NO. 42)
-Status: **READY**  ·  Target slot: **Sat 2 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Sat 2 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

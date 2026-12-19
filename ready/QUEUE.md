@@ -25,3 +25,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 37 | m21 | Find yourself before you find your soulmate | Thu 31 Dec 2026 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/037-m21-find-yourself-first/POST.md` |
 | 38 | m22 | Stop caring what they think | Thu 31 Dec 2026 23:00 | METAMORPHOSIS - INTERWORLD (-12 dB) | READY | `ready/038-m22-stop-caring/POST.md` |
 | 39 | m23 | The friend who always says next time | Fri 1 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-20 dB) | READY | `ready/039-m23-next-time/POST.md` |
+| 40 | m24 | The choice is yours | Fri 1 Jan 2027 23:00 (2nd slot; m23 at 17:00) | Memory Reboot - VØJ & Narvent (-12 dB) | READY | `ready/040-m24-choice-is-yours/POST.md` |

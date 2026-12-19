@@ -4,11 +4,11 @@ from mkit import *
 def nos(t, t0, t1, n_to):
     return int(n_to * eo(seg(t, t0, t1)))
 
-def stair(x0, n, a=1.0, w=110, h=55):
+def stair(x0, n, a=1.0, w=110, h=26):
     for i in range(n):
         x = x0 + w * i; y = FLOOR - h * (i + 1)
         line([(x, FLOOR), (x, y), (x + w, y), (x + w, FLOOR)], BLUE_L, a, 3, fill=((0.06, 0.1, 0.16), 1.0))
-        text('NO', x + w / 2, y + 28, 22, GREY, a, 0.1)
+        text('NO', x + w / 2, y + 14, 16, GREY, a, 0.1)
 
 def s0(t):
     tw = wt(0, 'win')
@@ -61,7 +61,7 @@ def s5(t):
         t0 = S(5) + 0.4 * i
         if t < t0: continue
         q = seg(t, t0, t0 + 0.7)
-        x = lerp(1500, 860, min(q * 2, 1)) - (q > 0.5) * 300 * (q - 0.5) * 2
+        x = lerp(1500, 1010, min(q * 2, 1)) - (q > 0.5) * 300 * (q - 0.5) * 2
         y = 420 - 60 * i % 120 - (q > 0.5) * 200 * (q - 0.5)
         if q < 1: stamp('NO', x, y, t, t0, WHITE, 30)
     pill('NOT FLINCHING', 1100, 560, t, tf - 0.1, 30, BLUE_L, glow=True)
@@ -105,18 +105,19 @@ def s10(t):
     pawn(420, FLOOR, 330, 'you', 1)
     n = int(6 * eo(seg(t, tt - 0.5, tt + 0.3)))
     if n < 1:
-        for i in range(6): stamp('NO', 800 + 140 * i, 360 + 40 * (i % 2), t, S(10) + 0.12 * i, WHITE, 30)
+        for i in range(6): stamp('NO', 800 + 140 * i, 360 + 40 * (i % 2), t, S(10) - 0.45 + 0.05 * i, WHITE, 30)
+    counter(1150, 540, 'NO x50', 'REJECTIONS', pop(t, S(10) - 0.3)[1])
     stair(720, n, 1)
 
 def s11(t):
     tc = wt(11, 'collect'); ty = wt(11, 'yes'); ts = wt(11, 'somewhere')
     stair(720, 6, 1)
     u = eio(seg(t, S(11), ts))
-    i = u * 6; x = lerp(500, 720 + 110 * 5.5, u); y = FLOOR - 55 * min(6, max(0, i))
-    pawn(x, y, 300, 'you', 1)
+    i = u * 6; x = lerp(500, 720 + 110 * 5.5, u); y = FLOOR - 26 * min(6, max(0, i))
+    pawn(x, y, 230, 'you', 1)
     k, a = pop(t, ty - 0.1)
-    with at(1450, 250, k): card(1450, 250, 200, 100, a); text('YES', 1450, 250, 50, BLUE_L, a, 0.1, glow=True)
-    ring(x, y - 150, 190, t, ts)
+    with at(1640, 350, k): card(1640, 350, 200, 100, a); text('YES', 1640, 350, 50, BLUE_L, a, 0.1, glow=True)
+    ring(1640, 350, 115, t, ts)
 
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11]
 register(SCENES)

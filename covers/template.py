@@ -59,6 +59,7 @@ VIDEOS = [  # posting order = series number
  ("m21-find-yourself-first", "m21.png", {"fx": .37, "fy": .714, "px": .5, "py": .97, "h": .78}, "BEFORE YOU FIND YOUR SOULMATE", ["FIND", "YOURSELF."], "THEN THE RIGHT ONE FINDS YOU."),
  ("m22-stop-caring", "m22.png", {"fx": .41, "fy": .714, "px": .5, "py": .97, "h": .78}, "STOP CARING WHAT THEY THINK", ["NOBODY'S", "WATCHING."], "DO THE WEIRD THING."),
  ("m23-next-time", "m23.png", {"fx": .35, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE FRIEND WHO ALWAYS SAYS", ["NEXT TIME", "= NEVER."], "BE THE FRIEND WHO SAYS TODAY."),
+ ("m24-choice-is-yours", "m24.png", {"fx": .61, "fy": .714, "px": .5, "py": .97, "h": .78}, "EVERY MORNING YOU PICK ONE", ["PICK", "YOUR HARD."], "THE CHOICE IS YOURS."),
 ]
 
 if __name__ == "__main__":

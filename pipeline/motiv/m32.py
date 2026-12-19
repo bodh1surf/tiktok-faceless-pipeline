@@ -125,17 +125,34 @@ def s6(t):
     pill('MEH', 1500, 330, t, ti - 0.2, 28, GREY)
 
 def s7(t):
-    ts = wt(7, 'snowballs'); t46 = wt(7, 'forty'); t56 = wt(7, 'fifty')
-    pawn(300, FLOOR, 280, 'you', 1)
-    u = seg(t, S(7), E(7))
-    chart(560, FLOOR - 40, 1100, 400, 0.4 + 0.4 * u, 1, True)
-    text('$500', 560, FLOOR - 15, 20, GREY, 1, 0.05)
+    tst = wt(7, 'straight'); tl = wt(7, 'line'); ts = wt(7, 'snowballs'); t46 = wt(7, 'forty'); t56 = wt(7, 'fifty')
+    pawn(260, FLOOR, 270, 'you', 1)
+    x0, y0, w, h = 460, FLOOR - 30, 1150, 230
+    line([(x0, y0), (x0 + w, y0)], GREY, 1, 2)
+    # straight-line idea, struck
+    sa = pop(t, tst - 0.2)[1] * (1 - seg(t, ts + 0.3, ts + 0.8))
+    if sa > 0:
+        P.c.set_dash([22, 14]); line([(x0, y0), (x0 + w * eo(seg(t, tst - 0.2, tl)), y0 - h * 0.5 * eo(seg(t, tst - 0.2, tl)))], WHITE, sa, 5); P.c.set_dash([])
+        xmark(x0 + w * 0.5, y0 - h * 0.25, 90, 70, seg(t, tl + 0.1, tl + 0.45))
+    # thick snowball curve
+    u = eio(seg(t, ts - 0.1, E(7) - 0.3))
+    pts = []
+    for k in range(int(120 * max(u, 0.02)) + 1):
+        f = k / 120; v = (1.07 ** (50 * f) - 1) / (1.07 ** 50 - 1)
+        pts.append((x0 + w * f, y0 - h * v))
+    if t > ts - 0.1 and len(pts) > 1: line(pts, CYAN_E, 1, 6, glow=True)
+    if t > ts - 0.1:
+        bx, by = pts[-1]; r = 30 + 60 * u
+        by -= r * 0.9
+        P.c.new_path(); P.c.arc(bx, by, r, 0, 2 * math.pi)
+        if not P.glow: rgba(BLUE, 0.85); P.c.fill_preserve()
+        rgba(CYAN_E, 1); P.c.set_line_width(4); P.c.stroke()
+        with at(bx, by, 1, t * 3): text('$', bx, by, r * 1.1, WHITE, 1, 0, glow=True)
+    pill('SNOWBALL', 640, 360, t, ts - 0.1, 30, BLUE_L, glow=True)
     k, a = pop(t, t46 - 0.2)
-    with at(1100, 300, 0.85 * k): counter(1100, 300, '~$3,800', 'AT 46', a)
+    with at(1000, 330, 0.8 * k): counter(1000, 330, '~$3,800', 'AT 46', a)
     k, a = pop(t, t56 - 0.2)
-    with at(1450, 260, 0.85 * k): counter(1450, 260, '~$7,500', 'AT 56', a)
-    if t > ts - 0.2:   # rolling snowball on the line
-        P.c.new_path(); P.c.arc(lerp(700, 1400, seg(t, ts - 0.2, E(7))), FLOOR - 70, 24 + 20 * seg(t, ts, E(7)), 0, 2 * math.pi); rgba(WHITE, 0.9); P.c.set_line_width(3); P.c.stroke()
+    with at(1280, 260 + 20, 0.8 * k): counter(1280, 280, '~$7,500', 'AT 56', a)
 
 def s8(t):
     t66 = wt(8, 'sixty'); tf = wt(8, 'fifteen')

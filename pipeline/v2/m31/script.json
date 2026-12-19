@@ -1,0 +1,89 @@
+{
+ "id": "m31",
+ "title": "You're paying for apps you forgot",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "How to save money fast: cancel the subscriptions you forgot. #money #subscriptions #savingmoney #personalfinance #fyp",
+ "facts": "Illustrative: 6 subscriptions x $15 = $90/month = $1,080/year. $1,080/year invested at 7% (end of year) for 10 years = ~$14,922. Not advice.",
+ "lines": [
+  {
+   "text": "You're paying for apps you forgot.",
+   "caps": "YOU'RE PAYING FOR APPS|YOU *FORGOT*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU with a phone, six app icons around it each with a red $ and ✕; pop 0.4 s a coin drains out, 1.2 s counter starts"
+  },
+  {
+   "text": "A streaming app. A gym you never go to. A free trial.",
+   "caps": "A STREAMING APP.|A GYM YOU NEVER|GO TO.|A FREE *TRIAL*.",
+   "gap": 0.3,
+   "picture": "icons pop: TV, dumbbell, gift box with a clock"
+  },
+  {
+   "text": "Fifteen dollars each. Doesn't feel like much.",
+   "caps": "*FIFTEEN* DOLLARS EACH.|DOESN'T FEEL LIKE MUCH.",
+   "gap": 0.3,
+   "picture": "price tag $15 on each icon"
+  },
+  {
+   "text": "But six of them is ninety dollars a month.",
+   "caps": "BUT SIX OF THEM|IS *NINETY* DOLLARS A MONTH.",
+   "gap": 0.3,
+   "picture": "six tags add up: counter rolls to $90"
+  },
+  {
+   "text": "That's over a thousand dollars a year.",
+   "caps": "THAT'S OVER A *THOUSAND*|DOLLARS A YEAR.",
+   "gap": 0.55,
+   "picture": "calendar year, counter rolls to $1,080, ring"
+  },
+  {
+   "text": "Gone on things you don't even open.",
+   "caps": "*GONE* ON THINGS YOU|DON'T EVEN OPEN.",
+   "gap": 0.3,
+   "picture": "coins fall through a hole in the phone"
+  },
+  {
+   "text": "Now imagine you cancel them, and invest that money instead.",
+   "caps": "NOW IMAGINE YOU CANCEL THEM,|AND *INVEST* THAT MONEY INSTEAD.",
+   "gap": 0.3,
+   "picture": "YOU taps ✕ on each icon; coins flow into a jar"
+  },
+  {
+   "text": "At a seven percent average return, after ten years, that's about fifteen thousand dollars.",
+   "caps": "AT A SEVEN PERCENT|AVERAGE RETURN,|AFTER TEN YEARS,|THAT'S ABOUT *FIFTEEN* THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "jar fills, counter rolls to $14,922"
+  },
+  {
+   "text": "From apps you forgot you had.",
+   "caps": "FROM APPS YOU *FORGOT*|YOU HAD.",
+   "gap": 0.3,
+   "picture": "the six faded icons beside the full jar"
+  },
+  {
+   "text": "Companies don't make money when you use it. They make money when you forget it.",
+   "caps": "COMPANIES DON'T MAKE MONEY|WHEN YOU USE IT.|THEY MAKE MONEY WHEN|YOU *FORGET* IT.",
+   "gap": 0.55,
+   "picture": "grey company building with a funnel of coins from sleeping pawns",
+   "punch": true
+  },
+  {
+   "text": "So open your bank app tonight. Check every monthly charge.",
+   "caps": "SO OPEN YOUR BANK|APP *TONIGHT*.|CHECK EVERY MONTHLY CHARGE.",
+   "gap": 0.3,
+   "picture": "bank app list with highlighted lines"
+  },
+  {
+   "text": "Cancel what you forgot, before it costs you fifteen thousand.",
+   "caps": "*CANCEL* WHAT YOU FORGOT,|BEFORE IT COSTS YOU|FIFTEEN THOUSAND.",
+   "gap": 0.3,
+   "picture": "back to the opening: six icons, YOU taps ✕ on all, ring"
+  }
+ ]
+}

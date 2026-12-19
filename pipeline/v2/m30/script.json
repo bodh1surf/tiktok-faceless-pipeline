@@ -1,0 +1,89 @@
+{
+ "id": "m30",
+ "title": "Nobody is thinking about you",
+ "style": "motivxmab look; unused beat 'stop caring what others think'. Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Destroy it All / YUJI! (Slowed) (Ryutqc & NORWXXD REAPER & SMAIL)",
+ "backup": "two faced (purc)",
+ "caption": "How to stop caring what people think: nobody is thinking about you. #confidence #mindset #selfimprovement #psychology #fyp",
+ "facts": "Gilovich, Medvec & Savitsky (2000), J. Personality & Social Psychology, 'The spotlight effect': students wearing an embarrassing T-shirt guessed about 50% of peers noticed; about 25% actually did. Spoken as 'about half' vs 'about a quarter'.",
+ "lines": [
+  {
+   "text": "Nobody is thinking about you. That's good news.",
+   "caps": "*NOBODY* IS THINKING ABOUT YOU.|THAT'S *GOOD* NEWS.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU on a stage under a giant spotlight, a crowd of grey pawns all looking at their phones, ? ring; pop 0.4 s spotlight flickers, 1.2 s phones glow"
+  },
+  {
+   "text": "You skip the gym because people might stare at you.",
+   "caps": "YOU SKIP THE GYM|BECAUSE PEOPLE MIGHT *STARE*|AT YOU.",
+   "gap": 0.3,
+   "picture": "gym door, YOU turns away, eyes icons"
+  },
+  {
+   "text": "You don't post the video because people might judge.",
+   "caps": "YOU DON'T POST THE|VIDEO BECAUSE PEOPLE MIGHT *JUDGE*.",
+   "gap": 0.3,
+   "picture": "phone with POST button crossed ✕"
+  },
+  {
+   "text": "In one study, students wore an embarrassing shirt into a room.",
+   "caps": "IN ONE STUDY,|STUDENTS WORE AN EMBARRASSING|*SHIRT* INTO A ROOM.",
+   "gap": 0.3,
+   "picture": "YOU in a bright T-shirt walking into a room of grey pawns"
+  },
+  {
+   "text": "They guessed about half the room noticed.",
+   "caps": "THEY GUESSED ABOUT *HALF*|THE ROOM NOTICED.",
+   "gap": 0.3,
+   "picture": "pie chart fills to one half"
+  },
+  {
+   "text": "About a quarter actually did.",
+   "caps": "ABOUT A *QUARTER* ACTUALLY DID.",
+   "gap": 0.55,
+   "picture": "pie chart shrinks to one quarter, ring"
+  },
+  {
+   "text": "Everyone else in that room was too busy worrying about themselves.",
+   "caps": "EVERYONE ELSE IN THAT|ROOM WAS TOO BUSY|WORRYING ABOUT *THEMSELVES*.",
+   "gap": 0.3,
+   "picture": "each grey pawn has its own small spotlight on itself"
+  },
+  {
+   "text": "That's the secret. You're not the main character in their story.",
+   "caps": "THAT'S THE SECRET.|YOU'RE NOT THE *MAIN*|CHARACTER IN THEIR STORY.",
+   "gap": 0.3,
+   "picture": "film strip with each pawn as its own lead"
+  },
+  {
+   "text": "So you're free.",
+   "caps": "SO YOU'RE *FREE*.",
+   "gap": 0.55,
+   "picture": "chains icon snaps around YOU"
+  },
+  {
+   "text": "Nobody's watching you fail. So nobody can stop you trying.",
+   "caps": "NOBODY'S WATCHING YOU FAIL.|SO NOBODY CAN STOP|YOU *TRYING*.",
+   "gap": 0.55,
+   "picture": "spotlight switches off; YOU keeps walking, glowing on his own",
+   "punch": true
+  },
+  {
+   "text": "So go to the gym. Post the video. Start the thing you keep putting off.",
+   "caps": "SO GO TO THE GYM.|POST THE VIDEO.|*START* THE THING YOU|KEEP PUTTING OFF.",
+   "gap": 0.3,
+   "picture": "three icons tick: dumbbell, phone, rocket"
+  },
+  {
+   "text": "Because nobody is thinking about you. Use it.",
+   "caps": "BECAUSE NOBODY IS THINKING|ABOUT YOU.|*USE* IT.",
+   "gap": 0.3,
+   "picture": "back to the opening stage: crowd on phones, YOU steps forward, ring"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "m29",
+ "title": "The smartest kid you know is probably broke",
+ "style": "motivxmab look; unused beat 'the smartest kid you know is probably broke'. Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Why the smartest kid you know is probably broke. #money #mindset #entrepreneur #success #fyp",
+ "facts": "No stats (opinion/story).",
+ "lines": [
+  {
+   "text": "The smartest kid you know is probably broke.",
+   "caps": "THE *SMARTEST* KID YOU|KNOW IS PROBABLY *BROKE*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan-outlined grey pawn in glasses with an A+ paper next to an empty wallet with ✕; pop 0.4 s A+ stamps, 1.2 s wallet ✕ flashes"
+  },
+  {
+   "text": "Straight A's. Every test. Every year.",
+   "caps": "STRAIGHT A'S.|*EVERY* TEST.|*EVERY* YEAR.",
+   "gap": 0.3,
+   "picture": "stack of papers all A+"
+  },
+  {
+   "text": "Everyone said he'd be the one who made it.",
+   "caps": "EVERYONE SAID HE'D BE|THE ONE WHO *MADE* IT.",
+   "gap": 0.3,
+   "picture": "grey pawns point at him, crown icon above"
+  },
+  {
+   "text": "But school taught him one thing above everything else.",
+   "caps": "BUT *SCHOOL* TAUGHT HIM|ONE THING ABOVE EVERYTHING ELSE.",
+   "gap": 0.3,
+   "picture": "school building, a door"
+  },
+  {
+   "text": "Never be wrong.",
+   "caps": "NEVER BE *WRONG*.",
+   "gap": 0.55,
+   "picture": "red ✕ mark grows huge"
+  },
+  {
+   "text": "So he waits. For the perfect plan. The perfect time.",
+   "caps": "SO HE WAITS.|FOR THE *PERFECT* PLAN.|THE *PERFECT* TIME.",
+   "gap": 0.3,
+   "picture": "he sits with a notepad full of plans, clock spinning"
+  },
+  {
+   "text": "Meanwhile the kid who got C's just started.",
+   "caps": "MEANWHILE THE KID WHO|GOT C'S JUST *STARTED*.",
+   "gap": 0.3,
+   "picture": "cyan YOU with a C paper, already walking out the door with a box"
+  },
+  {
+   "text": "He was wrong ten times. And he learned something every time.",
+   "caps": "HE WAS WRONG TEN TIMES.|AND HE *LEARNED* SOMETHING|EVERY TIME.",
+   "gap": 0.3,
+   "picture": "ten small ✕ marks become steps, YOU climbs them"
+  },
+  {
+   "text": "Ten mistakes later, he's got a business. The genius has a better plan.",
+   "caps": "TEN MISTAKES LATER,|HE'S GOT A *BUSINESS*.|THE GENIUS HAS A|BETTER *PLAN*.",
+   "gap": 0.3,
+   "picture": "YOU in front of a small glowing shop; the grey genius still with the notepad"
+  },
+  {
+   "text": "Smart people wait to be sure. Rich people start anyway.",
+   "caps": "SMART PEOPLE WAIT TO|BE SURE.|RICH PEOPLE START *ANYWAY*.",
+   "gap": 0.55,
+   "picture": "two labels: WAIT ✕, START ✓",
+   "punch": true
+  },
+  {
+   "text": "Being smart gets you the grades. Being brave gets you paid.",
+   "caps": "BEING SMART GETS YOU|THE GRADES.|BEING *BRAVE* GETS YOU PAID.",
+   "gap": 0.3,
+   "picture": "grade paper turns into coins only in YOU's hands"
+  },
+  {
+   "text": "So stop waiting to be sure. The smartest move is starting.",
+   "caps": "SO STOP WAITING TO|BE SURE.|THE SMARTEST MOVE IS *STARTING*.",
+   "gap": 0.3,
+   "picture": "back to the opening: A+ paper and ✕ wallet; YOU walks past and the wallet fills"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "m32",
+ "title": "The kid who saved his first paycheck",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "caption": "Why you should invest your first paycheck: $500 at 16 can become $15,000. #investing #money #compoundinterest #teens #fyp",
+ "facts": "Illustrative: $500 invested once at age 16, 7% average annual return, compounded yearly, no more deposits. Age 66 (50 years): 500 x 1.07^50 = ~$14,729. Not advice.",
+ "lines": [
+  {
+   "text": "The kid who saved his first paycheck wins.",
+   "caps": "THE KID WHO *SAVED*|HIS FIRST PAYCHECK *WINS*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a $500 paycheck next to a grey friend holding new trainers with a ✕ price tag; pop 0.4 s paycheck glows, 1.2 s ring"
+  },
+  {
+   "text": "Sixteen years old. First job. Five hundred dollars.",
+   "caps": "SIXTEEN YEARS OLD.|FIRST JOB.|*FIVE* HUNDRED DOLLARS.",
+   "gap": 0.3,
+   "picture": "age tag 16, paycheck $500"
+  },
+  {
+   "text": "His friends spent theirs that weekend. Shoes. Games. Food.",
+   "caps": "HIS FRIENDS *SPENT* THEIRS|THAT WEEKEND.|SHOES.|GAMES.|FOOD.",
+   "gap": 0.3,
+   "picture": "grey pawns with bags: shoe, controller, burger icons"
+  },
+  {
+   "text": "And that's fine. They earned it.",
+   "caps": "AND THAT'S *FINE*.|THEY EARNED IT.",
+   "gap": 0.3,
+   "picture": "tag THAT'S FINE"
+  },
+  {
+   "text": "He put his into an index fund, and forgot about it.",
+   "caps": "HE PUT HIS INTO|AN INDEX FUND,|AND *FORGOT* ABOUT IT.",
+   "gap": 0.3,
+   "picture": "YOU drops the paycheck into a glowing jar, walks away"
+  },
+  {
+   "text": "It grew about seven percent a year, on average.",
+   "caps": "IT GREW ABOUT *SEVEN*|PERCENT A YEAR,|ON AVERAGE.",
+   "gap": 0.3,
+   "picture": "line chart rising slowly"
+  },
+  {
+   "text": "By thirty, it's barely double. Nobody's impressed.",
+   "caps": "BY THIRTY,|IT'S BARELY *DOUBLE*.|NOBODY'S IMPRESSED.",
+   "gap": 0.3,
+   "picture": "jar counter shows about $1,300; grey pawns shrug"
+  },
+  {
+   "text": "But money doesn't grow in a straight line. It snowballs.",
+   "caps": "BUT MONEY DOESN'T GROW|IN A STRAIGHT LINE.|IT *SNOWBALLS*.",
+   "gap": 0.3,
+   "picture": "line curves upward sharply"
+  },
+  {
+   "text": "By sixty six, that one paycheck is worth almost fifteen thousand dollars.",
+   "caps": "BY SIXTY SIX,|THAT ONE PAYCHECK IS|WORTH ALMOST *FIFTEEN* THOUSAND DOLLARS.",
+   "gap": 0.55,
+   "picture": "counter rolls to $14,729, ring"
+  },
+  {
+   "text": "His friends' shoes wore out. His paycheck never stopped working.",
+   "caps": "HIS FRIENDS' SHOES WORE OUT.|HIS PAYCHECK NEVER STOPPED *WORKING*.",
+   "gap": 0.55,
+   "picture": "worn shoe icon greys out; the jar glows",
+   "punch": true
+  },
+  {
+   "text": "The first money you ever earn is the most powerful money you'll ever have.",
+   "caps": "THE FIRST MONEY YOU|EVER EARN IS THE|MOST *POWERFUL* MONEY YOU'LL|EVER HAVE.",
+   "gap": 0.3,
+   "picture": "one coin with a huge glow"
+  },
+  {
+   "text": "So save your first paycheck. Let it win for you.",
+   "caps": "SO SAVE YOUR FIRST PAYCHECK.|LET IT *WIN* FOR YOU.",
+   "gap": 0.3,
+   "picture": "back to the opening: YOU with the $500 paycheck, friend with the trainers, ring"
+  }
+ ]
+}

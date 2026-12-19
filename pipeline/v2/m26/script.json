@@ -1,0 +1,89 @@
+{
+ "id": "m26",
+ "title": "The friend who never pays",
+ "style": "motivxmab look; unused beat 'friend who never pays'. Our words, our pictures. Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "THE NIGHT - Slowed (nevermore)",
+ "caption": "The friend who never pays is warning you. #friendship #mindset #selfimprovement #redflags #fyp",
+ "facts": "No stats (story only).",
+ "lines": [
+  {
+   "text": "The friend who never pays is warning you.",
+   "caps": "THE FRIEND WHO NEVER|*PAYS* IS WARNING YOU.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU at a cafe table holding a bill with a big ✕-crossed wallet icon next to a grey friend; pop 0.4 s bill slides to YOU, 1.2 s ? ring"
+  },
+  {
+   "text": "Every dinner, he forgets his wallet. Every time.",
+   "caps": "EVERY DINNER,|HE FORGETS HIS *WALLET*.|EVERY TIME.",
+   "gap": 0.3,
+   "picture": "grey friend pats empty pockets, wallet icon with ✕"
+  },
+  {
+   "text": "You laugh it off. It's only twenty dollars, and he's your friend.",
+   "caps": "YOU LAUGH IT OFF.|IT'S ONLY *TWENTY* DOLLARS,|AND HE'S YOUR FRIEND.",
+   "gap": 0.3,
+   "picture": "coin $20 drops from YOU to the friend"
+  },
+  {
+   "text": "Then it's a taxi. Then concert tickets. Then rent.",
+   "caps": "THEN IT'S A *TAXI*.|THEN CONCERT TICKETS.|THEN *RENT*.",
+   "gap": 0.3,
+   "picture": "icons pop one by one: car, ticket, house, each with a coin flying away from YOU"
+  },
+  {
+   "text": "He always says he'll get the next one.",
+   "caps": "HE ALWAYS SAYS HE'LL|GET THE *NEXT* ONE.",
+   "gap": 0.3,
+   "picture": "speech bubble NEXT TIME, stamped again and again"
+  },
+  {
+   "text": "The next one never comes.",
+   "caps": "THE NEXT ONE *NEVER* COMES.",
+   "gap": 0.3,
+   "picture": "calendar pages flip, bubble stays"
+  },
+  {
+   "text": "Then you need help, just once. And suddenly he's busy.",
+   "caps": "THEN YOU NEED HELP,|JUST ONCE.|AND SUDDENLY HE'S *BUSY*.",
+   "gap": 0.3,
+   "picture": "YOU reaches out a hand; the grey friend turns away, phone icon BUSY"
+  },
+  {
+   "text": "It was never about the money.",
+   "caps": "IT WAS NEVER ABOUT|THE *MONEY*.",
+   "gap": 0.3,
+   "picture": "coins fade away, two pawns remain"
+  },
+  {
+   "text": "It was about what he thinks you're worth.",
+   "caps": "IT WAS ABOUT WHAT|HE THINKS YOU'RE *WORTH*.",
+   "gap": 0.55,
+   "picture": "price tag hangs on YOU with a tiny number, then snaps"
+  },
+  {
+   "text": "People who take the small things will take the big things too.",
+   "caps": "PEOPLE WHO TAKE THE|*SMALL* THINGS WILL TAKE|THE *BIG* THINGS TOO.",
+   "gap": 0.55,
+   "picture": "small box, then a huge box, both carried off by the grey pawn",
+   "punch": true
+  },
+  {
+   "text": "So keep the friends who reach for the bill first, even when it's small.",
+   "caps": "SO KEEP THE FRIENDS|WHO REACH FOR THE|BILL *FIRST*,|EVEN WHEN IT'S SMALL.",
+   "gap": 0.3,
+   "picture": "a new grey pawn lights up cyan as he grabs the bill"
+  },
+  {
+   "text": "And watch the one who never pays.",
+   "caps": "AND *WATCH* THE ONE|WHO NEVER PAYS.",
+   "gap": 0.3,
+   "picture": "back to the opening cafe table: bill, ✕ wallet, YOU with a ring"
+  }
+ ]
+}

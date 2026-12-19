@@ -47,3 +47,4 @@ Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m
 | m28 | 4 Jan 23:00, Can You Hear The Music - Ludwig Göransson -20 dB; NOTE track 1:00, video 1:02 so last ~2 s no music |
 | m31 | 5 Jan 17:00, Inspiring Violins - D'MICHEL LEB (3:51, covers full 61 s) -20 dB instead of FOCUS 3 (1:00 too short) |
 | m32 | 5 Jan 23:00, Inspiring Violins - D'MICHEL LEB (covers full 63 s) -20 dB instead of Time (1:00 too short) |
+Note 19 Dec: m24/m27/m28 sound ends 1-3 s early; Studio cannot edit scheduled posts, left as is (not deleted). Screenshots not saved to posting/screenshots (browser tool can't write files).

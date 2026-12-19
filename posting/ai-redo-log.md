@@ -30,3 +30,5 @@ Studio can't edit scheduled posts ("Scheduled posts cannot be edited"), so each 
 | m19 | 30 Dec 17:00 | SCHEDULED (Fatal Slowed, -12 dB) |
 
 Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m14-m17 drafts NOT deleted (left for owner OK).
+
+19 Dec 10:15 UK: owner approved (card) -> deleted the 4 old m14-m17 drafts (17 Dec 10:18-10:22 pm) in Studio Drafts. Drafts 16 -> 12. Scheduled copies untouched in Posts.

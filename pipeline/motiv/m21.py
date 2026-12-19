@@ -52,10 +52,15 @@ def s3(t):
 def s4(t):
     tb = wt(4, 'built')
     pawn(480, FLOOR, 330, 'you', 1)
-    u = seg(t, S(4), tb)
-    for x0, x1 in ((800, 800), (1400, 1400)):
-        line([(x0, FLOOR), (x0, FLOOR - 260 * u)], WHITE, 1, 4, glow=False)
-    line([(760, FLOOR - 260), (1100, FLOOR - 380), (1440, FLOOR - 260)], WHITE, seg(t, tb - 0.2, tb + 0.2), 4)
+    u = eo(seg(t, S(4) - 0.1, S(4) + 0.35))
+    for x0 in (800, 1400):
+        line([(x0, FLOOR), (x0, FLOOR - 260 * u)], WHITE, 1, 4)
+    r = eo(seg(t, S(4) + 0.25, S(4) + 0.6))
+    if r > 0: line([(760, FLOOR - 260), (lerp(760, 1100, r), lerp(FLOOR - 260, FLOOR - 380, r))], WHITE, 1, 4)
+    if r > 0.5: line([(1100, FLOOR - 380), (lerp(1100, 1440, (r - 0.5) * 2), lerp(FLOOR - 380, FLOOR - 260, (r - 0.5) * 2))], WHITE, 1, 4)
+    for i in range(3):
+        k, a = pop(t, S(4) + 0.3 + 0.15 * i)
+        with at(1000 + 100 * i, FLOOR - 180, k): text('?', 1000 + 100 * i, FLOOR - 180, 60, GREY, a, 0)
     pill('NOTHING INSIDE', 1100, FLOOR - 120, t, tb, 30, GREY)
 
 def s5(t):
@@ -64,7 +69,13 @@ def s5(t):
     pawn(560, FLOOR, h, 'you', 1)
     k, a = pop(t, tb - 0.2)
     with at(1050, 380, 1.4 * k): dumbbell(1050, 380, 1.0, a)
-    pill('BUILD', 820, 300, t, S(5) + 0.1, 32, BLUE_L, glow=True)
+    tb2 = wt(5, 'build')
+    for i in range(9):
+        k2, a2 = pop(t, tb2 - 0.15 + 0.07 * i)
+        r, c = i // 3, i % 3
+        bx, by = 800 + 120 * c + 60 * (r % 2), FLOOR - 35 - 70 * r
+        with at(bx, by, k2): line([(bx - 55, by - 32), (bx + 55, by - 32), (bx + 55, by + 32), (bx - 55, by + 32)], BLUE_L, a2, 4, close=True, fill=((0.06, 0.1, 0.16), 1.0))
+    pill('BUILD', 920, 330, t, tb2 - 0.1, 32, BLUE_L, glow=True)
 
 def s6(t):
     tb = wt(6, 'books'); td = wt(6, 'drama')
@@ -95,10 +106,12 @@ def s8(t):
 def s9(t):
     tc = wt(9, 'chasing')
     pawn(560, FLOOR, 370, 'you', 1)
-    for i, x in enumerate((1050, 1250, 1450)):
-        run = 1 - seg(t, tc, tc + 0.4)
-        pawn(x + 40 * math.sin(t * 6 + i) * run, FLOOR - 8 * abs(math.sin(t * 9 + i)) * run, 230, 'grey', 0.8)
-    pill('STILL', 560, 210, t, tc, 32, BLUE_L, glow=True)
+    tch = wt(9, 'choose')
+    for i, x in enumerate((900, 1100, 1300)):
+        toward = eo(seg(t, S(9), tc))
+        off = eo(seg(t, tch - 0.2, tch + 0.8))
+        xx = x + 150 * (1 - toward) + 700 * off
+        pawn(xx, FLOOR - 8 * abs(math.sin(t * 9 + i)) * (off > 0) * (off < 1), 240, 'grey', 0.85, hdx=-10 + 22 * seg(t, tch - 0.3, tch))
 
 def s10(t):
     tt = wt(10, 'toward')

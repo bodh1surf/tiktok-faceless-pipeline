@@ -3,10 +3,11 @@
 Owned by **Analytics**. Every role reads this before making, reviewing or scheduling a video.
 Updated after every analyser run (every 2-3 days). Newest run wins. Full numbers: `analytics/latest.md`.
 
-_Last run: Thu 17 Dec 2026, 10:55 UK. 11 posts live (10 judged at 24 h+). Owner's Chrome offline again: public counts only (GitHub bot run 10:50 UTC); watch time not refreshed since 13 Dec._
+_Last run: Sat 19 Dec 2026, 11:00 UK. 13 posts live, 12 judged. Full Studio pull (watch time, full %, follows, traffic) for every post. Numbers: `analytics/latest.md`._
 
-**17 Dec:** ceiling unchanged (10 judged posts 207-251 views, best/worst 1.2x). Views still hold (last 3 median 223 vs 219), so the 2/day call stands, but it has NOT happened yet: the 2nd slots on 14 and 16 Dec were missed (videos READY in ready/, PC offline). Early likes are up on the newest posts: b04 15.4% at 18 h, o04 13.5%, m01 16.1% (older posts 3-10%). Likes do not lift views yet; the first second is still the lever.
-m01 final at 90 h: 223 views (missed the 450 gate, confirmed).
+**19 Dec (big one): better watch time does NOT lift views.** o11 held people 10.5 s (17% of the video), b05 9.4 s, m01 8.2 s, yet all three got 220-227 views, same as the 3.8 s posts. All 12 posts: 213-265 views, 91-98% For You, Studio "most stop at 0:01" on every one, and 0 new followers from the last 11 posts. TikTok is giving every video the same ~230-view test and not pushing further, whatever it does. So the cap looks account-level, not per-video quality.
+- **Live test now running:** posts from 19 Dec on were re-scheduled with the **AI label OFF** (Video Maker redo). Earlier 12 posts all had it ON. If AI-off posts break 300+ views, the label was (part of) the cap. Judge on the first 4 AI-off posts (by Wed 23 Dec).
+- Best signals so far: b04 "never ready" 265 views, 15% likes; m01 blue look 16% likes, 3.1% saves, 17.7% watched. Short growth/motiv lines get likes; money explainers get the longer watch.
 
 ## What the data says
 - **Flat ceiling.** All 7 judged posts got 207-248 views (best/worst only 1.2x). 91-96% of views come from For You,

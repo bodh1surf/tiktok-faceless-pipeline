@@ -1,5 +1,5 @@
 # POST m24: The choice is yours  (NO. 40)
-Status: **READY**  ·  Target slot: **Fri 1 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Fri 1 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

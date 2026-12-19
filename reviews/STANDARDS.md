@@ -23,6 +23,8 @@ The Quality Reviewer approves only what meets every line below. Run the self-che
 - Icons read instantly (no abstract forks). **No empty boxes or plain rectangles standing in for objects:** a wallet needs a fold + $, a window needs a view, a board needs content. Every line's picture must be readable within 0.5 s of the line starting. If in doubt, use arrows, ticks or ✕.
 - Scenes change every 1-2 s by camera slide, with no hard cuts.
 - The ending loops back to the opening picture.
+- **No near-empty beats:** never more than 0.5 s of YOU alone, or YOU + only a small pill/tag. The next picture pops on the first word of its line, and the previous picture holds until then (m16/m18/m19/m20/m21).
+- **Show the verb:** if the voice says chase, walk, notice, laugh, turn away, the figures do it on that word (not static pawns).
 
 ## Self-check before submitting (paste the results in your hand-off note)
 ```
@@ -33,6 +35,7 @@ ffmpeg -i V -af silencedetect=n=-40dB:d=0.4 -f null - 2>&1 | grep silence_
 ```
 
 ## Changelog (raises)
+- 2026-12-19 12:10: no near-empty beats (>0.5 s YOU alone / YOU + pill), show the verb on its word. Most common deny reason m16-m21.
 - 2026-12-14 00:45: no empty boxes as props; each line's picture readable within 0.5 s (from m12/m13).
 - 2026-12-13 20:20: gate 0 (first 2 seconds) scored separately; measured part + judged part; tool first2s.py. Linked analytics/RULES-FROM-DATA.md.
 - 2026-12-13: first version, collected from all review rounds to date (o01-m09).

@@ -1,0 +1,113 @@
+{
+ "id": "m48",
+ "title": "Ask for the raise",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "How much is a raise really worth? Asking for $3,000 more can become $415,000. #salary #raise #money #investing #fyp",
+ "facts": "Illustrative: a $3,000/yr raise = $250/month. Invested every year at 7% (end-of-year): 10 years = ~$41,449; 35 years = 3,000 x ((1.07^35 - 1)/0.07) = ~$414,711. Assumes the raise is always invested and ignores tax and inflation. Not advice.",
+ "lines": [
+  {
+   "text": "Ask for the raise.",
+   "caps": "*ASK* FOR THE RAISE.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU at a desk across from a grey boss pawn, a glowing $3,000 tag between them with a ? ring; pop 0.4 s tag pulses, 1.2 s ring"
+  },
+  {
+   "text": "Lots of people never ask. They just hope somebody notices their work.",
+   "caps": "LOTS OF PEOPLE NEVER ASK.|THEY JUST *HOPE* SOMEBODY|NOTICES THEIR WORK.",
+   "gap": 0.3,
+   "picture": "grey pawn working with a hopeful thought bubble, boss looks away"
+  },
+  {
+   "text": "And that's fine. Asking feels awkward, and nobody wants to seem greedy.",
+   "caps": "AND THAT'S FINE.|ASKING FEELS *AWKWARD*,|AND NOBODY WANTS TO|SEEM GREEDY.",
+   "gap": 0.3,
+   "picture": "speech bubble with a nervous face, tag THAT'S FINE"
+  },
+  {
+   "text": "But look at what one awkward conversation can be worth.",
+   "caps": "BUT LOOK AT WHAT|ONE AWKWARD CONVERSATION CAN|BE *WORTH*.",
+   "gap": 0.3,
+   "picture": "two chat bubbles turn into a coin stack"
+  },
+  {
+   "text": "Say you ask for three thousand dollars more a year, and you get it.",
+   "caps": "SAY YOU ASK FOR|*THREE* THOUSAND DOLLARS MORE|A YEAR,|AND YOU GET IT.",
+   "gap": 0.3,
+   "picture": "payslip rises by $3,000 with a green tick"
+  },
+  {
+   "text": "Three thousand a year is two hundred and fifty dollars a month. Feels small.",
+   "caps": "THREE THOUSAND A YEAR|IS TWO HUNDRED AND|FIFTY DOLLARS A MONTH.|FEELS *SMALL*.",
+   "gap": 0.3,
+   "picture": "monthly coin of 250, tag SMALL"
+  },
+  {
+   "text": "Now imagine someone who invests that extra three thousand every year.",
+   "caps": "NOW IMAGINE SOMEONE WHO|*INVESTS* THAT EXTRA THREE|THOUSAND EVERY YEAR.",
+   "gap": 0.3,
+   "picture": "a coin stack drops into a jar every year"
+  },
+  {
+   "text": "At seven percent, after ten years, that's about forty one thousand dollars.",
+   "caps": "AT SEVEN PERCENT,|AFTER TEN YEARS,|THAT'S ABOUT *FORTY* ONE|THOUSAND DOLLARS.",
+   "gap": 0.4,
+   "picture": "jar counter rolls to 41,449"
+  },
+  {
+   "text": "Not from working harder. From one conversation.",
+   "caps": "NOT FROM WORKING HARDER.|FROM ONE *CONVERSATION*.",
+   "gap": 0.4,
+   "picture": "two chat bubbles glow above the jar"
+  },
+  {
+   "text": "Keep going for thirty five years, and it grows to about four hundred and fifteen thousand dollars.",
+   "caps": "KEEP GOING FOR THIRTY|FIVE YEARS,|AND IT *GROWS* TO|ABOUT FOUR HUNDRED AND|FIFTEEN THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "jar overflows, counter rolls to 414,711 on a 35-year timeline"
+  },
+  {
+   "text": "Someone who never asks leaves all of that on the table.",
+   "caps": "SOMEONE WHO NEVER ASKS|LEAVES ALL OF THAT|ON THE *TABLE*.",
+   "gap": 0.3,
+   "picture": "coin pile left on a table as a grey pawn walks away"
+  },
+  {
+   "text": "And raises stack. Every future raise starts from the higher number.",
+   "caps": "AND RAISES *STACK*.|EVERY FUTURE RAISE STARTS|FROM THE HIGHER NUMBER.",
+   "gap": 0.3,
+   "picture": "stairs rising, each step higher than the last"
+  },
+  {
+   "text": "Your boss won't offer you what you haven't asked for.",
+   "caps": "YOUR BOSS WON'T OFFER|YOU WHAT YOU HAVEN'T|*ASKED* FOR.",
+   "gap": 0.55,
+   "picture": "boss pawn's hands in pockets, a closed envelope",
+   "punch": true
+  },
+  {
+   "text": "So write down your wins, pick a number, and ask for a meeting this week.",
+   "caps": "SO WRITE DOWN YOUR *WINS*,|PICK A NUMBER,|AND ASK FOR A|MEETING THIS WEEK.",
+   "gap": 0.3,
+   "picture": "notepad with three ticks, a calendar slot highlighted"
+  },
+  {
+   "text": "Nervous for ten minutes. Richer for thirty five years.",
+   "caps": "NERVOUS FOR TEN MINUTES.|*RICHER* FOR THIRTY FIVE YEARS.",
+   "gap": 0.3,
+   "picture": "ten minute clock then a long glowing timeline"
+  },
+  {
+   "text": "Ask for the raise.",
+   "caps": "*ASK* FOR THE RAISE.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU leans in, the boss nods, tag stamps YES, ring"
+  }
+ ]
+}

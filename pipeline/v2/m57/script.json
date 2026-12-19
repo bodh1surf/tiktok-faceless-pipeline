@@ -1,0 +1,89 @@
+{
+ "id": "m57",
+ "title": "Sleep is your edge",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "How to perform better: sleep is your edge. #sleep #productivity #discipline #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Sleep is your edge.",
+   "caps": "*SLEEP* IS YOUR EDGE.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU asleep in a glowing bed with a battery icon charging and a grey tired pawn awake beside, ? ring; pop 0.4 s battery fills, 1.2 s ring"
+  },
+  {
+   "text": "Everyone brags about sleeping four hours. Nobody brags about the mistakes.",
+   "caps": "EVERYONE *BRAGS* ABOUT SLEEPING|FOUR HOURS.|NOBODY *BRAGS* ABOUT THE MISTAKES.",
+   "gap": 0.3,
+   "picture": "trophy for 4 HOURS, then a pile of ✕ errors"
+  },
+  {
+   "text": "And that's fine. Late nights feel productive, almost heroic.",
+   "caps": "AND THAT'S FINE.|LATE NIGHTS FEEL *PRODUCTIVE*,|ALMOST HEROIC.",
+   "gap": 0.3,
+   "picture": "moon and lamp, tag THAT'S FINE"
+  },
+  {
+   "text": "But a tired brain is a slow brain.",
+   "caps": "BUT A TIRED BRAIN|IS A *SLOW* BRAIN.",
+   "gap": 0.3,
+   "picture": "brain icon with a snail walking across it"
+  },
+  {
+   "text": "You think worse. You decide worse. You eat worse.",
+   "caps": "YOU THINK WORSE.|YOU *DECIDE* WORSE.|YOU EAT WORSE.",
+   "gap": 0.3,
+   "picture": "three icons fade: brain, scales, plate"
+  },
+  {
+   "text": "And then you blame your willpower, instead of your pillow.",
+   "caps": "AND THEN YOU BLAME|YOUR WILLPOWER,|INSTEAD OF YOUR *PILLOW*.",
+   "gap": 0.3,
+   "picture": "a pillow icon with a guilty label"
+  },
+  {
+   "text": "Imagine someone who treats sleep like training.",
+   "caps": "IMAGINE SOMEONE WHO TREATS|SLEEP LIKE *TRAINING*.",
+   "gap": 0.3,
+   "picture": "a clock and a bed on a gym schedule"
+  },
+  {
+   "text": "Same hour every night. Phone away. Room dark.",
+   "caps": "SAME HOUR EVERY NIGHT.|PHONE AWAY.|ROOM *DARK*.",
+   "gap": 0.3,
+   "picture": "phone in a drawer, moon in a dark room"
+  },
+  {
+   "text": "A month later, they focus longer, feel steadier, and finish their work faster.",
+   "caps": "A MONTH LATER,|THEY *FOCUS* LONGER,|FEEL STEADIER,|AND FINISH THEIR WORK FASTER.",
+   "gap": 0.3,
+   "picture": "focus ring tightens, a task list ticks quickly"
+  },
+  {
+   "text": "You don't need more hours. You need better ones.",
+   "caps": "YOU DON'T NEED MORE HOURS.|YOU NEED *BETTER* ONES.",
+   "gap": 0.55,
+   "picture": "two clocks: crowded grey vs clear glowing",
+   "punch": true
+  },
+  {
+   "text": "So tonight, pick a bedtime and defend it like an important meeting.",
+   "caps": "SO TONIGHT,|PICK A BEDTIME AND|*DEFEND* IT LIKE AN|IMPORTANT MEETING.",
+   "gap": 0.3,
+   "picture": "a calendar block marked BED with a shield"
+  },
+  {
+   "text": "Sleep is your edge. Use it.",
+   "caps": "SLEEP IS YOUR *EDGE*.|USE IT.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU wakes glowing, the tired pawn still yawning, ring"
+  }
+ ]
+}

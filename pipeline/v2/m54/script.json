@@ -1,0 +1,113 @@
+{
+ "id": "m54",
+ "title": "Lunch is stealing from you",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "How to save money on lunch: swapping $15 lunches for $5 can become $102,000. #saving #lunch #money #investing #fyp",
+ "facts": "Illustrative: $15 lunch x 5 days x 50 weeks = $3,750/yr. Bringing lunch from home for $5 saves $10/day = $2,500/yr. Invested at 7% (end-of-year): 10 years = ~$34,541; 20 years = 2,500 x ((1.07^20 - 1)/0.07) = ~$102,489. Not advice.",
+ "lines": [
+  {
+   "text": "Lunch is stealing from you.",
+   "caps": "*LUNCH* IS STEALING FROM YOU.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a lunch bag next to a grey pawn with a $15 receipt and a thief mask icon, ? ring; pop 0.4 s receipt prints, 1.2 s ring"
+  },
+  {
+   "text": "Not lunch itself. The fifteen dollars you spend on it, five days a week.",
+   "caps": "NOT LUNCH ITSELF.|THE *FIFTEEN* DOLLARS YOU|SPEND ON IT,|FIVE DAYS A WEEK.",
+   "gap": 0.3,
+   "picture": "five weekday cards each with a $15 coin"
+  },
+  {
+   "text": "Fifteen dollars doesn't hurt. It's a salad and a drink.",
+   "caps": "FIFTEEN DOLLARS DOESN'T HURT.|IT'S A *SALAD* AND|A DRINK.",
+   "gap": 0.3,
+   "picture": "salad bowl and a cup, tiny price tag"
+  },
+  {
+   "text": "Nobody feels it leave, because it leaves in small pieces.",
+   "caps": "NOBODY FEELS IT LEAVE,|BECAUSE IT LEAVES IN|SMALL *PIECES*.",
+   "gap": 0.3,
+   "picture": "coins slip out of a pocket one by one"
+  },
+  {
+   "text": "And that's fine. You deserve a break in the middle of the day.",
+   "caps": "AND THAT'S FINE.|YOU DESERVE A *BREAK*|IN THE MIDDLE OF|THE DAY.",
+   "gap": 0.3,
+   "picture": "clock at 12:00, tag THAT'S FINE"
+  },
+  {
+   "text": "But fifteen dollars, five days a week, fifty weeks a year, is three thousand seven hundred and fifty dollars.",
+   "caps": "BUT FIFTEEN DOLLARS,|FIVE DAYS A WEEK,|FIFTY WEEKS A YEAR,|IS *THREE* THOUSAND SEVEN|HUNDRED AND FIFTY DOLLARS.",
+   "gap": 0.3,
+   "picture": "year calendar, counter rolls to 3,750"
+  },
+  {
+   "text": "Now imagine someone who brings lunch from home for five dollars, and invests the ten dollar difference.",
+   "caps": "NOW IMAGINE SOMEONE WHO|BRINGS LUNCH FROM HOME|FOR FIVE DOLLARS,|AND *INVESTS* THE TEN|DOLLAR DIFFERENCE.",
+   "gap": 0.3,
+   "picture": "a lunch bag with a $5 tag; ten dollar coins drop into a jar"
+  },
+  {
+   "text": "That's twenty five hundred dollars a year.",
+   "caps": "THAT'S *TWENTY* FIVE HUNDRED|DOLLARS A YEAR.",
+   "gap": 0.3,
+   "picture": "year calendar, 2,500 coin stack"
+  },
+  {
+   "text": "At seven percent, after ten years, it's about thirty four thousand five hundred.",
+   "caps": "AT SEVEN PERCENT,|AFTER TEN YEARS,|IT'S ABOUT *THIRTY* FOUR|THOUSAND FIVE HUNDRED.",
+   "gap": 0.4,
+   "picture": "jar counter rolls to 34,541"
+  },
+  {
+   "text": "After twenty years, about one hundred and two thousand dollars.",
+   "caps": "AFTER *TWENTY* YEARS,|ABOUT ONE HUNDRED AND|TWO THOUSAND DOLLARS.",
+   "gap": 0.4,
+   "picture": "jar overflows, counter 102,489"
+  },
+  {
+   "text": "From sandwiches.",
+   "caps": "FROM *SANDWICHES*.",
+   "gap": 0.55,
+   "picture": "sandwich icon on top of the jar"
+  },
+  {
+   "text": "The lunch isn't the problem. Spending without ever doing the maths is.",
+   "caps": "THE LUNCH ISN'T THE PROBLEM.|SPENDING WITHOUT EVER DOING|THE *MATHS* IS.",
+   "gap": 0.3,
+   "picture": "calculator with a ✕ crossed out, then it lights"
+  },
+  {
+   "text": "Small spending leaks sink big plans.",
+   "caps": "SMALL SPENDING *LEAKS* SINK|BIG PLANS.",
+   "gap": 0.55,
+   "picture": "a ship with a tiny leak sinking slowly",
+   "punch": true
+  },
+  {
+   "text": "So pick two lunches a week to make at home. That's a start.",
+   "caps": "SO PICK TWO LUNCHES|A WEEK TO MAKE|AT HOME.|THAT'S A *START*.",
+   "gap": 0.3,
+   "picture": "two weekday cards switch from $15 to a lunch bag"
+  },
+  {
+   "text": "You still get your treat. You just stop paying for the habit every day.",
+   "caps": "YOU STILL GET YOUR TREAT.|YOU JUST STOP PAYING|FOR THE *HABIT* EVERY DAY.",
+   "gap": 0.3,
+   "picture": "a single treat icon stays on the calendar"
+  },
+  {
+   "text": "Lunch is stealing from you. Take it back.",
+   "caps": "LUNCH IS STEALING FROM YOU.|TAKE IT *BACK*.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU takes the coin bag from the thief pawn, ring"
+  }
+ ]
+}

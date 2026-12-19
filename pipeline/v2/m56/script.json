@@ -1,0 +1,89 @@
+{
+ "id": "m56",
+ "title": "You are what you repeat",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "How habits shape who you become: you are what you repeat. #habits #identity #discipline #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "You are what you repeat.",
+   "caps": "YOU ARE WHAT YOU *REPEAT*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU stamped many times in a row like a repeating pattern, with a ? ring; pop 0.4 s copies appear, 1.2 s ring"
+  },
+  {
+   "text": "Not what you say. Not what you plan. What you do every day.",
+   "caps": "NOT WHAT YOU SAY.|NOT WHAT YOU PLAN.|WHAT YOU DO *EVERY* DAY.",
+   "gap": 0.3,
+   "picture": "speech bubble ✕, plan card ✕, daily tick row ✓"
+  },
+  {
+   "text": "One workout doesn't make you fit. One salad doesn't make you healthy.",
+   "caps": "ONE WORKOUT DOESN'T MAKE|YOU *FIT*.|ONE SALAD DOESN'T MAKE|YOU HEALTHY.",
+   "gap": 0.3,
+   "picture": "single dumbbell lift, single salad, tags NOT YET"
+  },
+  {
+   "text": "And one bad day doesn't ruin you either.",
+   "caps": "AND ONE BAD DAY|DOESN'T *RUIN* YOU EITHER.",
+   "gap": 0.3,
+   "picture": "one dark calendar square among bright ones"
+  },
+  {
+   "text": "That's fine. It's the pile of days that counts.",
+   "caps": "THAT'S FINE.|IT'S THE *PILE* OF|DAYS THAT COUNTS.",
+   "gap": 0.3,
+   "picture": "calendar squares stack into a pile"
+  },
+  {
+   "text": "If you scroll every night, you're someone who scrolls.",
+   "caps": "IF YOU SCROLL EVERY NIGHT,|YOU'RE SOMEONE WHO *SCROLLS*.",
+   "gap": 0.3,
+   "picture": "phone glow on a pawn, label SCROLLER"
+  },
+  {
+   "text": "If you open a book before bed, you're a reader.",
+   "caps": "IF YOU OPEN A|BOOK BEFORE BED,|YOU'RE A *READER*.",
+   "gap": 0.3,
+   "picture": "book and lamp, label READER"
+  },
+  {
+   "text": "Nobody decides who they become. They repeat it until it's true.",
+   "caps": "NOBODY *DECIDES* WHO THEY BECOME.|THEY REPEAT IT UNTIL|IT'S TRUE.",
+   "gap": 0.3,
+   "picture": "a pawn walks the same loop until it glows"
+  },
+  {
+   "text": "And that's the good news, because you can change what you repeat.",
+   "caps": "AND THAT'S THE GOOD NEWS,|BECAUSE YOU CAN *CHANGE*|WHAT YOU REPEAT.",
+   "gap": 0.3,
+   "picture": "the loop switches from grey to cyan"
+  },
+  {
+   "text": "Your habits are a vote for who you're becoming.",
+   "caps": "YOUR HABITS ARE A|*VOTE* FOR WHO YOU'RE BECOMING.",
+   "gap": 0.55,
+   "picture": "ballot box with a cyan ballot dropped in",
+   "punch": true
+  },
+  {
+   "text": "So cast one vote today. A walk, a page, a glass of water.",
+   "caps": "SO CAST ONE VOTE TODAY.|A *WALK*,|A PAGE,|A GLASS OF WATER.",
+   "gap": 0.3,
+   "picture": "three small ballots: shoes, page, glass"
+  },
+  {
+   "text": "You are what you repeat. Repeat something worth being.",
+   "caps": "YOU ARE WHAT YOU REPEAT.|REPEAT SOMETHING *WORTH* BEING.",
+   "gap": 0.15,
+   "picture": "back to the opening: stamped copies of YOU now all glowing, ring"
+  }
+ ]
+}

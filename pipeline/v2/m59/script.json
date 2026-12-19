@@ -1,0 +1,119 @@
+{
+ "id": "m59",
+ "title": "Your hourly pay is fake",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "caption": "How to work out your real hourly pay: $24 an hour can really be $16. #salary #money #work #personalfinance #fyp",
+ "facts": "Illustrative: $50,000 / 2,080 h (40 h x 52) = $24.04/h. Add 1 h/day commute (250 workdays = 250 h) + ~100 h unpaid extra = 2,430 h: $50,000 / 2,430 = ~$20.58/h. After ~20% tax: $40,000 / 2,430 = ~$16.46/h. $160 / $16 = 10 hours. Tax rate varies; not advice.",
+ "lines": [
+  {
+   "text": "Your hourly pay is fake.",
+   "caps": "YOUR *HOURLY* PAY IS FAKE.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a payslip that says $24/HR with a red ✕ and a smaller ghost number behind it, ? ring; pop 0.4 s ✕ stamps, 1.2 s ring"
+  },
+  {
+   "text": "That number on your contract is not what you actually earn per hour.",
+   "caps": "THAT NUMBER ON YOUR|*CONTRACT* IS NOT WHAT|YOU ACTUALLY EARN PER HOUR.",
+   "gap": 0.3,
+   "picture": "contract page with a highlighted rate"
+  },
+  {
+   "text": "Say you earn fifty thousand dollars a year, working forty hours a week.",
+   "caps": "SAY YOU EARN *FIFTY*|THOUSAND DOLLARS A YEAR,|WORKING FORTY HOURS A WEEK.",
+   "gap": 0.3,
+   "picture": "salary card 50,000 and a 40 H/WEEK clock"
+  },
+  {
+   "text": "That works out at about twenty four dollars an hour. Not bad.",
+   "caps": "THAT WORKS OUT AT|ABOUT *TWENTY* FOUR DOLLARS|AN HOUR.|NOT BAD.",
+   "gap": 0.3,
+   "picture": "big $24 over a clock"
+  },
+  {
+   "text": "And that's fine. You've got a steady salary.",
+   "caps": "AND THAT'S FINE.|YOU'VE GOT A *STEADY* SALARY.",
+   "gap": 0.3,
+   "picture": "payslip arrives each month, tag THAT'S FINE"
+  },
+  {
+   "text": "But you don't just work forty hours, do you?",
+   "caps": "BUT YOU DON'T *JUST*|WORK FORTY HOURS,|DO YOU?",
+   "gap": 0.4,
+   "picture": "the clock hands keep spinning past five"
+  },
+  {
+   "text": "There's the drive to work, and the drive home. Say an hour a day.",
+   "caps": "THERE'S THE *DRIVE* TO WORK,|AND THE *DRIVE* HOME.|SAY AN HOUR A DAY.",
+   "gap": 0.3,
+   "picture": "line-art car on a loop road, hour counter ticking"
+  },
+  {
+   "text": "That's two hundred and fifty extra hours a year.",
+   "caps": "THAT'S TWO HUNDRED AND|FIFTY *EXTRA* HOURS A YEAR.",
+   "gap": 0.3,
+   "picture": "counter rolls to 250 on a year calendar"
+  },
+  {
+   "text": "Then the emails at night. The stay a bit later. Another hundred hours.",
+   "caps": "THEN THE *EMAILS* AT NIGHT.|THE STAY A BIT LATER.|ANOTHER HUNDRED HOURS.",
+   "gap": 0.3,
+   "picture": "phone with late-night email cards, counter +100"
+  },
+  {
+   "text": "Now your twenty four dollars is closer to twenty.",
+   "caps": "NOW YOUR TWENTY FOUR|DOLLARS IS *CLOSER* TO TWENTY.",
+   "gap": 0.4,
+   "picture": "$24 slides down to $20.58"
+  },
+  {
+   "text": "Then take out tax. Say twenty percent.",
+   "caps": "THEN TAKE OUT *TAX*.|SAY TWENTY PERCENT.",
+   "gap": 0.3,
+   "picture": "a red slice cut from the payslip"
+  },
+  {
+   "text": "Your real pay is about sixteen dollars an hour.",
+   "caps": "YOUR REAL PAY IS|ABOUT *SIXTEEN* DOLLARS AN HOUR.",
+   "gap": 0.55,
+   "picture": "big $16 in white, $24 crossed out in grey"
+  },
+  {
+   "text": "You're not paid for forty hours. You're paid for everything it takes.",
+   "caps": "YOU'RE NOT PAID FOR|FORTY HOURS.|YOU'RE PAID FOR *EVERYTHING*|IT TAKES.",
+   "gap": 0.55,
+   "picture": "a pile of hidden hours behind the 40-hour clock",
+   "punch": true
+  },
+  {
+   "text": "So before you buy something, divide the price by your real hourly pay.",
+   "caps": "SO BEFORE YOU BUY SOMETHING,|*DIVIDE* THE PRICE BY|YOUR REAL HOURLY PAY.",
+   "gap": 0.3,
+   "picture": "price tag ÷ $16 = hours"
+  },
+  {
+   "text": "A hundred and sixty dollar pair of shoes is ten hours of your life.",
+   "caps": "A HUNDRED AND SIXTY|DOLLAR PAIR OF SHOES|IS *TEN* HOURS OF|YOUR LIFE.",
+   "gap": 0.3,
+   "picture": "shoes on a scale balanced by ten clocks"
+  },
+  {
+   "text": "Still worth it? Sometimes. But now you're choosing.",
+   "caps": "STILL WORTH IT?|SOMETIMES.|BUT NOW YOU'RE *CHOOSING*.",
+   "gap": 0.3,
+   "picture": "YOU stands at a fork, glowing"
+  },
+  {
+   "text": "Your hourly pay is fake. Your time is real.",
+   "caps": "YOUR HOURLY PAY IS FAKE.|YOUR TIME IS *REAL*.",
+   "gap": 0.15,
+   "picture": "back to the opening: the fake $24 fades, a real $16 and an hourglass glow, ring"
+  }
+ ]
+}

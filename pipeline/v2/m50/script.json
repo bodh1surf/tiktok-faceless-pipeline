@@ -1,0 +1,89 @@
+{
+ "id": "m50",
+ "title": "You're allowed to start over",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "How to start over when you feel behind: you're allowed to start over. #startover #motivation #mindset #newbeginnings #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "You're allowed to start over.",
+   "caps": "YOU'RE *ALLOWED* TO START OVER.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU facing a blank glowing page next to a crumpled old page marked ✕ and a ? ring; pop 0.4 s old page crumples, 1.2 s ring"
+  },
+  {
+   "text": "You're not behind. You just don't like where you are.",
+   "caps": "YOU'RE NOT *BEHIND*.|YOU JUST DON'T LIKE|WHERE YOU ARE.",
+   "gap": 0.3,
+   "picture": "a timeline with a ✕ over BEHIND, YOU standing still"
+  },
+  {
+   "text": "Maybe you wasted a year. Maybe five.",
+   "caps": "MAYBE YOU *WASTED* A YEAR.|MAYBE FIVE.",
+   "gap": 0.3,
+   "picture": "calendar pages fade to grey"
+  },
+  {
+   "text": "And that's fine. Everyone has a year they'd erase.",
+   "caps": "AND THAT'S FINE.|EVERYONE HAS A YEAR|THEY'D *ERASE*.",
+   "gap": 0.3,
+   "picture": "eraser rubs one calendar page, tag THAT'S FINE"
+  },
+  {
+   "text": "But time you've already spent isn't coming back. Time you haven't is.",
+   "caps": "BUT TIME YOU'VE ALREADY|*SPENT* ISN'T COMING BACK.|TIME YOU HAVEN'T IS.",
+   "gap": 0.3,
+   "picture": "empty coin purse beside a full one"
+  },
+  {
+   "text": "Nobody checks your age at the start line.",
+   "caps": "NOBODY CHECKS YOUR *AGE*|AT THE START LINE.",
+   "gap": 0.3,
+   "picture": "start line with a gate, no ID scanner"
+  },
+  {
+   "text": "People change careers at forty, move cities at fifty, learn languages at sixty.",
+   "caps": "PEOPLE CHANGE *CAREERS* AT FORTY,|MOVE CITIES AT FIFTY,|LEARN LANGUAGES AT SIXTY.",
+   "gap": 0.3,
+   "picture": "three pawns with 40, 50, 60 tags and icons: briefcase, city, speech bubble"
+  },
+  {
+   "text": "You're not starting from zero. You're starting with lessons.",
+   "caps": "YOU'RE NOT STARTING FROM ZERO.|YOU'RE STARTING WITH *LESSONS*.",
+   "gap": 0.3,
+   "picture": "a stack of lesson books under YOU's feet"
+  },
+  {
+   "text": "Every failed try taught you something the successful ones had to learn too.",
+   "caps": "EVERY FAILED TRY *TAUGHT*|YOU SOMETHING THE SUCCESSFUL|ONES HAD TO LEARN TOO.",
+   "gap": 0.3,
+   "picture": "cracked attempts turn into steps"
+  },
+  {
+   "text": "A late start still beats a perfect plan you never begin.",
+   "caps": "A *LATE* START STILL|BEATS A PERFECT PLAN|YOU NEVER BEGIN.",
+   "gap": 0.55,
+   "picture": "slow runner crosses a line while a perfect blueprint sits unused",
+   "punch": true
+  },
+  {
+   "text": "So pick one thing. Do ten minutes tomorrow.",
+   "caps": "SO *PICK* ONE THING.|DO TEN MINUTES TOMORROW.",
+   "gap": 0.3,
+   "picture": "one icon on a tomorrow calendar square, 10:00 timer"
+  },
+  {
+   "text": "You're allowed to start over. Start now.",
+   "caps": "YOU'RE ALLOWED TO *START* OVER.|*START* NOW.",
+   "gap": 0.15,
+   "picture": "back to the opening: the blank page now has a first line, ring"
+  }
+ ]
+}

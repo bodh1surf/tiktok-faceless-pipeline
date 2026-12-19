@@ -1,0 +1,119 @@
+{
+ "id": "m58",
+ "title": "Save ten percent. Always.",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "How much should you save? Ten percent of $3,000 a month can become $366,000. #saving #money #investing #personalfinance #fyp",
+ "facts": "Illustrative: save 10% of $3,000/month = $300/month at 7%/yr compounded monthly: 10 years = ~$51,925; 20 years = ~$156,278; 30 years = ~$365,991. Paid in over 30 years = $108,000; growth ~$257,991. Not advice.",
+ "lines": [
+  {
+   "text": "Save ten percent. Always.",
+   "caps": "SAVE *TEN* PERCENT.|*ALWAYS*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a jar with a big 10% on it and a grey pawn waving a thin wallet, ? ring; pop 0.4 s 10% pulses, 1.2 s ring"
+  },
+  {
+   "text": "Not when it's easy. Not when you earn more. Right now.",
+   "caps": "NOT WHEN IT'S EASY.|NOT WHEN YOU EARN MORE.|*RIGHT* NOW.",
+   "gap": 0.3,
+   "picture": "a calendar with NOW circled and LATER crossed"
+  },
+  {
+   "text": "You've heard the advice. Save ten percent. So why doesn't anyone do it?",
+   "caps": "YOU'VE HEARD THE *ADVICE*.|SAVE TEN PERCENT.|SO WHY DOESN'T ANYONE|DO IT?",
+   "gap": 0.3,
+   "picture": "advice speech bubble on a poster, grey pawns walk past"
+  },
+  {
+   "text": "Because ten percent feels like losing ten percent of your fun.",
+   "caps": "BECAUSE TEN PERCENT FEELS|LIKE LOSING TEN PERCENT|OF YOUR *FUN*.",
+   "gap": 0.3,
+   "picture": "a slice cut from a pie of fun icons"
+  },
+  {
+   "text": "And that's fine. Money is for living, not just for numbers.",
+   "caps": "AND THAT'S FINE.|MONEY IS FOR LIVING,|NOT JUST FOR *NUMBERS*.",
+   "gap": 0.3,
+   "picture": "heart and coin side by side, tag THAT'S FINE"
+  },
+  {
+   "text": "But imagine someone who earns three thousand dollars a month and saves three hundred.",
+   "caps": "BUT IMAGINE SOMEONE WHO|EARNS THREE THOUSAND DOLLARS|A MONTH AND *SAVES*|THREE HUNDRED.",
+   "gap": 0.3,
+   "picture": "payslip 3,000 with a 300 slice dropping into a jar"
+  },
+  {
+   "text": "Three hundred dollars. About ten dollars a day.",
+   "caps": "THREE HUNDRED DOLLARS.|ABOUT *TEN* DOLLARS A DAY.",
+   "gap": 0.3,
+   "picture": "calendar with a $10 coin on each day"
+  },
+  {
+   "text": "It's less than you spend on things you can't remember.",
+   "caps": "IT'S LESS THAN YOU|SPEND ON THINGS YOU|CAN'T *REMEMBER*.",
+   "gap": 0.3,
+   "picture": "fading receipts and forgotten icons"
+  },
+  {
+   "text": "At seven percent, after ten years, that's about fifty two thousand dollars.",
+   "caps": "AT SEVEN PERCENT,|AFTER TEN YEARS,|THAT'S ABOUT *FIFTY* TWO|THOUSAND DOLLARS.",
+   "gap": 0.4,
+   "picture": "jar counter rolls to 51,925"
+  },
+  {
+   "text": "After twenty years, about one hundred and fifty six thousand.",
+   "caps": "AFTER *TWENTY* YEARS,|ABOUT ONE HUNDRED AND|FIFTY SIX THOUSAND.",
+   "gap": 0.4,
+   "picture": "jar fills more, counter 156,278"
+  },
+  {
+   "text": "After thirty years, about three hundred and sixty six thousand dollars.",
+   "caps": "AFTER *THIRTY* YEARS,|ABOUT THREE HUNDRED AND|SIXTY SIX THOUSAND DOLLARS.",
+   "gap": 0.55,
+   "picture": "jar overflows, counter 365,991"
+  },
+  {
+   "text": "They only paid in a hundred and eight thousand of it.",
+   "caps": "THEY ONLY *PAID* IN|A HUNDRED AND EIGHT|THOUSAND OF IT.",
+   "gap": 0.3,
+   "picture": "bar: small white 108,000 inside a huge bar"
+  },
+  {
+   "text": "The other two hundred and fifty eight thousand was the money working.",
+   "caps": "THE OTHER TWO HUNDRED|AND FIFTY EIGHT THOUSAND|WAS THE MONEY *WORKING*.",
+   "gap": 0.3,
+   "picture": "the rest of the bar glows, coins marching in"
+  },
+  {
+   "text": "You don't get rich by earning more. You get rich by keeping some.",
+   "caps": "YOU DON'T GET RICH|BY EARNING MORE.|YOU GET RICH BY|*KEEPING* SOME.",
+   "gap": 0.55,
+   "picture": "two arrows: EARN MORE ✕, KEEP SOME ✓",
+   "punch": true
+  },
+  {
+   "text": "So set it up to leave your account the day you're paid.",
+   "caps": "SO SET IT UP|TO LEAVE YOUR *ACCOUNT*|THE DAY YOU'RE PAID.",
+   "gap": 0.3,
+   "picture": "a payslip with an automatic arrow into the jar"
+  },
+  {
+   "text": "You can't spend what you never see.",
+   "caps": "YOU CAN'T SPEND WHAT|YOU *NEVER* SEE.",
+   "gap": 0.3,
+   "picture": "coin disappears into the jar behind a curtain"
+  },
+  {
+   "text": "Save ten percent. Always.",
+   "caps": "SAVE *TEN* PERCENT.|ALWAYS.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU lifts the full jar, the grey pawn's wallet fills, ring"
+  }
+ ]
+}

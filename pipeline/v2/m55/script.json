@@ -1,0 +1,89 @@
+{
+ "id": "m55",
+ "title": "Say no more often",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "THE NIGHT - Slowed (nevermore)",
+ "backup": "HOPUR - Slowed (cankick & NEVERLOSE)",
+ "caption": "How to protect your time: say no more often. #boundaries #timemanagement #discipline #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Say no more often.",
+   "caps": "*SAY* NO MORE OFTEN.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a big NO card in front of a pile of YES invitation cards and a ? ring; pop 0.4 s NO card flips, 1.2 s ring"
+  },
+  {
+   "text": "Every yes costs you something. You never see the bill.",
+   "caps": "EVERY YES COSTS YOU SOMETHING.|YOU NEVER SEE THE *BILL*.",
+   "gap": 0.3,
+   "picture": "a receipt printing behind a smiling YES"
+  },
+  {
+   "text": "Yes to the favor. Yes to the late night. Yes to the thing you hate.",
+   "caps": "YES TO THE *FAVOR*.|YES TO THE LATE NIGHT.|YES TO THE THING|YOU HATE.",
+   "gap": 0.3,
+   "picture": "three YES cards stack on YOU's arms"
+  },
+  {
+   "text": "And that's fine. You want people to like you.",
+   "caps": "AND THAT'S FINE.|YOU WANT PEOPLE TO|*LIKE* YOU.",
+   "gap": 0.3,
+   "picture": "thumbs-up icons around YOU, tag THAT'S FINE"
+  },
+  {
+   "text": "But every yes to them is a no to something you wanted.",
+   "caps": "BUT EVERY YES TO|THEM IS A NO|TO SOMETHING YOU *WANTED*.",
+   "gap": 0.3,
+   "picture": "a glowing star slides off the table when YES lands"
+  },
+  {
+   "text": "A no to sleep. A no to the project. A no to you.",
+   "caps": "A NO TO SLEEP.|A NO TO THE *PROJECT*.|A NO TO YOU.",
+   "gap": 0.3,
+   "picture": "bed, laptop, YOU's silhouette each crossed with a ✕"
+  },
+  {
+   "text": "Busy people aren't winning. They're just available.",
+   "caps": "BUSY PEOPLE AREN'T WINNING.|THEY'RE JUST *AVAILABLE*.",
+   "gap": 0.3,
+   "picture": "grey pawns wave AVAILABLE flags"
+  },
+  {
+   "text": "The people ahead of you guard their time like money.",
+   "caps": "THE PEOPLE AHEAD OF|YOU *GUARD* THEIR TIME|LIKE MONEY.",
+   "gap": 0.3,
+   "picture": "a pawn guards a clock in a vault"
+  },
+  {
+   "text": "They say, I can't make it, and they don't explain.",
+   "caps": "THEY SAY,|I CAN'T MAKE IT,|AND THEY DON'T *EXPLAIN*.",
+   "gap": 0.3,
+   "picture": "short bubble CAN'T MAKE IT, no long speech"
+  },
+  {
+   "text": "No is a full sentence, and a good one.",
+   "caps": "NO IS A FULL *SENTENCE*,|AND A GOOD ONE.",
+   "gap": 0.55,
+   "picture": "the word NO with a period glowing",
+   "punch": true
+  },
+  {
+   "text": "Start small. Say no to one thing.",
+   "caps": "START *SMALL*.|SAY NO TO ONE THING.",
+   "gap": 0.3,
+   "picture": "one YES card flips to NO on a week calendar"
+  },
+  {
+   "text": "Say no more often, and you'll finally have time for your own yes.",
+   "caps": "SAY NO MORE OFTEN,|AND YOU'LL FINALLY HAVE|TIME FOR YOUR OWN *YES*.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU hands out NO, a glowing YES card lights for his own goal, ring"
+  }
+ ]
+}

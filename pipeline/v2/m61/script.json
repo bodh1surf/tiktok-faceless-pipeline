@@ -1,0 +1,89 @@
+{
+ "id": "m61",
+ "title": "Protect your mornings",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "How to build a morning routine that works: protect your mornings. #morningroutine #discipline #habits #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Protect your mornings.",
+   "caps": "*PROTECT* YOUR MORNINGS.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU in a glowing sunrise window holding a shield with a phone icon bouncing off and a ? ring; pop 0.4 s phone bounces, 1.2 s ring"
+  },
+  {
+   "text": "The first hour of your day sets the tone for the rest.",
+   "caps": "THE FIRST HOUR OF|YOUR DAY SETS THE|*TONE* FOR THE REST.",
+   "gap": 0.3,
+   "picture": "a clock hour block glowing, a day bar behind it"
+  },
+  {
+   "text": "Most of us wake up and grab the phone.",
+   "caps": "MOST OF US WAKE|UP AND GRAB THE *PHONE*.",
+   "gap": 0.3,
+   "picture": "a hand reaches for a buzzing phone from bed"
+  },
+  {
+   "text": "Emails, news, other people's problems, before we've even had water.",
+   "caps": "EMAILS, NEWS,|OTHER PEOPLE'S *PROBLEMS*,|BEFORE WE'VE EVEN HAD WATER.",
+   "gap": 0.3,
+   "picture": "notification cards pile onto a sleepy pawn"
+  },
+  {
+   "text": "And that's fine. It feels like staying informed.",
+   "caps": "AND THAT'S FINE.|IT FEELS LIKE STAYING *INFORMED*.",
+   "gap": 0.3,
+   "picture": "newspaper and bell icons, tag THAT'S FINE"
+  },
+  {
+   "text": "But now your whole morning belongs to everyone else.",
+   "caps": "BUT NOW YOUR WHOLE|MORNING *BELONGS* TO EVERYONE ELSE.",
+   "gap": 0.3,
+   "picture": "grey pawns hold strings attached to YOU's day bar"
+  },
+  {
+   "text": "Imagine someone who gives the first hour to themselves.",
+   "caps": "IMAGINE SOMEONE WHO GIVES|THE FIRST HOUR TO *THEMSELVES*.",
+   "gap": 0.3,
+   "picture": "the first hour block turns cyan, strings cut"
+  },
+  {
+   "text": "No phone. Water first. Then ten minutes on your own goal.",
+   "caps": "NO PHONE.|WATER FIRST.|THEN TEN MINUTES ON|YOUR OWN *GOAL*.",
+   "gap": 0.3,
+   "picture": "phone in a drawer, glass of water, a goal flag"
+  },
+  {
+   "text": "Even a short win before nine o'clock changes how the day feels.",
+   "caps": "EVEN A SHORT *WIN*|BEFORE NINE O'CLOCK CHANGES|HOW THE DAY FEELS.",
+   "gap": 0.3,
+   "picture": "a small tick at 8:45, the day bar glows brighter"
+  },
+  {
+   "text": "Win the morning, and the day has to follow.",
+   "caps": "WIN THE MORNING,|AND THE DAY HAS|TO *FOLLOW*.",
+   "gap": 0.55,
+   "picture": "a glowing morning block pulls the rest of the day bar behind it",
+   "punch": true
+  },
+  {
+   "text": "Set the phone across the room tonight. Make the first hour yours.",
+   "caps": "SET THE PHONE ACROSS|THE ROOM TONIGHT.|MAKE THE FIRST HOUR *YOURS*.",
+   "gap": 0.3,
+   "picture": "phone placed on a far shelf, alarm on the bedside"
+  },
+  {
+   "text": "Protect your mornings. Nobody else will.",
+   "caps": "*PROTECT* YOUR MORNINGS.|NOBODY ELSE WILL.",
+   "gap": 0.15,
+   "picture": "back to the opening: shield holds, phone stays away, sunrise glows, ring"
+  }
+ ]
+}

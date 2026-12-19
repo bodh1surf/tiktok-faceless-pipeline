@@ -1,0 +1,95 @@
+{
+ "id": "m51",
+ "title": "Fail faster",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Destroy it All / YUJI! (Slowed) (Ryutqc & NORWXXD REAPER & SMAIL)",
+ "backup": "HOPUR - Slowed (cankick & NEVERLOSE)",
+ "caption": "How to stop being afraid of failure: fail faster. #failure #mindset #entrepreneur #discipline #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Fail faster.",
+   "caps": "*FAIL* FASTER.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU in front of a glowing START button with a big red FAIL stamp next to it and a ? ring; pop 0.4 s stamp hits, 1.2 s ring"
+  },
+  {
+   "text": "Everyone's afraid of failing. So they take forever to start.",
+   "caps": "EVERYONE'S *AFRAID* OF FAILING.|SO THEY TAKE FOREVER|TO START.",
+   "gap": 0.3,
+   "picture": "grey pawns frozen at the start line, clock spinning"
+  },
+  {
+   "text": "And that's fine. Failing hurts.",
+   "caps": "AND THAT'S FINE.|FAILING *HURTS*.",
+   "gap": 0.3,
+   "picture": "a small bruise icon, tag THAT'S FINE"
+  },
+  {
+   "text": "But slow failure hurts more. It just takes years to arrive.",
+   "caps": "BUT *SLOW* FAILURE HURTS MORE.|IT JUST TAKES YEARS|TO ARRIVE.",
+   "gap": 0.3,
+   "picture": "snail walks to a distant FAIL sign across calendar years"
+  },
+  {
+   "text": "Picture two people with the same idea.",
+   "caps": "PICTURE TWO PEOPLE WITH|THE SAME *IDEA*.",
+   "gap": 0.3,
+   "picture": "two pawns, one lightbulb above each"
+  },
+  {
+   "text": "One spends a whole year planning the perfect launch.",
+   "caps": "ONE SPENDS A WHOLE|YEAR *PLANNING* THE PERFECT LAUNCH.",
+   "gap": 0.3,
+   "picture": "pawn at a blueprint, calendar pages flipping"
+  },
+  {
+   "text": "The other launches this month, badly, and learns what's wrong.",
+   "caps": "THE OTHER LAUNCHES THIS MONTH,|*BADLY*, AND LEARNS WHAT'S WRONG.",
+   "gap": 0.3,
+   "picture": "YOU presses a rough LAUNCH button, a bug icon pops"
+  },
+  {
+   "text": "By the time the first one is ready, the second has failed five times.",
+   "caps": "BY THE TIME THE|FIRST ONE IS READY,|THE SECOND HAS FAILED|*FIVE* TIMES.",
+   "gap": 0.3,
+   "picture": "five red ✕ marks stack up beside YOU"
+  },
+  {
+   "text": "And fixed it five times.",
+   "caps": "AND *FIXED* IT FIVE TIMES.",
+   "gap": 0.4,
+   "picture": "each ✕ turns into a tick"
+  },
+  {
+   "text": "Failure isn't the opposite of success. It's the tuition.",
+   "caps": "FAILURE ISN'T THE OPPOSITE|OF SUCCESS.|IT'S THE *TUITION*.",
+   "gap": 0.3,
+   "picture": "a receipt marked TUITION paid with a ✕ coin"
+  },
+  {
+   "text": "Fail faster, and you'll learn faster than anyone planning.",
+   "caps": "FAIL FASTER,|AND YOU'LL *LEARN* FASTER|THAN ANYONE PLANNING.",
+   "gap": 0.55,
+   "picture": "YOU zooms up a staircase past the planner",
+   "punch": true
+  },
+  {
+   "text": "So ship the rough version. Let the world tell you what's broken.",
+   "caps": "SO *SHIP* THE ROUGH VERSION.|LET THE WORLD TELL|YOU WHAT'S BROKEN.",
+   "gap": 0.3,
+   "picture": "a rough box with a flag is sent into a crowd of pawns"
+  },
+  {
+   "text": "Fail faster.",
+   "caps": "*FAIL* FASTER.",
+   "gap": 0.15,
+   "picture": "back to the opening: the FAIL stamp now has a tick beside it, ring"
+  }
+ ]
+}

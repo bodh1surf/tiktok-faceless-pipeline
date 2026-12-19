@@ -1,0 +1,95 @@
+{
+ "id": "m62",
+ "title": "Stop explaining your goals",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "HOPUR - Slowed (cankick & NEVERLOSE)",
+ "caption": "How to stay focused on your goals: stop explaining your goals. #goals #discipline #focus #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Stop explaining your goals.",
+   "caps": "STOP *EXPLAINING* YOUR GOALS.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU with a speech bubble full of plans, a locked lips icon next to a glowing goal flag, ? ring; pop 0.4 s bubble bursts, 1.2 s ring"
+  },
+  {
+   "text": "Every time you tell someone your plan, you get a little hit of pride.",
+   "caps": "EVERY TIME YOU TELL|SOMEONE YOUR PLAN,|YOU GET A LITTLE|HIT OF *PRIDE*.",
+   "gap": 0.3,
+   "picture": "a small glow pulses each time a bubble is sent"
+  },
+  {
+   "text": "People say, that's amazing. And you feel like you already did it.",
+   "caps": "PEOPLE SAY,|THAT'S *AMAZING*.|AND YOU FEEL LIKE|YOU ALREADY DID IT.",
+   "gap": 0.3,
+   "picture": "clapping icons, a fake finish flag lights"
+  },
+  {
+   "text": "And that's fine. Support feels good.",
+   "caps": "AND THAT'S FINE.|*SUPPORT* FEELS GOOD.",
+   "gap": 0.3,
+   "picture": "warm heart, tag THAT'S FINE"
+  },
+  {
+   "text": "But the feeling is a trick. Your brain counted it as progress.",
+   "caps": "BUT THE FEELING IS|A *TRICK*.|YOUR BRAIN COUNTED IT|AS PROGRESS.",
+   "gap": 0.3,
+   "picture": "a progress bar fills while the real task stays empty"
+  },
+  {
+   "text": "So the work gets easier to skip.",
+   "caps": "SO THE WORK GETS|EASIER TO *SKIP*.",
+   "gap": 0.3,
+   "picture": "the task card slides off the desk"
+  },
+  {
+   "text": "Meanwhile, the quiet ones are already three months in.",
+   "caps": "MEANWHILE, THE *QUIET* ONES ARE|ALREADY THREE MONTHS IN.",
+   "gap": 0.3,
+   "picture": "a pawn in the dark with a 3 MONTHS calendar"
+  },
+  {
+   "text": "They don't announce. They don't explain. They just show up.",
+   "caps": "THEY DON'T *ANNOUNCE*.|THEY DON'T EXPLAIN.|THEY JUST SHOW UP.",
+   "gap": 0.3,
+   "picture": "a megaphone crossed out, a door opened"
+  },
+  {
+   "text": "And when you finally hear about it, it's already done.",
+   "caps": "AND WHEN YOU FINALLY|HEAR ABOUT IT,|IT'S ALREADY *DONE*.",
+   "gap": 0.3,
+   "picture": "a finished glowing building appears at once"
+  },
+  {
+   "text": "Let your results do the talking.",
+   "caps": "LET YOUR *RESULTS* DO|THE TALKING.",
+   "gap": 0.55,
+   "picture": "a trophy with a speech bubble",
+   "punch": true
+  },
+  {
+   "text": "Tell one person who will hold you accountable, and nobody else.",
+   "caps": "TELL ONE PERSON WHO|WILL HOLD YOU *ACCOUNTABLE*,|AND NOBODY ELSE.",
+   "gap": 0.3,
+   "picture": "one pawn gets a nod, a crowd of grey pawns excluded"
+  },
+  {
+   "text": "Work in silence. Then let the results make the noise.",
+   "caps": "WORK IN *SILENCE*.|THEN LET THE RESULTS|MAKE THE NOISE.",
+   "gap": 0.3,
+   "picture": "quiet desk, then a loud burst of applause"
+  },
+  {
+   "text": "Stop explaining your goals. Go and do them.",
+   "caps": "STOP EXPLAINING YOUR *GOALS*.|GO AND DO THEM.",
+   "gap": 0.15,
+   "picture": "back to the opening: the bubble is gone, YOU works on the flag, ring"
+  }
+ ]
+}

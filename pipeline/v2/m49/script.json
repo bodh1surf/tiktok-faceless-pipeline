@@ -1,0 +1,113 @@
+{
+ "id": "m49",
+ "title": "Your unused gym costs thousands",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "How to save money on subscriptions: an unused $40 gym membership costs you $19,000. #gym #subscriptions #money #saving #fyp",
+ "facts": "Illustrative: $40/month = $480/year. 10 years of fees = $4,800. Invested at 7% (end-of-year): 10 years = ~$6,632; 20 years = 480 x ((1.07^20 - 1)/0.07) = ~$19,678. Not advice.",
+ "lines": [
+  {
+   "text": "Your unused gym costs thousands.",
+   "caps": "YOUR *UNUSED* GYM COSTS THOUSANDS.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU outside a gym door holding a membership card with a red $40 tag and a ? ring; pop 0.4 s tag stamps, 1.2 s ring"
+  },
+  {
+   "text": "Not the gym. The membership you forgot about.",
+   "caps": "NOT THE GYM.|THE MEMBERSHIP YOU *FORGOT* ABOUT.",
+   "gap": 0.3,
+   "picture": "card with a calendar of months ticking by itself"
+  },
+  {
+   "text": "Forty dollars a month for a place you went to twice.",
+   "caps": "FORTY DOLLARS A MONTH|FOR A PLACE YOU|WENT TO *TWICE*.",
+   "gap": 0.3,
+   "picture": "visit counter 2 beside a monthly coin drain"
+  },
+  {
+   "text": "And that's fine. You meant to go. We all mean to.",
+   "caps": "AND THAT'S FINE.|YOU *MEANT* TO GO.|WE ALL MEAN TO.",
+   "gap": 0.3,
+   "picture": "thought bubble with a dumbbell, tag THAT'S FINE"
+  },
+  {
+   "text": "But forty dollars a month is four hundred and eighty dollars a year.",
+   "caps": "BUT FORTY DOLLARS A|MONTH IS FOUR HUNDRED|AND *EIGHTY* DOLLARS A YEAR.",
+   "gap": 0.3,
+   "picture": "year calendar, counter rolls to 480"
+  },
+  {
+   "text": "Say you keep paying it for ten years. That's forty eight hundred dollars.",
+   "caps": "SAY YOU KEEP PAYING|IT FOR *TEN* YEARS.|THAT'S FORTY EIGHT HUNDRED DOLLARS.",
+   "gap": 0.4,
+   "picture": "ten year bars each with a 480 coin, total 4,800"
+  },
+  {
+   "text": "For a door you walk past.",
+   "caps": "FOR A *DOOR* YOU|WALK PAST.",
+   "gap": 0.4,
+   "picture": "gym door, YOU walks by, door stays closed"
+  },
+  {
+   "text": "Meanwhile, the membership company is counting on you not to cancel.",
+   "caps": "MEANWHILE, THE MEMBERSHIP COMPANY IS|*COUNTING* ON YOU NOT|TO CANCEL.",
+   "gap": 0.3,
+   "picture": "grey company building with a coin funnel and a calendar"
+  },
+  {
+   "text": "Now imagine someone who cancels it, and invests that forty dollars instead.",
+   "caps": "NOW IMAGINE SOMEONE WHO|*CANCELS* IT,|AND INVESTS THAT FORTY|DOLLARS INSTEAD.",
+   "gap": 0.3,
+   "picture": "YOU taps ✕ on the card, coins flow into a jar"
+  },
+  {
+   "text": "At seven percent, after ten years, they have about sixty six hundred dollars.",
+   "caps": "AT SEVEN PERCENT,|AFTER TEN YEARS,|THEY HAVE ABOUT *SIXTY*|SIX HUNDRED DOLLARS.",
+   "gap": 0.3,
+   "picture": "jar counter rolls to 6,632"
+  },
+  {
+   "text": "After twenty years, about nineteen thousand six hundred dollars.",
+   "caps": "AFTER TWENTY YEARS,|ABOUT *NINETEEN* THOUSAND SIX|HUNDRED DOLLARS.",
+   "gap": 0.3,
+   "picture": "jar overflows, counter 19,678"
+  },
+  {
+   "text": "They also worked out for free, at home, with a floor and a pair of shoes.",
+   "caps": "THEY ALSO WORKED OUT|FOR *FREE*,|AT HOME,|WITH A FLOOR AND|A PAIR OF SHOES.",
+   "gap": 0.3,
+   "picture": "YOU does push-ups on a plain floor"
+  },
+  {
+   "text": "You don't need a membership to move. You need a decision.",
+   "caps": "YOU DON'T NEED A|MEMBERSHIP TO MOVE.|YOU NEED A *DECISION*.",
+   "gap": 0.55,
+   "picture": "two cards: MEMBERSHIP greyed, DECISION glowing",
+   "punch": true
+  },
+  {
+   "text": "So check your bank app. Cancel what you don't use.",
+   "caps": "SO CHECK YOUR BANK APP.|*CANCEL* WHAT YOU DON'T USE.",
+   "gap": 0.3,
+   "picture": "bank app list, YOU taps ✕ on one line"
+  },
+  {
+   "text": "And if you do use it, go. Make the forty dollars earn its place.",
+   "caps": "AND IF YOU DO|USE IT, GO.|MAKE THE FORTY DOLLARS|*EARN* ITS PLACE.",
+   "gap": 0.3,
+   "picture": "YOU walks through the gym door, coin turns into muscle icon"
+  },
+  {
+   "text": "Your unused gym costs thousands. Fix it tonight.",
+   "caps": "YOUR UNUSED GYM COSTS THOUSANDS.|FIX IT *TONIGHT*.",
+   "gap": 0.15,
+   "picture": "back to the opening: card cut in half, jar filling, ring"
+  }
+ ]
+}

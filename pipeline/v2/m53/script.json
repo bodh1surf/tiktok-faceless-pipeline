@@ -1,0 +1,113 @@
+{
+ "id": "m53",
+ "title": "Start now, not later",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "How early investing works: waiting 10 years can cost you $281,000. #investing #compoundinterest #money #retirement #fyp",
+ "facts": "Illustrative: $200/month at 7%/yr compounded monthly. 40 years (age 25-65, 480 deposits): ~$524,963; 30 years (age 35-65, 360 deposits): ~$243,994. Difference ~$280,968. Total paid in: $96,000 vs $72,000 (difference $24,000). Not advice.",
+ "lines": [
+  {
+   "text": "Start now, not later.",
+   "caps": "START *NOW*,|NOT *LATER*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU at a start line holding a glowing jar next to a grey pawn with a clock showing 10 YEARS and a ? ring; pop 0.4 s clock spins, 1.2 s ring"
+  },
+  {
+   "text": "Waiting ten years to invest sounds harmless.",
+   "caps": "*WAITING* TEN YEARS TO|INVEST SOUNDS HARMLESS.",
+   "gap": 0.3,
+   "picture": "calendar pages peel away while a jar sits empty"
+  },
+  {
+   "text": "You'll earn more later. You'll have more time. You'll start next year.",
+   "caps": "YOU'LL EARN MORE *LATER*.|YOU'LL HAVE MORE TIME.|YOU'LL START NEXT YEAR.",
+   "gap": 0.3,
+   "picture": "grey pawn points to a NEXT YEAR sign again and again"
+  },
+  {
+   "text": "And that's fine. Life is expensive right now.",
+   "caps": "AND THAT'S FINE.|LIFE IS *EXPENSIVE* RIGHT NOW.",
+   "gap": 0.3,
+   "picture": "bills stack on a table, tag THAT'S FINE"
+  },
+  {
+   "text": "But look at the numbers for two people who each invest two hundred dollars a month.",
+   "caps": "BUT LOOK AT THE|*NUMBERS* FOR TWO PEOPLE|WHO EACH INVEST TWO|HUNDRED DOLLARS A MONTH.",
+   "gap": 0.3,
+   "picture": "two pawns, two jars, each with a 200/month coin"
+  },
+  {
+   "text": "The first starts at twenty five. She stops at sixty five.",
+   "caps": "THE FIRST STARTS AT|*TWENTY* FIVE.|SHE STOPS AT SIXTY FIVE.",
+   "gap": 0.3,
+   "picture": "timeline bar from 25 to 65 lit white"
+  },
+  {
+   "text": "The second waits until thirty five, and invests the same amount, for thirty years.",
+   "caps": "THE SECOND *WAITS* UNTIL|THIRTY FIVE,|AND INVESTS THE SAME AMOUNT,|FOR THIRTY YEARS.",
+   "gap": 0.3,
+   "picture": "second timeline bar from 35 to 65, the first ten years dark"
+  },
+  {
+   "text": "At seven percent, the first ends up with about five hundred and twenty five thousand dollars.",
+   "caps": "AT SEVEN PERCENT,|THE FIRST ENDS UP|WITH ABOUT *FIVE* HUNDRED|AND TWENTY *FIVE* THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "jar counter rolls to 524,963"
+  },
+  {
+   "text": "The second ends up with about two hundred and forty four thousand.",
+   "caps": "THE SECOND ENDS UP|WITH ABOUT TWO HUNDRED|AND *FORTY* FOUR THOUSAND.",
+   "gap": 0.3,
+   "picture": "second jar counter rolls to 243,994, much smaller"
+  },
+  {
+   "text": "That's two hundred and eighty one thousand dollars lost to waiting.",
+   "caps": "THAT'S TWO HUNDRED AND|EIGHTY ONE THOUSAND DOLLARS|*LOST* TO WAITING.",
+   "gap": 0.55,
+   "picture": "gap between jars fills red, counter 280,968"
+  },
+  {
+   "text": "And the first only paid in twenty four thousand dollars more.",
+   "caps": "AND THE FIRST ONLY|*PAID* IN TWENTY FOUR|THOUSAND DOLLARS MORE.",
+   "gap": 0.3,
+   "picture": "two coin piles, 96,000 vs 72,000, small difference highlighted"
+  },
+  {
+   "text": "Ten years of time was worth more than twenty four thousand dollars of effort.",
+   "caps": "TEN YEARS OF *TIME*|WAS WORTH MORE THAN|TWENTY FOUR THOUSAND DOLLARS|OF EFFORT.",
+   "gap": 0.3,
+   "picture": "hourglass outweighs a coin stack on a scale"
+  },
+  {
+   "text": "Every year you wait, the finish line moves further away.",
+   "caps": "EVERY YEAR YOU WAIT,|THE *FINISH* LINE MOVES|FURTHER AWAY.",
+   "gap": 0.3,
+   "picture": "a finish flag slides to the right on a long timeline"
+  },
+  {
+   "text": "Time is the only investment you can never buy back.",
+   "caps": "TIME IS THE ONLY|INVESTMENT YOU CAN NEVER|*BUY* BACK.",
+   "gap": 0.55,
+   "picture": "hourglass in a shop window with a ✕ on the price tag",
+   "punch": true
+  },
+  {
+   "text": "So if you can only afford fifty dollars a month, start with fifty dollars.",
+   "caps": "SO IF YOU CAN|ONLY AFFORD *FIFTY* DOLLARS|A MONTH,|START WITH *FIFTY* DOLLARS.",
+   "gap": 0.3,
+   "picture": "a small 50 coin drops into the jar, ring"
+  },
+  {
+   "text": "Start now, not later.",
+   "caps": "START *NOW*,|NOT LATER.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU starts the jar growing, the grey pawn's clock stops, ring"
+  }
+ ]
+}

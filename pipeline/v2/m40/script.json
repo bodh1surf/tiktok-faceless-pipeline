@@ -15,74 +15,74 @@
   {
    "text": "Be boring for five years.",
    "caps": "BE *BORING* FOR FIVE YEARS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "frame 0: cyan YOU at a plain desk with a glowing lamp, a 5 YEARS calendar and a grey party crowd behind glass; pop 0.4 s calendar flips, 1.2 s ring"
   },
   {
    "text": "Everyone wants the exciting life now. The trips, the car, the nights out.",
    "caps": "EVERYONE WANTS THE *EXCITING*|LIFE NOW.|THE TRIPS,|THE CAR,|THE NIGHTS OUT.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "plane, car, party icons orbit grey pawns"
   },
   {
    "text": "And that's fine. Excitement is fun.",
    "caps": "AND THAT'S FINE.|EXCITEMENT IS *FUN*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "confetti burst, tag THAT'S FINE"
   },
   {
    "text": "But look at anyone who built something real.",
    "caps": "BUT LOOK AT ANYONE|WHO *BUILT* SOMETHING REAL.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "a small glowing building with a tall crane"
   },
   {
    "text": "Years of the same routine. Same early alarm, same quiet work.",
    "caps": "YEARS OF THE SAME *ROUTINE*.|SAME EARLY ALARM,|SAME QUIET WORK.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "alarm at 6:00 repeating on a long row of calendar pages"
   },
   {
    "text": "Their friends posted highlights. They repeated the same habits.",
    "caps": "THEIR FRIENDS POSTED *HIGHLIGHTS*.|THEY REPEATED THE SAME HABITS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "grey phones show party photos while YOU works"
   },
   {
    "text": "Nobody claps for the fortieth day in a row.",
    "caps": "NOBODY CLAPS FOR THE|*FORTIETH* DAY IN A ROW.",
-   "gap": 0.4,
+   "gap": 0.5,
    "picture": "day counter at 40 with no one watching"
   },
   {
    "text": "That's exactly why so many people quit before it pays.",
    "caps": "THAT'S EXACTLY WHY SO|MANY PEOPLE *QUIT* BEFORE|IT PAYS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "grey pawns walk off the path one by one before a glowing coin"
   },
   {
    "text": "Boring isn't the opposite of success. It's the price.",
    "caps": "BORING ISN'T THE OPPOSITE|OF SUCCESS.|IT'S THE *PRICE*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "price tag BORING hangs on a trophy"
   },
   {
    "text": "The boring years buy the exciting life.",
    "caps": "THE BORING YEARS *BUY*|THE EXCITING LIFE.",
-   "gap": 0.55,
+   "gap": 0.5,
    "picture": "year coins drop into a machine, a glowing door opens",
    "punch": true
   },
   {
    "text": "So pick one thing. Do it daily. Let it be dull.",
    "caps": "SO PICK ONE THING.|DO IT DAILY.|LET IT BE *DULL*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "one icon on a daily tick row, grey background"
   },
   {
    "text": "Five years from now, your friends will ask how you got so lucky.",
    "caps": "FIVE YEARS FROM NOW,|YOUR FRIENDS WILL ASK|HOW YOU GOT SO *LUCKY*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "grey pawns point at YOU on a tall podium, ? bubbles"
   },
   {

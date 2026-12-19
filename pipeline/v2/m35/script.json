@@ -15,68 +15,68 @@
   {
    "text": "You're not lazy. You're scared.",
    "caps": "YOU'RE NOT *LAZY*.|YOU'RE *SCARED*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "frame 0: cyan YOU on a sofa with a crossed-out LAZY tag, a trembling shadow beside him and a ? ring; pop 0.4 s tag cracks, 1.2 s ring"
   },
   {
    "text": "Lazy people don't lie awake at night thinking about everything they're not doing.",
    "caps": "LAZY PEOPLE DON'T LIE|*AWAKE* AT NIGHT THINKING|ABOUT EVERYTHING THEY'RE NOT DOING.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "YOU in bed with a thought bubble of unticked task icons"
   },
   {
    "text": "You're not tired of the work. You're afraid of the result.",
    "caps": "YOU'RE NOT TIRED OF|THE WORK.|YOU'RE *AFRAID* OF THE RESULT.",
-   "gap": 0.4,
+   "gap": 0.5,
    "picture": "two cards: WORK ticked, RESULT with a ? ring and trembling"
   },
   {
    "text": "If you start and fail, you lose your favorite excuse.",
    "caps": "IF YOU START AND FAIL,|YOU LOSE YOUR FAVORITE *EXCUSE*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "an EXCUSE shield cracks in half when a START button is pressed"
   },
   {
    "text": "So you plan. You research. You watch ten more videos.",
    "caps": "SO YOU PLAN.|YOU *RESEARCH*.|YOU WATCH TEN MORE VIDEOS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "stack of video thumbnails grows around YOU"
   },
   {
    "text": "And that's fine. Planning feels like progress.",
    "caps": "AND THAT'S *FINE*.|PLANNING FEELS LIKE PROGRESS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "checklist ticks itself, tag THAT'S FINE"
   },
   {
    "text": "But a plan nobody starts is just a nice daydream.",
    "caps": "BUT A PLAN NOBODY|STARTS IS JUST A|NICE *DAYDREAM*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "cloud bubble with a house in it floats away"
   },
   {
    "text": "Fear doesn't leave before you begin. It leaves while you're doing it.",
    "caps": "FEAR DOESN'T LEAVE BEFORE|YOU BEGIN.|IT LEAVES WHILE YOU'RE|*DOING* IT.",
-   "gap": 0.4,
+   "gap": 0.5,
    "picture": "trembling shadow shrinks as YOU walks forward"
   },
   {
    "text": "Ten minutes in, the shaking stops.",
    "caps": "TEN MINUTES IN,|THE SHAKING *STOPS*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "timer 10:00, shadow dissolves"
   },
   {
    "text": "You don't feel brave first. You act, then you feel brave.",
    "caps": "YOU DON'T FEEL BRAVE FIRST.|YOU *ACT*,|THEN YOU FEEL BRAVE.",
-   "gap": 0.55,
+   "gap": 0.5,
    "picture": "two arrows: FEEL BRAVE → ACT crossed ✕, ACT → BRAVE ticked",
    "punch": true
   },
   {
    "text": "So do the scary thing for five minutes tonight.",
    "caps": "SO DO THE *SCARY*|THING FOR FIVE MINUTES TONIGHT.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "timer 5:00 over a glowing door"
   },
   {

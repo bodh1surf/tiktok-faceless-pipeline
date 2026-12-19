@@ -15,68 +15,68 @@
   {
    "text": "Comfort is expensive.",
    "caps": "*COMFORT* IS EXPENSIVE.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "frame 0: cyan YOU in a cozy armchair with a glowing price tag growing beside him and a ? ring; pop 0.4 s tag ticks up, 1.2 s ring"
   },
   {
    "text": "It never sends a bill. It just takes years.",
    "caps": "IT NEVER SENDS A BILL.|IT JUST TAKES *YEARS*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "calendar pages peel away behind the armchair"
   },
   {
    "text": "The warm bed. The same routine. The job you could do asleep.",
    "caps": "THE *WARM* BED.|THE SAME ROUTINE.|THE JOB YOU COULD|DO ASLEEP.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "bed, clock, desk icons pop one by one"
   },
   {
    "text": "And that's fine. Comfort feels like peace.",
    "caps": "AND THAT'S FINE.|COMFORT FEELS LIKE *PEACE*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "soft glow around the chair, tag THAT'S FINE"
   },
   {
    "text": "But peace and comfort aren't the same thing.",
    "caps": "BUT PEACE AND COMFORT|AREN'T THE *SAME* THING.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "two labels PEACE and COMFORT pull apart"
   },
   {
    "text": "Comfort says, stay where it's safe. Peace says, you did what you came to do.",
    "caps": "COMFORT SAYS,|STAY WHERE IT'S *SAFE*.|PEACE SAYS,|YOU DID WHAT YOU|CAME TO DO.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "fence around the armchair vs an open road"
   },
   {
    "text": "Five years of comfort looks exactly like five years of nothing.",
    "caps": "FIVE YEARS OF COMFORT|LOOKS EXACTLY LIKE FIVE|YEARS OF *NOTHING*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "five identical calendar years, empty trophy shelf"
   },
   {
    "text": "The people who got somewhere were uncomfortable all the time.",
    "caps": "THE PEOPLE WHO GOT|SOMEWHERE WERE *UNCOMFORTABLE* ALL|THE TIME.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "glowing pawn climbs a rocky stair, sweat drops"
   },
   {
    "text": "Awkward calls. Early alarms. Saying no to the easy yes.",
    "caps": "*AWKWARD* CALLS.|EARLY ALARMS.|SAYING NO TO THE|EASY YES.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "phone, alarm, a NO stamp over an easy YES"
   },
   {
    "text": "Be uncomfortable now, or be regretful later.",
    "caps": "BE UNCOMFORTABLE NOW,|OR BE *REGRETFUL* LATER.",
-   "gap": 0.55,
+   "gap": 0.5,
    "picture": "two doors: HARD NOW lit, REGRET LATER dark",
    "punch": true
   },
   {
    "text": "You don't have to jump. Just do one thing today that feels too hard.",
    "caps": "YOU DON'T HAVE TO JUMP.|JUST DO ONE THING|TODAY THAT FEELS TOO *HARD*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "a single heavy step icon lights on a path"
   },
   {

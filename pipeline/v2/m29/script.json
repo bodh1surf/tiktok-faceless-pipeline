@@ -1,0 +1,89 @@
+{
+ "id": "m29",
+ "title": "The janitor who died with eight million",
+ "style": "motivxmab look; people story with a real person (our words, our pictures). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "The janitor who quietly became a millionaire. How to get rich slowly. #investing #millionaire #money #stocks #fyp",
+ "facts": "Ronald Read (1921-2014), Brattleboro, Vermont: worked ~25 years at a gas station and ~17 years as a janitor at JCPenney; drove a used car; bought dividend stocks and held them. Estate ~$8 million; left ~$4.8M to Brattleboro Memorial Hospital and ~$1.2M to Brooks Memorial Library (widely reported, e.g. WSJ, 2015).",
+ "lines": [
+  {
+   "text": "A janitor died with eight million dollars.",
+   "caps": "A *JANITOR* DIED WITH|*EIGHT* MILLION DOLLARS.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU (old man, mop beside him) next to a counter showing $8,000,000 and a ? ring; pop 0.4 s counter flashes, 1.2 s ring"
+  },
+  {
+   "text": "His name was Ronald Read. He pumped gas. Then he cleaned floors.",
+   "caps": "HIS NAME WAS RONALD READ.|HE PUMPED GAS.|THEN HE CLEANED *FLOORS*.",
+   "gap": 0.3,
+   "picture": "gas pump icon, then a mop and bucket"
+  },
+  {
+   "text": "He drove an old car and fixed his own clothes.",
+   "caps": "HE DROVE AN *OLD*|CAR AND FIXED HIS|OWN CLOTHES.",
+   "gap": 0.3,
+   "picture": "old line-art car; a safety pin icon"
+  },
+  {
+   "text": "Nobody thought he had money.",
+   "caps": "*NOBODY* THOUGHT HE HAD MONEY.",
+   "gap": 0.3,
+   "picture": "grey pawns walk past him without looking"
+  },
+  {
+   "text": "Whenever he could, he bought shares in big, boring companies. And never sold.",
+   "caps": "WHENEVER HE COULD,|HE BOUGHT SHARES IN BIG,|BORING COMPANIES.|AND *NEVER* SOLD.",
+   "gap": 0.3,
+   "picture": "small share certificates stack into a folder, one by one"
+  },
+  {
+   "text": "Dividends came in, and he bought more.",
+   "caps": "DIVIDENDS CAME IN,|AND HE BOUGHT *MORE*.",
+   "gap": 0.3,
+   "picture": "coins flow back from the folder and turn into more certificates"
+  },
+  {
+   "text": "Decades later, it was worth about eight million dollars.",
+   "caps": "DECADES LATER,|IT WAS WORTH ABOUT|*EIGHT* MILLION DOLLARS.",
+   "gap": 0.55,
+   "picture": "counter rolls to $8,000,000, ring"
+  },
+  {
+   "text": "He left millions to his local hospital and library.",
+   "caps": "HE LEFT MILLIONS TO|HIS LOCAL *HOSPITAL* AND LIBRARY.",
+   "gap": 0.3,
+   "picture": "hospital and library buildings light up"
+  },
+  {
+   "text": "He wasn't a genius. He was patient.",
+   "caps": "HE WASN'T A GENIUS.|HE WAS *PATIENT*.",
+   "gap": 0.55,
+   "picture": "hourglass, slow sand",
+   "punch": true
+  },
+  {
+   "text": "He didn't earn more. He just kept more, and let it grow.",
+   "caps": "HE DIDN'T EARN MORE.|HE JUST *KEPT* MORE,|AND LET IT GROW.",
+   "gap": 0.3,
+   "picture": "two jars: grey pawn's empties, YOU's grows"
+  },
+  {
+   "text": "You don't need a big salary to build wealth. You need time.",
+   "caps": "YOU DON'T NEED A|BIG SALARY TO BUILD WEALTH.|YOU NEED *TIME*.",
+   "gap": 0.3,
+   "picture": "clock hands sweep around YOU"
+  },
+  {
+   "text": "So the next time someone looks ordinary, remember the janitor.",
+   "caps": "SO THE NEXT TIME|SOMEONE LOOKS ORDINARY,|REMEMBER THE *JANITOR*.",
+   "gap": 0.3,
+   "picture": "back to the opening: old man with mop, $8,000,000 counter, ring"
+  }
+ ]
+}

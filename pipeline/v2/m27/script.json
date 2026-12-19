@@ -1,0 +1,89 @@
+{
+ "id": "m27",
+ "title": "Your tax refund isn't a bonus",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "caption": "Is a big tax refund good? It's your own money, back late. #taxrefund #taxes #money #personalfinance #fyp",
+ "facts": "Illustrative US example: a $3,000 refund = $250/month over-withheld from pay ($3,000 / 12). Refunds pay no interest. Withholding is set on Form W-4 (adjust with care to avoid owing). Not tax advice.",
+ "lines": [
+  {
+   "text": "Your tax refund isn't a bonus. It's a loan.",
+   "caps": "YOUR TAX REFUND ISN'T|A *BONUS*.|IT'S A *LOAN*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a big $3,000 cheque with a gift bow, a red ✕ stamped over the bow; pop 0.4 s ✕ stamps, 1.2 s ? ring"
+  },
+  {
+   "text": "Every spring, people celebrate a three thousand dollar refund like they just won something.",
+   "caps": "EVERY SPRING,|PEOPLE CELEBRATE A THREE|THOUSAND DOLLAR REFUND LIKE|THEY JUST *WON* SOMETHING.",
+   "gap": 0.3,
+   "picture": "grey pawns cheering with confetti around a cheque"
+  },
+  {
+   "text": "A trip. A new TV. Finally, a bit of breathing room.",
+   "caps": "A *TRIP*.|A NEW TV.|FINALLY, A BIT OF BREATHING|ROOM.",
+   "gap": 0.3,
+   "picture": "icons pop: plane, TV, a relaxed pawn"
+  },
+  {
+   "text": "But that money was never extra. It was yours the whole time.",
+   "caps": "BUT THAT MONEY WAS|NEVER EXTRA.|IT WAS *YOURS* THE|WHOLE TIME.",
+   "gap": 0.3,
+   "picture": "cheque turns into twelve small coins labelled with months"
+  },
+  {
+   "text": "Three thousand a year is two hundred and fifty dollars, taken from every paycheck, every month.",
+   "caps": "THREE THOUSAND A YEAR|IS TWO HUNDRED AND|*FIFTY* DOLLARS,|TAKEN FROM EVERY PAYCHECK,|EVERY MONTH.",
+   "gap": 0.3,
+   "picture": "payslip each month, a $250 slice cut off and flying to a government building"
+  },
+  {
+   "text": "You lent it to the government for a year. And they paid you zero interest.",
+   "caps": "YOU LENT IT TO|THE GOVERNMENT FOR A YEAR.|AND THEY PAID YOU|*ZERO* INTEREST.",
+   "gap": 0.55,
+   "picture": "building holds the coins; interest counter reads 0%, ring"
+  },
+  {
+   "text": "Meanwhile, that same month, you put groceries on a credit card charging twenty four percent.",
+   "caps": "MEANWHILE, THAT SAME MONTH,|YOU PUT *GROCERIES* ON|A CREDIT CARD CHARGING|TWENTY FOUR PERCENT.",
+   "gap": 0.3,
+   "picture": "shopping cart icon, card swipe, red 24%"
+  },
+  {
+   "text": "You were short on cash all year, stressed about every bill, while your own money sat in someone else's account doing nothing.",
+   "caps": "YOU WERE *SHORT* ON|CASH ALL YEAR,|STRESSED ABOUT EVERY BILL,|WHILE YOUR OWN MONEY|SAT IN SOMEONE ELSE'S|ACCOUNT DOING NOTHING.",
+   "gap": 0.3,
+   "picture": "YOU with empty pockets, coins piled behind glass"
+  },
+  {
+   "text": "So check your withholding form at work. Get it close to what you actually owe each year.",
+   "caps": "SO CHECK YOUR *WITHHOLDING*|FORM AT WORK.|GET IT CLOSE TO|WHAT YOU ACTUALLY OWE|EACH YEAR.",
+   "gap": 0.3,
+   "picture": "W-4 form icon with a slider moving to the middle"
+  },
+  {
+   "text": "A big refund feels like a win. It just means you got paid late.",
+   "caps": "A BIG REFUND FEELS|LIKE A WIN.|IT JUST MEANS YOU|GOT PAID *LATE*.",
+   "gap": 0.55,
+   "picture": "calendar with a coin arriving at the far end, clock icon",
+   "punch": true
+  },
+  {
+   "text": "Two hundred and fifty extra every month can pay down debt, or start an emergency fund, right now.",
+   "caps": "TWO HUNDRED AND FIFTY|EXTRA EVERY MONTH CAN|PAY DOWN DEBT,|OR START AN EMERGENCY FUND,|RIGHT *NOW*.",
+   "gap": 0.3,
+   "picture": "monthly coins flow into a glowing jar labelled SAFETY"
+  },
+  {
+   "text": "So next spring, don't celebrate the refund like a prize. Ask yourself why you lent it to them in the first place.",
+   "caps": "SO NEXT SPRING,|DON'T CELEBRATE THE REFUND|LIKE A PRIZE.|ASK YOURSELF WHY YOU|*LENT* IT TO THEM|IN THE FIRST PLACE.",
+   "gap": 0.3,
+   "picture": "back to the opening: the $3,000 cheque with the bow, ✕ stamp, ring"
+  }
+ ]
+}

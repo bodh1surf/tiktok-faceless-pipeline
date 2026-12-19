@@ -1,5 +1,5 @@
 # POST m25: The kid who got told no fifty times  (NO. 41)
-Status: **READY**  ·  Target slot: **Sat 2 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Sat 2 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

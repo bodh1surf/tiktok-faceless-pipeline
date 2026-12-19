@@ -35,6 +35,7 @@ ffmpeg -i V -af silencedetect=n=-40dB:d=0.4 -f null - 2>&1 | grep silence_
 ```
 
 ## Changelog (raises)
+- 2026-12-19 14:55: truth gate: no invented exact figures on screen (year-by-year values, percentages) unless the source states them; use rounded sourced numbers or shapes (m29).
 - 2026-12-19 12:10: no near-empty beats (>0.5 s YOU alone / YOU + pill), show the verb on its word. Most common deny reason m16-m21.
 - 2026-12-14 00:45: no empty boxes as props; each line's picture readable within 0.5 s (from m12/m13).
 - 2026-12-13 20:20: gate 0 (first 2 seconds) scored separately; measured part + judged part; tool first2s.py. Linked analytics/RULES-FROM-DATA.md.

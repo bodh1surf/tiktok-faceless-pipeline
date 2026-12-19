@@ -1,5 +1,5 @@
 # POST m30: The waiter who learned every name  (NO. 44)
-Status: **READY**  ·  Target slot: **Sun 3 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Sun 3 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

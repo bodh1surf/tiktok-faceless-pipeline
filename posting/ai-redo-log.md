@@ -42,3 +42,4 @@ Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m
 | m25 | 2 Jan 17:00, Destroy it All / YUJI! (Slowed) -15 dB |
 | m26 | 2 Jan 23:00, two faced - purc -12 dB |
 | m29 | 3 Jan 17:00, Time - Hans Zimmer (1:00 version) -20 dB |
+| m30 | 3 Jan 23:00, Solas - Jamie Duffy -20 dB |

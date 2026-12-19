@@ -44,3 +44,4 @@ Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m
 | m29 | 3 Jan 17:00, Time - Hans Zimmer (1:00 version) -20 dB |
 | m30 | 3 Jan 23:00, Solas - Jamie Duffy -20 dB |
 | m27 | 4 Jan 17:00, FOCUS 3 (Ultra Slowed) - quietshadow -12 dB; NOTE track is 1:00, video 1:01.4 so last ~1.4 s no music |
+| m28 | 4 Jan 23:00, Can You Hear The Music - Ludwig Göransson -20 dB; NOTE track 1:00, video 1:02 so last ~2 s no music |

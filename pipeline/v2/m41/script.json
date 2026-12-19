@@ -1,0 +1,107 @@
+{
+ "id": "m41",
+ "title": "Your loan term costs thousands",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "caption": "How loan length changes what you pay: a $30,000 student loan can cost $11,600 more. #studentloans #debt #money #personalfinance #fyp",
+ "facts": "Illustrative: $30,000 loan at 6% APR, monthly payments. 10 years (120 payments): ~$333/month, total ~$39,967, interest ~$9,967. 20 years (240 payments): ~$215/month, total ~$51,583, interest ~$21,583. Extra interest from the longer term ~$11,616; monthly saving ~$118. Not advice.",
+ "lines": [
+  {
+   "text": "Your loan term costs thousands.",
+   "caps": "YOUR LOAN *TERM* COSTS THOUSANDS.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding two contracts, one marked 10 YEARS and one 20 YEARS, with a red $ tag growing between them and a ? ring; pop 0.4 s tags stamp, 1.2 s ring"
+  },
+  {
+   "text": "Same loan. Same rate. Different number of years. And thousands of dollars apart.",
+   "caps": "SAME LOAN.|SAME RATE.|DIFFERENT NUMBER OF *YEARS*.|AND THOUSANDS OF DOLLARS APART.",
+   "gap": 0.3,
+   "picture": "two identical loan cards with different year bars and a gap"
+  },
+  {
+   "text": "Plenty of people only look at the monthly payment, because that's what hits their bank account.",
+   "caps": "PLENTY OF PEOPLE ONLY|LOOK AT THE *MONTHLY* PAYMENT,|BECAUSE THAT'S WHAT HITS|THEIR BANK ACCOUNT.",
+   "gap": 0.3,
+   "picture": "bank account balance dropping by a payment each month"
+  },
+  {
+   "text": "Imagine someone who borrows thirty thousand dollars, at six percent.",
+   "caps": "IMAGINE SOMEONE WHO *BORROWS*|THIRTY THOUSAND DOLLARS,|AT SIX PERCENT.",
+   "gap": 0.3,
+   "picture": "loan card: 30,000 · 6% on a desk"
+  },
+  {
+   "text": "Over ten years, the payment is about three hundred and thirty three dollars a month.",
+   "caps": "OVER *TEN* YEARS,|THE PAYMENT IS ABOUT|THREE HUNDRED AND THIRTY|THREE DOLLARS A MONTH.",
+   "gap": 0.3,
+   "picture": "10-year bar, monthly coin of 333"
+  },
+  {
+   "text": "In total, they pay about forty thousand dollars. Nearly ten thousand of that is interest.",
+   "caps": "IN TOTAL,|THEY PAY ABOUT FORTY|THOUSAND DOLLARS.|NEARLY TEN THOUSAND OF|THAT IS *INTEREST*.",
+   "gap": 0.4,
+   "picture": "bar splits: white 30,000, red about 10,000"
+  },
+  {
+   "text": "Now stretch it to twenty years.",
+   "caps": "NOW *STRETCH* IT TO|TWENTY YEARS.",
+   "gap": 0.4,
+   "picture": "the bar stretches to double length"
+  },
+  {
+   "text": "The payment drops to about two hundred and fifteen dollars. Feels so much easier.",
+   "caps": "THE PAYMENT *DROPS* TO|ABOUT TWO HUNDRED AND|FIFTEEN DOLLARS.|FEELS SO MUCH EASIER.",
+   "gap": 0.3,
+   "picture": "monthly coin shrinks to 215, relief tag"
+  },
+  {
+   "text": "But the total climbs to about fifty two thousand dollars.",
+   "caps": "BUT THE TOTAL *CLIMBS*|TO ABOUT FIFTY TWO|THOUSAND DOLLARS.",
+   "gap": 0.4,
+   "picture": "the red part grows, counter rolls to 51,583"
+  },
+  {
+   "text": "More than twenty one thousand is interest. That's over eleven thousand more, for the same loan.",
+   "caps": "MORE THAN TWENTY ONE|THOUSAND IS INTEREST.|THAT'S OVER *ELEVEN* THOUSAND MORE,|FOR THE SAME LOAN.",
+   "gap": 0.3,
+   "picture": "red bar doubles, counter +11,616 stamped"
+  },
+  {
+   "text": "A lower payment isn't cheaper. It's just slower to pay.",
+   "caps": "A LOWER PAYMENT ISN'T CHEAPER.|IT'S JUST *SLOWER* TO PAY.",
+   "gap": 0.55,
+   "picture": "snail icon walks along the long bar",
+   "punch": true
+  },
+  {
+   "text": "You didn't save a hundred and eighteen dollars a month. You rented it, at a price.",
+   "caps": "YOU DIDN'T SAVE A|HUNDRED AND EIGHTEEN DOLLARS|A MONTH.|YOU *RENTED* IT,|AT A PRICE.",
+   "gap": 0.3,
+   "picture": "118 coin with a red price tag attached"
+  },
+  {
+   "text": "So pay more when you can. Even an extra fifty dollars shortens the loan.",
+   "caps": "SO PAY MORE WHEN|YOU CAN.|EVEN AN EXTRA FIFTY|DOLLARS *SHORTENS* THE LOAN.",
+   "gap": 0.3,
+   "picture": "extra coin drops in, the bar shortens"
+  },
+  {
+   "text": "Check the total cost before the monthly payment, every time.",
+   "caps": "CHECK THE *TOTAL* COST|BEFORE THE MONTHLY PAYMENT,|EVERY TIME.",
+   "gap": 0.3,
+   "picture": "cursor circles TOTAL on a contract, MONTHLY greyed"
+  },
+  {
+   "text": "Your loan term costs thousands. Choose it on purpose.",
+   "caps": "YOUR LOAN TERM COSTS THOUSANDS.|CHOOSE IT ON *PURPOSE*.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU chooses the 10 YEARS contract, ring"
+  }
+ ]
+}

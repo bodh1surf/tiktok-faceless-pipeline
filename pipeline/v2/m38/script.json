@@ -1,0 +1,107 @@
+{
+ "id": "m38",
+ "title": "Free money you're ignoring",
+ "style": "motivxmab look; money explainer (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "How a 401k match works: free money you're ignoring could be $170,000. #401k #retirement #money #investing #fyp",
+ "facts": "Illustrative: $60,000 salary; employee puts in 6% = $3,600/yr; employer matches 50% of that = $1,800/yr (a 50% instant return on the match). At 7%/yr for 30 years (end-of-year): $3,600/yr = ~$340,059; $5,400/yr = ~$510,088; difference ~$170,029. Match rules vary by employer; not advice.",
+ "lines": [
+  {
+   "text": "Free money you're ignoring.",
+   "caps": "*FREE* MONEY YOU'RE IGNORING.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU walking past a huge glowing pile of coins marked MATCH with a ? ring and a red ✕ over his eyes; pop 0.4 s pile pulses, 1.2 s ring"
+  },
+  {
+   "text": "Lots of employers add free money to your retirement plan, if you put some in first.",
+   "caps": "LOTS OF EMPLOYERS ADD|*FREE* MONEY TO YOUR|RETIREMENT PLAN,|IF YOU PUT SOME|IN FIRST.",
+   "gap": 0.3,
+   "picture": "a building drops a coin into a jar each time YOU drops one"
+  },
+  {
+   "text": "It's called a match. And lots of people never check if they have one.",
+   "caps": "IT'S CALLED A *MATCH*.|AND LOTS OF PEOPLE|NEVER CHECK IF THEY|HAVE ONE.",
+   "gap": 0.3,
+   "picture": "word MATCH in big letters, grey pawns walk past a closed envelope"
+  },
+  {
+   "text": "Say you earn sixty thousand dollars, and your employer matches half of the first six percent.",
+   "caps": "SAY YOU EARN *SIXTY*|THOUSAND DOLLARS,|AND YOUR EMPLOYER MATCHES|HALF OF THE FIRST|SIX PERCENT.",
+   "gap": 0.3,
+   "picture": "payslip $60,000 with a 6% slice highlighted and a 50% tag"
+  },
+  {
+   "text": "Six percent is thirty six hundred dollars from you.",
+   "caps": "SIX PERCENT IS *THIRTY*|SIX HUNDRED DOLLARS FROM YOU.",
+   "gap": 0.3,
+   "picture": "coin stack counter rolls to 3,600 into a jar"
+  },
+  {
+   "text": "Your employer adds eighteen hundred more.",
+   "caps": "YOUR EMPLOYER ADDS *EIGHTEEN*|HUNDRED MORE.",
+   "gap": 0.4,
+   "picture": "a second coin stack of 1,800 drops from the building"
+  },
+  {
+   "text": "That's a fifty percent return, on day one.",
+   "caps": "THAT'S A *FIFTY* PERCENT RETURN,|ON DAY ONE.",
+   "gap": 0.55,
+   "picture": "50% tag stamped on the jar, ring"
+  },
+  {
+   "text": "Nothing in the stock market promises you that.",
+   "caps": "NOTHING IN THE STOCK|MARKET *PROMISES* YOU THAT.",
+   "gap": 0.3,
+   "picture": "a line chart wobbles up and down beside the steady jar"
+  },
+  {
+   "text": "Now imagine someone who skips it, because the paycheck feels tight.",
+   "caps": "NOW IMAGINE SOMEONE WHO|*SKIPS* IT,|BECAUSE THE PAYCHECK FEELS TIGHT.",
+   "gap": 0.3,
+   "picture": "YOU pushes the jar away, the building's coins vanish"
+  },
+  {
+   "text": "Over thirty years at seven percent, thirty six hundred a year grows to about three hundred and forty thousand.",
+   "caps": "OVER THIRTY YEARS AT|SEVEN PERCENT,|THIRTY SIX HUNDRED A|YEAR *GROWS* TO ABOUT|THREE HUNDRED AND FORTY THOUSAND.",
+   "gap": 0.3,
+   "picture": "jar counter rolls to 340,059 on a thirty-year timeline"
+  },
+  {
+   "text": "With the match, the same person has about five hundred and ten thousand dollars.",
+   "caps": "WITH THE MATCH,|THE SAME PERSON HAS|ABOUT *FIVE* HUNDRED AND|TEN THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "second bigger jar next to it, counter rolls to 510,088"
+  },
+  {
+   "text": "Skipping the match cost them about one hundred and seventy thousand dollars.",
+   "caps": "*SKIPPING* THE MATCH COST|THEM ABOUT ONE HUNDRED|AND SEVENTY THOUSAND DOLLARS.",
+   "gap": 0.55,
+   "picture": "gap between the jars fills red, counter 170,029"
+  },
+  {
+   "text": "Leaving free money on the table is the most expensive habit there is.",
+   "caps": "LEAVING FREE MONEY ON|THE *TABLE* IS THE|MOST EXPENSIVE HABIT THERE IS.",
+   "gap": 0.55,
+   "picture": "coin pile sits on a table and falls off the edge",
+   "punch": true
+  },
+  {
+   "text": "So check tonight if your employer matches, and put in at least enough to get all of it.",
+   "caps": "SO CHECK *TONIGHT* IF|YOUR EMPLOYER MATCHES,|AND PUT IN AT|LEAST ENOUGH TO GET|ALL OF IT.",
+   "gap": 0.3,
+   "picture": "a laptop showing a PLAN page with a MATCH tick"
+  },
+  {
+   "text": "Free money you're ignoring is still money you're losing.",
+   "caps": "FREE MONEY YOU'RE *IGNORING*|IS STILL MONEY YOU'RE LOSING.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU stops at the pile and grabs it, ring"
+  }
+ ]
+}

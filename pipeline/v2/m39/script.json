@@ -1,0 +1,95 @@
+{
+ "id": "m39",
+ "title": "Discipline beats talent. Always.",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "HOPUR - Slowed (cankick & NEVERLOSE)",
+ "backup": "two faced (purc)",
+ "caption": "Does discipline beat talent? Why showing up every day wins. #discipline #talent #mindset #consistency #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Discipline beats talent. Always.",
+   "caps": "*DISCIPLINE* BEATS TALENT.|*ALWAYS*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU with a heavy glowing dumbbell beside a grey genius pawn holding a lightbulb, VS tag and a ? ring; pop 0.4 s VS flashes, 1.2 s ring"
+  },
+  {
+   "text": "The most talented person you know isn't the most successful.",
+   "caps": "THE MOST *TALENTED* PERSON|YOU KNOW ISN'T THE|MOST SUCCESSFUL.",
+   "gap": 0.3,
+   "picture": "a lightbulb pawn sits under a SUCCESS podium he isn't on"
+  },
+  {
+   "text": "Talent shows up when it feels like it. Discipline shows up anyway.",
+   "caps": "TALENT SHOWS UP WHEN|IT *FEELS* LIKE IT.|DISCIPLINE SHOWS UP ANYWAY.",
+   "gap": 0.3,
+   "picture": "two doors: one opens only sometimes, one always open"
+  },
+  {
+   "text": "And that's fine. Talent is a great head start.",
+   "caps": "AND THAT'S FINE.|TALENT IS A GREAT|*HEAD* START.",
+   "gap": 0.3,
+   "picture": "a runner starts ahead of a grey line, tag THAT'S FINE"
+  },
+  {
+   "text": "But a head start only matters if you keep running.",
+   "caps": "BUT A HEAD START|ONLY MATTERS IF YOU|KEEP *RUNNING*.",
+   "gap": 0.3,
+   "picture": "the runner stops while a slower figure keeps walking"
+  },
+  {
+   "text": "Picture two people. One is brilliant, and bored in a week.",
+   "caps": "PICTURE TWO PEOPLE.|ONE IS *BRILLIANT*,|AND BORED IN A WEEK.",
+   "gap": 0.3,
+   "picture": "lightbulb pawn yawns, clock spins one week"
+  },
+  {
+   "text": "The other is average, and does the same thing every day for five years.",
+   "caps": "THE OTHER IS *AVERAGE*,|AND DOES THE SAME|THING EVERY DAY FOR|FIVE YEARS.",
+   "gap": 0.3,
+   "picture": "YOU repeats a task, five calendar years stack up"
+  },
+  {
+   "text": "Day one, the brilliant one looks unstoppable.",
+   "caps": "DAY ONE,|THE BRILLIANT ONE LOOKS *UNSTOPPABLE*.",
+   "gap": 0.3,
+   "picture": "lightbulb pawn glows on a tall podium"
+  },
+  {
+   "text": "Year five, the average one is in another league.",
+   "caps": "YEAR FIVE,|THE AVERAGE ONE IS|IN ANOTHER *LEAGUE*.",
+   "gap": 0.3,
+   "picture": "YOU on a huge podium, lightbulb pawn tiny below"
+  },
+  {
+   "text": "Talent starts the race. Discipline finishes it.",
+   "caps": "TALENT STARTS THE RACE.|DISCIPLINE *FINISHES* IT.",
+   "gap": 0.55,
+   "picture": "finish line tape breaks across YOU's chest",
+   "punch": true
+  },
+  {
+   "text": "You can't control how gifted you are. You control showing up.",
+   "caps": "YOU CAN'T *CONTROL* HOW|GIFTED YOU ARE.|YOU *CONTROL* SHOWING UP.",
+   "gap": 0.3,
+   "picture": "two dials: GIFT locked, SHOW UP turning"
+  },
+  {
+   "text": "So stop waiting to be good at it. Just show up tomorrow.",
+   "caps": "SO STOP WAITING TO|BE GOOD AT IT.|JUST SHOW UP *TOMORROW*.",
+   "gap": 0.3,
+   "picture": "calendar tomorrow square lights, YOU walks into it"
+  },
+  {
+   "text": "Discipline beats talent. Always.",
+   "caps": "*DISCIPLINE* BEATS TALENT.|ALWAYS.",
+   "gap": 0.15,
+   "picture": "back to the opening: dumbbell lifted high, lightbulb dim, ring"
+  }
+ ]
+}

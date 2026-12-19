@@ -32,3 +32,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 44 | m30 | The waiter who learned every name | Sun 3 Jan 2027 23:00 (2nd slot; m29 at 17:00) | Solas - Jamie Duffy (-20 dB) | READY | `ready/044-m30-waiter-every-name/POST.md` |
 | 45 | m27 | Your tax refund isn't a bonus | Mon 4 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/045-m27-tax-refund-loan/POST.md` |
 | 46 | m28 | Your car loan costs you a second car | Mon 4 Jan 2027 23:00 (2nd slot; m27 at 17:00) | Can You Hear The Music - Ludwig Göransson (-20 dB) | READY | `ready/046-m28-car-loan-second-car/POST.md` |
+| 47 | m31 | You're paying for apps you forgot | Tue 5 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/047-m31-forgotten-apps/POST.md` |

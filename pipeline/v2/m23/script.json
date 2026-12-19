@@ -15,67 +15,67 @@
   {
    "text": "Every group has that one friend who always says next time.",
    "caps": "EVERY GROUP HAS THAT|ONE FRIEND WHO ALWAYS|SAYS *NEXT* TIME.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "frame 0: YOU + grey friend, speech bubble NEXT TIME pops 0.4 s; 1.2 s ring"
   },
   {
    "text": "Next time I'll come to the gym. Next time I'll save.",
    "caps": "NEXT TIME I'LL COME|TO THE GYM.|NEXT TIME I'LL *SAVE*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "gym door and piggy bank greyed out"
   },
   {
    "text": "Next time I'll finally start the business I keep talking about.",
    "caps": "NEXT TIME I'LL FINALLY|START THE *BUSINESS* I|KEEP TALKING ABOUT.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "shop outline stays dashed"
   },
   {
    "text": "Five years go by. Same job. Same town. Same excuses.",
    "caps": "FIVE YEARS GO BY.|SAME JOB.|SAME TOWN.|SAME *EXCUSES*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "calendar flips, same desk"
   },
   {
    "text": "He's not lazy. He's just waiting for the perfect day to start.",
    "caps": "HE'S NOT LAZY.|HE'S JUST WAITING FOR|THE *PERFECT* DAY TO START.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "grey friend staring at a sun that never rises"
   },
   {
    "text": "But the perfect day doesn't come. It never has.",
    "caps": "BUT THE PERFECT DAY|DOESN'T *COME*.|IT NEVER HAS.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "calendar keeps flipping"
   },
   {
    "text": "Meanwhile, you said today. And you meant it.",
    "caps": "MEANWHILE, YOU SAID *TODAY*.|AND YOU MEANT IT.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "YOU with a TODAY pill, glowing"
   },
   {
    "text": "One workout. One page. One sale.",
    "caps": "ONE WORKOUT.|ONE PAGE.|ONE *SALE*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "three icons pop one by one"
   },
   {
    "text": "It looked small. Nobody clapped. Nobody even noticed.",
    "caps": "IT LOOKED SMALL.|NOBODY *CLAPPED*.|NOBODY EVEN NOTICED.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "quiet, no audience"
   },
   {
    "text": "But today stacks up. Next time stays at zero.",
    "caps": "BUT TODAY *STACKS* UP.|NEXT TIME STAYS AT ZERO.",
-   "gap": 0.3,
+   "gap": 0.58,
    "picture": "YOU's blocks stack tall, friend's stay at zero"
   },
   {
    "text": "Next time is just never, said politely.",
    "caps": "NEXT TIME IS JUST|NEVER, SAID *POLITELY*.",
-   "gap": 0.3,
+   "gap": 0.58,
    "picture": "NEXT TIME text morphs to NEVER",
    "punch": true
   },

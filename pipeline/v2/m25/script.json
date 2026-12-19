@@ -15,67 +15,67 @@
   {
    "text": "The kid who got told no fifty times is going to win.",
    "caps": "THE KID WHO GOT|TOLD NO FIFTY TIMES|IS GOING TO *WIN*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "frame 0: YOU with a counter NO x50 ticking; 0.4 s, 1.2 s ring"
   },
   {
    "text": "No from the team. No from the girl. No from every job.",
    "caps": "NO FROM THE TEAM.|NO FROM THE GIRL.|NO FROM EVERY *JOB*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "three NO stamps hit"
   },
   {
    "text": "Everyone thought he'd quit. Honestly, for a while, so did he.",
    "caps": "EVERYONE THOUGHT HE'D *QUIT*.|HONESTLY, FOR A WHILE,|SO DID HE.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "grey pawns whisper, YOU's glow dims"
   },
   {
    "text": "But here's what nobody saw.",
    "caps": "BUT HERE'S WHAT NOBODY *SAW*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "spotlight on YOU"
   },
   {
    "text": "Every single no made the next one hurt a little less.",
    "caps": "EVERY SINGLE NO MADE|THE NEXT ONE HURT|A LITTLE *LESS*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "pain bar shrinking per NO"
   },
   {
    "text": "By no number twenty, he stopped flinching.",
    "caps": "BY NO NUMBER TWENTY,|HE STOPPED *FLINCHING*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "YOU stands still while NOs bounce off"
   },
   {
    "text": "By number forty, he was asking every no for feedback.",
    "caps": "BY NUMBER FORTY,|HE WAS ASKING EVERY|NO FOR *FEEDBACK*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "notepad, YOU writing"
   },
   {
    "text": "By number fifty, he was good.",
    "caps": "BY NUMBER FIFTY,|HE WAS *GOOD*.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "skill bar fills"
   },
   {
    "text": "Then came the first yes. Then another. And it changed everything.",
    "caps": "THEN CAME THE FIRST|*YES*. THEN ANOTHER.|AND IT CHANGED EVERYTHING.",
-   "gap": 0.3,
+   "gap": 0.38,
    "picture": "a big YES card, ring"
   },
   {
    "text": "The people who never got rejected never asked.",
    "caps": "THE PEOPLE WHO NEVER|GOT REJECTED NEVER *ASKED*.",
-   "gap": 0.3,
+   "gap": 0.58,
    "picture": "grey pawns sitting, hands down"
   },
   {
    "text": "Rejection isn't the opposite of success. It's the training.",
    "caps": "REJECTION ISN'T THE OPPOSITE|OF SUCCESS.|IT'S THE *TRAINING*.",
-   "gap": 0.3,
+   "gap": 0.58,
    "picture": "NO stamps turn into steps",
    "punch": true
   },

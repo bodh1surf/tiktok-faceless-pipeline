@@ -15,67 +15,67 @@
   {
    "text": "You're scared of what people think. But they're not thinking about you.",
    "caps": "YOU'RE SCARED OF WHAT|PEOPLE THINK.|BUT THEY'RE NOT *THINKING*|ABOUT YOU.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "frame 0: YOU big with three grey pawns; 0.4 s thought bubbles over grey pawns show their own faces"
   },
   {
    "text": "They're thinking about themselves. Their bills. Their problems.",
    "caps": "THEY'RE THINKING ABOUT THEMSELVES.|THEIR *BILLS*.|THEIR PROBLEMS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "each grey pawn's bubble: bill, phone, mirror"
   },
   {
    "text": "You skipped the gym because you thought someone might stare at you.",
    "caps": "YOU SKIPPED THE GYM|BECAUSE YOU THOUGHT SOMEONE|MIGHT *STARE* AT YOU.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "YOU next to gym door, eyes icon"
   },
   {
    "text": "Nobody stared. They were too busy looking at themselves in the mirror.",
    "caps": "NOBODY STARED.|THEY WERE TOO BUSY|LOOKING AT THEMSELVES IN|THE *MIRROR*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "grey pawns facing mirrors"
   },
   {
    "text": "You didn't post the video because someone you know might laugh.",
    "caps": "YOU DIDN'T POST THE|VIDEO BECAUSE SOMEONE YOU|KNOW MIGHT *LAUGH*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "phone with post button greyed"
   },
   {
    "text": "They scrolled past in half a second.",
    "caps": "THEY SCROLLED PAST IN|HALF A *SECOND*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "feed scrolling fast, 0.5 s timer"
   },
   {
    "text": "You're giving years of your one life to people",
    "caps": "YOU'RE GIVING *YEARS* OF|YOUR ONE LIFE TO PEOPLE",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "calendar pages flying away from YOU"
   },
   {
    "text": "who spend five seconds thinking about you.",
    "caps": "WHO SPEND *FIVE* SECONDS|THINKING ABOUT YOU.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "stopwatch 5 s"
   },
   {
    "text": "That's the worst trade you'll ever make.",
    "caps": "THAT'S THE WORST *TRADE*|YOU'LL EVER MAKE.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "scale tips: YEARS vs 5 SEC"
   },
   {
    "text": "Do the weird thing. Wear the thing. Start the thing.",
    "caps": "DO THE WEIRD THING.|WEAR THE THING.|*START* THE THING.",
-   "gap": 0.3,
+   "gap": 0.58,
    "picture": "three pills pop: DO, WEAR, START"
   },
   {
    "text": "Nobody is watching as closely as you think.",
    "caps": "NOBODY IS *WATCHING* AS|CLOSELY AS YOU THINK.",
-   "gap": 0.3,
+   "gap": 0.58,
    "picture": "spotlight on YOU fades, crowd turned away",
    "punch": true
   },

@@ -42,3 +42,5 @@ ok(len(lp)<=1,'M7',f'pauses>0.6s {lp or "none"} (1 allowed before punch)')
 lo,hi=(61,999) if kind=='money' else (35,55)
 ok(lo<=dur<=hi,'M8',f'{dur:.1f}s ({kind} {lo}-{hi})')
 PY
+# M9 (WARN, judged by Reviewer): near-empty spans = YOU alone or YOU + a thin pill/outline for >=0.5 s. Look at every listed span; fill it or have a reason.
+python3 "$R/reviews/tools/emptyscan.py" "$V" 300 | sed 's/^RUNS \[\]$/WARN M9 near-empty spans: none/; s/^RUNS /WARN M9 near-empty spans (check frames): /'

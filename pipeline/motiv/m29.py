@@ -62,6 +62,11 @@ def building(x, w, h, label, a=1.0, lit=0.0, icon=None):
         from m18 import openbook
         openbook(x, FLOOR - h - 25, a)
 
+def gradcap(x, y, a=1.0):
+    line([(x - 110, y), (x, y - 45), (x + 110, y), (x, y + 45)], WHITE, a, 4, close=True, fill=((0.08, 0.09, 0.10), 1.0))
+    line([(x - 60, y + 25), (x - 60, y + 80), (x + 60, y + 80), (x + 60, y + 25)], WHITE, a, 4)
+    line([(x + 80, y + 8), (x + 80, y + 70)], BLUE_L, a, 3); P.c.new_path(); P.c.arc(x + 80, y + 75, 8, 0, 2 * math.pi); rgba(BLUE_L, a); P.c.fill()
+
 def opening(t):
     pawn(560, FLOOR, 340, 'you', 1, hdy=4)
     mop(770, 1, 0.08 * math.sin(t * 3))
@@ -69,8 +74,8 @@ def opening(t):
 
 def s0(t):
     opening(t)
-    n = int(8_000_000 * eo(seg(t, 0.0, 0.4)))
-    counter(1280, 330, f'${n:,}', 'LEFT BEHIND', 1)
+    k, a = pop(t, -0.15)
+    with at(1280, 330, k * (1 + 0.15 * (1 - seg(t, 0.3, 0.6)) * (t > 0.3))): counter(1280, 330, '$8 MILLION', 'LEFT BEHIND', a)
     qmark(1280, 160 + 50, 50, pop(t, 1.0)[1])
     ring(1280, 330, 190, t, 1.2)
 
@@ -79,7 +84,15 @@ def s1(t):
     u = eio(seg(t, tg + 0.3, tf - 0.1))
     x = lerp(620, 1150, u)
     pawn(x, FLOOR - 6 * abs(math.sin(t * 7)) * (0 < u < 1), 330, 'you', 1)
-    pill('RONALD READ', 620, 220, t, tn - 0.1, 32, BLUE_L, glow=True, out=tg + 0.2)
+    pill('RONALD READ', 620, 255, t, tn - 0.1, 32, BLUE_L, glow=True, out=tg + 0.2)
+    sa = pop(t, S(1) - 0.2)[1] * (1 - seg(t, tg + 0.1, tg + 0.4))
+    if sa > 0:
+        line([(1080, FLOOR), (1080, FLOOR - 250)], WHITE, sa, 5)
+        line([(890, FLOOR - 330), (1270, FLOOR - 330), (1270, FLOOR - 250), (890, FLOOR - 250)], WHITE, sa, 4, close=True, fill=((0.06, 0.08, 0.10), 1.0))
+        text('BRATTLEBORO, VT', 1080, FLOOR - 290, 26, BLUE_L, sa, 0.1)
+        text('SMALL TOWN', 1080, FLOOR - 375, 24, GREY, sa, 0.15)
+    if t < tg + 0.3:
+        with at(760, FLOOR, 0.9): mop(760, 1 - seg(t, tg, tg + 0.3), 0.08 * math.sin(t * 3))
     k, a = pop(t, tg - 0.3)
     with at(380, FLOOR, k): pump(380, a)
     k, a = pop(t, tf - 0.3)
@@ -129,11 +142,14 @@ def s5(t):
 def s6(t):
     td = wt(6, 'decades'); te = wt(6, 'eight')
     pawn(420, FLOOR, 320, 'you', 1, hdy=6 * seg(t, S(6), te))
-    yr = int(lerp(1950, 2014, eo(seg(t, td - 0.2, te - 0.2))))
-    calendar(820, 330, f'{yr}', 1, 0.06 * math.sin(t * 14) * (t < te - 0.2))
-    n = int(8_000_000 * eo(seg(t, td, te + 0.3)))
-    counter(1350, 360, f'${n:,}', 'WORTH', 1)
-    ring(1350, 360, 190, t, te + 0.1)
+    calendar(760, 300, 'DECADES', 1, 0.06 * math.sin(t * 14) * (t < te - 0.2))
+    g = eo(seg(t, S(6) - 0.2, te))
+    for i, x in enumerate((1050, 1200, 1350, 1500)):
+        n = int(1 + 9 * g * (0.4 + 0.2 * i))
+        coin_stack(x, FLOOR, n, 1)
+    k, a = pop(t, te - 0.15)
+    with at(1280, 260, k): counter(1280, 260, '$8 MILLION', 'WORTH', a)
+    ring(1280, 260, 190, t, te + 0.1)
 
 def s7(t):
     th = wt(7, 'hospital'); tl = wt(7, 'library')
@@ -148,8 +164,10 @@ def s7(t):
 def s8(t):
     tg = wt(8, 'genius'); tp = wt(8, 'patient')
     pawn(520, FLOOR, 340, 'you', 1)
-    pill('GENIUS', 1000, 300, t, tg - 0.2, 34, GREY)
-    xmark(1000, 300, 110, 40, seg(t, tg + 0.1, tg + 0.5))
+    k, a = pop(t, S(8) - 0.2)
+    with at(1000, 300, 1.3 * k): gradcap(1000, 300, a)
+    pill('GENIUS', 1000, 420, t, tg - 0.2, 30, GREY)
+    xmark(1000, 340, 120, 100, seg(t, tg, tg + 0.35))
     k, a = pop(t, tp - 0.3)
     with at(1400, 400, 1.8 * k): hourglass(1400, 400, a)
     stamp('PATIENT', 1000, 470, t, tp, BLUE_L, 40)
@@ -166,18 +184,18 @@ def s9(t):
 def s10(t):
     ts = wt(10, 'salary'); tt = wt(10, 'time')
     pawn(440, FLOOR, 330, 'you', 1)
-    pill('BIG SALARY', 1000, 300, t, ts - 0.3, 32, GREY)
+    pill('BIG SALARY', 1000, 300, t, S(10) - 0.25, 32, GREY)
     xmark(1000, 300, 130, 40, seg(t, ts + 0.3, ts + 0.7))
     tw = wt(10, 'wealth')
     k, a = pop(t, S(10) + 0.1)
     with at(1450, 380, k): clockface(1450, 380, 130, t * (2 + 6 * seg(t, tt - 0.2, tt + 0.3)), a)
-    with at(720, FLOOR, 1.4): jar(720, FLOOR - 75, 0.1 + 0.85 * eo(seg(t, tw - 0.3, E(10))), pop(t, tw - 0.3)[1])
+    with at(720, FLOOR, 1.4): jar(720, FLOOR - 75, 0.1 + 0.85 * eo(seg(t, tw - 0.3, E(10))), pop(t, S(10) - 0.25)[1])
     ring(1450, 380, 160, t, tt)
 
 def s11(t):
     tj = wt(11, 'janitor')
     opening(t)
-    counter(1280, 330, '$8,000,000', 'LEFT BEHIND', 1)
+    counter(1280, 330, '$8 MILLION', 'LEFT BEHIND', 1)
     for i, x in enumerate((1550, 1700)):
         pawn(x, FLOOR, 220, 'grey', pop(t, S(11) + 0.2 * i)[1], hdx=-14)
     ring(560, FLOOR - 170, 210, t, tj)

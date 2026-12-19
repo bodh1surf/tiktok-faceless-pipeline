@@ -63,6 +63,7 @@ VIDEOS = [  # posting order = series number
  ("m25-told-no-fifty", "m25.png", {"fx": .32, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE KID WHO GOT TOLD NO", ["50 NO'S.", "1 YES."], "EVERY NO IS A REP."),
  ("m26-friend-never-pays", "m26.png", {"fx": .36, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE FRIEND WHO NEVER PAYS", ["HE NEVER", "PAYS."], "HE'S SHOWING YOU WHO HE IS."),
  ("m29-janitor-eight-million", "m29.png", {"fx": .32, "fy": .714, "px": .5, "py": .97, "h": .78}, "A JANITOR DIED WITH", ["$8", "MILLION."], "HE WAS PATIENT."),
+ ("m30-waiter-every-name", "m30.png", {"fx": .34, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE WAITER WHO KNEW NAMES", ["NOW HE", "OWNS IT."], "LEARN THE NAMES."),
 ]
 
 if __name__ == "__main__":

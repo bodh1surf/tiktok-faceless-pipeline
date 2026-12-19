@@ -15,9 +15,9 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 27 | m11 | The one who leaves the party early | Tue 22 Dec 2026 23:00 (2nd slot; m03 at 17:00) | THE NIGHT - Slowed - nevermore (-12 dB) | SCHEDULED 17 Dec | `ready/027-m11-leaves-party-early/POST.md` |
 | 28 | m12 | The kid who sold sweets at school | Wed 23 Dec 2026 17:00 (2nd slot; m04 at 23:00) | addiction - Slowed - LONOWN & Asenssia (-12 dB) | SCHEDULED 17 Dec | `ready/028-m12-sweets-kid/POST.md` |
 | 29 | m13 | The guy with headphones on the bus | Fri 25 Dec 2026 23:00 (2nd slot; m06 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (bed) | SCHEDULED 17 Dec | `ready/029-m13-headphones-bus/POST.md` |
-| 30 | m14 | The kid who never raised his hand | Sun 27 Dec 2026 23:00 (2nd slot; m09 at 17:00) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | READY | `ready/030-m14-never-raised-his-hand/POST.md` |
-| 31 | m15 | The guy who ran past his whole street | Mon 28 Dec 2026 17:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | READY | `ready/031-m15-their-opinions/POST.md` |
-| 32 | m16 | The guy who always texted first | Mon 28 Dec 2026 23:00 (2nd slot; m15 at 17:00) | vyzee - SLOWED - minxto sxn (-12 dB) | READY | `ready/032-m16-stop-begging/POST.md` |
-| 33 | m17 | The guy who went quiet for a year | Tue 29 Dec 2026 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/033-m17-went-quiet/POST.md` |
-| 34 | m18 | The broke kid who walked like he owned the place | Tue 29 Dec 2026 23:00 (2nd slot; m17 at 17:00) | two faced - purc (-12 dB) | READY | `ready/034-m18-act-like-it/POST.md` |
-| 35 | m19 | The kid nobody saw at school | Wed 30 Dec 2026 17:00 | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | READY | `ready/035-m19-nobody-saw/POST.md` |
+| 30 | m14 | The kid who never raised his hand | Sun 27 Dec 2026 23:00 (2nd slot; m09 at 17:00) | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | SCHEDULED (AI off) | `ready/030-m14-never-raised-his-hand/POST.md` |
+| 31 | m15 | The guy who ran past his whole street | Mon 28 Dec 2026 17:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | SCHEDULED (AI off) | `ready/031-m15-their-opinions/POST.md` |
+| 32 | m16 | The guy who always texted first | Mon 28 Dec 2026 23:00 (2nd slot; m15 at 17:00) | vyzee - SLOWED - minxto sxn (-12 dB) | SCHEDULED (AI off) | `ready/032-m16-stop-begging/POST.md` |
+| 33 | m17 | The guy who went quiet for a year | Tue 29 Dec 2026 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | SCHEDULED (AI off) | `ready/033-m17-went-quiet/POST.md` |
+| 34 | m18 | The broke kid who walked like he owned the place | Tue 29 Dec 2026 23:00 (2nd slot; m17 at 17:00) | two faced - purc (-12 dB) | SCHEDULED (AI off) | `ready/034-m18-act-like-it/POST.md` |
+| 35 | m19 | The kid nobody saw at school | Wed 30 Dec 2026 17:00 | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | SCHEDULED (AI off) | `ready/035-m19-nobody-saw/POST.md` |

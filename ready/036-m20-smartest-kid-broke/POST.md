@@ -1,5 +1,5 @@
 # POST m20: The smartest kid you know is probably broke  (NO. 36)
-Status: **READY**  ·  Target slot: **Wed 30 Dec 2026 23:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Wed 30 Dec 2026 23:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

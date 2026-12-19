@@ -21,7 +21,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 33 | m17 | The guy who went quiet for a year | Tue 29 Dec 2026 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | SCHEDULED (AI off) | `ready/033-m17-went-quiet/POST.md` |
 | 34 | m18 | The broke kid who walked like he owned the place | Tue 29 Dec 2026 23:00 (2nd slot; m17 at 17:00) | two faced - purc (-12 dB) | SCHEDULED (AI off) | `ready/034-m18-act-like-it/POST.md` |
 | 35 | m19 | The kid nobody saw at school | Wed 30 Dec 2026 17:00 | S0N6F0RMYD34TH - Fatal Slowed - STAKILLAZ & DISGRACEMODE (-12 dB) | SCHEDULED (AI off) | `ready/035-m19-nobody-saw/POST.md` |
-| 36 | m20 | The smartest kid you know is probably broke | Wed 30 Dec 2026 23:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | READY | `ready/036-m20-smartest-kid-broke/POST.md` |
+| 36 | m20 | The smartest kid you know is probably broke | Wed 30 Dec 2026 23:00 | addiction - Slowed - LONOWN & Asenssia (-12 dB) | SCHEDULED (AI off) | `ready/036-m20-smartest-kid-broke/POST.md` |
 | 37 | m21 | Find yourself before you find your soulmate | Thu 31 Dec 2026 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/037-m21-find-yourself-first/POST.md` |
 | 38 | m22 | Stop caring what they think | Thu 31 Dec 2026 23:00 | METAMORPHOSIS - INTERWORLD (-12 dB) | READY | `ready/038-m22-stop-caring/POST.md` |
 | 39 | m23 | The friend who always says next time | Fri 1 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-20 dB) | READY | `ready/039-m23-next-time/POST.md` |

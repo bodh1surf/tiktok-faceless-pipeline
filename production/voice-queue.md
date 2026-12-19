@@ -16,12 +16,12 @@ Voices: motiv look = Andrew +14% (as m01-m09, owner-approved look); all other fo
 | m17 | pipeline/v2/m17/script.json | as script.json | DONE (GitHub Actions) |
 | m18 | pipeline/v2/m18/script.json | as script.json | DONE (GitHub Actions) |
 | m19 | pipeline/v2/m19/script.json | as script.json | DONE (GitHub Actions) |
-| m20 | pipeline/v2/m20/script.json | as script.json | QUEUED |
-| m21 | pipeline/v2/m21/script.json | as script.json | QUEUED |
-| m22 | pipeline/v2/m22/script.json | as script.json | QUEUED |
-| m23 | pipeline/v2/m23/script.json | as script.json | QUEUED |
-| m24 | pipeline/v2/m24/script.json | as script.json | QUEUED |
-| m25 | pipeline/v2/m25/script.json | as script.json | QUEUED |
-| m26 | pipeline/v2/m26/script.json | as script.json | QUEUED |
-| m31 | pipeline/v2/m31/script.json | as script.json | QUEUED |
-| m32 | pipeline/v2/m32/script.json | as script.json | QUEUED |
+| m20 | pipeline/v2/m20/script.json | as script.json | DONE (GitHub Actions) |
+| m21 | pipeline/v2/m21/script.json | as script.json | DONE (GitHub Actions) |
+| m22 | pipeline/v2/m22/script.json | as script.json | DONE (GitHub Actions) |
+| m23 | pipeline/v2/m23/script.json | as script.json | DONE (GitHub Actions) |
+| m24 | pipeline/v2/m24/script.json | as script.json | DONE (GitHub Actions) |
+| m25 | pipeline/v2/m25/script.json | as script.json | DONE (GitHub Actions) |
+| m26 | pipeline/v2/m26/script.json | as script.json | DONE (GitHub Actions) |
+| m31 | pipeline/v2/m31/script.json | as script.json | DONE (GitHub Actions) |
+| m32 | pipeline/v2/m32/script.json | as script.json | DONE (GitHub Actions) |

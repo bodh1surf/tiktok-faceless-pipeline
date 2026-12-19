@@ -37,3 +37,4 @@ Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m
 | m20 | 30 Dec 23:00, addiction - Slowed -12 dB |
 | m21 | 31 Dec 17:00, snowfall - Øneheart & reidenshi -20 dB |
 | m22 | 31 Dec 23:00, METAMORPHOSIS - INTERWORLD -12 dB |
+| m23 | 1 Jan 17:00, where am i supposed to go? - ridgeclub -20 dB |

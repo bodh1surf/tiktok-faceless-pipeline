@@ -1,5 +1,5 @@
 # POST m23: The friend who always says next time  (NO. 39)
-Status: **READY**  ·  Target slot: **Fri 1 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Fri 1 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

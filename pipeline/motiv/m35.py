@@ -22,13 +22,18 @@ def s0(t):
 def s1(t):
     tl = wt(1, 'lie'); tt = wt(1, 'doing')
     pawn(520, FLOOR, 300, 'you', 1)
+    k0, a0 = pop(t, S(1) + 0.05)
+    with at(1000, 420, k0):
+        line([(850, FLOOR), (1150, FLOOR), (1150, FLOOR - 70), (850, FLOOR - 70)], WHITE, a0, 5, close=True, fill=((0.08, 0.1, 0.14), 1.0))
+    pawn(1000, FLOOR - 70, 250, 'grey', a0)
+    stamp('LAZY', 1000, 230, t, S(1) + 0.1, GREY, 46)
     for i in range(4):
         k, a = pop(t, tl + 0.2 * i)
-        x = 950 + 220 * i; y = 330 + 40 * (i % 2)
+        x = 1250 + 200 * i; y = 330 + 40 * (i % 2)
         with at(x, y, k): card(x, y, 150, 150, a)
         line([(x - 40, y - 25), (x + 40, y - 25)], GREY, a, 5)
         line([(x - 40, y + 15), (x + 20, y + 15)], GREY, a, 5)
-    pill('LIE AWAKE', 1000, 560, t, tl - 0.1, 30, WHITE)
+    pill('LIE AWAKE', 1500, 560, t, tl - 0.1, 30, WHITE)
 
 def s2(t):
     tw = wt(2, 'work'); tr = wt(2, 'result')
@@ -75,31 +80,33 @@ def s5(t):
 
 def s6(t):
     td = wt(6, 'daydream'); tn = wt(6, 'nobody')
-    pawn(480, FLOOR, 300, 'you', 1)
-    u = seg(t, td - 0.2, td + 1.6)
-    x = 1100 + 380 * u; y = 400 - 110 * u
-    with at(x, y, 1.3):
+    pawn(480, FLOOR, 330, 'you', 1)
+    u = seg(t, td, td + 1.6)
+    x = 1150 + 350 * u; y = 400 - 90 * u
+    k, a = pop(t, S(6) - 0.05)
+    with at(x, y, 1.9 * k):
         cl = [(x - 140, y + 40), (x - 140, y - 20), (x - 70, y - 70), (x + 40, y - 70), (x + 140, y - 20), (x + 140, y + 40)]
-        line(cl, GREY, 1 - 0.5 * u, 5, close=True)
-        text('HOUSE', x, y - 10, 36, WHITE, 1 - 0.5 * u, 0.1)
-    pill('NOT STARTED', 1000, 560, t, tn - 0.2, 28, GREY)
+        line(cl, GREY, (1 - 0.5 * u) * a, 5, close=True)
+        text('HOUSE', x, y - 10, 36, WHITE, (1 - 0.5 * u) * a, 0.1)
+    pill('NOT STARTED', 1150, 600, t, tn - 0.2, 30, GREY)
 
 def s7(t):
-    tg = wt(7, 'doing')
-    u = seg(t, tg - 0.8, tg + 1.0)
-    pawn(520 + 700 * u, FLOOR, 330, 'you', 1)
-    shadow(420, 330 * (1 - 0.65 * u), t, 0.8 * (1 - 0.5 * u), 1 - u)
-    pill('FEAR', 420, 330, t, wt(7, 'doesn') - 0.1, 30, GREY)
+    tl = wt(7, 'leaves')
+    u = seg(t, tl - 0.2, tl + 1.4)
+    pawn(1000 + 500 * seg(t, S(7), E(7)), FLOOR, 330, 'you', 1)
+    fx = 420 - 600 * u
+    pawn(fx + 4 * math.sin(t * 40) * (1 - u), FLOOR, 330, 'grey', 0.85 * (1 - 0.3 * u), hdx=-6)
+    pill('FEAR', fx, 190, t, S(7) - 0.1, 30, GREY)
 
 def s8(t):
     tm = wt(8, 'minutes'); tz = wt(8, 'stops')
     u = seg(t, tm, tz)
-    pawn(620, FLOOR, 330, 'you', 1)
+    pawn(1450, FLOOR, 330, 'you', 1)
     k, a = pop(t, S(8))
-    with at(1250, 380, 1.4 * k):
-        text(f'{int(10 - 10 * u):02d}:00' if u < 1 else '00:00', 1250, 380, 100, WHITE, a, 0.1, glow=u > .9)
-    shadow(1000, 330 * (1 - u), t, 0.8 * (1 - u), 1 - u)
-    ring(1250, 380, 170, t, tz)
+    with at(900, 400, 1.4 * k):
+        text(f'{int(10 - 10 * u):02d}:00' if u < 1 else '00:00', 900, 400, 100, WHITE, a, 0.1, glow=u > .9)
+    pawn(420 + 3 * math.sin(t * 40) * (1 - u), FLOOR, 330, 'grey', 0.8 * (1 - 0.8 * u), hdx=-6)
+    ring(900, 400, 170, t, tz)
 
 def s9(t):
     tf = wt(9, 'feel'); ta = wt(9, 'act')
@@ -124,7 +131,9 @@ def s11(t):
     tl = wt(11, 'start')
     u = seg(t, S(11), S(11) + 0.8)
     pawn(640, FLOOR - 40 * (1 - u), 370, 'you', 1)
-    stamp('ONE START', 1150, 330, t, tl - 0.3, BLUE_L, 52)
+    stamp('LAZY', 1250, 400, t, S(11) + 0.05, GREY, 90)
+    xmark(1250, 400, 230, 90, seg(t, S(11) + 0.3, S(11) + 0.6))
+    stamp('ONE START', 1250, 560, t, tl - 0.3, BLUE_L, 52)
     ring(640, FLOOR - 190, 220, t, tl)
 
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11]

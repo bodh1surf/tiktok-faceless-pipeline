@@ -24,14 +24,18 @@ def s0(t):
 
 def s1(t):
     tc = wt(1, 'wakes') ; ty = wt(1, 'admire')
-    for i, x in enumerate((650, 1000, 1350)):
+    kb, ab = pop(t, S(1) + 0.05)
+    with at(1100, 420, 2.0 * kb * (1 - 0.45 * seg(t, wt(1, 'wakes') - 0.3, wt(1, 'wakes') + 0.2))):
+        battery(1100, 420, 0.0, ab, w=260); xmark(1100, 420, 60, 60, seg(t, S(1) + 0.2, S(1) + 0.5))
+    for i, x in enumerate((420, 780, 1140)):
         k, a = pop(t, tc + 0.2 * i - 0.2)
+        x = x + 150
         pawn(x, FLOOR, 240, 'grey', a * 0.9)
         text('Z z', x + 60, FLOOR - 270 + 8 * math.sin(t * 3 + i), 40, GREY, a, 0.1)
         with at(x, 330, k):
             ring(x, 330, 55, t, tc + 0.2 * i) if False else line([(x-45,330),(x-30,295),(x+30,295),(x+45,330),(x+30,365),(x-30,365)], WHITE, a, 5, close=True)
             line([(x, 330), (x, 305)], BLUE_L, a, 4); line([(x, 330), (x + 18, 335)], BLUE_L, a, 4)
-    pill('NOT EXCITED', 1000, 550, t, ty - 0.2, 28, WHITE)
+    pill('NOT EXCITED', 780, 560, t, ty - 0.2, 28, WHITE)
 
 def s2(t):
     tr = wt(2, 'ready')
@@ -52,22 +56,24 @@ def s3(t):
 def s4(t):
     tf = wt(4, 'fine'); tw = wt(4, 'safe')
     pawn(520, FLOOR, 300, 'you', 1)
-    k, a = pop(t, tw - 0.3)
+    k, a = pop(t, S(4) + 0.05)
     with at(1100, 420, 1.4 * k):
         line([(1000, 400), (1200, 400), (1200, 520), (1000, 520)], WHITE, a, 6, close=True, fill=((0.08, 0.1, 0.14), 1.0))
         line([(1040, 400), (1040, 340), (1160, 340), (1160, 400)], WHITE, a, 6)
         text('SAFE', 1100, 460, 36, BLUE_L, a, 0.12)
-    stamp("THAT'S FINE", 1550, 360, t, tf - 0.1, BLUE_L, 38)
+    stamp("THAT'S FINE", 1520, 330, t, S(4) + 0.1, BLUE_L, 62)
 
 def s5(t):
-    tw = wt(5, 'year'); n = int(6 * seg(t, S(5), E(5) - 0.4))
-    pawn(480, FLOOR, 300, 'you', 1)
-    for i in range(6):
-        x = 800 + 150 * i; gone = i < n
-        u = seg(t, S(5) + 0.5 * i, S(5) + 0.5 * i + 0.5) if gone else 0
-        with at(x - 40 * u, 400 + 120 * u, 1.0):
-            card(x, 400, 120, 140, (1 - u) * 1.0)
-            text(f'{i + 1}', x, 400, 44, WHITE, 1 - u, 0.1)
+    pawn(460, FLOOR, 340, 'you', 1)
+    n = int(12 * seg(t, S(5) + 0.2, E(5) - 0.3))
+    MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC']
+    k, a = pop(t, S(5))
+    with at(1150, 450, 1.0 * k):
+        card(1150, 450, 420, 440, a)
+        text('YEAR', 1150, 290, 50, GREY, a, 0.12)
+        text(MON[min(n, 11)], 1150, 450, 130, WHITE, a, 0.1, glow=True)
+        line([(960, 560), (960 + 380 * (n / 12.0), 560)], BLUE_L, a, 10)
+    pill('GONE', 1550, 400, t, wt(5, 'disappears') - 0.1, 34, GREY)
 
 def s6(t):
     tm = wt(6, 'result'); ts = wt(6, 'starting')
@@ -91,19 +97,22 @@ def s7(t):
 
 def s8(t):
     tf = wt(8, 'five'); tm = wt(8, 'months')
-    pawn(420, FLOOR, 300, 'you', 1)
+    pawn(380, FLOOR, 300, 'you', 1)
     k, a = pop(t, tf - 0.1)
-    w1 = 90 + 40 * seg(t, tf, tf + 0.3)
-    line([(750, 380), (750 + w1 * 2.6, 380), (750 + w1 * 2.6, 430), (750, 430)], BLUE_L, a, 4, close=True, fill=(BLUE_L, 0.5))
-    text('5 MIN', 750 + w1 * 1.3, 405, 30, WHITE, a, 0.12)
-    u = seg(t, tm - 0.3, tm + 0.5)
-    line([(750, 500), (750 + 800 * u, 500), (750 + 800 * u, 550), (750, 550)], GREY, 1, 4, close=True)
-    text('PLANNING', 750 + 400 * u, 525, 30, GREY, pop(t, tm - 0.3)[1], 0.12)
+    w1 = 320 + 100 * seg(t, tf, tf + 0.3)
+    line([(700, 260), (700 + w1, 260), (700 + w1, 360), (700, 360)], BLUE_L, a, 5, close=True, fill=(BLUE_L, 0.55))
+    text('5 MIN', 700 + w1 / 2, 310, 44, WHITE, a, 0.12)
+    u = seg(t, tm - 0.3, tm + 0.6)
+    line([(700, 430), (700 + 1000 * u, 430), (700 + 1000 * u, 530), (700, 530)], GREY, 1, 5, close=True)
+    text('PLANNING', 700 + 500 * u, 480, 44, GREY, pop(t, tm - 0.3)[1], 0.12)
 
 def s9(t):
     tr = wt(9, 'receipt'); ts = wt(9, 'comes')
     pawn(480, FLOOR, 300, 'you', 1)
-    pill('START', 960, 330, t, ts - 0.4, 44, BLUE_L, glow=True)
+    k0, a0 = pop(t, S(9) + 0.05)
+    with at(900, 330, 1.4 * k0):
+        line([(720, 270), (1080, 270), (1080, 390), (720, 390)], BLUE_L, a0, 6, close=True, fill=(BLUE_L, 0.4))
+        text('START', 900, 330, 70, WHITE, a0, 0.12, glow=True)
     u = eo(seg(t, tr - 0.2, tr + 1.2))
     y = 400 + 200 * u
     line([(1300, 400), (1500, 400), (1500, y), (1300, y)], WHITE, 1, 4, close=True, fill=((0.1, 0.12, 0.16), 1.0))

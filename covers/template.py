@@ -55,6 +55,10 @@ VIDEOS = [  # posting order = series number
  ("m17-went-quiet", "m17.png", {"fx": .47, "fy": .714, "px": .5, "py": .97, "h": .85}, "THE GUY WHO WENT QUIET FOR A YEAR", ["365", "DAYS."], "NOBODY CLAPPING. THEN RESULTS."),
  ("m18-act-like-it", "m18.png", {"fx": .60, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE BROKE KID WHO WALKED LIKE A CEO", ["ACT", "LIKE IT."], "UNTIL YOU BECOME IT."),
  ("m19-nobody-saw", "m19.png", {"fx": .32, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE KID NOBODY SAW AT SCHOOL", ["NOBODY", "SAW HIM."], "NOW THEY ASK HIM FOR A JOB."),
+ ("m20-smartest-kid-broke", "m20.png", {"fx": .32, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE SMARTEST KID YOU KNOW", ["SMART.", "BROKE."], "START BEFORE YOU'RE READY."),
+ ("m21-find-yourself-first", "m21.png", {"fx": .37, "fy": .714, "px": .5, "py": .97, "h": .78}, "BEFORE YOU FIND YOUR SOULMATE", ["FIND", "YOURSELF."], "THEN THE RIGHT ONE FINDS YOU."),
+ ("m22-stop-caring", "m22.png", {"fx": .41, "fy": .714, "px": .5, "py": .97, "h": .78}, "STOP CARING WHAT THEY THINK", ["NOBODY'S", "WATCHING."], "DO THE WEIRD THING."),
+ ("m23-next-time", "m23.png", {"fx": .35, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE FRIEND WHO ALWAYS SAYS", ["NEXT TIME", "= NEVER."], "BE THE FRIEND WHO SAYS TODAY."),
 ]
 
 if __name__ == "__main__":

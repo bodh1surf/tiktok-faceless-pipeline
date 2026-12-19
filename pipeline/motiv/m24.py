@@ -85,7 +85,14 @@ def s7(t):
 
 def s8(t):
     tf = wt(8, 'forty'); tn = wt(8, 'nothing')
-    pawn(560, FLOOR, 330, 'grey', 1, hdy=8)
+    tw = wt(8, 'waking')
+    with at(560, FLOOR - 40, 2.2): bed(560, FLOOR - 40, 1)
+    sit = eo(seg(t, tw - 0.2, tw + 0.3))
+    pawn(520, FLOOR - 60, 170 + 60 * sit, 'grey', 1, hdy=8)
+    k0, a0 = pop(t, S(8) - 0.1)
+    sh = 6 * math.sin(t * 40) * (seg(t, tw - 0.2, tw + 0.6) > 0) * (seg(t, tw - 0.2, tw + 0.6) < 1)
+    with at(800 + sh, 400, 1.7 * k0): clockface(800 + sh, 400, 45, t * 2, a0)
+    if sh: text('RING', 800, 270, 34, BLUE_L, a0, 0.15, glow=True)
     k, a = pop(t, tf - 0.2)
     with at(950, 360, 1.2 * k): calendar(950, 360, 'AGE 40', a)
     k2, a2 = pop(t, tn - 0.2)
@@ -105,8 +112,9 @@ def s9(t):
 def s10(t):
     th = wt(10, 'hard')
     doors(t, 0.1, 0.4 + 0.5 * seg(t, th, th + 0.4))
-    x = lerp(1100, D2, eio(seg(t, S(10) + 0.2, th + 0.5)))
-    pawn(x, FLOOR - 6 * abs(math.sin(t * 7)), 330, 'you', 1)
+    u = eio(seg(t, S(10) + 0.2, th + 0.5))
+    x = lerp(1100, D2, u)
+    pawn(x, FLOOR - 6 * abs(math.sin(t * 7)) * (u < 1), lerp(300, 270, u), 'you', 1)
     pill('YOUR HARD', D2 + 260, 400, t, th - 0.1, 34, BLUE_L, glow=True)
 
 def s11(t):

@@ -20,3 +20,13 @@ Studio can't edit scheduled posts ("Scheduled posts cannot be edited"), so each 
 | m08 | 26 Dec 17:00 | REDONE 19 Dec, AI off (Fatal Slowed, -12 dB; old post deleted) |
 | m07 | 26 Dec 23:00 | REDONE 19 Dec, AI off (vyzee - SLOWED minxto sxn, -12 dB; old post deleted) |
 | m09 | 27 Dec 17:00 | REDONE 19 Dec, AI off (two faced - purc, -12 dB; old post deleted) |
+
+## New posts scheduled 19 Dec (AI label OFF, Content check lite off, Everyone)
+| m14 | 27 Dec 23:00 | SCHEDULED (Fatal Slowed, -12 dB) |
+| m15 | 28 Dec 17:00 | SCHEDULED (addiction - Slowed, -12 dB) |
+| m16 | 28 Dec 23:00 | SCHEDULED (vyzee - SLOWED, -12 dB) |
+| m17 | 29 Dec 17:00 | SCHEDULED (THE NIGHT - Slowed, -12 dB) |
+| m18 | 29 Dec 23:00 | SCHEDULED (two faced - purc, -12 dB) |
+| m19 | 30 Dec 17:00 | SCHEDULED (Fatal Slowed, -12 dB) |
+
+Check 19 Dec: Posts list shows one post per slot 19-30 Dec, no duplicates. Old m14-m17 drafts NOT deleted (left for owner OK).

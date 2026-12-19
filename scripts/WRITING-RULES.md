@@ -38,3 +38,6 @@ Source: `research/accounts/discplined.mind/README.md` (1-month-old account, 32.5
 - Facts: exact source figure in `facts`, lines worded to match it. Researcher fact-checks before posting (`research/fact-checks/`).
 - Search keyword in the first spoken line, on screen, and in the description. 5 hashtags.
 - Avoid (Dec 2026 trend sweep): "same salary, two choices" split-screens, 2027 lock-in hype, "would you take the deal", constant profanity.
+
+## 4. Lengths measured after voicing (2026-12-19)
+Andrew +4%/+14% runs ~2.9 words/s. 171-word money scripts came out 58-60 s (too short): **money explainers 185-200 words, growth 125-140 words** from now on.

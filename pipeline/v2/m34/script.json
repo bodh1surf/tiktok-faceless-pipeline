@@ -73,6 +73,12 @@
    "picture": "a car icon appears beside the jar, smaller than the pile"
   },
   {
+   "text": "Time does the heavy lifting here, and thirty years is a very long time.",
+   "caps": "*TIME* DOES THE HEAVY|LIFTING HERE,|AND THIRTY YEARS IS|A VERY LONG *TIME*.",
+   "gap": 0.3,
+   "picture": "a thirty-year calendar strip slides past while the jar quietly swells"
+  },
+  {
    "text": "The small things you do every day are the biggest decisions you make.",
    "caps": "THE SMALL THINGS YOU|DO EVERY DAY ARE|THE *BIGGEST* DECISIONS YOU MAKE.",
    "gap": 0.55,

@@ -92,14 +92,14 @@ def s3(t):
 def s4(t):
     ts = wt(4, 'seventy'); tth = wt(4, 'thirty')
     pawn(340, FLOOR, 310, 'you', 1)
-    n = int(72 * eo(seg(t, ts - 0.3, tth)))
+    n = int(72 * eo(seg(t, S(4) - 0.1, tth)))
     for i in range(n):
         c, r = i % 12, i // 12
         x = 620 + 40 * c; y = FLOOR - 20 - 26 * r
         P.c.save(); P.c.translate(x, y); P.c.scale(1, 0.35); P.c.new_path(); P.c.arc(0, 0, 17, 0, 2 * math.pi); P.c.restore()
         if not P.glow: rgba(BLUE, 0.95); P.c.fill_preserve()
         rgba(BLUE_L, 1); P.c.set_line_width(2); P.c.stroke()
-    text(f'{n} PAYMENTS', 840, FLOOR - 200, 26, WHITE, pop(t, ts - 0.3)[1], 0.12)
+    text(f'{n} PAYMENTS', 840, FLOOR - 200, 26, WHITE, pop(t, S(4) - 0.1)[1], 0.12)
     pill('$541 × 72', 840, 250, t, S(4) - 0.2, 30, WHITE)
     k, a = pop(t, tth - 0.2)
     with at(1450, 380, k): counter(1450, 380, '$38,935', 'TOTAL PAID', a)
@@ -119,15 +119,29 @@ def s5(t):
 def s6(t):
     tp = wt(6, 'pay'); tl = wt(6, 'losing')
     pawn(330, FLOOR, 310, 'you', 1)
-    line([(600, FLOOR - 290), (1700, FLOOR - 290)], GREY, 0.6, 3)
-    yrs = int(1 + 5 * seg(t, tp, E(6) - 0.3))
-    for i in range(6):
-        x = 640 + 210 * i
-        a = 1.0 if i < yrs else 0.2
-        text(f'YEAR {i + 1}', x, FLOOR - 315, 22, WHITE, a, 0.1)
-        with at(x, FLOOR, 0.5): auto(x, 1, a, WHITE, False, 0, dim=i / 5)
-        if i < yrs: coin(x, FLOOR - 200, '$541', a * (1 - seg(t, tl, tl + 0.4)) if i == yrs - 1 else a * 0.5, 30)
-    pill('LOSING VALUE', 1170, 200 + 40, t, tl - 0.2, 28, BLUE_L, glow=True)
+    yrs = min(6, 1 + int(6 * seg(t, S(6) + 0.3, E(6) - 0.2)))
+    val = [1.0, 0.8, 0.68, 0.58, 0.5, 0.43][yrs - 1]
+    auto(760, 1.05, 1, WHITE, False, 0, dim=0.8 * (1 - val))
+    # value bar
+    bx = 1130
+    P.c.rectangle(bx - 45, FLOOR - 300, 90, 300); rgba(GREY, 0.5); P.c.set_line_width(2); P.c.stroke()
+    h = 300 * val
+    P.c.rectangle(bx - 45, FLOOR - h, 90, h)
+    if not P.glow: rgba(BLUE, 0.8); P.c.fill_preserve()
+    rgba(BLUE_L, 1); P.c.set_line_width(3); P.c.stroke()
+    text('CAR VALUE', bx, FLOOR - 330, 22, WHITE, 1, 0.12)
+    k, a = pop(t, S(6) + 0.3 + (yrs - 1) * (E(6) - S(6) - 0.5) / 6)
+    with at(760, 320, k): text(f'YEAR {yrs}', 760, 320, 44, BLUE_L, 1, 0.1, glow=True)
+    # bank on the right, coins fly in every "month"
+    gx = 1580
+    line([(gx - 150, FLOOR), (gx - 150, FLOOR - 220), (gx + 150, FLOOR - 220), (gx + 150, FLOOR)], WHITE, 0.7, 3, fill=((0.05, 0.06, 0.07), 1.0))
+    text('BANK', gx, FLOOR - 250, 26, GREY, 1, 0.12)
+    for i in range(10):
+        t0 = tp + 0.7 * i
+        if t0 < t < t0 + 0.75 and t0 < E(6):
+            u = eio(seg(t, t0, t0 + 0.7))
+            coin(lerp(420, gx, u), lerp(FLOOR - 200, FLOOR - 140, u) - 90 * math.sin(math.pi * u), '$541', 1 - seg(t, t0 + 0.6, t0 + 0.75), 32)
+    pill('LOSING VALUE', 760, 400, t, tl - 0.2, 26, BLUE_L, glow=True)
 
 def s7(t):
     ty = wt(7, 'yours'); tf = wt(7, 'fraction')
@@ -159,14 +173,23 @@ def s8(t):
 def s9(t):
     tm = wt(9, 'more'); tc = wt(9, 'cheaper'); ts = wt(9, 'shorter'); th = wt(9, 'helps')
     pawn(330, FLOOR, 310, 'you', 1)
-    for i, (lab, t0) in enumerate((('BIGGER DEPOSIT', tm), ('CHEAPER CAR', tc), ('SHORTER LOAN', ts))):
-        k, a = pop(t, t0 - 0.3)
-        x = 760 + 360 * i
-        with at(x, 380, k):
-            line([(x - 160, 310), (x + 160, 310), (x + 160, 450), (x - 160, 450)], BLUE_L, a, 3, close=True, fill=((0.06, 0.1, 0.14), 1.0))
-            text(lab, x, 360, 26, WHITE, a, 0.08)
-            text(['MORE DOWN', 'LESS LOAN', '48 MONTHS'][i], x, 410, 28, BLUE_L, a, 0.05, glow=True)
-    pill('ANY ONE HELPS', 1120, 540, t, th - 0.3, 28, BLUE_L, glow=True)
+    labs = ('BIGGER DEPOSIT', 'CHEAPER CAR', 'SHORTER LOAN')
+    for i, t0 in enumerate((tm, tc, ts)):
+        x = 760 + 400 * i
+        a = pop(t, t0 - 0.3)[1]
+        text(labs[i], x, 250, 28, BLUE_L, a, 0.08, glow=True)
+        if i == 0:   # cash stack drops down onto the deal
+            d = eo(seg(t, t0 - 0.2, t0 + 0.4))
+            with at(x, FLOOR, 1.8): coin_stack(x, FLOOR - 200 * (1 - d), 7, a)
+            text('DOWN', x, FLOOR - 300, 24, WHITE, a * d, 0.12)
+        elif i == 1:   # a smaller car swaps in
+            sw = seg(t, t0, t0 + 0.4)
+            with at(x, FLOOR, 0.95): auto(x, 1, a * (1 - sw), WHITE)
+            with at(x, FLOOR, 0.6 + 0.06 * eb(sw)): auto(x, 1, a * sw, CYAN_E)
+        else:   # 72-month calendar shrinks to 48
+            sh = eo(seg(t, t0, t0 + 0.6))
+            with at(x, 440, 1.4 - 0.35 * sh): calendar(x, 420, '72 MO' if sh < 0.5 else '48 MO', a)
+    pill('ANY ONE HELPS', 1160, 600 - 40, t, th - 0.3, 28, BLUE_L, glow=True)
 
 def s10(t):
     td = wt(10, 'dollar'); ts = wt(10, 'stays'); tb = wt(10, 'bank')

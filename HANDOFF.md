@@ -220,3 +220,6 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 
 ## 2026-12-13 · Researcher: trend sweep
 - `research/trends/2026-12-13.md` (web only). Two live trends share one idea, "you locked in while others coast" ("Huss Huss Huss" animated chant + "except me"). Recommend one short trend-sound video: grey crowd coasting, glowing YOU working.
+
+## 2026-12-19 · Researcher: what's working brief
+- `research/briefs/2026-12-19-whats-working.md`: cryothum still gets 6-40K with 6-12-word proverb hooks; discplined.mind collapsed to 311-821 views on repetitive posts (same cap as us). For today's batch: short hooks shown at frame 0, payoff image at frame 0, ≥4 vertical 9:16 tests, ≥3 visual styles, mix 20-30 s + 60-70 s, the d01 trend piece, and post 2-3/day, not all at once.

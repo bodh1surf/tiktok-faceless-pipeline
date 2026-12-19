@@ -117,19 +117,36 @@ def s3(t):
         coin(lerp(1000, cx, eo(seg(t, t0, t0 + 0.4))), lerp(360, cy, eo(seg(t, t0, t0 + 0.4))), m[i], a, 34)
     pill('YOURS', 980, 560, t, ty - 0.1, 32, BLUE_L, glow=True)
 
+def govt(x, a=1.0, s=1.0):
+    """columned government building."""
+    with at(x, FLOOR, s):
+        line([(x - 200, FLOOR - 250), (x, FLOOR - 340), (x + 200, FLOOR - 250)], WHITE, a, 4, close=True, fill=((0.06, 0.08, 0.10), 1.0))
+        line([(x - 210, FLOOR - 250), (x + 210, FLOOR - 250)], WHITE, a, 5)
+        for k in range(5):
+            cx = x - 160 + 80 * k
+            line([(cx - 14, FLOOR - 240), (cx - 14, FLOOR - 20), (cx + 14, FLOOR - 20), (cx + 14, FLOOR - 240)], WHITE, a * 0.85, 3, close=True, fill=((0.08, 0.1, 0.12), 1.0))
+        line([(x - 220, FLOOR - 10), (x + 220, FLOOR - 10)], WHITE, a, 5)
+        text('GOVERNMENT', x, FLOOR - 285, 22, BLUE_L, a, 0.12)
+
 def s4(t):
-    ty = wt(4, 'year'); tf = wt(4, 'fifty'); tp = wt(4, 'paycheck')
-    pawn(360, FLOOR, 320, 'you', 1)
-    pill('$3,000 / 12 = $250', 760, 230, t, ty - 0.2, 30, BLUE_L, glow=True)
-    k, a = pop(t, S(4) - 0.2)
-    with at(1560, FLOOR, 0.8 * k): building(1560, 300, 300, 'GOVERNMENT', a, 0.3)
-    for i, lab in enumerate(('JAN', 'FEB', 'MAR', 'APR')):
-        t0 = tf - 0.3 + 0.35 * i
-        k, a = pop(t, t0)
-        cut = seg(t, max(tp, t0 + 0.3), max(tp, t0 + 0.3) + 0.4)
-        x = 640 + 185 * i
-        with at(x, 420, 1.0 * k): payslip(x, 420, lab, a, cut)
-        if 0 < cut < 1: coin(lerp(x, 1560, eio(cut)), lerp(480, 320, cut) - 100 * math.sin(math.pi * cut), '$', 1 - cut, 28)
+    t3 = S(4); tt = wt(4, 'two'); tk = wt(4, 'taken')
+    pawn(330, FLOOR, 320, 'you', 1)
+    govt(1560, pop(t, t3 - 0.2)[1], 0.9)
+    sp = eo(seg(t, t3 + 0.1, t3 + 0.7))
+    if sp < 0.05:
+        with at(870, 370, 1.0): cheque(870, 370, 1, 0)
+    m = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
+    for i in range(12):
+        hx, hy = 620 + 100 * (i % 6), 330 + 72 * (i // 6)
+        x, y = lerp(870, hx, sp), lerp(370, hy, sp)
+        f = seg(t, tk + 0.18 * i, tk + 0.18 * i + 0.6)
+        x = lerp(x, 1560, eio(f)); y = lerp(y, FLOOR - 160, eio(f)) - 120 * math.sin(math.pi * f)
+        a = (sp > 0.05) * (1 - seg(f, 0.85, 1))
+        if a > 0:
+            line([(x - 44, y - 28), (x + 44, y - 28), (x + 44, y + 28), (x - 44, y + 28)], BLUE_L, a, 3, close=True, fill=((0.06, 0.09, 0.12), 1.0))
+            text(m[i], x, y, 22, WHITE, a, 0.08)
+    k, a = pop(t, tt - 0.2)
+    with at(870, 540, 1.1 * k): counter(870, 540, '$250', 'EVERY MONTH', a)
 
 def s5(t):
     tl = wt(5, 'lent'); tz = wt(5, 'zero')
@@ -183,20 +200,23 @@ def s8(t):
     pill('WHAT YOU OWE', 1450, 400, t, wt(8, 'owe') - 0.2, 30, BLUE_L, glow=True)
 
 def s9(t):
-    tw = wt(9, 'win'); tl = wt(9, 'late')
-    pawn(420, FLOOR, 330, 'you', 1)
-    trophy = 1 - seg(t, tw + 0.5, tw + 0.8)
-    k, a = pop(t, S(9) - 0.2)
-    with at(800, 360, k):
-        if trophy > 0:
-            line([(740, 300), (860, 300), (840, 400), (780, 400)], WHITE, a * trophy, 4, close=True, fill=((0.1, 0.12, 0.14), 1.0))
-            line([(800, 400), (800, 440)], WHITE, a * trophy, 4); line([(760, 440), (840, 440)], WHITE, a * trophy, 5)
-            text('WIN', 800, 345, 28, BLUE_L, a * trophy, 0.1)
-    xmark(800, 370, 80, 80, seg(t, tw + 0.2, tw + 0.5))
-    calendar(1250, 330, 'APRIL', pop(t, tw)[1])
-    cu = eio(seg(t, tw + 0.3, tl))
-    coin(lerp(1000, 1250, cu), 480, '$', pop(t, tw)[1], 34)
-    stamp('PAID LATE', 1250, 520, t, tl - 0.1, BLUE_L, 36)
+    tw = wt(9, 'win'); tm = wt(9, 'means'); tl = wt(9, 'late')
+    pawn(330, FLOOR, 320, 'you', 1)
+    flip = seg(t, tm - 0.2, tm + 0.2)
+    k, a = pop(t, S(9) - 0.25)
+    tro = 1 - 0.6 * flip
+    with at(880, 420, 1.9 * k):
+        line([(820, 340), (940, 340), (920, 440), (840, 440)], WHITE, a * tro, 4, close=True, fill=((0.1, 0.12, 0.14), 1.0))
+        for sg in (-1, 1):
+            P.c.new_path(); P.c.arc(880 + sg * 68, 370, 22, 0, 2 * math.pi); rgba(WHITE, a * tro); P.c.set_line_width(4); P.c.stroke()
+        line([(880, 440), (880, 470)], WHITE, a * tro, 4); line([(840, 475), (920, 475)], WHITE, a * tro, 5)
+        text('WIN', 880, 385, 26, BLUE_L, a * tro, 0.1)
+    for i, x in enumerate((1180, 1320, 1460, 1600)):
+        jump = 18 * abs(math.sin(t * 9 + i)) * (1 - flip)
+        pawn(x, FLOOR - jump, 220, 'grey', pop(t, S(9) - 0.2 + 0.08 * i)[1] * (1 - 0.4 * flip), hdx=-8, arm=0.8 * (1 - flip), arm_side=(-1) ** i)
+    confetti(880, 330, t, S(9) - 0.1, 1 - flip)
+    xmark(880, 380, 120, 120, seg(t, tm, tm + 0.35))
+    stamp('PAID LATE', 1390, 300, t, tl - 0.1, BLUE_L, 40)
 
 def s10(t):
     tf = wt(10, 'fifty'); td = wt(10, 'debt'); te = wt(10, 'emergency'); tn = wt(10, 'now')

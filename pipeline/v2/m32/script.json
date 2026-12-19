@@ -10,7 +10,7 @@
  "sound": "Time (Hans Zimmer)",
  "backup": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
  "caption": "Why you should invest your first paycheck: $500 at 16 can become $15,000. #investing #money #compoundinterest #teens #fyp",
- "facts": "Illustrative: $500 invested once at age 16, 7% average annual return, compounded yearly, no more deposits. Age 66 (50 years): 500 x 1.07^50 = ~$14,729. Not advice.",
+ "facts": "Illustrative: $500 invested once at age 16, 7% average annual return, compounded yearly, no more deposits. Age 30 (14 y): ~$1,289; 46 (30 y): ~$3,806; 56 (40 y): ~$7,487; 66 (50 y): ~$14,729. Not advice.",
  "lines": [
   {
    "text": "The kid who saved his first paycheck wins.",
@@ -19,14 +19,14 @@
    "picture": "frame 0: cyan YOU holding a $500 paycheck next to a grey friend holding new trainers with a ✕ price tag; pop 0.4 s paycheck glows, 1.2 s ring"
   },
   {
-   "text": "Sixteen years old. First job. Five hundred dollars.",
-   "caps": "SIXTEEN YEARS OLD.|FIRST JOB.|*FIVE* HUNDRED DOLLARS.",
+   "text": "Sixteen years old. First job, stacking shelves after school. His first paycheck, five hundred dollars.",
+   "caps": "SIXTEEN YEARS OLD.|FIRST JOB,|STACKING SHELVES AFTER SCHOOL.|HIS FIRST PAYCHECK,|*FIVE* HUNDRED DOLLARS.",
    "gap": 0.3,
    "picture": "age tag 16, paycheck $500"
   },
   {
-   "text": "His friends spent theirs that weekend. Shoes. Games. Food.",
-   "caps": "HIS FRIENDS *SPENT* THEIRS|THAT WEEKEND.|SHOES.|GAMES.|FOOD.",
+   "text": "His friends spent theirs that same weekend. New shoes. A game. Food with everyone.",
+   "caps": "HIS FRIENDS *SPENT* THEIRS|THAT SAME WEEKEND.|NEW SHOES.|A GAME.|FOOD WITH EVERYONE.",
    "gap": 0.3,
    "picture": "grey pawns with bags: shoe, controller, burger icons"
   },
@@ -37,51 +37,51 @@
    "picture": "tag THAT'S FINE"
   },
   {
-   "text": "He put his into an index fund, and forgot about it.",
-   "caps": "HE PUT HIS INTO|AN INDEX FUND,|AND *FORGOT* ABOUT IT.",
+   "text": "He put all of his into a simple index fund, never added another cent, and forgot about it.",
+   "caps": "HE PUT ALL OF|HIS INTO A SIMPLE|INDEX FUND,|NEVER ADDED ANOTHER CENT,|AND *FORGOT* ABOUT IT.",
    "gap": 0.3,
    "picture": "YOU drops the paycheck into a glowing jar, walks away"
   },
   {
-   "text": "It grew about seven percent a year, on average.",
-   "caps": "IT GREW ABOUT *SEVEN*|PERCENT A YEAR,|ON AVERAGE.",
+   "text": "It grew about seven percent a year, on average. Some years up, some years down.",
+   "caps": "IT GREW ABOUT *SEVEN*|PERCENT A YEAR,|ON AVERAGE.|SOME YEARS UP,|SOME YEARS DOWN.",
    "gap": 0.3,
    "picture": "line chart rising slowly"
   },
   {
-   "text": "By thirty, it's barely double. Nobody's impressed.",
-   "caps": "BY THIRTY,|IT'S BARELY *DOUBLE*.|NOBODY'S IMPRESSED.",
+   "text": "By thirty, it's about thirteen hundred dollars. Barely more than double. Nobody's impressed.",
+   "caps": "BY THIRTY,|IT'S ABOUT THIRTEEN HUNDRED DOLLARS.|BARELY MORE THAN *DOUBLE*.|NOBODY'S IMPRESSED.",
    "gap": 0.3,
    "picture": "jar counter shows about $1,300; grey pawns shrug"
   },
   {
-   "text": "But money doesn't grow in a straight line. It snowballs.",
-   "caps": "BUT MONEY DOESN'T GROW|IN A STRAIGHT LINE.|IT *SNOWBALLS*.",
+   "text": "But money doesn't grow in a straight line. It snowballs. By forty six, almost four thousand. By fifty six, about seventy five hundred.",
+   "caps": "BUT MONEY DOESN'T GROW|IN A STRAIGHT LINE.|IT *SNOWBALLS*.|BY FORTY SIX,|ALMOST FOUR THOUSAND.|BY FIFTY SIX,|ABOUT SEVENTY FIVE HUNDRED.",
    "gap": 0.3,
    "picture": "line curves upward sharply"
   },
   {
-   "text": "By sixty six, that one paycheck is worth almost fifteen thousand dollars.",
-   "caps": "BY SIXTY SIX,|THAT ONE PAYCHECK IS|WORTH ALMOST *FIFTEEN* THOUSAND DOLLARS.",
+   "text": "And by sixty six, that one five hundred dollar paycheck is worth almost fifteen thousand dollars.",
+   "caps": "AND BY SIXTY SIX,|THAT ONE FIVE HUNDRED|DOLLAR PAYCHECK IS WORTH|ALMOST *FIFTEEN* THOUSAND DOLLARS.",
    "gap": 0.55,
    "picture": "counter rolls to $14,729, ring"
   },
   {
-   "text": "His friends' shoes wore out. His paycheck never stopped working.",
-   "caps": "HIS FRIENDS' SHOES WORE OUT.|HIS PAYCHECK NEVER STOPPED *WORKING*.",
+   "text": "His friends' shoes wore out years ago. His paycheck never stopped working.",
+   "caps": "HIS FRIENDS' SHOES WORE|OUT YEARS AGO.|HIS PAYCHECK NEVER STOPPED *WORKING*.",
    "gap": 0.55,
    "picture": "worn shoe icon greys out; the jar glows",
    "punch": true
   },
   {
-   "text": "The first money you ever earn is the most powerful money you'll ever have.",
-   "caps": "THE FIRST MONEY YOU|EVER EARN IS THE|MOST *POWERFUL* MONEY YOU'LL|EVER HAVE.",
+   "text": "The first money you ever earn is the most powerful money you'll ever have, because it has the most time.",
+   "caps": "THE FIRST MONEY YOU|EVER EARN IS THE|MOST *POWERFUL* MONEY YOU'LL|EVER HAVE,|BECAUSE IT HAS THE|MOST TIME.",
    "gap": 0.3,
    "picture": "one coin with a huge glow"
   },
   {
-   "text": "So save your first paycheck. Let it win for you.",
-   "caps": "SO SAVE YOUR FIRST PAYCHECK.|LET IT *WIN* FOR YOU.",
+   "text": "So if you're young, save your first paycheck. If you're not, start with this one. Let it win for you.",
+   "caps": "SO IF YOU'RE YOUNG,|SAVE YOUR FIRST PAYCHECK.|IF YOU'RE NOT,|START WITH THIS ONE.|LET IT *WIN* FOR YOU.",
    "gap": 0.3,
    "picture": "back to the opening: YOU with the $500 paycheck, friend with the trainers, ring"
   }

@@ -25,7 +25,7 @@ Voices: motiv look = Andrew +14% (as m01-m09, owner-approved look); all other fo
 | m26 | pipeline/v2/m26/script.json | as script.json | DONE (GitHub Actions) |
 | m31 | pipeline/v2/m31/script.json | as script.json | QUEUED (extended to 61 s+) |
 | m32 | pipeline/v2/m32/script.json | as script.json | QUEUED (extended to 61 s+) |
-| m27 | pipeline/v2/m27/script.json | as script.json | QUEUED |
-| m28 | pipeline/v2/m28/script.json | as script.json | QUEUED |
-| m29 | pipeline/v2/m29/script.json | as script.json | QUEUED |
-| m30 | pipeline/v2/m30/script.json | as script.json | QUEUED |
+| m27 | pipeline/v2/m27/script.json | as script.json | DONE (GitHub Actions) |
+| m28 | pipeline/v2/m28/script.json | as script.json | DONE (GitHub Actions) |
+| m29 | pipeline/v2/m29/script.json | as script.json | DONE (GitHub Actions) |
+| m30 | pipeline/v2/m30/script.json | as script.json | DONE (GitHub Actions) |

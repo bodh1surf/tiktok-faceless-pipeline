@@ -110,6 +110,7 @@ Raw numbers: `data/`.
 | m24 choice-is-yours | 2 | APPROVED | 8.5 | motiv/m24-r2.md |
 | m25 told-no-fifty | 1 | DENIED | 8.0 | motiv/m25.md |
 | m25 told-no-fifty | 2 | APPROVED | 8.5 | motiv/m25-r2.md |
+| m26 friend-never-pays | 1 | DENIED | 8.0 | motiv/m26.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

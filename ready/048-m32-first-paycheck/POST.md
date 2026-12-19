@@ -1,5 +1,5 @@
 # POST m32: The kid who saved his first paycheck  (NO. 48)
-Status: **READY**  ·  Target slot: **Tue 5 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Tue 5 Jan 2027 23:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

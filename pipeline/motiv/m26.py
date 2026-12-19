@@ -143,28 +143,34 @@ def s8(t):
     qmark(1350, 250, 60, pop(t, tt - 0.1)[1])
     pill('YOUR WORTH', 1000, 250, t, tw, 34, BLUE_L, glow=True)
 
-def box(x, s, a=1.0):
-    w = 120 * s; h = 100 * s
-    line([(x - w / 2, FLOOR), (x - w / 2, FLOOR - h), (x + w / 2, FLOOR - h), (x + w / 2, FLOOR)], WHITE, a, 4, fill=((0.08, 0.09, 0.10), 1.0))
-    line([(x - w / 2, FLOOR - h * 0.8), (x + w / 2, FLOOR - h * 0.8)], GREY, a, 2)
+def moneybag(x, y, s=1.0, a=1.0):
+    c = P.c; r = 70 * s
+    c.new_path(); c.arc(x, y, r, 0, 2 * math.pi)
+    if not P.glow: rgba((0.10, 0.12, 0.14), a); c.fill_preserve()
+    rgba(WHITE, a); c.set_line_width(4); c.stroke()
+    line([(x - 0.35 * r, y - 0.95 * r), (x - 0.5 * r, y - 1.45 * r), (x + 0.5 * r, y - 1.45 * r), (x + 0.35 * r, y - 0.95 * r)], WHITE, a, 4, close=True, fill=((0.10, 0.12, 0.14), 1.0))
+    line([(x - 0.4 * r, y - 0.95 * r), (x + 0.4 * r, y - 0.95 * r)], BLUE_L, a, 4, glow=True)
+    text('$', x, y + 4, 70 * s, BLUE_L, a, 0, glow=True)
 
 def s9(t):
-    ts = wt(9, 'small'); tb = wt(9, 'big')
+    tk = wt(9, 'take'); tk2 = wt(9, 'take', 1); tb = wt(9, 'big')
     pawn(380, FLOOR, 320, 'you', 1)
-    u1 = eio(seg(t, ts + 0.3, ts + 1.0))
-    gx = lerp(800, 1100, u1) if t < tb - 0.2 else lerp(1100, 1350, eio(seg(t, tb + 0.4, tb + 1.4)))
-    walking = (ts + 0.3 < t < ts + 1.0) or (tb + 0.4 < t < tb + 1.4)
-    pawn(gx, FLOOR - 6 * abs(math.sin(t * 7)) * walking, 300, 'grey', 1, hdx=12, arm=0.6, arm_side=1)
-    if t < tb - 0.2:
-        k, a = pop(t, ts - 0.2)
-        bx = gx + 175 if t > ts + 0.3 else 800 + 175
-        with at(bx, FLOOR, k): box(bx, 1.0, a)
-        text('SMALL', bx, FLOOR - 120, 28, WHITE, a, 0.1)
-    else:
-        k, a = pop(t, tb - 0.2)
-        bx = gx + 290
-        with at(bx, FLOOR, k): box(bx, 3.0, a)
-        text('BIG', bx, FLOOR - 340, 44, BLUE_L, a, 0.1, glow=True)
+    ctable(820, 0.8)
+    # small: a $20 note on the table; he grabs it on "take" and pockets it
+    g = seg(t, tk - 0.1, tk + 0.35); gone = seg(t, tk + 0.5, tk + 0.8)
+    a0 = pop(t, S(9) - 0.3)[1]
+    cx, cy = lerp(820, 1020, eo(g)), lerp(FLOOR - 190, FLOOR - 130, eo(g))
+    coin(cx, cy, '$20', a0 * (1 - gone), 40)
+    text('SMALL', 820, FLOOR - 270, 30, WHITE, a0 * (1 - gone), 0.1)
+    # big: a money bag lands on the right on the 2nd "take"; he grabs it on "big" and walks off with it
+    k, a = pop(t, wt(9, 'things') - 0.05)
+    u = eio(seg(t, tb + 0.3, tb + 1.4)); gx = lerp(1080, 1400, u)
+    grab = seg(t, tb - 0.05, tb + 0.25)
+    pawn(gx, FLOOR - 6 * abs(math.sin(t * 7)) * (0 < u < 1), 300, 'grey', 1, hdx=-12 + 24 * grab,
+         arm=max(0.7 * g * (1 - gone), 0.8 * grab), arm_side=-1 if grab < 0.5 else 1)
+    bx, by = lerp(1400, gx + 190, grab), lerp(FLOOR - 100, FLOOR - 150, grab)
+    with at(bx, by, 1.3 * k): moneybag(bx, by, 1.0, a)
+    text('BIG', bx, by - 190, 44, BLUE_L, a, 0.1, glow=True)
 
 def s10(t):
     tr = wt(10, 'reach'); tf = wt(10, 'first')

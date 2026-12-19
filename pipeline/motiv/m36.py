@@ -14,7 +14,7 @@ def battery(x, y, fill, a=1.0, blink=False, w=260):
 
 def s0(t):
     pawn(600, FLOOR, 330, 'you', 1)
-    k, a = pop(t, 0.4)
+    k, a = pop(t, -0.3)
     with at(1200, 400, 1.3 * k):
         battery(1200, 400, 0.0, a)
         text('0%', 1200, 400, 50, GREY, a * (0.5 + 0.5 * (math.sin(t * 12) > 0)), 0.1)

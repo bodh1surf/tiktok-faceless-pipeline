@@ -72,11 +72,11 @@ def s5(t):
     pawn(520, FLOOR, 300, 'you', 1)
     for i in range(4):
         y = 300 + 85 * i
-        k, a = pop(t, S(5) + 0.15 * i)
+        k, a = 1, 1.0
         line([(900, y - 25), (980, y - 25), (980, y + 25), (900, y + 25)], WHITE, a, 4, close=True)
         text('TASK', 1100, y, 34, GREY, a, 0.1)
         tick(940, y, 22, a * seg(t, wt(5, 'progress') - 0.6 + 0.2 * i, wt(5, 'progress') - 0.4 + 0.2 * i))
-    stamp("THAT'S FINE", 1500, 360, t, wt(5, 'fine') - 0.1, BLUE_L, 40)
+    stamp("THAT'S FINE", 1500, 360, t, S(5) + 0.05, BLUE_L, 56)
 
 def s6(t):
     td = wt(6, 'daydream'); tn = wt(6, 'nobody')
@@ -92,7 +92,7 @@ def s6(t):
 
 def s7(t):
     tl = wt(7, 'leaves')
-    u = seg(t, tl - 0.2, tl + 1.4)
+    u = seg(t, tl - 0.2, E(7) - 0.1)
     pawn(1000 + 500 * seg(t, S(7), E(7)), FLOOR, 330, 'you', 1)
     fx = 420 - 600 * u
     pawn(fx + 4 * math.sin(t * 40) * (1 - u), FLOOR, 330, 'grey', 0.85 * (1 - 0.3 * u), hdx=-6)
@@ -105,8 +105,8 @@ def s8(t):
     k, a = pop(t, S(8))
     with at(900, 400, 1.4 * k):
         text(f'{int(10 - 10 * u):02d}:00' if u < 1 else '00:00', 900, 400, 100, WHITE, a, 0.1, glow=u > .9)
-    pawn(420 + 3 * math.sin(t * 40) * (1 - u), FLOOR, 330, 'grey', 0.8 * (1 - 0.8 * u), hdx=-6)
     ring(900, 400, 170, t, tz)
+    pill('SHAKING STOPS', 900, 600, t, tz - 0.1, 30, BLUE_L)
 
 def s9(t):
     tf = wt(9, 'feel'); ta = wt(9, 'act')

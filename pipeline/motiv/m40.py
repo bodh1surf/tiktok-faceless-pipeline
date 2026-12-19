@@ -45,11 +45,17 @@ def s2(t):
 def s3(t):
     tb = wt(3, 'real')
     pawn(520, FLOOR, 300, 'you', 1)
-    u = eo(seg(t, tb - 0.2, tb + 0.8))
-    line([(1000, FLOOR), (1000, FLOOR - 220 * u), (1200, FLOOR - 220 * u), (1200, FLOOR)], WHITE, 1, 6, close=True, fill=((0.08, 0.14, 0.2), 1.0))
-    line([(1250, FLOOR), (1250, FLOOR - 400 * u), (1330, FLOOR - 400 * u - 40), (1450, FLOOR - 400 * u)], BLUE_L, 1, 5)
-    line([(1250, FLOOR - 400 * u), (1450, FLOOR - 400 * u)], BLUE_L, 1, 6)
-    text('BUILT', 1100, FLOOR - 120, 34, WHITE, u, 0.12)
+    u = 0.4 + 0.6 * eo(seg(t, S(3), tb + 0.8))
+    h = 260 * u
+    line([(950, FLOOR), (950, FLOOR - h), (1250, FLOOR - h), (1250, FLOOR)], WHITE, 1, 6, close=True, fill=((0.08, 0.14, 0.2), 1.0))
+    for r in range(3):
+        for c in range(3):
+            if h > 60 + 70 * r: line([(985 + 85 * c, FLOOR - 50 - 70 * r), (1025 + 85 * c, FLOOR - 50 - 70 * r)], BLUE_L, 1, 22)
+    cx = 1400
+    line([(cx, FLOOR), (cx, FLOOR - 420 * u)], BLUE_L, 1, 10)
+    line([(cx - 100, FLOOR - 420 * u), (cx + 260, FLOOR - 420 * u)], BLUE_L, 1, 10)
+    line([(cx + 200, FLOOR - 420 * u), (cx + 200, FLOOR - 420 * u + 80)], WHITE, 1, 4)
+    stamp('BUILT', 1100, 300, t, tb - 0.1, BLUE_L, 48)
 
 def s4(t):
     tr = wt(4, 'routine'); ta = wt(4, 'alarm')
@@ -64,9 +70,9 @@ def s5(t):
     th = wt(5, 'highlights'); tr = wt(5, 'repeated')
     pawn(520, FLOOR, 330, 'you', 1)
     k, a = pop(t, tr - 0.1)
-    with at(520, 250, 1.0): pill('SAME HABITS', 520, 250 + 120, t, tr - 0.1, 28, BLUE_L, glow=True)
+    with at(520, 250, 1.0): pill('SAME HABITS', 520, 720, t, tr - 0.1, 28, BLUE_L, glow=True)
     for i, x in enumerate((1000, 1250, 1500)):
-        k, a = pop(t, th - 0.1 + 0.2 * i)
+        k, a = pop(t, S(5) + 0.1 + 0.15 * i)
         with at(x, 400, k): card(x, 400, 170, 290, a); text('PARTY', x, 400, 28, GREY, a, 0.1)
     pill('HIGHLIGHTS', 1250, 580, t, th, 28, GREY)
 
@@ -88,42 +94,54 @@ def s7(t):
         u = seg(t, tq + 0.3 * i, tq + 0.3 * i + 0.8)
         pawn(x + 120 * u, FLOOR + 140 * u * 0 - 0, 230, 'grey', 1 - u * 0.8, hdx=0)
     k, a = pop(t, tp - 0.3)
-    with at(1620, 480, 1.3 * k): coin_stack(1620, 520, 4, a)
+    with at(1620, 480, 2.0 * k): coin_stack(1620, 520, 4, a)
 
 def s8(t):
     tp = wt(8, 'price')
-    pawn(480, FLOOR, 300, 'you', 1)
+    pawn(420, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(8))
-    with at(1150, 470, 1.4 * k):
-        line([(1070, 560), (1230, 560), (1210, 440), (1090, 440)], WHITE, a, 6, close=True)
-        line([(1080, 440), (1140, 340), (1160, 340), (1220, 440)], WHITE, a, 6)
-    stamp('BORING', 1500, 330, t, tp - 0.3, BLUE_L, 54)
+    with at(1050, 430, 1.0 * k):
+        # trophy
+        line([(950, 300), (1150, 300), (1130, 400), (1070, 450), (1030, 450), (970, 400)], WHITE, a, 7, close=True, fill=((0.1, 0.14, 0.2), 1.0))
+        line([(950, 320), (900, 320), (910, 390), (975, 400)], WHITE, a, 6); line([(1150, 320), (1200, 320), (1190, 390), (1125, 400)], WHITE, a, 6)
+        line([(1050, 450), (1050, 520)], WHITE, a, 8); line([(980, 520), (1120, 520), (1120, 560), (980, 560)], WHITE, a, 6, close=True)
+    kk, aa = pop(t, tp - 0.2)
+    with at(1450, 450, 1.3 * kk):
+        line([(1380, 380), (1520, 380), (1520, 520), (1380, 520)], BLUE_L, aa, 7, close=True, fill=(BLUE_L, 0.25))
+        text('PRICE', 1450, 420, 34, WHITE, aa, 0.12); text('BORING', 1450, 480, 44, BLUE_L, aa, 0.12, glow=True)
+    line([(1200, 380), (1380, 420)], WHITE, aa, 4)
 
 def s9(t):
     tb = wt(9, 'buy')
-    pawn(480, FLOOR, 300, 'you', 1)
+    pawn(420, FLOOR, 300, 'you', 1)
+    line([(700, 330), (1100, 330), (1100, 560), (700, 560)], WHITE, 1, 7, close=True, fill=((0.08, 0.1, 0.14), 1.0))
+    text('YEARS', 900, 420, 50, WHITE, 1, 0.12)
+    line([(850, 330), (950, 330)], BLUE_L, 1, 10)
     for i in range(5):
-        k, a = pop(t, S(9) + 0.25 * i)
-        with at(800 + 90 * i, 400 + 20 * i, k): coin_stack(800 + 90 * i, 430 + 20 * i, 1, a)
-    door2(1400, 'EXCITING LIFE', 1.0, lit=seg(t, tb, tb + 1.0))
+        u = seg(t, S(9) + 0.3 * i, S(9) + 0.3 * i + 0.5)
+        if 0 < u < 1:
+            with at(900, 240 + 90 * u, 1.8): coin_stack(900, 240 + 90 * u, 1, 1.0)
+    door2(1450, 'EXCITING LIFE', 1.0, lit=seg(t, tb, tb + 1.0))
 
 def s10(t):
     tp = wt(10, 'daily')
     pawn(480, FLOOR, 300, 'you', 1)
-    pill('ONE THING', 900, 300, t, S(10) + 0.1, 34, WHITE)
+    k0, a0 = pop(t, S(10) + 0.05)
+    with at(1100, 330, 1.3 * k0):
+        card(1100, 330, 520, 150, a0); text('ONE THING', 1100, 330, 64, WHITE, a0, 0.12, glow=True)
     for i in range(7):
-        k, a = pop(t, tp + 0.15 * i)
-        with at(880 + 105 * i, 460, k): card(880 + 105 * i, 460, 85, 85, a); tick(880 + 105 * i, 462, 22, a)
+        k, a = pop(t, S(10) + 0.4 + 0.2 * i)
+        with at(800 + 130 * i, 520, k): card(800 + 130 * i, 520, 105, 105, a); tick(800 + 130 * i, 522, 28, a)
 
 def s11(t):
     tf = wt(11, 'lucky'); ty = wt(11, 'friends')
-    pawn(800, FLOOR - 160, 320, 'you', 1)
-    line([(640, FLOOR), (960, FLOOR), (960, FLOOR - 160), (640, FLOOR - 160)], WHITE, 0.8, 5, close=True, fill=((0.08, 0.1, 0.14), 1.0))
+    pawn(800, FLOOR - 160, 270, 'you', 1)
+    line([(600, FLOOR), (1000, FLOOR), (1000, FLOOR - 160), (600, FLOOR - 160)], WHITE, 0.8, 5, close=True, fill=((0.08, 0.1, 0.14), 1.0))
     for i, x in enumerate((1300, 1500, 1700)):
         k, a = pop(t, ty - 0.1 + 0.15 * i)
         pawn(x, FLOOR, 230, 'grey', a * 0.9, hdx=-20)
         with at(x, 340, k): bubble(x - 20, 330, '?', a, k, grey=True)
-    ring(800, FLOOR - 300, 200, t, tf)
+    ring(800, FLOOR - 300, 170, t, tf)
 
 def s12(t):
     tb = wt(12, 'boring')

@@ -1,5 +1,5 @@
 # POST m21: Find yourself before you find your soulmate  (NO. 37)
-Status: **READY**  ·  Target slot: **Thu 31 Dec 2026 17:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Thu 31 Dec 2026 17:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

@@ -130,9 +130,9 @@ def s7(t):
     x0, y0, w, h = 460, FLOOR - 30, 1150, 230
     line([(x0, y0), (x0 + w, y0)], GREY, 1, 2)
     # straight-line idea, struck
-    sa = pop(t, tst - 0.2)[1] * (1 - seg(t, ts + 0.3, ts + 0.8))
+    tm = wt(7, 'money'); sa = pop(t, tm - 0.1)[1] * (1 - seg(t, ts + 0.3, ts + 0.8))
     if sa > 0:
-        P.c.set_dash([22, 14]); line([(x0, y0), (x0 + w * eo(seg(t, tst - 0.2, tl)), y0 - h * 0.5 * eo(seg(t, tst - 0.2, tl)))], WHITE, sa, 5); P.c.set_dash([])
+        P.c.set_dash([22, 14]); line([(x0, y0), (x0 + w * eo(seg(t, tm - 0.1, tl)), y0 - h * 0.5 * eo(seg(t, tm - 0.1, tl)))], WHITE, sa, 5); P.c.set_dash([])
         xmark(x0 + w * 0.5, y0 - h * 0.25, 90, 70, seg(t, tl + 0.1, tl + 0.45))
     # thick snowball curve
     u = eio(seg(t, ts - 0.1, E(7) - 0.3))

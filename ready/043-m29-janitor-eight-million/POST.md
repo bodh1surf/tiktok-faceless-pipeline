@@ -1,5 +1,5 @@
 # POST m29: The janitor who died with eight million  (NO. 43)
-Status: **READY**  ·  Target slot: **Sun 3 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
+Status: **SCHEDULED (AI off, 19 Dec)**  ·  Target slot: **Sun 3 Jan 2027 17:00 UK**  ·  check Drafts first, never upload twice
 
 | Field | Value |
 |---|---|

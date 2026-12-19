@@ -17,3 +17,6 @@ Studio can't edit scheduled posts ("Scheduled posts cannot be edited"), so each 
 | m05 | 24 Dec 20:00 | REDONE 19 Dec, AI off (Fatal Slowed, -12 dB; old post deleted) |
 | m06 | 25 Dec 17:00 | REDONE 19 Dec, AI off (two faced - purc, -12 dB; old post deleted) |
 | m13 | 25 Dec 23:00 | REDONE 19 Dec, AI off (Les (Instrumental Slowed) - aurelia & dopuu, -20 dB; old post deleted) |
+| m08 | 26 Dec 17:00 | REDONE 19 Dec, AI off (Fatal Slowed, -12 dB; old post deleted) |
+| m07 | 26 Dec 23:00 | REDONE 19 Dec, AI off (vyzee - SLOWED minxto sxn, -12 dB; old post deleted) |
+| m09 | 27 Dec 17:00 | REDONE 19 Dec, AI off (two faced - purc, -12 dB; old post deleted) |

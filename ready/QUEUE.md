@@ -49,3 +49,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 61 | m50 | You're allowed to start over | Tue 12 Jan 2027 23:00 (2nd slot; m38 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/061-m50-allowed-to-start-over/POST.md` |
 | 62 | m51 | Fail faster | Wed 13 Jan 2027 17:00 | Destroy it All / YUJI! (Slowed) (-12 dB) | READY | `ready/062-m51-fail-faster/POST.md` |
 | 63 | m52 | Future you is watching | Wed 13 Jan 2027 23:00 (2nd slot; m51 at 17:00) | Time - Hans Zimmer (-20 dB) | READY | `ready/063-m52-future-self-watching/POST.md` |
+| 64 | m55 | Say no more often | Thu 14 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/064-m55-say-no-more/POST.md` |
+| 65 | m56 | You are what you repeat | Thu 14 Jan 2027 23:00 (2nd slot; m55 at 17:00) | Solas - Jamie Duffy (-20 dB) | READY | `ready/065-m56-you-are-what-you-repeat/POST.md` |

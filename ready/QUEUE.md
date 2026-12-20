@@ -54,3 +54,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 66 | m57 | Sleep is your edge | Fri 15 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/066-m57-sleep-is-your-edge/POST.md` |
 | 67 | m61 | Protect your mornings | Fri 15 Jan 2027 23:00 (2nd slot; m57 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/067-m61-protect-your-mornings/POST.md` |
 | 68 | m60 | Stop comparing your beginning | Sat 16 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/068-m60-stop-comparing-beginning/POST.md` |
+| 69 | m62 | Stop explaining your goals | Sat 16 Jan 2027 23:00 (2nd slot; m60 at 17:00) | two faced - purc (-12 dB) | READY | `ready/069-m62-stop-explaining-goals/POST.md` |
+| 70 | m41 | Your loan term costs thousands | Sun 17 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/070-m41-loan-term-costs-thousands/POST.md` |

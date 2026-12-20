@@ -88,6 +88,8 @@ VIDEOS = [  # posting order = series number
  ("m57-sleep-is-your-edge", "m57.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "FOUR HOURS IS NOT A FLEX", ["SLEEP IS", "YOUR EDGE."], "DEFEND YOUR BEDTIME."),
  ("m61-protect-your-mornings", "m61.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE FIRST HOUR IS YOURS", ["PROTECT", "MORNINGS."], "NOBODY ELSE WILL."),
  ("m60-stop-comparing-beginning", "m60.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "YOU SEE THEIR CHAPTER 20", ["STOP", "COMPARING."], "YOUR CHAPTER 1 COUNTS."),
+ ("m62-stop-explaining-goals", "m62.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "TELL NO ONE YOUR PLAN", ["WORK IN", "SILENCE."], "LET RESULTS MAKE THE NOISE."),
+ ("m41-loan-term-costs-thousands", "m41.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "SAME LOAN. SAME RATE.", ["LOAN", "TERMS."], "THEY COST THOUSANDS."),
 ]
 
 if __name__ == "__main__":

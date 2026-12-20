@@ -69,6 +69,8 @@ VIDEOS = [  # posting order = series number
  ("m31-forgotten-apps", "m31.png", {"fx": .36, "fy": .714, "px": .5, "py": .97, "h": .78}, "APPS YOU FORGOT", ["$1,080", "A YEAR."], "CANCEL WHAT YOU FORGOT."),
  ("m32-first-paycheck", "m32.png", {"fx": .36, "fy": .714, "px": .5, "py": .97, "h": .78}, "HIS FIRST PAYCHECK", ["$500", "AT 16."], "IT NEVER STOPPED WORKING."),
  ("m36-stop-waiting-motivation", "m36.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "MOTIVATION IS A RESULT", ["STOP", "WAITING."], "ACTION COMES FIRST."),
+ ("m39-discipline-beats-talent", "m39.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "SHOW UP ANYWAY", ["DISCIPLINE", "WINS."], "TALENT STARTS THE RACE."),
+ ("m42-comfort-is-expensive", "m42.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE BILL ARRIVES LATE", ["COMFORT", "COSTS."], "BE UNCOMFORTABLE NOW."),
 ]
 
 if __name__ == "__main__":

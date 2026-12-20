@@ -58,13 +58,20 @@ def s4(t):
     xmark(1150, 330, 100, 40, seg(t, tb, tb + 0.4))
 
 def s5(t):
-    tm = wt(5, 'mean') if False else wt(5, 'comfortable')
-    pawn(900, FLOOR, 300, 'you', 1)
-    for i, (x, y) in enumerate(((620, FLOOR - 60), (1180, FLOOR - 60), (760, 300), (1060, 300))):
-        k, a = pop(t, S(5) + 0.12 * i)
-        with at(x, y, 1.0 * k):
-            line([(x - 90, y - 45), (x + 90, y - 45), (x + 90, y + 45), (x - 90, y + 45)], BLUE_L, a, 5, close=True, fill=(BLUE_L, 0.18))
-    stamp('COMFORTABLE', 1500, 420, t, tm - 0.2, BLUE_L, 46)
+    tm = wt(5, 'comfortable')
+    from m42 import armchair as arm
+    pawn(960, FLOOR, 300, 'you', 1)
+    k, a = pop(t, S(5) + 0.05)
+    arm(480, a, 1.2 * k)
+    k, a = pop(t, S(5) + 0.2)
+    with at(1420, 480, 1.6 * k):
+        line([(1350, 430), (1490, 430), (1475, 560), (1365, 560)], WHITE, a, 7, close=True, fill=((0.1, 0.12, 0.16), 1.0))
+        P.c.new_path(); P.c.arc(1505, 485, 26, -1.4, 1.4); rgba(WHITE, a); P.c.set_line_width(7); P.c.stroke()
+        for i in (-25, 0, 25): line([(1420 + i, 405), (1420 + i + 8, 375), (1420 + i, 345)], GREY, a * 0.7, 5)
+    k, a = pop(t, S(5) + 0.35)
+    for i, (x, y) in enumerate(((1680, FLOOR - 40), (1760, FLOOR - 40), (1720, FLOOR - 110))):
+        with at(x, y, 1.0 * k): line([(x - 65, y - 40), (x + 65, y - 40), (x + 65, y + 40), (x - 65, y + 40)], BLUE_L, a, 5, close=True, fill=(BLUE_L, 0.25))
+    stamp('COMFORTABLE', 1000, 700, t, tm - 0.2, BLUE_L, 46)
 
 def s6(t):
     ts = wt(6, 'starting')

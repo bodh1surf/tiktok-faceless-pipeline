@@ -75,6 +75,7 @@ VIDEOS = [  # posting order = series number
  ("m40-be-boring-five-years", "m40.png", {"fx": .40, "fy": .714, "px": .5, "py": .97, "h": .78}, "BORING IS THE PRICE", ["BE BORING", "5 YEARS."], "THEN LOOK LUCKY."),
  ("m37-phone-is-winning", "m37.png", {"fx": .22, "fy": .714, "px": .5, "py": .97, "h": .78}, "3 HOURS A DAY", ["PHONE", "WINNING."], "TAKE YOUR HOURS BACK."),
  ("m34-coffee-costs-fortune", "m34.png", {"fx": .42, "fy": .714, "px": .5, "py": .97, "h": .78}, "$5 A DAY IS $172K", ["COFFEE", "COSTS."], "IF YOU NEVER INVEST."),
+ ("m33-rule-of-72", "m33.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "DIVIDE BY YOUR RATE", ["ONE", "NUMBER."], "72 DOUBLES YOUR MONEY."),
 ]
 
 if __name__ == "__main__":

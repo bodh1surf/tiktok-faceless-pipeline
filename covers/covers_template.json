@@ -3852,5 +3852,79 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m33-rule-of-72",
+  "frame": "covers/stills/m33.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 56",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "DIVIDE BY YOUR RATE",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "ONE",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "NUMBER.",
+    "x": 40,
+    "y": 969,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1029,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "72 DOUBLES YOUR MONEY.",
+    "x": 52,
+    "y": 1079,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

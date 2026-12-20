@@ -82,7 +82,7 @@ def s7(t):
         pawn(x, FLOOR, 250, 'grey', a * 0.95)
         with at(x, 250, 1.2 * k): card(x, 270, 190, 90, a); text(str(ag), x, 270, 54, BLUE_L, a, 0.1, glow=True)
         k2, a2 = pop(t, wt(7, w) - 0.2)
-        with at(x, 440, 1.3 * k2): text(lab, x, 440, 40, WHITE, a2, 0.14)
+        with at(x, 760, 1.3 * k2): text(lab, x, 760, 46, WHITE, a2, 0.14)
     pawn(250, FLOOR, 280, 'you', 1)
 
 def s8(t):

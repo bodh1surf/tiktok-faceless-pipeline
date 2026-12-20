@@ -1,5 +1,6 @@
 """m45 "Your circle sets your ceiling". YOU cyan; circle = grey pawns."""
 from mkit import *
+from m42 import armchair as arm
 
 def ceil(y, a=1.0, col=BLUE_L, hands=False):
     line([(300, y), (1750, y)], col, a, 8, glow=True)
@@ -59,7 +60,6 @@ def s4(t):
 
 def s5(t):
     tm = wt(5, 'comfortable')
-    from m42 import armchair as arm
     pawn(960, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(5) + 0.05)
     arm(480, a, 1.2 * k)

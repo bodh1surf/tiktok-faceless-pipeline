@@ -1,7 +1,7 @@
 """m46 "Do it tired". YOU cyan."""
 from mkit import *
 from m36 import battery, tick
-from m42 import bedbig, laptopbig, lamp, armchair
+from m42 import bedbig, laptopbig, lamp, armchair, deskbig
 
 def star(x, y, r, a=1.0):
     pts = []
@@ -31,13 +31,22 @@ def s1(t):
 
 def s2(t):
     tw = wt(2, 'work'); ts = wt(2, 'school'); tf = wt(2, 'family')
-    pawn(1780, FLOOR, 280, 'you', 1, hdy=10)
-    for x, w, lab in ((400, tw, 'WORK'), (860, ts, 'SCHOOL'), (1320, tf, 'FAMILY')):
-        k, a = pop(t, w - 0.1)
-        d = seg(t, w - 0.1, w + 0.5)
-        with at(x, 300 + 80 * d, 1.5 * k):
-            card(x, 300 + 80 * d, 230, 160, a); text(lab, x, 300 + 80 * d, 44, WHITE, a, 0.12)
-    text('EXHAUSTED', 1600, 700, 40, GREY, pop(t, wt(2, 'exhausted') - 0.2)[1], 0.14)
+    pawn(1700, FLOOR, 280, 'you', 1, hdy=10)
+    k, a = pop(t, S(2) + 0.05)
+    deskbig(420, a, 1.0 * k)
+    k, a = pop(t, ts - 0.2)
+    with at(930, 520, 1.5 * k):
+        line([(860, 440), (1000, 440), (1010, 600), (850, 600)], BLUE_L, a, 7, close=True, fill=(BLUE_L, 0.25))
+        line([(880, 520), (980, 520), (980, 590), (880, 590)], BLUE_L, a, 5, close=True)
+        line([(880, 440), (880, 400), (980, 400), (980, 440)], WHITE, a, 6)
+    with at(1080, 560, 1.4 * k):
+        line([(1050, 530), (1140, 530), (1140, 600), (1050, 600)], WHITE, a, 5, close=True, fill=((0.1, 0.12, 0.2), 1.0)); line([(1095, 530), (1095, 600)], GREY, a, 3)
+    k, a = pop(t, tf - 0.2)
+    with at(1400, FLOOR, 1.4 * k):
+        house(1400, a, 1.0) if False else None
+        line([(1300, FLOOR), (1300, FLOOR - 130), (1400, FLOOR - 220), (1500, FLOOR - 130), (1500, FLOOR)], WHITE, a, 7, close=True, fill=((0.08, 0.12, 0.18), 1.0))
+        for x, h in ((1370, 80), (1430, 60)): pawn(x, FLOOR, h, 'grey', a)
+    text('EXHAUSTED', 1600, 740, 38, GREY, pop(t, wt(2, 'exhausted') - 0.2)[1], 0.14)
 
 def s3(t):
     tf = wt(3, 'fine')
@@ -97,11 +106,16 @@ def s8(t):
 
 def s9(t):
     tf = wt(9, 'feeling'); tc = wt(9, 'choice')
-    pawn(380, FLOOR, 300, 'you', 1)
+    u = seg(t, tc - 0.2, tc + 1.0)
+    pawn(520 + 380 * u, FLOOR, 300, 'you', 1, hdy=10 * (1 - u))
     k, a = pop(t, S(9) + 0.05)
-    with at(950, 420, 1.5 * k): card(950, 420, 260, 220, a); text('FEELING', 950, 420, 42, GREY, a, 0.12)
-    k, a = pop(t, tc - 0.5)
-    with at(1450, 420, 1.5 * k): line([(1320, 310), (1580, 310), (1580, 530), (1320, 530)], BLUE_L, a, 7, close=True, fill=(BLUE_L, 0.25)); text('CHOICE', 1450, 420, 44, WHITE, a, 0.12, glow=True)
+    with at(520, 260, 1.0 * k):
+        cl = [(430, 290), (400, 240), (440, 200), (500, 190), (560, 170), (620, 200), (650, 250), (620, 290), (540, 300)]
+        line(cl, GREY, a * (1 - 0.7 * u), 6, close=True, fill=((0.1, 0.1, 0.12), 1.0))
+        text('TIRED', 525, 245, 34, GREY, a * (1 - 0.7 * u), 0.12)
+    with at(1400, FLOOR, 1.3): door2(1400, 'CHOICE', 1.0, lit=seg(t, tc, tc + 0.8))
+    stamp('A FEELING', 520, 700, t, tf - 0.2, GREY, 40)
+    stamp('A CHOICE', 1400, 700, t, tc - 0.1, BLUE_L, 46)
 
 def s10(t):
     tb = wt(10, 'couch'); tt = wt(10, 'small')

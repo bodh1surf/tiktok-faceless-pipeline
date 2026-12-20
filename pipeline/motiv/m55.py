@@ -18,7 +18,11 @@ def moon(x, y, a=1.0, s=1.0):
 
 def btn(x, y, lab, col, a=1.0, s=1.0, w=300, h=150):
     with at(x, y, s):
-        card(x, y, w, h, a); text(lab, x, y, 70, col, a, 0.14, glow=True)
+        r = 90
+        line([(x + r * math.cos(i / 20 * 6.283), y - 20 + r * math.sin(i / 20 * 6.283)) for i in range(21)], col, a, 10, close=True, fill=(col, 0.2), glow=True)
+        if lab.startswith('NO'): xmark(x, y - 20, 50, 50, a)
+        else: tick(x, y - 20, 50, a, col)
+        text(lab, x, y + 125, 40, col, a, 0.14)
 
 def receipt(x, y, a=1.0, s=1.0):
     with at(x, y, s):
@@ -35,7 +39,7 @@ def s0(t):
     btn(1250, 360, 'NO', RED, a, 1.5 * k, 320, 160)
     ring(1250, 360, 230, t, 0.7)
     k2, a2 = pop(t, 0.7)
-    btn(1250, 640, 'YES', GREY, a2 * 0.6, 1.0 * k2, 240, 110)
+    btn(1650, 420, 'YES', GREY, a2 * 0.6, 0.8 * k2, 240, 110)
 
 def s1(t):
     ty = wt(1, 'yes'); tb = wt(1, 'bill')
@@ -117,8 +121,10 @@ def s9(t):
     tc = wt(9, "can't")
     pawn(560, FLOOR, 330, 'you', 1)
     k, a = pop(t, S(9) + 0.1)
-    with at(1150, 380, 1.4 * k): card(1150, 380, 520, 170, a); text("CAN'T MAKE IT", 1150, 380, 52, WHITE, a, 0.1)
-    xmark(1550, 560, 90, 90, seg(t, wt(9, 'explain'), wt(9, 'explain') + 0.5))
+    calendar(1100, 420, 'SAT', a)
+    xmark(1100, 420, 120, 130, seg(t, S(9) + 0.4, S(9) + 0.9))
+    k3, a3 = pop(t, S(9) + 0.3)
+    phone(1500, 460, 200, 340, a3)
     pill('NO EXPLAINING', 1250, 700, t, wt(9, 'explain'), 32, GREY)
 
 def s10(t):
@@ -136,13 +142,15 @@ def s11(t):
         k, a = pop(t, S(11) + 0.15 * i)
         gift(800 + 200 * i, 420 + 0 * i, a * (0.35 if i else 1.0), 0.9 * k)
     xmark(800, 420, 120, 120, seg(t, to, to + 0.5))
+    k5, a5 = pop(t, S(11) + 0.3)
+    clockface(1750, 500, 110, t * 0.8, a5)
 
 def s12(t):
     ty = wt(12, 'yes')
     pawn(520, FLOOR, 330, 'you', 1)
-    k, a = pop(t, S(12) + 0.2)
+    k, a = pop(t, S(12) + 0.02)
     laptopbig(1000, 440, a, 1.3 * k)
-    k2, a2 = pop(t, ty)
+    k2, a2 = pop(t, S(12) + 0.1)
     btn(1550, 440, 'MY YES', BLUE_L, a2, 1.2 * k2, 360, 150)
     tick(1550, 650, 60 * seg(t, ty + 0.2, ty + 0.6), 1)
 

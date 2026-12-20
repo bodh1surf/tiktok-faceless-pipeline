@@ -59,11 +59,11 @@ Voices: motiv look = Andrew +14% (as m01-m09, owner-approved look); all other fo
 | m60 | pipeline/v2/m60/script.json | as script.json | DONE (GitHub Actions) |
 | m61 | pipeline/v2/m61/script.json | as script.json | DONE (GitHub Actions) |
 | m62 | pipeline/v2/m62/script.json | as script.json | DONE (GitHub Actions) |
-| m63 | pipeline/v2/m63/script.json | as script.json | QUEUED |
-| m64 | pipeline/v2/m64/script.json | as script.json | QUEUED |
-| m65 | pipeline/v2/m65/script.json | as script.json | QUEUED |
-| m66 | pipeline/v2/m66/script.json | as script.json | QUEUED |
-| m67 | pipeline/v2/m67/script.json | as script.json | QUEUED |
+| m63 | pipeline/v2/m63/script.json | as script.json | DONE (GitHub Actions) |
+| m64 | pipeline/v2/m64/script.json | as script.json | DONE (GitHub Actions) |
+| m65 | pipeline/v2/m65/script.json | as script.json | DONE (GitHub Actions) |
+| m66 | pipeline/v2/m66/script.json | as script.json | DONE (GitHub Actions) |
+| m67 | pipeline/v2/m67/script.json | as script.json | DONE (GitHub Actions) |
 | m68 | pipeline/v2/m68/script.json | as script.json | QUEUED |
 | m69 | pipeline/v2/m69/script.json | as script.json | QUEUED |
 | m70 | pipeline/v2/m70/script.json | as script.json | QUEUED |

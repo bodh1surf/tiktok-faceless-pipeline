@@ -101,10 +101,16 @@ def s6(t):
 def s7(t):
     tm = wt(7, 'memorize'); th = wt(7, 'head')
     pawn(520, FLOOR, 330, 'you', 1)
-    k, a = pop(t, tm)
-    with at(1100, 340, 1.3 * k):
-        bubble(1100, 340, '72 ÷ 7 = 10', a, k)
-    pill('IN YOUR HEAD', 1100, 560, t, th - 0.2, 34, BLUE_L, glow=True)
+    k, a = pop(t, S(7) + 0.05)
+    for i, (dx, dy, r) in enumerate(((60, -60, 14), (110, -120, 22), (170, -190, 32))):
+        pop(t, S(7) + 0.1 * i)
+        P.c.new_path(); P.c.arc(520 + dx + 40, FLOOR - 330 + dy + 40, r, 0, 2 * math.pi); rgba(WHITE, a); P.c.set_line_width(5); P.c.stroke()
+    with at(1150, 400, 2.0 * k):
+        cl = [(1000, 450), (960, 380), (1010, 310), (1090, 290), (1170, 270), (1260, 300), (1320, 360), (1300, 440), (1200, 470), (1100, 480)]
+        line(cl, WHITE, a, 5, close=True, fill=((0.08, 0.1, 0.16), 1.0))
+        text('72 ÷ 7', 1150, 340, 52, WHITE, a, 0.05)
+        text('= 10', 1150, 420, 70, BLUE_L, a * seg(t, tm, tm + 0.4), 0.05, glow=True)
+    pill('IN YOUR HEAD', 1150, 700, t, th - 0.2, 34, BLUE_L, glow=True)
 
 def s8(t):
     tt = wt(8, 'thirty'); ts = wt(8, 'seventy')
@@ -177,10 +183,20 @@ def s14(t):
 
 def s15(t):
     ts = wt(15, 'savings'); ti = wt(15, 'investments'); td = wt(15, 'debt')
-    pawn(380, FLOOR, 300, 'you', 1)
-    for x, w, lab, pc in ((820, ts, 'SAVINGS', '0.5%'), (1200, ti, 'INVESTING', '7%'), (1580, td, 'DEBT', '24%')):
-        k, a = pop(t, w - 0.3)
-        with at(x, 420, 1.2 * k): card(x, 420, 300, 300, a); text(lab, x, 360, 34, WHITE, a, 0.12); text(pc, x, 460, 80, BLUE_L, a, 0.05, glow=True)
+    RED = (1.0, 0.36, 0.36)
+    pawn(330, FLOOR, 300, 'you', 1)
+    k, a = pop(t, S(15) + 0.05)
+    bank(800, a, 0.95 * k, '0.5%')
+    stamp('0.5%', 800, 700, t, S(15) + 0.1, GREY, 44)
+    k, a = pop(t, S(15) + 0.25)
+    jar2(1230, 430, 0.8, a, 1.0 * k)
+    line([(1160, 560), (1200, 520), (1240, 470), (1300, 380)], BLUE_L, a, 6, glow=True)
+    stamp('7%', 1230, 700, t, S(15) + 0.3, BLUE_L, 52)
+    k, a = pop(t, S(15) + 0.4)
+    with at(1640, 430, 1.4 * k):
+        line([(1540, 340), (1740, 340), (1740, 480), (1540, 480)], RED, a, 7, close=True, fill=(RED, 0.3))
+        line([(1540, 375), (1740, 375)], RED, a, 12); text('24%', 1640, 440, 52, WHITE, a, 0.05)
+    stamp('24%', 1640, 700, t, S(15) + 0.45, RED, 52)
 
 def s16(t):
     tb = wt(16, 'seventy')

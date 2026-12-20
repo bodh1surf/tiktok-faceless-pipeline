@@ -1,6 +1,7 @@
 """m34 "Your coffee costs a fortune" ($5/day -> $1,825/yr; 7%: 10y ~$25,215; 20y ~$74,800; 30y ~$172,391)."""
 from mkit import *
 from m33 import jar2, hg, chart
+TAIL = 0.9
 
 def cup(x, y, a=1.0, s=1.0, steam=True, heart=False, t=0.0):
     with at(x, y, s):

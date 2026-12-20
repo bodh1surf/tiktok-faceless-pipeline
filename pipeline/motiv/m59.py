@@ -129,7 +129,7 @@ def s10(t):
     k2, a2 = pop(t, wt(10, 'closer') - 0.2)
     arrow(950, 1100, 440, a2)
     tagp(1350, 430, a2, 1.6 * k2, '~$20/H')
-    hg(1750, 430, a2, 1.3 * k2, t * 2)
+    hg(1650, 430, a2, 1.3 * min(k2, 1.0), t * 2)
 
 def s11(t):
     pawn(300, FLOOR, 270, 'you', 1)
@@ -146,17 +146,17 @@ def s12(t):
     tagp(900, 430, a, 1.8 * k, '~$16/H')
     ring(900, 430, 220, t, S(12) + 0.4)
     stack(1500, 5, a, k)
-    hg(1750, 430, a, 1.3 * k, t * 2)
+    hg(1650, 430, a, 1.3 * min(k, 1.0), t * 2)
     k2, a2 = pop(t, wt(12, 'real'))
     pill('REAL PAY', 900, 700, t, wt(12, 'real'), 36, BLUE_L, glow=True)
 
 def s13(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(13) + 0.05)
-    clockface(750, 430, 110 * k, t * 0.6, a)
-    car(1150, 520, a, 1.0 * k)
-    laptopbig(1650, 440, a, 1.2 * min(k, 1))
-    pill('EVERYTHING IT TAKES', 1150, 760, t, wt(13, 'everything'), 32, BLUE_L, glow=True)
+    clockface(650, 430, 110 * k, t * 0.6, a)
+    car(1000, 520, a, 1.0 * k)
+    laptopbig(1400, 440, a, 1.2 * min(k, 1))
+    pill('EVERYTHING IT TAKES', 1000, 760, t, wt(13, 'everything'), 32, BLUE_L, glow=True)
 
 def s14(t):
     pawn(300, FLOOR, 270, 'you', 1)

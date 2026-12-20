@@ -1,0 +1,95 @@
+{
+ "id": "m64",
+ "title": "Your excuses have a price",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "THE NIGHT - Slowed (nevermore)",
+ "backup": "two faced (purc)",
+ "caption": "How to stop making excuses: your excuses have a price. #excuses #discipline #mindset #motivation #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Your excuses have a price.",
+   "caps": "YOUR *EXCUSES* HAVE A PRICE.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding an EXCUSE card with a big price tag attached and a ? ring; pop 0.4 s tag stamps, 1.2 s ring"
+  },
+  {
+   "text": "Every excuse feels free when you say it.",
+   "caps": "EVERY EXCUSE FEELS *FREE*|WHEN YOU SAY IT.",
+   "gap": 0.3,
+   "picture": "a card marked EXCUSE with a $0 tag that flickers"
+  },
+  {
+   "text": "Too tired. Too busy. I'll start Monday.",
+   "caps": "TOO TIRED.|TOO BUSY.|I'LL START *MONDAY*.",
+   "gap": 0.3,
+   "picture": "three cards TIRED, BUSY, MONDAY stack up"
+  },
+  {
+   "text": "And that's fine. Sometimes the excuse is even true.",
+   "caps": "AND THAT'S FINE.|SOMETIMES THE EXCUSE IS|EVEN *TRUE*.",
+   "gap": 0.3,
+   "picture": "a tick on the TIRED card, tag THAT'S FINE"
+  },
+  {
+   "text": "But excuses are loans, and the interest is brutal.",
+   "caps": "BUT EXCUSES ARE *LOANS*,|AND THE INTEREST IS BRUTAL.",
+   "gap": 0.3,
+   "picture": "each card turns into a small loan slip with a red % mark"
+  },
+  {
+   "text": "Skip the workout, and the debt is a weaker body.",
+   "caps": "SKIP THE WORKOUT,|AND THE *DEBT* IS|A WEAKER BODY.",
+   "gap": 0.3,
+   "picture": "dumbbell left on a floor, a thin shadow figure growing"
+  },
+  {
+   "text": "Skip the savings, and the debt is a smaller life.",
+   "caps": "SKIP THE SAVINGS,|AND THE DEBT IS|A *SMALLER* LIFE.",
+   "gap": 0.3,
+   "picture": "a jar shrinks beside a shrinking house icon"
+  },
+  {
+   "text": "Skip the hard conversation, and the debt is a bigger fight later.",
+   "caps": "SKIP THE HARD *CONVERSATION*,|AND THE DEBT IS|A BIGGER FIGHT LATER.",
+   "gap": 0.3,
+   "picture": "two speech bubbles swell into one huge angry bubble"
+  },
+  {
+   "text": "You never get a bill in the mail. You just wake up one day, years behind.",
+   "caps": "YOU NEVER GET A|BILL IN THE MAIL.|YOU JUST WAKE UP|ONE DAY,|YEARS *BEHIND*.",
+   "gap": 0.3,
+   "picture": "calendar years flip, YOU stands far behind a finish line"
+  },
+  {
+   "text": "You always pay for an excuse. You just don't get the receipt.",
+   "caps": "YOU ALWAYS PAY FOR|AN EXCUSE.|YOU JUST DON'T GET|THE *RECEIPT*.",
+   "gap": 0.55,
+   "picture": "a long receipt prints out unseen behind YOU's back",
+   "punch": true
+  },
+  {
+   "text": "So next time you hear yourself make one, stop and ask yourself one question.",
+   "caps": "SO NEXT TIME YOU|HEAR YOURSELF MAKE ONE,|STOP AND ASK YOURSELF|ONE *QUESTION*.",
+   "gap": 0.3,
+   "picture": "YOU pauses with a ? bubble above"
+  },
+  {
+   "text": "What will this excuse cost me in five years?",
+   "caps": "WHAT WILL THIS EXCUSE|*COST* ME IN FIVE YEARS?",
+   "gap": 0.3,
+   "picture": "a five-year calendar with a price tag growing on it"
+  },
+  {
+   "text": "Your excuses have a price. Stop paying it.",
+   "caps": "YOUR EXCUSES HAVE A PRICE.|STOP *PAYING* IT.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU tears the price tag off the card, ring"
+  }
+ ]
+}

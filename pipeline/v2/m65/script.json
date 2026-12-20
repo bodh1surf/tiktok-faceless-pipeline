@@ -1,0 +1,95 @@
+{
+ "id": "m65",
+ "title": "Clean your room first",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "How to get your life together: clean your room first. #discipline #habits #selfimprovement #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Clean your room first.",
+   "caps": "CLEAN YOUR *ROOM* FIRST.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU standing in a messy room of laundry piles and a dark desk with a ? ring; pop 0.4 s a pile slides, 1.2 s ring"
+  },
+  {
+   "text": "Before you chase the big dream, look at what's around you.",
+   "caps": "BEFORE YOU *CHASE* THE|BIG DREAM,|LOOK AT WHAT'S AROUND YOU.",
+   "gap": 0.3,
+   "picture": "a glowing star far outside the window, a messy room in front"
+  },
+  {
+   "text": "The pile of laundry. The dishes. The desk you can't see.",
+   "caps": "THE PILE OF *LAUNDRY*.|THE DISHES.|THE DESK YOU CAN'T SEE.",
+   "gap": 0.3,
+   "picture": "three items pop: clothes pile, plates, a buried desk"
+  },
+  {
+   "text": "And that's fine. It feels too small to matter.",
+   "caps": "AND THAT'S FINE.|IT FEELS TOO *SMALL*|TO MATTER.",
+   "gap": 0.3,
+   "picture": "a tiny sock icon, tag THAT'S FINE"
+  },
+  {
+   "text": "But a messy room is a hundred tiny decisions you keep putting off, every single day.",
+   "caps": "BUT A MESSY ROOM|IS A HUNDRED TINY|*DECISIONS* YOU KEEP PUTTING OFF,|EVERY SINGLE DAY.",
+   "gap": 0.3,
+   "picture": "a hundred small question marks hover over the pile"
+  },
+  {
+   "text": "Every pile says, I'll deal with it later.",
+   "caps": "EVERY PILE SAYS,|I'LL DEAL WITH IT *LATER*.",
+   "gap": 0.3,
+   "picture": "speech bubble LATER on the clothes pile"
+  },
+  {
+   "text": "A mind that avoids small things learns to avoid big ones.",
+   "caps": "A MIND THAT *AVOIDS*|SMALL THINGS LEARNS TO|AVOID BIG ONES.",
+   "gap": 0.3,
+   "picture": "YOU's shadow ducks away from a small task, then a bigger one"
+  },
+  {
+   "text": "Make the bed. Wash the plate. Clear the desk.",
+   "caps": "MAKE THE *BED*.|WASH THE PLATE.|CLEAR THE DESK.",
+   "gap": 0.3,
+   "picture": "three quick icons tick: bed, plate, desk"
+  },
+  {
+   "text": "Ten minutes, and the room starts to look like someone who's in control.",
+   "caps": "TEN MINUTES,|AND THE ROOM STARTS|TO LOOK LIKE SOMEONE|WHO'S IN *CONTROL*.",
+   "gap": 0.3,
+   "picture": "the room turns tidy, a timer 10:00 counts down"
+  },
+  {
+   "text": "Order outside creates order inside.",
+   "caps": "*ORDER* OUTSIDE CREATES ORDER INSIDE.",
+   "gap": 0.55,
+   "picture": "the tidy room and a calm glowing mind icon link with an arrow",
+   "punch": true
+  },
+  {
+   "text": "Then the next thing feels possible. A workout, a call, a plan.",
+   "caps": "THEN THE NEXT THING|FEELS *POSSIBLE*.|A WORKOUT,|A CALL,|A PLAN.",
+   "gap": 0.3,
+   "picture": "three doors light up: dumbbell, phone, notebook"
+  },
+  {
+   "text": "You don't need a new life. You need a cleaner starting point.",
+   "caps": "YOU DON'T NEED A|NEW LIFE.|YOU NEED A CLEANER|*STARTING* POINT.",
+   "gap": 0.3,
+   "picture": "a clean desk with a START button on it"
+  },
+  {
+   "text": "Clean your room first. Then change the world.",
+   "caps": "CLEAN YOUR *ROOM* FIRST.|THEN CHANGE THE WORLD.",
+   "gap": 0.15,
+   "picture": "back to the opening: the room is tidy now, the far star shines through the window, ring"
+  }
+ ]
+}

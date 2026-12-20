@@ -1,0 +1,101 @@
+{
+ "id": "m63",
+ "title": "Be easy to underestimate",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "How to stay focused when people doubt you: be easy to underestimate. #mindset #discipline #motivation #success #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Be easy to underestimate.",
+   "caps": "BE EASY TO *UNDERESTIMATE*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU small and quiet in the corner of a stage while grey pawns point and shrug with a low 2/10 score tag and a ? ring; pop 0.4 s tag stamps, 1.2 s ring"
+  },
+  {
+   "text": "People will look at you and decide exactly what you're worth.",
+   "caps": "PEOPLE WILL LOOK AT|YOU AND DECIDE EXACTLY|WHAT YOU'RE *WORTH*.",
+   "gap": 0.3,
+   "picture": "grey pawns hold up score cards for YOU"
+  },
+  {
+   "text": "Too quiet. Too young. Too broke. Too late.",
+   "caps": "TOO QUIET.|TOO YOUNG.|TOO BROKE.|TOO *LATE*.",
+   "gap": 0.3,
+   "picture": "four tags TOO QUIET, YOUNG, BROKE, LATE stick on YOU one by one"
+  },
+  {
+   "text": "And that's fine. Let them think it.",
+   "caps": "AND THAT'S FINE.|LET THEM *THINK* IT.",
+   "gap": 0.3,
+   "picture": "YOU nods calmly, tag THAT'S FINE"
+  },
+  {
+   "text": "A low guess is the best thing anyone can give you, because it costs you nothing.",
+   "caps": "A LOW *GUESS* IS|THE BEST THING ANYONE|CAN GIVE YOU,|BECAUSE IT COSTS YOU NOTHING.",
+   "gap": 0.3,
+   "picture": "a tiny 2/10 card turns into a free coin in YOU's hand"
+  },
+  {
+   "text": "Nobody watches closely. Nobody copies you. Nobody gets nervous.",
+   "caps": "NOBODY WATCHES CLOSELY.|NOBODY COPIES YOU.|NOBODY GETS *NERVOUS*.",
+   "gap": 0.3,
+   "picture": "grey pawns look away at their phones, no one points at YOU"
+  },
+  {
+   "text": "You get to build in peace while they argue about who you are.",
+   "caps": "YOU GET TO BUILD|IN *PEACE* WHILE THEY|ARGUE ABOUT WHO YOU ARE.",
+   "gap": 0.3,
+   "picture": "YOU works at a quiet bench while grey pawns argue in speech bubbles far behind"
+  },
+  {
+   "text": "Every hour they spend doubting you is an hour you spend ahead.",
+   "caps": "EVERY HOUR THEY SPEND|DOUBTING YOU IS AN|HOUR YOU SPEND *AHEAD*.",
+   "gap": 0.3,
+   "picture": "two timers: theirs wasted, YOU's hour bar pulling ahead"
+  },
+  {
+   "text": "Surprise only works on people who expected nothing.",
+   "caps": "*SURPRISE* ONLY WORKS ON|PEOPLE WHO EXPECTED NOTHING.",
+   "gap": 0.3,
+   "picture": "a gift box pops open in front of a grey pawn who gasps"
+  },
+  {
+   "text": "You don't need to prove anything on day one.",
+   "caps": "YOU DON'T NEED TO|*PROVE* ANYTHING ON DAY ONE.",
+   "gap": 0.3,
+   "picture": "a day-one calendar square with a ✕ over PROVE IT"
+  },
+  {
+   "text": "Prove it on the day it can't be argued with.",
+   "caps": "PROVE IT ON THE|DAY IT CAN'T BE|*ARGUED* WITH.",
+   "gap": 0.3,
+   "picture": "a giant trophy lands in the middle of the argument bubbles"
+  },
+  {
+   "text": "Let your results arrive before your announcement.",
+   "caps": "LET YOUR RESULTS ARRIVE|BEFORE YOUR *ANNOUNCEMENT*.",
+   "gap": 0.55,
+   "picture": "trophy arrives, a megaphone arrives late and small",
+   "punch": true
+  },
+  {
+   "text": "So when they smile and say, good for you, just nod.",
+   "caps": "SO WHEN THEY SMILE|AND SAY,|GOOD FOR YOU,|JUST *NOD*.",
+   "gap": 0.3,
+   "picture": "YOU nods, a grey pawn's fake smile cracks"
+  },
+  {
+   "text": "Be easy to underestimate. Then be impossible to ignore.",
+   "caps": "BE EASY TO UNDERESTIMATE.|THEN BE IMPOSSIBLE TO *IGNORE*.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU now tall and glowing center stage, score tag 10/10, ring"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "m66",
+ "title": "Practice being bored",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "How to boost creativity: practice being bored. #boredom #creativity #focus #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Practice being bored.",
+   "caps": "PRACTICE BEING *BORED*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU with an empty speech bubble beside a phone with a red ✕ and a ? ring; pop 0.4 s phone fades, 1.2 s ring"
+  },
+  {
+   "text": "You haven't been bored in years. You reach for your phone first.",
+   "caps": "YOU HAVEN'T BEEN BORED|IN YEARS.|YOU REACH FOR YOUR|*PHONE* FIRST.",
+   "gap": 0.3,
+   "picture": "YOU's hand shoots toward a glowing phone"
+  },
+  {
+   "text": "Waiting in line. Sitting on the bus. Brushing your teeth. Walking to the car.",
+   "caps": "WAITING IN *LINE*.|SITTING ON THE BUS.|BRUSHING YOUR TEETH.|WALKING TO THE CAR.",
+   "gap": 0.3,
+   "picture": "four small scenes slide past, each with a phone glow"
+  },
+  {
+   "text": "And that's fine. It feels like using your time well.",
+   "caps": "AND THAT'S FINE.|IT FEELS LIKE USING|YOUR *TIME* WELL.",
+   "gap": 0.3,
+   "picture": "a tidy clock with a tick, tag THAT'S FINE"
+  },
+  {
+   "text": "But boredom is where your own thoughts finally get a turn.",
+   "caps": "BUT BOREDOM IS WHERE|YOUR OWN *THOUGHTS* FINALLY|GET A TURN.",
+   "gap": 0.3,
+   "picture": "thought bubbles pop out of YOU's head one by one"
+  },
+  {
+   "text": "Every great idea you've had probably showed up in the shower or on a walk.",
+   "caps": "EVERY GREAT IDEA YOU'VE|HAD PROBABLY SHOWED UP|IN THE *SHOWER* OR|ON A WALK.",
+   "gap": 0.3,
+   "picture": "shower icon with a lightbulb, then a walking pawn with a lightbulb"
+  },
+  {
+   "text": "Not while scrolling. While nothing was happening.",
+   "caps": "NOT WHILE SCROLLING.|WHILE *NOTHING* WAS HAPPENING.",
+   "gap": 0.3,
+   "picture": "a scroll feed with a ✕, an empty quiet room with a lightbulb"
+  },
+  {
+   "text": "Constant input means no room for original output.",
+   "caps": "CONSTANT INPUT MEANS NO|ROOM FOR ORIGINAL *OUTPUT*.",
+   "gap": 0.3,
+   "picture": "a full tube blocks an arrow marked OUTPUT"
+  },
+  {
+   "text": "Try ten minutes a day with no phone, no music, no screen.",
+   "caps": "TRY *TEN* MINUTES A|DAY WITH NO PHONE,|NO MUSIC,|NO SCREEN.",
+   "gap": 0.3,
+   "picture": "a timer 10:00 with three crossed icons"
+  },
+  {
+   "text": "Boredom isn't empty. It's where you hear yourself.",
+   "caps": "BOREDOM ISN'T EMPTY.|IT'S WHERE YOU *HEAR* YOURSELF.",
+   "gap": 0.55,
+   "picture": "a quiet room, one glowing voice wave from YOU",
+   "punch": true
+  },
+  {
+   "text": "At first it itches. By day five, it feels like a deep breath.",
+   "caps": "AT FIRST IT ITCHES.|BY DAY FIVE,|IT FEELS LIKE A|DEEP *BREATH*.",
+   "gap": 0.3,
+   "picture": "calendar day 1 itchy scribbles, day 5 a calm wave"
+  },
+  {
+   "text": "Your best idea is waiting behind the urge to check.",
+   "caps": "YOUR BEST IDEA IS|WAITING BEHIND THE *URGE*|TO CHECK.",
+   "gap": 0.3,
+   "picture": "a lightbulb sits behind a CHECK button"
+  },
+  {
+   "text": "Practice being bored. Your mind will thank you.",
+   "caps": "PRACTICE BEING BORED.|YOUR MIND WILL *THANK* YOU.",
+   "gap": 0.15,
+   "picture": "back to the opening: the bubble now holds a lightbulb, phone gone, ring"
+  }
+ ]
+}

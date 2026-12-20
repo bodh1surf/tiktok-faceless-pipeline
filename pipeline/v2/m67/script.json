@@ -1,0 +1,101 @@
+{
+ "id": "m67",
+ "title": "Hard days build you",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "HOPUR - Slowed (cankick & NEVERLOSE)",
+ "caption": "How to keep going on hard days: hard days build you. #discipline #resilience #mindset #motivation #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Hard days build you.",
+   "caps": "*HARD* DAYS BUILD YOU.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU carrying a heavy glowing weight up a steep slope, a ? ring above him; pop 0.4 s the weight pulses, 1.2 s ring"
+  },
+  {
+   "text": "Nobody remembers the easy days. They blur into each other.",
+   "caps": "NOBODY REMEMBERS THE EASY DAYS.|THEY *BLUR* INTO EACH OTHER.",
+   "gap": 0.3,
+   "picture": "a row of identical calendar squares melt together"
+  },
+  {
+   "text": "It's the hard days that leave a mark.",
+   "caps": "IT'S THE HARD DAYS|THAT LEAVE A *MARK*.",
+   "gap": 0.3,
+   "picture": "one dark calendar square glows with a mark"
+  },
+  {
+   "text": "And that's fine. You don't have to enjoy them.",
+   "caps": "AND THAT'S FINE.|YOU DON'T HAVE TO|*ENJOY* THEM.",
+   "gap": 0.3,
+   "picture": "a frowning face, tag THAT'S FINE"
+  },
+  {
+   "text": "But notice what happens when you do them anyway.",
+   "caps": "BUT *NOTICE* WHAT HAPPENS|WHEN YOU DO THEM ANYWAY.",
+   "gap": 0.3,
+   "picture": "a magnifying glass over YOU's arms"
+  },
+  {
+   "text": "You show up sick, and you finish. You show up sad, and you work.",
+   "caps": "YOU SHOW UP SICK,|AND YOU *FINISH*.|YOU SHOW UP SAD,|AND YOU WORK.",
+   "gap": 0.3,
+   "picture": "YOU with a thermometer ticks a task; YOU with a rain cloud ticks another"
+  },
+  {
+   "text": "On paper, nothing happened. Inside, something got stronger.",
+   "caps": "ON PAPER,|NOTHING HAPPENED.|INSIDE, SOMETHING GOT *STRONGER*.",
+   "gap": 0.3,
+   "picture": "a blank page next to a glowing heart that grows"
+  },
+  {
+   "text": "Nobody claps, and nobody posts it, but you know what it cost.",
+   "caps": "NOBODY *CLAPS*,|AND NOBODY POSTS IT,|BUT YOU KNOW WHAT|IT COST.",
+   "gap": 0.3,
+   "picture": "empty chairs, a lone price tag glows on YOU"
+  },
+  {
+   "text": "Muscles grow when they're stressed, and so does character.",
+   "caps": "*MUSCLES* GROW WHEN THEY'RE STRESSED,|AND SO DOES CHARACTER.",
+   "gap": 0.3,
+   "picture": "a flexing arm icon beside a growing star"
+  },
+  {
+   "text": "The easy days keep you comfortable. The hard days make you capable.",
+   "caps": "THE EASY DAYS KEEP|YOU COMFORTABLE.|THE HARD DAYS MAKE|YOU *CAPABLE*.",
+   "gap": 0.3,
+   "picture": "two stairs: COMFORTABLE flat, CAPABLE rising"
+  },
+  {
+   "text": "A hard day you survive is a promise you keep to yourself.",
+   "caps": "A HARD DAY YOU|SURVIVE IS A *PROMISE*|YOU KEEP TO YOURSELF.",
+   "gap": 0.55,
+   "picture": "a glowing handshake with YOU's own shadow",
+   "punch": true
+  },
+  {
+   "text": "So when today gets heavy, don't ask how to escape it.",
+   "caps": "SO WHEN TODAY GETS HEAVY,|DON'T ASK HOW TO|*ESCAPE* IT.",
+   "gap": 0.3,
+   "picture": "an exit door crossed with a ✕"
+  },
+  {
+   "text": "Ask what it's trying to build.",
+   "caps": "ASK WHAT IT'S TRYING|TO *BUILD*.",
+   "gap": 0.3,
+   "picture": "a blueprint appears over the heavy weight"
+  },
+  {
+   "text": "Hard days build you. Let them.",
+   "caps": "*HARD* DAYS BUILD YOU.|LET THEM.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU reaches the top of the slope, weight now glowing in his arms, ring"
+  }
+ ]
+}

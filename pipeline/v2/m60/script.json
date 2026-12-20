@@ -15,55 +15,55 @@
   {
    "text": "Stop comparing your beginning.",
    "caps": "STOP *COMPARING* YOUR BEGINNING.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "frame 0: cyan YOU holding a small book marked CH 1 next to a huge glowing book marked CH 20 on a pedestal, ? ring; pop 0.4 s books flash, 1.2 s ring"
   },
   {
    "text": "You're looking at their chapter twenty and judging your chapter one.",
    "caps": "YOU'RE LOOKING AT THEIR|*CHAPTER* TWENTY AND JUDGING|YOUR *CHAPTER* ONE.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "two books: CH 20 big, CH 1 small, an eye on each"
   },
   {
    "text": "They posted the win. You never saw the years behind it.",
    "caps": "THEY *POSTED* THE WIN.|YOU NEVER SAW THE|YEARS BEHIND IT.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "a phone shows a trophy; behind it a long dark timeline"
   },
   {
    "text": "And that's fine. Comparing is human.",
    "caps": "AND THAT'S FINE.|COMPARING IS *HUMAN*.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "two pawns look at each other, tag THAT'S FINE"
   },
   {
    "text": "But it's a rigged game. You see their highlights, and your own behind the scenes.",
    "caps": "BUT IT'S A *RIGGED* GAME.|YOU SEE THEIR HIGHLIGHTS,|AND YOUR OWN BEHIND|THE SCENES.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "a stage with a polished front and a messy back"
   },
   {
    "text": "Their first video got almost no views. Their first try was a mess.",
    "caps": "THEIR FIRST VIDEO GOT|ALMOST NO VIEWS.|THEIR FIRST TRY WAS|A *MESS*.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "a tiny view counter of 7 and a crumpled draft"
   },
   {
    "text": "Every expert you admire was once a beginner who looked foolish.",
    "caps": "EVERY EXPERT YOU ADMIRE|WAS ONCE A *BEGINNER*|WHO LOOKED FOOLISH.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "a podium pawn shrinks back to a wobbling beginner"
   },
   {
    "text": "Their beginning was just as ugly as yours.",
    "caps": "THEIR BEGINNING WAS JUST|AS *UGLY* AS YOURS.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "two rough sketches side by side, one labelled THEIRS, one YOURS"
   },
   {
    "text": "The only comparison that matters is you, last month.",
    "caps": "THE ONLY COMPARISON THAT|MATTERS IS YOU,|LAST *MONTH*.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "two calendar months, YOU a step higher on the second"
   },
   {
@@ -76,7 +76,7 @@
   {
    "text": "Are you a little better than last month? Then you're winning.",
    "caps": "ARE YOU A LITTLE|BETTER THAN LAST MONTH?|THEN YOU'RE *WINNING*.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "a small tick and a glowing step"
   },
   {

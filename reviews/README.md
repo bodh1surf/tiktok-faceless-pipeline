@@ -183,6 +183,7 @@ Raw numbers: `data/`.
 | m44 r2 | - | APPROVED | labels fixed; sound must be Inspiring Violins |
 | m58 r1 | - | APPROVED | maths verified (51,925/156,278/365,991) |
 | m53 r1 | 8.0 | DENIED | tiny $50 coin beat 54-60 s; maths verified |
+| m53 r2 | - | APPROVED | $50 coin stack + beaker; m44 sound condition confirmed |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

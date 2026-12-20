@@ -14,6 +14,37 @@ def tag(x, y, lab, a=1.0, s=1.0, col=BLUE_L):
 def cal(x, y, lab, a=1.0, w=150, h=170):
     card(x, y, w, h, a); text(lab, x, y + 6, 36, WHITE, a, 0.1)
 
+
+def bedbig(x, y, a=1.0, s=1.0):
+    with at(x, y, s):
+        line([(x - 130, y + 50), (x + 130, y + 50)], WHITE, a, 7)
+        line([(x - 130, y + 50), (x - 130, y - 70)], WHITE, a, 7)
+        line([(x + 130, y + 50), (x + 130, y + 20)], WHITE, a, 7)
+        line([(x - 120, y - 10), (x + 130, y - 10), (x + 130, y + 50), (x - 120, y + 50)], BLUE_L, a, 4, close=True, fill=((0.1, 0.16, 0.24), 1.0))
+        line([(x - 115, y - 40), (x - 40, y - 40), (x - 40, y - 10), (x - 115, y - 10)], WHITE, a, 4, close=True, fill=((0.15, 0.2, 0.28), 1.0))
+        text('Z z', x + 40, y - 60, 34, GREY, a, 0.1)
+
+def laptopbig(x, y, a=1.0, s=1.0):
+    with at(x, y, s):
+        line([(x - 110, y - 90), (x + 110, y - 90), (x + 110, y + 20), (x - 110, y + 20)], WHITE, a, 5, close=True, fill=((0.06, 0.08, 0.10), 1.0))
+        line([(x - 140, y + 40), (x + 140, y + 40)], WHITE, a, 7)
+        line([(x - 70, y - 20), (x - 20, y - 55), (x + 20, y - 25), (x + 75, y - 65)], BLUE_L, a, 5, glow=True)
+
+def deskbig(x, a=1.0, s=1.0):
+    with at(x, FLOOR, s):
+        line([(x - 170, FLOOR - 120), (x + 170, FLOOR - 120), (x + 170, FLOOR - 100), (x - 170, FLOOR - 100)], WHITE, a, 6, close=True, fill=((0.08, 0.1, 0.14), 1.0))
+        line([(x - 140, FLOOR - 100), (x - 140, FLOOR)], WHITE, a, 6); line([(x + 140, FLOOR - 100), (x + 140, FLOOR)], WHITE, a, 6)
+    laptopbig(x, FLOOR - 220, a, s * 0.9)
+
+def lamp(x, y, a=1.0, s=1.0):
+    with at(x, y, s):
+        line([(x - 60, y - 60), (x + 60, y - 60), (x + 35, y - 130), (x - 35, y - 130)], BLUE_L, a, 6, close=True, fill=(BLUE_L, 0.4))
+        line([(x, y - 60), (x, y + 80)], WHITE, a, 6); line([(x - 40, y + 80), (x + 40, y + 80)], WHITE, a, 8)
+
+def phonebig(x, y, a=1.0, s=1.0):
+    with at(x, y, s):
+        phone(x, y, 150, 280, a); text('CALL', x, y, 34, BLUE_L, a, 0.1)
+
 def s0(t):
     armchair(560); pawn(560, FLOOR - 70, 300, 'you', 1)
     k, a = pop(t, 0.4)
@@ -30,28 +61,36 @@ def s1(t):
     pill('NO BILL', 1100, 640, t, tb - 0.1, 30, GREY)
 
 def s2(t):
-    items = [('bed', wt(2, 'bed')), ('clock', wt(2, 'routine')), ('desk', wt(2, 'job'))]
-    pawn(420, FLOOR, 300, 'you', 1)
-    for i, (lab, w) in enumerate(items):
-        x = 850 + 330 * i
-        k, a = pop(t, w - 0.1)
-        with at(x, 440, 1.3 * k):
-            card(x, 440, 220, 220, a); text(lab.upper(), x, 440, 50, BLUE_L, a, 0.12)
+    items = [wt(2, 'bed'), wt(2, 'routine'), wt(2, 'job')]
+    pawn(380, FLOOR, 300, 'you', 1)
+    k, a = pop(t, items[0] - 0.1)
+    bedbig(820, FLOOR - 120, a, 1.3 * k)
+    k, a = pop(t, items[1] - 0.1)
+    with at(1230, 430, 1.4 * k): clockface(1230, 430, 100, t * 2, a)
+    k, a = pop(t, items[2] - 0.1)
+    deskbig(1620, a, 0.85 * k)
 
 def s3(t):
     tf = wt(3, 'fine'); tp = wt(3, 'peace')
     armchair(560); pawn(560, FLOOR - 70, 300, 'you', 1)
     ring(560, FLOOR - 200, 260, t, S(3) + 0.1)
-    stamp("THAT'S FINE", 1300, 360, t, S(3) + 0.1, BLUE_L, 56)
-    pill('COMFORT = PEACE', 1300, 520, t, tp - 0.2, 32, WHITE)
+    k, a = pop(t, S(3) + 0.05)
+    lamp(1000, 420, a, 1.5 * k)
+    stamp("THAT'S FINE", 1350, 380, t, S(3) + 0.1, BLUE_L, 56)
+    bedbig(1400, FLOOR - 120, pop(t, tp - 0.2)[1], 1.0)
 
 def s4(t):
     tp = wt(4, 'peace'); tc = wt(4, 'comfort')
     u = seg(t, tc, tc + 1.0)
-    pawn(500, FLOOR, 300, 'you', 1)
+    pawn(380, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(4))
-    with at(950 - 120 * u, 420, 1.2 * k): card(950 - 120 * u, 420, 300, 140, a); text('PEACE', 950 - 120 * u, 420, 56, BLUE_L, a, 0.12, glow=True)
-    with at(1350 + 150 * u, 420, 1.2 * k): card(1350 + 150 * u, 420, 330, 140, a); text('COMFORT', 1350 + 150 * u, 420, 52, GREY, a, 0.12)
+    with at(900 - 80 * u, 430, 1.5 * k):
+        sun(900 - 80 * u, 420, 90, a, t)
+        line([(760 - 80 * u, 520), (1040 - 80 * u, 520)], BLUE_L, a, 6); line([(790 - 80 * u, 550), (1010 - 80 * u, 550)], BLUE_L, a * 0.6, 5)
+    text('PEACE', 900 - 80 * u, 640, 44, BLUE_L, a, 0.14, glow=True)
+    kk, aa = pop(t, tc - 0.2)
+    armchair(1500 + 100 * u, aa, 1.2 * kk)
+    text('COMFORT', 1500 + 100 * u, 700, 44, GREY, aa, 0.14)
 
 def s5(t):
     tf = wt(5, 'safe'); tr = wt(5, 'road') if False else wt(5, 'did')
@@ -67,12 +106,13 @@ def s5(t):
 
 def s6(t):
     tn = wt(6, 'nothing')
-    pawn(420, FLOOR, 300, 'you', 1)
+    pawn(380, FLOOR, 300, 'you', 1)
     for i in range(5):
         k, a = pop(t, S(6) + 0.3 * i)
-        with at(780 + 170 * i, 380, k): cal(780 + 170 * i, 380, 'YEAR', a, 140, 160)
-    line([(780, 560), (1560, 560), (1560, 600), (780, 600)], WHITE, pop(t, tn - 0.2)[1], 5, close=True)
-    text('EMPTY SHELF', 1170, 580, 28, GREY, pop(t, tn - 0.2)[1], 0.12)
+        with at(700 + 215 * i, 400, 1.5 * k): cal(700 + 215 * i, 400, 'YEAR', a, 150, 170)
+    sh = pop(t, tn - 0.2)[1]
+    line([(680, 590), (1780, 590)], WHITE, sh, 6); line([(680, 590), (680, 640)], WHITE, sh, 6); line([(1780, 590), (1780, 640)], WHITE, sh, 6)
+    text('EMPTY SHELF', 1230, 680, 32, GREY, sh, 0.14)
 
 def s7(t):
     tu = wt(7, 'uncomfortable')
@@ -85,26 +125,35 @@ def s7(t):
 
 def s8(t):
     tc = wt(8, 'calls'); ta = wt(8, 'alarms'); tn = wt(8, 'no')
-    pawn(420, FLOOR, 300, 'you', 1)
-    for x, w, lab in ((820, tc, 'CALL'), (1150, ta, '5:30'), (1480, tn, 'NO')):
-        k, a = pop(t, w - 0.1)
-        with at(x, 420, 1.3 * k): card(x, 420, 220, 260, a); text(lab, x, 420, 56, BLUE_L if lab == 'NO' else WHITE, a, 0.12)
-    stamp('EASY YES', 1480, 640, t, tn, GREY, 34)
+    pawn(380, FLOOR, 300, 'you', 1)
+    k, a = pop(t, tc - 0.1)
+    phonebig(800, 420, a, 1.3 * k)
+    k, a = pop(t, ta - 0.1)
+    with at(1180, 420, 1.5 * k): clockface(1180, 420, 100, 1.5 + 0 * t, a)
+    text('5:30', 1180, 580, 40, BLUE_L, a, 0.12)
+    k, a = pop(t, tn - 0.1)
+    with at(1550, 440, 1.3 * k):
+        door2(1550, 'EASY YES', a, lit=0.3)
+    xmark(1550, 440, 80, 140, seg(t, tn, tn + 0.3)) if False else stamp('NO', 1550, 720, t, tn - 0.1, BLUE_L, 70)
 
 def s9(t):
     th = wt(9, 'now'); tr = wt(9, 'regretful')
-    pawn(420, FLOOR, 300, 'you', 1)
-    door2(1000, 'HARD NOW', 1.0, lit=seg(t, th, th + 0.6))
-    door2(1450, 'REGRET LATER', 0.8, lit=0.0)
+    pawn(380, FLOOR, 300, 'you', 1)
+    with at(1000, FLOOR, 1.15): door2(1000, 'HARD NOW', 1.0, lit=seg(t, th, th + 0.6))
+    with at(1480, FLOOR, 1.15): door2(1480, 'REGRET LATER', 0.8, lit=0.0)
+    stamp('HARD NOW', 1000, 720, t, S(9) + 0.1, BLUE_L, 44)
+    stamp('REGRET', 1480, 720, t, tr - 0.2, GREY, 44)
 
 def s10(t):
     tt = wt(10, 'today')
     u = seg(t, S(10), E(10) - 0.2)
-    pawn(500 + 300 * u, FLOOR, 300, 'you', 1)
+    pawn(480 + 300 * u, FLOOR, 300, 'you', 1)
     line([(400, FLOOR + 10), (1700, FLOOR + 10)], GREY, 0.8, 6)
-    k, a = pop(t, S(10) + 0.1)
-    with at(1300, 420, 1.4 * k):
-        card(1300, 420, 300, 260, a); text('ONE', 1300, 380, 60, WHITE, a, 0.12); text('HARD STEP', 1300, 450, 44, BLUE_L, a, 0.12, glow=True)
+    for i in range(5):
+        k, a = pop(t, S(10) + 0.1 + 0.15 * i)
+        x = 900 + 160 * i
+        line([(x - 60, FLOOR + 10), (x + 60, FLOOR + 10), (x + 60, FLOOR - 40 - 55 * i), (x - 60, FLOOR - 40 - 55 * i)], BLUE_L if i == 4 else WHITE, a, 6, close=True, fill=((0.08, 0.12, 0.18), 1.0))
+    stamp('ONE HARD STEP', 1250, 330, t, tt - 0.3, BLUE_L, 52)
 
 def s11(t):
     tb = wt(11, 'bill')

@@ -43,6 +43,12 @@
    "picture": "stack of video thumbnails grows around YOU"
   },
   {
+   "text": "Anything to feel busy, without ever risking the one thing that scares you.",
+   "caps": "ANYTHING TO FEEL *BUSY*,|WITHOUT EVER RISKING THE|ONE THING THAT SCARES YOU.",
+   "gap": 0.3,
+   "picture": "YOU circles a busy desk of papers, a locked door with a ? ring behind him"
+  },
+  {
    "text": "And that's fine. Planning feels like progress.",
    "caps": "AND THAT'S *FINE*.|PLANNING FEELS LIKE PROGRESS.",
    "gap": 0.5,
@@ -65,6 +71,12 @@
    "caps": "TEN MINUTES IN,|THE SHAKING *STOPS*.",
    "gap": 0.5,
    "picture": "timer 10:00, shadow dissolves"
+  },
+  {
+   "text": "You find out you can, and that changes everything.",
+   "caps": "YOU FIND OUT YOU CAN,|AND THAT *CHANGES* EVERYTHING.",
+   "gap": 0.3,
+   "picture": "a door unlocks, light spills on YOU"
   },
   {
    "text": "You don't feel brave first. You act, then you feel brave.",

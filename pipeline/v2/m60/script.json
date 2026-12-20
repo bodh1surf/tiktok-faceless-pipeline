@@ -61,6 +61,12 @@
    "picture": "two rough sketches side by side, one labelled THEIRS, one YOURS"
   },
   {
+   "text": "They didn't post the awkward first draft, the doubts, or the months of silence.",
+   "caps": "THEY DIDN'T POST THE|AWKWARD FIRST DRAFT,|THE DOUBTS,|OR THE MONTHS OF *SILENCE*.",
+   "gap": 0.3,
+   "picture": "a phone shows only a polished trophy, a messy draft hidden behind"
+  },
+  {
    "text": "The only comparison that matters is you, last month.",
    "caps": "THE ONLY COMPARISON THAT|MATTERS IS YOU,|LAST *MONTH*.",
    "gap": 0.55,

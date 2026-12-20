@@ -61,10 +61,22 @@
    "picture": "phone in a drawer, glass of water, a goal flag"
   },
   {
+   "text": "You're deciding what matters before anyone else gets a vote.",
+   "caps": "YOU'RE DECIDING WHAT MATTERS|BEFORE ANYONE ELSE GETS|A *VOTE*.",
+   "gap": 0.3,
+   "picture": "a ballot box with only one ballot dropped in by YOU"
+  },
+  {
    "text": "Even a short win before nine o'clock changes how the day feels.",
    "caps": "EVEN A SHORT *WIN*|BEFORE NINE O'CLOCK CHANGES|HOW THE DAY FEELS.",
    "gap": 0.55,
    "picture": "a small tick at 8:45, the day bar glows brighter"
+  },
+  {
+   "text": "That small win gives you momentum to carry through the rest of the day.",
+   "caps": "THAT SMALL WIN GIVES|YOU *MOMENTUM* TO CARRY|THROUGH THE REST OF|THE DAY.",
+   "gap": 0.3,
+   "picture": "a rolling ball gathers glow along the day bar"
   },
   {
    "text": "Win the morning, and the day has to follow.",

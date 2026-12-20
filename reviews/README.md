@@ -156,6 +156,7 @@ Raw numbers: `data/`.
 | m50 allowed-to-start-over | 2 | APPROVED | 8.5 | motiv/m50-r2.md |
 | m51 fail-faster | 1 | DENIED | 7.5 | motiv/m51.md |
 | m51 fail-faster | 2 | APPROVED | 8.5 | motiv/m51-r2.md |
+| m52 r1 | 7.5 | DENIED | YOU alone 7.0-7.9, plain box/? card, cropped moon/ghost, near-empty 10-12 s |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

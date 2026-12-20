@@ -78,13 +78,13 @@ def s4(t):
 def s5(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(5) + 0.05)
-    tag5(750, 430, '$15', a, 1.8 * k, RED)
+    tag5(650, 430, '$15', a, 1.8 * k, RED)
     k1, a1 = pop(t, wt(5, 'five') - 0.2)
-    with at(1100, 440, 1.2 * k1): calendar(1100, 440, '5 DAYS', a1)
+    with at(950, 440, 1.2 * k1): calendar(950, 440, '5 DAYS', a1)
     k2, a2 = pop(t, wt(5, 'fifty') - 0.2)
-    with at(1450, 440, 1.2 * k2): calendar(1450, 440, '50 WKS', a2)
+    with at(1250, 440, 1.2 * k2): calendar(1250, 440, '50 WKS', a2)
     k3, a3 = pop(t, wt(5, 'three') - 0.2)
-    stack(1750, 12, a3, k3, '$3,750')
+    stack(1600, 12, a3, k3, '$3,750')
 
 def s6(t):
     pawn(300, FLOOR, 270, 'you', 1)

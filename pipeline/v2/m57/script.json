@@ -49,6 +49,12 @@
    "picture": "a pillow icon with a guilty label"
   },
   {
+   "text": "Sleep isn't laziness. It's when your brain sorts everything you learned that day.",
+   "caps": "SLEEP ISN'T LAZINESS.|IT'S WHEN YOUR BRAIN|*SORTS* EVERYTHING YOU LEARNED|THAT DAY.",
+   "gap": 0.3,
+   "picture": "a sleeping YOU with small file icons sliding into a drawer above"
+  },
+  {
    "text": "Imagine someone who treats sleep like training.",
    "caps": "IMAGINE SOMEONE WHO TREATS|SLEEP LIKE *TRAINING*.",
    "gap": 0.3,
@@ -59,6 +65,12 @@
    "caps": "SAME HOUR EVERY NIGHT.|PHONE AWAY.|ROOM *DARK*.",
    "gap": 0.3,
    "picture": "phone in a drawer, moon in a dark room"
+  },
+  {
+   "text": "Nothing fancy, just the same boring routine until your body trusts it.",
+   "caps": "NOTHING FANCY,|JUST THE SAME BORING|ROUTINE UNTIL YOUR BODY|*TRUSTS* IT.",
+   "gap": 0.3,
+   "picture": "a clock and a lamp repeating on two calendar days, YOU nods off"
   },
   {
    "text": "A month later, they focus longer, feel steadier, and finish their work faster.",

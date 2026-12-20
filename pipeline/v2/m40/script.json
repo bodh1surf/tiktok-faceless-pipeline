@@ -55,6 +55,12 @@
    "picture": "day counter at 40 with no one watching"
   },
   {
+   "text": "No applause, no likes, just you and the work in an empty room.",
+   "caps": "NO *APPLAUSE*,|NO LIKES,|JUST YOU AND THE|WORK IN AN EMPTY ROOM.",
+   "gap": 0.3,
+   "picture": "an empty hall with one lamp over YOU's desk"
+  },
+  {
    "text": "That's exactly why so many people quit before it pays.",
    "caps": "THAT'S EXACTLY WHY SO|MANY PEOPLE *QUIT* BEFORE|IT PAYS.",
    "gap": 0.5,

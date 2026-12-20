@@ -61,6 +61,12 @@
    "picture": "a megaphone crossed out, a door opened"
   },
   {
+   "text": "Silence protects the goal while it's still fragile and small.",
+   "caps": "*SILENCE* PROTECTS THE GOAL|WHILE IT'S STILL FRAGILE|AND SMALL.",
+   "gap": 0.3,
+   "picture": "a glass dome over a tiny glowing flag"
+  },
+  {
    "text": "And when you finally hear about it, it's already done.",
    "caps": "AND WHEN YOU FINALLY|HEAR ABOUT IT,|IT'S ALREADY *DONE*.",
    "gap": 0.3,

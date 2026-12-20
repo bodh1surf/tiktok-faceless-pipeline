@@ -61,6 +61,12 @@
    "picture": "a pawn walks the same loop until it glows"
   },
   {
+   "text": "It happens quietly, one boring Tuesday at a time, for years.",
+   "caps": "IT HAPPENS QUIETLY,|ONE BORING *TUESDAY* AT|A TIME,|FOR YEARS.",
+   "gap": 0.3,
+   "picture": "a Tuesday calendar square repeating down a long row"
+  },
+  {
    "text": "And that's the good news, because you can change what you repeat.",
    "caps": "AND THAT'S THE GOOD NEWS,|BECAUSE YOU CAN *CHANGE*|WHAT YOU REPEAT.",
    "gap": 0.55,

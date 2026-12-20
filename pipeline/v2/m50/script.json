@@ -31,6 +31,12 @@
    "picture": "calendar pages fade to grey"
   },
   {
+   "text": "Maybe you quit, or got lost, or just stopped caring for a while.",
+   "caps": "MAYBE YOU QUIT,|OR GOT *LOST*,|OR JUST STOPPED CARING|FOR A WHILE.",
+   "gap": 0.3,
+   "picture": "a pawn on a path with a fork and a faded map"
+  },
+  {
    "text": "And that's fine. Everyone has a year they'd erase.",
    "caps": "AND THAT'S FINE.|EVERYONE HAS A YEAR|THEY'D *ERASE*.",
    "gap": 0.55,
@@ -59,6 +65,12 @@
    "caps": "YOU'RE NOT STARTING FROM ZERO.|YOU'RE STARTING WITH *LESSONS*.",
    "gap": 0.55,
    "picture": "a stack of lesson books under YOU's feet"
+  },
+  {
+   "text": "Nothing you learned is wasted, even the parts that hurt.",
+   "caps": "NOTHING YOU LEARNED IS *WASTED*,|EVEN THE PARTS THAT HURT.",
+   "gap": 0.3,
+   "picture": "a lesson book glows from a pile of crumpled pages"
   },
   {
    "text": "Every failed try taught you something the successful ones had to learn too.",

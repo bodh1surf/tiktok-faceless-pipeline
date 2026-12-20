@@ -43,6 +43,12 @@
    "picture": "two older YOUs: one smiling with a tick, one with a bill"
   },
   {
+   "text": "That person is you, only older, and they can't change a thing about it.",
+   "caps": "THAT PERSON IS YOU,|ONLY *OLDER*,|AND THEY CAN'T CHANGE|A THING ABOUT IT.",
+   "gap": 0.3,
+   "picture": "the older YOU stands behind glass, hands pressed to it"
+  },
+  {
    "text": "Skip the workout, and they inherit the weaker body.",
    "caps": "SKIP THE *WORKOUT*,|AND THEY INHERIT THE|WEAKER BODY.",
    "gap": 0.55,

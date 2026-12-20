@@ -25,6 +25,12 @@
    "picture": "grey pawns frozen at the start line, clock spinning"
   },
   {
+   "text": "They polish and wait, and polish and wait, and nothing ever ships.",
+   "caps": "THEY *POLISH* AND WAIT,|AND *POLISH* AND WAIT,|AND NOTHING EVER SHIPS.",
+   "gap": 0.3,
+   "picture": "a pawn polishes a box forever, a calendar flipping"
+  },
+  {
    "text": "And that's fine. Failing hurts.",
    "caps": "AND THAT'S FINE.|FAILING *HURTS*.",
    "gap": 0.55,
@@ -71,6 +77,12 @@
    "caps": "FAILURE ISN'T THE OPPOSITE|OF SUCCESS.|IT'S THE *TUITION*.",
    "gap": 0.55,
    "picture": "a receipt marked TUITION paid with a ✕ coin"
+  },
+  {
+   "text": "You pay it either way, so you might as well pay it early and cheap.",
+   "caps": "YOU PAY IT EITHER WAY,|SO YOU MIGHT AS|WELL PAY IT *EARLY*|AND CHEAP.",
+   "gap": 0.3,
+   "picture": "a small coin now vs a huge bill later on a price tag"
   },
   {
    "text": "Fail faster, and you'll learn faster than anyone planning.",

@@ -57,3 +57,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 69 | m62 | Stop explaining your goals | Sat 16 Jan 2027 23:00 (2nd slot; m60 at 17:00) | two faced - purc (-12 dB) | READY | `ready/069-m62-stop-explaining-goals/POST.md` |
 | 70 | m41 | Your loan term costs thousands | Sun 17 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/070-m41-loan-term-costs-thousands/POST.md` |
 | 71 | m49 | Your gym costs thousands | Mon 18 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/071-m49-unused-gym-costs-thousands/POST.md` |
+| 72 | m43 | Your bank pays you nothing | Tue 19 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/072-m43-bank-pays-you-nothing/POST.md` |

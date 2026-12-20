@@ -4,6 +4,7 @@ from mkit import *
 from m36 import tick
 from m33 import jar2 as _jar2
 from m34 import tag5
+from m01 import coin_stack
 from m56 import loop, dumbbell
 from m42 import phonebig
 RED = (1.0, 0.36, 0.36)
@@ -11,7 +12,7 @@ RED = (1.0, 0.36, 0.36)
 def jar2(x, y, fill, a=1.0, s=1.0, col=BLUE_L, lab='$'):
     with at(x, y, s):
         _jar2(x, y, fill, a, 1.0, col, '')
-        if lab: text(lab, x, y + 20, 40, WHITE, a, 0.05)
+        if lab: text(lab, x, y + 20, 40 if len(lab) <= 4 else 27, WHITE, a, 0.04)
 
 def member(x, y, a=1.0, s=1.0, col=BLUE_L):
     with at(x, y, s):
@@ -24,12 +25,17 @@ def door(x, y, a=1.0, s=1.0):
         line([(x - 90, y + 150), (x - 90, y - 150), (x + 90, y - 150), (x + 90, y + 150)], WHITE, a, 8, close=True, fill=((0.1, 0.14, 0.2), 1.0))
         line([(x + 50, y), (x + 50, y + 10)], BLUE_L, a, 14)
 
+def stack(x, n, a=1.0, k=1.0, lab='', col=None):
+    with at(x, FLOOR, 2.0 * k):
+        coin_stack(x, FLOOR, n, a)
+    if lab: text(lab, x, FLOOR + 110, 52, WHITE, a, 0.12, glow=True)
+
 def s0(t):
     pawn(520, FLOOR, 330, 'you', 1)
     k, a = pop(t, 0.2)
     dumbbell(1250, 440, a, 2.0 * k)
     k2, a2 = pop(t, 0.7)
-    tag5(1700, 330, '$$$', a2, 1.4 * k2, RED)
+    stack(1700, 6, a2, k2)
     ring(1250, 440, 260, t, 0.8)
 
 def s1(t):
@@ -43,8 +49,8 @@ def s1(t):
 def s2(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(2) + 0.05)
-    tag5(750, 430, '$40', a, 2.2 * k, RED)
-    pill('PER MONTH', 750, 640, t, wt(2, 'month'), 30, GREY)
+    stack(750, 4, a, k, '$40')
+    pill('PER MONTH', 750, 860, t, wt(2, 'month'), 30, GREY)
     k2, a2 = pop(t, wt(2, 'twice'))
     door(1400, 440, a2, 1.2 * k2)
     for i in range(2): tick(1650 + 90 * i, 400, 40 * k2, a2)
@@ -60,19 +66,19 @@ def s3(t):
 def s4(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(4) + 0.05)
-    dumbbell(1000, 440, a * 0.6, 1.8 * k, GREY)
-    k2, a2 = pop(t, wt(4, 'meant'))
+    dumbbell(1000, 440, a * 0.9, 1.8 * k, GREY)
+    k2, a2 = pop(t, S(4) + 0.15)
     clockface(1550, 420, 110 * k2, t * 0.4, a2)
     pill('MEANT TO', 1000, 700, t, wt(4, 'meant'), 32, GREY)
 
 def s5(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(5) + 0.05)
-    tag5(750, 430, '$40', a, 2.0 * k, RED)
+    stack(700, 3, a, k, '$40')
     k1, a1 = pop(t, wt(5, 'four') - 0.1)
     line([(960, 430), (1160, 430)], BLUE_L, a1, 10); line([(1120, 390), (1170, 430), (1120, 470)], BLUE_L, a1, 10)
-    tag5(1500, 430, '$480', a1, 2.2 * k1, RED)
-    pill('PER YEAR', 1500, 650, t, wt(5, 'year'), 30, GREY)
+    stack(1500, 12, a1, k1, '$480')
+    pill('PER YEAR', 1500, 800, t, wt(5, 'year'), 30, GREY)
 
 def s6(t):
     pawn(300, FLOOR, 270, 'you', 1)
@@ -156,8 +162,8 @@ def s16(t):
     k, a = pop(t, S(16) + 0.05)
     dumbbell(1000, 440, a, 1.8 * k)
     k2, a2 = pop(t, wt(16, 'earn'))
-    tag5(1550, 440, '$40', a2, 1.8 * k2, BLUE_L)
-    tick(1550, 640, 60 * k2, a2)
+    stack(1550, 4, a2, k2, '$40')
+    tick(1800, 400, 60 * k2, a2)
 
 def s17(t):
     pawn(520, FLOOR, 340, 'you', 1)

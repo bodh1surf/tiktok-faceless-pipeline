@@ -1,0 +1,101 @@
+{
+ "id": "m70",
+ "title": "Learn one skill deeply",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "How to get good at something: learn one skill deeply. #skills #learning #focus #success #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Learn one skill deeply.",
+   "caps": "LEARN ONE *SKILL* DEEPLY.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding one glowing skill key while grey pawns hold fistfuls of tiny keys with a ? ring; pop 0.4 s key glows, 1.2 s ring"
+  },
+  {
+   "text": "Plenty of people know a little about everything and nothing very well.",
+   "caps": "PLENTY OF PEOPLE KNOW|A LITTLE ABOUT EVERYTHING|AND *NOTHING* VERY WELL.",
+   "gap": 0.3,
+   "picture": "a wide puddle labelled EVERYTHING, one inch deep"
+  },
+  {
+   "text": "Ten tabs open. Five courses started. Zero finished.",
+   "caps": "TEN TABS OPEN.|FIVE COURSES STARTED.|*ZERO* FINISHED.",
+   "gap": 0.3,
+   "picture": "tab icons pile up, a progress bar stuck at 0"
+  },
+  {
+   "text": "And that's fine. Curiosity is a good problem to have.",
+   "caps": "AND THAT'S FINE.|*CURIOSITY* IS A GOOD|PROBLEM TO HAVE.",
+   "gap": 0.3,
+   "picture": "a lightbulb with a heart, tag THAT'S FINE"
+  },
+  {
+   "text": "But the market doesn't pay for sampling. It pays for depth.",
+   "caps": "BUT THE MARKET DOESN'T|PAY FOR SAMPLING.|IT PAYS FOR *DEPTH*.",
+   "gap": 0.3,
+   "picture": "a deep well filling with coins"
+  },
+  {
+   "text": "Imagine one skill, practiced daily, for two years.",
+   "caps": "IMAGINE ONE SKILL,|*PRACTICED* DAILY,|FOR TWO YEARS.",
+   "gap": 0.3,
+   "picture": "a two-year calendar with a tick every day"
+  },
+  {
+   "text": "Writing, sales, coding, editing. It doesn't matter which one.",
+   "caps": "WRITING, *SALES*, CODING, EDITING.|IT DOESN'T MATTER WHICH ONE.",
+   "gap": 0.3,
+   "picture": "four icons pop and one lights up"
+  },
+  {
+   "text": "At month six, you're better than most people who tried it.",
+   "caps": "AT MONTH SIX,|YOU'RE *BETTER* THAN MOST|PEOPLE WHO TRIED IT.",
+   "gap": 0.3,
+   "picture": "a staircase, YOU on step six, grey pawns still at the bottom"
+  },
+  {
+   "text": "People forget how much separates a beginner from an expert: mostly just time.",
+   "caps": "PEOPLE FORGET HOW MUCH|SEPARATES A BEGINNER FROM|AN EXPERT: MOSTLY JUST *TIME*.",
+   "gap": 0.3,
+   "picture": "an hourglass between a small pawn and a tall pawn"
+  },
+  {
+   "text": "At year two, people start paying you for what you know.",
+   "caps": "AT YEAR TWO,|PEOPLE START *PAYING* YOU|FOR WHAT YOU KNOW.",
+   "gap": 0.3,
+   "picture": "coins flow toward YOU from grey pawns"
+  },
+  {
+   "text": "Depth is rare, so depth is expensive.",
+   "caps": "DEPTH IS RARE,|SO DEPTH IS *EXPENSIVE*.",
+   "gap": 0.55,
+   "picture": "a rare gem with a big price tag",
+   "punch": true
+  },
+  {
+   "text": "Pick one skill tonight. Cancel the other nine courses.",
+   "caps": "PICK ONE SKILL TONIGHT.|*CANCEL* THE OTHER NINE COURSES.",
+   "gap": 0.3,
+   "picture": "nine course tabs crossed out, one stays"
+  },
+  {
+   "text": "One hour a day, and let the rest of your curiosity wait.",
+   "caps": "ONE HOUR A DAY,|AND LET THE REST|OF YOUR CURIOSITY *WAIT*.",
+   "gap": 0.3,
+   "picture": "a one-hour block on the day bar lights up"
+  },
+  {
+   "text": "Learn one skill deeply. Be the one they call.",
+   "caps": "LEARN ONE SKILL DEEPLY.|BE THE ONE THEY *CALL*.",
+   "gap": 0.15,
+   "picture": "back to the opening: a phone rings for YOU holding the single key, ring"
+  }
+ ]
+}

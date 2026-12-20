@@ -5406,5 +5406,79 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m54-lunch-stealing-from-you",
+  "frame": "covers/stills/m54.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 77",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "$15 A DAY, 5 DAYS A WEEK",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "LUNCH IS",
+    "x": 40,
+    "y": 700,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "STEALING.",
+    "x": 40,
+    "y": 880,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 940,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "$3,750 A YEAR.",
+    "x": 52,
+    "y": 990,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

@@ -155,3 +155,12 @@ Talk to the owner (Bodhi) only for results, blockers, or questions. Keep it shor
 - Tiny objects: 25 px cars or 2 px lines. Make it one big object.
 - Invented exact numbers. Round them with ~, and only use numbers that are sourced or computed.
 - Pills sitting on coins or heads. Keep at least 20 px clear.
+
+## 11. Lessons from the 20 Dec batch (m33-m62)
+- **Import rule:** importing another motiv module registers THAT module's scenes. Only import at the TOP of a scenes file (before its own `register(SCENES)`), never inside a function (m45 once rendered m42's pictures).
+- **Money videos (61 s+) use Inspiring Violins (3:51) at -20 dB**: every other listed track is a 1:00 Studio clip and stops early. Set `sound` in script.json and POST.md. Never put two Violins videos in adjacent slots.
+- **Hook check before rendering:** the first-2-seconds tool wants the hook phrase spoken by 1.5 s. If a 5-word hook ends later, shorten the script line (3-4 words), push, THEN dispatch the voice run (a run dispatched before the push uses the old script).
+- **Voice batches of 5-6 ids** (a 20-id run failed after 47 min). Do not edit scripts of videos already built; re-voice if you must.
+- **Reviewer rules that cost most rounds:** text cards or number tags as the only picture (use coin stacks, jars, calendars, bank, hourglass objects and keep the number as a small label); labels over heads; objects within 40 px of the frame edge; anything above y 210 (caption band); YOU alone for more than 0.5 s (pop the second object at S(line)+0.05); beakers/stacks too tall (cap scale at 1.4 for jars, 1.7 for stacks).
+- **Approximations** shown on screen need a tilde (~$28,000), computed figures must match the script facts exactly.
+- **Slots:** 2 a day (17:00, 23:00 UK). Growth videos sit between Violins money videos; when growth runs out, leave the 23:00 slot empty rather than put Violins back to back.

@@ -141,13 +141,17 @@ def s10(t):
 
 def s11(t):
     tf = wt(11, 'lucky'); ty = wt(11, 'friends')
-    pawn(800, FLOOR - 160, 270, 'you', 1)
-    line([(600, FLOOR), (1000, FLOOR), (1000, FLOOR - 160), (600, FLOOR - 160)], WHITE, 0.8, 5, close=True, fill=((0.08, 0.1, 0.14), 1.0))
-    for i, x in enumerate((1300, 1500, 1700)):
+    pawn(700, FLOOR - 160, 270, 'you', 1)
+    line([(500, FLOOR), (900, FLOOR), (900, FLOOR - 160), (500, FLOOR - 160)], WHITE, 0.8, 5, close=True, fill=((0.08, 0.1, 0.14), 1.0))
+    k0, a0 = pop(t, S(11) + 0.05)
+    n = 1 + int(4 * seg(t, S(11), S(11) + 1.2))
+    with at(1150, 400, 1.3 * k0):
+        card(1150, 400, 240, 280, a0); text('5 YEARS', 1150, 360, 44, WHITE, a0, 0.12); text(f'YEAR {n}', 1150, 440, 36, BLUE_L, a0, 0.12, glow=True)
+    for i, x in enumerate((1450, 1600, 1750)):
         k, a = pop(t, ty - 0.1 + 0.15 * i)
         pawn(x, FLOOR, 230, 'grey', a * 0.9, hdx=-20)
         with at(x, 340, k): bubble(x - 20, 330, '?', a, k, grey=True)
-    ring(800, FLOOR - 300, 170, t, tf)
+    ring(700, FLOOR - 300, 170, t, tf)
 
 def s12(t):
     tb = wt(12, 'boring')

@@ -97,7 +97,7 @@ def s7(t):
     fx = 420 - 600 * u
     pawn(fx + 4 * math.sin(t * 40) * (1 - u), FLOOR, 330, 'grey', 0.85 * (1 - 0.3 * u), hdx=-6)
     pill('FEAR', fx, 190, t, S(7) - 0.1, 30, GREY)
-    stamp('FEAR LEAVES', 1250, 420, t, tl - 0.1, BLUE_L, 56)
+    stamp('FEAR LEAVES', 1000, 560, t, tl - 0.1, BLUE_L, 56)
 
 def s8(t):
     tm = wt(8, 'minutes'); tz = wt(8, 'stops')

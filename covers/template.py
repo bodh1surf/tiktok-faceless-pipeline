@@ -81,6 +81,7 @@ VIDEOS = [  # posting order = series number
  ("m47-open-a-book", "m47.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "TEN PAGES A DAY", ["OPEN A", "BOOK."], "THAT IS 12 BOOKS A YEAR."),
  ("m38-free-money-401k-match", "m38.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "YOUR EMPLOYER OWES YOU", ["FREE", "MONEY."], "THE 401K MATCH."),
  ("m50-allowed-to-start-over", "m50.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "NOT TOO LATE", ["START", "OVER."], "YOU ARE ALLOWED."),
+ ("m51-fail-faster", "m51.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "SLOW FAILURE HURTS MORE", ["FAIL", "FASTER."], "SHIP THE ROUGH VERSION."),
 ]
 
 if __name__ == "__main__":

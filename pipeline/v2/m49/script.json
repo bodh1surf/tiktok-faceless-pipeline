@@ -13,8 +13,8 @@
  "facts": "Illustrative: $40/month = $480/year. 10 years of fees = $4,800. Invested at 7% (end-of-year): 10 years = ~$6,632; 20 years = 480 x ((1.07^20 - 1)/0.07) = ~$19,678. Not advice.",
  "lines": [
   {
-   "text": "Your unused gym costs thousands.",
-   "caps": "YOUR *UNUSED* GYM COSTS THOUSANDS.",
+   "text": "Your gym costs thousands.",
+   "caps": "YOUR *GYM* COSTS THOUSANDS.",
    "gap": 0.3,
    "picture": "frame 0: cyan YOU outside a gym door holding a membership card with a red $40 tag and a ? ring; pop 0.4 s tag stamps, 1.2 s ring"
   },

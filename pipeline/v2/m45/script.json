@@ -15,74 +15,74 @@
   {
    "text": "Your circle sets your ceiling.",
    "caps": "YOUR *CIRCLE* SETS YOUR CEILING.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "frame 0: cyan YOU in a ring of grey pawns under a low glowing ceiling line with a ? ring; pop 0.4 s ceiling lowers, 1.2 s ring"
   },
   {
    "text": "You become the average of the people you spend the most time with.",
    "caps": "YOU BECOME THE *AVERAGE*|OF THE PEOPLE YOU|SPEND THE MOST TIME WITH.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "pawns' heights average out into one bar, YOU's bar shrinks to match"
   },
   {
    "text": "And that's fine. They're good people.",
    "caps": "AND THAT'S FINE.|THEY'RE GOOD *PEOPLE*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "warm glow, tag THAT'S FINE"
   },
   {
    "text": "But listen to what you talk about. Same complaints, same plans, same excuses.",
    "caps": "BUT LISTEN TO WHAT|YOU TALK ABOUT.|SAME *COMPLAINTS*,|SAME PLANS,|SAME EXCUSES.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "speech bubbles repeat the same three words"
   },
   {
    "text": "Nobody in the room is building anything.",
    "caps": "NOBODY IN THE ROOM|IS *BUILDING* ANYTHING.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "empty table with no tools, grey pawns on sofas"
   },
   {
    "text": "Nobody is mean about it. It's just comfortable.",
    "caps": "NOBODY IS MEAN ABOUT IT.|IT'S JUST *COMFORTABLE*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "soft cushions around YOU"
   },
   {
    "text": "Then one day you say you're starting something.",
    "caps": "THEN ONE DAY YOU|SAY YOU'RE *STARTING* SOMETHING.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "YOU holds up a glowing START card"
   },
   {
    "text": "And you hear, why bother? Or, that's a lot of work.",
    "caps": "AND YOU HEAR,|WHY *BOTHER*?|OR, THAT'S A LOT OF|WORK.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "bubbles WHY BOTHER? and TOO MUCH WORK"
   },
   {
    "text": "That's not hate. It's fear, wearing a friendly face.",
    "caps": "THAT'S NOT HATE.|IT'S *FEAR*,|WEARING A FRIENDLY FACE.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "a smiling mask slips off a shaking pawn"
   },
   {
    "text": "You can't grow past the people who need you small.",
    "caps": "YOU CAN'T GROW PAST|THE PEOPLE WHO NEED|YOU *SMALL*.",
-   "gap": 0.55,
+   "gap": 0.5,
    "picture": "YOU stretches upward and bumps a low ceiling held by grey hands",
    "punch": true
   },
   {
    "text": "Keep the love. Add new rooms. Find the ones building too.",
    "caps": "KEEP THE LOVE.|ADD NEW *ROOMS*.|FIND THE ONES BUILDING TOO.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "a door opens to a second room of glowing pawns working"
   },
   {
    "text": "Your ceiling lifts when your circle does.",
    "caps": "YOUR CEILING *LIFTS* WHEN|YOUR CIRCLE DOES.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "the ceiling line rises as new pawns join the ring"
   },
   {

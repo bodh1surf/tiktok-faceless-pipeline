@@ -50,22 +50,35 @@ def s3(t):
     k2, a2 = pop(t, wt(3, 'slow'))
     battery(1000, 700, 0.15, a2, True)
 
+def plate(x, y, a=1.0, s=1.0):
+    with at(x, y, s):
+        line([(x + 100 * math.cos(i / 16 * 6.283), y + 40 * math.sin(i / 16 * 6.283)) for i in range(17)], WHITE, a, 8, close=True, fill=((0.12, 0.18, 0.26), 1.0))
+        line([(x - 50, y - 10), (x - 20, y - 50), (x + 20, y - 40), (x + 50, y - 5)], BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.4))
+
+def fork(x, y, a=1.0, s=1.0):
+    with at(x, y, s):
+        line([(x, y + 90), (x, y)], WHITE, a, 10); line([(x, y), (x - 90, y - 80)], WHITE, a, 10); line([(x, y), (x + 90, y - 80)], WHITE, a, 10)
+        line([(x - 60, y - 80), (x - 90, y - 80), (x - 90, y - 50)], BLUE_L, a, 8); line([(x + 60, y - 80), (x + 90, y - 80), (x + 90, y - 50)], BLUE_L, a, 8)
+
 def s4(t):
     pawn(300, FLOOR, 280, 'grey', 1)
-    for i, (w, lab) in enumerate((('think', 'THINK'), ('decide', 'DECIDE'), ('eat', 'EAT'))):
-        k, a = pop(t, wt(4, w))
+    for i, w in enumerate(('think', 'decide', 'eat')):
+        k, a = pop(t, S(4) + 0.1 + 0.9 * i) if False else pop(t, wt(4, w) - 0.3)
         x = 760 + 420 * i
-        with at(x, 440, 1.2 * k): card(x, 440, 330, 190, a); text(lab, x, 400, 46, WHITE, a, 0.12)
-        with at(x, 500, 1.3 * k): text('↓', x, 500, 70, RED, a, 0.1) if False else xmark(x, 500, 40, 40, a)
+        if i == 0: brain(x, 440, a, 1.5 * k, GREY)
+        elif i == 1: fork(x, 470, a, 1.6 * k)
+        else: plate(x, 480, a, 1.8 * k)
+        xmark(x, 440, 120, 120, seg(t, wt(4, w), wt(4, w) + 0.4))
 
 def s5(t):
     pawn(420, FLOOR, 300, 'grey', 1)
     k, a = pop(t, S(5) + 0.1)
-    with at(1000, 430, 1.5 * k): text('WILLPOWER', 1000, 430, 66, GREY, a, 0.12)
-    xmark(1000, 430, 230, 70, seg(t, wt(5, 'blame'), wt(5, 'blame') + 0.5))
+    battery(1000, 430, 0.1, a * k, True)
+    xmark(1000, 430, 200, 110, seg(t, wt(5, 'blame'), wt(5, 'blame') + 0.5))
     k2, a2 = pop(t, wt(5, 'pillow'))
-    pill('PILLOW', 1600, 560, t, wt(5, 'pillow'), 40, BLUE_L, glow=True)
-    line([(1450, 440), (1750, 440), (1750, 520), (1450, 520)], WHITE, a2, 8, close=True, fill=((0.12, 0.18, 0.26), 1.0))
+    line([(1450, 380), (1750, 380), (1750, 520), (1450, 520)], WHITE, a2, 8, close=True, fill=((0.12, 0.18, 0.26), 1.0))
+    line([(1450, 450), (1750, 450)], BLUE_L, a2, 5)
+    pill('PILLOW', 1600, 640, t, wt(5, 'pillow'), 34, BLUE_L, glow=True)
 
 def s6(t):
     pawn(420, FLOOR, 300, 'you', 1)
@@ -80,6 +93,7 @@ def s7(t):
     k, a = pop(t, S(7) + 0.1)
     dumbbell_ = None
     bedbig(1000, 520, a, 1.6 * k)
+    clockface(1450, 320, 90, 6.0, a)
     k2, a2 = pop(t, wt(7, 'training'))
     pill('TRAINING', 1600, 400, t, wt(7, 'training'), 40, BLUE_L, glow=True)
     tick(1600, 520, 60 * k2, a2)

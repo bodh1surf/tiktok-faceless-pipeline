@@ -129,6 +129,10 @@ Raw numbers: `data/`.
 | m35 not-lazy-scared | 2 | DENIED | 8.0 | motiv/m35-r2.md |
 | m36 stop-waiting-motivation | 2 | DENIED | 8.0 | motiv/m36-r2.md |
 | m40 be-boring-five-years | 1 | DENIED | 6.5 | motiv/m40.md |
+| m35 not-lazy-scared | 3 | DENIED | 8.0 | motiv/m35-r3.md |
+| m36 stop-waiting-motivation | 3 | APPROVED | 8.5 | motiv/m36-r3.md |
+| m40 be-boring-five-years | 2 | DENIED | 8.0 | motiv/m40-r2.md |
+| m39 discipline-beats-talent | 1 | DENIED | 7.5 | motiv/m39.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

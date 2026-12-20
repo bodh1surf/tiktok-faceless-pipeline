@@ -13,6 +13,11 @@ def jar2(x, y, fill, a=1.0, s=1.0, col=BLUE_L, lab='$'):
         _jar2(x, y, fill, a, 1.0, col, '')
         if lab: text(lab, x, y + 20, 46, WHITE, a, 0.05)
 
+def stack(x, n, a=1.0, k=1.0, lab=''):
+    with at(x, FLOOR, 2.2 * k):
+        coin_stack(x, FLOOR, n, a)
+    if lab: pill(lab, x, FLOOR + 110, 99, 0, 36, BLUE_L, glow=True) if False else text(lab, x, FLOOR + 110, 52, WHITE, a, 0.12, glow=True)
+
 def s0(t):
     pawn(520, FLOOR, 330, 'you', 1)
     k, a = pop(t, 0.2)
@@ -59,8 +64,8 @@ def s5(t):
     k, a = pop(t, S(5) + 0.05)
     with at(800, 420, 1.6 * k): calendar(800, 420, '10 YRS', a)
     k2, a2 = pop(t, wt(5, 'three'))
-    tag5(1400, 430, '$333', a2, 2.0 * k2, BLUE_L)
-    pill('PER MONTH', 1400, 640, t, wt(5, 'month'), 32, GREY)
+    stack(1400, 11, a2, k2, '$333')
+    pill('PER MONTH', 1400, 800, t, wt(5, 'month'), 32, GREY)
 
 def s6(t):
     pawn(300, FLOOR, 270, 'you', 1)
@@ -81,10 +86,11 @@ def s7(t):
 def s8(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(8) + 0.05)
-    tag5(800, 430, '$215', a, 2.0 * k, BLUE_L)
+    stack(800, 11, a * 0.35, k, '$333')
+    k0, a0 = pop(t, S(8) + 0.6)
+    stack(1300, 7, a0, k0, '$215')
     k2, a2 = pop(t, wt(8, 'easier'))
-    tick(1400, 430, 90 * k2, a2)
-    pill('LOOKS EASIER', 1400, 640, t, wt(8, 'easier'), 32, BLUE_L, glow=True)
+    tick(1700, 430, 80 * k2, a2)
 
 def s9(t):
     pawn(300, FLOOR, 270, 'you', 1)
@@ -105,26 +111,28 @@ def s10(t):
 def s11(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(11) + 0.05)
-    tag5(900, 430, '$215', a, 1.6 * k, BLUE_L)
-    xmark(900, 430, 180, 90, seg(t, wt(11, 'cheaper'), wt(11, 'cheaper') + 0.5))
+    stack(900, 7, a, k, '$215')
+    xmark(900, 430, 220, 160, seg(t, wt(11, 'cheaper'), wt(11, 'cheaper') + 0.5))
     k2, a2 = pop(t, wt(11, 'slower'))
     hg(1500, 430, a2, 1.5 * k2, t * 2)
 
 def s12(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(12) + 0.05)
-    tag5(800, 430, '$118', a, 2.0 * k, BLUE_L)
-    k2, a2 = pop(t, wt(12, 'rented'))
+    stack(800, 5, a, k, '$118')
+    k2, a2 = pop(t, wt(12, 'rented') - 0.4)
     bank(1450, a2, 0.9 * k2, '')
+    line([(1000, 520), (1200, 520)], BLUE_L, a2, 10); line([(1160, 480), (1210, 520), (1160, 560)], BLUE_L, a2, 10)
     pill('RENTED', 1450, 760, t, wt(12, 'rented'), 34, RED)
 
 def s13(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(13) + 0.05)
-    tag5(900, 430, '+$50', a, 2.0 * k, BLUE_L)
-    k2, a2 = pop(t, wt(13, 'shortens'))
-    jar2(1450, 430, 0.6, a2, 1.5 * k2, BLUE_L, '')
-    ring(1450, 430, 200, t, wt(13, 'shortens'))
+    stack(900, 4, a, k, '+$50')
+    k2, a2 = pop(t, wt(13, 'shortens') - 0.3)
+    stack(1400, 9, a2 * 0.6, k2)
+    jar2(1700, 430, 0.5, a2, 1.2 * k2, BLUE_L, '')
+    ring(1400, 430, 200, t, wt(13, 'shortens'))
 
 def s14(t):
     pawn(420, FLOOR, 320, 'you', 1)

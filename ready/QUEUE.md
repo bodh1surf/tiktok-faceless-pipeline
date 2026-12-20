@@ -42,3 +42,6 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 54 | m37 | Your phone is winning | Fri 8 Jan 2027 23:00 (2nd slot; m40 at 17:00) | Destroy it All / YUJI! (Slowed) (-12 dB) | READY | `ready/054-m37-phone-is-winning/POST.md` |
 | 55 | m34 | Your coffee costs a fortune | Sat 9 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/055-m34-coffee-costs-fortune/POST.md` |
 | 56 | m33 | One number doubles your money | Sun 10 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/056-m33-rule-of-72/POST.md` |
+| 57 | m45 | Your circle sets your ceiling | Sun 10 Jan 2027 23:00 (2nd slot; m33 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/057-m45-circle-sets-ceiling/POST.md` |
+| 58 | m46 | Do it tired | Mon 11 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/058-m46-do-it-tired/POST.md` |
+| 59 | m47 | Open a book tonight | Mon 11 Jan 2027 23:00 (2nd slot; m46 at 17:00) | Solas - Jamie Duffy (-20 dB) | READY | `ready/059-m47-open-a-book/POST.md` |

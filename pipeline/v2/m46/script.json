@@ -61,12 +61,6 @@
    "picture": "timer 20:00 over a glowing START"
   },
   {
-   "text": "Not a perfect session, not a perfect mood, just a messy twenty minutes.",
-   "caps": "NOT A PERFECT SESSION,|NOT A PERFECT MOOD,|JUST A *MESSY* TWENTY MINUTES.",
-   "gap": 0.3,
-   "picture": "a crooked timer 20:00, scribbles, a pawn smiling anyway"
-  },
-  {
    "text": "Twenty minutes tired is still twenty minutes closer.",
    "caps": "TWENTY MINUTES TIRED IS|STILL TWENTY MINUTES *CLOSER*.",
    "gap": 0.55,
@@ -84,12 +78,6 @@
    "caps": "SO TONIGHT,|WHEN THE *COUCH* CALLS,|DO ONE SMALL THING FIRST,|BEFORE YOU SIT DOWN.",
    "gap": 0.55,
    "picture": "couch icon with a speech bubble, YOU does one small task"
-  },
-  {
-   "text": "Lower the bar until it's impossible to say no, then clear it.",
-   "caps": "*LOWER* THE BAR UNTIL|IT'S IMPOSSIBLE TO SAY NO,|THEN CLEAR IT.",
-   "gap": 0.3,
-   "picture": "a high bar drops to a low line, YOU steps over it"
   },
   {
    "text": "Then rest. You'll have earned it.",

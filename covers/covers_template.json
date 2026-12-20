@@ -3926,5 +3926,227 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m45-circle-sets-ceiling",
+  "frame": "covers/stills/m45.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 57",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "WHO'S IN YOUR CIRCLE?",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "YOUR",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "CEILING.",
+    "x": 40,
+    "y": 919,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 979,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "YOUR CIRCLE SETS IT.",
+    "x": 52,
+    "y": 1029,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m46-do-it-tired",
+  "frame": "covers/stills/m46.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 58",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "TIRED IS A FEELING",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "DO IT",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "TIRED.",
+    "x": 40,
+    "y": 1036,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1096,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "QUITTING IS A CHOICE.",
+    "x": 52,
+    "y": 1146,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m47-open-a-book",
+  "frame": "covers/stills/m47.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 59",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "TEN PAGES A DAY",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "OPEN A",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "BOOK.",
+    "x": 40,
+    "y": 1036,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1096,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "THAT IS 12 BOOKS A YEAR.",
+    "x": 52,
+    "y": 1146,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

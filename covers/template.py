@@ -76,6 +76,9 @@ VIDEOS = [  # posting order = series number
  ("m37-phone-is-winning", "m37.png", {"fx": .22, "fy": .714, "px": .5, "py": .97, "h": .78}, "3 HOURS A DAY", ["PHONE", "WINNING."], "TAKE YOUR HOURS BACK."),
  ("m34-coffee-costs-fortune", "m34.png", {"fx": .42, "fy": .714, "px": .5, "py": .97, "h": .78}, "$5 A DAY IS $172K", ["COFFEE", "COSTS."], "IF YOU NEVER INVEST."),
  ("m33-rule-of-72", "m33.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "DIVIDE BY YOUR RATE", ["ONE", "NUMBER."], "72 DOUBLES YOUR MONEY."),
+ ("m45-circle-sets-ceiling", "m45.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "WHO'S IN YOUR CIRCLE?", ["YOUR", "CEILING."], "YOUR CIRCLE SETS IT."),
+ ("m46-do-it-tired", "m46.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "TIRED IS A FEELING", ["DO IT", "TIRED."], "QUITTING IS A CHOICE."),
+ ("m47-open-a-book", "m47.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "TEN PAGES A DAY", ["OPEN A", "BOOK."], "THAT IS 12 BOOKS A YEAR."),
 ]
 
 if __name__ == "__main__":

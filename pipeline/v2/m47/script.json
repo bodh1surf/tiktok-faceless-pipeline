@@ -61,12 +61,6 @@
    "picture": "grey pawns throw graduation caps and walk away from a book"
   },
   {
-   "text": "Then they wonder why their life feels like it stopped learning.",
-   "caps": "THEN THEY WONDER WHY|THEIR LIFE FEELS LIKE|IT STOPPED *LEARNING*.",
-   "gap": 0.3,
-   "picture": "a grey pawn's brain icon dims"
-  },
-  {
    "text": "So sixty books is an unfair advantage, hiding in plain sight.",
    "caps": "SO SIXTY BOOKS IS|AN *UNFAIR* ADVANTAGE,|HIDING IN PLAIN SIGHT.",
    "gap": 0.3,

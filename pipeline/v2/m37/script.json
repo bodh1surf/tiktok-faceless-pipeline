@@ -61,12 +61,6 @@
    "picture": "score ticks: PHONE +1, YOU -1, repeating"
   },
   {
-   "text": "And they have a lot more practice at winning.",
-   "caps": "AND THEY HAVE A|LOT MORE *PRACTICE* AT WINNING.",
-   "gap": 0.3,
-   "picture": "scoreboard with the phone's tally climbing"
-  },
-  {
    "text": "One hour back a day is three hundred and sixty five hours a year.",
    "caps": "ONE *HOUR* BACK A|DAY IS THREE HUNDRED|AND SIXTY FIVE HOURS|A YEAR.",
    "gap": 0.5,

@@ -55,12 +55,6 @@
    "picture": "five identical calendar years, empty trophy shelf"
   },
   {
-   "text": "Same routine, same mood, same bank balance, and a quiet voice saying maybe next year.",
-   "caps": "SAME ROUTINE,|SAME MOOD,|SAME BANK BALANCE,|AND A QUIET VOICE|SAYING *MAYBE* NEXT YEAR.",
-   "gap": 0.3,
-   "picture": "a whisper bubble MAYBE NEXT YEAR floats from the armchair"
-  },
-  {
    "text": "The people who got somewhere were uncomfortable all the time.",
    "caps": "THE PEOPLE WHO GOT|SOMEWHERE WERE *UNCOMFORTABLE* ALL|THE TIME.",
    "gap": 0.5,

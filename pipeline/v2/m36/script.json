@@ -37,12 +37,6 @@
    "picture": "the same pawn yawns and still laces his shoes"
   },
   {
-   "text": "Some mornings they hate the whole thing, and they still show up and do the work.",
-   "caps": "SOME MORNINGS THEY *HATE*|THE WHOLE THING,|AND THEY STILL SHOW|UP AND DO THE WORK.",
-   "gap": 0.3,
-   "picture": "a pawn frowns at an alarm, still laces up"
-  },
-  {
    "text": "And that's fine. Waiting feels safe.",
    "caps": "AND THAT'S FINE.|WAITING FEELS *SAFE*.",
    "gap": 0.5,

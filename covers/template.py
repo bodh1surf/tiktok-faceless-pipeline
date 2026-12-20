@@ -97,6 +97,7 @@ VIDEOS = [  # posting order = series number
  ("m58-save-ten-percent", "m58.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "$300 A MONTH AT 7%", ["SAVE TEN", "PERCENT."], "$365,991 IN 30 YEARS."),
  ("m53-start-now-not-later", "m53.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "10 YEARS COST $280,968", ["START NOW,", "NOT LATER."], "TIME BEATS EFFORT."),
  ("m54-lunch-stealing-from-you", "m54.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "$15 A DAY, 5 DAYS A WEEK", ["LUNCH IS", "STEALING."], "$3,750 A YEAR."),
+ ("m59-hourly-pay-is-fake", "m59.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "$24 AN HOUR ON PAPER", ["PAY IS", "FAKE."], "REALLY ~$16."),
 ]
 
 if __name__ == "__main__":

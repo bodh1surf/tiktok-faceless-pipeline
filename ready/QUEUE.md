@@ -63,3 +63,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 75 | m58 | Save ten percent | Fri 22 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/075-m58-save-ten-percent/POST.md` |
 | 76 | m53 | Start now, not later | Sat 23 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/076-m53-start-now-not-later/POST.md` |
 | 77 | m54 | Lunch is stealing from you | Sun 24 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/077-m54-lunch-stealing-from-you/POST.md` |
+| 78 | m59 | Your hourly pay is fake | Mon 25 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/078-m59-hourly-pay-is-fake/POST.md` |

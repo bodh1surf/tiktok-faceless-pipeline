@@ -15,55 +15,61 @@
   {
    "text": "Your future self is watching.",
    "caps": "YOUR *FUTURE* SELF IS WATCHING.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "frame 0: cyan YOU in the foreground, a larger faint older YOU watching from behind a glass pane with a ? ring; pop 0.4 s glass flashes, 1.2 s ring"
   },
   {
    "text": "Every choice you make today, they feel it.",
    "caps": "EVERY CHOICE YOU MAKE TODAY,|THEY *FEEL* IT.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "arrows from today's choices travel through the glass"
   },
   {
    "text": "And that's fine. You're allowed to take the night off.",
    "caps": "AND THAT'S FINE.|YOU'RE ALLOWED TO TAKE|THE *NIGHT* OFF.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "moon icon, tag THAT'S FINE"
   },
   {
    "text": "But the one who wakes up in five years has to deal with it.",
    "caps": "BUT THE ONE WHO|WAKES UP IN FIVE|YEARS HAS TO *DEAL*|WITH IT.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "calendar flips five years, the older YOU rubs his head"
   },
   {
    "text": "They're either grateful for tonight, or they're paying for it.",
    "caps": "THEY'RE EITHER *GRATEFUL* FOR TONIGHT,|OR THEY'RE PAYING FOR IT.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "two older YOUs: one smiling with a tick, one with a bill"
+  },
+  {
+   "text": "That person is you, only older, and they can't change a thing about it.",
+   "caps": "THAT PERSON IS YOU,|ONLY *OLDER*,|AND THEY CAN'T CHANGE|A THING ABOUT IT.",
+   "gap": 0.3,
+   "picture": "the older YOU stands behind glass, hands pressed to it"
   },
   {
    "text": "Skip the workout, and they inherit the weaker body.",
    "caps": "SKIP THE *WORKOUT*,|AND THEY INHERIT THE|WEAKER BODY.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "dumbbell left on the floor, older YOU thin and tired"
   },
   {
    "text": "Spend everything, and they inherit the empty account.",
    "caps": "SPEND EVERYTHING,|AND THEY INHERIT THE|*EMPTY* ACCOUNT.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "empty wallet handed through the glass"
   },
   {
    "text": "Do the hard thing, and they inherit a head start.",
    "caps": "DO THE HARD THING,|AND THEY INHERIT A|*HEAD* START.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "older YOU on a high podium holding a trophy"
   },
   {
    "text": "You'd never rob a stranger. Why rob them?",
    "caps": "YOU'D NEVER *ROB* A STRANGER.|WHY *ROB* THEM?",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "hand reaching through the glass to take a coin"
   },
   {
@@ -76,7 +82,7 @@
   {
    "text": "So ask one question tonight. Will they thank me for this?",
    "caps": "SO ASK ONE QUESTION TONIGHT.|WILL THEY *THANK* ME|FOR THIS?",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "thought bubble with the older YOU thinking THANK YOU"
   },
   {

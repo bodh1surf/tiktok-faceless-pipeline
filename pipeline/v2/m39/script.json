@@ -61,6 +61,12 @@
    "picture": "lightbulb pawn glows on a tall podium"
   },
   {
+   "text": "People clap early for talent, then they stop paying attention.",
+   "caps": "PEOPLE *CLAP* EARLY FOR TALENT,|THEN THEY STOP PAYING ATTENTION.",
+   "gap": 0.3,
+   "picture": "grey pawns clap, then turn their backs"
+  },
+  {
    "text": "Year five, the average one is in another league.",
    "caps": "YEAR FIVE,|THE AVERAGE ONE IS|IN ANOTHER *LEAGUE*.",
    "gap": 0.3,

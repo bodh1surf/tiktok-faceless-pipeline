@@ -153,6 +153,7 @@ Raw numbers: `data/`.
 | m47 open-a-book | 1 | APPROVED | 8.5 | motiv/m47.md |
 | m38 free-money-401k-match | 1 | APPROVED | 8.5 | motiv/m38.md |
 | m50 allowed-to-start-over | 1 | DENIED | 8.0 | motiv/m50.md |
+| m50 allowed-to-start-over | 2 | APPROVED | 8.5 | motiv/m50-r2.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

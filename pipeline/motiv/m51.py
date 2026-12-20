@@ -1,7 +1,7 @@
 """m51 "Fail faster". YOU cyan."""
 from mkit import *
 from m36 import tick
-from m34 import coin
+from m34 import coin, cup
 RED = (1.0, 0.36, 0.36)
 
 def button(x, y, lab, a=1.0, s=1.0, col=BLUE_L, w=320, h=130):
@@ -24,6 +24,25 @@ def flag(x, y, a=1.0, s=1.0, col=BLUE_L):
         line([(x, y + 130), (x, y - 130)], WHITE, a, 8)
         line([(x, y - 130), (x + 150, y - 95), (x, y - 60)], col, a, 8, close=True, fill=(col, 0.5), glow=True)
 
+def box(x, y, a=1.0, s=1.0, col=BLUE_L):
+    with at(x, y, s):
+        line([(x - 110, y - 70), (x + 110, y - 70), (x + 110, y + 100), (x - 110, y + 100)], col, a, 8, close=True, fill=(col, 0.3), glow=True)
+        line([(x, y - 70), (x, y + 100)], WHITE, a, 8); line([(x - 120, y - 70), (x + 120, y - 70)], WHITE, a, 8)
+        line([(x, y - 70), (x - 60, y - 130), (x - 15, y - 130)], WHITE, a, 6); line([(x, y - 70), (x + 60, y - 130), (x + 15, y - 130)], WHITE, a, 6)
+
+def lock(x, y, a=1.0, s=1.0, col=RED):
+    with at(x, y, s):
+        line([(x - 60, y - 20), (x - 60, y - 90), (x - 30, y - 130), (x + 30, y - 130), (x + 60, y - 90), (x + 60, y - 20)], WHITE, a, 10)
+        line([(x - 90, y - 20), (x + 90, y - 20), (x + 90, y + 100), (x - 90, y + 100)], col, a, 8, close=True, fill=(col, 0.4), glow=True)
+        line([(x, y + 20), (x, y + 60)], WHITE, a, 10)
+
+def snail(x, y, a=1.0, s=1.0):
+    import math
+    with at(x, y, s):
+        sh = [(x - 10 + 60 * math.cos(i / 16 * 6.283), y - 60 + 60 * math.sin(i / 16 * 6.283)) for i in range(17)]
+        line(sh, BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.3), glow=True)
+        line([(x - 90, y), (x + 90, y), (x + 120, y - 40)], WHITE, a, 10); line([(x + 120, y - 40), (x + 130, y - 80)], WHITE, a, 6)
+
 def s0(t):
     pawn(520, FLOOR, 340, 'you', 1)
     button(1250, 420, 'START', 1, 1.5, BLUE_L, 320, 130)
@@ -32,43 +51,44 @@ def s0(t):
 
 def s1(t):
     ta = wt(1, 'afraid'); tf = wt(1, 'forever')
-    for i, x in enumerate((420, 860, 1300)):
-        k, a = pop(t, ta + 0.25 * i)
+    for i, x in enumerate((360, 780, 1200)):
+        k, a = pop(t, 0.1 + 0.25 * i)
         pawn(x, FLOOR, 280, 'grey', a * 0.95)
         with at(x, 260, 1.3 * k): text('?', x, 260, 90, RED, a, 0.1, glow=True)
-    pawn(1700, FLOOR, 300, 'you', 1)
+    pawn(1550, FLOOR, 300, 'you', 1)
     k, a = pop(t, tf)
-    with at(1700, 240, k): clockface(1700, 240, 100, t * 2.0, a)
+    with at(1550, 240, k): clockface(1550, 240, 100, t * 2.0, a)
 
 def s2(t):
-    tp = wt(2, 'polish')
-    pawn(700, FLOOR, 320, 'you', 1)
-    k, a = pop(t, tp - 0.1)
-    with at(1250, 450, 1.4 * k): button(1250, 450, 'LAUNCH', a, 1.0, GREY, 340, 140)
-    for i in range(3):
-        g = seg(t, tp + 0.3 * i, tp + 0.3 * i + 0.4)
-        ring(1250 + 120 * (i - 1), 330 - 40 * g, 40 + 20 * g, t, tp + 0.3 * i)
-    xmark(1250, 450, 160, 80, seg(t, wt(2, 'nothing'), wt(2, 'nothing') + 0.5))
+    tp = wt(2, 'polish'); tn = wt(2, 'nothing')
+    pawn(560, FLOOR, 320, 'you', 1)
+    k, a = pop(t, S(2) + 0.1)
+    box(1250, 480, a, 1.7 * k, BLUE_L)
+    for j in range(3):
+        g = seg(t, tp + 0.3 * j, tp + 0.3 * j + 0.5)
+        ring(1100 + 150 * j, 380 - 60 * g, 30 + 25 * g, t, tp + 0.3 * j)
+    k2, a2 = pop(t, tn - 0.2)
+    lock(1250, 500, a2, 1.8 * k2)
 
 def s3(t):
     tf = wt(3, 'failing')
     pawn(560, FLOOR, 340, 'you', 1)
     k, a = pop(t, S(3) + 0.1)
-    with at(1200, 440, 1.4 * k): button(1200, 440, 'FAIL', a, 1.0, RED, 360, 150)
-    xmark(1200, 440, 110, 110, seg(t, tf, tf + 0.5))
-    pill('IT HURTS', 1200, 700, t, tf + 0.2, 34, RED)
+    cup(1200, 480, a, 2.2 * k)
+    line([(1180, 380), (1220, 440), (1190, 480), (1240, 540)], RED, seg(t, tf, tf + 0.3), 10, glow=True)
+    xmark(1550, 480, 110, 110, seg(t, tf, tf + 0.5))
+    pill('IT HURTS', 1200, 760, t, tf + 0.2, 34, RED)
 
 def s4(t):
     ts = wt(4, 'slow')
     pawn(300, FLOOR, 260, 'you', 1)
     g = eio(seg(t, ts, ts + 3.0))
-    sx = 520 + 900 * g
-    with at(sx, FLOOR - 40, 1.0): 
-        line([(sx - 80, FLOOR - 10), (sx - 50, FLOOR - 70), (sx + 30, FLOOR - 70), (sx + 70, FLOOR - 30), (sx + 80, FLOOR - 10)], BLUE_L, 1, 8, close=True, fill=(BLUE_L, 0.3))
-        line([(sx + 30, FLOOR - 70), (sx + 50, FLOOR - 130)], BLUE_L, 1, 6)
+    sx = 700 + 800 * g
+    snail(sx, FLOOR - 10, 1, 1.5)
     k, a = pop(t, S(4) + 0.2)
-    with at(1650, 430, 1.4 * k): button(1650, 430, 'FAIL', a, 1.0, RED, 300, 130)
-    pill('YEARS', 900, 800, t, wt(4, 'years'), 36, GREY)
+    calendar(sx - 260, FLOOR - 130, 'YRS', a)
+    k2, a2 = pop(t, wt(4, 'years'))
+    with at(1700, 330, 1.4 * k2): button(1700, 330, 'FAIL', a2, 1.0, RED, 260, 110)
 
 def s5(t):
     tp = wt(5, 'two')
@@ -143,23 +163,23 @@ def s12(t):
     tl = wt(12, 'learn')
     for i in range(4):
         k, a = pop(t, S(12) + 0.2 * i)
-        line([(500 + 150 * i, FLOOR - 70 * i), (650 + 150 * i, FLOOR - 70 * i), (650 + 150 * i, FLOOR - 70 * (i + 1)), (500 + 150 * i, FLOOR - 70 * (i + 1))], BLUE_L if i == 3 else WHITE, a, 6, close=True, fill=((0.08, 0.14, 0.22), 1.0))
+        line([(500 + 150 * i, FLOOR - 50 * i), (650 + 150 * i, FLOOR - 50 * i), (650 + 150 * i, FLOOR - 50 * (i + 1)), (500 + 150 * i, FLOOR - 50 * (i + 1))], BLUE_L if i == 3 else WHITE, a, 6, close=True, fill=((0.08, 0.14, 0.22), 1.0))
     g = seg(t, tl - 0.2, tl + 1.6)
-    pawn(260 + 200 * g, FLOOR - 70 * min(3, int(g * 4)) if False else FLOOR - 70 * 4 * g, 280, 'you', 1)
-    pawn(1500, FLOOR, 280, 'grey', 0.9)
-    pill('LEARN FASTER', 1500, 300, t, tl, 32, BLUE_L, glow=True)
+    pawn(260 + 200 * g, FLOOR - 50 * 4 * g, 190, 'you', 1)
+    pawn(1500, FLOOR, 250, 'grey', 0.9)
+    pill('LEARN FASTER', 1500, 330, t, tl, 32, BLUE_L, glow=True)
 
 def s13(t):
     tr = wt(13, 'rough'); tw = wt(13, 'world')
     pawn(420, FLOOR, 330, 'you', 1)
-    k, a = pop(t, tr)
+    k, a = pop(t, S(13) + 0.1)
     with at(1000, 560, 1.4 * k):
         card(1000, 560, 300, 220, a); text('V1', 1000, 560, 80, BLUE_L, a, 0.12, glow=True)
     flag(1000, 330, a, 1.0)
     k2, a2 = pop(t, tw)
-    for i, x in enumerate((1450, 1650, 1850)):
+    for i, x in enumerate((1400, 1580, 1740)):
         pawn(x, FLOOR, 220 + 20 * i, 'grey', a2 * 0.9)
-    bug(1550, 330, a2, 1.2)
+    bug(1580, 330, a2, 1.2)
 
 def s14(t):
     pawn(560, FLOOR, 360, 'you', 1)

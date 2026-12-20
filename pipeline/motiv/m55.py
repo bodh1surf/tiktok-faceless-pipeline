@@ -132,7 +132,7 @@ def s10(t):
     pawn(520, FLOOR, 330, 'you', 1)
     k, a = pop(t, S(10) + 0.1)
     btn(1250, 400, 'NO.', RED, a, 1.8 * k, 320, 160)
-    tick(1250, 640, 60 * seg(t, tf, tf + 0.4), 1)
+    tick(1700, 420, 60 * seg(t, tf, tf + 0.4), 1)
     stamp('FULL SENTENCE', 1250, 780, t, tf, BLUE_L, 56)
 
 def s11(t):
@@ -143,7 +143,7 @@ def s11(t):
         gift(800 + 200 * i, 420 + 0 * i, a * (0.35 if i else 1.0), 0.9 * k)
     xmark(800, 420, 120, 120, seg(t, to, to + 0.5))
     k5, a5 = pop(t, S(11) + 0.3)
-    clockface(1750, 500, 110, t * 0.8, a5)
+    clockface(1450, 700, 90, t * 0.8, a5)
 
 def s12(t):
     ty = wt(12, 'yes')

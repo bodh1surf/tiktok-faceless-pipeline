@@ -67,10 +67,10 @@ def s2(t):
 
 def s3(t):
     pawn(420, FLOOR, 320, 'you', 1)
-    k, a = pop(t, S(3) + 0.1)
+    k, a = pop(t, S(3) + 0.02)
     calendar(1000, 420, 'BAD', a)
     xmark(1000, 420, 120, 120, seg(t, wt(3, 'ruin') - 0.1, wt(3, 'ruin') + 0.4))
-    k2, a2 = pop(t, wt(3, 'ruin'))
+    k2, a2 = pop(t, S(3) + 0.6)
     for i in range(4):
         calendar(1230 + 110 * i, 560 - 15 * i, '', a2 * 0.8)
     tick(1400, 280, 60 * k2, a2)
@@ -79,7 +79,7 @@ def s4(t):
     tp = wt(4, 'pile')
     pawn(300, FLOOR, 280, 'you', 1)
     for i in range(6):
-        k, a = pop(t, S(4) + 0.3 + 0.18 * i)
+        k, a = pop(t, S(4) + 0.02 + 0.18 * i)
         calendar(650 + 170 * (i % 3), 500 - 200 * (i // 3) + 0 * i, str(i + 1), a)
     ring(960, 380, 360, t, tp)
 
@@ -103,8 +103,11 @@ def s7(t):
     tr = wt(7, 'repeat')
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(7) + 0.1)
-    with at(1000, 400, 1.4 * k): card(1000, 400, 340, 170, a); text('WHO', 1000, 400, 70, GREY, a, 0.14)
-    xmark(1000, 400, 150, 80, seg(t, wt(7, 'decides'), wt(7, 'decides') + 0.5))
+    pawn(1000, FLOOR, 300, 'grey', a * 0.9)
+    with at(1000, 280, 1.4 * k): text('?', 1000, 280, 110, GREY, a, 0.1, glow=True)
+    ring(1000, 420, 230, t, S(7) + 0.3)
+    pill('WHO DECIDES', 1000, 760, t, wt(7, 'decides'), 30, GREY)
+    xmark(1000, 470, 110, 130, seg(t, wt(7, 'decides'), wt(7, 'decides') + 0.5))
     k2, a2 = pop(t, tr - 0.1)
     loop(1550, 440, 130 * k2, a2, t * 2.0)
     stamp('TRUE', 1550, 700, t, wt(7, 'true'), BLUE_L, 70)
@@ -120,8 +123,12 @@ def s8(t):
 def s9(t):
     tc = wt(9, 'change')
     pawn(420, FLOOR, 320, 'you', 1)
-    k, a = pop(t, S(9) + 0.1)
+    k, a = pop(t, S(9) + 0.02)
     loop(1000, 420, 150 * k, a, t * 2.0)
+    calendar(1000, 420, 'HABIT', a)
+    k4, a4 = pop(t, S(9) + 0.2)
+    phone(1350, 500, 190, 320, a4)
+    xmark(1350, 500, 110, 170, seg(t, S(9) + 0.7, S(9) + 1.1))
     k2, a2 = pop(t, tc)
     with at(1600, 420, 1.3 * k2): text('CHANGE IT', 1600, 420, 56, BLUE_L, a2, 0.12, glow=True)
     ring(1600, 420, 230, t, tc)
@@ -133,7 +140,7 @@ def s10(t):
     ballot(1000, 480, a, 1.7 * k)
     k2, a2 = pop(t, tv)
     pawn(1600, FLOOR, 340, 'you', a2 * 0.9)
-    pill('WHO YOU BECOME', 1600, 340, t, tv + 0.3, 30, BLUE_L, glow=True)
+    pill('WHO YOU BECOME', 1600, 780, t, tv + 0.3, 30, BLUE_L, glow=True)
 
 def s11(t):
     pawn(300, FLOOR, 260, 'you', 1)

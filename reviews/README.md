@@ -188,6 +188,7 @@ Raw numbers: `data/`.
 | m54 r2 | - | APPROVED | sound fixed, stack inside frame |
 | m59 r1 | 8.0 | DENIED | hourglass cropped 39 s, tag cropped 14 s, YOU alone 31.5 s; maths verified |
 | m59 hourly-pay-is-fake | 2 | DENIED | 8.0 | motiv/m59-r2.md |
+| m59 hourly-pay-is-fake | 3 | **APPROVED** | 8.5 | motiv/m59-r3.md |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

@@ -102,10 +102,10 @@ def s7(t):
     tm = wt(7, 'memorize'); th = wt(7, 'head')
     pawn(520, FLOOR, 330, 'you', 1)
     k, a = pop(t, S(7) + 0.05)
-    for i, (dx, dy, r) in enumerate(((60, -60, 14), (110, -120, 22), (170, -190, 32))):
+    for i, (dx, dy, r) in enumerate(((60, -30, 14), (110, -70, 22), (170, -110, 32))):
         pop(t, S(7) + 0.1 * i)
         P.c.new_path(); P.c.arc(520 + dx + 40, FLOOR - 330 + dy + 40, r, 0, 2 * math.pi); rgba(WHITE, a); P.c.set_line_width(5); P.c.stroke()
-    with at(1150, 400, 2.0 * k):
+    with at(1150, 400, 1.4 * k):
         cl = [(1000, 450), (960, 380), (1010, 310), (1090, 290), (1170, 270), (1260, 300), (1320, 360), (1300, 440), (1200, 470), (1100, 480)]
         line(cl, WHITE, a, 5, close=True, fill=((0.08, 0.1, 0.16), 1.0))
         text('72 ÷ 7', 1150, 340, 52, WHITE, a, 0.05)

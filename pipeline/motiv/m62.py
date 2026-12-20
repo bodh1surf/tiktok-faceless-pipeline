@@ -136,7 +136,6 @@ def s12(t):
     lockc(900, 430, a, 1.5 * k)
     k2, a2 = pop(t, wt(12, 'results'))
     mega(1450, 430, a2, 1.7 * k2)
-    trophy(1750, 700, a2, 0.9)
 
 def s13(t):
     pawn(520, FLOOR, 340, 'you', 1)

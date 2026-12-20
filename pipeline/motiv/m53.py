@@ -147,7 +147,7 @@ def s14(t):
 def s15(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(15) + 0.05)
-    stack(800, 2, a, k, '$50 / MO')
+    stack(800, 7, a, k, '$50 / MO')
     k2, a2 = pop(t, wt(15, 'start') - 0.3)
     arrow(1050, 1250, 440, a2)
     jar2(1550, 430, 0.3, a2, 1.4 * k2, BLUE_L, '')
@@ -155,10 +155,11 @@ def s15(t):
 def s16(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(16) + 0.05)
-    stack(1000, 2, a, k)
+    stack(900, 7, a, k, '$50 / MO')
+    jar2(1400, 430, 0.3, a, 1.3 * k, BLUE_L, '')
     k2, a2 = pop(t, wt(16, 'starts') - 0.3)
-    tick(1500, 430, 90 * k2, a2)
-    pill('IT STARTS', 1500, 640, t, wt(16, 'starts'), 34, BLUE_L, glow=True)
+    tick(1750, 430, 90 * k2, a2)
+    pill('IT STARTS', 1400, 780, t, wt(16, 'starts'), 34, BLUE_L, glow=True)
 
 def s17(t):
     pawn(520, FLOOR, 340, 'you', 1)

@@ -37,3 +37,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 49 | m36 | Stop waiting for motivation | Wed 6 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/049-m36-stop-waiting-motivation/POST.md` |
 | 50 | m39 | Discipline beats talent. Always. | Wed 6 Jan 2027 23:00 (2nd slot; m36 at 17:00) | HOPUR - Slowed - cankick & NEVERLOSE (-12 dB) | READY | `ready/050-m39-discipline-beats-talent/POST.md` |
 | 51 | m42 | Comfort is expensive | Thu 7 Jan 2027 17:00 | Memory Reboot - VOJ & Narvent (-12 dB) | READY | `ready/051-m42-comfort-is-expensive/POST.md` |
+| 52 | m35 | You're not lazy. You're scared. | Thu 7 Jan 2027 23:00 (2nd slot; m42 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/052-m35-not-lazy-scared/POST.md` |
+| 53 | m40 | Be boring for five years | Fri 8 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/053-m40-be-boring-five-years/POST.md` |

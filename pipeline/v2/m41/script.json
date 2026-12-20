@@ -13,8 +13,8 @@
  "facts": "Illustrative: $30,000 loan at 6% APR, monthly payments. 10 years (120 payments): ~$333/month, total ~$39,967, interest ~$9,967. 20 years (240 payments): ~$215/month, total ~$51,583, interest ~$21,583. Extra interest from the longer term ~$11,616; monthly saving ~$118. Not advice.",
  "lines": [
   {
-   "text": "Your loan term costs thousands.",
-   "caps": "YOUR LOAN *TERM* COSTS THOUSANDS.",
+   "text": "Loan terms cost thousands.",
+   "caps": "LOAN *TERMS* COST THOUSANDS.",
    "gap": 0.3,
    "picture": "frame 0: cyan YOU holding two contracts, one marked 10 YEARS and one 20 YEARS, with a red $ tag growing between them and a ? ring; pop 0.4 s tags stamp, 1.2 s ring"
   },

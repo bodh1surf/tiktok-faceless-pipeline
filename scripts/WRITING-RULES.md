@@ -40,4 +40,4 @@ Source: `research/accounts/discplined.mind/README.md` (1-month-old account, 32.5
 - Avoid (Dec 2026 trend sweep): "same salary, two choices" split-screens, 2027 lock-in hype, "would you take the deal", constant profanity.
 
 ## 4. Lengths measured after voicing (2026-12-19)
-Andrew +4%/+14% runs ~2.9 words/s. 171-word money scripts came out 58-60 s (too short): **money explainers 185-200 words, growth 125-140 words** from now on.
+Andrew +4%/+14% runs ~2.9 words/s. 171-word money scripts came out 58-60 s (too short): **money explainers 192-205 words (175-180 came out at 56-58 s), growth 125-140 words** from now on.

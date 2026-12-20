@@ -61,3 +61,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 73 | m48 | Ask for the raise | Wed 20 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/073-m48-ask-for-the-raise/POST.md` |
 | 74 | m44 | Your money is shrinking | Thu 21 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/074-m44-money-quietly-shrinking/POST.md` |
 | 75 | m58 | Save ten percent | Fri 22 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/075-m58-save-ten-percent/POST.md` |
+| 76 | m53 | Start now, not later | Sat 23 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/076-m53-start-now-not-later/POST.md` |

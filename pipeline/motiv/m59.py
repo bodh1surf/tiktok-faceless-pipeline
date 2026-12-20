@@ -77,7 +77,7 @@ def s4(t):
     hg(1150, 430, a1, 1.3 * k1, t * 2)
     k2, a2 = pop(t, wt(4, 'twenty') - 0.2)
     arrow(1300, 1450, 440, a2)
-    tagp(1700, 430, a2, 1.4 * k2, '$24/H')
+    tagp(1600, 430, a2, 1.2 * min(k2, 1.0), '$24/H')
 
 def s5(t):
     pawn(420, FLOOR, 320, 'you', 1)
@@ -123,8 +123,9 @@ def s9(t):
 
 def s10(t):
     pawn(300, FLOOR, 270, 'you', 1)
-    k, a = pop(t, S(10) + 0.05)
-    tagp(700, 430, a * 0.6, 1.4 * k, '$24/H')
+    k, a = pop(t, S(10))
+    tagp(700, 430, a, 1.4 * k, '$24/H')
+    hg(1100, 430, a, 1.2 * k, t * 2)
     k2, a2 = pop(t, wt(10, 'closer') - 0.2)
     arrow(950, 1100, 440, a2)
     tagp(1350, 430, a2, 1.6 * k2, '~$20/H')
@@ -172,7 +173,7 @@ def s15(t):
     shoe(800, 420, a, 1.5 * k)
     tagp(800, 700, a, 1.2 * k, 'PRICE')
     k2, a2 = pop(t, wt(15, 'never'))
-    hg(1550, 430, a2, 1.6 * k2, t * 2)
+    hg(1450, 430, a2, 1.3 * min(k2, 1.0), t * 2)
 
 def s16(t):
     pawn(300, FLOOR, 270, 'you', 1)
@@ -184,7 +185,7 @@ def s16(t):
     k2, a2 = pop(t, wt(16, 'ten') - 0.2)
     arrow(1050, 1250, 440, a2)
     hg(1500, 430, a2, 1.5 * k2, t * 2)
-    pill('10 HOURS', 1500, 700, t, wt(16, 'ten'), 34, RED)
+    pill('~10 HOURS', 1500, 700, t, wt(16, 'ten'), 34, RED)
 
 def s17(t):
     pawn(420, FLOOR, 320, 'you', 1)

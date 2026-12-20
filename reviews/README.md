@@ -164,6 +164,8 @@ Raw numbers: `data/`.
 | m55 r3 | - | APPROVED | r2 flaws fixed |
 | m56 r2 | - | APPROVED | r1 flaws fixed; CHANGE IT word crosses phone 0.5 s |
 | m57 r1 | 8.0 | DENIED | plate cropped at right edge 14.2-14.9 s |
+| m57 r2 | - | APPROVED | plate inside frame |
+| m60 r1 | 7.5 | DENIED | tiny ticks 8-11 s, small calendar beats 30-35 s, small = 23-26 s |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

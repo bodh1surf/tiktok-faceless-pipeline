@@ -43,6 +43,12 @@
    "picture": "payslip rises by $3,000 with a green tick"
   },
   {
+   "text": "Maybe they say no. Maybe they say yes, or meet you in the middle.",
+   "caps": "MAYBE THEY SAY NO.|MAYBE THEY SAY YES,|OR MEET YOU IN|THE *MIDDLE*.",
+   "gap": 0.3,
+   "picture": "three doors: NO, YES, and a handshake in the middle"
+  },
+  {
    "text": "Three thousand a year is two hundred and fifty dollars a month. Feels small.",
    "caps": "THREE THOUSAND A YEAR|IS TWO HUNDRED AND|FIFTY DOLLARS A MONTH.|FEELS *SMALL*.",
    "gap": 0.3,
@@ -96,6 +102,12 @@
    "caps": "SO WRITE DOWN YOUR *WINS*,|PICK A NUMBER,|AND ASK FOR A|MEETING THIS WEEK.",
    "gap": 0.3,
    "picture": "notepad with three ticks, a calendar slot highlighted"
+  },
+  {
+   "text": "Practice saying the number out loud, so it doesn't shake when you do.",
+   "caps": "PRACTICE SAYING THE *NUMBER*|OUT LOUD,|SO IT DOESN'T SHAKE|WHEN YOU DO.",
+   "gap": 0.3,
+   "picture": "YOU rehearses in front of a mirror, a $3,000 tag in a speech bubble"
   },
   {
    "text": "Nervous for ten minutes. Richer for thirty five years.",

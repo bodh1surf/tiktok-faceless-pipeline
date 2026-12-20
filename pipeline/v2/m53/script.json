@@ -25,6 +25,12 @@
    "picture": "calendar pages peel away while a jar sits empty"
   },
   {
+   "text": "A decade feels like nothing when you're young and busy.",
+   "caps": "A *DECADE* FEELS LIKE|NOTHING WHEN YOU'RE YOUNG|AND BUSY.",
+   "gap": 0.3,
+   "picture": "a ten-year calendar strip with a tiny yawning pawn in it"
+  },
+  {
    "text": "You'll earn more later. You'll have more time. You'll start next year.",
    "caps": "YOU'LL EARN MORE *LATER*.|YOU'LL HAVE MORE TIME.|YOU'LL START NEXT YEAR.",
    "gap": 0.3,
@@ -102,6 +108,12 @@
    "caps": "SO IF YOU CAN|ONLY AFFORD *FIFTY* DOLLARS|A MONTH,|START WITH *FIFTY* DOLLARS.",
    "gap": 0.3,
    "picture": "a small 50 coin drops into the jar, ring"
+  },
+  {
+   "text": "It doesn't matter how small it is. It matters that it starts.",
+   "caps": "IT DOESN'T MATTER HOW|SMALL IT IS.|IT MATTERS THAT IT *STARTS*.",
+   "gap": 0.3,
+   "picture": "a tiny coin drops into a jar, the jar lights up"
   },
   {
    "text": "Start now, not later.",

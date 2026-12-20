@@ -31,6 +31,12 @@
    "picture": "0.5% sign on a bank building, tiny coin drops"
   },
   {
+   "text": "That's fifty dollars a year on ten thousand dollars. Barely enough for dinner.",
+   "caps": "THAT'S *FIFTY* DOLLARS A|YEAR ON TEN THOUSAND DOLLARS.|BARELY ENOUGH FOR DINNER.",
+   "gap": 0.3,
+   "picture": "a $50 coin beside a dinner plate, 10,000 jar behind"
+  },
+  {
    "text": "That feels like free money for doing nothing. So you leave it there, year after year.",
    "caps": "THAT FEELS LIKE FREE|MONEY FOR DOING NOTHING.|SO YOU *LEAVE* IT THERE,|YEAR AFTER YEAR.",
    "gap": 0.3,
@@ -59,6 +65,12 @@
    "caps": "THAT'S OVER FOUR THOUSAND|DOLLARS MORE,|FOR *MOVING* THE MONEY ONCE.",
    "gap": 0.3,
    "picture": "gap fills white between the jars, an arrow moves coins across"
+  },
+  {
+   "text": "Same ten thousand dollars. One different rate. That's all.",
+   "caps": "SAME TEN THOUSAND DOLLARS.|ONE DIFFERENT *RATE*.|THAT'S ALL.",
+   "gap": 0.3,
+   "picture": "two identical jars, only the percent tags differ"
   },
   {
    "text": "After twenty years, the gap is bigger.",

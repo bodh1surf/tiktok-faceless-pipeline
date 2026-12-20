@@ -37,6 +37,12 @@
    "picture": "loan card: 30,000 · 6% on a desk"
   },
   {
+   "text": "Same person, same job, same bank. Only the number of years changes.",
+   "caps": "SAME PERSON,|SAME JOB,|SAME BANK.|ONLY THE NUMBER OF|*YEARS* CHANGES.",
+   "gap": 0.3,
+   "picture": "two identical pawns at identical desks, a year dial between them"
+  },
+  {
    "text": "Over ten years, the payment is about three hundred and thirty three dollars a month.",
    "caps": "OVER *TEN* YEARS,|THE PAYMENT IS ABOUT|THREE HUNDRED AND THIRTY|THREE DOLLARS A MONTH.",
    "gap": 0.3,
@@ -96,6 +102,12 @@
    "caps": "CHECK THE *TOTAL* COST|BEFORE THE MONTHLY PAYMENT,|EVERY TIME.",
    "gap": 0.3,
    "picture": "cursor circles TOTAL on a contract, MONTHLY greyed"
+  },
+  {
+   "text": "Ask your lender to show you both versions side by side.",
+   "caps": "ASK YOUR *LENDER* TO|SHOW YOU BOTH VERSIONS|SIDE BY SIDE.",
+   "gap": 0.3,
+   "picture": "two contract pages side by side, a pointing hand"
   },
   {
    "text": "Your loan term costs thousands. Choose it on purpose.",

@@ -31,6 +31,12 @@
    "picture": "tiny $5 coin on a grey table, grey pawns shrug"
   },
   {
+   "text": "It's small enough to ignore, which is exactly how it quietly adds up.",
+   "caps": "IT'S SMALL ENOUGH TO *IGNORE*,|WHICH IS EXACTLY HOW|IT QUIETLY ADDS UP.",
+   "gap": 0.3,
+   "picture": "a tiny coin on a table that grey pawns walk past, a counter slowly rising behind"
+  },
+  {
    "text": "But five dollars a day is eighteen hundred and twenty five dollars a year.",
    "caps": "BUT FIVE DOLLARS A|DAY IS *EIGHTEEN* HUNDRED|AND TWENTY FIVE DOLLARS|A YEAR.",
    "gap": 0.55,

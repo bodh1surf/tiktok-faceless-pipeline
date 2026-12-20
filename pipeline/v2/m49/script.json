@@ -31,6 +31,12 @@
    "picture": "visit counter 2 beside a monthly coin drain"
   },
   {
+   "text": "It renews automatically, so you never have to decide to keep paying.",
+   "caps": "IT RENEWS *AUTOMATICALLY*,|SO YOU NEVER HAVE|TO DECIDE TO KEEP PAYING.",
+   "gap": 0.3,
+   "picture": "a circular arrow on the membership card ticking each month"
+  },
+  {
    "text": "And that's fine. You meant to go. We all mean to.",
    "caps": "AND THAT'S FINE.|YOU *MEANT* TO GO.|WE ALL MEAN TO.",
    "gap": 0.3,
@@ -96,6 +102,12 @@
    "caps": "SO CHECK YOUR BANK APP.|*CANCEL* WHAT YOU DON'T USE.",
    "gap": 0.3,
    "picture": "bank app list, YOU taps ✕ on one line"
+  },
+  {
+   "text": "Look for anything that repeats, and ask yourself when you last used it.",
+   "caps": "LOOK FOR ANYTHING THAT *REPEATS*,|AND ASK YOURSELF WHEN|YOU LAST USED IT.",
+   "gap": 0.3,
+   "picture": "bank list with repeating lines highlighted, a ? bubble on each"
   },
   {
    "text": "And if you do use it, go. Make the forty dollars earn its place.",

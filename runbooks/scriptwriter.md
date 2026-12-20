@@ -5,7 +5,7 @@ Read first, every time: this file, `scripts/WRITING-RULES.md`, `analytics/RULES-
 Reply to the Boss/Video Maker in ONE short message with ids + paths. Never paste scripts in chat.
 
 ## 0. Pick the type (do this first)
-- Money explainer: **185-200 words**, 63-70 s (voiced runs ~2.9 words/s: 171 words came out at only 58-60 s). Must be >60 s (Creator Rewards). At least 1 in 3 scripts is one.
+- Money explainer: **192-205 words**, 64-72 s (voiced runs ~2.9 words/s: 171 words came out at only 58-60 s). Must be >60 s (Creator Rewards). At least 1 in 3 scripts is one.
 - Growth/story: **125-140 words**, 40-48 s (105-114 words came out under 35 s).
 - No new "same salary two choices" splits, no 2027/new-year hype, no "would you take the deal", no swearing. Timeless only: no dates, years, holidays, seasons.
 - Next free id: look in `pipeline/v2/` for the highest `mNN` and add 1 (e.g. after m32 -> m33). Never reuse an id. Never repeat a topic: run `grep -ril "<keyword>" pipeline/v2/*/script.json` and check titles with `python3 -c` on each script; pick a different topic if it exists.

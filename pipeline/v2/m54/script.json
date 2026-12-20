@@ -61,6 +61,12 @@
    "picture": "year calendar, 2,500 coin stack"
   },
   {
+   "text": "That's like a small extra paycheck, just for packing a sandwich.",
+   "caps": "THAT'S LIKE A SMALL|EXTRA *PAYCHECK*,|JUST FOR PACKING A SANDWICH.",
+   "gap": 0.3,
+   "picture": "a mini paycheck appears above a lunch bag"
+  },
+  {
    "text": "At seven percent, after ten years, it's about thirty four thousand five hundred.",
    "caps": "AT SEVEN PERCENT,|AFTER TEN YEARS,|IT'S ABOUT *THIRTY* FOUR|THOUSAND FIVE HUNDRED.",
    "gap": 0.4,
@@ -83,6 +89,12 @@
    "caps": "THE LUNCH ISN'T THE PROBLEM.|SPENDING WITHOUT EVER DOING|THE *MATHS* IS.",
    "gap": 0.3,
    "picture": "calculator with a ✕ crossed out, then it lights"
+  },
+  {
+   "text": "Awareness is worth more than willpower here. Know the number, and the choice gets easy.",
+   "caps": "*AWARENESS* IS WORTH MORE|THAN WILLPOWER HERE.|KNOW THE NUMBER,|AND THE CHOICE GETS EASY.",
+   "gap": 0.3,
+   "picture": "an eye icon over a calculator showing 3,750"
   },
   {
    "text": "Small spending leaks sink big plans.",

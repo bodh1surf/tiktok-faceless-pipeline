@@ -37,6 +37,12 @@
    "picture": "a slice cut from a pie of fun icons"
   },
   {
+   "text": "So people wait until they earn more, and then spend that too.",
+   "caps": "SO PEOPLE *WAIT* UNTIL|THEY EARN MORE,|AND THEN SPEND THAT TOO.",
+   "gap": 0.3,
+   "picture": "a salary arrow rising, the spending arrow rising right behind it"
+  },
+  {
    "text": "And that's fine. Money is for living, not just for numbers.",
    "caps": "AND THAT'S FINE.|MONEY IS FOR LIVING,|NOT JUST FOR *NUMBERS*.",
    "gap": 0.3,
@@ -108,6 +114,12 @@
    "caps": "YOU CAN'T SPEND WHAT|YOU *NEVER* SEE.",
    "gap": 0.3,
    "picture": "coin disappears into the jar behind a curtain"
+  },
+  {
+   "text": "Automatic beats motivated, every single time.",
+   "caps": "*AUTOMATIC* BEATS MOTIVATED,|EVERY SINGLE TIME.",
+   "gap": 0.3,
+   "picture": "an auto-arrow beats a tired pawn in a race"
   },
   {
    "text": "Save ten percent. Always.",

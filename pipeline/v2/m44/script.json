@@ -61,6 +61,12 @@
    "picture": "drawer opens, same 50,000 inside"
   },
   {
+   "text": "The number on the screen hasn't moved, so it feels completely safe.",
+   "caps": "THE NUMBER ON THE|SCREEN HASN'T MOVED,|SO IT FEELS COMPLETELY *SAFE*.",
+   "gap": 0.3,
+   "picture": "a phone screen balance frozen at 50,000 with a green tick"
+  },
+  {
    "text": "But prices are almost double what they were.",
    "caps": "BUT PRICES ARE ALMOST|*DOUBLE* WHAT THEY WERE.",
    "gap": 0.4,
@@ -90,6 +96,12 @@
    "caps": "SO YOUR SAVINGS NEED|TO GROW *FASTER* THAN|PRICES DO.",
    "gap": 0.3,
    "picture": "two lines race: PRICES slower, YOUR MONEY rising above it"
+  },
+  {
+   "text": "Cash is great for emergencies, but terrible for the long run.",
+   "caps": "CASH IS GREAT FOR *EMERGENCIES*,|BUT TERRIBLE FOR THE|LONG RUN.",
+   "gap": 0.3,
+   "picture": "a small emergency kit icon next to a long timeline with a shrinking stack"
   },
   {
    "text": "That's why people invest, even a small amount, even in boring index funds.",

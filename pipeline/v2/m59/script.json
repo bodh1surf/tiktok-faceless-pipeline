@@ -31,6 +31,12 @@
    "picture": "salary card 50,000 and a 40 H/WEEK clock"
   },
   {
+   "text": "That's two thousand and eighty working hours, if you take no time off.",
+   "caps": "THAT'S TWO *THOUSAND* AND|EIGHTY WORKING HOURS,|IF YOU TAKE NO|TIME OFF.",
+   "gap": 0.3,
+   "picture": "a year calendar with 2,080 hour ticks filling"
+  },
+  {
    "text": "That works out at about twenty four dollars an hour. Not bad.",
    "caps": "THAT WORKS OUT AT|ABOUT *TWENTY* FOUR DOLLARS|AN HOUR.|NOT BAD.",
    "gap": 0.3,
@@ -96,6 +102,12 @@
    "caps": "SO BEFORE YOU BUY SOMETHING,|*DIVIDE* THE PRICE BY|YOUR REAL HOURLY PAY.",
    "gap": 0.3,
    "picture": "price tag ÷ $16 = hours"
+  },
+  {
+   "text": "Do it once, and you'll never see a price tag the same way again.",
+   "caps": "DO IT *ONCE*,|AND YOU'LL NEVER SEE|A PRICE TAG THE|SAME WAY AGAIN.",
+   "gap": 0.3,
+   "picture": "a price tag turns into a clock when YOU looks at it"
   },
   {
    "text": "A hundred and sixty dollar pair of shoes is ten hours of your life.",

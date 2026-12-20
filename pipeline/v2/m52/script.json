@@ -13,8 +13,8 @@
  "facts": "Opinion/motivation, no statistics.",
  "lines": [
   {
-   "text": "Your future self is watching.",
-   "caps": "YOUR *FUTURE* SELF IS WATCHING.",
+   "text": "Future you is watching.",
+   "caps": "FUTURE *YOU* IS WATCHING.",
    "gap": 0.55,
    "picture": "frame 0: cyan YOU in the foreground, a larger faint older YOU watching from behind a glass pane with a ? ring; pop 0.4 s glass flashes, 1.2 s ring"
   },

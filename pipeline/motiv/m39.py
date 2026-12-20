@@ -79,10 +79,11 @@ def s6(t):
     pawn(480, FLOOR, 330, 'you', 1)
     n = 1 + int(5 * seg(t, S(6), E(6) - 0.4))
     for i in range(5):
-        k, a = pop(t, ty - 1.0 + 0.5 * i)
+        k, a = pop(t, S(6) + 0.1 + 0.45 * i)
         with at(900 + 160 * i, FLOOR - 70 * i - 80, k):
             card(900 + 160 * i, FLOOR - 70 * i - 80, 140, 130, a); text(f'Y{i + 1}', 900 + 160 * i, FLOOR - 70 * i - 80, 40, BLUE_L if i < n else GREY, a, 0.1)
-    pill('SAME TASK', 700, 250, t, td - 0.1, 28, WHITE)
+    k0, a0 = pop(t, S(6) + 0.05)
+    with at(700, 330, 1.2 * k0): card(700, 330, 300, 120, a0); text('SAME TASK', 700, 330, 40, WHITE, a0, 0.12)
 
 def s7(t):
     tu = wt(7, 'unstoppable')
@@ -137,6 +138,7 @@ def s12(t):
     dumbbell2(560, 330 - 60 * seg(t, S(12), S(12) + 0.6), 1.0, 1.3)
     genius(1250, h=300, a=0.5)
     ring(560, FLOOR - 170, 200, t, tb)
+    stamp('ALWAYS', 1250, 330, t, tb - 0.1, BLUE_L, 70)
 
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12]
 register(SCENES)

@@ -13,7 +13,7 @@ def jar2(x, y, fill, a=1.0, s=1.0, col=BLUE_L, lab='$'):
         if lab: text(lab, x, y + 20, 40 if len(lab) <= 4 else 30, WHITE, a, 0.04)
 
 def stack(x, n, a=1.0, k=1.0, lab=''):
-    with at(x, FLOOR, 2.0 * k):
+    with at(x, FLOOR, 1.7 * min(k, 1.0)):
         coin_stack(x, FLOOR, n, a)
     if lab: text(lab, x, FLOOR + 110, 52, WHITE, a, 0.12, glow=True)
 
@@ -69,15 +69,16 @@ def s5(t):
 def s6(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(6) + 0.05)
-    laptopbig(800, 440, a, 1.4 * k)
+    laptopbig(750, 440, a, 2.0 * min(k, 1.0))
+    jar2(1350, 430, 1.0, a, 1.1 * k, BLUE_L, '$10,000')
     k2, a2 = pop(t, wt(6, 'four'))
-    with at(1400, 440, 1.8 * k2): text('4%', 1400, 440, 130, BLUE_L, a2, 0.1, glow=True)
-    pill('ONLINE SAVINGS', 1400, 640, t, wt(6, 'online'), 30, BLUE_L, glow=True)
+    with at(1600, 440, 1.8 * k2): text('4%', 1600, 440, 130, BLUE_L, a2, 0.1, glow=True)
+    pill('ONLINE SAVINGS', 1600, 640, t, wt(6, 'online'), 30, BLUE_L, glow=True)
 
 def s7(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(7) + 0.05)
-    with at(750, 300, 1.3 * k): calendar(750, 300, '10 YRS', a)
+    with at(700, 420, 1.3): calendar(700, 420, '10 YRS', a)
     stack(1050, 8, a, k, '$10,511')
     k2, a2 = pop(t, wt(7, 'fourteen') - 0.4)
     stack(1600, 12, a2, k2, '$14,802')

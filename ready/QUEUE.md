@@ -53,3 +53,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 65 | m56 | You are what you repeat | Thu 14 Jan 2027 23:00 (2nd slot; m55 at 17:00) | Solas - Jamie Duffy (-20 dB) | READY | `ready/065-m56-you-are-what-you-repeat/POST.md` |
 | 66 | m57 | Sleep is your edge | Fri 15 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/066-m57-sleep-is-your-edge/POST.md` |
 | 67 | m61 | Protect your mornings | Fri 15 Jan 2027 23:00 (2nd slot; m57 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/067-m61-protect-your-mornings/POST.md` |
+| 68 | m60 | Stop comparing your beginning | Sat 16 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/068-m60-stop-comparing-beginning/POST.md` |

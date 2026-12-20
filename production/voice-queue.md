@@ -69,3 +69,8 @@ Voices: motiv look = Andrew +14% (as m01-m09, owner-approved look); all other fo
 | m70 | pipeline/v2/m70/script.json | as script.json | QUEUED |
 | m71 | pipeline/v2/m71/script.json | as script.json | QUEUED |
 | m72 | pipeline/v2/m72/script.json | as script.json | QUEUED |
+| m73 | pipeline/v2/m73/script.json | as script.json | QUEUED |
+| m74 | pipeline/v2/m74/script.json | as script.json | QUEUED |
+| m75 | pipeline/v2/m75/script.json | as script.json | QUEUED |
+| m76 | pipeline/v2/m76/script.json | as script.json | QUEUED |
+| m77 | pipeline/v2/m77/script.json | as script.json | QUEUED |

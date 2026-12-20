@@ -1,0 +1,95 @@
+{
+ "id": "m73",
+ "title": "Silence is a skill",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "How to stay calm in any argument: silence is a skill. #silence #selfcontrol #mindset #discipline #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Silence is a skill.",
+   "caps": "*SILENCE* IS A SKILL.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU calm with a finger on lips while grey pawns shout speech bubbles at him, ? ring; pop 0.4 s bubbles flare, 1.2 s ring"
+  },
+  {
+   "text": "Most people can't sit through a pause without filling it.",
+   "caps": "MOST PEOPLE CAN'T SIT|THROUGH A *PAUSE* WITHOUT|FILLING IT.",
+   "gap": 0.3,
+   "picture": "a gap in a timeline, grey pawns rushing to plug it"
+  },
+  {
+   "text": "They explain, defend, overshare, and say things they can't take back.",
+   "caps": "THEY EXPLAIN, DEFEND, *OVERSHARE*,|AND SAY THINGS THEY|CAN'T TAKE BACK.",
+   "gap": 0.3,
+   "picture": "words spill from a pawn like water from a cup"
+  },
+  {
+   "text": "And that's fine. Talking feels like control.",
+   "caps": "AND THAT'S FINE.|TALKING FEELS LIKE *CONTROL*.",
+   "gap": 0.3,
+   "picture": "a microphone icon, tag THAT'S FINE"
+  },
+  {
+   "text": "But the quiet person in the room usually holds the most power.",
+   "caps": "BUT THE QUIET PERSON|IN THE ROOM USUALLY|HOLDS THE MOST *POWER*.",
+   "gap": 0.3,
+   "picture": "a glowing crown above the one silent figure"
+  },
+  {
+   "text": "They listen longer. They notice more. They choose their words.",
+   "caps": "THEY LISTEN LONGER.|THEY *NOTICE* MORE.|THEY CHOOSE THEIR WORDS.",
+   "gap": 0.3,
+   "picture": "an eye, an ear, then a single chosen bubble"
+  },
+  {
+   "text": "When someone insults you, a reply gives them what they wanted.",
+   "caps": "WHEN SOMEONE *INSULTS* YOU,|A REPLY GIVES THEM|WHAT THEY WANTED.",
+   "gap": 0.3,
+   "picture": "a dart bounces off YOU, a reply bubble catches it"
+  },
+  {
+   "text": "Silence gives them nothing to hold on to, and that stings more.",
+   "caps": "SILENCE GIVES THEM *NOTHING*|TO HOLD ON TO,|AND THAT STINGS MORE.",
+   "gap": 0.3,
+   "picture": "an empty hand grabbing at air"
+  },
+  {
+   "text": "Before you answer, count to three. Ask if it needs to be said.",
+   "caps": "BEFORE YOU ANSWER,|COUNT TO *THREE*.|ASK IF IT NEEDS|TO BE SAID.",
+   "gap": 0.3,
+   "picture": "a 3-2-1 countdown beside a gate with a question mark"
+  },
+  {
+   "text": "Every word you don't say is one you'll never regret.",
+   "caps": "EVERY WORD YOU DON'T|SAY IS ONE YOU'LL|NEVER *REGRET*.",
+   "gap": 0.55,
+   "picture": "a trash bin full of crumpled bubbles",
+   "punch": true
+  },
+  {
+   "text": "Calm people aren't empty. They've simply learned to wait a little longer.",
+   "caps": "CALM PEOPLE AREN'T EMPTY.|THEY'VE SIMPLY LEARNED TO|*WAIT* A LITTLE LONGER.",
+   "gap": 0.3,
+   "picture": "a kettle on slow heat, steam rising gently"
+  },
+  {
+   "text": "Use fewer words, and the ones you use start to matter.",
+   "caps": "USE FEWER WORDS,|AND THE ONES YOU|USE START TO *MATTER*.",
+   "gap": 0.3,
+   "picture": "one bold bubble among faded ones"
+  },
+  {
+   "text": "Silence is a skill. Practice it today.",
+   "caps": "SILENCE IS A SKILL.|*PRACTICE* IT TODAY.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU calm among the shouting pawns, bubbles fading, ring"
+  }
+ ]
+}

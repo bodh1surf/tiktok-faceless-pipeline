@@ -1,0 +1,95 @@
+{
+ "id": "m75",
+ "title": "Worry less, move more",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "How to stop overthinking: worry less, move more. #overthinking #anxiety #action #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Worry less, move more.",
+   "caps": "*WORRY* LESS,|*MOVE* MORE.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU on a spinning hamster wheel of swirling thoughts with a ? ring; pop 0.4 s wheel spins, 1.2 s ring"
+  },
+  {
+   "text": "Your mind can run a hundred futures before breakfast.",
+   "caps": "YOUR MIND CAN RUN|A HUNDRED *FUTURES* BEFORE BREAKFAST.",
+   "gap": 0.3,
+   "picture": "a hundred little tabs open above YOU's head"
+  },
+  {
+   "text": "What if it fails? What if they laugh? What if I'm not ready?",
+   "caps": "WHAT IF IT FAILS?|WHAT IF THEY LAUGH?|WHAT IF I'M NOT *READY*?",
+   "gap": 0.3,
+   "picture": "three grey bubbles circle around YOU"
+  },
+  {
+   "text": "And that's fine. Worry is your brain trying to protect you.",
+   "caps": "AND THAT'S FINE.|WORRY IS YOUR BRAIN|TRYING TO *PROTECT* YOU.",
+   "gap": 0.3,
+   "picture": "a tiny shield held by a brain, tag THAT'S FINE"
+  },
+  {
+   "text": "But thinking about a problem isn't the same as solving it.",
+   "caps": "BUT THINKING ABOUT A|PROBLEM ISN'T THE SAME|AS *SOLVING* IT.",
+   "gap": 0.3,
+   "picture": "a thought cloud next to a wrench, wrench glowing"
+  },
+  {
+   "text": "You can spend all night rehearsing a disaster that never arrives.",
+   "caps": "YOU CAN SPEND ALL|NIGHT *REHEARSING* A DISASTER|THAT NEVER ARRIVES.",
+   "gap": 0.3,
+   "picture": "an empty stage with a huge crowd and no show"
+  },
+  {
+   "text": "Action is the cure. Even a small step shrinks the fear.",
+   "caps": "ACTION IS THE *CURE*.|EVEN A SMALL STEP|SHRINKS THE FEAR.",
+   "gap": 0.3,
+   "picture": "a footprint appears and a storm cloud shrinks"
+  },
+  {
+   "text": "Write the email. Make the call. Take a walk. Do the first ten minutes.",
+   "caps": "WRITE THE *EMAIL*.|MAKE THE CALL.|TAKE A WALK.|DO THE FIRST TEN MINUTES.",
+   "gap": 0.3,
+   "picture": "four icons pop: envelope, phone, shoes, clock"
+  },
+  {
+   "text": "The worry that felt enormous becomes a to-do item.",
+   "caps": "THE WORRY THAT FELT|*ENORMOUS* BECOMES A TO-DO ITEM.",
+   "gap": 0.3,
+   "picture": "a giant monster turns into a checklist box"
+  },
+  {
+   "text": "You don't think your way out. You move your way out.",
+   "caps": "YOU DON'T THINK YOUR|WAY OUT.|YOU *MOVE* YOUR WAY OUT.",
+   "gap": 0.55,
+   "picture": "YOU steps off the wheel onto a road",
+   "punch": true
+  },
+  {
+   "text": "Be brave enough to be a little bit wrong.",
+   "caps": "BE BRAVE ENOUGH TO|BE A LITTLE BIT *WRONG*.",
+   "gap": 0.3,
+   "picture": "a small crooked first step still moves forward"
+  },
+  {
+   "text": "Because motion corrects mistakes, and stillness only collects them.",
+   "caps": "BECAUSE *MOTION* CORRECTS MISTAKES,|AND STILLNESS ONLY COLLECTS THEM.",
+   "gap": 0.3,
+   "picture": "a rolling ball straightens its path, a still ball gathers dust"
+  },
+  {
+   "text": "Worry less, move more. Take one step now.",
+   "caps": "WORRY LESS,|MOVE MORE.|TAKE ONE *STEP* NOW.",
+   "gap": 0.15,
+   "picture": "back to the opening: the wheel stops, YOU walks off, ring"
+  }
+ ]
+}

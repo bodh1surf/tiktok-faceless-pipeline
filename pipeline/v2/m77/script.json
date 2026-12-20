@@ -1,0 +1,95 @@
+{
+ "id": "m77",
+ "title": "Finish what you start",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "S0N6F0RMYD34TH - Fatal Slowed (STAKILLAZ & DISGRACEMODE)",
+ "backup": "Destroy it All / YUJI! (Slowed) (Ryutqc & NORWXXD REAPER & SMAIL)",
+ "caption": "How to build discipline: finish what you start. #discipline #finishwhatyoustart #mindset #success #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Finish what you start.",
+   "caps": "*FINISH* WHAT YOU START.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU beside a graveyard of half-built projects with a ? ring; pop 0.4 s one tombstone glows, 1.2 s ring"
+  },
+  {
+   "text": "Your drive is full of unfinished things.",
+   "caps": "YOUR DRIVE IS FULL|OF *UNFINISHED* THINGS.",
+   "gap": 0.3,
+   "picture": "a folder icon bulging with unfinished files"
+  },
+  {
+   "text": "An app idea. A workout plan. A book at chapter two.",
+   "caps": "AN APP IDEA.|A WORKOUT PLAN.|A BOOK AT *CHAPTER* TWO.",
+   "gap": 0.3,
+   "picture": "three icons each stuck at a partial bar"
+  },
+  {
+   "text": "And that's fine. Starting feels exciting. Finishing feels like work.",
+   "caps": "AND THAT'S FINE.|STARTING FEELS *EXCITING*.|FINISHING FEELS LIKE WORK.",
+   "gap": 0.3,
+   "picture": "a rocket launch, then a long plain road, tag THAT'S FINE"
+  },
+  {
+   "text": "But starting teaches you nothing about winning.",
+   "caps": "BUT STARTING TEACHES YOU|NOTHING ABOUT *WINNING*.",
+   "gap": 0.3,
+   "picture": "a starting line with no finish line in sight"
+  },
+  {
+   "text": "Finishing is where the lessons, the proof, and the money live.",
+   "caps": "FINISHING IS WHERE THE LESSONS,|THE *PROOF*,|AND THE MONEY LIVE.",
+   "gap": 0.3,
+   "picture": "a finish flag with coins and a trophy behind it"
+  },
+  {
+   "text": "An average project that ships beats a perfect one that doesn't.",
+   "caps": "AN AVERAGE PROJECT THAT|*SHIPS* BEATS A PERFECT|ONE THAT DOESN'T.",
+   "gap": 0.3,
+   "picture": "a plain box leaves on a truck, a golden box stays on the shelf"
+  },
+  {
+   "text": "So pick one unfinished thing and make it done, not perfect.",
+   "caps": "SO PICK ONE UNFINISHED|THING AND MAKE IT *DONE*,|NOT PERFECT.",
+   "gap": 0.3,
+   "picture": "a checkbox ticks on a rough sketch"
+  },
+  {
+   "text": "Shrink it until it fits inside a single week. Then block the time.",
+   "caps": "SHRINK IT UNTIL IT|FITS INSIDE A SINGLE *WEEK*.|THEN BLOCK THE TIME.",
+   "gap": 0.3,
+   "picture": "a huge task cut to a seven-day bar"
+  },
+  {
+   "text": "Every finished thing adds to your proof that you follow through.",
+   "caps": "EVERY FINISHED THING ADDS|TO YOUR PROOF THAT|YOU *FOLLOW* THROUGH.",
+   "gap": 0.55,
+   "picture": "a stack of finished boxes rising",
+   "punch": true
+  },
+  {
+   "text": "That proof changes how you walk into every single room.",
+   "caps": "THAT PROOF CHANGES HOW|YOU WALK INTO EVERY|SINGLE *ROOM*.",
+   "gap": 0.3,
+   "picture": "YOU walks taller, a glow behind him"
+  },
+  {
+   "text": "Finish the thing, and then you earn the right to start another.",
+   "caps": "FINISH THE THING,|AND THEN YOU *EARN*|THE RIGHT TO START ANOTHER.",
+   "gap": 0.3,
+   "picture": "a gate unlocks with a finished key"
+  },
+  {
+   "text": "Finish what you start. Begin with the one nearest the end.",
+   "caps": "FINISH WHAT YOU START.|BEGIN WITH THE ONE|*NEAREST* THE END.",
+   "gap": 0.15,
+   "picture": "back to the opening: one tombstone becomes a green flag, ring"
+  }
+ ]
+}

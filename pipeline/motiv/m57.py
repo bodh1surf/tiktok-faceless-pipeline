@@ -64,10 +64,10 @@ def s4(t):
     pawn(300, FLOOR, 280, 'grey', 1)
     for i, w in enumerate(('think', 'decide', 'eat')):
         k, a = pop(t, S(4) + 0.1 + 0.9 * i) if False else pop(t, wt(4, w) - 0.3)
-        x = 760 + 420 * i
+        x = 700 + 380 * i
         if i == 0: brain(x, 440, a, 1.5 * k, GREY)
         elif i == 1: fork(x, 470, a, 1.6 * k)
-        else: plate(x, 480, a, 1.8 * k)
+        else: plate(x, 480, a, 1.4 * k)
         xmark(x, 440, 120, 120, seg(t, wt(4, w), wt(4, w) + 0.4))
 
 def s5(t):

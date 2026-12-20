@@ -46,3 +46,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 58 | m46 | Do it tired | Mon 11 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/058-m46-do-it-tired/POST.md` |
 | 59 | m47 | Open a book tonight | Mon 11 Jan 2027 23:00 (2nd slot; m46 at 17:00) | Solas - Jamie Duffy (-20 dB) | READY | `ready/059-m47-open-a-book/POST.md` |
 | 60 | m38 | Free money you're ignoring | Tue 12 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/060-m38-free-money-401k-match/POST.md` |
+| 61 | m50 | You're allowed to start over | Tue 12 Jan 2027 23:00 (2nd slot; m38 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/061-m50-allowed-to-start-over/POST.md` |

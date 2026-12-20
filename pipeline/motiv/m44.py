@@ -116,12 +116,12 @@ def s10(t):
     stack(800, 10, a, k, '$50,000')
     k2, a2 = pop(t, wt(10, 'twenty') - 0.3)
     arrow(1050, 1250, 430, a2)
-    stack(1550, 5, a2, k2, '$28,000')
+    stack(1550, 5, a2, k2, '~$28,000')
 
 def s11(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(11) + 0.05)
-    stack(1000, 5, a, k, '-44%') if False else jar2(1000, 430, 0.5, a, 1.5 * k, RED, '-44%')
+    stack(1000, 5, a, k, '~-44%') if False else jar2(1000, 430, 0.5, a, 1.5 * k, RED, '~-44%')
     k2, a2 = pop(t, wt(11, 'half'))
     pill('NEARLY HALF', 1550, 450, t, wt(11, 'half'), 36, RED)
     xmark(1550, 560, 40, 40, 0)

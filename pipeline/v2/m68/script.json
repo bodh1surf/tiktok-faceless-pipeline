@@ -1,0 +1,95 @@
+{
+ "id": "m68",
+ "title": "Your standards are low",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "HOPUR - Slowed (cankick & NEVERLOSE)",
+ "backup": "two faced (purc)",
+ "caption": "Why you're not hitting your goals: your standards are low. #standards #discipline #mindset #selfimprovement #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Your standards are low.",
+   "caps": "YOUR *STANDARDS* ARE LOW.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU stepping over a very low bar on the floor marked STANDARD while a high star hangs far above, ? ring; pop 0.4 s bar glows, 1.2 s ring"
+  },
+  {
+   "text": "Not your goals. Your standards. The things you tolerate every day.",
+   "caps": "NOT YOUR GOALS.|YOUR STANDARDS.|THE THINGS YOU *TOLERATE*|EVERY DAY.",
+   "gap": 0.3,
+   "picture": "a goal star above, a daily floor of icons below"
+  },
+  {
+   "text": "You tolerate a messy schedule, a weak body, and a bank account that never grows.",
+   "caps": "YOU TOLERATE A MESSY *SCHEDULE*,|A WEAK BODY,|AND A BANK ACCOUNT|THAT NEVER GROWS.",
+   "gap": 0.3,
+   "picture": "three items sit under YOU: tangled calendar, thin arm, flat jar"
+  },
+  {
+   "text": "And that's fine. Nobody forced you to raise the bar.",
+   "caps": "AND THAT'S FINE.|NOBODY FORCED YOU TO|RAISE THE *BAR*.",
+   "gap": 0.3,
+   "picture": "a bar on the floor, tag THAT'S FINE"
+  },
+  {
+   "text": "But your goals are only as high as your daily minimum.",
+   "caps": "BUT YOUR GOALS ARE|ONLY AS HIGH AS|YOUR DAILY *MINIMUM*.",
+   "gap": 0.3,
+   "picture": "the star lowers to the height of the floor bar"
+  },
+  {
+   "text": "Dream of being fit while eating whatever's near? The minimum wins.",
+   "caps": "DREAM OF BEING FIT|WHILE *EATING* WHATEVER'S NEAR?|THE MINIMUM WINS.",
+   "gap": 0.3,
+   "picture": "a dumbbell dream bubble, a burger in YOU's hand"
+  },
+  {
+   "text": "Dream of being rich while spending whatever's left? The minimum wins.",
+   "caps": "DREAM OF BEING RICH|WHILE *SPENDING* WHATEVER'S LEFT?|THE MINIMUM WINS.",
+   "gap": 0.3,
+   "picture": "a gold bubble, an empty wallet in YOU's hand"
+  },
+  {
+   "text": "Raising your standards means tolerating less, not trying harder.",
+   "caps": "RAISING YOUR STANDARDS MEANS|*TOLERATING* LESS,|NOT TRYING HARDER.",
+   "gap": 0.3,
+   "picture": "a ✕ stamp over a tolerated icon as the bar rises"
+  },
+  {
+   "text": "Pick one thing you used to accept, and stop accepting it.",
+   "caps": "PICK ONE THING YOU|USED TO ACCEPT,|AND STOP *ACCEPTING* IT.",
+   "gap": 0.3,
+   "picture": "one icon flies off the floor"
+  },
+  {
+   "text": "You don't rise to your goals. You fall to your standards.",
+   "caps": "YOU DON'T RISE TO|YOUR GOALS.|YOU *FALL* TO YOUR STANDARDS.",
+   "gap": 0.55,
+   "picture": "YOU drops from the star to the bar",
+   "punch": true
+  },
+  {
+   "text": "Sleep by eleven. Move every day. Save before you spend.",
+   "caps": "*SLEEP* BY ELEVEN.|MOVE EVERY DAY.|SAVE BEFORE YOU SPEND.",
+   "gap": 0.3,
+   "picture": "three cards: moon, running shoe, jar"
+  },
+  {
+   "text": "None of it is dramatic. All of it is a decision.",
+   "caps": "NONE OF IT IS DRAMATIC.|ALL OF IT IS|A *DECISION*.",
+   "gap": 0.3,
+   "picture": "a small switch flips on"
+  },
+  {
+   "text": "Your standards are low. Raise them one notch.",
+   "caps": "YOUR STANDARDS ARE LOW.|RAISE THEM ONE *NOTCH*.",
+   "gap": 0.15,
+   "picture": "back to the opening: the bar rises one notch, YOU steps over it, ring"
+  }
+ ]
+}

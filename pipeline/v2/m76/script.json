@@ -1,0 +1,95 @@
+{
+ "id": "m76",
+ "title": "Calm is a superpower",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "How to stay calm under pressure: calm is a superpower. #calm #mindset #discipline #success #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Calm is a superpower.",
+   "caps": "*CALM* IS A SUPERPOWER.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU glowing still in a storm of swirling red arrows with a ? ring; pop 0.4 s storm spins, 1.2 s ring"
+  },
+  {
+   "text": "When everyone panics, the calm person sees the way out.",
+   "caps": "WHEN EVERYONE *PANICS*,|THE CALM PERSON SEES|THE WAY OUT.",
+   "gap": 0.3,
+   "picture": "grey pawns run in circles, YOU stands still pointing at an exit"
+  },
+  {
+   "text": "Pressure makes most people loud, fast, and careless.",
+   "caps": "PRESSURE MAKES MOST PEOPLE LOUD,|FAST, AND *CARELESS*.",
+   "gap": 0.3,
+   "picture": "three pawns sprint into a wall"
+  },
+  {
+   "text": "And that's fine. Panic is a normal reaction.",
+   "caps": "AND THAT'S FINE.|PANIC IS A *NORMAL* REACTION.",
+   "gap": 0.3,
+   "picture": "a heartbeat line spiking, tag THAT'S FINE"
+  },
+  {
+   "text": "But calm isn't something you're born with. It's something you train.",
+   "caps": "BUT CALM ISN'T SOMETHING|YOU'RE BORN WITH.|IT'S SOMETHING YOU *TRAIN*.",
+   "gap": 0.3,
+   "picture": "a dumbbell labelled CALM, a muscle bulging"
+  },
+  {
+   "text": "Breathe in for four seconds. Hold. Breathe out for six.",
+   "caps": "*BREATHE* IN FOR FOUR SECONDS.|HOLD.|*BREATHE* OUT FOR SIX.",
+   "gap": 0.3,
+   "picture": "a circle that grows and shrinks with a timer"
+  },
+  {
+   "text": "A slow breath tells your body that the danger is smaller than it feels.",
+   "caps": "A SLOW BREATH TELLS|YOUR BODY THAT THE|*DANGER* IS SMALLER THAN|IT FEELS.",
+   "gap": 0.3,
+   "picture": "a red alarm light dims to green"
+  },
+  {
+   "text": "Then ask one question: what is the next small move?",
+   "caps": "THEN ASK ONE QUESTION:|WHAT IS THE NEXT|SMALL *MOVE*?",
+   "gap": 0.3,
+   "picture": "a map with one glowing next step"
+  },
+  {
+   "text": "Not the whole mountain. Just the next step.",
+   "caps": "NOT THE WHOLE *MOUNTAIN*.|JUST THE NEXT STEP.",
+   "gap": 0.3,
+   "picture": "a giant mountain, one footprint lit"
+  },
+  {
+   "text": "The person who stays calm gets to make the best decision in the room.",
+   "caps": "THE PERSON WHO STAYS|CALM GETS TO MAKE|THE BEST *DECISION* IN|THE ROOM.",
+   "gap": 0.55,
+   "picture": "a single glowing hand picks the right card",
+   "punch": true
+  },
+  {
+   "text": "Stay calm often enough, and people start trusting you with big problems.",
+   "caps": "STAY CALM OFTEN ENOUGH,|AND PEOPLE START *TRUSTING*|YOU WITH BIG PROBLEMS.",
+   "gap": 0.3,
+   "picture": "pawns hand YOU a glowing key"
+  },
+  {
+   "text": "That's leadership. It starts with your own breathing, long before you speak.",
+   "caps": "THAT'S *LEADERSHIP*.|IT STARTS WITH YOUR|OWN BREATHING,|LONG BEFORE YOU SPEAK.",
+   "gap": 0.3,
+   "picture": "a crown settles above YOU's calm face"
+  },
+  {
+   "text": "Calm is a superpower. Train it on small days.",
+   "caps": "CALM IS A SUPERPOWER.|TRAIN IT ON *SMALL* DAYS.",
+   "gap": 0.15,
+   "picture": "back to the opening: the storm dies down, YOU still glowing, ring"
+  }
+ ]
+}

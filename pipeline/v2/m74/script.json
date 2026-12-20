@@ -1,0 +1,95 @@
+{
+ "id": "m74",
+ "title": "Cut one bad habit",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "How to change your life: cut one bad habit. #habits #selfimprovement #discipline #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Cut one bad habit.",
+   "caps": "*CUT* ONE BAD HABIT.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding scissors beside a chain of habit links with a ? ring; pop 0.4 s one link glows red, 1.2 s ring"
+  },
+  {
+   "text": "You don't need a new life. You need one fewer bad habit.",
+   "caps": "YOU DON'T NEED A|NEW LIFE.|YOU NEED ONE *FEWER*|BAD HABIT.",
+   "gap": 0.3,
+   "picture": "a long list shrinks to a single item"
+  },
+  {
+   "text": "Scrolling in bed. Snacking when bored. Snoozing the alarm.",
+   "caps": "SCROLLING IN BED.|SNACKING WHEN BORED.|*SNOOZING* THE ALARM.",
+   "gap": 0.3,
+   "picture": "phone, bag of chips, alarm clock each pulsing"
+  },
+  {
+   "text": "And that's fine. Habits feel like part of who you are.",
+   "caps": "AND THAT'S FINE.|HABITS FEEL LIKE PART|OF *WHO* YOU ARE.",
+   "gap": 0.3,
+   "picture": "a self-portrait stamped with a habit icon, tag THAT'S FINE"
+  },
+  {
+   "text": "But a habit is just a vote for the person you're becoming.",
+   "caps": "BUT A HABIT IS|JUST A *VOTE* FOR|THE PERSON YOU'RE BECOMING.",
+   "gap": 0.3,
+   "picture": "a ballot box filling with ticks"
+  },
+  {
+   "text": "Every night you scroll, you vote for tired. Every snooze, you vote for late.",
+   "caps": "EVERY NIGHT YOU SCROLL,|YOU VOTE FOR *TIRED*.|EVERY SNOOZE,|YOU VOTE FOR LATE.",
+   "gap": 0.3,
+   "picture": "two ballots drop in the wrong box"
+  },
+  {
+   "text": "You can't fix everything at once. That's why people quit by Friday.",
+   "caps": "YOU CAN'T FIX EVERYTHING|AT ONCE.|THAT'S WHY PEOPLE QUIT|BY *FRIDAY*.",
+   "gap": 0.3,
+   "picture": "a giant to-do list collapsing on YOU"
+  },
+  {
+   "text": "So choose the one habit that drags down all the others.",
+   "caps": "SO CHOOSE THE ONE|HABIT THAT *DRAGS* DOWN|ALL THE OTHERS.",
+   "gap": 0.3,
+   "picture": "one heavy anchor tied to five small habit boats"
+  },
+  {
+   "text": "Remove it, not with willpower, but with distance.",
+   "caps": "REMOVE IT,|NOT WITH WILLPOWER,|BUT WITH *DISTANCE*.",
+   "gap": 0.3,
+   "picture": "the phone moves across the room"
+  },
+  {
+   "text": "Make the bad habit hard and the good habit easy.",
+   "caps": "MAKE THE BAD HABIT|HARD AND THE GOOD|HABIT *EASY*.",
+   "gap": 0.3,
+   "picture": "a long path to the chips, a short path to a book"
+  },
+  {
+   "text": "Small cut, big change. Your day reshapes itself around one empty space.",
+   "caps": "SMALL CUT,|BIG CHANGE.|YOUR DAY RESHAPES ITSELF|AROUND ONE EMPTY *SPACE*.",
+   "gap": 0.55,
+   "picture": "a gap in the chain lets light through",
+   "punch": true
+  },
+  {
+   "text": "Give it thirty days and see who you become.",
+   "caps": "GIVE IT *THIRTY* DAYS|AND SEE WHO YOU BECOME.",
+   "gap": 0.3,
+   "picture": "a thirty-day calendar filling with ticks"
+  },
+  {
+   "text": "Cut one bad habit. Then watch what grows in its place.",
+   "caps": "CUT ONE BAD HABIT.|THEN WATCH WHAT *GROWS*|IN ITS PLACE.",
+   "gap": 0.15,
+   "picture": "back to the opening: the cut link falls, a green sprout appears, ring"
+  }
+ ]
+}

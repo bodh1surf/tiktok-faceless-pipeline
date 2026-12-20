@@ -1,0 +1,101 @@
+{
+ "id": "m71",
+ "title": "Stop waiting for permission",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Destroy it All / YUJI! (Slowed) (Ryutqc & NORWXXD REAPER & SMAIL)",
+ "backup": "THE NIGHT - Slowed (nevermore)",
+ "caption": "How to take action without approval: stop waiting for permission. #permission #action #motivation #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Stop waiting for permission.",
+   "caps": "STOP WAITING FOR *PERMISSION*.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU at a closed gate with a sign GRANTED? and a clipboard-holding grey guard, ? ring; pop 0.4 s sign flips, 1.2 s ring"
+  },
+  {
+   "text": "Nobody is going to hand you a ticket that says, you may begin.",
+   "caps": "NOBODY IS GOING TO|HAND YOU A *TICKET*|THAT SAYS,|YOU MAY BEGIN.",
+   "gap": 0.3,
+   "picture": "a blank ticket slot spits nothing"
+  },
+  {
+   "text": "You wait for a sign. A job offer. A yes from somebody important.",
+   "caps": "YOU WAIT FOR A *SIGN*.|A JOB OFFER.|A YES FROM SOMEBODY IMPORTANT.",
+   "gap": 0.3,
+   "picture": "three signs: arrow, envelope, a VIP pawn, all pointing away"
+  },
+  {
+   "text": "And that's fine. Permission feels safer than risk.",
+   "caps": "AND THAT'S FINE.|PERMISSION FEELS *SAFER* THAN RISK.",
+   "gap": 0.3,
+   "picture": "a cozy stamp pad, tag THAT'S FINE"
+  },
+  {
+   "text": "But everyone you admire started without a yes.",
+   "caps": "BUT EVERYONE YOU *ADMIRE*|STARTED WITHOUT A YES.",
+   "gap": 0.3,
+   "picture": "a glowing podium pawn walking up a plain staircase alone"
+  },
+  {
+   "text": "They posted before the audience. Built before the funding.",
+   "caps": "THEY *POSTED* BEFORE THE AUDIENCE.|BUILT BEFORE THE FUNDING.",
+   "gap": 0.3,
+   "picture": "phone with a post and 0 views, a small workshop"
+  },
+  {
+   "text": "Wrote before the book deal. Trained before the sponsor.",
+   "caps": "WROTE BEFORE THE BOOK DEAL.|*TRAINED* BEFORE THE SPONSOR.",
+   "gap": 0.3,
+   "picture": "notebook, running shoes, empty sponsor banner"
+  },
+  {
+   "text": "While everyone else waited to be picked, they picked themselves.",
+   "caps": "WHILE EVERYONE ELSE WAITED|TO BE *PICKED*,|THEY *PICKED* THEMSELVES.",
+   "gap": 0.3,
+   "picture": "grey pawns in a lineup, one steps out and points at himself"
+  },
+  {
+   "text": "Permission isn't a gate. It's a story you tell yourself.",
+   "caps": "PERMISSION ISN'T A GATE.|IT'S A *STORY* YOU|TELL YOURSELF.",
+   "gap": 0.3,
+   "picture": "a gate drawn on paper, a pencil in YOU's hand"
+  },
+  {
+   "text": "The gate was never locked. You just never pushed it.",
+   "caps": "THE GATE WAS NEVER LOCKED.|YOU JUST NEVER *PUSHED* IT.",
+   "gap": 0.3,
+   "picture": "the gate swings open at a light push"
+  },
+  {
+   "text": "Nobody is coming to approve your life but you.",
+   "caps": "NOBODY IS COMING TO|*APPROVE* YOUR LIFE BUT YOU.",
+   "gap": 0.55,
+   "picture": "a giant APPROVED stamp lands in YOU's own hand",
+   "punch": true
+  },
+  {
+   "text": "So write the permission slip yourself, sign it, and put it in your pocket.",
+   "caps": "SO WRITE THE PERMISSION|*SLIP* YOURSELF,|SIGN IT,|AND PUT IT IN|YOUR POCKET.",
+   "gap": 0.3,
+   "picture": "YOU writes I'M ALLOWED on a slip and signs it"
+  },
+  {
+   "text": "I'm allowed to start. Today. Badly. Now go.",
+   "caps": "I'M ALLOWED TO START.|TODAY.|*BADLY*.|NOW GO.",
+   "gap": 0.3,
+   "picture": "YOU steps through the gate"
+  },
+  {
+   "text": "Stop waiting for permission. Push the gate.",
+   "caps": "STOP WAITING FOR PERMISSION.|PUSH THE *GATE*.",
+   "gap": 0.15,
+   "picture": "back to the opening: the sign now reads GRANTED, gate open, YOU walking through, ring"
+  }
+ ]
+}

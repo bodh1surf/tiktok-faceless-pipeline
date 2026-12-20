@@ -1,0 +1,89 @@
+{
+ "id": "m69",
+ "title": "Walk alone for a while",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "How to hear your own thoughts: walk alone for a while. #solitude #selfdiscovery #mindset #selfimprovement #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Walk alone for a while.",
+   "caps": "*WALK* ALONE FOR A WHILE.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU walking on a quiet path away from a crowd of speech bubbles with a ? ring; pop 0.4 s bubbles shrink, 1.2 s ring"
+  },
+  {
+   "text": "Not forever. Just long enough to hear what you actually think.",
+   "caps": "NOT FOREVER.|JUST LONG ENOUGH TO|HEAR WHAT YOU ACTUALLY *THINK*.",
+   "gap": 0.3,
+   "picture": "a thought bubble appears over YOU, empty then filling"
+  },
+  {
+   "text": "Everyone you know has an opinion on your life, whether you asked or not.",
+   "caps": "EVERYONE YOU KNOW HAS|AN *OPINION* ON YOUR LIFE,|WHETHER YOU ASKED OR NOT.",
+   "gap": 0.3,
+   "picture": "grey pawns each hold a bubble pointing at YOU"
+  },
+  {
+   "text": "Your friends, your family, your feed. They all have a version of you.",
+   "caps": "YOUR FRIENDS,|YOUR FAMILY,|YOUR *FEED*.|THEY ALL HAVE A|VERSION OF YOU.",
+   "gap": 0.3,
+   "picture": "three framed portraits of YOU, all slightly different"
+  },
+  {
+   "text": "And that's fine. It comes from love, mostly.",
+   "caps": "AND THAT'S FINE.|IT COMES FROM *LOVE*, MOSTLY.",
+   "gap": 0.3,
+   "picture": "small hearts, tag THAT'S FINE"
+  },
+  {
+   "text": "But when every voice is loud, yours is the one you can't hear.",
+   "caps": "BUT WHEN EVERY VOICE|IS *LOUD*,|YOURS IS THE ONE|YOU CAN'T HEAR.",
+   "gap": 0.3,
+   "picture": "sound waves drown a tiny waveform of YOU"
+  },
+  {
+   "text": "Go for a walk with no headphones. Cook alone. Sit with a notebook.",
+   "caps": "GO FOR A WALK|WITH NO HEADPHONES.|COOK ALONE.|SIT WITH A *NOTEBOOK*.",
+   "gap": 0.3,
+   "picture": "three icons: shoes, pan, notebook"
+  },
+  {
+   "text": "It feels lonely at first. That's the cost of hearing yourself.",
+   "caps": "IT FEELS *LONELY* AT FIRST.|THAT'S THE COST OF|HEARING YOURSELF.",
+   "gap": 0.3,
+   "picture": "a single streetlamp, YOU's shadow alone, a price tag"
+  },
+  {
+   "text": "What do you actually want? What are you pretending not to know?",
+   "caps": "WHAT DO YOU ACTUALLY WANT?|WHAT ARE YOU *PRETENDING*|NOT TO KNOW?",
+   "gap": 0.3,
+   "picture": "a mask held in YOU's hand, a ? above"
+  },
+  {
+   "text": "Solitude isn't loneliness. It's where your own life starts.",
+   "caps": "*SOLITUDE* ISN'T LONELINESS.|IT'S WHERE YOUR OWN|LIFE STARTS.",
+   "gap": 0.55,
+   "picture": "a glowing door opens in the quiet path",
+   "punch": true
+  },
+  {
+   "text": "You'll come back clearer, kinder, and harder to push around.",
+   "caps": "YOU'LL COME BACK *CLEARER*, KINDER,|AND HARDER TO PUSH AROUND.",
+   "gap": 0.3,
+   "picture": "YOU walks back brighter, the bubbles bounce off him"
+  },
+  {
+   "text": "Walk alone for a while. Then walk back with a plan.",
+   "caps": "WALK ALONE FOR A WHILE.|THEN WALK BACK WITH|A *PLAN*.",
+   "gap": 0.15,
+   "picture": "back to the opening: YOU returns to the crowd glowing with a plan card, ring"
+  }
+ ]
+}

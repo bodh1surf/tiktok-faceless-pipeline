@@ -1,0 +1,95 @@
+{
+ "id": "m72",
+ "title": "Respect your own word",
+ "style": "motivxmab look; growth (our own). Timeless.",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "How to build self-trust: respect your own word. #selftrust #discipline #confidence #mindset #fyp",
+ "facts": "Opinion/motivation, no statistics.",
+ "lines": [
+  {
+   "text": "Respect your own word.",
+   "caps": "*RESPECT* YOUR OWN WORD.",
+   "gap": 0.3,
+   "picture": "frame 0: cyan YOU holding a cracked promise scroll with a ✕ and a tiny trust meter at 10% beside him, ? ring; pop 0.4 s scroll cracks, 1.2 s ring"
+  },
+  {
+   "text": "Think about the last promise you broke to yourself.",
+   "caps": "THINK ABOUT THE LAST|*PROMISE* YOU BROKE TO YOURSELF.",
+   "gap": 0.3,
+   "picture": "a calendar page with a crossed-out plan"
+  },
+  {
+   "text": "Wake up at six. Skip dessert. Start the project Monday.",
+   "caps": "WAKE UP AT SIX.|SKIP *DESSERT*.|START THE PROJECT MONDAY.",
+   "gap": 0.3,
+   "picture": "alarm, cake, laptop each with a ✕"
+  },
+  {
+   "text": "And that's fine. It was only you who knew.",
+   "caps": "AND THAT'S FINE.|IT WAS ONLY YOU|WHO *KNEW*.",
+   "gap": 0.3,
+   "picture": "a keyhole with one eye, tag THAT'S FINE"
+  },
+  {
+   "text": "But every broken promise teaches you something dangerous.",
+   "caps": "BUT EVERY BROKEN PROMISE|TEACHES YOU SOMETHING *DANGEROUS*.",
+   "gap": 0.3,
+   "picture": "a red warning triangle on a scroll"
+  },
+  {
+   "text": "That your word doesn't count. That you can't be trusted.",
+   "caps": "THAT YOUR WORD DOESN'T COUNT.|THAT YOU CAN'T BE *TRUSTED*.",
+   "gap": 0.3,
+   "picture": "trust meter drops from 30% to 10%"
+  },
+  {
+   "text": "So when you say, this time I mean it, even you don't believe it.",
+   "caps": "SO WHEN YOU SAY,|THIS TIME I MEAN IT,|EVEN YOU DON'T *BELIEVE* IT.",
+   "gap": 0.3,
+   "picture": "YOU speaks, his own shadow shakes its head"
+  },
+  {
+   "text": "Confidence isn't a feeling. It's a record.",
+   "caps": "CONFIDENCE ISN'T A FEELING.|IT'S A *RECORD*.",
+   "gap": 0.3,
+   "picture": "a ledger with a long row of ticks"
+  },
+  {
+   "text": "A record of promises you made, and kept, when nobody was watching.",
+   "caps": "A RECORD OF PROMISES|YOU MADE,|AND KEPT,|WHEN NOBODY WAS *WATCHING*.",
+   "gap": 0.3,
+   "picture": "ticks appear one by one in an empty room"
+  },
+  {
+   "text": "Keep small promises, and you'll trust yourself with big ones.",
+   "caps": "KEEP SMALL PROMISES,|AND YOU'LL *TRUST* YOURSELF|WITH BIG ONES.",
+   "gap": 0.55,
+   "picture": "small scrolls stack into a tall glowing tower",
+   "punch": true
+  },
+  {
+   "text": "Make a promise so small you can't fail. Five push-ups. Five pages.",
+   "caps": "MAKE A PROMISE SO|*SMALL* YOU CAN'T FAIL.|FIVE PUSH-UPS.|FIVE PAGES.",
+   "gap": 0.3,
+   "picture": "two tiny scrolls: 5 PUSH-UPS, 5 PAGES"
+  },
+  {
+   "text": "Keep it tomorrow. Then again the day after, and the day after that.",
+   "caps": "KEEP IT *TOMORROW*.|THEN AGAIN THE DAY AFTER,|AND THE DAY AFTER THAT.",
+   "gap": 0.3,
+   "picture": "three calendar days tick in a row"
+  },
+  {
+   "text": "Respect your own word. It's the only one you'll always hear.",
+   "caps": "*RESPECT* YOUR OWN WORD.|IT'S THE ONLY ONE|YOU'LL ALWAYS HEAR.",
+   "gap": 0.15,
+   "picture": "back to the opening: the scroll mends, trust meter climbs to 100%, ring"
+  }
+ ]
+}

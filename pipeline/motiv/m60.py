@@ -24,6 +24,15 @@ def trophy(x, y, a=1.0, s=1.0):
         line([(x - 70, y - 90), (x + 70, y - 90), (x + 50, y + 10), (x - 50, y + 10)], BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.4), glow=True)
         line([(x, y + 10), (x, y + 70)], WHITE, a, 10); line([(x - 50, y + 70), (x + 50, y + 70)], WHITE, a, 10)
 
+def scales(x, y, a=1.0, s=1.0, tilt=0.0):
+    with at(x, y, s):
+        line([(x, y + 120), (x, y - 100)], WHITE, a, 10); line([(x - 70, y + 120), (x + 70, y + 120)], WHITE, a, 10)
+        lx, ly = x - 150, y - 100 - 40 * tilt; rx, ry = x + 150, y - 100 + 40 * tilt
+        line([(lx, ly), (rx, ry)], BLUE_L, a, 10, glow=True)
+        for px, py in ((lx, ly), (rx, ry)):
+            line([(px, py), (px - 60, py + 90), (px + 60, py + 90)], WHITE, a, 6)
+            line([(px - 70, py + 90), (px + 70, py + 90)], WHITE, a, 10)
+
 def s0(t):
     pawn(520, FLOOR, 330, 'you', 1)
     k, a = pop(t, 0.2)
@@ -53,10 +62,8 @@ def s2(t):
 def s3(t):
     pawn(420, FLOOR, 300, 'you', 1)
     pawn(1500, FLOOR, 300, 'grey', 1)
-    k, a = pop(t, S(3) + 0.1)
-    for i, x in enumerate((900, 1050)):
-        k, a = pop(t, S(3) + 0.1 + 0.4 * i)
-        tick(x, 440, 50 * k, a)
+    k, a = pop(t, S(3) + 0.02)
+    scales(960, 440, a, 1.8 * k, math.sin(t * 2.0) * 0.6)
 
 def s4(t):
     pawn(300, FLOOR, 270, 'you', 1)
@@ -89,7 +96,7 @@ def s7(t):
     pawn(520, FLOOR, 300, 'you', 1)
     pawn(1300, FLOOR, 300, 'grey', 1)
     k, a = pop(t, S(7) + 0.2)
-    with at(910, 470, 1.5 * k): text('=', 910, 470, 140, BLUE_L, a, 0.1, glow=True)
+    line([(780, 430), (1040, 430)], BLUE_L, a, 26, glow=True); line([(780, 520), (1040, 520)], BLUE_L, a, 26, glow=True)
     k2, a2 = pop(t, wt(7, 'ugly'))
     pill('UGLY', 910, 700, t, wt(7, 'ugly'), 34, GREY)
 
@@ -110,23 +117,23 @@ def s9(t):
     tm = wt(9, 'month')
     pawn(420, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(9) + 0.1)
-    calendar(900, 420, 'LAST MONTH', a * 0.8)
-    k2, a2 = pop(t, wt(9, 'you'))
+    with at(900, 420, 1.6): calendar(900, 420, 'LAST MONTH', a * 0.8)
+    k2, a2 = pop(t, S(9) + 0.3)
     pawn(1500, FLOOR, 300, 'you', a2)
     line([(1050, 500), (1350, 500)], BLUE_L, a2, 10); line([(1310, 460), (1360, 500), (1310, 540)], BLUE_L, a2, 10)
 
 def s10(t):
     pawn(420, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(10) + 0.1)
-    calendar(900, 420, 'YESTERDAY', a)
-    k2, a2 = pop(t, wt(10, 'highlight'))
+    with at(900, 420, 1.6): calendar(900, 420, 'YESTERDAY', a)
+    k2, a2 = pop(t, S(10) + 0.3)
     screen(1500, 420, a2 * 0.6, 1.3 * k2, GREY, '')
     xmark(1500, 420, 190, 130, seg(t, wt(10, 'highlight') + 0.2, wt(10, 'highlight') + 0.7))
 
 def s11(t):
     pawn(420, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(11) + 0.05)
-    calendar(900, 420, 'LAST MONTH', a * 0.8)
+    with at(900, 420, 1.6): calendar(900, 420, 'LAST MONTH', a * 0.8)
     for i in range(3):
         k1, a1 = pop(t, wt(11, 'better') + 0.1 * i)
         line([(1200 + 120 * i, FLOOR - 60 * i), (1320 + 120 * i, FLOOR - 60 * i), (1320 + 120 * i, FLOOR - 60 * (i + 1)), (1200 + 120 * i, FLOOR - 60 * (i + 1))], BLUE_L if i == 2 else WHITE, a1, 6, close=True, fill=((0.08, 0.14, 0.22), 1.0))

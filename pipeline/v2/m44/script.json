@@ -13,8 +13,8 @@
  "facts": "Illustrative: 3%/yr inflation. After 20 y prices x 1.03^20 = 1.806 (almost double). $50,000 / 1.806 = ~$27,684 of today's buying power (~$28,000), a loss of ~44% (nearly half). A $4 coffee x 1.806 = ~$7.22. Inflation varies by year and country; not advice.",
  "lines": [
   {
-   "text": "Your money is quietly shrinking.",
-   "caps": "YOUR MONEY IS *QUIETLY* SHRINKING.",
+   "text": "Your money is shrinking.",
+   "caps": "YOUR *MONEY* IS SHRINKING.",
    "gap": 0.3,
    "picture": "frame 0: cyan YOU holding a cash stack that is visibly shrinking with a down arrow and a ? ring; pop 0.4 s stack shrinks, 1.2 s ring"
   },

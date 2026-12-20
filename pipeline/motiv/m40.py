@@ -34,7 +34,13 @@ def s1(t):
 def s2(t):
     tf = wt(2, 'fine')
     pawn(560, FLOOR, 300, 'you', 1)
-    u = seg(t, S(2), S(2) + 1.0)
+    kp, ap = pop(t, S(2) + 0.05)
+    for i, x in enumerate((1000, 1250, 1500)):
+        pawn(x, FLOOR - 20 * abs(math.sin(t * 6 + i)), 240 * kp, 'grey', ap * 0.9)
+    for i in range(18):
+        cx = 900 + (i * 53) % 700; cy = 260 + (i * 37) % 200 + 20 * math.sin(t * 3 + i)
+        line([(cx, cy), (cx + 16, cy + 9)], [WHITE, BLUE_L, GREY][i % 3], ap, 9)
+    u = seg(t, S(2), S(2) + 1.0) * 0
     for i in range(14):
         a = 1 - u; ang = i * 0.45
         r = 40 + 330 * u
@@ -72,7 +78,7 @@ def s5(t):
     k, a = pop(t, tr - 0.1)
     with at(520, 250, 1.0): pill('SAME HABITS', 520, 720, t, tr - 0.1, 28, BLUE_L, glow=True)
     for i, x in enumerate((1000, 1250, 1500)):
-        k, a = pop(t, S(5) + 0.1 + 0.15 * i)
+        k, a = pop(t, S(5) - 0.1)
         with at(x, 400, k): card(x, 400, 170, 290, a); text('PARTY', x, 400, 28, GREY, a, 0.1)
     pill('HIGHLIGHTS', 1250, 580, t, th, 28, GREY)
 

@@ -92,11 +92,12 @@ def s6(t):
 
 def s7(t):
     tl = wt(7, 'leaves')
-    u = seg(t, tl - 0.2, E(7) - 0.1)
+    u = seg(t, tl - 0.2, E(7) - 0.7)
     pawn(1000 + 500 * seg(t, S(7), E(7)), FLOOR, 330, 'you', 1)
     fx = 420 - 600 * u
     pawn(fx + 4 * math.sin(t * 40) * (1 - u), FLOOR, 330, 'grey', 0.85 * (1 - 0.3 * u), hdx=-6)
     pill('FEAR', fx, 190, t, S(7) - 0.1, 30, GREY)
+    stamp('FEAR LEAVES', 1250, 420, t, tl - 0.1, BLUE_L, 56)
 
 def s8(t):
     tm = wt(8, 'minutes'); tz = wt(8, 'stops')

@@ -13,6 +13,9 @@ def genius(x, y=None, h=300, a=1.0):
 
 def podium(x, h, a=1.0, w=240, glow=False):
     line([(x - w / 2, FLOOR), (x - w / 2, FLOOR - h), (x + w / 2, FLOOR - h), (x + w / 2, FLOOR)], BLUE_L if glow else WHITE, a, 6, close=True, fill=((0.08, 0.12, 0.18), 1.0))
+    line([(x - w / 2 - 120, FLOOR), (x - w / 2 - 120, FLOOR - h * 0.6), (x - w / 2, FLOOR - h * 0.6)], WHITE, a, 5)
+    line([(x + w / 2 + 120, FLOOR), (x + w / 2 + 120, FLOOR - h * 0.4), (x + w / 2, FLOOR - h * 0.4)], WHITE, a, 5)
+    text('1', x, FLOOR - h / 2, 80, BLUE_L if glow else WHITE, a, 0.1, glow=glow)
 
 def dumbbell2(x, y, a=1.0, s=1.0):
     with at(x, y, s):
@@ -39,21 +42,27 @@ def s1(t):
     pill('TALENT', 520, 560, t, tt - 0.1, 30, WHITE)
 
 def s2(t):
-    tsm = wt(2, 'sometimes') if False else wt(2, 'feels'); ta = wt(2, 'anyway')
-    pawn(520, FLOOR, 300, 'you', 1)
-    door2(1000, 'TALENT', 0.7, lit=0.5 + 0.5 * math.sin(t * 5) * seg(t, S(2), ta))
-    door2(1450, 'DISCIPLINE', 1.0, lit=seg(t, ta - 0.2, ta + 0.5))
-    pill('SOMETIMES', 1000, 720, t, tsm - 0.1, 28, GREY)
-    pill('ALWAYS', 1450, 720, t, ta - 0.1, 28, BLUE_L, glow=True)
+    tsm = wt(2, 'feels'); ta = wt(2, 'anyway')
+    pawn(420, FLOOR, 300, 'you', 1)
+    with at(1000, FLOOR, 1.0):
+        door2(1000, 'TALENT', 0.7, lit=0.5 + 0.5 * math.sin(t * 5) * seg(t, S(2), ta))
+    with at(1500, FLOOR, 1.0):
+        door2(1500, 'DISCIPLINE', 1.0, lit=seg(t, ta - 0.2, ta + 0.5))
+    stamp('SOMETIMES', 1000, 720, t, S(2) + 0.1, GREY, 46)
+    stamp('ALWAYS', 1500, 720, t, ta - 0.1, BLUE_L, 52)
 
 def s3(t):
     tf = wt(3, 'fine'); th = wt(3, 'head')
-    line([(500, FLOOR), (1700, FLOOR)], GREY, 0.5, 4)
-    x0 = 620 + 150 * seg(t, th - 0.2, th + 1.0)
-    pawn(x0, FLOOR, 300, 'you', 1)
-    pill('HEAD START', 800, 300, t, th - 0.3, 34, WHITE)
-    stamp("THAT'S FINE", 1450, 370, t, tf - 0.1, BLUE_L, 46)
-    line([(560, FLOOR), (560, FLOOR - 120)], BLUE_L, pop(t, th)[1], 6)
+    line([(500, FLOOR + 5), (1750, FLOOR + 5)], GREY, 0.7, 5)
+    pawn(640, FLOOR, 280, 'grey', 1)
+    kk, aa = pop(t, S(3) + 0.05)
+    x0 = 1100 + 100 * seg(t, th, th + 1.0)
+    pawn(x0, FLOOR, 320, 'you', 1)
+    line([(500, FLOOR), (500, FLOOR - 200)], WHITE, aa, 8)
+    text('START', 500, FLOOR - 230, 34, WHITE, aa, 0.12)
+    line([(700, 480), (x0 - 120, 480)], BLUE_L, aa, 8); line([(x0 - 150, 450), (x0 - 120, 480), (x0 - 150, 510)], BLUE_L, aa, 8)
+    pill('HEAD START', 800, 330, t, S(3) + 0.1, 40, BLUE_L, glow=True)
+    stamp("THAT'S FINE", 1500, 300, t, tf - 0.1, BLUE_L, 46)
 
 def s4(t):
     ts = wt(4, 'keep'); tr = wt(4, 'running')
@@ -105,11 +114,16 @@ def s8(t):
 def s9(t):
     tf = wt(9, 'finishes')
     u = seg(t, S(9), tf + 0.4)
-    pawn(500 + 600 * u, FLOOR, 330, 'you', 1)
-    line([(1250, FLOOR), (1250, FLOOR - 340)], WHITE, 1, 8)
-    line([(1250, FLOOR - 300), (1250 + 60 * (1 - seg(t, tf, tf + 0.4)), FLOOR - 300)], BLUE_L, 1, 10)
-    pill('START', 400, 300, t, S(9), 30, GREY)
-    stamp('FINISH', 1500, 380, t, tf - 0.1, BLUE_L, 50)
+    pawn(480 + 650 * u, FLOOR, 330, 'you', 1)
+    for x in (1350, 1700):
+        line([(x, FLOOR), (x, FLOOR - 380)], WHITE, 1, 12)
+    line([(1350, FLOOR - 380), (1700, FLOOR - 380), (1700, FLOOR - 300), (1350, FLOOR - 300)], BLUE_L, 1, 6, close=True, fill=(BLUE_L, 0.3))
+    text('FINISH', 1525, FLOOR - 340, 56, WHITE, 1, 0.14, glow=True)
+    t0 = 1 - seg(t, tf, tf + 0.4)
+    line([(1350, FLOOR - 120), (1350 + 350 * t0, FLOOR - 120)], BLUE_L, 1, 12)
+    k, a = pop(t, S(9) + 0.05)
+    with at(480, 740, 1.2 * k): card(480, 740, 300, 100, a); text('TALENT STARTS', 480, 740, 34, GREY, a, 0.12)
+    stamp('DISCIPLINE FINISHES', 1000, 740, t, tf - 0.2, BLUE_L, 44)
 
 def s10(t):
     tg = wt(10, 'gifted'); ts = wt(10, 'showing')
@@ -138,7 +152,7 @@ def s12(t):
     dumbbell2(560, 330 - 60 * seg(t, S(12), S(12) + 0.6), 1.0, 1.3)
     genius(1250, h=300, a=0.5)
     ring(560, FLOOR - 170, 200, t, tb)
-    stamp('ALWAYS', 1250, 330, t, tb - 0.1, BLUE_L, 70)
+    stamp('ALWAYS', 900, 480, t, tb - 0.1, BLUE_L, 70)
 
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12]
 register(SCENES)

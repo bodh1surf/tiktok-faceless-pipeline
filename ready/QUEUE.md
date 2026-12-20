@@ -39,3 +39,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 51 | m42 | Comfort is expensive | Thu 7 Jan 2027 17:00 | Memory Reboot - VOJ & Narvent (-12 dB) | READY | `ready/051-m42-comfort-is-expensive/POST.md` |
 | 52 | m35 | You're not lazy. You're scared. | Thu 7 Jan 2027 23:00 (2nd slot; m42 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/052-m35-not-lazy-scared/POST.md` |
 | 53 | m40 | Be boring for five years | Fri 8 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/053-m40-be-boring-five-years/POST.md` |
+| 54 | m37 | Your phone is winning | Fri 8 Jan 2027 23:00 (2nd slot; m40 at 17:00) | Destroy it All / YUJI! (Slowed) (-12 dB) | READY | `ready/054-m37-phone-is-winning/POST.md` |

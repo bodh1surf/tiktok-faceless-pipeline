@@ -73,6 +73,7 @@ VIDEOS = [  # posting order = series number
  ("m42-comfort-is-expensive", "m42.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE BILL ARRIVES LATE", ["COMFORT", "COSTS."], "BE UNCOMFORTABLE NOW."),
  ("m35-not-lazy-scared", "m35.png", {"fx": .27, "fy": .714, "px": .5, "py": .97, "h": .78}, "THE REAL REASON", ["NOT LAZY.", "SCARED."], "ONE START AWAY."),
  ("m40-be-boring-five-years", "m40.png", {"fx": .40, "fy": .714, "px": .5, "py": .97, "h": .78}, "BORING IS THE PRICE", ["BE BORING", "5 YEARS."], "THEN LOOK LUCKY."),
+ ("m37-phone-is-winning", "m37.png", {"fx": .22, "fy": .714, "px": .5, "py": .97, "h": .78}, "3 HOURS A DAY", ["PHONE", "WINNING."], "TAKE YOUR HOURS BACK."),
 ]
 
 if __name__ == "__main__":

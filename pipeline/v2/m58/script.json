@@ -13,8 +13,8 @@
  "facts": "Illustrative: save 10% of $3,000/month = $300/month at 7%/yr compounded monthly: 10 years = ~$51,925; 20 years = ~$156,278; 30 years = ~$365,991. Paid in over 30 years = $108,000; growth ~$257,991. Not advice.",
  "lines": [
   {
-   "text": "Save ten percent. Always.",
-   "caps": "SAVE *TEN* PERCENT.|*ALWAYS*.",
+   "text": "Save ten percent.",
+   "caps": "SAVE *TEN* PERCENT.",
    "gap": 0.3,
    "picture": "frame 0: cyan YOU holding a jar with a big 10% on it and a grey pawn waving a thin wallet, ? ring; pop 0.4 s 10% pulses, 1.2 s ring"
   },

@@ -173,6 +173,7 @@ Raw numbers: `data/`.
 | m62 r1 | 8.0 | DENIED | small trophy cropped at bottom right 34.8-35.9 s |
 | m62 r2 | - | APPROVED | stray trophy removed |
 | m41 r1 | 7.0 | DENIED | number tags as pictures 33-37, 47-49, 50-58 s (maths verified) |
+| m41 r2 | - | APPROVED | coin stacks replace number tags; maths verified |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

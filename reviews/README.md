@@ -178,6 +178,8 @@ Raw numbers: `data/`.
 | m43 r1 | 8.0 | DENIED | calendar/stack in caption band 30-33 s; maths verified |
 | m43 r2 | - | APPROVED | caption-band overlap fixed; maths verified |
 | m48 r1 | 8.0 | DENIED | beakers rise into caption band 31-34 s and 39-42 s; maths verified |
+| m48 r2 | - | APPROVED | beakers capped below caption band |
+| m44 r1 | 8.0 | DENIED | 1:00 sound on 66 s video; $28,000 and -44% shown without ~ (maths verified) |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

@@ -2,7 +2,7 @@
 from mkit import *
 from m36 import tick
 from m34 import coin
-from m42 import armchair
+from m42 import bedbig
 RED = (1.0, 0.36, 0.36)
 
 def eye(x, y, a=1.0, s=1.0, look=0.0):
@@ -29,8 +29,13 @@ def gift(x, y, a=1.0, s=1.0):
         line([(x, y - 50), (x, y + 90)], WHITE, a, 8); line([(x - 100, y - 50), (x + 100, y - 50)], WHITE, a, 8)
         line([(x, y - 50), (x - 50, y - 100), (x - 10, y - 100)], WHITE, a, 6); line([(x, y - 50), (x + 50, y - 100), (x + 10, y - 100)], WHITE, a, 6)
 
+def moon(x, y, a=1.0, s=1.0):
+    import math
+    with at(x, y, s):
+        line([(x + 70 * math.cos(i / 12 * 6.283), y + 70 * math.sin(i / 12 * 6.283)) for i in range(13)], WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
+
 def old(x, h=380, a=1.0):
-    pawn(x, FLOOR, h, 'you', a * 0.55)
+    pawn(x, FLOOR, h, 'you', a * 0.9)
 
 def s0(t):
     pawn(520, FLOOR, 320, 'you', 1)
@@ -49,25 +54,25 @@ def s1(t):
     pill('FEELS IT', 1500, 260, t, wt(1, 'feel'), 34, BLUE_L, glow=True)
 
 def s2(t):
-    pawn(520, FLOOR, 300, 'you', 1)
-    k, a = pop(t, S(2) + 0.2)
-    armchair(1250, a, 1.3)
-    with at(1700, 280, 1.4 * k):
-        circle_ = [(1700 + 70 * __import__('math').cos(i / 12 * 6.283), 280 + 70 * __import__('math').sin(i / 12 * 6.283)) for i in range(13)]
-        line(circle_, WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
-    pill('NIGHT OFF', 1250, 780, t, wt(2, 'night'), 34, BLUE_L, glow=True)
+    pawn(420, FLOOR, 300, 'you', 1)
+    k, a = pop(t, S(2) + 0.1)
+    bedbig(1050, 520, a, 2.2 * k)
+    k2, a2 = pop(t, S(2) + 0.3)
+    moon(1650, 360, a2, 1.3 * k2)
+    pill('NIGHT OFF', 1050, 800, t, wt(2, 'night'), 34, BLUE_L, glow=True)
 
 def s3(t):
     tf = wt(3, 'five')
     pawn(420, FLOOR, 300, 'you', 1)
     k, a = pop(t, tf - 0.2)
     calendar(1000, 360, '5 YRS', a)
-    k2, a2 = pop(t, wt(3, 'wakes'))
+    k2, a2 = pop(t, S(3) + 0.3)
     old(1550, 420, a2)
 
 def s4(t):
     tg = wt(4, 'grateful'); tp = wt(4, 'paying')
-    old(520, 400, 1)
+    pawn(260, FLOOR, 260, 'you', 1)
+    old(640, 400, 1)
     k, a = pop(t, tg)
     with at(1000, 380, 1.5 * k): tick(1000, 380, 80, a)
     k2, a2 = pop(t, tp)
@@ -137,12 +142,13 @@ def s10(t):
 def s11(t):
     tq = wt(11, 'question'); tt = wt(11, 'thank')
     pawn(420, FLOOR, 320, 'you', 1)
-    k, a = pop(t, tq)
-    with at(1050, 400, 1.5 * k):
-        bubble(1050, 400, 360, 220, a) if False else card(1050, 400, 380, 240, a)
-        text('?', 1050, 400, 150, BLUE_L, a, 0.1, glow=True)
+    k, a = pop(t, S(11) + 0.1)
+    with at(1000, 400, 1.5 * k):
+        line([(850, 300), (1150, 300), (1150, 480), (1040, 480), (980, 550), (990, 480), (850, 480)], BLUE_L, a, 8, close=True, fill=((0.06, 0.12, 0.2), 1.0), glow=True)
+        text('?', 1000, 390, 120, BLUE_L, a, 0.1, glow=True)
+    k1, a1 = pop(t, S(11) + 0.3)
+    old(1600, 400, a1)
     k2, a2 = pop(t, tt)
-    old(1600, 400, a2)
     tick(1600, 230, 60 * k2, a2)
 
 def s12(t):

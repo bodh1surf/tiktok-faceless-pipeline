@@ -116,7 +116,7 @@ def s8(t):
 def s9(t):
     tc = wt(9, "can't")
     pawn(560, FLOOR, 330, 'you', 1)
-    k, a = pop(t, tc - 0.1)
+    k, a = pop(t, S(9) + 0.1)
     with at(1150, 380, 1.4 * k): card(1150, 380, 520, 170, a); text("CAN'T MAKE IT", 1150, 380, 52, WHITE, a, 0.1)
     xmark(1550, 560, 90, 90, seg(t, wt(9, 'explain'), wt(9, 'explain') + 0.5))
     pill('NO EXPLAINING', 1250, 700, t, wt(9, 'explain'), 32, GREY)

@@ -5184,5 +5184,153 @@
     "fit": 980
    }
   ]
+ },
+ {
+  "id": "m44-money-quietly-shrinking",
+  "frame": "covers/stills/m44.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 74",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "3% INFLATION, 20 YEARS",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "MONEY IS",
+    "x": 40,
+    "y": 686,
+    "size": 165,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "SHRINKING.",
+    "x": 40,
+    "y": 848,
+    "size": 165,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 908,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "~$28,000 LEFT OF $50,000.",
+    "x": 52,
+    "y": 958,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "m58-save-ten-percent",
+  "frame": "covers/stills/m58.png",
+  "crop": {
+   "fx": 0.33,
+   "fy": 0.714,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 0.78,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 75",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "$300 A MONTH AT 7%",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "SAVE TEN",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "PERCENT.",
+    "x": 40,
+    "y": 919,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 979,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "$365,991 IN 30 YEARS.",
+    "x": 52,
+    "y": 1029,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
  }
 ]

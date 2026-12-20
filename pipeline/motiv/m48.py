@@ -10,9 +10,9 @@ from m49 import door
 RED = (1.0, 0.36, 0.36)
 
 def jar2(x, y, fill, a=1.0, s=1.0, col=BLUE_L, lab='$'):
-    with at(x, y, s):
-        _jar2(x, y, fill, a, 1.0, col, '')
-        if lab: text(lab, x, y + 20, 40 if len(lab) <= 4 else 28, WHITE, a, 0.04)
+    with at(x, y + 30, min(s, 1.4)):
+        _jar2(x, y + 30, fill, a, 1.0, col, '')
+        if lab: text(lab, x, y + 50, 40 if len(lab) <= 4 else 28, WHITE, a, 0.04)
 
 def stack(x, n, a=1.0, k=1.0, lab=''):
     with at(x, FLOOR, 1.7 * min(k, 1.0)):
@@ -42,6 +42,7 @@ def s2(t):
     with at(850, 440, 1.4 * k): 
         line([(750, 340), (950, 340), (950, 480), (880, 480), (850, 540), (840, 480), (750, 480)], GREY, a, 8, close=True, fill=((0.1, 0.12, 0.16), 1.0))
     pill('AWKWARD', 850, 720, t, wt(2, 'awkward'), 32, GREY)
+    clockface(1150, 430, 100, t * 0.5, a)
     k2, a2 = pop(t, wt(2, 'greedy'))
     stack(1450, 5, a2 * 0.6, k2)
     xmark(1450, 450, 140, 160, seg(t, wt(2, 'greedy'), wt(2, 'greedy') + 0.5))

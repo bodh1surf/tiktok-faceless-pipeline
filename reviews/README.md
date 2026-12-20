@@ -169,6 +169,8 @@ Raw numbers: `data/`.
 | m61 r1 | 8.0 | DENIED | calendar stack cropped 3-4 s, crossed glass cropped 10-11 s |
 | m61 r2 | - | APPROVED | crops fixed |
 | m60 r2 | 8.0 | DENIED | calendar label text overruns box 30-35 s |
+| m60 r3 | - | APPROVED | label text fixed |
+| m62 r1 | 8.0 | DENIED | small trophy cropped at bottom right 34.8-35.9 s |
 | o11 lost-wallets | 1 | DENIED | 7 | overnight/o11.md |
 | o11 lost-wallets | 2 | **APPROVED** (trimmed a4079eb) | 8.5 | overnight/o11-r2.md |
 APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, caption on screen whenever voice plays, every label readable at phone size.

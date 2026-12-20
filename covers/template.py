@@ -85,6 +85,7 @@ VIDEOS = [  # posting order = series number
  ("m52-future-self-watching", "m52.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "THEY FEEL EVERY CHOICE", ["FUTURE", "YOU."], "IS WATCHING."),
  ("m55-say-no-more", "m55.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "EVERY YES COSTS YOU", ["SAY NO", "MORE."], "NO IS A FULL SENTENCE."),
  ("m56-you-are-what-you-repeat", "m56.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "NOT WHAT YOU SAY", ["REPEAT", "IT."], "YOU ARE WHAT YOU DO DAILY."),
+ ("m57-sleep-is-your-edge", "m57.png", {"fx": .33, "fy": .714, "px": .5, "py": .97, "h": .78}, "FOUR HOURS IS NOT A FLEX", ["SLEEP IS", "YOUR EDGE."], "DEFEND YOUR BEDTIME."),
 ]
 
 if __name__ == "__main__":

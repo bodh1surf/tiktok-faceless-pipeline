@@ -35,7 +35,7 @@ def s1(t):
     k2, a2 = pop(t, wt(1, 'hour'))
     pill('FIRST HOUR', 900, 640, t, wt(1, 'hour'), 32, BLUE_L, glow=True)
     k3, a3 = pop(t, wt(1, 'tone'))
-    for i in range(5): calendar(1300 + 130 * i, 480 - 10 * i, '', a3 * 0.8)
+    for i in range(5): calendar(1150 + 110 * i, 480 - 10 * i, '', a3 * 0.8)
 
 def s2(t):
     pawn(420, FLOOR, 320, 'grey', 1)
@@ -46,7 +46,7 @@ def s2(t):
 
 def s3(t):
     pawn(300, FLOOR, 270, 'grey', 1)
-    for i, x in enumerate((700, 1100, 1500)):
+    for i, x in enumerate((620, 980, 1340)):
         k, a = pop(t, S(3) + 0.1 + 0.5 * i)
         if i == 0: mail(x, 440, a, 1.5 * k)
         elif i == 1:
@@ -57,8 +57,8 @@ def s3(t):
             for dx in (-60, 60): pawn(x + dx, FLOOR, 150, 'grey', a)
             with at(x, 300, 1.5 * k): text('!', x, 300, 100, RED, a, 0.1, glow=True)
     k4, a4 = pop(t, wt(3, 'water'))
-    glass(1800, 520, a4 * 0.5, 1.0)
-    xmark(1800, 520, 70, 110, seg(t, wt(3, 'water'), wt(3, 'water') + 0.4))
+    glass(1700, 520, a4 * 0.5, 1.0)
+    xmark(1700, 520, 70, 110, seg(t, wt(3, 'water'), wt(3, 'water') + 0.4))
 
 def s4(t):
     pawn(420, FLOOR, 300, 'grey', 1)

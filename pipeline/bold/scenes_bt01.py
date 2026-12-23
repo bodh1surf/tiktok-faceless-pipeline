@@ -1,6 +1,6 @@
 """bt01 'Ten years costs this' - big compounding chart. Stage 16:9."""
 from bkit import *
-TAIL = 2.0; LOOP_AT = 0.0
+TAIL = 0.9; LOOP_AT = 0.0
 X0, X1, Y0, Y1 = 150, 1770, FLOOR, 430            # chart box
 R = .07 / 12
 def fv(m): return 300 * ((1 + R) ** m - 1) / R     # contributions at 300/mo

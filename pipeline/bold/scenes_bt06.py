@@ -1,6 +1,6 @@
 """bt06 'You get four thousand weeks' - 9:16 vertical. Grid = 80 rows (years) x 52 cols (weeks)."""
 from bkit import *
-TAIL = 2.0; LOOP_AT = 0.0
+TAIL = 0.9; LOOP_AT = 0.0
 COLS, ROWS = 52, 80; CW, CH = 17.0, 9.6; GX = CX - COLS * CW / 2; GY = 560
 WORDS = []; ST = []
 def init(cfg, words, timing, starts):

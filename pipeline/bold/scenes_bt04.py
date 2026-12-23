@@ -1,6 +1,6 @@
 """bt04 Rowling - 16:9 story."""
 from bkit import *
-TAIL = 2.0; LOOP_AT = 0.0
+TAIL = 0.9; LOOP_AT = 0.0
 WORDS = []; ST = []
 def init(cfg, words, timing, starts):
     global WORDS, ST; WORDS = words; ST = starts

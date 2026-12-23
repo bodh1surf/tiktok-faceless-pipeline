@@ -1,6 +1,6 @@
 """bt02 'One percent costs this' - 16:9 fee-drag chart."""
 from bkit import *
-TAIL = 2.0; LOOP_AT = 0.0
+TAIL = 0.9; LOOP_AT = 0.0
 X0, X1, Y0, Y1 = 150, 1700, FLOOR, 430
 def fv(m, r): r /= 12; return 500 * ((1 + r) ** m - 1) / r
 TOPV = fv(360, .07)

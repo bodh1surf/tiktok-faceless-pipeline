@@ -34,33 +34,33 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 46 | m28 | Your car loan costs you a second car | Mon 4 Jan 2027 23:00 (2nd slot; m27 at 17:00) | Can You Hear The Music - Ludwig Göransson (-20 dB) | SCHEDULED (AI off) | `ready/046-m28-car-loan-second-car/POST.md` |
 | 47 | m31 | You're paying for apps you forgot | Tue 5 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/047-m31-forgotten-apps/POST.md` |
 | 48 | m32 | The kid who saved his first paycheck | Tue 5 Jan 2027 23:00 (2nd slot; m31 at 17:00) | Time - Hans Zimmer (-20 dB) | SCHEDULED (AI off) | `ready/048-m32-first-paycheck/POST.md` |
-| 49 | m36 | Stop waiting for motivation | Wed 6 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/049-m36-stop-waiting-motivation/POST.md` |
-| 50 | m39 | Discipline beats talent. Always. | Wed 6 Jan 2027 23:00 (2nd slot; m36 at 17:00) | HOPUR - Slowed - cankick & NEVERLOSE (-12 dB) | READY | `ready/050-m39-discipline-beats-talent/POST.md` |
-| 51 | m42 | Comfort is expensive | Thu 7 Jan 2027 17:00 | Memory Reboot - VOJ & Narvent (-12 dB) | READY | `ready/051-m42-comfort-is-expensive/POST.md` |
-| 52 | m35 | You're not lazy. You're scared. | Thu 7 Jan 2027 23:00 (2nd slot; m42 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/052-m35-not-lazy-scared/POST.md` |
-| 53 | m40 | Be boring for five years | Fri 8 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/053-m40-be-boring-five-years/POST.md` |
-| 54 | m37 | Your phone is winning | Fri 8 Jan 2027 23:00 (2nd slot; m40 at 17:00) | Destroy it All / YUJI! (Slowed) (-12 dB) | READY | `ready/054-m37-phone-is-winning/POST.md` |
-| 55 | m34 | Your coffee costs a fortune | Sat 9 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/055-m34-coffee-costs-fortune/POST.md` |
-| 56 | m33 | One number doubles your money | Sun 10 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/056-m33-rule-of-72/POST.md` |
-| 57 | m45 | Your circle sets your ceiling | Sun 10 Jan 2027 23:00 (2nd slot; m33 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/057-m45-circle-sets-ceiling/POST.md` |
-| 58 | m46 | Do it tired | Mon 11 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/058-m46-do-it-tired/POST.md` |
-| 59 | m47 | Open a book tonight | Mon 11 Jan 2027 23:00 (2nd slot; m46 at 17:00) | Solas - Jamie Duffy (-20 dB) | READY | `ready/059-m47-open-a-book/POST.md` |
-| 60 | m38 | Free money you're ignoring | Tue 12 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/060-m38-free-money-401k-match/POST.md` |
-| 61 | m50 | You're allowed to start over | Tue 12 Jan 2027 23:00 (2nd slot; m38 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/061-m50-allowed-to-start-over/POST.md` |
-| 62 | m51 | Fail faster | Wed 13 Jan 2027 17:00 | Destroy it All / YUJI! (Slowed) (-12 dB) | READY | `ready/062-m51-fail-faster/POST.md` |
-| 63 | m52 | Future you is watching | Wed 13 Jan 2027 23:00 (2nd slot; m51 at 17:00) | Time - Hans Zimmer (-20 dB) | READY | `ready/063-m52-future-self-watching/POST.md` |
-| 64 | m55 | Say no more often | Thu 14 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | READY | `ready/064-m55-say-no-more/POST.md` |
-| 65 | m56 | You are what you repeat | Thu 14 Jan 2027 23:00 (2nd slot; m55 at 17:00) | Solas - Jamie Duffy (-20 dB) | READY | `ready/065-m56-you-are-what-you-repeat/POST.md` |
-| 66 | m57 | Sleep is your edge | Fri 15 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | READY | `ready/066-m57-sleep-is-your-edge/POST.md` |
-| 67 | m61 | Protect your mornings | Fri 15 Jan 2027 23:00 (2nd slot; m57 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/067-m61-protect-your-mornings/POST.md` |
-| 68 | m60 | Stop comparing your beginning | Sat 16 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/068-m60-stop-comparing-beginning/POST.md` |
-| 69 | m62 | Stop explaining your goals | Sat 16 Jan 2027 23:00 (2nd slot; m60 at 17:00) | two faced - purc (-12 dB) | READY | `ready/069-m62-stop-explaining-goals/POST.md` |
-| 70 | m41 | Your loan term costs thousands | Sun 17 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/070-m41-loan-term-costs-thousands/POST.md` |
-| 71 | m49 | Your gym costs thousands | Mon 18 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/071-m49-unused-gym-costs-thousands/POST.md` |
-| 72 | m43 | Your bank pays you nothing | Tue 19 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/072-m43-bank-pays-you-nothing/POST.md` |
-| 73 | m48 | Ask for the raise | Wed 20 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/073-m48-ask-for-the-raise/POST.md` |
-| 74 | m44 | Your money is shrinking | Thu 21 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/074-m44-money-quietly-shrinking/POST.md` |
-| 75 | m58 | Save ten percent | Fri 22 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/075-m58-save-ten-percent/POST.md` |
-| 76 | m53 | Start now, not later | Sat 23 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/076-m53-start-now-not-later/POST.md` |
-| 77 | m54 | Lunch is stealing from you | Sun 24 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/077-m54-lunch-stealing-from-you/POST.md` |
-| 78 | m59 | Your hourly pay is fake | Mon 25 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | READY | `ready/078-m59-hourly-pay-is-fake/POST.md` |
+| 49 | m36 | Stop waiting for motivation | Wed 6 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/049-m36-stop-waiting-motivation/POST.md` |
+| 50 | m39 | Discipline beats talent. Always. | Wed 6 Jan 2027 23:00 (2nd slot; m36 at 17:00) | HOPUR - Slowed - cankick & NEVERLOSE (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/050-m39-discipline-beats-talent/POST.md` |
+| 51 | m42 | Comfort is expensive | Thu 7 Jan 2027 17:00 | Memory Reboot - VOJ & Narvent (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/051-m42-comfort-is-expensive/POST.md` |
+| 52 | m35 | You're not lazy. You're scared. | Thu 7 Jan 2027 23:00 (2nd slot; m42 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/052-m35-not-lazy-scared/POST.md` |
+| 53 | m40 | Be boring for five years | Fri 8 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/053-m40-be-boring-five-years/POST.md` |
+| 54 | m37 | Your phone is winning | Fri 8 Jan 2027 23:00 (2nd slot; m40 at 17:00) | Destroy it All / YUJI! (Slowed) (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/054-m37-phone-is-winning/POST.md` |
+| 55 | m34 | Your coffee costs a fortune | Sat 9 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/055-m34-coffee-costs-fortune/POST.md` |
+| 56 | m33 | One number doubles your money | Sun 10 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/056-m33-rule-of-72/POST.md` |
+| 57 | m45 | Your circle sets your ceiling | Sun 10 Jan 2027 23:00 (2nd slot; m33 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/057-m45-circle-sets-ceiling/POST.md` |
+| 58 | m46 | Do it tired | Mon 11 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/058-m46-do-it-tired/POST.md` |
+| 59 | m47 | Open a book tonight | Mon 11 Jan 2027 23:00 (2nd slot; m46 at 17:00) | Solas - Jamie Duffy (-20 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/059-m47-open-a-book/POST.md` |
+| 60 | m38 | Free money you're ignoring | Tue 12 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/060-m38-free-money-401k-match/POST.md` |
+| 61 | m50 | You're allowed to start over | Tue 12 Jan 2027 23:00 (2nd slot; m38 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/061-m50-allowed-to-start-over/POST.md` |
+| 62 | m51 | Fail faster | Wed 13 Jan 2027 17:00 | Destroy it All / YUJI! (Slowed) (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/062-m51-fail-faster/POST.md` |
+| 63 | m52 | Future you is watching | Wed 13 Jan 2027 23:00 (2nd slot; m51 at 17:00) | Time - Hans Zimmer (-20 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/063-m52-future-self-watching/POST.md` |
+| 64 | m55 | Say no more often | Thu 14 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/064-m55-say-no-more/POST.md` |
+| 65 | m56 | You are what you repeat | Thu 14 Jan 2027 23:00 (2nd slot; m55 at 17:00) | Solas - Jamie Duffy (-20 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/065-m56-you-are-what-you-repeat/POST.md` |
+| 66 | m57 | Sleep is your edge | Fri 15 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/066-m57-sleep-is-your-edge/POST.md` |
+| 67 | m61 | Protect your mornings | Fri 15 Jan 2027 23:00 (2nd slot; m57 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/067-m61-protect-your-mornings/POST.md` |
+| 68 | m60 | Stop comparing your beginning | Sat 16 Jan 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/068-m60-stop-comparing-beginning/POST.md` |
+| 69 | m62 | Stop explaining your goals | Sat 16 Jan 2027 23:00 (2nd slot; m60 at 17:00) | two faced - purc (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/069-m62-stop-explaining-goals/POST.md` |
+| 70 | m41 | Your loan term costs thousands | Sun 17 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/070-m41-loan-term-costs-thousands/POST.md` |
+| 71 | m49 | Your gym costs thousands | Mon 18 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/071-m49-unused-gym-costs-thousands/POST.md` |
+| 72 | m43 | Your bank pays you nothing | Tue 19 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/072-m43-bank-pays-you-nothing/POST.md` |
+| 73 | m48 | Ask for the raise | Wed 20 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/073-m48-ask-for-the-raise/POST.md` |
+| 74 | m44 | Your money is shrinking | Thu 21 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/074-m44-money-quietly-shrinking/POST.md` |
+| 75 | m58 | Save ten percent | Fri 22 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/075-m58-save-ten-percent/POST.md` |
+| 76 | m53 | Start now, not later | Sat 23 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/076-m53-start-now-not-later/POST.md` |
+| 77 | m54 | Lunch is stealing from you | Sun 24 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/077-m54-lunch-stealing-from-you/POST.md` |
+| 78 | m59 | Your hourly pay is fake | Mon 25 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/078-m59-hourly-pay-is-fake/POST.md` |

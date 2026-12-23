@@ -74,8 +74,8 @@ Voices: motiv look = Andrew +14% (as m01-m09, owner-approved look); all other fo
 | m75 | pipeline/v2/m75/script.json | as script.json | QUEUED |
 | m76 | pipeline/v2/m76/script.json | as script.json | QUEUED |
 | m77 | pipeline/v2/m77/script.json | as script.json | QUEUED |
-| bt01 | pipeline/v2/bt01/script.json | Ava +3% (bolder test) | QUEUED |
-| bt02 | pipeline/v2/bt02/script.json | Ava +3% (bolder test) | QUEUED |
-| bt06 | pipeline/v2/bt06/script.json | Ava +6% (bolder test) | QUEUED |
+| bt01 | pipeline/v2/bt01/script.json | Ava +3% (bolder test) | DONE (GitHub Actions) |
+| bt02 | pipeline/v2/bt02/script.json | Ava +3% (bolder test) | DONE (GitHub Actions) |
+| bt06 | pipeline/v2/bt06/script.json | Ava +6% (bolder test) | DONE (GitHub Actions) |
 | bt03 | pipeline/v2/bt03/script.json | Ava +6% (bolder test) | DONE (GitHub Actions) |
 | bt04 | pipeline/v2/bt04/script.json | Ava +6% (bolder test) | DONE (GitHub Actions) |

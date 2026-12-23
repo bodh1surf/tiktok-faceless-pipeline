@@ -53,7 +53,7 @@ def draw_caption(t, caps, end_t):
                 ww = tw(w, size); text(w, x, y, size, ACC if key else WHITE, a, 'l', outline=size * .09); x += ww + tw(' ', size)
 
 def scene_group(S, i, t, a, dx, zoom):
-    c = P.c; c.save(); c.translate(dx + 22 * math.sin(t * .9 + i), 14 * math.sin(t * .7 + i * 2)); c.translate(CX, CY); c.scale(zoom, zoom); c.translate(-CX, -CY)
+    c = P.c; c.save(); c.translate(dx + W * .03 * math.sin(t * 1.2 + i), W * .018 * math.sin(t * .9 + i * 2)); c.translate(CX, CY); c.scale(zoom, zoom); c.translate(-CX, -CY)
     c.push_group(); S.SCENES[i](t); c.pop_group_to_source(); c.paint_with_alpha(a); c.restore()
 
 def draw(t, glow):
@@ -64,7 +64,7 @@ def draw(t, glow):
         for x, y, r, al, vx, vy in DUST:
             px, py = (x + vx * t) % W, (y + vy * t) % H; g = cairo.RadialGradient(px, py, 0, px, py, r); g.add_color_stop_rgba(0, 1, 1, 1, al); g.add_color_stop_rgba(1, 1, 1, 1, 0); c.set_source(g); c.arc(px, py, r, 0, 7); c.fill()
     n = len(st); i = max([k for k in range(n) if t >= st[k] - .0] or [0])
-    zoom = 1.0 + .014 * (t - st[i]) + .012 * math.sin(t * .8); u = eo(seg(t, st[i], st[i] + .22)) if i > 0 else 1.0
+    zoom = 1.0 + .014 * (t - st[i]) + .02 * math.sin(t * .8); u = eo(seg(t, st[i], st[i] + .22)) if i > 0 else 1.0
     if i > 0 and u < 1: scene_group(S, i - 1, t, 1 - u, -u * W * .12, 1.0)
     if i > 0 and u < 1: scene_group(S, i, t, u, (1 - u) * W * .14, zoom)
     else: scene_group(S, i, t, 1.0, 0, zoom)

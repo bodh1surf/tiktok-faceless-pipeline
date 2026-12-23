@@ -202,3 +202,25 @@ def floor_line(a=1.0):
 def label(s, x, y, size=64, col=WHITE, a=1.0, glow=False, outline=8):
     """big plain-text label (no pill, no box)."""
     return text(s, x, y, size, col, a, outline=outline, glow=glow)
+
+def jar(x, y, w, h, fill, a=1.0, col=WHITE, fcol=ACC, label=None, lsize=70):
+    """glass jar centred (x,y), fill 0..1, label under the lid (big)."""
+    if fill > 0:
+        fh = (h - 24) * cl(fill); rrect(x - w / 2 + 12, y + h / 2 - 12 - fh, w - 24, fh, 16); rgba(fcol, .9 * a); P.c.fill()
+    box(x, y, w, h, col, a, 9, None, 30)
+    rrect(x - w * .42, y - h / 2 - 34, w * .84, 34, 8); rgba(col, a); P.c.fill()
+    if label: text(label, x, y - h / 2 - 90, lsize, WHITE, a, outline=8)
+
+def padlock(x, y, s=1.0, a=1.0, col=RED, openp=0.0):
+    with at(x, y, s):
+        P.c.new_path(); P.c.arc(x, y - 70 - 40 * openp, 70, math.pi, 2 * math.pi); P.c.line_to(x + 70, y - 20); P.c.move_to(x - 70, y - 70 - 40 * openp); P.c.line_to(x - 70, y - 20)
+        rgba(col, a); P.c.set_line_width(24); P.c.stroke(); box(x, y + 20, 220, 170, col, a, 0, col, 24); circle(x, y + 8, 22, (0.1, 0.05, 0.05), a); ln(x, y + 8, x, y + 55, (0.1, 0.05, 0.05), a, 14)
+
+def snowball(x, y, r, a=1.0, rot=0.0):
+    circle(x, y, r, (0.92, 0.95, 0.98), a); circle(x, y, r, (0.55, 0.62, 0.7), a, max(4, r * .06))
+    for k in range(3):
+        an = rot + k * 2.1; ln(x + math.cos(an) * r * .3, y + math.sin(an) * r * .3, x + math.cos(an) * r * .75, y + math.sin(an) * r * .75, (0.6, 0.66, 0.74), a, max(4, r * .06))
+
+def wobble(x0, x1, yc, amp, t, a=1.0, col=BLUE, w=12):
+    pts = [(lerp(x0, x1, i / 60), yc + amp * math.sin(i * .35 + t * 2.5) * (0.6 + .4 * math.sin(i * .11))) for i in range(61)]
+    poly(pts, col, a, w, None, close=False)

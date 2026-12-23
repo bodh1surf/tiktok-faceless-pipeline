@@ -1,6 +1,6 @@
 {
  "id": "bt05",
- "title": "Your parents have 200 days",
+ "title": "Twenty minutes is three weeks",
  "orientation": "9:16",
  "type": "growth",
  "engine": "edge",
@@ -10,70 +10,66 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "snowfall (Øneheart & reidenshi)",
- "caption": "How many days do you have left with your parents? Maybe 200. #parents #family #time #mindset #fyp",
- "facts": "Computed illustration, not a statistic: if you see your parents ~10 days a year and they have ~20 years left, that is ~200 days. Label as 'might'. Idea after Tim Urban's 'The Tail End'.",
- "words": 144,
+ "caption": "How to use twenty minutes a day: it adds up to three work weeks a year. #habits #time #discipline #mindset #fyp",
+ "facts": "Computed: 20 min x 365 = 7,300 min = 121.7 h = 3.04 forty-hour work weeks. Replaces old bt05 (parents idea repeated o08).",
+ "words": 149,
  "lines": [
   {
-   "text": "You might have two hundred days left with your parents.",
-   "picture": "frame 0 vertical: cyan YOU small at the bottom, big glowing 200 above, two parent icons fading, ? ring; pop 0.4 s, ring 1.2 s"
+   "text": "Twenty minutes is three weeks.",
+   "picture": "frame 0 vertical: cyan YOU small beside a clock reading 20:00 and a big glowing 3 WEEKS, ? ring; pop 0.4 s, ring 1.2 s"
   },
   {
-   "text": "Not years. Days. Do the math with me.",
-   "picture": "a calculator"
+   "text": "Not a typo. Twenty minutes a day adds up to three full work weeks.",
+   "picture": "a daily 20-minute block stacks into three calendar weeks"
   },
   {
-   "text": "Most people never count it. It sounds too small to be true.",
-   "picture": "a jar looks too small"
+   "text": "Do the math with me. Twenty minutes, three hundred sixty-five days.",
+   "picture": "20 × 365 appears"
   },
   {
-   "text": "You see them maybe ten days a year, all together.",
-   "picture": "a calendar with ten days lit"
+   "text": "That's seven thousand three hundred minutes. About one hundred twenty-two hours.",
+   "picture": "a counter climbs to 122 hours"
   },
   {
-   "text": "They might have twenty good years left.",
-   "picture": "a twenty-year bar, parent icons"
+   "text": "A normal work week is forty hours. So that's three weeks, every year.",
+   "picture": "a 40-hour bar fits three times"
   },
   {
-   "text": "Ten days times twenty years. That's two hundred days.",
-   "picture": "10 × 20 = 200 appears and glows"
+   "text": "And that's fine. Twenty minutes feels too small to matter.",
+   "picture": "tag THAT'S FINE, a tiny clock"
   },
   {
-   "text": "And that's fine. Life got busy. You didn't plan this.",
-   "picture": "tag THAT'S FINE, a full calendar"
+   "text": "So you spend it on a feed, and it vanishes.",
+   "picture": "a phone swallows the clock"
   },
   {
-   "text": "But you'd never guess it was that few.",
-   "picture": "a jar of 200 beads, almost small"
+   "text": "But picture three weeks of full-time practice on one skill.",
+   "picture": "YOU at a desk, a calendar of three solid weeks"
   },
   {
-   "text": "Two hundred days is less than a year. It's every holiday, every visit.",
-   "picture": "the jar beside a single year calendar"
+   "text": "Guitar. Writing. Coding. A language. Three weeks of real focus changes you.",
+   "picture": "four icons pop, one lights up"
   },
   {
-   "text": "So the next visit isn't just a visit. It's one of two hundred.",
-   "picture": "one bead lights and drops",
+   "text": "Do it again next year, and you've done six weeks.",
+   "picture": "a second three-week stack appears"
+  },
+  {
+   "text": "Small time isn't nothing. It's just spread too thin to notice.",
+   "picture": "the thin daily slices fuse into one solid block",
    "punch": true
   },
   {
-   "text": "Call them tonight. Don't text. Call.",
-   "picture": "a phone ringing, a mom icon"
+   "text": "Pick one thing. Set a timer for twenty minutes. Start tonight.",
+   "picture": "a timer starts, YOU begins"
   },
   {
-   "text": "Visit them for a whole weekend. Cook with them, and listen.",
-   "picture": "a pan and a chair"
+   "text": "Your phone steals those minutes anyway. Take them back.",
+   "picture": "a coin-sized clock returns to YOU's hand"
   },
   {
-   "text": "Ask what they remember. Ask what they're proud of.",
-   "picture": "two speech bubbles"
-  },
-  {
-   "text": "Take a photo together. You'll want it later.",
-   "picture": "a camera flash"
-  },
-  {
-   "text": "Make every day count. Share this with someone you love.",
-   "picture": "back to opening: YOU and parents, the 200 beads, ring"
+   "text": "Twenty minutes is three weeks. Use them well, and follow for more.",
+   "picture": "back to opening: YOU, the clock, 3 WEEKS glowing, ring"
   }
  ]
 }

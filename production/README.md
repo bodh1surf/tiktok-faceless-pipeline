@@ -11,7 +11,7 @@ Make as many top-quality videos a day as possible, beat yesterday's count every 
 
 **PC ON -> SCHEDULE + VOICE (burst, in this order)**
 1. Edge TTS voices for every script in `production/voice-queue.md` (one batch, push to main).
-2. Schedule every READY item in `ready/QUEUE.md` top to bottom until Studio is full 30 days ahead (Studio's limit). Fully finished each time: caption, cover, exact sound + volume, AI label, Everyone, final watch. One TikTok page at a time.
+2. Schedule every READY item in `ready/QUEUE.md` top to bottom until Studio is full 30 days ahead (Studio's limit). Fully finished each time: caption, cover, exact sound + volume, AI-generated toggle OFF (owner 17 Dec; Analytics 23 Dec: label-OFF posts median 718 views vs 234 ON), Everyone, final watch. One TikTok page at a time.
 3. Studio drafts max 30: use drafts only as a fallback when scheduling fails.
 4. PC off again -> back to MAKE.
 

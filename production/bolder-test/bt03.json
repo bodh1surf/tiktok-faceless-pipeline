@@ -1,0 +1,75 @@
+{
+ "id": "bt03",
+ "title": "Sanders started at sixty-two",
+ "orientation": "16:9",
+ "type": "growth",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Is it too late to start? Colonel Sanders began franchising in his sixties. #neverlate #motivation #mindset #success #fyp",
+ "facts": "Harland Sanders (b. 1890) began franchising his fried chicken recipe in 1952 (~age 62); KFC became a global chain. Verify with Britannica / KFC history before voicing.",
+ "words": 141,
+ "lines": [
+  {
+   "text": "Sanders started at sixty-two.",
+   "picture": "frame 0: cyan YOU beside an old pawn with a white suit and a bucket icon, the number 62 glows, ? ring; pop 0.4 s, ring 1.2 s"
+  },
+  {
+   "text": "You probably think you're late. Late for what?",
+   "picture": "clock with a ? and a calendar"
+  },
+  {
+   "text": "He wasn't a young founder with investors and a plan.",
+   "picture": "a tired older pawn, no suitcase of money"
+  },
+  {
+   "text": "Harland Sanders spent decades working odd jobs. Farmhand. Railroad. Salesman.",
+   "picture": "three job icons fade past"
+  },
+  {
+   "text": "And that's fine. Most people are still searching at that age.",
+   "picture": "tag THAT'S FINE, pawns wandering"
+  },
+  {
+   "text": "In his sixties, his small restaurant lost its customers when a new highway bypassed it.",
+   "picture": "a road forks away from the restaurant"
+  },
+  {
+   "text": "He had a recipe and a bad pension check. Nothing else.",
+   "picture": "a recipe card and a thin check"
+  },
+  {
+   "text": "So he drove from town to town, offering his chicken recipe to restaurant owners.",
+   "picture": "a car on a long road, little restaurants appear"
+  },
+  {
+   "text": "Plenty said no. He kept driving.",
+   "picture": "a row of ✕ marks, the car continues"
+  },
+  {
+   "text": "Some days he slept in his car between towns.",
+   "picture": "a car with a pillow"
+  },
+  {
+   "text": "The idea he carried at sixty-two turned into a chain you've eaten at.",
+   "picture": "a map lights up with bucket icons worldwide"
+  },
+  {
+   "text": "You're not late. You're just not started.",
+   "picture": "the 62 on the clock turns into a start flag",
+   "punch": true
+  },
+  {
+   "text": "Whatever you've been postponing, age is the weakest excuse.",
+   "picture": "an AGE tag cracks"
+  },
+  {
+   "text": "Start before you feel ready, and keep driving. Follow for more stories like this.",
+   "picture": "back to opening: YOU beside the bucket, ring"
+  }
+ ]
+}

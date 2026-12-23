@@ -1,0 +1,79 @@
+{
+ "id": "bt06",
+ "title": "You get four thousand weeks",
+ "orientation": "9:16",
+ "type": "growth",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "A long life is only 4,160 weeks. How will you spend yours? #time #life #mindset #selfimprovement #fyp",
+ "facts": "Computed: 80 years x 52 weeks = 4,160 weeks. Idea after Oliver Burkeman's book 'Four Thousand Weeks' (roughly the length of an average life).",
+ "words": 149,
+ "lines": [
+  {
+   "text": "You get about four thousand weeks.",
+   "picture": "frame 0 vertical: cyan YOU small below a giant grid of dots, the number 4,160 glows, ? ring; pop 0.4 s, ring 1.2 s"
+  },
+  {
+   "text": "Eighty years. Fifty-two weeks each. Four thousand one hundred sixty.",
+   "picture": "80 × 52 = 4,160 appears"
+  },
+  {
+   "text": "That's the whole thing. A long life, if you're lucky.",
+   "picture": "the grid of 4,160 dots, one row per year"
+  },
+  {
+   "text": "It sounds like a lot, until you see it as a grid on one screen.",
+   "picture": "the grid fits a phone screen"
+  },
+  {
+   "text": "And that's fine. Nobody teaches us to count it.",
+   "picture": "tag THAT'S FINE"
+  },
+  {
+   "text": "Now color in the weeks you've already used.",
+   "picture": "dots fill with grey from the top"
+  },
+  {
+   "text": "Sleeping, working, scrolling. Most of them just happened.",
+   "picture": "icons: bed, desk, phone over the greyed dots"
+  },
+  {
+   "text": "What's left isn't endless. It's a few rows of dots.",
+   "picture": "only a few rows glow white"
+  },
+  {
+   "text": "Each week is one of those dots. This one too.",
+   "picture": "one white dot pulses"
+  },
+  {
+   "text": "You don't have to fix your whole life. Just choose this week.",
+   "picture": "YOU picks one dot and it blazes",
+   "punch": true
+  },
+  {
+   "text": "Call one person. Start one thing. Finish one thing.",
+   "picture": "three icons: phone, seed, flag"
+  },
+  {
+   "text": "Don't wait for a perfect start date. Weeks don't pause for plans.",
+   "picture": "a calendar flips by itself"
+  },
+  {
+   "text": "Do that for fifty-two weeks, and you'll have lived a year.",
+   "picture": "a row of dots turns green"
+  },
+  {
+   "text": "Small choices, repeated, are how a life gets built.",
+   "picture": "bricks form a house"
+  },
+  {
+   "text": "Count the weeks, and make them count. Follow for more.",
+   "picture": "back to opening: YOU under the grid, ring"
+  }
+ ]
+}

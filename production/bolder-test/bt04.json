@@ -1,0 +1,79 @@
+{
+ "id": "bt04",
+ "title": "Twelve said no",
+ "orientation": "16:9",
+ "type": "growth",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) aurelia & dopuu",
+ "backup": "FOCUS 3 (Ultra Slowed) quietshadow",
+ "caption": "Rejected twelve times: how J.K. Rowling kept going. #rejection #persistence #motivation #mindset #fyp",
+ "facts": "Widely reported: Harry Potter and the Philosopher's Stone was rejected by twelve publishers before Bloomsbury accepted it (1996-97). Verify with Bloomsbury / Rowling interview before voicing.",
+ "words": 143,
+ "lines": [
+  {
+   "text": "Twelve publishers said no.",
+   "picture": "frame 0: cyan YOU at a desk with a stack of rejection letters and the number 12, a book glows, ? ring; pop 0.4 s, ring 1.2 s"
+  },
+  {
+   "text": "You've probably been told no once, and quit.",
+   "picture": "a single ✕ and a door closing"
+  },
+  {
+   "text": "She was a single mother, writing in cafes, with almost no money.",
+   "picture": "a pawn writing at a café table"
+  },
+  {
+   "text": "One writer was told no twelve times for the same book.",
+   "picture": "twelve letters stack up with ✕ stamps"
+  },
+  {
+   "text": "And that's fine. Rejection hurts, and it's supposed to.",
+   "picture": "tag THAT'S FINE, a bruise icon"
+  },
+  {
+   "text": "Each letter said the same thing: not for us.",
+   "picture": "letters stamped NOT FOR US"
+  },
+  {
+   "text": "Some didn't even read the whole thing before replying.",
+   "picture": "a letter being tossed aside"
+  },
+  {
+   "text": "But a small publisher read it and said yes.",
+   "picture": "a thirteenth letter opens glowing"
+  },
+  {
+   "text": "That book became a series millions grew up with.",
+   "picture": "book multiplies into a huge bookshelf"
+  },
+  {
+   "text": "No, from one person, isn't a verdict on your work.",
+   "picture": "a lone pawn shaking its head, tiny against a crowd"
+  },
+  {
+   "text": "It's one opinion. You only need the right one.",
+   "picture": "one door lit among twelve closed"
+  },
+  {
+   "text": "The twelfth no is just the room before the yes.",
+   "picture": "a twelfth ✕ fades into a door opening",
+   "punch": true
+  },
+  {
+   "text": "Keep sending it out. Keep making it better.",
+   "picture": "an arrow loop: write, send, improve"
+  },
+  {
+   "text": "Nobody remembers the twelve letters, only the book that finally made it.",
+   "picture": "the letters fade, the book stays lit"
+  },
+  {
+   "text": "Quit after the first no, and you never find the thirteenth. Follow for more.",
+   "picture": "back to opening: YOU, letters, glowing book, ring"
+  }
+ ]
+}

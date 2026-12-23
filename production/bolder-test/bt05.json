@@ -1,0 +1,79 @@
+{
+ "id": "bt05",
+ "title": "Your parents have 200 days",
+ "orientation": "9:16",
+ "type": "growth",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "How many days do you have left with your parents? Maybe 200. #parents #family #time #mindset #fyp",
+ "facts": "Computed illustration, not a statistic: if you see your parents ~10 days a year and they have ~20 years left, that is ~200 days. Label as 'might'. Idea after Tim Urban's 'The Tail End'.",
+ "words": 144,
+ "lines": [
+  {
+   "text": "You might have two hundred days left with your parents.",
+   "picture": "frame 0 vertical: cyan YOU small at the bottom, big glowing 200 above, two parent icons fading, ? ring; pop 0.4 s, ring 1.2 s"
+  },
+  {
+   "text": "Not years. Days. Do the math with me.",
+   "picture": "a calculator"
+  },
+  {
+   "text": "Most people never count it. It sounds too small to be true.",
+   "picture": "a jar looks too small"
+  },
+  {
+   "text": "You see them maybe ten days a year, all together.",
+   "picture": "a calendar with ten days lit"
+  },
+  {
+   "text": "They might have twenty good years left.",
+   "picture": "a twenty-year bar, parent icons"
+  },
+  {
+   "text": "Ten days times twenty years. That's two hundred days.",
+   "picture": "10 × 20 = 200 appears and glows"
+  },
+  {
+   "text": "And that's fine. Life got busy. You didn't plan this.",
+   "picture": "tag THAT'S FINE, a full calendar"
+  },
+  {
+   "text": "But you'd never guess it was that few.",
+   "picture": "a jar of 200 beads, almost small"
+  },
+  {
+   "text": "Two hundred days is less than a year. It's every holiday, every visit.",
+   "picture": "the jar beside a single year calendar"
+  },
+  {
+   "text": "So the next visit isn't just a visit. It's one of two hundred.",
+   "picture": "one bead lights and drops",
+   "punch": true
+  },
+  {
+   "text": "Call them tonight. Don't text. Call.",
+   "picture": "a phone ringing, a mom icon"
+  },
+  {
+   "text": "Visit them for a whole weekend. Cook with them, and listen.",
+   "picture": "a pan and a chair"
+  },
+  {
+   "text": "Ask what they remember. Ask what they're proud of.",
+   "picture": "two speech bubbles"
+  },
+  {
+   "text": "Take a photo together. You'll want it later.",
+   "picture": "a camera flash"
+  },
+  {
+   "text": "Make every day count. Share this with someone you love.",
+   "picture": "back to opening: YOU and parents, the 200 beads, ring"
+  }
+ ]
+}

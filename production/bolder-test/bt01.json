@@ -1,0 +1,95 @@
+{
+ "id": "bt01",
+ "title": "Ten years costs this",
+ "orientation": "16:9",
+ "type": "money",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "Einaudi: Experience",
+ "caption": "How much starting late costs: ten years is $420,000. #investing #compoundinterest #money #retirement #fyp",
+ "facts": "Computed: $300/month, 7%/yr compounded monthly, ordinary annuity: 40 yrs = $787,444 (contributions $144,000); 30 yrs = $365,991 (contributions $108,000); gap $421,453. Illustration, not a promise of returns.",
+ "words": 213,
+ "lines": [
+  {
+   "text": "Ten years costs four hundred twenty thousand dollars.",
+   "picture": "BIG CHART frame 0: two rising curves, YOU at the top of the tall one, a $420,000 gap bracket pops by 0.4 s, ? ring by 1.2 s"
+  },
+  {
+   "text": "Two people save three hundred dollars every month.",
+   "picture": "two pawns side by side, each with a $300 jar"
+  },
+  {
+   "text": "Same amount. Same seven percent a year. Only the start date differs.",
+   "picture": "a timeline: one pawn starts at the left, the other ten years later"
+  },
+  {
+   "text": "Nobody here is rich. Both are ordinary savers with ordinary jobs.",
+   "picture": "two plain pawns with ordinary lunchboxes"
+  },
+  {
+   "text": "The first starts at twenty-five and stops at sixty-five. Forty years.",
+   "picture": "left pawn, 40-year bar glows"
+  },
+  {
+   "text": "The second waits until thirty-five. Thirty years.",
+   "picture": "right pawn, 30-year bar glows"
+  },
+  {
+   "text": "The late starter puts in one hundred eight thousand dollars.",
+   "picture": "a jar labelled $108,000 fills"
+  },
+  {
+   "text": "The early starter puts in one hundred forty-four thousand.",
+   "picture": "a jar labelled $144,000 fills"
+  },
+  {
+   "text": "That's only thirty-six thousand more in deposits.",
+   "picture": "a small gap bar of $36,000 between the jars"
+  },
+  {
+   "text": "The extra deposits are small. The extra result is enormous.",
+   "picture": "small bar vs huge bar"
+  },
+  {
+   "text": "But the early starter ends with about seven hundred eighty-seven thousand.",
+   "picture": "the tall curve climbs to $787,000"
+  },
+  {
+   "text": "The late starter ends with about three hundred sixty-six thousand.",
+   "picture": "the short curve stops at $366,000"
+  },
+  {
+   "text": "Thirty-six thousand extra bought four hundred twenty-one thousand extra.",
+   "picture": "the gap between the curves lights up, $421,000, a $36K arrow into it",
+   "punch": true
+  },
+  {
+   "text": "Why? Because money you invest early has decades to earn on its own earnings.",
+   "picture": "snowball rolling down a long slope, growing"
+  },
+  {
+   "text": "The first ten years do the heaviest lifting, and no later effort buys them back.",
+   "picture": "the first ten years of the curve glow, a locked door beyond"
+  },
+  {
+   "text": "These numbers are an example, not a promise. Markets go up and down.",
+   "picture": "small disclaimer tag, wobbly line fits inside a band"
+  },
+  {
+   "text": "Your own returns will differ, but the shape of the chart stays the same.",
+   "picture": "a bendy line inside a safe band"
+  },
+  {
+   "text": "So don't wait for the perfect amount. Start with whatever you can spare today.",
+   "picture": "YOU drops one coin into the jar, curve starts"
+  },
+  {
+   "text": "Time is the only part of this you can't earn back. Spend it wisely, and follow for more money charts.",
+   "picture": "back to opening: YOU on the tall curve, ring, FOLLOW tag"
+  }
+ ]
+}

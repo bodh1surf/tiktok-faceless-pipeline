@@ -1,0 +1,135 @@
+{
+ "id": "bt01",
+ "title": "Ten years costs this",
+ "orientation": "16:9",
+ "type": "money",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "backup": "Einaudi: Experience",
+ "caption": "How much starting late costs: ten years is $420,000. #investing #compoundinterest #money #retirement #fyp",
+ "facts": "Computed: $300/month, 7%/yr compounded monthly, ordinary annuity: 40 yrs = $787,444 (contributions $144,000); 30 yrs = $365,991 (contributions $108,000); gap $421,453. Illustration, not a promise of returns.",
+ "words": 213,
+ "lines": [
+  {
+   "text": "Ten years costs four hundred twenty thousand dollars.",
+   "picture": "BIG CHART frame 0: two rising curves, YOU at the top of the tall one, a $420,000 gap bracket pops by 0.4 s, ? ring by 1.2 s",
+   "caps": "TEN YEARS COSTS|*$420,000=5*",
+   "gap": 0.22
+  },
+  {
+   "text": "Two people save three hundred dollars every month.",
+   "picture": "two pawns side by side, each with a $300 jar",
+   "caps": "*TWO* PEOPLE SAVE|*THREE* HUNDRED DOLLARS|EVERY *MONTH.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Same amount. Same seven percent a year. Only the start date differs.",
+   "picture": "a timeline: one pawn starts at the left, the other ten years later",
+   "caps": "SAME *AMOUNT.*|SAME *SEVEN* PERCENT|A YEAR.|*ONLY* THE START|DATE *DIFFERS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Nobody here is rich. Both are ordinary savers with ordinary jobs.",
+   "picture": "two plain pawns with ordinary lunchboxes",
+   "caps": "*NOBODY* HERE IS|*RICH.* BOTH ARE|*ORDINARY* SAVERS WITH|*ORDINARY* JOBS.",
+   "gap": 0.22
+  },
+  {
+   "text": "The first starts at twenty-five and stops at sixty-five. Forty years.",
+   "picture": "left pawn, 40-year bar glows",
+   "caps": "THE FIRST *STARTS*|AT *TWENTY-FIVE* AND|STOPS AT *SIXTY-FIVE.*|FORTY *YEARS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The second waits until thirty-five. Thirty years.",
+   "picture": "right pawn, 30-year bar glows",
+   "caps": "THE *SECOND* WAITS|UNTIL *THIRTY-FIVE.*|THIRTY *YEARS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The late starter puts in one hundred eight thousand dollars.",
+   "picture": "a jar labelled $108,000 fills",
+   "caps": "THE *LATE* STARTER|PUTS IN *ONE*|*HUNDRED* EIGHT THOUSAND|*DOLLARS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The early starter puts in one hundred forty-four thousand.",
+   "picture": "a jar labelled $144,000 fills",
+   "caps": "THE *EARLY* STARTER|PUTS IN *ONE*|*HUNDRED* FORTY-FOUR|*THOUSAND.*",
+   "gap": 0.22
+  },
+  {
+   "text": "That's only thirty-six thousand more in deposits.",
+   "picture": "a small gap bar of $36,000 between the jars",
+   "caps": "THAT'S *ONLY* THIRTY-SIX|*THOUSAND* MORE IN|*DEPOSITS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The extra deposits are small. The extra result is enormous.",
+   "picture": "small bar vs huge bar",
+   "caps": "THE EXTRA *DEPOSITS*|ARE *SMALL.*|THE EXTRA *RESULT*|IS *ENORMOUS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "But the early starter ends with about seven hundred eighty-seven thousand.",
+   "picture": "the tall curve climbs to $787,000",
+   "caps": "BUT THE *EARLY*|*STARTER* ENDS WITH|ABOUT *SEVEN* HUNDRED|EIGHTY-SEVEN *THOUSAND.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The late starter ends with about three hundred sixty-six thousand.",
+   "picture": "the short curve stops at $366,000",
+   "caps": "THE *LATE* STARTER|ENDS WITH ABOUT|*THREE* HUNDRED SIXTY-SIX|*THOUSAND.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Thirty-six thousand extra bought four hundred twenty-one thousand extra.",
+   "picture": "the gap between the curves lights up, $421,000, a $36K arrow into it",
+   "punch": true,
+   "caps": "THIRTY-SIX *THOUSAND*|EXTRA BOUGHT *FOUR*|*HUNDRED* TWENTY-ONE|*THOUSAND* EXTRA.",
+   "gap": 0.45
+  },
+  {
+   "text": "Why? Because money you invest early has decades to earn on its own earnings.",
+   "picture": "snowball rolling down a long slope, growing",
+   "caps": "WHY? *BECAUSE* MONEY|YOU INVEST *EARLY*|HAS *DECADES* TO|EARN ON ITS|OWN *EARNINGS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The first ten years do the heaviest lifting, and no later effort buys them back.",
+   "picture": "the first ten years of the curve glow, a locked door beyond",
+   "caps": "THE FIRST *TEN*|*YEARS* DO THE|*HEAVIEST* LIFTING,|AND NO LATER|*EFFORT* BUYS THEM|BACK.",
+   "gap": 0.22
+  },
+  {
+   "text": "These numbers are an example, not a promise. Markets go up and down.",
+   "picture": "small disclaimer tag, wobbly line fits inside a band",
+   "caps": "THESE *NUMBERS* ARE|AN *EXAMPLE,*|NOT A *PROMISE.*|*MARKETS* GO UP|AND DOWN.",
+   "gap": 0.22
+  },
+  {
+   "text": "Your own returns will differ, but the shape of the chart stays the same.",
+   "picture": "a bendy line inside a safe band",
+   "caps": "YOUR OWN *RETURNS*|WILL *DIFFER,*|BUT THE SHAPE|OF THE CHART|STAYS THE SAME.",
+   "gap": 0.22
+  },
+  {
+   "text": "So don't wait for the perfect amount. Start with whatever you can spare today.",
+   "picture": "YOU drops one coin into the jar, curve starts",
+   "caps": "SO DON'T WAIT|FOR THE *PERFECT*|*AMOUNT.*|START WITH *WHATEVER*|YOU CAN SPARE|*TODAY.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Time is the only part of this you can't earn back. Spend it wisely, and follow for more money charts.",
+   "picture": "back to opening: YOU on the tall curve, ring, FOLLOW tag",
+   "caps": "TIME IS THE|*ONLY* PART OF|THIS YOU CAN'T|EARN BACK.|SPEND IT *WISELY,*|AND *FOLLOW* FOR|MORE MONEY *CHARTS.*",
+   "gap": 0.22
+  }
+ ],
+ "aspect": "16:9",
+ "look": "bold"
+}

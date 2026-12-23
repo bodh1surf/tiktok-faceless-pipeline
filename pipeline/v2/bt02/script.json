@@ -1,0 +1,141 @@
+{
+ "id": "bt02",
+ "title": "One percent costs this",
+ "orientation": "16:9",
+ "type": "money",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+3%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Einaudi: Experience",
+ "backup": "Inspiring Violins (D'MICHEL LEB & soul frequency)",
+ "caption": "How fees eat your returns: one percent costs $107,000. #investing #fees #money #retirement #fyp",
+ "facts": "Computed: $500/month for 30 yrs, 7% vs 6% annual compounded monthly: $609,985 vs $502,258; difference $107,728; contributions $180,000 either way. Illustration; fee drag assumed 1 point.",
+ "words": 215,
+ "lines": [
+  {
+   "text": "One percent costs you one hundred seven thousand dollars.",
+   "picture": "BIG CHART frame 0: two curves splitting, YOU on the top one, a $107,000 gap bracket pops by 0.4 s, ? ring by 1.2 s",
+   "caps": "ONE PERCENT COSTS YOU|*$107,000=5*",
+   "gap": 0.22
+  },
+  {
+   "text": "Picture five hundred dollars invested every month for thirty years.",
+   "picture": "a calendar flipping, a $500 jar",
+   "caps": "PICTURE *FIVE* HUNDRED|*DOLLARS* INVESTED|EVERY MONTH FOR|THIRTY *YEARS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "A fee sounds small until you see it over decades.",
+   "picture": "a fee tag zooms out to a long timeline",
+   "caps": "A FEE *SOUNDS*|SMALL UNTIL YOU|SEE IT OVER|*DECADES.*",
+   "gap": 0.22
+  },
+  {
+   "text": "You put in one hundred eighty thousand dollars of your own money.",
+   "picture": "jar labelled $180,000",
+   "caps": "YOU PUT IN|*ONE* HUNDRED EIGHTY|*THOUSAND* DOLLARS|OF YOUR OWN|*MONEY.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Fund A grows seven percent a year. Fund B grows six.",
+   "picture": "two funds with labels 7% and 6%",
+   "caps": "FUND A GROWS|*SEVEN* PERCENT A|YEAR. FUND B|GROWS *SIX.*",
+   "gap": 0.22
+  },
+  {
+   "text": "That one percent gap sounds tiny. It sounds like nothing.",
+   "picture": "a tiny 1% tag shrinks to a dot",
+   "caps": "THAT *ONE* PERCENT|GAP *SOUNDS* TINY.|IT *SOUNDS* LIKE|*NOTHING.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Fund A ends near six hundred ten thousand dollars.",
+   "picture": "the high curve reaches $610,000",
+   "caps": "FUND A ENDS|NEAR *SIX* HUNDRED|*TEN* THOUSAND DOLLARS.",
+   "gap": 0.22
+  },
+  {
+   "text": "Fund B ends near five hundred two thousand.",
+   "picture": "the low curve reaches $502,000",
+   "caps": "FUND B ENDS|NEAR *FIVE* HUNDRED|*TWO* THOUSAND.",
+   "gap": 0.22
+  },
+  {
+   "text": "Same deposits. Same thirty years. One percent apart.",
+   "picture": "two equal jars, one gap",
+   "caps": "SAME *DEPOSITS.*|SAME THIRTY *YEARS.*|*ONE* PERCENT APART.",
+   "gap": 0.22
+  },
+  {
+   "text": "The difference is one hundred seven thousand dollars, gone to fees and drag.",
+   "picture": "the gap between curves glows $107,000 and coins float away",
+   "punch": true,
+   "caps": "THE *DIFFERENCE* IS|*ONE* HUNDRED SEVEN|*THOUSAND* DOLLARS,|*GONE* TO FEES|AND DRAG.",
+   "gap": 0.45
+  },
+  {
+   "text": "That's more than half of everything you deposited.",
+   "picture": "a pie slice larger than a half of the $180,000 jar",
+   "caps": "*THAT'S* MORE THAN|HALF OF *EVERYTHING*|YOU *DEPOSITED.*",
+   "gap": 0.22
+  },
+  {
+   "text": "A fee is paid every year, on a bigger and bigger balance.",
+   "picture": "a fee meter ticking on a growing pile",
+   "caps": "A FEE IS|PAID EVERY YEAR,|ON A *BIGGER*|AND BIGGER *BALANCE.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Every year, the fee takes its share before you see any growth.",
+   "picture": "a slice cut off the growth bar every year",
+   "caps": "EVERY YEAR,|THE FEE TAKES|ITS SHARE *BEFORE*|YOU SEE ANY|*GROWTH.*",
+   "gap": 0.22
+  },
+  {
+   "text": "So the cost grows quietly while your account looks healthy.",
+   "picture": "a healthy green bar hides a leak underneath",
+   "caps": "SO THE COST|GROWS *QUIETLY* WHILE|YOUR *ACCOUNT* LOOKS|*HEALTHY.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Check the expense ratio of what you own. Lower is usually better.",
+   "picture": "a magnifying glass over a ratio label 0.1% vs 1%",
+   "caps": "CHECK THE *EXPENSE*|RATIO OF WHAT|YOU OWN.|LOWER IS *USUALLY*|*BETTER.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Many index funds charge a tiny fraction of a percent. Some funds charge much more.",
+   "picture": "two labels: low fee, high fee",
+   "caps": "MANY INDEX FUNDS|*CHARGE* A TINY|*FRACTION* OF A|*PERCENT.*|SOME FUNDS *CHARGE*|MUCH MORE.",
+   "gap": 0.22
+  },
+  {
+   "text": "This is an example with assumed returns. Real returns will differ.",
+   "picture": "small disclaimer tag, wobbly line",
+   "caps": "THIS IS AN|*EXAMPLE* WITH ASSUMED|*RETURNS.*|REAL *RETURNS* WILL|*DIFFER.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Small percentages, repeated for decades, become big money.",
+   "picture": "stacking blocks: percent, years, big tower",
+   "caps": "SMALL *PERCENTAGES,*|*REPEATED* FOR DECADES,|*BECOME* BIG MONEY.",
+   "gap": 0.22
+  },
+  {
+   "text": "Nobody sends you a bill for this. It just comes out of your balance.",
+   "picture": "an invisible hand takes coins",
+   "caps": "*NOBODY* SENDS YOU|A BILL FOR|THIS. IT JUST|COMES OUT OF|YOUR *BALANCE.*",
+   "gap": 0.22
+  },
+  {
+   "text": "What you don't notice, you can't fight. Follow for more charts like this.",
+   "picture": "back to opening: YOU on the top curve, ring, FOLLOW tag",
+   "caps": "WHAT YOU DON'T|*NOTICE,*|YOU CAN'T *FIGHT.*|*FOLLOW* FOR MORE|*CHARTS* LIKE THIS.",
+   "gap": 0.22
+  }
+ ],
+ "aspect": "16:9",
+ "look": "bold"
+}

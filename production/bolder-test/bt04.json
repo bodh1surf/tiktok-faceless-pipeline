@@ -11,8 +11,8 @@
  "sound": "Les (Instrumental Slowed) aurelia & dopuu",
  "backup": "FOCUS 3 (Ultra Slowed) quietshadow",
  "caption": "Rejected twelve times: how J.K. Rowling kept going. #rejection #persistence #motivation #mindset #fyp",
- "facts": "Widely reported: Harry Potter and the Philosopher's Stone was rejected by twelve publishers before Bloomsbury accepted it (1996-97). Verify with Bloomsbury / Rowling interview before voicing.",
- "words": 143,
+ "facts": "J.K. Rowling's first Harry Potter book was rejected by twelve publishers before Bloomsbury accepted it; the only supported rejection reason is 'too long'. Source: research/fact-checks/2026-12-23-bolder-bt03-bt04.md.",
+ "words": 125,
  "lines": [
   {
    "text": "Twelve publishers said no.",
@@ -33,14 +33,6 @@
   {
    "text": "And that's fine. Rejection hurts, and it's supposed to.",
    "picture": "tag THAT'S FINE, a bruise icon"
-  },
-  {
-   "text": "Each letter said the same thing: not for us.",
-   "picture": "letters stamped NOT FOR US"
-  },
-  {
-   "text": "Some didn't even read the whole thing before replying.",
-   "picture": "a letter being tossed aside"
   },
   {
    "text": "But a small publisher read it and said yes.",

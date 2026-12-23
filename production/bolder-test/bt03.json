@@ -1,6 +1,6 @@
 {
  "id": "bt03",
- "title": "Sanders started at sixty-two",
+ "title": "Sanders started in his sixties",
  "orientation": "16:9",
  "type": "growth",
  "engine": "edge",
@@ -10,13 +10,13 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "Is it too late to start? Colonel Sanders began franchising in his sixties. #neverlate #motivation #mindset #success #fyp",
- "facts": "Harland Sanders (b. 1890) began franchising his fried chicken recipe in 1952 (~age 62); KFC became a global chain. Verify with Britannica / KFC history before voicing.",
- "words": 141,
+ "caption": "Is it too late to start? Colonel Sanders began franchising in his early sixties. #neverlate #motivation #mindset #success #fyp",
+ "facts": "Harland Sanders (b. 1890): first KFC franchise 1952 (age 61-62, no source says exactly 62); sold his Corbin restaurant at 65 after a new highway bypassed it; first Social Security check about $105. Source: research/fact-checks/2026-12-23-bolder-bt03-bt04.md.",
+ "words": 146,
  "lines": [
   {
-   "text": "Sanders started at sixty-two.",
-   "picture": "frame 0: cyan YOU beside an old pawn with a white suit and a bucket icon, the number 62 glows, ? ring; pop 0.4 s, ring 1.2 s"
+   "text": "Sanders started in his sixties.",
+   "picture": "frame 0: cyan YOU beside an old pawn with a white suit and a bucket icon, the number 60s glows, ? ring; pop 0.4 s, ring 1.2 s"
   },
   {
    "text": "You probably think you're late. Late for what?",
@@ -35,11 +35,7 @@
    "picture": "tag THAT'S FINE, pawns wandering"
   },
   {
-   "text": "In his sixties, his small restaurant lost its customers when a new highway bypassed it.",
-   "picture": "a road forks away from the restaurant"
-  },
-  {
-   "text": "He had a recipe and a bad pension check. Nothing else.",
+   "text": "He had a recipe and a one hundred five dollar Social Security check. Nothing else.",
    "picture": "a recipe card and a thin check"
   },
   {
@@ -55,12 +51,16 @@
    "picture": "a car with a pillow"
   },
   {
-   "text": "The idea he carried at sixty-two turned into a chain you've eaten at.",
+   "text": "Then a new highway bypassed his restaurant, and he sold it at sixty-five.",
+   "picture": "a road forks away from the restaurant"
+  },
+  {
+   "text": "The idea he carried in his early sixties turned into a chain you've eaten at.",
    "picture": "a map lights up with bucket icons worldwide"
   },
   {
    "text": "You're not late. You're just not started.",
-   "picture": "the 62 on the clock turns into a start flag",
+   "picture": "the 60s on the clock turns into a start flag",
    "punch": true
   },
   {

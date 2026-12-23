@@ -223,3 +223,6 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 
 ## 2026-12-19 · Researcher: what's working brief
 - `research/briefs/2026-12-19-whats-working.md`: cryothum still gets 6-40K with 6-12-word proverb hooks; discplined.mind collapsed to 311-821 views on repetitive posts (same cap as us). For today's batch: short hooks shown at frame 0, payoff image at frame 0, ≥4 vertical 9:16 tests, ≥3 visual styles, mix 20-30 s + 60-70 s, the d01 trend piece, and post 2-3/day, not all at once.
+
+## 2026-12-23 · Researcher: trend sweep
+- `research/trends/2026-12-23.md`: cryothum 131.2K (18-43K per post, one-line hooks); discplined.mind 54.4K but recent posts only 0.6-2.2K; moneyinmono splits cooling. No new niche trend this week (Christmas).

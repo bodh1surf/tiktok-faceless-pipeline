@@ -54,6 +54,7 @@ def load():
             type=family(m.get('style', '')), sound=(m.get('sound') or '?').split(' @')[0][:40],
             cover=m.get('cover_style') or '?', theme=m.get('theme') or '?',
             hook=hook_kind(m.get('hook', '')),
+            ai='AI label OFF' if 'AI label OFF' in m.get('notes', '') else 'AI label ON' if 'AI label ON' in m.get('notes', '') else '?',
         ))
     return sorted(rows, key=lambda r: r['posted'])
 
@@ -133,7 +134,7 @@ def main():
     else:
         call = f'views NOT holding at {per_day}/day -> step back to {max(per_day - 1, 1)}/day.' if ok is False else 'keep current rate.'
     lines.append('- Posts/day call: ' + call)
-    for key, title in (('slot', 'Post time (UK)'), ('type', 'Video type'), ('length_b', 'Length'), ('hook', 'Hook style'),
+    for key, title in (('ai', 'AI label'), ('slot', 'Post time (UK)'), ('type', 'Video type'), ('length_b', 'Length'), ('hook', 'Hook style'),
                        ('sound', 'Sound'), ('cover', 'Cover'), ('theme', 'Colour theme')):
         lines += ['', f'## {title}', table(rows, key)]
     lines += ['', '## Per video', '| id | posted | age h | views | avg watch s | watch % | full % | likes % | saves % | follows | FYP % |',

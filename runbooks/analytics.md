@@ -62,14 +62,9 @@ If you hit a login page or a CAPTCHA: stop, go to B, and write "Studio sign-in n
 - **Loser:** none of the above and views under the median. A format needs 3 posts before you call it a loser; under 3 = "keep testing".
 - **Compare groups** (type, length, hook, sound, cover, theme, post-time slot) only when each group has 3+ judged posts and the median views differ by 25% or more. Otherwise write "no difference".
 
-## Step 6. AI-label test (due Wed 23 Dec 2026)
-- Background: the first 12 posts (6 Dec to 17 Dec) all had the AI label ON and all landed at 213-265 views. Posts from 19 Dec on have it OFF.
-- Take the first 4 AI-OFF posts (by post date) that are 24 h or more old.
-- Verdict when 4 are judged (or by Wed 23 Dec, whichever is first, using what exists):
-  - Median views of the AI-OFF posts at least 300 -> label WAS part of the cap. Rule: AI label stays OFF on every post. Write "AI-OFF confirmed" in RULES-FROM-DATA.md.
-  - Median 230-299 -> inconclusive. Keep AI label OFF anyway and keep testing; write "inconclusive".
-  - Median under 230 -> no effect. Write "AI label not the cap"; the cap is account-level or the first second.
-- Message the owner (step 9) with the verdict in one line.
+## Step 6. AI label (DECIDED 23 Dec: OFF on every post)
+- Result: 13 AI-ON posts median 234 views; 5 AI-OFF posts median 718 (same videos jumped 230 -> 700+). Rule: AI label stays OFF forever.
+- Each run: check every new post's `notes` has `AI label OFF`. If a post shows ON (views near 230 while others are 600+), tell the Video Maker thread and the owner in one line.
 
 ## Step 7. Update the rules (this is how everyone learns)
 Edit `analytics/RULES-FROM-DATA.md`:
@@ -104,8 +99,8 @@ Message the owner (`post_message` in this thread, 2-4 lines, results first, plai
 ## Step 10. Finish
 Update the progress checklist (all lines final), then end the turn. Next run is automatic.
 
-## Current state (19 Dec 2026), for context
-- 12 judged posts: 213-265 views, 91-98% For You, 0 followers from the last 11. Watch time is NOT linked to views here (o11 10.5 s, b05 9.4 s, m01 8.2 s all got 220-227).
-- Best likes: b04 15%, m01 16%. Best saves: m01 3.1%, o01 3.6%.
-- Live test: AI label OFF (from 19 Dec) vs ON (earlier). Verdict due Wed 23 Dec (step 6).
+## Current state (23 Dec 2026), for context
+- AI label OFF = ~718 median views vs 234 with it ON. Rule: OFF always.
+- New bottleneck: followers (700+ views gives 0-1 new follower per post). Track new followers per post and total followers.
+- 3/day: decide on the Fri 25 Dec run (needs 6 posts at 2/day holding at 85%+ of 718).
 - Fixed rules still apply: one dark cover template, researched sound list only, 17/20/23 UK rotation, 2D only, no reposts.

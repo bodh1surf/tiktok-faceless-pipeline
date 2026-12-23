@@ -41,3 +41,7 @@ Source: `research/accounts/discplined.mind/README.md` (1-month-old account, 32.5
 
 ## 4. Lengths measured after voicing (2026-12-19)
 Andrew +4%/+14% runs ~2.9 words/s. 171-word money scripts came out 58-60 s (too short): **money explainers 192-205 words (175-180 came out at 56-58 s), growth 125-140 words** from now on.
+
+## 23 Dec analytics update
+- Views no longer capped (label-OFF ~718 vs 234); bottleneck is followers. End every script on the quotable line PLUS a reason to follow (series framing fine, no follow-for-follow).
+- 1 in 4 scripts: people-story hook like o08 (second person + a number about someone close, e.g. "you might only have ~200 days left with your parents"); held viewers longest.

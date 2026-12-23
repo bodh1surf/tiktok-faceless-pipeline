@@ -36,7 +36,7 @@ def s3(t):
             else:
                 box(x, 600, 260, 170, GOLD, a, 9, (0.2, .15, .05), 14); poly([(x - 60, 515), (x - 60, 480), (x + 60, 480), (x + 60, 515)], GOLD, a, 9, None, False)
         text(['FARM', 'RAIL', 'SALES'][i], x, 780, 70, WHITE, a, outline=8) if False else None
-    old(CX, 0, 0)
+    text('ODD JOBS', CX, 770, 120, GREY, pop(t, S(3) + .15)[1], outline=10)
 def s4(t):
     tick(CX, 560, 200, seg(t, S(4) + .15, S(4) + .7), ACC, 1, 60)
     for i, x in enumerate((260, 560, 1360, 1660)): pawn(x + 25 * math.sin(t * 1.5 + i), FLOOR, 250 + 20 * (i % 2), 'grey', .9)

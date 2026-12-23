@@ -31,7 +31,7 @@ def s3(t):
     pawn(110, FLOOR, 200, 'you', 1)
 def s4(t):
     tick(540, 540, 170, seg(t, S(4) + .1, S(4) + .6), ACC, 1, 50)
-    k, a = pop(t, wt(4, 'rejection') - .1); circle(1340, 540, 170 * k, RED, .85 * a); text('HURTS', 1340, 540, 120, WHITE, a, outline=8)
+    k, a = pop(t, S(4) + .5); circle(1340, 540, 170 * k, RED, .85 * a); text('HURTS', 1340, 540, 120, WHITE, a, outline=8)
     pawn(CX, FLOOR, 220, 'you', 1)
 def s5(t):
     o = eo(seg(t, S(5) + .9, S(5) + 1.6)); stage_glow(CX, 560, 420, ACC, .5 * o)

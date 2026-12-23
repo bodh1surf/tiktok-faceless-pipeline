@@ -28,6 +28,8 @@ def s1(t):
     weeks(1060, 3, t, S(1) + 1.0, .09, ACC, None, 120, 92)
     k, a = pop(t, wt(1, 'typo')); text('NOT A TYPO', CX, 1440 if False else 1430, 130, WHITE, a, outline=12)
 def s2(t):
+    pre = 1 - seg(t, wt(2, 'twenty') - .1, wt(2, 'twenty') + .15)
+    if pre > 0: text('DO THE MATH', CX, 960, 150, GOLD, pre * pop(t, S(2) + .1)[1], outline=12); text('?', CX, 1180, 300, GOLD, pre * pop(t, S(2) + .4)[1], outline=16)
     k1, a1 = pop(t, wt(2, 'twenty')); k2, a2 = pop(t, wt(2, 'three', 1) if False else wt(2, 'three'))
     with at(CX, 720, k1): text('20 MIN', CX, 720, 230, ACC, a1, outline=16)
     text('×', CX, 930, 140, GREY, a2, outline=10)
@@ -36,10 +38,13 @@ def s3(t):
     k1, a1 = pop(t, S(3) + .1); k2, a2 = pop(t, wt(3, 'about'))
     with at(CX, 760, k1): text('7,300', CX, 760, 270, WHITE, a1, outline=18); text('MINUTES', CX, 940, 110, GREY, a1, outline=10)
     arrow(CX, 1010, CX, 1130, seg(t, wt(3, 'about') - .2, wt(3, 'about') + .2), GOLD, 1, 16)
+    if t < wt(3, 'about'): clock(CX, 1260, 130, t * .2, 1); wedge(CX, 1260, 117, 20 / 60, ACC, .9)
     with at(CX, 1280, k2): text('122 HOURS', CX, 1280, 190, ACC, a2, outline=14)
 def s4(t):
+    pre = 1 - seg(t, wt(4, 'forty') - .1, wt(4, 'forty') + .15)
+    if pre > 0: text('1 WORK WEEK', CX, 1000, 150, WHITE, pre * pop(t, S(4) + .1)[1], outline=12); calendar(CX, 1230, 300, 200, 'MON-FRI', '5', pre, WHITE, WHITE, 100)
     for i in range(3):
-        k, a = pop(t, wt(4, 'three') + .25 * i if i else S(4) + .5); y = 700 + i * 210
+        k, a = pop(t, wt(4, 'three') + .25 * i if i else wt(4, 'forty')); y = 700 + i * 210
         with at(CX, y, k): frect(150, y - 70, 780, 140, 16, ACC, a * .95); text('40 HOURS', CX, y, 100, (0.02, .1, .05), a)
     text('3 WORK WEEKS', CX, 1360, 130, WHITE, pop(t, wt(4, 'three'))[1], outline=12)
 def s5(t):

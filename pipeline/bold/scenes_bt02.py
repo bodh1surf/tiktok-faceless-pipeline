@@ -26,9 +26,9 @@ def s0(t):
 def s1(t):
     f = (t - S(1)) * 1.1
     calendar(520, CY, 330, 330, 'MONTH', str(1 + int(f * 7) % 12), 1, WHITE, WHITE, 170)
-    jar(1180, FLOOR - 200, 340, 400, .2 + .1 * (f % 1), 1, WHITE, ACC, '$500', 110)
+    jar(1180, FLOOR - 190, 480, 340, .2 + .1 * (f % 1), 1, WHITE, ACC, '$500', 130)
     pawn(1600, FLOOR, 330, 'you', 1)
-    for i in range(3): coin(1180, lerp(TOP, FLOOR - 420, (t * 1.2 + i / 3) % 1), 38, 1)
+    for i in range(3): coin(1180, lerp(TOP + 30, FLOOR - 330, (t * 1.2 + i / 3) % 1), 38, 1)
 def s2(t):
     z = eo(seg(t, S(2) + .3, S(2) + 2.2))
     ln(X0, 560, X1, 560, GREY, 1, 8)
@@ -38,8 +38,8 @@ def s2(t):
     pawn(250, FLOOR, 300, 'you', 1)
 def s3(t):
     f = eo(seg(t, S(3) + .6, S(3) + 3.2))
-    jar(CX, FLOOR - 220, 420, 440, f, 1, WHITE, ACC, '$180,000', 120); pawn(420, FLOOR, 340, 'you', 1)
-    for i in range(4): coin(CX, lerp(TOP, FLOOR - 440, (t * 1.2 + i / 4) % 1), 42, 1 if f < .97 else 0)
+    jar(CX, FLOOR - 190, 760, 340, f, 1, WHITE, ACC, '$180,000', 130); pawn(420, FLOOR, 340, 'you', 1)
+    for i in range(4): coin(CX, lerp(TOP, FLOOR - 340, (t * 1.2 + i / 4) % 1), 42, 1 if f < .97 else 0)
 def s4(t):
     ka, aa = pop(t, wt(4, 'a')); kb, ab = pop(t, wt(4, 'b'))
     with at(520, 560, ka): text('FUND A', 520, 460, 100, ACC, aa, outline=9); text('7%', 520, 640, 260, ACC, aa, outline=14, glow=True)
@@ -52,16 +52,16 @@ def s5(t):
     pawn(210, FLOOR, 280, 'you', 1)
 def s6(t):
     p = eo(seg(t, S(6) + .1, S(6) + 2.6)); chart(X0, Y0, X1, Y1, fa, p, ACC, 1, 18)
-    xh, yh = pt(fa, p); text('$610,000', min(xh, X1 - 160), yh - 70, 120, ACC, seg(t, S(6) + 1.6, S(6) + 2.2), outline=10, glow=True)
+    xh, yh = pt(fa, p); text('$610,000', 800, 480, 130, ACC, seg(t, S(6) + 1.6, S(6) + 2.2), outline=10, glow=True)
 def s7(t):
     chart(X0, Y0, X1, Y1, fa, 1, DIM, .5, 12, False, True, False)
     p = eo(seg(t, S(7) + .1, S(7) + 2.4)); chart(X0, Y0, X1, Y1, fb, p, RED, 1, 18, True, False)
-    xh, yh = pt(fb, p); text('$502,000', min(xh, X1 - 160), yh + 80, 120, RED, seg(t, S(7) + 1.4, S(7) + 2), outline=10)
+    xh, yh = pt(fb, p); text('$502,000', 1000, 520, 130, RED, seg(t, S(7) + 1.4, S(7) + 2), outline=10)
 def s8(t):
-    jar(560, FLOOR - 200, 340, 400, 1, 1, WHITE, ACC, '$180K', 100); jar(1360, FLOOR - 200, 340, 400, 1, 1, WHITE, RED, '$180K', 100)
+    jar(520, FLOOR - 190, 540, 340, 1, 1, WHITE, ACC, '$180K', 120); jar(1400, FLOOR - 190, 540, 340, 1, 1, WHITE, RED, '$180K', 120)
     text('=', CX, 580, 200, WHITE, 1, outline=12); k, a = pop(t, wt(8, 'one', 1) if len(WORDS[8]) > 6 else S(8) + 2)
     text('1% APART', CX, 330 + 0, 0, WHITE, 0)
-    text('1% APART', CX, 760, 80, GOLD, a, outline=8)
+    text('1% APART', CX, 400, 100, GOLD, a, outline=8)
 def s9(t):
     two(); xe, ym, a = gap(t, S(9) + .2)
     k, a2 = pop(t, wt(9, 'one') - .1)
@@ -70,8 +70,8 @@ def s9(t):
         u = (t * .8 + i / 6) % 1; coin(lerp(xe - 140, xe + 30, u), ym - 80 - 150 * u, 34 * (1 - u * .5), a2 * (1 - u))
 def s10(t):
     p = eo(seg(t, S(10) + .3, S(10) + 1.2)); w = 1500; x0 = CX - w / 2
-    rrect(x0, 520, w, 150, 14); rgba(ACC, .9); P.c.fill(); text('$180,000 YOU PAID IN', CX - 100, 595, 74, (0.02, .1, .05), 1)
-    ww = w * (107.7 / 180) * p; rrect(x0, 700, ww, 150, 14); rgba(RED, 1); P.c.fill()
+    frect(x0, 520, w, 150, 14, ACC, .9); text('$180,000 YOU PAID IN', CX - 100, 595, 74, (0.02, .1, .05), 1)
+    ww = w * (107.7 / 180) * p; frect(x0, 700, ww, 150, 14, RED, 1)
     text('$107,000 LOST', x0 + ww / 2, 775, 74, WHITE, p); ln(CX, 480, CX, 880, GOLD, p, 6)
     text('MORE THAN HALF', CX, 410, 100, GOLD, seg(t, wt(10, 'half') - .2, wt(10, 'half') + .1), outline=9, glow=True)
 def s11(t):
@@ -82,11 +82,11 @@ def s11(t):
 def s12(t):
     for i in range(6):
         x = 330 + i * 250; f = seg(t, S(12) + .25 * i, S(12) + .25 * i + .5); h = 340 + 26 * i
-        rrect(x - 90, FLOOR - h, 180, h, 10); rgba(ACC, .95); P.c.fill()
-        rrect(x - 90, FLOOR - h, 180, h * .22 * f, 10); rgba(RED, 1); P.c.fill()
+        frect(x - 90, FLOOR - h, 180, h, 10, ACC, .95)
+        frect(x - 90, FLOOR - h, 180, h * .22 * f, 10, RED, 1)
     text('EVERY YEAR', CX, 395, 110, WHITE, 1, outline=9)
 def s13(t):
-    rrect(520, 470, 880, 250, 20); rgba(ACC, 1); P.c.fill(); text('LOOKS HEALTHY', CX, 595, 100, (0.02, .1, .05), 1)
+    frect(520, 470, 880, 250, 20, ACC, 1); text('LOOKS HEALTHY', CX, 595, 100, (0.02, .1, .05), 1)
     for i in range(5):
         u = (t * .9 + i / 5) % 1; coin(CX - 300 + i * 150, 720 + 120 * u, 34, 1 - u)
     ln(520, 740, 1400, 740, RED, 1, 10); pawn(1650, FLOOR, 300, 'you', 1)
@@ -105,13 +105,13 @@ def s17(t):
     for i, (lab, col, h) in enumerate(items):
         k, a = pop(t, S(17) + .2 + .9 * i); y = FLOOR - sum(x[2] for x in items[:i]) * 0
         x = 330 + 600 * i
-        with at(x, FLOOR - h / 2, k): rrect(x - 200, FLOOR - h, 400, h, 14); rgba(col, a); P.c.fill(); text(lab, x, FLOOR - h / 2, 110, (0.03, .05, .06), a)
+        with at(x, FLOOR - h / 2, k): frect(x - 200, FLOOR - h, 400, h, 14, col, a); text(lab, x, FLOOR - h / 2, 110, (0.03, .05, .06), a)
         if i < 2: text('×' if i == 0 else '=', x + 300, FLOOR - 120, 150, WHITE, a, outline=10)
 def s18(t):
     for i in range(7):
         u = (t * .6 + i / 7) % 1; coin(lerp(620, 1500, u), lerp(560, 330, u) + 30 * math.sin(i), 46, 1 - seg(u, .7, 1))
     ln(520, 760, 1700, 350, GREY, .0, 0)
-    P.c.save(); P.c.set_dash([18, 14]); rgba(GREY, .9); P.c.set_line_width(16); P.c.move_to(1900, 330); P.c.line_to(1620, 440); P.c.stroke(); P.c.restore()
+    if not P.glow: P.c.save(); P.c.set_dash([18, 14]); rgba(GREY, .9); P.c.set_line_width(16); P.c.move_to(1900, 330); P.c.line_to(1620, 440); P.c.stroke(); P.c.restore()
     circle(1570, 470, 80, GREY, .5, 10); pawn(300, FLOOR, 340, 'you', 1); text('NO BILL', 1100, 760, 110, GREY, pop(t, wt(18, 'nobody') + .6)[1], outline=9)
 def s19(t):
     s0(t); k, a = pop(t, wt(19, 'follow') - .1)

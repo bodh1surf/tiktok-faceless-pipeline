@@ -24,6 +24,16 @@ def lerp(a, b, u): return a + (b - a) * u
 class P: c = None; glow = False; t = 0.0
 def rgba(col, a=1.0): P.c.set_source_rgba(col[0], col[1], col[2], a)
 
+def noglow(f):
+    def g(*a, **k):
+        if P.glow: return
+        return f(*a, **k)
+    g.__name__ = f.__name__; return g
+
+def frect(x, y, w, h, r, col, a=1.0, glow=False):
+    if P.glow and not glow: return
+    rrect(x, y, w, h, r); rgba(col, a); P.c.fill()
+
 def pop(t, t0, d=0.22):
     if t < t0: return 0.7, 0.0
     u = (t - t0) / d; return 0.7 + 0.3 * eb(u), cl(u * 2)
@@ -121,21 +131,25 @@ def pawn(x, yf, h, kind='white', a=1.0, hdx=0.0, arm=0.0, arm_side=1, bob=True):
     c.set_source(g); c.fill()
 
 # ---- money + objects (all big, solid) ----
+@noglow
 def coin(x, y, r, a=1.0, col=GOLD, label='$'):
     circle(x, y, r, col, a); circle(x, y, r * .78, (0.1, 0.07, 0.0), a * .35, r * .1)
     text(label, x, y, r * 1.15, (0.25, 0.16, 0.0), a, f='Anton')
 
+@noglow
 def coin_stack(x, y, n, r=70, a=1.0, col=GOLD):
     """stack of n coins seen from the side, base at y."""
     for i in range(n):
         yy = y - i * r * .30; rrect(x - r, yy - r * .3, 2 * r, r * .42, r * .2); rgba(col if i % 2 == 0 else tuple(c * .82 for c in col), a); P.c.fill()
         rrect(x - r, yy - r * .3, 2 * r, r * .42, r * .2); rgba((0.2, .12, 0), a * .5); P.c.set_line_width(3); P.c.stroke()
 
+@noglow
 def bill(x, y, w=240, a=1.0, col=ACC, rot=0.0, label='$'):
     h = w * .5
     with at(x, y, 1, rot):
         box(x, y, w, h, tuple(c * .55 for c in col), a, 6, tuple(c * .30 for c in col), 10); circle(x, y, h * .30, col, a, 6); text(label, x, y, h * .42, col, a)
 
+@noglow
 def bag(x, y, s=1.0, a=1.0, label='$', col=ACC):
     """money bag, base at y, height ~ 300*s."""
     with at(x, y, s):
@@ -145,10 +159,12 @@ def bag(x, y, s=1.0, a=1.0, label='$', col=ACC):
         poly([(x - 55, y - 262), (x + 55, y - 262), (x + 40, y - 245), (x - 40, y - 245)], col, a, 8, (0.1, 0.2, 0.14))
         text(label, x, y - 105, 150, col, a)
 
+@noglow
 def phone(x, y, s=1.0, a=1.0, col=WHITE):
     with at(x, y, s):
         box(x, y, 230, 420, col, a, 9, (0.06, 0.07, 0.08), 34); box(x, y - 160, 60, 10, DIM, a, 0, DIM, 5)
 
+@noglow
 def house(x, y, s=1.0, a=1.0, col=WHITE, p=1.0):
     """house outline base y, ~340*s tall, drawn p 0..1."""
     with at(x, y, s):
@@ -156,16 +172,19 @@ def house(x, y, s=1.0, a=1.0, col=WHITE, p=1.0):
         n = max(2, int(2 + (len(pts) - 1) * cl(p))); poly(pts[:n], col, a, 12, (0.08, 0.09, 0.1) if p >= 1 else None, close=p >= 1)
         if p >= 1: box(x, y - 70, 70, 140, col, a, 8, (0.05, 0.06, 0.07), 6)
 
+@noglow
 def car(x, y, s=1.0, a=1.0, col=WHITE):
     with at(x, y, s):
         poly([(x - 260, y - 40), (x - 250, y - 120), (x - 130, y - 135), (x - 70, y - 210), (x + 90, y - 210), (x + 170, y - 135), (x + 255, y - 120), (x + 265, y - 40)], col, a, 10, (0.09, 0.1, 0.12))
         for wx in (-150, 160): circle(x + wx, y - 30, 52, (0.04, 0.04, 0.05), a); circle(x + wx, y - 30, 52, col, a, 10)
 
+@noglow
 def calendar(x, y, w, h, top, big, a=1.0, col=WHITE, bigcol=WHITE, bigsize=None):
     box(x, y, w, h, col, a, 9, (0.07, 0.08, 0.09), 20)
     P.c.save(); rrect(x - w / 2, y - h / 2, w, h * .26, 20); rgba(RED if top else col, a * .9); P.c.fill(); P.c.restore()
     text(top, x, y - h / 2 + h * .13, h * .15, WHITE, a); text(big, x, y + h * .13, bigsize or h * .5, bigcol, a)
 
+@noglow
 def clock(x, y, r, t=0.0, a=1.0, col=WHITE, speed=1.0):
     circle(x, y, r, (0.07, 0.08, 0.09), a); circle(x, y, r, col, a, 10)
     for k in range(12): an = k * math.pi / 6; ln(x + math.cos(an) * r * .82, y + math.sin(an) * r * .82, x + math.cos(an) * r * .93, y + math.sin(an) * r * .93, col, a * .8, 6)
@@ -186,6 +205,7 @@ def chart(x0, y0, x1, y1, fn, p, col=ACC, a=1.0, lw=14, glow=True, grid=True, do
     if dot: circle(*pts[-1], lw * 1.1, WHITE, a, glow=glow)
     return pts[-1]
 
+@noglow
 def bars(x, y, w, hs, cols, a=1.0, gap=0.18, p=1.0):
     """bars standing on y, total width w, heights hs (px)."""
     n = len(hs); bw = w / (n + gap * (n - 1))
@@ -203,24 +223,28 @@ def label(s, x, y, size=64, col=WHITE, a=1.0, glow=False, outline=8):
     """big plain-text label (no pill, no box)."""
     return text(s, x, y, size, col, a, outline=outline, glow=glow)
 
+@noglow
 def jar(x, y, w, h, fill, a=1.0, col=WHITE, fcol=ACC, label=None, lsize=70):
     """glass jar centred (x,y), fill 0..1, label under the lid (big)."""
     if fill > 0:
         fh = (h - 24) * cl(fill); rrect(x - w / 2 + 12, y + h / 2 - 12 - fh, w - 24, fh, 16); rgba(fcol, .9 * a); P.c.fill()
     box(x, y, w, h, col, a, 9, None, 30)
     rrect(x - w * .42, y - h / 2 - 34, w * .84, 34, 8); rgba(col, a); P.c.fill()
-    if label: text(label, x, y - h / 2 - 90, lsize, WHITE, a, outline=8)
+    if label: text(label, x, y, lsize, WHITE, a, outline=lsize * .12)
 
+@noglow
 def padlock(x, y, s=1.0, a=1.0, col=RED, openp=0.0):
     with at(x, y, s):
         P.c.new_path(); P.c.arc(x, y - 70 - 40 * openp, 70, math.pi, 2 * math.pi); P.c.line_to(x + 70, y - 20); P.c.move_to(x - 70, y - 70 - 40 * openp); P.c.line_to(x - 70, y - 20)
         rgba(col, a); P.c.set_line_width(24); P.c.stroke(); box(x, y + 20, 220, 170, col, a, 0, col, 24); circle(x, y + 8, 22, (0.1, 0.05, 0.05), a); ln(x, y + 8, x, y + 55, (0.1, 0.05, 0.05), a, 14)
 
+@noglow
 def snowball(x, y, r, a=1.0, rot=0.0):
     circle(x, y, r, (0.92, 0.95, 0.98), a); circle(x, y, r, (0.55, 0.62, 0.7), a, max(4, r * .06))
     for k in range(3):
         an = rot + k * 2.1; ln(x + math.cos(an) * r * .3, y + math.sin(an) * r * .3, x + math.cos(an) * r * .75, y + math.sin(an) * r * .75, (0.6, 0.66, 0.74), a, max(4, r * .06))
 
+@noglow
 def wobble(x0, x1, yc, amp, t, a=1.0, col=BLUE, w=12):
     pts = [(lerp(x0, x1, i / 60), yc + amp * math.sin(i * .35 + t * 2.5) * (0.6 + .4 * math.sin(i * .11))) for i in range(61)]
     poly(pts, col, a, w, None, close=False)

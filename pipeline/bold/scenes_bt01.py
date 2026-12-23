@@ -39,7 +39,7 @@ def s1(t):
     k = eo(seg(t, S(1), S(1) + .8))
     jars(t, 420, '$300', .25 + .5 * k, 'you'); jars(t, 1180, '$300', .25 + .5 * k, 'white')
     for x in (420, 1180):
-        for i in range(3): coin(x + 250, lerp(TOP + 20, FLOOR - 340, (t * 1.3 + i / 3) % 1), 36, 1)
+        for i in range(3): coin(x + 250, lerp(470, FLOOR - 240, (t * 1.3 + i / 3) % 1), 34, 1)
 
 def timeline(t, a1, a2, k=1.0):
     # 40-year timeline bar
@@ -66,7 +66,7 @@ def s3(t):
     text('RICH', CX + 190, 650, 90, GREY, a, outline=8)
 
 def bar(t, x0, x1, y, col, label, p, a=1.0):
-    rrect(x0, y - 40, (x1 - x0) * p, 80, 14); rgba(col, a); P.c.fill()
+    frect(x0, y - 40, (x1 - x0) * p, 80, 14, col, a)
     if p > .05: text(label, (x0 + (x0 + (x1 - x0) * p)) / 2, y, 60, (0.02, .1, .05), a)
 
 def s4(t):
@@ -83,21 +83,21 @@ def s5(t):
 
 def s6(t):
     f = eo(seg(t, S(6) + .5, S(6) + 3.0))
-    jar(CX, FLOOR - 200, 360, 400, f, 1, WHITE, BLUE, '$108,000', 110)
+    jar(CX, FLOOR - 190, 640, 340, f, 1, WHITE, BLUE, '$108,000', 120)
     pawn(380, FLOOR, 320, 'white', 1)
-    for i in range(4): coin(CX, lerp(TOP, FLOOR - 400, (t * 1.1 + i / 4) % 1), 40, 1 if f < .98 else 0)
+    for i in range(4): coin(CX, lerp(TOP + 40, FLOOR - 330, (t * 1.1 + i / 4) % 1), 40, 1 if f < .98 else 0)
 
 def s7(t):
     f = eo(seg(t, S(7) + .3, S(7) + 2.5))
-    jar(560, FLOOR - 200, 300, 330, .75, 1, WHITE, BLUE, '$108,000', 80)
-    jar(1260, FLOOR - 200, 360, 400, .75 + .25 * f, 1, WHITE, ACC, '$144,000', 100)
-    pawn(1600, FLOOR, 300, 'you', 1)
+    jar(560, FLOOR - 190, 520, 340, .75, 1, WHITE, BLUE, '$108,000', 78)
+    jar(1330, FLOOR - 190, 560, 340, .75 + .25 * f, 1, WHITE, ACC, '$144,000', 86)
+    pawn(120, FLOOR, 280, 'you', 1)
 
 def s8(t):
-    jar(560, FLOOR - 200, 300, 330, .75, 1, WHITE, BLUE)
-    jar(1260, FLOOR - 200, 360, 400, 1.0, 1, WHITE, ACC)
+    jar(560, FLOOR - 190, 520, 340, .75, 1, WHITE, BLUE)
+    jar(1330, FLOOR - 190, 560, 340, 1.0, 1, WHITE, ACC)
     k, a = pop(t, S(8) + .2)
-    with at(CX + 100, 560, k): text('+$36,000', CX + 100, 560, 150, GOLD, a, outline=12, glow=True)
+    with at(CX, 385, k): text('+$36,000', CX, 385, 150, GOLD, a, outline=12, glow=True)
 
 def s9(t):
     k = eo(seg(t, S(9), S(9) + .5)); k2 = eo(seg(t, wt(9, 'extra', 1), wt(9, 'extra', 1) + 1.0))
@@ -108,13 +108,13 @@ def s9(t):
 def s10(t):
     p = eo(seg(t, S(10) + .2, S(10) + 3.6)); pawn(130, FLOOR - 40, 220, 'you', .0)
     chart(X0, Y0, X1, Y1, early, p, ACC, 1, 18)
-    xh, yh = pt(early, p); text('$787,000', min(xh, X1 - 160), yh - 70, 120, ACC, seg(t, S(10) + 2.4, S(10) + 3), outline=10, glow=True)
-    pawn(xh - 60, yh + 6, 150, 'you', 1)
+    xh, yh = pt(early, p); text('$787,000', 760, 470, 130, ACC, seg(t, S(10) + 2.4, S(10) + 3), outline=10, glow=True)
+    pawn(xh - 50, yh + 6, 130, 'you', 1)
 
 def s11(t):
     chart(X0, Y0, X1, Y1, early, 1, DIM, .5, 12, False, True, False)
     p = eo(seg(t, S(11) + .2, S(11) + 3.0)); chart(X0, Y0, X1, Y1, late, p, BLUE, 1, 18, True, False)
-    xh, yh = pt(late, p); text('$366,000', min(xh, X1 - 180), yh - 70, 120, BLUE, seg(t, S(11) + 2, S(11) + 2.6), outline=10)
+    xh, yh = pt(late, p); text('$366,000', 1100, 560, 130, BLUE, seg(t, S(11) + 2, S(11) + 2.6), outline=10)
 
 def s12(t):
     both(t); xe, ym, a = gapmark(t, S(12) + .2)
@@ -142,7 +142,7 @@ def s15(t):
     text('AN EXAMPLE, NOT A PROMISE', CX, 430, 100, WHITE, 1, outline=9)
 
 def s16(t):
-    P.c.save(); rrect(160, 470, 1600, 260, 30); rgba(ACC, .14); P.c.fill(); P.c.restore()
+    P.c.save(); frect(160, 470, 1600, 260, 30, ACC, .14); P.c.restore()
     ln(160, 470, 1760, 470, ACC, .8, 4); ln(160, 730, 1760, 730, ACC, .8, 4)
     wobble(200, 1720, 600, 90, t, 1, ACC, 16); text('SAME SHAPE', CX, 430, 100, WHITE, 1, outline=9)
     pawn(CX, FLOOR + 0, 0.1, 'white', 0)

@@ -248,3 +248,36 @@ def snowball(x, y, r, a=1.0, rot=0.0):
 def wobble(x0, x1, yc, amp, t, a=1.0, col=BLUE, w=12):
     pts = [(lerp(x0, x1, i / 60), yc + amp * math.sin(i * .35 + t * 2.5) * (0.6 + .4 * math.sin(i * .11))) for i in range(61)]
     poly(pts, col, a, w, None, close=False)
+
+@noglow
+def envelope(x, y, w=240, a=1.0, col=WHITE, openp=0.0):
+    h = w * .66; box(x, y, w, h, col, a, 7, (0.9, .9, .85) if col == WHITE else (0.1, .12, .14), 8)
+    tip = y + h * .12 - (h * .72 * openp * 1.0) if False else y + h * .08
+    poly([(x - w / 2, y - h / 2), (x, y + h * .1 - h * .85 * openp), (x + w / 2, y - h / 2)], col, a, 7, (0.8, .8, .75) if col == WHITE else None, close=False)
+
+@noglow
+def door(x, y, w=200, h=320, a=1.0, col=WHITE, openp=0.0, lit=False):
+    """door standing on y (base)."""
+    if lit: rrect(x - w / 2 - 10, y - h - 10, w + 20, h + 10, 12); rgba(ACC, .35 * a); P.c.fill()
+    box(x, y - h / 2, w, h, col, a, 9, (0.06, .07, .08), 8)
+    if openp > 0:
+        k = 1 - .85 * openp; poly([(x - w / 2, y - h), (x - w / 2 + w * k, y - h + 20), (x - w / 2 + w * k, y - 20), (x - w / 2, y)], col, a, 8, (0.2, .22, .25))
+    else: circle(x + w * .3, y - h * .45, 11, col, a)
+
+@noglow
+def book(x, y, s=1.0, a=1.0, col=ACC):
+    with at(x, y, s):
+        box(x, y, 190, 250, col, a, 8, tuple(c * .5 for c in col), 10); ln(x - 70, y - 70, x + 60, y - 70, WHITE, a * .8, 8); ln(x - 70, y - 30, x + 40, y - 30, WHITE, a * .8, 8); ln(x - 80, y - 125, x - 80, y + 125, tuple(c * 1.0 for c in col), a, 14)
+
+@noglow
+def bucket(x, y, s=1.0, a=1.0):
+    with at(x, y, s):
+        pts = [(x - 85, y - 120), (x + 85, y - 120), (x + 65, y + 120), (x - 65, y + 120)]
+        poly(pts, WHITE, a, 8, (0.93, .93, .9))
+        for k in (-45, 0, 45):
+            poly([(x + k - 12, y - 118), (x + k + 12, y - 118), (x + k * .8 + 10, y + 118), (x + k * .8 - 10, y + 118)], RED, a, 0, RED)
+        poly([(x - 95, y - 140), (x + 95, y - 140), (x + 85, y - 118), (x - 85, y - 118)], RED, a, 8, RED)
+
+@noglow
+def stage_glow(x, y, r, col=ACC, a=.3):
+    g = cairo.RadialGradient(x, y, 10, x, y, r); g.add_color_stop_rgba(0, *col, a); g.add_color_stop_rgba(1, *col, 0); P.c.set_source(g); P.c.arc(x, y, r, 0, 7); P.c.fill()

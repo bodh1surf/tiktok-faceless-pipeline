@@ -1,0 +1,105 @@
+{
+ "id": "bt05",
+ "title": "Twenty minutes is three weeks",
+ "orientation": "9:16",
+ "type": "growth",
+ "engine": "edge",
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "How to use twenty minutes a day: it adds up to three work weeks a year. #habits #time #discipline #mindset #fyp",
+ "facts": "Computed: 20 min x 365 = 7,300 min = 121.7 h = 3.04 forty-hour work weeks. Replaces old bt05 (parents idea repeated o08).",
+ "words": 149,
+ "lines": [
+  {
+   "text": "Twenty minutes is three weeks.",
+   "picture": "frame 0 vertical: cyan YOU small beside a clock reading 20:00 and a big glowing 3 WEEKS, ? ring; pop 0.4 s, ring 1.2 s",
+   "caps": "TWENTY *MINUTES* IS|*THREE* WEEKS.",
+   "gap": 0.22
+  },
+  {
+   "text": "Not a typo. Twenty minutes a day adds up to three full work weeks.",
+   "picture": "a daily 20-minute block stacks into three calendar weeks",
+   "caps": "NOT A TYPO.|TWENTY *MINUTES* A|DAY ADDS UP|TO *THREE* FULL|WORK *WEEKS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Do the math with me. Twenty minutes, three hundred sixty-five days.",
+   "picture": "20 × 365 appears",
+   "caps": "DO THE MATH|WITH ME.|TWENTY *MINUTES,*|*THREE* HUNDRED SIXTY-FIVE|*DAYS.*",
+   "gap": 0.22
+  },
+  {
+   "text": "That's seven thousand three hundred minutes. About one hundred twenty-two hours.",
+   "picture": "a counter climbs to 122 hours",
+   "caps": "THAT'S *SEVEN* THOUSAND|*THREE* HUNDRED MINUTES.|ABOUT *ONE* HUNDRED|*TWENTY-TWO* HOURS.",
+   "gap": 0.22
+  },
+  {
+   "text": "A normal work week is forty hours. So that's three weeks, every year.",
+   "picture": "a 40-hour bar fits three times",
+   "caps": "A *NORMAL* WORK|WEEK IS FORTY|*HOURS.*|SO THAT'S *THREE*|*WEEKS,*|EVERY YEAR.",
+   "gap": 0.22
+  },
+  {
+   "text": "And that's fine. Twenty minutes feels too small to matter.",
+   "picture": "tag THAT'S FINE, a tiny clock",
+   "caps": "AND *THAT'S* FINE.|TWENTY *MINUTES* FEELS|TOO SMALL TO|*MATTER.*",
+   "gap": 0.22
+  },
+  {
+   "text": "So you spend it on a feed, and it vanishes.",
+   "picture": "a phone swallows the clock",
+   "caps": "SO YOU SPEND|IT ON A|FEED, AND IT|*VANISHES.*",
+   "gap": 0.22
+  },
+  {
+   "text": "But picture three weeks of full-time practice on one skill.",
+   "picture": "YOU at a desk, a calendar of three solid weeks",
+   "caps": "BUT PICTURE *THREE*|*WEEKS* OF FULL-TIME|PRACTICE ON *ONE*|*SKILL.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Guitar. Writing. Coding. A language. Three weeks of real focus changes you.",
+   "picture": "four icons pop, one lights up",
+   "caps": "*GUITAR.*|*WRITING.*|*CODING.*|A *LANGUAGE.*|*THREE* WEEKS OF|REAL FOCUS *CHANGES*|YOU.",
+   "gap": 0.22
+  },
+  {
+   "text": "Do it again next year, and you've done six weeks.",
+   "picture": "a second three-week stack appears",
+   "caps": "DO IT AGAIN|NEXT YEAR,|AND *YOU'VE* DONE|*SIX* WEEKS.",
+   "gap": 0.22
+  },
+  {
+   "text": "Small time isn't nothing. It's just spread too thin to notice.",
+   "picture": "the thin daily slices fuse into one solid block",
+   "punch": true,
+   "caps": "SMALL TIME ISN'T|*NOTHING.*|IT'S JUST *SPREAD*|TOO THIN TO|*NOTICE.*",
+   "gap": 0.45
+  },
+  {
+   "text": "Pick one thing. Set a timer for twenty minutes. Start tonight.",
+   "picture": "a timer starts, YOU begins",
+   "caps": "PICK *ONE* THING.|SET A TIMER|FOR TWENTY *MINUTES.*|START *TONIGHT.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Your phone steals those minutes anyway. Take them back.",
+   "picture": "a coin-sized clock returns to YOU's hand",
+   "caps": "YOUR PHONE *STEALS*|THOSE *MINUTES* ANYWAY.|TAKE THEM BACK.",
+   "gap": 0.22
+  },
+  {
+   "text": "Twenty minutes is three weeks. Use them well, and follow for more.",
+   "picture": "back to opening: YOU, the clock, 3 WEEKS glowing, ring",
+   "caps": "TWENTY *MINUTES* IS|*THREE* WEEKS.|USE THEM WELL,|AND *FOLLOW* FOR|MORE.",
+   "gap": 0.22
+  }
+ ],
+ "aspect": "9:16",
+ "look": "bold"
+}

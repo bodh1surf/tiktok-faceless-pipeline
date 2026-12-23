@@ -1,0 +1,99 @@
+{
+ "id": "bt03",
+ "title": "Sanders started in his sixties",
+ "orientation": "16:9",
+ "type": "growth",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Is it too late to start? Colonel Sanders began franchising in his early sixties. #neverlate #motivation #mindset #success #fyp",
+ "facts": "Harland Sanders (b. 1890): first KFC franchise 1952 (age 61-62, no source says exactly 62); sold his Corbin restaurant at 65 after a new highway bypassed it; first Social Security check about $105. Source: research/fact-checks/2026-12-23-bolder-bt03-bt04.md.",
+ "words": 137,
+ "lines": [
+  {
+   "text": "Sanders started in his sixties.",
+   "picture": "frame 0: cyan YOU beside an old pawn with a white suit and a bucket icon, the number 60s glows, ? ring; pop 0.4 s, ring 1.2 s",
+   "caps": "*SANDERS* STARTED IN|HIS *SIXTIES.*",
+   "gap": 0.22
+  },
+  {
+   "text": "You probably think you're late. Late for what?",
+   "picture": "clock with a ? and a calendar",
+   "caps": "YOU *PROBABLY* THINK|YOU'RE *LATE.*|*LATE* FOR WHAT?",
+   "gap": 0.22
+  },
+  {
+   "text": "He wasn't a young founder with investors and a plan.",
+   "picture": "a tired older pawn, no suitcase of money",
+   "caps": "HE *WASN'T* A|YOUNG *FOUNDER* WITH|*INVESTORS* AND A|PLAN.",
+   "gap": 0.22
+  },
+  {
+   "text": "Harland Sanders spent decades working odd jobs. Farmhand. Railroad. Salesman.",
+   "picture": "three job icons fade past",
+   "caps": "*HARLAND* SANDERS SPENT|*DECADES* WORKING ODD|JOBS. *FARMHAND.*|*RAILROAD.*|*SALESMAN.*",
+   "gap": 0.22
+  },
+  {
+   "text": "And that's fine. Most people are still searching at that age.",
+   "picture": "tag THAT'S FINE, pawns wandering",
+   "caps": "AND *THAT'S* FINE.|MOST *PEOPLE* ARE|STILL *SEARCHING* AT|THAT AGE.",
+   "gap": 0.22
+  },
+  {
+   "text": "He had a recipe and a one hundred five dollar Social Security check. Nothing else.",
+   "picture": "a recipe card and a thin check",
+   "caps": "HE HAD A|*RECIPE* AND A|*ONE* HUNDRED FIVE|DOLLAR SOCIAL *SECURITY*|*CHECK.*|*NOTHING* ELSE.",
+   "gap": 0.22
+  },
+  {
+   "text": "So he drove from town to town, offering his chicken recipe to restaurant owners.",
+   "picture": "a car on a long road, little restaurants appear",
+   "caps": "SO HE DROVE|FROM TOWN TO|TOWN, *OFFERING* HIS|*CHICKEN* RECIPE TO|*RESTAURANT* OWNERS.",
+   "gap": 0.22
+  },
+  {
+   "text": "Plenty said no. He kept driving.",
+   "picture": "a row of ✕ marks, the car continues",
+   "caps": "*PLENTY* SAID NO.|HE KEPT *DRIVING.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Then a new highway bypassed his restaurant, and he sold it at sixty-five.",
+   "picture": "a road forks away from the restaurant",
+   "caps": "THEN A NEW|HIGHWAY *BYPASSED*|HIS *RESTAURANT,*|AND HE SOLD|IT AT *SIXTY-FIVE.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The idea he carried in his early sixties turned into a chain you've eaten at.",
+   "picture": "a map lights up with bucket icons worldwide",
+   "caps": "THE IDEA HE|*CARRIED* IN HIS|*EARLY* SIXTIES TURNED|INTO A CHAIN|*YOU'VE* EATEN AT.",
+   "gap": 0.22
+  },
+  {
+   "text": "You're not late. You're just not started.",
+   "picture": "the 60s on the clock turns into a start flag",
+   "punch": true,
+   "caps": "YOU'RE NOT *LATE.*|*YOU'RE* JUST NOT|*STARTED.*",
+   "gap": 0.45
+  },
+  {
+   "text": "Whatever you've been postponing, age is the weakest excuse.",
+   "picture": "an AGE tag cracks",
+   "caps": "*WHATEVER* YOU'VE BEEN|*POSTPONING,*|AGE IS THE|*WEAKEST* EXCUSE.",
+   "gap": 0.22
+  },
+  {
+   "text": "Start before you feel ready, and keep driving. Follow for more stories like this.",
+   "picture": "back to opening: YOU beside the bucket, ring",
+   "caps": "START *BEFORE* YOU|FEEL *READY,*|AND KEEP *DRIVING.*|*FOLLOW* FOR MORE|*STORIES* LIKE THIS.",
+   "gap": 0.22
+  }
+ ],
+ "aspect": "16:9",
+ "look": "bold"
+}

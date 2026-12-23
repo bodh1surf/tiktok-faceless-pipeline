@@ -1,0 +1,99 @@
+{
+ "id": "bt04",
+ "title": "Twelve said no",
+ "orientation": "16:9",
+ "type": "growth",
+ "engine": "edge",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+6%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) aurelia & dopuu",
+ "backup": "FOCUS 3 (Ultra Slowed) quietshadow",
+ "caption": "Rejected twelve times: how J.K. Rowling kept going. #rejection #persistence #motivation #mindset #fyp",
+ "facts": "J.K. Rowling's first Harry Potter book was rejected by twelve publishers before Bloomsbury accepted it; the only supported rejection reason is 'too long'. Source: research/fact-checks/2026-12-23-bolder-bt03-bt04.md.",
+ "words": 125,
+ "lines": [
+  {
+   "text": "Twelve publishers said no.",
+   "picture": "frame 0: cyan YOU at a desk with a stack of rejection letters and the number 12, a book glows, ? ring; pop 0.4 s, ring 1.2 s",
+   "caps": "*TWELVE* PUBLISHERS|SAID NO.",
+   "gap": 0.22
+  },
+  {
+   "text": "You've probably been told no once, and quit.",
+   "picture": "a single ✕ and a door closing",
+   "caps": "YOU'VE *PROBABLY* BEEN|TOLD NO ONCE,|AND QUIT.",
+   "gap": 0.22
+  },
+  {
+   "text": "She was a single mother, writing in cafes, with almost no money.",
+   "picture": "a pawn writing at a café table",
+   "caps": "SHE WAS A|SINGLE *MOTHER,*|*WRITING* IN CAFES,|WITH *ALMOST* NO|*MONEY.*",
+   "gap": 0.22
+  },
+  {
+   "text": "One writer was told no twelve times for the same book.",
+   "picture": "twelve letters stack up with ✕ stamps",
+   "caps": "*ONE* WRITER WAS|TOLD NO *TWELVE*|TIMES FOR THE|SAME BOOK.",
+   "gap": 0.22
+  },
+  {
+   "text": "And that's fine. Rejection hurts, and it's supposed to.",
+   "picture": "tag THAT'S FINE, a bruise icon",
+   "caps": "AND *THAT'S* FINE.|*REJECTION* HURTS,|AND IT'S *SUPPOSED*|TO.",
+   "gap": 0.22
+  },
+  {
+   "text": "But a small publisher read it and said yes.",
+   "picture": "a thirteenth letter opens glowing",
+   "caps": "BUT A SMALL|*PUBLISHER* READ IT|AND SAID YES.",
+   "gap": 0.22
+  },
+  {
+   "text": "That book became a series millions grew up with.",
+   "picture": "book multiplies into a huge bookshelf",
+   "caps": "THAT BOOK *BECAME*|A SERIES *MILLIONS*|GREW UP WITH.",
+   "gap": 0.22
+  },
+  {
+   "text": "No, from one person, isn't a verdict on your work.",
+   "picture": "a lone pawn shaking its head, tiny against a crowd",
+   "caps": "NO, FROM *ONE*|*PERSON,*|ISN'T A *VERDICT*|ON YOUR WORK.",
+   "gap": 0.22
+  },
+  {
+   "text": "It's one opinion. You only need the right one.",
+   "picture": "one door lit among twelve closed",
+   "caps": "IT'S *ONE* OPINION.|YOU *ONLY* NEED|THE RIGHT *ONE.*",
+   "gap": 0.22
+  },
+  {
+   "text": "The twelfth no is just the room before the yes.",
+   "picture": "a twelfth ✕ fades into a door opening",
+   "punch": true,
+   "caps": "THE *TWELFTH* NO|IS JUST THE|ROOM *BEFORE* THE|YES.",
+   "gap": 0.45
+  },
+  {
+   "text": "Keep sending it out. Keep making it better.",
+   "picture": "an arrow loop: write, send, improve",
+   "caps": "KEEP *SENDING* IT|OUT. KEEP *MAKING*|IT *BETTER.*",
+   "gap": 0.22
+  },
+  {
+   "text": "Nobody remembers the twelve letters, only the book that finally made it.",
+   "picture": "the letters fade, the book stays lit",
+   "caps": "*NOBODY* REMEMBERS|THE *TWELVE* LETTERS,|*ONLY* THE BOOK|THAT *FINALLY* MADE|IT.",
+   "gap": 0.22
+  },
+  {
+   "text": "Quit after the first no, and you never find the thirteenth. Follow for more.",
+   "picture": "back to opening: YOU, letters, glowing book, ring",
+   "caps": "QUIT AFTER THE|FIRST NO,|AND YOU *NEVER*|FIND THE *THIRTEENTH.*|*FOLLOW* FOR MORE.",
+   "gap": 0.22
+  }
+ ],
+ "aspect": "16:9",
+ "look": "bold"
+}

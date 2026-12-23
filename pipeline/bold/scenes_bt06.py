@@ -49,7 +49,6 @@ def s3(t):
 def s4(t):
     k, a = pop(t, S(4) + .1); tick(CX, 900, 260, seg(t, S(4) + .15, S(4) + .7), ACC, 1, 70)
     text("THAT'S FINE", CX, 1280, 170, WHITE, pop(t, wt(4, "that's") + .1)[1], outline=14)
-    pawn(150, FLOOR, 240, 'you', 1)
 
 def s5(t):
     p = eo(seg(t, S(5) + .5, S(5) + 3.4)); lim = 44 * p
@@ -82,7 +81,7 @@ def s7(t):
 def s8(t):
     pulse = 1 + .12 * math.sin(t * 6); k, a = pop(t, S(8) + .1)
     circle(CX, 960, 150 * pulse * k, WHITE, a, glow=True); circle(CX, 960, 260 * pulse, WHITE, .25 * a, 8)
-    text('THIS WEEK', CX, 1300, 150, WHITE, pop(t, wt(8, 'this', 1) - .1)[1], outline=12); pawn(150, FLOOR + 10, 200, 'you', 1, arm=eo(seg(t, S(8) + .2, S(8) + .7)))
+    text('THIS WEEK', CX, 1300, 150, WHITE, pop(t, wt(8, 'this', 1) - .1)[1], outline=12); pawn(90, FLOOR - 40, 140, 'you', 1, arm=eo(seg(t, S(8) + .2, S(8) + .7)))
 
 def s9(t):
     b = eo(seg(t, wt(9, 'choose') - .1, wt(9, 'choose') + .5))
@@ -102,7 +101,6 @@ def s10(t):
             else: ln(x - 60, 1050, x - 60, 700, WHITE, a, 16); poly([(x - 60, 700), (x + 120, 770), (x - 60, 840)], ACC, a, 8, ACC)
         text(['CALL', 'START', 'FINISH'][i], x, 1180, 82, WHITE, a, outline=8)
         text('ONE', x, 1290, 110, GOLD, a, outline=8)
-    pawn(CX, FLOOR + 10, 170, 'you', 1)
 
 def s11(t):
     n = 1 + int((t - S(11)) * 5) % 52

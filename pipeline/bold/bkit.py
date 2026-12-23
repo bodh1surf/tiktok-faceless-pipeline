@@ -52,6 +52,7 @@ def font(size, f='Anton'):
 def tw(s, size, f='Anton'): font(size, f); return P.c.text_extents(s).x_advance
 def text(s, x, y, size, col=WHITE, a=1.0, anchor='c', outline=0, glow=False, f='Anton'):
     """y = vertical centre of the caps."""
+    glow = False
     if a <= 0.01 or (P.glow and not glow): return 0
     c = P.c; font(size, f); e = c.text_extents(s); capH = c.text_extents('H').height
     x0 = x - e.x_advance / 2 if anchor == 'c' else x if anchor == 'l' else x - e.x_advance

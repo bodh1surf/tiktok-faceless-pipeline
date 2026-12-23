@@ -97,7 +97,7 @@ def s8(t):
     jar(560, FLOOR - 190, 520, 340, .75, 1, WHITE, BLUE)
     jar(1330, FLOOR - 190, 560, 340, 1.0, 1, WHITE, ACC)
     k, a = pop(t, S(8) + .2)
-    with at(CX, 385, k): text('+$36,000', CX, 385, 150, GOLD, a, outline=12, glow=True)
+    with at(CX, 345, k): text('+$36,000', CX, 345, 120, GOLD, a, outline=12, glow=True)
 
 def s9(t):
     k = eo(seg(t, S(9), S(9) + .5)); k2 = eo(seg(t, wt(9, 'extra', 1), wt(9, 'extra', 1) + 1.0))

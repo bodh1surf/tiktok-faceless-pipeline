@@ -156,5 +156,84 @@
   ],
   "jpg": true,
   "vig": 0.3
+ },
+ {
+  "id": "m80-tv-27-work-weeks",
+  "frame": "covers/stills/m80.png",
+  "crop": {
+   "fx": 0.62,
+   "fy": 0.62,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 1.5,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 87",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "3 HOURS A DAY ADDS UP TO",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "27",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "WEEKS.",
+    "x": 40,
+    "y": 1036,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 1096,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "OF FULL-TIME WORK. A YEAR.",
+    "x": 52,
+    "y": 1172,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
  }
 ]

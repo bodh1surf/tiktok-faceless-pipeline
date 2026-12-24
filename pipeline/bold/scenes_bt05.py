@@ -12,8 +12,8 @@ def weeks(y0, rows, t, t0, d=.22, col=ACC, lit=None, sp=170, bh=124):
     """rows of 5 day-blocks (one work week per row), pop in one by one."""
     for r in range(rows):
         for c in range(5):
-            i = r * 5 + c; k, a = pop(t, t0 + d * i, .2); x = 170 + c * 185; y = y0 + r * sp
-            with at(x, y, k): frect(x - 75, y - bh / 2, 150, bh, 14, col, a * .95)
+            i = r * 5 + c; k, a = pop(t, t0 + d * i, .2); x = 215 + c * 163; y = y0 + r * sp
+            with at(x, y, k): frect(x - 68, y - bh / 2, 136, bh, 14, col, a * .95)
 def wedge(x, y, r, frac, col=ACC, a=1.0):
     if P.glow: return
     P.c.new_path(); P.c.move_to(x, y); P.c.arc(x, y, r, -math.pi / 2, -math.pi / 2 + 2 * math.pi * frac); P.c.close_path(); rgba(col, a); P.c.fill()
@@ -22,7 +22,7 @@ def s0(t):
     clock(330, 770, 190, 0, 1); wedge(330, 770, 170, 20 / 60, ACC, .9)
     pawn(800, 960, 300, 'you', 1)
     weeks(1080, 3, t, .5, .09, ACC, None, 120, 92)
-    ring(330, 770, 200, t, 1.2, .7, GOLD)
+    ring(330, 770, 175, t, 1.2, .7, GOLD)
 def s1(t):
     clock(CX, 700, 130, 0, 1); wedge(CX, 700, 117, 20 / 60, ACC, .9); arrow(CX, 860, CX, 960, seg(t, S(1) + .6, S(1) + 1.0), GOLD, 1, 16)
     weeks(1060, 3, t, S(1) + 1.0, .09, ACC, None, 120, 92)
@@ -45,8 +45,8 @@ def s4(t):
     pre = 1 - seg(t, wt(4, 'forty') - .1, wt(4, 'forty') + .15)
     if pre > 0: text('1 WORK WEEK', CX, 1000, 150, WHITE, pre * pop(t, S(4) + .1)[1], outline=12); calendar(CX, 1230, 300, 200, 'MON-FRI', '5', pre, WHITE, WHITE, 100)
     for i in range(3):
-        k, a = pop(t, wt(4, 'three') + .25 * i if i else wt(4, 'forty')); x = 235 + i * 305
-        with at(x, 880, k): calendar(x, 880, 260, 300, f'WEEK {i + 1}', '40H', a, WHITE, ACC, 150)
+        k, a = pop(t, wt(4, 'three') + .25 * i if i else wt(4, 'forty')); x = 255 + i * 285
+        with at(x, 880, k): calendar(x, 880, 250, 300, f'WEEK {i + 1}', '40H', a, WHITE, ACC, 150)
     text('3 WORK WEEKS', 480, 1230, 110, WHITE, pop(t, wt(4, 'three'))[1], outline=12)
     pawn(940, FLOOR + 10, 250, 'you', 1)
 
@@ -95,7 +95,7 @@ def s12(t):
     text('TAKE THEM BACK' if u > .3 else 'STOLEN', CX, 1400, 120, ACC if u > .3 else RED, 1, outline=11)
 def s13(t):
     clock(330, 770, 190, 0, 1); wedge(330, 770, 170, 20 / 60, ACC, .9); pawn(800, 960, 300, 'you', 1)
-    weeks(1080, 3, t, -3, .09, ACC, None, 120, 92); ring(330, 770, 200, t, 1.2, .7, GOLD)
+    weeks(1080, 3, t, -3, .09, ACC, None, 120, 92); ring(330, 770, 175, t, 1.2, .7, GOLD)
     k, a = pop(t, wt(13, 'follow') - .1)
     with at(CX, 1470, k): text('FOLLOW', CX, 1470, 200, GOLD, a, outline=14)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13]

@@ -53,7 +53,7 @@ def draw_caption(t, caps, end_t):
                 ww = tw(w, size); text(w, x, y, size, ACC if key else WHITE, a, 'l', outline=size * .09); x += ww + tw(' ', size)
 
 def scene_group(S, i, t, a, dx, zoom):
-    c = P.c; c.save(); c.translate(dx + 8 * math.sin(t * 1.2 + i), H * .03 * math.sin(t * 1.1 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = 1.0 + .012 * math.sin(t * .9 + i) + (.03 if VERT else 0); c.scale(zz, zz); c.translate(-CX, -CY)
+    c = P.c; c.save(); c.translate(dx + 8 * math.sin(t * 1.2 + i), H * .045 * math.sin(t * 1.3 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = 1.0 + .012 * math.sin(t * .9 + i) + (.03 if VERT else 0); c.scale(zz, zz); c.translate(-CX, -CY)
     c.push_group(); S.SCENES[i](t); c.pop_group_to_source(); c.paint_with_alpha(a); c.restore()
 
 def draw(t, glow):

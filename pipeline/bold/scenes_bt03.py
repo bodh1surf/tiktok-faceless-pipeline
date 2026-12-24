@@ -52,7 +52,7 @@ def s5(t):
     text('NOTHING ELSE', CX, 775 + 0, 0, WHITE, 0); text('+ NOTHING ELSE', CX, 760, 80, GREY, pop(t, wt(5, 'nothing') - .2)[1], outline=8)
 def s6(t):
     pawn(110, 470, 270, 'you', 1)
-    p = seg(t, S(6), S(6) + 5.0); cx = lerp(150, 1500, p)
+    p = seg(t, S(6), S(6) + 5.0); cx = lerp(340, 1560, p)
     ln(80, FLOOR - 40, W - 80, FLOOR - 40, GREY, 1, 10)
     for i in range(4):
         x = 520 + i * 360; k, a = pop(t, S(6) + 1.0 + 1.0 * i)
@@ -61,7 +61,7 @@ def s6(t):
 def s7(t):
     pawn(110, 420, 270, 'you', 1)
     for i in range(5): cross(380 + i * 280, 520, 70, seg(t, S(7) + .15 + .2 * i, S(7) + .5 + .2 * i), RED, 1)
-    p = seg(t, wt(7, 'kept') - .2, wt(7, 'kept') + 2.2); ln(80, FLOOR - 40, W - 80, FLOOR - 40, GREY, 1, 10); car(lerp(200, 1600, p), FLOOR - 40, .9, 1)
+    p = seg(t, wt(7, 'kept') - .2, wt(7, 'kept') + 2.2); ln(80, FLOOR - 40, W - 80, FLOOR - 40, GREY, 1, 10); car(lerp(360, 1560, p), FLOOR - 40, .9, 1)
 def s8(t):
     house(520, FLOOR - 60, 1.3, 1, WHITE, 1); ln(80, FLOOR - 40, 760, FLOOR - 40, GREY, 1, 10); ln(760, FLOOR - 40, 1000, FLOOR - 40, GREY, 1, 10)
     arrow(900, FLOOR - 40, 1750, FLOOR - 260, seg(t, S(8) + .8, S(8) + 1.6), GOLD, 1, 14); text('65', 1440, 480, 200, WHITE, pop(t, wt(8, 'sold') + .1)[1], outline=12)

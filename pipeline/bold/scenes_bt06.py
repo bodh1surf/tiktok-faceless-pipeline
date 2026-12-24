@@ -1,7 +1,7 @@
 """bt06 'You get four thousand weeks' - 9:16 vertical. Grid = 80 rows (years) x 52 cols (weeks)."""
 from bkit import *
 TAIL = 0.9; LOOP_AT = 0.0
-COLS, ROWS = 52, 80; CW, CH = 17.0, 9.6; GX = CX - COLS * CW / 2; GY = 560
+COLS, ROWS = 52, 80; CW, CH = 15.6, 9.6; GX = CX - COLS * CW / 2; GY = 560
 WORDS = []; ST = []
 def init(cfg, words, timing, starts):
     global WORDS, ST; WORDS = words; ST = starts
@@ -92,7 +92,7 @@ def s9(t):
 
 def s10(t):
     ti = [wt(10, 'call'), wt(10, 'start'), wt(10, 'finish')]
-    for i, x in enumerate((190, 540, 890)):
+    for i, x in enumerate((265, 540, 815)):
         k, a = pop(t, ti[i] - .15)
         with at(x, 880, k):
             if i == 0: phone(x, 880, .9, a, ACC)

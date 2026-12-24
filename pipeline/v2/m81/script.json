@@ -1,0 +1,90 @@
+{
+ "id": "m81",
+ "title": "She published her first book at sixty-five",
+ "series": "Started Late",
+ "part": 1,
+ "hooks": [
+  "She published her first book at sixty-five.",
+  "She taught school at fifteen and wrote at sixty-five.",
+  "Nobody was waiting for a book from her.",
+  "A farm wife wrote the book millions grew up on.",
+  "At sixty-five she sat down with a pencil.",
+  "Her childhood became a bestseller.",
+  "Sixty-five years was the material.",
+  "She wasn't late. She was loaded.",
+  "The farm columnist who wrote one book.",
+  "Late is when you finally have something to say."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Who started late and made it anyway? Tell us. #startedlate #neverlate #writing #story #fyp",
+ "facts": "Laura Ingalls Wilder (born Feb 1867, Wisconsin; farm wife at Rocky Ridge, Missouri; wrote for the Missouri Ruralist). Little House in the Big Woods published 1932, when she was 65. SOURCES TO CITE: Library of Congress / Britannica / Laura Ingalls Wilder Home & Museum. Researcher to confirm before voicing.",
+ "lines": [
+  {
+   "text": "She published her first book at sixty-five.",
+   "caps": "SHE PUBLISHED HER FIRST|BOOK AT *SIXTY-FIVE*.",
+   "gap": 0.3,
+   "picture": "frame 0: farmhouse porch, old woman cyan YOU with pencil and tablet, giant 65, ? ring; pop 0.4 s number, 1.2 s ring"
+  },
+  {
+   "text": "For decades she was a farm wife in Missouri. Teacher. Mother. Farm columnist.",
+   "caps": "FOR DECADES SHE WAS|A *FARM* WIFE IN MISSOURI.|TEACHER.|MOTHER.|*FARM* COLUMNIST.",
+   "gap": 0.3,
+   "picture": "fields, a kitchen, a small newspaper column"
+  },
+  {
+   "text": "Nobody was waiting for a book from her.",
+   "caps": "*NOBODY* WAS WAITING FOR|A BOOK FROM HER.",
+   "gap": 0.3,
+   "picture": "an empty mailbox at the end of a dirt road"
+  },
+  {
+   "text": "In her sixties, she sat down with a pencil and wrote down her childhood.",
+   "caps": "IN HER SIXTIES,|SHE SAT DOWN WITH|A *PENCIL* AND WROTE|DOWN HER CHILDHOOD.",
+   "gap": 0.3,
+   "picture": "old woman at a table writing on a lined tablet, lamp glow"
+  },
+  {
+   "text": "Little House in the Big Woods came out when she was sixty-five.",
+   "caps": "LITTLE HOUSE IN THE|BIG *WOODS* CAME OUT|WHEN SHE WAS SIXTY-FIVE.",
+   "gap": 0.3,
+   "picture": "a book cover with a log cabin, printed copies stack up"
+  },
+  {
+   "text": "It sold. Then came the sequels. Generations grew up on them.",
+   "caps": "IT *SOLD*.|THEN CAME THE SEQUELS.|GENERATIONS GREW UP ON THEM.",
+   "gap": 0.3,
+   "picture": "stack of books grows, kids reading, hearts"
+  },
+  {
+   "text": "Laura Ingalls Wilder. She wasn't late. She was loaded.",
+   "caps": "LAURA INGALLS WILDER.|SHE WASN'T LATE.|SHE WAS *LOADED*.",
+   "gap": 0.3,
+   "picture": "her figure with a trunk of memories bursting open"
+  },
+  {
+   "text": "Late is when you finally have something to say.",
+   "caps": "*LATE* IS WHEN YOU|FINALLY HAVE SOMETHING TO SAY.",
+   "gap": 0.55,
+   "picture": "a clock turns into an open notebook, gold glow",
+   "punch": true
+  },
+  {
+   "text": "What have you been collecting all these years? Write it down.",
+   "caps": "WHAT HAVE YOU BEEN|*COLLECTING* ALL THESE YEARS?|WRITE IT DOWN.",
+   "gap": 0.3,
+   "picture": "YOU writes at a desk, pages flying out"
+  },
+  {
+   "text": "Next in Started Late: a woman whose first cookbook came at forty-nine.",
+   "caps": "NEXT IN STARTED LATE:|A WOMAN WHOSE FIRST|*COOKBOOK* CAME AT FORTY-NINE.",
+   "gap": 0.15,
+   "picture": "a stove, a whisk, a hand-lettered cover"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 # POST bt06: You get four thousand weeks  (NO. 83)
-Status: **READY**  ·  Target slot: **Mon 28 Dec 2026 20:00 UK**  ·  BOLDER TEST video (9:16 VERTICAL (bolder test exception), ~52 s), check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Mon 28 Dec 2026 20:00 UK**  ·  BOLDER TEST video (9:16 VERTICAL (bolder test exception), ~52 s), check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bolder-test/bt06-you-get-four-thousand-weeks.mp4` (PC: `C:\repo\tikok auto account\videos\bolder-test\bt06-you-get-four-thousand-weeks.mp4`) |

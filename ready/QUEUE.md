@@ -68,6 +68,6 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 79 | bt01 | Ten years costs this | Thu 24 Dec 2026 20:00 UK | Inspiring Violins - D'MICHEL LEB & soul frequency | SCHEDULED (AI off) | `ready/079-bt01-ten-years-costs-this/POST.md` |
 | 80 | bt05 | Twenty minutes is three weeks | Fri 25 Dec 2026 20:00 UK | Solas - Jamie Duffy | SCHEDULED (AI off) | `ready/080-bt05-twenty-minutes-three-weeks/POST.md` |
 | 81 | bt03 | Sanders started in his sixties | Sat 26 Dec 2026 20:00 UK | Time - Hans Zimmer | SCHEDULED (AI off) | `ready/081-bt03-sanders-sixties/POST.md` |
-| 82 | bt02 | One percent costs this | Sun 27 Dec 2026 20:00 UK | Einaudi: Experience | READY (bolder test, 16:9) | `ready/082-bt02-one-percent-costs-this/POST.md` |
-| 83 | bt06 | You get four thousand weeks | Mon 28 Dec 2026 20:00 UK | Time - Hans Zimmer | READY (bolder test, 9:16 VERTICAL (bolder test exception)) | `ready/083-bt06-four-thousand-weeks/POST.md` |
+| 82 | bt02 | One percent costs this | Sun 27 Dec 2026 20:00 UK | Einaudi: Experience | SCHEDULED (AI off; sound = Einaudi Experience 1:29 full version, -20 dB) | `ready/082-bt02-one-percent-costs-this/POST.md` |
+| 83 | bt06 | You get four thousand weeks | Mon 28 Dec 2026 20:00 UK | Time - Hans Zimmer | SCHEDULED (AI off) | `ready/083-bt06-four-thousand-weeks/POST.md` |
 | 84 | bt04 | Twelve said no | Tue 29 Dec 2026 20:00 UK | Les (Instrumental Slowed) - aurelia & dopuu | READY (bolder test, 16:9) | `ready/084-bt04-twelve-said-no/POST.md` |

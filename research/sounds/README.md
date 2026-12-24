@@ -14,7 +14,7 @@ Volume guide (Studio sound volume vs our voice at 100%): **bed = 8-12%** (music 
 | 2 | FOCUS 3 (Ultra Slowed) | quietshadow | 01:00 | dark, hypnotic, steady | money/mindset explainers | 10% | 977K, 218K, 137K money-mindset voiceovers |
 | 3 | where am i supposed to go? | ridgeclub | 01:00 | lonely, reflective piano/ambient | sad/emotional stories, "two paths" | 10% | owner reference clip (9/9 Shazam); moneyinmono audio is ridgeclub |
 | 4 | Inspiring Violins | D'MICHEL LEB & soul frequency | **03:51** | uplifting strings, building | long explainers 61-80 s (covers the full length) | 8% | richardknows22 1.4M |
-| 5 | Einaudi: Experience | Ludovico Einaudi & Daniel Hope… | 01:00 | emotional piano build | "your future self" endings, life-in-months | 10% | classic motivation bed |
+| 5 | Einaudi: Experience | Ludovico Einaudi & Daniel Hope… | **01:29** (the version by Ludovico Einaudi alone, 9 Dec) | emotional piano build | "your future self" endings, life-in-months | 10% | classic motivation bed |
 | 6 | Time | Hans Zimmer | 01:00 | epic, slow build | big-number reveals, comeback scripts | 10% | classic motivation bed |
 | 7 | Cornfield Chase | Hans Zimmer | 01:00 | wonder, ticking organ | time/compounding videos | 8% | classic |
 | 8 | Solas | Jamie Duffy | 01:00 | soft, hopeful piano | gentle money lessons, parents/family stories | 10% | widely used under speeches |
@@ -30,7 +30,7 @@ Volume guide (Studio sound volume vs our voice at 100%): **bed = 8-12%** (music 
 | 14 | S0N6F0RMYD34TH - Fatal Slowed (also Ultra / Super Slowed) | STAKILLAZ & DISGRACEMODE | 01:00 | heavy, menacing phonk | profanity / "get up" hype | 15-20% | anti_cheat top 2 videos; 3 owner refs; already used on test-03 |
 | 15 | VYZEE | SOPHIE | 01:00 | glitchy, intense | aggressive hooks | 15% | 5 owner refs (incl. slowed versions) |
 | 16 | two faced | purc | 01:00 | dark trap, cold | "they laughed" / revenge-success | 15% | 3 owner refs |
-| 17 | HOPUR - Slowed | cankick & NEVERLOSE | 01:00 | dark phonk | discipline/lock-in | 15% | anti_cheat top 3 |
+| 17 | HOPUR - Slowed | cankick & NEVERLOSE | 01:00 | dark phonk | discipline/lock-in | 15% | anti_cheat top 3 ; not found in Studio 9 Dec, give a backup |
 | 18 | addiction - Slowed | LONOWN & Asenssia | 01:00 | emotional phonk | comeback / "one win away" | 15% | owner ref 8/9 |
 | 19 | Destroy it All / YUJI! (Slowed) | Ryutqc & NORWXXD REAPER & SMAIL | 01:00 | aggressive, cinematic phonk | hard "no excuses" hype | 15% | noapplauseneeded_ |
 | 20 | THE NIGHT - Slowed | nevermore | 01:00 | moody, dark | night grind / "while they sleep" | 15% | on TikTok's "songs for motivational edits" page |

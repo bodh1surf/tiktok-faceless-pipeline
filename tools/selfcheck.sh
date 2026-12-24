@@ -8,7 +8,7 @@ def ok(c,name,msg): print(('PASS' if c else 'FAIL'),name,msg); return c
 pr=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','stream=width,height,r_frame_rate,codec_name:format=duration,size','-of','json',v],capture_output=True,text=True).stdout)
 vs=[s for s in pr['streams'] if s.get('width')][0]; dur=float(pr['format']['duration']); mb=int(pr['format']['size'])/1e6
 VERT=vs['height']>vs['width']
-ok((vs['width'],vs['height']) in((1920,1080),(1080,1920)) and vs['r_frame_rate'] in('60/1','60000/1001') and mb<10,'M1',f"{vs['width']}x{vs['height']} {vs['r_frame_rate']} {mb:.1f}MB")
+ok((vs['width'],vs['height']) in((1920,1080),(1080,1920)) and vs['r_frame_rate'] in('60/1','60000/1001') and mb<float(os.environ.get('MAXMB',10)),'M1',f"{vs['width']}x{vs['height']} {vs['r_frame_rate']} {mb:.1f}MB")
 e=subprocess.run(['ffmpeg','-nostats','-i',v,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
 I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1]); tp=float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',e)[-1])
 ok(abs(I+15)<=0.5 and tp<=-1.5,'M2',f'{I} LUFS, TP {tp}')

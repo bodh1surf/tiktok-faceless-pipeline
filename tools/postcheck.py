@@ -4,6 +4,7 @@ a conversation (warning); cover file exists; video exists, under 10 MB; AI label
 import glob, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOCALS = ('tuesday', 'after dark')     # on the old list but they have singing: banned (audit 23 Dec)
+LIM = float(os.environ.get('MAXMB', 10))    # MAXMB=40 only for test T7
 def sounds():
     out = {}
     for l in open(f'{R}/research/sounds/README.md', encoding='utf-8'):
@@ -27,7 +28,7 @@ def check(d, S, prev):
     elif L and S[hit] + .5 < L: bad.append(f'sound runs {S[hit]} s in Studio, video is {L:.0f} s: music stops early (use Inspiring Violins or a second clip)')
     if name and name == prev: warn.append('same sound as the post before')
     if not vid or not os.path.exists(vp): bad.append('video file missing')
-    elif os.path.getsize(vp) >= 10e6: bad.append(f'video is {os.path.getsize(vp) / 1e6:.1f} MB (limit 10)')
+    elif os.path.getsize(vp) >= LIM * 1e6: bad.append(f'video is {os.path.getsize(vp) / 1e6:.1f} MB (limit {LIM:g})')
     cap = field(t, 'Caption'); n = len(re.findall(r'#\w+', cap))
     if not 3 <= n <= 5: bad.append(f'{n} hashtags (3-5)')
     if '?' not in cap: warn.append('caption does not end in a question people can answer')

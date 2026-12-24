@@ -15,7 +15,9 @@ git pull -q --no-rebase origin main; bash tools/setup.sh
 ```
 The hand-off message names the id (e.g. m33), the video path (e.g. videos/motiv/m33-<name>.mp4), the commit, and whether it is a money explainer (61 s or longer). Data for it is in `pipeline/v2/<id>/` (`words.json`, `script.json`, `timing.json`). Find the previous review round: `ls reviews/motiv | grep <id>`. Round = number of existing review files for that id + 1. Files: `<id>.md` (r1), `<id>-r2.md`, `<id>-r3.md`.
 
-If the video path or commit in the hand-off does not exist, reply to the Video Maker "file not found, resend" and stop.
+Video on the `renders` release: `bash tools/getrender.sh <id> /tmp/x` gets the mp4, its checks and phone sheet. Write its `sha256sum` (first 12 characters) in the review file, so the Maker can commit exactly the file you passed.
+
+If the video or commit in the hand-off does not exist, reply to the Video Maker "file not found, resend" and stop.
 
 ## 1. Look as a viewer first
 V = the mp4. W = `pipeline/v2/<id>/words.json`. Read `reviews/STANDARDS.md` fresh each time; it holds the limits and the marks.

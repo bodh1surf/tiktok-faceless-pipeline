@@ -2,7 +2,7 @@
 
 Full reasoning: the audit doc. Approved by Bodhi 24 Dec 15:26 ("ALL OF THEM").
 
-**Done: 53** · **In force, first used by the next script or video: 22** · **Set up, waiting: 12** · **Needs Bodhi: 2**
+**Done: 53** · **In force, first used by the next script or video: 22** · **Set up, waiting: 12** · **Decided, not doing: 1** · **Being changed on TikTok: 1**
 
 | # | Change | Status | What was done | Waiting for |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Full reasoning: the audit doc. Approved by Bodhi 24 Dec 15:26 ("ALL OF THEM").
 | 38 | One voice | Done | Andrew for everything, in every rule file and memory |  |
 | 39 | Goal | Done | 5,000-view post, then 2,000 followers, then 10k |  |
 | 40 | Named series | In force | People You Know, The Real Price, Started Late |  |
-| 41 | Bio | Needs Bodhi | Suggested: "stories about money and people. new part daily." | Bodhi: bio |
+| 41 | Bio | In progress | Decided 24 Dec: "stories about money and people. new part daily." The Maker thread is setting it on tiktok.com | confirmation it is live |
 | 42 | Pin the best three | Set up | In the Maker runbook | PC free |
 | 43 | Caption question | In force | Caption question; postcheck warns when missing |  |
 | 44 | Reply in the first hour | Set up | In the Maker runbook | PC free |
@@ -83,7 +83,7 @@ Full reasoning: the audit doc. Approved by Bodhi 24 Dec 15:26 ("ALL OF THEM").
 | 75 | Checks on every render | Done | Runs inside the render workflow |  |
 | 76 | Save voices | Done | Each voice saved as made, three tries |  |
 | 77 | One-step setup | Done | tools/setup.sh |  |
-| 78 | Videos out of the repo | Needs Bodhi | Finished videos make the repo 2.6 GB; removing them from history rewrites it | Bodhi: yes/no, and PC idle |
+| 78 | Videos out of the repo | Not doing | Decided 24 Dec: the history is never rewritten or cleared. Instead: partial clones (`tools/clone.sh`) and drafts stay on the `renders` release, only the approved copy is committed |  |
 | 79 | JPG covers | Done | JPG, about a quarter of the size |  |
 | 80 | 7-10 days ahead | Done | tools/buffer.py; target 7-10 days |  |
 | 81 | One rulebook | Done | RULES.md |  |

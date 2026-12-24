@@ -44,5 +44,5 @@ Every thread reads this first. If any other file disagrees, this file wins; fix 
 
 ## Working
 22. Four roles: **Writer, Maker, Reviewer, Analyst** (`TEAM.md`). Strongest model for hooks and final review; cheaper ones for steps in a runbook.
-23. Voices: GitHub `voices`. Renders: GitHub `render`. New container: `bash tools/setup.sh`. The PC is only needed for Studio.
+23. Voices: GitHub `voices`. Renders: GitHub `render`. New container: `bash tools/setup.sh`; fresh copy of the repo: `bash tools/clone.sh <folder>` (25 s, not the full 2.6 GB). **Draft renders stay on the `renders` release; commit only the approved copy. Never rewrite or clear the git history.** The PC is only needed for Studio.
 24. Talk to Bodhi only for a result, a blocker or a question: one or two plain sentences.

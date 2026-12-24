@@ -40,7 +40,7 @@ big=[g for g in gaps if g[1]-g[0]>=0.1]
 ok(not big,'M6',f'caption blanks >0.1s {big or "none"}')
 ps=[(Wd[k+1]['s']-Wd[k]['e'],round(Wd[k]['e'],1)) for k in range(len(Wd)-1)]; lp=[x for x in ps if x[0]>0.6]
 ok(len(lp)<=1,'M7',f'pauses>0.6s {lp or "none"} (1 allowed before punch)')
-lo,hi=(61,999) if kind=='money' else (35,55)
+lo,hi=(61,999) if kind=='money' else (20,55)
 ok(lo<=dur<=hi,'M8',f'{dur:.1f}s ({kind} {lo}-{hi})')
 PY
 # M9 (WARN, judged by Reviewer): near-empty spans = YOU alone or YOU + a thin pill/outline for >=0.5 s. Look at every listed span; fill it or have a reason.

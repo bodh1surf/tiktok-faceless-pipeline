@@ -1,6 +1,6 @@
 # Daily production log (UK days)
 
-Rule: each day's target = best day so far + 1 (owner: "10 today -> 11-12 tomorrow"), quality never lowered. "First-pass" = APPROVED on round 1 (the efficiency measure). Scheduled = slots filled in Studio that day.
+A record, not a race: the "best day + 1" target was dropped on 24 Dec 2026 (it bought quantity with sameness). "First-pass" = APPROVED on round 1. "Target next day" is left blank from now on.
 
 | Date | Scripts written | Rendered | APPROVED (first-pass) | Scheduled in Studio | Bank (READY not scheduled) | Studio filled to | Target next day | Notes |
 |---|---|---|---|---|---|---|---|---|

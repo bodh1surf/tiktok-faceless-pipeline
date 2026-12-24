@@ -4,20 +4,9 @@
 
 Owner: **Quality Reviewer** role (see `TEAM.md`). Makes no videos, posts nothing.
 
-**Gate rule (owner, 2026-12-06):** nothing goes into TikTok Studio drafts until this role marks it **APPROVED**. A video that comes back still bad is **DENIED** again, as many times as it takes.
+**Gate:** nothing goes into Studio without APPROVED. How: `runbooks/quality-reviewer.md`. What counts: `STANDARDS.md` (faults pass/fail, then five marks out of 2, two rounds at most).
 
-Every finished video comes here before it goes to drafts. The reviewer watches it in **4 passes** before writing anything:
-- Pass 1: whole video, 1 fps contact sheets (story, layout, every UI element).
-- Pass 2: hook (first 3 s at 4 fps) + ending (last 6 s at 2 fps) + scene changes (transitions, ghosting, jumps).
-- Pass 3: timing: caption reveal vs words.json, caption blanks, still holds, audio (loudness, silences, tail).
-- Pass 4: full-res crops of every suspected overlap / tiny label, and re-check of each flaw before it goes in the prompt.
-
-Then:
-1. Extracts frames: `tools/sheets.sh <video> <out>` (1 fps timestamped contact sheets, scene-change sheet, hook 4 fps, ending 2 fps, frame 0 full res). Zooms to full-res crops for any suspected overlap.
-2. Measures: `tools/holds.py` (still holds ≥1.2 s, same 10 fps diff as `research/deep-dive/tools/timing.py`, so numbers compare with the references), `tools/motion.py` (caption change rate, frame-0 brightness), ffmpeg `ebur128` + `silencedetect` for audio.
-3. Checks against `research/style-guide.md` + `research/deep-dive/README.md` ("Do this" list).
-4. Writes `reviews/<batch>/<video-id>.md`: score, timestamped flaws, and a **ready-to-send fix prompt** for Video Maker. Engine-wide issues go in one shared file so each video prompt stays short.
-5. Sends the prompt to the Video Maker thread.
+Scores before 24 Dec 2026 are on the old scale (every approval 8.5): don't compare them with newer ones.
 
 Raw numbers: `data/`.
 

@@ -1,0 +1,48 @@
+# RULES: the one rulebook (24 Dec 2026)
+Every thread reads this first. If any other file disagrees, this file wins; fix the other file. A new rule **replaces** the old line here: delete the old one, never stack a second version. How-to steps live in `runbooks/`; numbers behind the rules in `analytics/RULES-FROM-DATA.md`.
+
+## Goal
+1. First post over **5,000 views**, then **2,000 followers**, then 10k. Not "beat yesterday's count": five good ideas a week beat thirty same-looking ones.
+2. Nothing in the old thin-caption blue look (`pipeline/motiv`) is scheduled past **5 Jan 2027**. NO. 49-78 are on hold; they return only if re-made in the look that wins the test.
+
+## Never
+- Press Post / Post now (only Schedule). Upload without APPROVED. Post the same video twice, even changed. Delete in Studio without Bodhi's own yes.
+- Turn the AI-generated toggle on: it stays **OFF** (Bodhi, 17 Dec). The numbers since are higher but it was a before/after split, not a test.
+- Use a sound off `research/sounds/README.md`, or one with singing (Tuesday, After Dark). Invent a figure. Type passwords. Pay for tools. Bulk-load TikTok pages.
+- Render on Bodhi's PC. Run two PC sessions at once.
+
+## Idea and script (Writer, `scripts/WRITING-RULES.md`)
+3. Write **10 hooks, keep 1**, and note in script.json (`"hooks"`) all ten. A hook = a **specific person or number + a surprising verdict**, 8 words or fewer. Advice hooks ("Stop waiting for motivation", "Be more disciplined") are banned.
+4. At least half are about **people you know** (parents, friend who never pays, the quiet one). US-only topics (401k, tax refund) at most 1 in 6.
+5. No fixed 12-line template, no fake-acceptance line, no obligatory loop ending. One line per video must be worth sending to one friend.
+6. Every video belongs to a **named series** and gives a reason to follow for the next part. Caption ends in a **question people can answer about themselves**.
+7. Length: 20-30 s or 35-55 s. 60 s+ only for a story that needs it, until the account qualifies for payouts (10k followers).
+8. One voice: **Andrew**. (bt01-bt06 keep the voice they were made with.)
+
+## Picture (Maker, `pipeline/bold`)
+9. Bold look: captions about double the old size (bold 16:9 fits 84% width), drawn shapes for ticks/crosses/hearts, art fills the frame, **one giant word or number per scene**, green for good, red for loss, **gold as the second accent**.
+10. People have **limbs and do the verb** (`people.py`: walk, slump, cheer, refuse, phone...). Scenes happen in **places** (bedroom, shop, classroom, office, street, kitchen), not beside floating icons. Show the action, never a label naming it.
+11. A big change every **2-3 s**; the main figure is not always bottom-left; use `shot()` to push in, pull back or follow.
+12. Rotate looks; never three posts in a row that could be mistaken for each other.
+
+## Sound and cover
+13. Music goes on in Studio. No sound on back-to-back posts, and it must be at least as long as the video (`tools/postcheck.py` checks). Own effects via `tools/sfx.py`, about one every 2-3 s. Listen to voice + music together before scheduling.
+14. Covers: `covers/new_covers.py`. The video's own colours, its main object, a giant word, nothing under 40 px, JPG.
+
+## Quality gate (Reviewer, `reviews/STANDARDS.md`)
+15. Faults are pass/fail, then five marks out of 2. **APPROVED = no faults and 8/10 or more.** Phone-size sheet first, zoom second. Must place top 3 of 6 in the stop test.
+16. The Reviewer can reject the **idea**. **Two fix rounds at most**, then the video is dropped or re-scripted.
+
+## Posting (Maker)
+17. 2 a day (17:00, 23:00 UK) plus the one bold test at 20:00; 3 a day only if the last six posts at 2 a day hold. Skip a slot rather than fill it.
+18. Keep **7-10 days** scheduled, not 30, so results can change what comes next. `python3 tools/buffer.py` shows how many days are left; under 7 = tell the coordinator that day.
+19. After a post: reply to comments in the first hour, answer good ones with a video, pin the best three videos (jobs for the next PC session).
+
+## Learning (Analyst, `analytics/TESTS.md`)
+20. One test at a time changes one thing. Never rank a group with fewer than 3 posts. Compare with our last 10 posts. Log 3-second hold, new followers and total followers every run.
+21. Research weekly, and each sweep must name **one thing we change**, or it isn't finished.
+
+## Working
+22. Four roles: **Writer, Maker, Reviewer, Analyst** (`TEAM.md`). Strongest model for hooks and final review; cheaper ones for steps in a runbook.
+23. Voices: GitHub `voices`. Renders: GitHub `render`. New container: `bash tools/setup.sh`. The PC is only needed for Studio.
+24. Talk to Bodhi only for a result, a blocker or a question: one or two plain sentences.

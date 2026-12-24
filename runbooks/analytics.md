@@ -8,18 +8,19 @@ Scheduled task "Analyser run" fires every 2 days at 10:47 UK into the Analytics 
 ## Files you touch
 | File | What |
 |---|---|
-| `analytics/tracker.csv` | One row per video: what it IS (id, style, length_s, hook, sound, post_time_local, url, cover_style, theme). Fill missing cells; never delete rows. |
+| `analytics/tracker.csv` | One row per video: what it IS (id, style, length_s, hook, sound, post_time_local, url, cover_style, theme). Fill missing cells (length, voice, sound, look, series); never delete rows. |
 | `analytics/studio/snapshots.csv` | One row per video per pull (the numbers). Append only. |
 | `analytics/analyser.py` | `python3 analytics/analyser.py` writes `analytics/latest.md`. |
 | `analytics/RULES-FROM-DATA.md` | Live do-more / stop rules every role reads. You edit it each run. |
 | memory `/channel_private/analytics.md` | Short run log (2-3 lines per run). |
 
 snapshots.csv columns (keep this exact order):
-`pulled_utc,tid,video_id,posted_local,age_h,views,likes,comments,shares,saves,avg_watch_s,full_watch_pct,new_followers,fyp_pct,search_pct,profile_pct,dropoff_note,source`
+`pulled_utc,tid,video_id,posted_local,age_h,views,likes,comments,shares,saves,avg_watch_s,full_watch_pct,new_followers,fyp_pct,search_pct,profile_pct,dropoff_note,source,hold_3s_pct`
 - `tid` = tracker id (e.g. b04). `video_id` = the long number at the end of the tracker `url`.
 - `age_h` = hours between `posted_local` (UK time) and now.
 - `source` = `studio-video-page` (full pull) or `public-github-bot` (views/likes/comments/shares/saves only, leave the rest blank).
-- Write `<0.1` as `0.1`. Blank = unknown.
+- Write `<0.1` as `0.1`. Blank = unknown. A public-bot row still needs every comma (19 columns).
+- `hold_3s_pct` = the retention graph's value at 0:03 (hover the graph on the video's analytics page). It is the number we most need.
 
 ## Step 1. Get ready
 1. `cd` into the repo, `git pull origin main`.
@@ -36,7 +37,8 @@ await new Promise(r=>setTimeout(r,3500)); const t=document.body.innerText.replac
 Output order: `views|likes|comments|shares|saves ; avg watch s ; full % ; new followers ; FYP % ; search % ; profile % ; stop point`.
 4. Only pull videos that are NEW (no Studio row yet) or whose last Studio row is over 48 h old. Skip the rest.
 5. New posts: the Posts list also shows posts not yet in `tracker.csv`. Add a tracker row (id, file, style, length_s, hook, sound, post_time_local, url, cover_file) from `ready/<NNN>-<id>/POST.md` and the Studio caption/date. Id = the id used in `ready/`.
-6. When done, `tabs_close_mcp` your tab.
+6. Studio Home: add today's total followers to `analytics/studio/followers.csv`.
+7. When done, `tabs_close_mcp` your tab.
 
 Studio list trick (only if you need the video ids): the post list is virtualised inside `div.css-snthx`; scroll that div, do not scroll the window. Dates use a narrow no-break space before am/pm.
 If you hit a login page or a CAPTCHA: stop, go to B, and write "Studio sign-in needed" in the run log. Do not message the owner unless it was needed for 3 runs in a row.
@@ -62,16 +64,18 @@ If you hit a login page or a CAPTCHA: stop, go to B, and write "Studio sign-in n
 - **Loser:** none of the above and views under the median. A format needs 3 posts before you call it a loser; under 3 = "keep testing".
 - **Compare groups** (type, length, hook, sound, cover, theme, post-time slot) only when each group has 3+ judged posts and the median views differ by 25% or more. Otherwise write "no difference".
 
-## Step 6. AI label (DECIDED 23 Dec: OFF on every post)
-- Result: 13 AI-ON posts median 234 views; 5 AI-OFF posts median 718 (same videos jumped 230 -> 700+). Rule: AI label stays OFF forever.
-- Each run: check every new post's `notes` has `AI label OFF`. If a post shows ON (views near 230 while others are 600+), tell the Video Maker thread and the owner in one line.
+## Step 6. Tests, label, buffer
+- `analytics/TESTS.md`: update the status of the running test; if its posts are 48 h old, apply its rule, write the answer, start the next one. One at a time.
+- AI label stays OFF (Bodhi's rule). Never write that the same video did better without it: that never happened (before/after split only).
+- `python3 tools/buffer.py`: under 7 days = tell the coordinator the same day.
+- Compare the Reviewer's marks (reviews/README.md log, from 24 Dec) with views once 10 posts have both. No link = tell the Reviewer which mark to change.
 
 ## Step 7. Update the rules (this is how everyone learns)
 Edit `analytics/RULES-FROM-DATA.md`:
 1. Change the `_Last run:_` line (date, UK time, posts live, posts judged, source of numbers).
 2. Add or update a short bold paragraph for this run: what changed vs last run, numbers only.
 3. Update DO MORE / STOP / Open items. Only change a line when a threshold in step 5 says so. Delete lines that are no longer true. Keep the file under 4 KB (trim old run paragraphs).
-4. Update the "Live test" line (AI-label test status).
+4. A rule changed? Replace the line in `RULES.md` too, don't add a second one.
 Then update memory `/channel_private/analytics.md`: add 2-3 lines (date, key numbers, decision). Use `memory_read` first, then `memory_str_replace`.
 
 ## Step 8. Commit and push
@@ -89,9 +93,8 @@ If rebase conflicts on `tracker.csv`, keep both sides' new rows.
 Message only with `message_thread`. Say what changed in 2-4 lines, point to `analytics/RULES-FROM-DATA.md`.
 | Thread | id | Tell them |
 |---|---|---|
-| Automate max daily video production | cmsg_0153Ns7NoqJxko3h3uuC2QYgR5dYtp87bGxoLWKZZShBjJ | any posts/day change, AI-label verdict, format winners/losers |
 | Scriptwriter | cmsg_0153Ns7NoqJxko3h3uuC2QYg9FifSrsyugj8gVnsKfSXpy | hook/format/length/caption changes |
-| Video Maker | cmsg_0153Ns7NoqJxko3h3uuC2QYgMrb7qtRbLSPVhi2LZTcMqm | slot/schedule/AI-label changes, anything not scheduled |
+| Video Maker | cmsg_0153Ns7NoqJxko3h3uuC2QYgXLxemni1eSMFuPeE8cf8yF | slot/schedule/AI-label changes, anything not scheduled |
 | Quality Reviewer | cmsg_0153Ns7NoqJxko3h3uuC2QYgT2FAfUHMDSmAfHA8698qV4 | changes to first-2-seconds or standards |
 No rule change = send nothing.
 Message the owner (`post_message` in this thread, 2-4 lines, results first, plain words) ONLY for: a BREAKOUT (10,000+ views), views dropping (analyser says NOT holding), the AI-label verdict, new followers jumping (5+ from one post), or Studio sign-in needed 3 runs in a row. Otherwise end with `no_reply_needed`.
@@ -99,8 +102,5 @@ Message the owner (`post_message` in this thread, 2-4 lines, results first, plai
 ## Step 10. Finish
 Update the progress checklist (all lines final), then end the turn. Next run is automatic.
 
-## Current state (23 Dec 2026), for context
-- AI label OFF = ~718 median views vs 234 with it ON. Rule: OFF always.
-- New bottleneck: followers (700+ views gives 0-1 new follower per post). Track new followers per post and total followers.
-- 3/day: decide on the Fri 25 Dec run (needs 6 posts at 2/day holding at 85%+ of 718).
-- Fixed rules still apply: one dark cover template, researched sound list only, 17/20/23 UK rotation, 2D only, no reposts.
+## Current state
+`HANDOFF.md` and `analytics/TESTS.md`.

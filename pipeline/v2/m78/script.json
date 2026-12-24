@@ -28,49 +28,49 @@
   {
    "text": "Mom kept one receipt for forty years.",
    "caps": "MOM KEPT ONE *RECEIPT*|FOR FORTY YEARS.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "frame 0: kitchen, cyan YOU holds a yellowed receipt, giant 40 YEARS, ? ring; pop 0.4 s receipt glows, 1.2 s ring"
   },
   {
    "text": "I found it in a cookie tin, under the spare keys.",
    "caps": "I FOUND IT IN|A COOKIE *TIN*,|UNDER THE SPARE KEYS.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "YOU opens a tin on the kitchen table, keys inside"
   },
   {
    "text": "Nine dollars and ninety-five cents. A pair of small shoes.",
    "caps": "NINE DOLLARS AND NINETY-FIVE CENTS.|A PAIR OF SMALL *SHOES*.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "close on the receipt, tiny red shoes drawn beside it"
   },
   {
    "text": "My first pair. I was four. She worked two jobs back then.",
    "caps": "MY FIRST PAIR.|I WAS *FOUR*.|SHE WORKED TWO JOBS|BACK THEN.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "mom walks out a door with two work badges"
   },
   {
    "text": "She never told me what they cost. She just wiped them clean every night.",
    "caps": "SHE NEVER TOLD ME|WHAT THEY COST.|SHE JUST *WIPED* THEM|CLEAN EVERY NIGHT.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "mom kneels in the hallway wiping little shoes"
   },
   {
    "text": "Forty years of moving house, and the receipt came with her every time.",
    "caps": "FORTY YEARS OF *MOVING* HOUSE,|AND THE RECEIPT CAME|WITH HER EVERY TIME.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "a moving van, a hand dropping the tin in a box"
   },
   {
    "text": "I asked why she kept it. She laughed.",
    "caps": "I ASKED WHY SHE|KEPT IT.|SHE *LAUGHED*.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "YOU leans over the table, mom laughs"
   },
   {
    "text": "She said, that was the day I knew I could do it.",
    "caps": "SHE SAID,|THAT WAS THE DAY|I KNEW I *COULD*|DO IT.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "mom points at the shoes, a green tick pops"
   },
   {
@@ -83,7 +83,7 @@
   {
    "text": "Ask yours what they remember buying you. Then listen.",
    "caps": "ASK YOURS WHAT THEY|REMEMBER BUYING YOU.|THEN *LISTEN*.",
-   "gap": 0.3,
+   "gap": 0.55,
    "picture": "YOU on a phone call, mom's face on screen"
   },
   {

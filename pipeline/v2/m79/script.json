@@ -28,62 +28,62 @@
   {
    "text": "My friend never pays. He always comes.",
    "caps": "MY FRIEND NEVER *PAYS*.|HE ALWAYS COMES.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "frame 0: restaurant table, bill slides toward cyan YOU, friend's empty pocket turned out, ? ring; pop 0.4 s bill, 1.2 s ring"
   },
   {
    "text": "Dinners, drinks, birthdays. He always says, I'll get you next time.",
    "caps": "DINNERS, DRINKS, BIRTHDAYS.|HE ALWAYS SAYS,|I'LL GET YOU *NEXT* TIME.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "friend pats pockets at a till, YOU pays"
   },
   {
    "text": "Eight years of next time. I stopped counting around three hundred.",
    "caps": "*EIGHT* YEARS OF NEXT TIME.|I STOPPED COUNTING AROUND|THREE HUNDRED.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "a notebook tally crossed out, number 300 fades"
   },
   {
    "text": "Then my dad died, on a Tuesday. I didn't call anyone.",
    "caps": "THEN MY DAD DIED,|ON A *TUESDAY*.|I DIDN'T CALL ANYONE.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "YOU sits on a bed in a dark bedroom, phone face down"
   },
   {
    "text": "At six in the morning, he was on my doorstep with bread and milk.",
    "caps": "AT SIX IN THE MORNING,|HE WAS ON MY|*DOORSTEP* WITH BREAD AND MILK.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "friend at the front door holding a bag, early light"
   },
   {
    "text": "He didn't say much. He did the dishes. He stayed three days.",
    "caps": "HE DIDN'T SAY MUCH.|HE DID THE *DISHES*.|HE STAYED THREE DAYS.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "friend washes dishes in the kitchen, calendar flips three days"
   },
   {
    "text": "He never had money. He had time, and he spent all of it on me.",
    "caps": "HE NEVER HAD MONEY.|HE HAD *TIME*,|AND HE SPENT ALL|OF IT ON ME.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "empty wallet beside a glowing clock"
   },
   {
    "text": "So I stopped keeping score.",
    "caps": "SO I STOPPED KEEPING *SCORE*.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "YOU tears the tally page, pieces drift down"
   },
   {
    "text": "Some people pay with money. Some people pay by showing up.",
    "caps": "SOME PEOPLE PAY WITH MONEY.|SOME PEOPLE PAY BY|*SHOWING* UP.",
-   "gap": 0.55,
+   "gap": 0.5,
    "picture": "friend knocks on YOUR door, door opens, gold glow",
    "punch": true
   },
   {
    "text": "Send this to the one who never pays. They already did.",
    "caps": "*SEND* THIS TO THE|ONE WHO NEVER PAYS.|THEY ALREADY DID.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "phone sends a heart to the friend"
   },
   {

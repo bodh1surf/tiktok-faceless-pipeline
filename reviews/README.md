@@ -197,3 +197,5 @@ APPROVED needs: no E1-E10 flaw left, no hold > 0.8 s, still share < 0.15, captio
 ## Bolder-look test (23 Dec): bt01 7.5 D, bt02 7.0 D, bt03 7.0 D, bt04 7.0 D, bt05 7.5 D, bt06 7.0 D - see bolder-test/REVIEW.md
 
 Bolder test r2 (24 Dec): bt01 7.5 D, bt02 7.5 D, bt03 7.0 D, bt04 7.5 D, bt05 7.5 D, bt06 7.5 D - bolder-test/REVIEW-r2.md
+
+Bolder test r3 (24 Dec): bt03 8.5 APPROVED; bt01 8.0 D, bt02 8.0 D, bt04 7.5 D, bt05 7.5 D, bt06 8.0 D - bolder-test/REVIEW-r3.md

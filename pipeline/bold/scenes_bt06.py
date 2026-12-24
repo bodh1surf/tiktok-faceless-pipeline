@@ -23,7 +23,7 @@ def plain(rw, c_): return (BLUE, .75)
 
 def s0(t):
     grid(lambda r, c: (BLUE, .7)); k, a = pop(t, .4)
-    with at(CX, 900, k): text('4,160', CX, 900, 290, WHITE, a, outline=20)
+    with at(CX, 900, k): text('~4,160', CX, 900, 250, WHITE, a, outline=20)
     pawn(CX, FLOOR + 40, 230, 'you', 1); ring(CX, 900, 330, t, 1.2, .8, GOLD)
     text('?', CX + 330, 1250, 170, GOLD, pop(t, .8)[1], outline=10, glow=True)
 
@@ -41,10 +41,10 @@ def s2(t):
     pawn(180, FLOOR + 10, 200, 'you', 1)
 
 def s3(t):
-    z = eo(seg(t, S(3) + .3, S(3) + 1.6)); 
-    box(CX, 960, 700, 1180, WHITE, 1, 12, (0.05, .06, .07), 60)
-    P.c.save(); P.c.translate(CX, 960); P.c.scale(.72 + .0 * z, .72); P.c.translate(-CX, -(GY + ROWS * CH / 2)); grid(lambda r, c: (BLUE, .8)); P.c.restore()
-    text('ONE SCREEN', CX, 420 + 0, 0, WHITE, 0); text('ONE SCREEN', CX, 1440, 110, GOLD, pop(t, wt(3, 'screen') - .2)[1], outline=9, glow=True)
+    box(CX, 1020, 640, 900, WHITE, 1, 12, (0.05, .06, .07), 60)
+    if not P.glow:
+        P.c.save(); P.c.translate(CX, 1020); P.c.scale(.62, .62); P.c.translate(-CX, -(GY + ROWS * CH / 2)); grid(lambda r, c: (BLUE, .8)); P.c.restore()
+    text('ONE SCREEN', CX, 1560, 110, GOLD, pop(t, wt(3, 'screen') - .2)[1], outline=9)
 
 def s4(t):
     k, a = pop(t, S(4) + .1); tick(CX, 900, 260, seg(t, S(4) + .15, S(4) + .7), ACC, 1, 70)
@@ -81,14 +81,14 @@ def s7(t):
 def s8(t):
     pulse = 1 + .12 * math.sin(t * 6); k, a = pop(t, S(8) + .1)
     circle(CX, 960, 150 * pulse * k, WHITE, a, glow=True); circle(CX, 960, 260 * pulse, WHITE, .25 * a, 8)
-    text('THIS WEEK', CX, 1300, 150, WHITE, pop(t, wt(8, 'this', 1) - .1)[1], outline=12); pawn(90, FLOOR - 40, 140, 'you', 1, arm=eo(seg(t, S(8) + .2, S(8) + .7)))
+    text('THIS WEEK', 700, 1300, 150, WHITE, pop(t, wt(8, 'this', 1) - .1)[1], outline=12); pawn(90, FLOOR - 40, 140, 'you', 1, arm=eo(seg(t, S(8) + .2, S(8) + .7)))
 
 def s9(t):
     b = eo(seg(t, wt(9, 'choose') - .1, wt(9, 'choose') + .5))
     pawn(250, FLOOR + 10, 360, 'you', 1, arm=eo(seg(t, S(9), S(9) + .5)), arm_side=1)
     circle(700, 880, 110 + 140 * b, ACC, .35 + .65 * b, glow=True); circle(700, 880, 60 + 60 * b, WHITE, 1)
     ring(700, 880, 140, t, wt(9, 'choose'), .7, ACC)
-    text('THIS WEEK', CX, 1300, 170, ACC, pop(t, wt(9, 'this') - .1)[1], outline=14)
+    text('THIS WEEK', 700, 1300, 150, ACC, pop(t, wt(9, 'this') - .1)[1], outline=14)
 
 def s10(t):
     ti = [wt(10, 'call'), wt(10, 'start'), wt(10, 'finish')]
@@ -126,6 +126,8 @@ def s13(t):
     text('SMALL CHOICES', CX, 520 + 0, 0, WHITE, 0); text('WEEK BY WEEK', CX, 1450, 110, GOLD, pop(t, S(13) + 1)[1], outline=9)
 
 def s14(t):
-    s0(t); k, a = pop(t, wt(14, 'follow') - .1)
-    with at(CX, 760, k): text('FOLLOW', CX, 760, 210, GOLD, a, outline=14, glow=True)
+    grid(lambda r, c: (BLUE, .7)); text('~4,160', CX, 900, 250, WHITE, 1, outline=20)
+    pawn(CX, FLOOR + 40, 230, 'you', 1); ring(CX, 900, 330, t, 1.2, .8, GOLD)
+    k, a = pop(t, wt(14, 'follow') - .1)
+    with at(CX, 650, k): text('FOLLOW', CX, 650, 190, GOLD, a, outline=14)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14]

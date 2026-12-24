@@ -19,11 +19,12 @@ def s1(t):
     clock(600, 560, 220, t * .15, 1); text('?', 600, 560, 220, GOLD, 1, outline=12, glow=True)
     calendar(1330, 560, 380, 380, 'LATE?', '60', 1, WHITE, WHITE, 200); pawn(160, FLOOR, 260, 'you', 1)
 def s2(t):
+    pawn(150, FLOOR, 330, 'you', 1)
     old(CX, 380, 1, 1); k, a = pop(t, wt(2, 'investors') - .2)
     bill(480, 600, 300, a, ACC); cross(480, 600, 90, seg(t, wt(2, 'investors'), wt(2, 'investors') + .4), RED, a)
     text('PLAN?', 1440, 600, 150, GREY, pop(t, wt(2, 'plan') - .2)[1], outline=10); cross(1440, 600, 0, 0)
 def s3(t):
-    xs = (400, 960, 1520); ti = [wt(3, 'farm'), wt(3, 'rail'), wt(3, 'sales')]
+    xs = (800, 1180, 1580); ti = [wt(3, 'farm'), wt(3, 'rail'), wt(3, 'sales')]
     for i, x in enumerate(xs):
         k, a = pop(t, ti[i] - .15)
         with at(x, 560, k * 1.3):
@@ -35,19 +36,22 @@ def s3(t):
                 box(x - 40, 600, 240, 130, WHITE, a, 9, (0.1, .1, .12), 12); box(x + 110, 560, 90, 90, WHITE, a, 9, (0.1, .1, .12), 8); circle(x - 80, 680, 30, WHITE, a); circle(x + 30, 680, 30, WHITE, a); ln(x - 190, 720, x + 190, 720, GREY, a, 8)
             else:
                 box(x, 600, 260, 170, GOLD, a, 9, (0.2, .15, .05), 14); poly([(x - 60, 515), (x - 60, 480), (x + 60, 480), (x + 60, 515)], GOLD, a, 9, None, False)
-        text(['FARM', 'RAIL', 'SALES'][i], x, 780, 70, WHITE, a, outline=8) if False else None
-    text('ODD JOBS', CX, 770, 120, GREY, pop(t, S(3) + .15)[1], outline=10)
+        pass
+    old(280, 400, 1, 1)
 def s4(t):
+    pawn(CX, FLOOR, 330, 'you', 1)
     tick(CX, 560, 200, seg(t, S(4) + .15, S(4) + .7), ACC, 1, 60)
-    for i, x in enumerate((260, 560, 1360, 1660)): pawn(x + 25 * math.sin(t * 1.5 + i), FLOOR, 250 + 20 * (i % 2), 'grey', .9)
+    for i, x in enumerate((200, 560, 1360, 1720)): pawn(x + 25 * math.sin(t * 1.5 + i), FLOOR, 250 + 20 * (i % 2), 'grey', .9)
     text('STILL SEARCHING', CX, 735, 70, GREY, pop(t, wt(4, 'most'))[1], outline=8)
 def s5(t):
-    box(560, 580, 440, 300, WHITE, 1, 9, (0.93, .93, .88), 14)
+    pawn(110, FLOOR, 300, 'you', 1)
+    box(600, 580, 440, 300, WHITE, 1, 9, (0.93, .93, .88), 14)
     for i in range(4): ln(400, 490 + i * 55, 700 - 40 * (i % 2), 490 + i * 55, (0.2, .2, .2), 1, 9)
     k, a = pop(t, wt(5, 'one') - .1)
-    with at(1340, 580, k): box(1340, 580, 520, 190, ACC, a, 9, (0.1, .25, .15), 12); text('$105', 1340, 580, 130, WHITE, a, outline=8)
+    with at(1340, 580, k): bill(1340, 580, 540, a, ACC, 0, '$105')
     text('NOTHING ELSE', CX, 775 + 0, 0, WHITE, 0); text('+ NOTHING ELSE', CX, 760, 80, GREY, pop(t, wt(5, 'nothing') - .2)[1], outline=8)
 def s6(t):
+    pawn(110, 470, 270, 'you', 1)
     p = seg(t, S(6), S(6) + 5.0); cx = lerp(150, 1500, p)
     ln(80, FLOOR - 40, W - 80, FLOOR - 40, GREY, 1, 10)
     for i in range(4):
@@ -55,6 +59,7 @@ def s6(t):
         with at(x, FLOOR - 230, k): house(x, FLOOR - 50, .6, a, WHITE, 1)
     car(cx, FLOOR - 40, .9, 1)
 def s7(t):
+    pawn(110, 420, 270, 'you', 1)
     for i in range(5): cross(380 + i * 280, 520, 70, seg(t, S(7) + .15 + .2 * i, S(7) + .5 + .2 * i), RED, 1)
     p = seg(t, wt(7, 'kept') - .2, wt(7, 'kept') + 2.2); ln(80, FLOOR - 40, W - 80, FLOOR - 40, GREY, 1, 10); car(lerp(200, 1600, p), FLOOR - 40, .9, 1)
 def s8(t):
@@ -63,16 +68,17 @@ def s8(t):
 def s9(t):
     n = 12
     for i in range(n):
-        x = 190 + (i % 6) * 310; y = 460 + (i // 6) * 250; k, a = pop(t, S(9) + .25 + .25 * i); 
+        x = 330 + (i % 6) * 250; y = 480 + (i // 6) * 250; k, a = pop(t, S(9) + .25 + .25 * i); 
         stage_glow(x, y, 200, RED, .2 * a); bucket(x, y, .62 * k, a)
 def s10(t):
     pawn(520, FLOOR, 420, 'you', 1, arm=eo(seg(t, S(10), S(10) + .5)))
     ln(900, FLOOR, 900, 430, WHITE, 1, 18); poly([(900, 430), (1300, 540), (900, 650)], ACC, 1, 10, ACC, glow=True); text('START', 1100, 770, 100, WHITE, pop(t, wt(10, 'started') - .3)[1], outline=9)
 def s11(t):
-    k = seg(t, wt(11, 'weakest') - .2, wt(11, 'weakest') + .5); box(CX, 560, 640, 340, GOLD, 1, 14, (0.12, .1, .05), 18); text('AGE', CX, 560, 220, GOLD, 1)
-    ln(CX - 40, 400, CX + 10, 520, RED, k, 14); ln(CX + 10, 520, CX - 30, 610, RED, k, 14); ln(CX - 30, 610, CX + 60, 720, RED, k, 14); ln(CX + 10, 520, CX + 120, 480, RED, k, 12)
+    k = seg(t, wt(11, 'weakest') - .2, wt(11, 'weakest') + .5); calendar(CX, 560, 520, 420, 'AGE', '60s', 1, GOLD, GOLD, 200)
+    ln(CX - 40, 380, CX + 10, 520, RED, k, 16); ln(CX + 10, 520, CX - 30, 620, RED, k, 16); ln(CX - 30, 620, CX + 60, 760, RED, k, 16); ln(CX + 10, 520, CX + 140, 470, RED, k, 14)
     pawn(250, FLOOR, 330, 'you', 1)
 def s12(t):
-    s0(t); k, a = pop(t, wt(12, 'follow') - .1)
-    with at(CX, 540, k): text('FOLLOW', CX, 540, 170, GOLD, a, outline=12, glow=True)
+    pawn(330, FLOOR, 380, 'you', 1); bucket(1600, FLOOR - 170, 1.6); stage_glow(1600, FLOOR - 170, 330, RED, .25)
+    k, a = pop(t, wt(12, 'follow') - .1)
+    with at(980, 560, k): text('FOLLOW', 980, 560, 170, GOLD, a, outline=12)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12]

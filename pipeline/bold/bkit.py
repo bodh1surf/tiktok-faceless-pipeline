@@ -112,6 +112,8 @@ def ring(x, y, r0, t, t0, d=0.6, col=ACC):
 # ---- people ----
 def pawn(x, yf, h, kind='white', a=1.0, hdx=0.0, arm=0.0, arm_side=1, bob=True):
     if a <= 0.01: return
+    if kind == 'you':
+        h = max(h, 250 if VERT else 270); mg = .36 * h + 50; x = min(max(x, mg), W - mg)
     if bob: h *= 1 + 0.02 * math.sin(P.t * 3.2 + x * 0.013)
     c = P.c; you = kind == 'you'
     if P.glow and not you: return
@@ -278,6 +280,7 @@ def bucket(x, y, s=1.0, a=1.0):
         for k in (-45, 0, 45):
             poly([(x + k - 12, y - 118), (x + k + 12, y - 118), (x + k * .8 + 10, y + 118), (x + k * .8 - 10, y + 118)], RED, a, 0, RED)
         poly([(x - 95, y - 140), (x + 95, y - 140), (x + 85, y - 118), (x - 85, y - 118)], RED, a, 8, RED)
+        circle(x, y + 5, 62, (0.96, .96, .94), a); ln(x - 40, y + 45, x + 55, y - 45, (0.55, .3, .1), a, 40); circle(x + 55, y - 45, 38, (0.72, .42, .15), a); ln(x - 40, y + 45, x - 62, y + 68, (0.95, .95, .9), a, 16); circle(x - 70, y + 62, 11, (0.95, .95, .9), a); circle(x - 55, y + 77, 11, (0.95, .95, .9), a)
 
 @noglow
 def stage_glow(x, y, r, col=ACC, a=.3):

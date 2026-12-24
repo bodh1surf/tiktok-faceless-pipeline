@@ -14,7 +14,7 @@ def pile(x, y, n, t, t0, a=1.0):
         with at(xx, yy, k): envelope(xx, yy, 280, aa * a); cross(xx, yy + 6, 28, seg(t, t0 + .12 * i + .1, t0 + .12 * i + .3), RED, aa * a)
 def s0(t):
     pawn(330, FLOOR, 380, 'you', 1); box(330, FLOOR - 40, 520, 40, GREY, 1, 8, (0.15, .15, .17), 6)
-    pile(1000, FLOOR - 40, 8, t, 0.1); book(1600, FLOOR - 200, 1.5); stage_glow(1600, FLOOR - 200, 340, ACC, .35)
+    pile(1000, FLOOR - 40, 8, t, -3); book(1600, FLOOR - 200, 1.5); stage_glow(1600, FLOOR - 200, 340, ACC, .35)
     text('?', 1330, FLOOR - 330, 200, GOLD, pop(t, .4)[1], outline=12, glow=True); ring(1600, FLOOR - 200, 220, t, 1.2, .7, GOLD)
 def s1(t):
     d = eo(seg(t, S(1) + .3, S(1) + 1.0)); door(CX, FLOOR, 330, 480, 1, WHITE, 1 - d)
@@ -26,12 +26,15 @@ def s2(t):
     k, a = pop(t, wt(2, 'almost')); box(1650, 600, 230, 160, WHITE, a, 9, (0.1, .1, .12), 14); cross(1650, 600, 50, seg(t, wt(2, 'money') - .2, wt(2, 'money') + .2), RED, a)
 def s3(t):
     for i in range(12):
-        x = 230 + (i % 6) * 290; y = 480 + (i // 6) * 190; k, a = pop(t, S(3) + .6 + .22 * i)
+        x = 640 + (i % 4) * 330; y = 440 + (i // 4) * 190; k, a = pop(t, S(3) + .6 + .22 * i)
         with at(x, y, k): envelope(x, y, 230, a); cross(x, y + 6, 30, seg(t, S(3) + .75 + .22 * i, S(3) + 1 + .22 * i), RED, a)
-    pawn(110, FLOOR, 200, 'you', 1)
+    pawn(230, FLOOR, 330, 'you', 1)
 def s4(t):
     tick(540, 540, 170, seg(t, S(4) + .1, S(4) + .6), ACC, 1, 50)
-    k, a = pop(t, S(4) + .5); circle(1340, 540, 170 * k, RED, .85 * a); text('HURTS', 1340, 540, 120, WHITE, a, outline=8)
+    k, a = pop(t, S(4) + .5)
+    with at(1340, 540, k):
+        P.c.new_path(); P.c.move_to(1340, 660); P.c.curve_to(1140, 520, 1180, 380, 1340, 470); P.c.curve_to(1500, 380, 1540, 520, 1340, 660); rgba(RED, a); P.c.fill()
+        ln(1340, 470, 1310, 540, (0.05, .05, .06), a, 14); ln(1310, 540, 1370, 580, (0.05, .05, .06), a, 14); ln(1370, 580, 1335, 640, (0.05, .05, .06), a, 14)
     pawn(CX, FLOOR, 220, 'you', 1)
 def s5(t):
     o = eo(seg(t, S(5) + .9, S(5) + 1.6)); stage_glow(CX, 560, 420, ACC, .5 * o)
@@ -57,15 +60,23 @@ def s9(t):
     u = eo(seg(t, S(9) + .5, S(9) + 1.4)); cross(560, 560, 130, 1, RED, 1 - u)
     door(1300, FLOOR - 40, 340, 440, 1, ACC, u, True); pawn(280, FLOOR, 300, 'you', 1)
 def s10(t):
-    pts = [(480, 520), (1440, 520), (CX, 720)]; names = ['WRITE', 'SEND', 'IMPROVE']; k = [wt(10, 'keep'), wt(10, 'sending') if False else wt(10, 'send', 0), wt(10, 'making')]
-    for i in range(3):
-        a = pop(t, k[i] - .2)[1]; x, y = pts[i]; box(x, y, 460, 150, ACC if i == 1 else WHITE, a, 9, (0.07, .08, .09), 20); text(names[i], x, y, 90, WHITE, a, outline=6)
-    arrow(720, 520, 1200, 520, seg(t, S(10) + .6, S(10) + 1.2), GOLD, 1, 14); arrow(1300, 600, 1100, 690, seg(t, S(10) + 1.3, S(10) + 1.8), GOLD, 1, 14); arrow(820, 720, 600, 600, seg(t, S(10) + 2, S(10) + 2.5), GOLD, 1, 14)
-    pawn(1700, FLOOR, 300, 'you', 1)
+    ks = [wt(10, 'keep'), wt(10, 'keep', 1), wt(10, 'making')]
+    xs = (480, 960, 1440)
+    for i, x in enumerate(xs):
+        k, a = pop(t, ks[i] - .2)
+        with at(x, 560, k):
+            if i == 0: ln(x - 90, 650, x + 90, 470, GOLD, a, 44); poly([(x - 110, 680), (x - 100, 630), (x - 70, 660)], WHITE, a, 6, WHITE)
+            elif i == 1: envelope(x, 560, 300, a)
+            else: book(x, 560, 1.0, a); arrow(x + 150, 650, x + 150, 450, 1, ACC, a, 18, 40)
+        text(['WRITE', 'SEND', 'BETTER'][i], x, 760, 70, WHITE, a, outline=8)
+    arrow(600, 560, 840, 560, seg(t, S(10) + .6, S(10) + 1.1), GOLD, 1, 14); arrow(1080, 560, 1320, 560, seg(t, S(10) + 1.3, S(10) + 1.8), GOLD, 1, 14)
+    pawn(1750, FLOOR, 290, 'you', 1)
+
 def s11(t):
     f = 1 - eo(seg(t, S(11) + .5, S(11) + 2.0)); pile(500, FLOOR - 40, 8, t, -9, .55 * f)
-    book(1250, FLOOR - 210, 1.7, 1); stage_glow(1250, FLOOR - 210, 380, ACC, .4)
+    book(1350, FLOOR - 210, 1.7, 1); stage_glow(1350, FLOOR - 210, 380, ACC, .4); pawn(230, FLOOR, 330, 'you', 1)
 def s12(t):
-    s0(t); k, a = pop(t, wt(12, 'follow') - .1)
-    with at(CX, 540, k): text('FOLLOW', CX, 540, 170, GOLD, a, outline=12, glow=True)
+    pawn(330, FLOOR, 380, 'you', 1); book(1600, FLOOR - 200, 1.5); stage_glow(1600, FLOOR - 200, 340, ACC, .35)
+    k, a = pop(t, wt(12, 'follow') - .1)
+    with at(980, 540, k): text('FOLLOW', 980, 540, 170, GOLD, a, outline=12)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12]

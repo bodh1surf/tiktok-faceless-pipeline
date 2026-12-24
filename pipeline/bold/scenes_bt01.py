@@ -83,43 +83,43 @@ def s5(t):
 
 def s6(t):
     f = eo(seg(t, S(6) + .5, S(6) + 3.0))
-    jar(CX, FLOOR - 190, 640, 340, f, 1, WHITE, BLUE, '$108,000', 120)
+    jar(CX, FLOOR - 200, 420, 420, f, 1, WHITE, BLUE, '$108,000', 78)
     pawn(380, FLOOR, 320, 'white', 1)
     for i in range(4): coin(CX, lerp(TOP + 40, FLOOR - 330, (t * 1.1 + i / 4) % 1), 40, 1 if f < .98 else 0)
 
 def s7(t):
     f = eo(seg(t, S(7) + .3, S(7) + 2.5))
-    jar(560, FLOOR - 190, 520, 340, .75, 1, WHITE, BLUE, '$108,000', 78)
-    jar(1330, FLOOR - 190, 560, 340, .75 + .25 * f, 1, WHITE, ACC, '$144,000', 86)
+    jar(520, FLOOR - 200, 340, 380, .75, 1, WHITE, BLUE, '$108,000', 56)
+    jar(1400, FLOOR - 210, 380, 420, .75 + .25 * f, 1, WHITE, ACC, '$144,000', 60)
     pawn(120, FLOOR, 280, 'you', 1)
 
 def s8(t):
-    jar(560, FLOOR - 190, 520, 340, .75, 1, WHITE, BLUE)
-    jar(1330, FLOOR - 190, 560, 340, 1.0, 1, WHITE, ACC)
+    jar(520, FLOOR - 200, 340, 380, .75, 1, WHITE, BLUE, '$108K', 70)
+    jar(1400, FLOOR - 210, 380, 420, 1.0, 1, WHITE, ACC, '$144K', 70)
     k, a = pop(t, S(8) + .2)
-    with at(CX, 345, k): text('+$36,000', CX, 345, 120, GOLD, a, outline=12, glow=True)
+    with at(960, 560, k): text('+$36,000', 960, 560, 110, GOLD, a, outline=12)
 
 def s9(t):
     k = eo(seg(t, S(9), S(9) + .5)); k2 = eo(seg(t, wt(9, 'extra', 1), wt(9, 'extra', 1) + 1.0))
     bars(560, FLOOR, 320, [34 * k], [GOLD]); text('$36K', 560, FLOOR - 80, 90, GOLD, 1, outline=8)
-    bars(1250, FLOOR, 320, [400 * k2], [ACC]); text('$421K', 1250, FLOOR - 400 * k2 - 60, 110, ACC, k2, outline=8, glow=True)
+    bars(1250, FLOOR, 320, [400 * k2], [ACC]); text('~$421K', 1250, FLOOR - 400 * k2 - 60, 110, ACC, k2, outline=8, glow=True)
     pawn(130, FLOOR, 260, 'you', 1)
 
 def s10(t):
     p = eo(seg(t, S(10) + .2, S(10) + 3.6)); pawn(130, FLOOR - 40, 220, 'you', .0)
     chart(X0, Y0, X1, Y1, early, p, ACC, 1, 18)
-    xh, yh = pt(early, p); text('$787,000', 760, 470, 130, ACC, seg(t, S(10) + 2.4, S(10) + 3), outline=10, glow=True)
-    pawn(xh - 50, yh + 6, 130, 'you', 1)
+    xh, yh = pt(early, p); text('~$787,000', 760, 470, 130, ACC, seg(t, S(10) + 2.4, S(10) + 3), outline=10, glow=True)
+    pawn(190, FLOOR, 330, 'you', 1)
 
 def s11(t):
     chart(X0, Y0, X1, Y1, early, 1, DIM, .5, 12, False, True, False)
     p = eo(seg(t, S(11) + .2, S(11) + 3.0)); chart(X0, Y0, X1, Y1, late, p, BLUE, 1, 18, True, False)
-    xh, yh = pt(late, p); text('$366,000', 1100, 560, 130, BLUE, seg(t, S(11) + 2, S(11) + 2.6), outline=10)
+    xh, yh = pt(late, p); text('~$366,000', 1100, 560, 130, BLUE, seg(t, S(11) + 2, S(11) + 2.6), outline=10)
 
 def s12(t):
     both(t); xe, ym, a = gapmark(t, S(12) + .2)
     tx = wt(12, 'four'); k, a2 = pop(t, tx - .1)
-    with at(xe - 360, ym, k): text('+$421,000', xe - 380, ym - 5, 130, GOLD, a2, outline=10, glow=True)
+    with at(xe - 360, ym, k): text('~$421,000', xe - 380, ym - 5, 130, GOLD, a2, outline=10, glow=True)
     text('$36K IN', 600, 640, 90, WHITE, pop(t, S(12))[1], outline=8); arrow(840, 640, 1380, ym + 60, seg(t, S(12) + .3, S(12) + 1.2), GOLD, 1, 14)
 
 def s13(t):
@@ -156,5 +156,5 @@ def s17(t):
 
 def s18(t):
     s0(t); k, a = pop(t, wt(18, 'follow') - .1)
-    with at(CX, 640, k): text('FOLLOW', CX, 640, 170, GOLD, a, outline=12, glow=True)
+    with at(800, 500, k): text('FOLLOW', 800, 500, 170, GOLD, a, outline=12)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18]

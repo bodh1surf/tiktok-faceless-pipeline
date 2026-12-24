@@ -2,7 +2,7 @@
 
 Full reasoning: the audit doc. Approved by Bodhi 24 Dec 15:26 ("ALL OF THEM").
 
-**Done: 53** · **In force, first used by the next script or video: 22** · **Set up, waiting: 12** · **Decided, not doing: 1** · **Being changed on TikTok: 1**
+**Done: 54** · **In force, first used by the next script or video: 22** · **Set up, waiting: 12** · **Decided, not doing: 1**
 
 | # | Change | Status | What was done | Waiting for |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Full reasoning: the audit doc. Approved by Bodhi 24 Dec 15:26 ("ALL OF THEM").
 | 38 | One voice | Done | Andrew for everything, in every rule file and memory |  |
 | 39 | Goal | Done | 5,000-view post, then 2,000 followers, then 10k |  |
 | 40 | Named series | In force | People You Know, The Real Price, Started Late |  |
-| 41 | Bio | In progress | Decided 24 Dec: "stories about money and people. new part daily." The Maker thread is setting it on tiktok.com | confirmation it is live |
+| 41 | Bio | Done | Live on the profile since 24 Dec: "stories about money and people. new part daily." |  |
 | 42 | Pin the best three | Set up | In the Maker runbook | PC free |
 | 43 | Caption question | In force | Caption question; postcheck warns when missing |  |
 | 44 | Reply in the first hour | Set up | In the Maker runbook | PC free |

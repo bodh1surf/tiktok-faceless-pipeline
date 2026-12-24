@@ -28,6 +28,7 @@ Every thread reads this first. If any other file disagrees, this file wins; fix 
 ## Sound and cover
 13. Music goes on in Studio. No sound on back-to-back posts, and it must be at least as long as the video (`tools/postcheck.py` checks). Own effects via `tools/sfx.py`, about one every 2-3 s. Listen to voice + music together before scheduling.
 14. Covers: `covers/new_covers.py`. The video's own colours, its main object, a giant word, nothing under 40 px, JPG.
+    Profile bio, exact: "stories about money and people. new part daily." Nothing on the profile hints at how videos are made.
 
 ## Quality gate (Reviewer, `reviews/STANDARDS.md`)
 15. Faults are pass/fail, then five marks out of 2. **APPROVED = no faults and 8/10 or more.** Phone-size sheet first, zoom second. Must place top 3 of 6 in the stop test.

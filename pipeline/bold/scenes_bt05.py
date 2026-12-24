@@ -37,16 +37,16 @@ def s2(t):
 def s3(t):
     pawn(930, FLOOR + 10, 250, 'you', 1)
     k1, a1 = pop(t, S(3) + .1); k2, a2 = pop(t, wt(3, 'about'))
-    with at(CX, 760, k1): text('7,300', CX, 760, 270, WHITE, a1, outline=18); text('MINUTES', CX, 1010, 110, GREY, a1, outline=10)
+    with at(CX, 760, k1): text('7,300', CX, 760, 260, WHITE, a1, outline=18); text('MINUTES', CX, 1010, 110, GREY, a1, outline=10)
     arrow(CX, 1090, CX, 1170, seg(t, wt(3, 'about') - .2, wt(3, 'about') + .2), GOLD, 1, 16)
     if t < wt(3, 'about'): clock(CX, 1330, 130, t * .2, 1); wedge(CX, 1330, 117, 20 / 60, ACC, .9)
-    with at(CX, 1280, k2): text('122 HOURS', CX, 1330, 190, ACC, a2, outline=14)
+    with at(CX, 1280, k2): text('122 HOURS', 470, 1330, 170, ACC, a2, outline=14)
 def s4(t):
     pre = 1 - seg(t, wt(4, 'forty') - .1, wt(4, 'forty') + .15)
     if pre > 0: text('1 WORK WEEK', CX, 1000, 150, WHITE, pre * pop(t, S(4) + .1)[1], outline=12); calendar(CX, 1230, 300, 200, 'MON-FRI', '5', pre, WHITE, WHITE, 100)
     for i in range(3):
-        k, a = pop(t, wt(4, 'three') + .25 * i if i else wt(4, 'forty')); x = 200 + i * 340
-        with at(x, 880, k): calendar(x, 880, 280, 320, f'WEEK {i + 1}', '40H', a, WHITE, ACC, 150)
+        k, a = pop(t, wt(4, 'three') + .25 * i if i else wt(4, 'forty')); x = 235 + i * 305
+        with at(x, 880, k): calendar(x, 880, 260, 300, f'WEEK {i + 1}', '40H', a, WHITE, ACC, 150)
     text('3 WORK WEEKS', 480, 1230, 110, WHITE, pop(t, wt(4, 'three'))[1], outline=12)
     pawn(940, FLOOR + 10, 250, 'you', 1)
 

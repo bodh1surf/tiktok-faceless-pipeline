@@ -26,8 +26,8 @@ def s2(t):
     k, a = pop(t, wt(2, 'almost')); box(1650, 600, 230, 160, WHITE, a, 9, (0.1, .1, .12), 14); cross(1650, 600, 50, seg(t, wt(2, 'money') - .2, wt(2, 'money') + .2), RED, a)
 def s3(t):
     for i in range(12):
-        x = 640 + (i % 4) * 330; y = 440 + (i // 4) * 190; k, a = pop(t, S(3) + .6 + .22 * i)
-        with at(x, y, k): envelope(x, y, 230, a); cross(x, y + 6, 30, seg(t, S(3) + .75 + .22 * i, S(3) + 1 + .22 * i), RED, a)
+        x = 640 + (i % 4) * 330; y = 440 + (i // 4) * 190; k, a = pop(t, S(3) + .1 + .2 * i)
+        with at(x, y, k): envelope(x, y, 230, a); cross(x, y + 6, 30, seg(t, S(3) + .25 + .2 * i, S(3) + .5 + .2 * i), RED, a)
     pawn(230, FLOOR, 330, 'you', 1)
 def s4(t):
     tick(540, 540, 170, seg(t, S(4) + .1, S(4) + .6), ACC, 1, 50)
@@ -42,20 +42,20 @@ def s5(t):
     with at(CX, 560, 1.6 + .3 * o): envelope(CX, 560, 280, 1, ACC if o > .5 else WHITE, o)
     tick(CX, 540, 90 * o, 1, ACC, o, 24) if o > .6 else None; pawn(1600, FLOOR, 330, 'you', 1)
 def s6(t):
-    n = 1 + int(11 * eo(seg(t, S(6) + .4, S(6) + 3.2)))
+    n = 1 + int(11 * eo(seg(t, S(6) + .05, S(6) + 3.0)))
     for i in range(n):
-        x = 200 + (i % 6) * 285; y = 470 + (i // 6) * 270; k, a = pop(t, S(6) + .4 + .25 * i)
+        x = 200 + (i % 6) * 285; y = 470 + (i // 6) * 270; k, a = pop(t, S(6) + .05 + .22 * i)
         with at(x, y, k): book(x, y, .95, a, [ACC, BLUE, GOLD, RED][i % 4])
 def s7(t):
     pawn(430, FLOOR, 330, 'you', 1); cross(430, 380, 60, seg(t, S(7) + .3, S(7) + .7), RED, 1)
     for i in range(9): pawn(1000 + (i % 3) * 230 + (i // 3 % 2) * 60, FLOOR - (i // 3) * 40, 120 + 12 * (i // 3), 'grey', .7)
 def s8(t):
     for i in range(12):
-        x = 160 + (i % 6) * 300; y = 640 + (i // 6) * 0; lit = i == 7
+        x = 260 + (i % 6) * 280; y = 640 + (i // 6) * 0; lit = i == 7
         if i < 6: door(x, 520, 150, 190, 1, WHITE if not lit else ACC)
         else: door(x - 1800 + 1800 - 0 if False else x, 790, 150, 190, 1, ACC if lit else WHITE, 0, lit)
     k = eo(seg(t, wt(8, 'right') - .1, wt(8, 'right') + .4)); text('1', 160 + 1 * 300 + 0, 395 if False else 560, 0, WHITE, 0)
-    ring(160 + 1 * 300, 695, 130, t, wt(8, 'right'), .7, ACC)
+    ring(540, 695, 130, t, wt(8, 'right'), .7, ACC)
 def s9(t):
     u = eo(seg(t, S(9) + .5, S(9) + 1.4)); cross(560, 560, 130, 1, RED, 1 - u)
     door(1300, FLOOR - 40, 340, 440, 1, ACC, u, True); pawn(280, FLOOR, 300, 'you', 1)

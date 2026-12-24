@@ -39,9 +39,9 @@ def s3(t):
         pass
     old(280, 400, 1, 1)
 def s4(t):
-    pawn(CX, FLOOR, 330, 'you', 1)
+    pawn(260, FLOOR, 330, 'you', 1)
     tick(CX, 560, 200, seg(t, S(4) + .15, S(4) + .7), ACC, 1, 60)
-    for i, x in enumerate((200, 560, 1360, 1720)): pawn(x + 25 * math.sin(t * 1.5 + i), FLOOR, 250 + 20 * (i % 2), 'grey', .9)
+    for i, x in enumerate((640, 1260, 1520, 1740)): pawn(x + 25 * math.sin(t * 1.5 + i), FLOOR, 250 + 20 * (i % 2), 'grey', .9)
     text('STILL SEARCHING', CX, 735, 70, GREY, pop(t, wt(4, 'most'))[1], outline=8)
 def s5(t):
     pawn(110, FLOOR, 300, 'you', 1)
@@ -68,7 +68,7 @@ def s8(t):
 def s9(t):
     n = 12
     for i in range(n):
-        x = 330 + (i % 6) * 250; y = 480 + (i // 6) * 250; k, a = pop(t, S(9) + .25 + .25 * i); 
+        x = 330 + (i % 6) * 250; y = 480 + (i // 6) * 250; k, a = pop(t, S(9) + .05 + .12 * i); 
         stage_glow(x, y, 200, RED, .2 * a); bucket(x, y, .62 * k, a)
 def s10(t):
     pawn(520, FLOOR, 420, 'you', 1, arm=eo(seg(t, S(10), S(10) + .5)))

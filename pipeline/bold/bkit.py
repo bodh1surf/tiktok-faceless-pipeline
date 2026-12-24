@@ -113,7 +113,7 @@ def ring(x, y, r0, t, t0, d=0.6, col=ACC):
 def pawn(x, yf, h, kind='white', a=1.0, hdx=0.0, arm=0.0, arm_side=1, bob=True):
     if a <= 0.01: return
     if kind == 'you':
-        h = max(h, 250 if VERT else 270); mg = .36 * h + 50; x = min(max(x, mg), W - mg)
+        h = max(h, 250 if VERT else 270); mg = .33 * h + (90 if VERT else 60); x = min(max(x, mg), W - mg)
     if bob: h *= 1 + 0.02 * math.sin(P.t * 3.2 + x * 0.013)
     c = P.c; you = kind == 'you'
     if P.glow and not you: return

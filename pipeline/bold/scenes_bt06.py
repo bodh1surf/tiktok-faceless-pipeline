@@ -59,7 +59,7 @@ def s5(t):
 def s6(t):
     grid(lambda r, c: (GREY, .35) if r < 52 else (BLUE, .8))
     ti = [wt(6, 'sleeping'), wt(6, 'working'), wt(6, 'scrolling')]
-    xs = (200, 540, 880)
+    xs = (250, 540, 830)
     for i, x in enumerate(xs):
         k, a = pop(t, ti[i] - .1); y = 880
         with at(x, y, k * 1.0):

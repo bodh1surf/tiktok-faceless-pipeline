@@ -36,14 +36,14 @@ def draw_caption(t, caps, end_t):
     for s, e, wl in caps:
         if s - .03 <= t: cur = (s, e, wl)
     if cur is None or t >= end_t: cur = caps[0]
-    s, e, wl = cur; c = P.c; size = CAP_SIZE; maxw = W * .92
+    s, e, wl = cur; c = P.c; size = CAP_SIZE; maxw = W * .84
     def width(ws, sz): return sum(tw(w, sz) for w, _ in ws) + tw(' ', sz) * (len(ws) - 1)
     lines = [wl]
     if width(wl, size) > maxw:
         if VERT and len(wl) > 1:   # wrap to two lines
             k = len(wl) // 2 + (len(wl) % 2); lines = [wl[:k], wl[k:]]
         size = min(size, size * maxw / max(width(l, size) for l in lines))
-    k = 1 + .14 * (1 - eo((t - s) / .12)) if t > .05 else 1.0   # pop scale
+    k = 1 + .06 * (1 - eo((t - s) / .12)) if t > .05 else 1.0   # pop scale
     a = cl((t - s + .03) / .05) if t > .05 else 1.0
     lh = size * 1.08; y0 = CAP_Y - (len(lines) - 1) * lh / 2
     for li, ws in enumerate(lines):
@@ -53,7 +53,7 @@ def draw_caption(t, caps, end_t):
                 ww = tw(w, size); text(w, x, y, size, ACC if key else WHITE, a, 'l', outline=size * .09); x += ww + tw(' ', size)
 
 def scene_group(S, i, t, a, dx, zoom):
-    c = P.c; c.save(); c.translate(dx + W * .03 * math.sin(t * 1.2 + i), W * .018 * math.sin(t * .9 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = zoom * (1.1 if VERT else 1.08); c.scale(zz, zz); c.translate(-CX, -CY)
+    c = P.c; c.save(); c.translate(dx + 8 * math.sin(t * 1.2 + i), H * .03 * math.sin(t * 1.1 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = 1.0 + .012 * math.sin(t * .9 + i) + (.03 if VERT else 0); c.scale(zz, zz); c.translate(-CX, -CY)
     c.push_group(); S.SCENES[i](t); c.pop_group_to_source(); c.paint_with_alpha(a); c.restore()
 
 def draw(t, glow):

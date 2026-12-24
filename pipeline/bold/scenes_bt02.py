@@ -41,14 +41,14 @@ def s3(t):
     jar(CX, FLOOR - 210, 430, 440, f, 1, WHITE, ACC, '$180,000', 66); pawn(420, FLOOR, 340, 'you', 1)
     for i in range(4): coin(CX, lerp(TOP, FLOOR - 400, (t * 1.2 + i / 4) % 1), 42, 1 if f < .97 else 0)
 def s4(t):
-    ka, aa = pop(t, wt(4, 'a')); kb, ab = pop(t, wt(4, 'b'))
+    ka, aa = pop(t, S(4) + .1); kb, ab = pop(t, wt(4, 'b'))
     with at(520, 560, ka): text('FUND A', 520, 460, 100, ACC, aa, outline=9); text('7%', 520, 640, 260, ACC, aa, outline=14, glow=True)
     with at(1340, 560, kb): text('FUND B', 1340, 460, 100, RED, ab, outline=9); text('6%', 1340, 640, 260, RED, ab, outline=14)
     pawn(960, FLOOR, 260, 'you', 1)
 def s5(t):
-    z = eo(seg(t, S(5) + .8, S(5) + 2.8)); r = lerp(150, 10, z)
-    circle(CX, 590, r, GOLD, 1); text('1%', CX, 590, lerp(220, 40, z), (0.2, .13, 0), 1 - z)
-    text('TINY', CX - 520, 560, 150, WHITE, pop(t, wt(5, 'tiny'))[1], outline=12); text('NOTHING', CX + 520, 560, 130, GREY, pop(t, wt(5, 'nothing'))[1], outline=10)
+    z = eo(seg(t, S(5) + .8, S(5) + 2.8)); r = lerp(150, 45, z)
+    circle(CX, 590, r, GOLD, 1); text('1%', CX, 590, lerp(220, 80, z), (0.2, .13, 0), 1)
+    text('TINY', CX - 520, 560, 150, WHITE, pop(t, S(5) + .2)[1], outline=12); text('NOTHING', CX + 520, 560, 130, GREY, pop(t, S(5) + .5)[1], outline=10)
     pawn(210, FLOOR, 280, 'you', 1)
 def s6(t):
     pawn(170, FLOOR, 330, 'you', 1)
@@ -74,7 +74,7 @@ def s10(t):
     p = eo(seg(t, S(10) + .3, S(10) + 1.2)); w = 1500; x0 = CX - w / 2
     frect(x0, 520, w, 150, 14, ACC, .9); text('$180,000 YOU PAID IN', CX - 100, 595, 74, (0.02, .1, .05), 1)
     ww = w * (107.7 / 180) * p; frect(x0, 700, ww, 150, 14, RED, 1)
-    text('$107,000 LOST', x0 + ww / 2, 775, 74, WHITE, p); ln(CX, 480, CX, 880, GOLD, p, 6)
+    text('$107,728 LOST', x0 + ww / 2, 775, 74, WHITE, p); ln(CX, 480, CX, 880, GOLD, p, 6)
     text('MORE THAN HALF', CX, 410, 100, GOLD, seg(t, wt(10, 'half') - .2, wt(10, 'half') + .1), outline=9, glow=True)
 def s11(t):
     p = eo(seg(t, S(11), S(11) + 3.5)); n = 3 + int(6 * p)
@@ -88,11 +88,11 @@ def s12(t):
         frect(x - 90, FLOOR - h, 180, h * .22 * f, 10, RED, 1)
     text('EVERY YEAR', CX, 395, 110, WHITE, 1, outline=9)
 def s13(t):
-    bars(CX, 720, 1100, [330, 340, 350, 360, 370], [ACC] * 5, 1)
-    text('LOOKS HEALTHY', CX, 380, 100, ACC, 1, outline=9)
-    ln(CX - 560, 735, CX + 560, 735, RED, 1, 12)
+    bars(CX, 760, 1100, [250, 260, 270, 280, 290], [ACC] * 5, 1)
+    text('LOOKS HEALTHY', CX, 400, 100, ACC, 1, outline=9)
+    ln(CX - 560, 775, CX + 560, 775, RED, 1, 12)
     for i in range(6):
-        u = (t * .9 + i / 6) % 1; coin(CX - 450 + i * 180, 760 + 150 * u, 40, 1 - u)
+        u = (t * .9 + i / 6) % 1; coin(CX - 450 + i * 180, 800 + 100 * u, 40, 1 - u)
     pawn(250, FLOOR, 300, 'you', 1)
 
 def s14(t):

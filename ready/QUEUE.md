@@ -71,3 +71,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 82 | bt02 | One percent costs this | Sun 27 Dec 2026 20:00 UK | Einaudi: Experience | SCHEDULED (AI off; sound = Einaudi Experience 1:29 full version, -20 dB) | `ready/082-bt02-one-percent-costs-this/POST.md` |
 | 83 | bt06 | You get four thousand weeks | Mon 28 Dec 2026 20:00 UK | Time - Hans Zimmer | SCHEDULED (AI off) | `ready/083-bt06-four-thousand-weeks/POST.md` |
 | 84 | bt04 | Twelve said no | Tue 29 Dec 2026 20:00 UK | Les (Instrumental Slowed) - aurelia & dopuu | SCHEDULED (AI off) | `ready/084-bt04-twelve-said-no/POST.md` |
+
+**Bolder test (rows 79-84), Studio notes 24 Dec:** all six scheduled 20:00 UK, AI off, Everyone. bt03 (26 Dec) and bt06 (28 Dec) are two days apart; bt05 and bt06 are the only vertical ones. bt01 (24 Dec) shares 20:00 with an older post: move to 23:00 pending owner OK to delete and redo (Studio cannot edit scheduled posts). Content check showed "Something went wrong. Try again later. Retry" on bt01 and bt03 after the editor save; bt05 showed "No issues found".

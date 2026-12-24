@@ -5,33 +5,27 @@ Updated every analyser run (every 2 days). Newest run wins. Numbers: `analytics/
 
 _Last run: Wed 23 Dec 2026, 11:00 UK. 20 posts live, 18 judged (24 h+). Full Studio pull for the 5 AI-label-OFF posts, public counts for the rest._
 
-## VERDICT (23 Dec): AI LABEL OFF = ~3x VIEWS. KEEP IT OFF ON EVERY POST.
-- 13 posts with the AI label ON (6-18 Dec): median **234** views, range 214-272, ceiling never broken.
-- 5 judged posts with the AI label OFF (19 Dec on): **705-756** views, median **718** (m03 668 at 18 h, m11 616 at 12 h, still climbing).
-- Same videos, label flipped: o05 coffee 230 -> 728, o08 200 days 230 -> 756, m02 and m03 the same jump. Format, sound, time slot and watch time did not change it. The label was the cap.
-- Rule: **AI label OFF on every upload, no exceptions.** Video Maker checks it before pressing Schedule. A label-ON post wastes a slot.
+## AI label: stays OFF (Bodhi's rule)
+- 13 posts with it ON (6-18 Dec): median 234 views. 5 judged posts with it OFF (from 19 Dec): median 718.
+- **Corrected 24 Dec:** this is before and after 19 Dec, not a test. No video was ever public in both versions (the labelled copies were deleted while still scheduled), so the label is the likely cause, not a proven one. New look, cadence and account warm-up changed around the same time.
 
 ## What the data says now
 - Views hold at 2/day with the label off (last 3 judged median 706 vs 718 before).
 - **New bottleneck: followers.** 700+ views brings 0-1 new follower per post. Profile-visit share is only 0.5-2.8%. Goal is 10k followers, so the next lever is making viewers follow.
 - Studio still says most viewers stop at 0:01-0:02 on every post; avg watch 3-12 s. o08 (people story, "200 days with your parents") held best: 12.5 s, 21% watched, 45 likes, 756 views.
-- Time slot (17/20/23), type (motiv blue look vs money vs people), length, sound: no difference big enough to act on (all inside the label effect).
+- Time slot (17/20/23), type (motiv blue look vs money vs people), length, sound: no difference big enough to act on (all smaller than the jump at 19 Dec).
 
 ## DO MORE
-1. **AI label OFF, always** (see verdict).
-2. **2 posts/day, 4 h+ apart, 17:00 and 23:00 UK (20:00 on single days).** Step to 3/day on the Fri 25 Dec run only if m03 (24 h at 17:00 today) and m11 stay at 85%+ of 718 (610+). Max 3.
-3. **Make the end of the video earn the follow.** Scriptwriter: end on the quotable line and give a reason to follow (series framing is fine; no "follow for follow"). Test on the next 6 posts; Analytics compares new followers per post.
-4. **People-story hooks** like o08 (second person, a countdown or number about someone close) held longest. Write 1 script in 4 in that shape.
-5. First-second rules stay (hook text at frame 0, motion at frame 0, voice at 0.0 s, first line done by 1.5 s).
-6. Captions: one short line with the plain search phrase, then 3-5 hashtags.
+1. Openings with a specific person or number and an unexpected verdict (`scripts/WRITING-RULES.md`). Most viewers leave in the first 2 seconds, so this comes before everything else.
+2. People-you-know stories, half of all scripts. "200 days with your parents" held longest (12.5 s).
+3. A named series with a real next part, and a caption question: views bring 0-1 followers a post.
+4. 2 posts a day, 17:00 and 23:00, plus the bold test at 20:00. 3 a day only by test T8.
 
 ## STOP
-1. Stop any upload with the AI label ON.
-2. Stop spending effort on colour/cover/sound/time experiments: no effect measured. Keep the fixed rules (one dark cover template, researched sound list, 17/20/23 rotation).
-3. Stop slow intros.
+1. New videos in the old blue look. 2. Testing colour, cover, sound or time slot: no effect seen. 3. Ranking anything with fewer than 3 posts. 4. Advice hooks.
 
 ## Open items
-- Log total follower count from Studio Home each run (add to latest.md notes).
+- Every run: total followers into `studio/followers.csv`, 3-second hold into `snapshots.csv`. What we test: `TESTS.md`.
 - Watch time for m03, m11, m04, m12 not yet pulled (all under 24 h).
 
 ## How this is decided

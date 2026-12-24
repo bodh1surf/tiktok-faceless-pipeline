@@ -1,4 +1,4 @@
-# Sound list: 21 verified sounds (2026-12-06)
+# Sound list: 19 usable sounds (checked in Studio 6 Dec 2026; two with singing struck out 24 Dec)
 
 Owner asked for 20-30 genuinely good sounds; keep only the best. **Every sound below was searched in TikTok Studio's own sound picker** (editor of a draft, nothing saved) on 2026-12-06, so the name/artist is exactly what Studio shows.
 Videos stay voice-only. Add the sound in Studio (or the app) when posting. Raw candidate notes: `candidates-raw.md`.
@@ -21,8 +21,8 @@ Volume guide (Studio sound volume vs our voice at 100%): **bed = 8-12%** (music 
 | 9 | snowfall | Øneheart & reidenshi | 01:00 | cold, calm lo-fi ambient | night/late-night "lock in", winter | 10% | huge edit sound |
 | 10 | Memory Reboot | VØJ & Narvent | 01:00 | melancholic, cinematic | regret / "one year older" scripts | 10% | huge edit sound |
 | 11 | Can You Hear The Music | Ludwig Göransson | 01:00 | tense genius-moment strings | "the math nobody showed you" reveals | 8% | Oppenheimer score, edit staple |
-| 12 | Tuesday (feat. Danelle Sandoval) | Burak Yeter | 01:00 | moody pop-dance | lighter money facts, lifestyle | 8% | competitor research 4 Dec |
-| 13 | After Dark | Mr.Kitty | 01:00 | dark synth, cool | "rich don't look rich", quiet-flex | 10% | edit staple |
+| ~~12~~ BANNED, has singing | Tuesday (feat. Danelle Sandoval) | Burak Yeter | 01:00 | moody pop-dance | lighter money facts, lifestyle | 8% | competitor research 4 Dec |
+| ~~13~~ BANNED, has singing | After Dark | Mr.Kitty | 01:00 | dark synth, cool | "rich don't look rich", quiet-flex | 10% | edit staple |
 
 ## B. Hype (slowed phonk/edit) for short harsh motivation 17-40 s
 | # | Exact name in Studio | Artist in Studio | Studio length | Mood | Best for | Vol | Evidence |

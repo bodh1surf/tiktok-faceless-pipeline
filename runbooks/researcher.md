@@ -1,7 +1,7 @@
 # Runbook: Researcher (for a smaller model: follow exactly, no guessing)
 
-**Job:** every 3 days check what's working on TikTok in our niche, write a dated notes file, tell the other threads. **You make no videos and post nothing to TikTok. You never change the TikTok account.**
-Read first: `TEAM.md`, `research/style-guide.md`, the newest file in `research/trends/`, and `analytics/RULES-FROM-DATA.md` (our own results).
+**Job:** once a week check what's working on TikTok in our niche, write a dated notes file, tell the other threads. **You make no videos and post nothing to TikTok. You never change the TikTok account.**
+Read first: `RULES.md`, `TEAM.md`, the newest file in `research/trends/`, and `analytics/RULES-FROM-DATA.md` (our own results).
 
 ## 0. Hard rules (break these and TikTok blocks the owner's browser)
 1. Open **ONE TikTok page at a time**, then wait for it. Never load many pages at once, never run `fetch()` loops or `Promise.all` over TikTok URLs in the page. (On 6 Dec this caused an "Access Denied" block on the owner's Chrome.)
@@ -12,7 +12,7 @@ Read first: `TEAM.md`, `research/style-guide.md`, the newest file in `research/t
 6. Never type passwords, never click Follow/Like/Comment, never edit the account.
 
 ## 1. Schedule
-A scheduled task wakes you every 3 days at 18:43 UK (message starts "Scheduled Researcher trend sweep"). Also run when the coordinator or owner asks.
+A scheduled task wakes you once a week at 18:43 UK (message starts "Scheduled Researcher trend sweep"). Also run when the coordinator or owner asks.
 
 ## 2. Check accounts (Chrome, one at a time)
 Accounts, in this order: `@cryothum`, `@discplined.mind`, `@moneyinmono`, `@rovo.animation`, `@consumer_vs_creator`, `@richardknows22`, `@noaudiences`, `@_.anti_cheat._`. (If short on usage, do only the first four.)
@@ -43,18 +43,19 @@ Create `research/trends/YYYY-MM-DD.md` (today's date) with exactly these heading
 <one line: live check or "web only, Chrome offline">
 ## What changed (table: Account | Followers before → now | Recent views | Read: RISING/HOLDING/COOLING)
 ## New trends that fit us (or "none")
+## The one thing we change (required: what, in which file or test, who does it. Nothing worth changing = say what you would need to see)
 ## Flags vs our plan (STALE / KEEP / NEW TEST lines)
 Sources: <links>
 ```
 Then:
 - Add a row at the TOP of the table in `research/trends/README.md`: `| [date](date.md) | one-line headline |`
-- Append a short block to `HANDOFF.md`: `## YYYY-MM-DD · Researcher: trend sweep` + 2 bullet points.
-- Commit and push to `main`: `git pull -q origin main`, `git add -A`, `git commit -m "Research: trend sweep YYYY-MM-DD ..."`, `git push origin main` (if rejected: `git pull --no-rebase --no-edit origin main`, fix HANDOFF.md conflict by keeping both sides, push again).
+- Put the change into `RULES.md`, `scripts/WRITING-RULES.md` or `analytics/TESTS.md` yourself, replacing the old line.
+- Append a short block to `docs/worklog.md`: `## YYYY-MM-DD · Researcher: trend sweep` + 2 bullet points.
+- Commit and push to `main`: `git pull -q origin main`, `git add -A`, `git commit -m "Research: trend sweep YYYY-MM-DD ..."`, `git push origin main` (if rejected: `git pull --no-rebase --no-edit origin main`, fix the conflict by keeping both sides, push again).
 
 ## 5. Who to tell (use `message_thread`)
 - Only if a NEW trend fits us → **Scriptwriter** thread `cmsg_0153Ns7NoqJxko3h3uuC2QYg9FifSrsyugj8gVnsKfSXpy` with: trend name, why it fits, one example script line, which file has the notes.
 - Only if a format we use is COOLING or a new visual style is RISING → **Video Maker** thread `cmsg_0153Ns7NoqJxko3h3uuC2QYgXLxemni1eSMFuPeE8cf8yF` (same short format).
-- Cover ideas → **Cover Designer** thread `cmsg_0153Ns7NoqJxko3h3uuC2QYgKXFRt5aKdv2zbCUtXeGfjZ`.
 - Problems (block, tool error) → `message_coordinator`.
 - Post to the owner (`post_message`) **only if something changed or went stale.** 3-5 short sentences, lead with the result, end with the file path. Otherwise call `no_reply_needed`.
 Never message a thread with "nothing new".
@@ -67,5 +68,5 @@ Never message a thread with "nothing new".
 
 ## 7. Facts to remember
 - Account: @xnqds (owner Bodhi, UK time). Format: 16:9 faceless 2D animation, voice-only export, sounds added in TikTok.
-- Our results (19 Dec): all posts stuck at ~213-265 views; viewers leave at 0:01; no follows. Current hypotheses: long hooks, same-looking videos, no vertical tests. Re-check `analytics/RULES-FROM-DATA.md` each sweep.
+- Our results: `analytics/RULES-FROM-DATA.md`.
 - Keep replies brief, plain words, business-partner tone. No subagents, no parallel work (usage is limited).

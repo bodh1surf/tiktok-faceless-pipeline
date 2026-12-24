@@ -1,12 +1,12 @@
-"""Analytics bot: weekly snapshot + trend chart + style flags.
+"""Analytics bot: weekly snapshot + trend chart, then the analyser.
 
-  python analytics/bot.py weekly   # pull counts, score, draw chart, write report (what the schedule runs)
+  python analytics/bot.py weekly   # pull counts, score, draw chart, refresh latest.md (what the schedule runs)
   python analytics/bot.py report   # chart + report only, from data already in the repo (no network)
 
 Reads   analytics/tracker.csv   (one row per posted video, filled by track.py / by hand)
 Writes  analytics/history.csv   (one row per video per run: running counts, so growth is kept)
         analytics/trend.svg     (4 small charts: views, likes %, comments %, saves %, in post order)
-        analytics/report.md     (trend verdict + which styles to spam / drop)
+        analytics/latest.md     (by calling analyser.py: the one report)
 
 Only standard library, plus yt-dlp for the pull. Posts nothing to TikTok; read-only.
 """
@@ -20,7 +20,6 @@ import track  # noqa: E402  (shared CSV helpers + scoring rules)
 
 HISTORY = HERE / "history.csv"
 SVG = HERE / "trend.svg"
-REPORT = HERE / "report.md"
 HFIELDS = ["date", "id", "age_h", "views", "likes", "comments", "shares", "saves"]
 TREND_BAND = 0.15  # last posts must be 15%+ better/worse than the ones before to count as a trend
 
@@ -180,55 +179,12 @@ def chart(pts):
                    encoding="utf-8")
 
 
-# ---------- 4. style flags ----------
-def style_flags(rows):
-    views = sorted(track.num(r["views_48h"]) for r in rows if track.num(r["views_48h"]))
-    median = views[len(views) // 2] if len(views) >= 5 else None
-    styles = {}
-    for r in rows:
-        passed, cp = track.signals(r, median)
-        if passed is None:
-            continue
-        v = track.num(r[f"views_{cp}"]) or 0
-        styles.setdefault(r["style"], []).append((len(passed), v, r["verdict"] or "-"))
-    out = []
-    for s, posts in styles.items():
-        n, avg = len(posts), sum(p[0] for p in posts) / len(posts)
-        wins = sum(p[2] in ("WINNER", "BREAKOUT") for p in posts)
-        if any(p[2] == "BREAKOUT" for p in posts) or (n >= 2 and (avg >= 3 or wins >= 2)):
-            flag = "SPAM IT: make more, then improve one thing at a time"
-        elif n >= 2 and avg <= 1 and wins == 0:
-            flag = "DROP or change it (new hook / format)"
-        else:
-            flag = "keep testing" + ("" if n >= 2 else " (needs 2+ posts to judge)")
-        out.append((avg, s, n, statistics.median(p[1] for p in posts), wins, flag))
-    return sorted(out, reverse=True)
-
-
 def report():
-    track.score()  # refresh verdicts first
+    """One report only: analyser.py writes latest.md. This keeps the public-count chart fresh next to it."""
+    track.score()
     _, rows = track.load()
-    pts = comparable(rows)
-    chart(pts)
-    L = [f"# Weekly analytics report", "", f"_Updated {datetime.now():%Y-%m-%d %H:%M} by `analytics/bot.py`._", "",
-         "![trend](trend.svg)", "", "## Trend (latest 3 posts vs the 3 before, at 48h)", ""]
-    score = 0
-    for k, t, _ in PANELS:
-        lab, d = trend([p[k] for p in pts])
-        score += d
-        L.append(f"- **{t}:** {lab}")
-    overall = ("not enough posts yet (need 4+ with 48h numbers)" if len(pts) < 4 else
-               "IMPROVING" if score >= 2 else "GETTING WORSE" if score <= -2 else "mixed / flat")
-    L += ["", f"**Overall: {overall}**", "", "## Styles", ""]
-    flags = style_flags(rows)
-    if flags:
-        L += ["| Style | Posts | Avg signals (of 5) | Median views | Winners | Call |", "|---|---|---|---|---|---|"]
-        L += [f"| {s} | {n} | {a:.1f} | {v:,.0f} | {w} | {f} |" for a, s, n, v, w, f in flags]
-    else:
-        L.append("No posted videos with stats yet.")
-    L += ["", "Rules: `analytics/README.md` (signals) and the bot section there (spam / drop calls)."]
-    REPORT.write_text("\n".join(L) + "\n", encoding="utf-8")
-    print(f"\nWrote {SVG.name} and {REPORT.name}: overall {overall}")
+    chart(comparable(rows))
+    subprocess.run([sys.executable, str(HERE / "analyser.py")], check=True)
 
 
 if __name__ == "__main__":

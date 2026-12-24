@@ -1,5 +1,5 @@
 # Analytics bot: every Monday 09:00 UTC, pull public TikTok counts, redraw the trend chart,
-# write analytics/report.md and commit. Read-only on TikTok; posts nothing. Can also be run by hand
+# refresh analytics/latest.md (the one report) and commit. Read-only on TikTok; posts nothing. Can also be run by hand
 # (Actions tab -> "Analytics weekly" -> Run workflow).
 name: Analytics weekly
 on:

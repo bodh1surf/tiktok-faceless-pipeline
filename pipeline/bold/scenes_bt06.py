@@ -28,6 +28,7 @@ def s0(t):
     text('?', CX + 330, 1250, 170, GOLD, pop(t, .8)[1], outline=10, glow=True)
 
 def s1(t):
+    grid(lambda r, c: (BLUE, .3)); sparkles(t, 12, WHITE)
     k1, a1 = pop(t, S(1) + .1); k2, a2 = pop(t, wt(1, 'fifty')); k3, a3 = pop(t, wt(1, 'four'))
     with at(CX, 700, k1): text('80 YEARS', CX, 700, 190, WHITE, a1, outline=14)
     text('×', CX, 880, 130, GREY, a2, outline=10)
@@ -79,11 +80,13 @@ def s7(t):
     pawn(180, FLOOR + 10, 200, 'you', 1)
 
 def s8(t):
+    grid(lambda r, c: (BLUE, .35)); sparkles(t, 12, WHITE)
     pulse = 1 + .12 * math.sin(t * 6); k, a = pop(t, S(8) + .1)
     circle(CX, 960, 150 * pulse * k, WHITE, a, glow=True); circle(CX, 960, 260 * pulse, WHITE, .25 * a, 8)
     text('THIS WEEK', 700, 1300, 150, WHITE, pop(t, wt(8, 'this', 1) - .1)[1], outline=12); pawn(90, FLOOR - 40, 140, 'you', 1, arm=eo(seg(t, S(8) + .2, S(8) + .7)))
 
 def s9(t):
+    grid(lambda r, c: (BLUE, .3)); sparkles(t, 12, ACC)
     b = eo(seg(t, wt(9, 'choose') - .1, wt(9, 'choose') + .5))
     pawn(250, FLOOR + 10, 360, 'you', 1, arm=eo(seg(t, S(9), S(9) + .5)), arm_side=1)
     circle(700, 880, 110 + 140 * b, ACC, .35 + .65 * b, glow=True); circle(700, 880, 60 + 60 * b, WHITE, 1)

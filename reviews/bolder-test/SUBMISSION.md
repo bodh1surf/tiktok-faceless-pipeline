@@ -18,3 +18,6 @@ Applied: global scene lift and scale (no dead lower 40%), YOU >= 270 px with edg
 
 ## Round 3 (24 Dec): all six re-rendered after REVIEW-r2.md
 Edge fix: removed horizontal zoom and sway (vertical bob only), YOU and objects kept >= 60 px (16:9) / 115 px (9:16) inside the frame, cars/calendars/icons/grids moved in, caption max width 84% with smaller pop. Also: bt02 "$107,728 LOST", LOOKS HEALTHY label off the bars, dot scene filled; bt03 YOU off the STILL SEARCHING label, near-empty beat filled; bt04 near-empty beats filled; bt05 YOU off 122 HOURS; bt06 caption margin. Edge scan (pixels within the margin) is clean except transient pop rings. Verdicts to the thread "Make 6 bolder test videos".
+
+## Round 4 (24 Dec): bt01, bt02, bt04, bt05, bt06 re-rendered after REVIEW-r3.md (bt03 already APPROVED, unchanged)
+Added drifting motes and bob motion to the still beats; selfcheck M5 now PASS on bt01 (0.04), bt02 (0.05), bt05 (0.03), bt06 (0.02). bt05: YOU removed from the 122 HOURS beat, calendars pop earlier. bt06: dot grid behind the 80 x 52 and dot beats. bt04: motes on the check/heart and door beats, books pop earlier (M9 warning 18.9-20.4 is a false alarm: full bookshelf on screen). bt05 M9 7.5-8.3 s is the DO THE MATH beat. Verdicts to the thread "Make 6 bolder test videos".

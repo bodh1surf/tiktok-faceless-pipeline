@@ -20,6 +20,7 @@ def s1(t):
     d = eo(seg(t, S(1) + .3, S(1) + 1.0)); door(CX, FLOOR, 330, 480, 1, WHITE, 1 - d)
     cross(CX, 540, 120, seg(t, S(1) + .9, S(1) + 1.4), RED, 1); pawn(250, FLOOR, 300, 'you', 1)
 def s2(t):
+    sparkles(t, 12, GOLD)
     box(CX, 640, 900, 36, GREY, 1, 0, (0.3, .3, .32), 6); ln(660, 650, 660, FLOOR, GREY, 1, 20); ln(1260, 650, 1260, FLOOR, GREY, 1, 20)
     pawn(700, 650, 330, 'white', 1); box(1100, 590, 180, 100, WHITE, 1, 8, (0.12, .12, .14), 10); circle(1230, 600, 34, WHITE, 1, 8)
     text('CAFE', CX, 400, 130, GOLD, pop(t, wt(2, 'cafes') - .2)[1], outline=10)
@@ -30,6 +31,7 @@ def s3(t):
         with at(x, y, k): envelope(x, y, 230, a); cross(x, y + 6, 30, seg(t, S(3) + .25 + .2 * i, S(3) + .5 + .2 * i), RED, a)
     pawn(230, FLOOR, 330, 'you', 1)
 def s4(t):
+    sparkles(t, 18, GOLD)
     tick(540, 540, 170, seg(t, S(4) + .1, S(4) + .6), ACC, 1, 50)
     k, a = pop(t, S(4) + .5)
     with at(1340, 540, k):
@@ -37,19 +39,23 @@ def s4(t):
         ln(1340, 470, 1310, 540, (0.05, .05, .06), a, 14); ln(1310, 540, 1370, 580, (0.05, .05, .06), a, 14); ln(1370, 580, 1335, 640, (0.05, .05, .06), a, 14)
     pawn(CX, FLOOR, 220, 'you', 1)
 def s5(t):
+    sparkles(t, 12, ACC)
     o = eo(seg(t, S(5) + .9, S(5) + 1.6)); stage_glow(CX, 560, 420, ACC, .5 * o)
     pile(380, FLOOR - 40, 5, t, -9, .35)
     with at(CX, 560, 1.6 + .3 * o): envelope(CX, 560, 280, 1, ACC if o > .5 else WHITE, o)
     tick(CX, 540, 90 * o, 1, ACC, o, 24) if o > .6 else None; pawn(1600, FLOOR, 330, 'you', 1)
 def s6(t):
+    sparkles(t, 14, GOLD)
     n = 1 + int(11 * eo(seg(t, S(6) + .05, S(6) + 3.0)))
     for i in range(n):
-        x = 200 + (i % 6) * 285; y = 470 + (i // 6) * 270; k, a = pop(t, S(6) + .05 + .22 * i)
+        x = 200 + (i % 6) * 285; y = 470 + (i // 6) * 270; k, a = pop(t, S(6) - .2 + .15 * i)
         with at(x, y, k): book(x, y, .95, a, [ACC, BLUE, GOLD, RED][i % 4])
 def s7(t):
+    sparkles(t, 12, WHITE)
     pawn(430, FLOOR, 330, 'you', 1); cross(430, 380, 60, seg(t, S(7) + .3, S(7) + .7), RED, 1)
     for i in range(9): pawn(1000 + (i % 3) * 230 + (i // 3 % 2) * 60, FLOOR - (i // 3) * 40, 120 + 12 * (i // 3), 'grey', .7)
 def s8(t):
+    sparkles(t, 16, WHITE)
     for i in range(12):
         x = 260 + (i % 6) * 280; y = 640 + (i // 6) * 0; lit = i == 7
         if i < 6: door(x, 520, 150, 190, 1, WHITE if not lit else ACC)
@@ -57,6 +63,7 @@ def s8(t):
     k = eo(seg(t, wt(8, 'right') - .1, wt(8, 'right') + .4)); text('1', 160 + 1 * 300 + 0, 395 if False else 560, 0, WHITE, 0)
     ring(540, 695, 130, t, wt(8, 'right'), .7, ACC)
 def s9(t):
+    sparkles(t, 16, ACC)
     u = eo(seg(t, S(9) + .5, S(9) + 1.4)); cross(560, 560, 130, 1, RED, 1 - u)
     door(1300, FLOOR - 40, 340, 440, 1, ACC, u, True); pawn(280, FLOOR, 300, 'you', 1)
 def s10(t):
@@ -76,6 +83,7 @@ def s11(t):
     f = 1 - eo(seg(t, S(11) + .5, S(11) + 2.0)); pile(500, FLOOR - 40, 8, t, -9, .55 * f)
     book(1350, FLOOR - 210, 1.7, 1); stage_glow(1350, FLOOR - 210, 380, ACC, .4); pawn(230, FLOOR, 330, 'you', 1)
 def s12(t):
+    sparkles(t, 18, ACC)
     pawn(330, FLOOR, 380, 'you', 1); book(1600, FLOOR - 200, 1.5); stage_glow(1600, FLOOR - 200, 340, ACC, .35)
     k, a = pop(t, wt(12, 'follow') - .1)
     with at(980, 540, k): text('FOLLOW', 980, 540, 170, GOLD, a, outline=12)

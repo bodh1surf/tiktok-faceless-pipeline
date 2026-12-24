@@ -285,3 +285,13 @@ def bucket(x, y, s=1.0, a=1.0):
 @noglow
 def stage_glow(x, y, r, col=ACC, a=.3):
     g = cairo.RadialGradient(x, y, 10, x, y, r); g.add_color_stop_rgba(0, *col, a); g.add_color_stop_rgba(1, *col, 0); P.c.set_source(g); P.c.arc(x, y, r, 0, 7); P.c.fill()
+
+_SP = random.Random(11)
+SPARK = [(_SP.uniform(.08, .92), _SP.uniform(0, 1), _SP.uniform(5, 13), _SP.uniform(40, 110), _SP.uniform(0, 6.3)) for _ in range(30)]
+@noglow
+def sparkles(t, n=18, col=WHITE, a=.55, y0=None, y1=None):
+    """slow drifting motes across the stage: keeps beats alive."""
+    y0 = TOP if y0 is None else y0; y1 = FLOOR if y1 is None else y1
+    for fx, fy, r, v, ph in SPARK[:n]:
+        u = (fy + t * v / (y1 - y0)) % 1; x = W * (.08 + .84 * ((fx + .05 * math.sin(t * .8 + ph)) % 1)); y = y1 - u * (y1 - y0)
+        circle(x, y, r, col, a * math.sin(u * math.pi))

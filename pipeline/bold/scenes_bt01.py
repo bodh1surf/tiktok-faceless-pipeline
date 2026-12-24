@@ -100,18 +100,21 @@ def s8(t):
     with at(960, 560, k): text('+$36,000', 960, 560, 110, GOLD, a, outline=12)
 
 def s9(t):
+    sparkles(t, 16, GOLD)
     k = eo(seg(t, S(9), S(9) + .5)); k2 = eo(seg(t, wt(9, 'extra', 1), wt(9, 'extra', 1) + 1.0))
     bars(560, FLOOR, 320, [34 * k], [GOLD]); text('$36K', 560, FLOOR - 80, 90, GOLD, 1, outline=8)
     bars(1250, FLOOR, 320, [400 * k2], [ACC]); text('~$421K', 1250, FLOOR - 400 * k2 - 60, 110, ACC, k2, outline=8, glow=True)
     pawn(130, FLOOR, 260, 'you', 1)
 
 def s10(t):
+    sparkles(t, 14, ACC)
     p = eo(seg(t, S(10) + .2, S(10) + 3.6)); pawn(130, FLOOR - 40, 220, 'you', .0)
     chart(X0, Y0, X1, Y1, early, p, ACC, 1, 18)
     xh, yh = pt(early, p); text('~$787,000', 760, 470, 130, ACC, seg(t, S(10) + 2.4, S(10) + 3), outline=10, glow=True)
     pawn(190, FLOOR, 330, 'you', 1)
 
 def s11(t):
+    sparkles(t, 14, BLUE)
     chart(X0, Y0, X1, Y1, early, 1, DIM, .5, 12, False, True, False)
     p = eo(seg(t, S(11) + .2, S(11) + 3.0)); chart(X0, Y0, X1, Y1, late, p, BLUE, 1, 18, True, False)
     xh, yh = pt(late, p); text('~$366,000', 1100, 560, 130, BLUE, seg(t, S(11) + 2, S(11) + 2.6), outline=10)
@@ -123,6 +126,7 @@ def s12(t):
     text('$36K IN', 600, 640, 90, WHITE, pop(t, S(12))[1], outline=8); arrow(840, 640, 1380, ym + 60, seg(t, S(12) + .3, S(12) + 1.2), GOLD, 1, 14)
 
 def s13(t):
+    sparkles(t, 12, WHITE)
     p = eo(seg(t, S(13), S(13) + 4.5))
     poly([(X0, Y1 + 40), (X1, Y0 - 40)], WHITE, .0, 0, None, False)
     ln(X0, TOP + 80, 1500, FLOOR - 10, GREY, 1, 12)
@@ -131,6 +135,7 @@ def s13(t):
     text('YEAR 1', 300, 560, 80, WHITE, 1 - p, outline=8); text('YEAR 40', 1600, 560, 80, ACC, p, outline=8, glow=True)
 
 def s14(t):
+    sparkles(t, 16, ACC)
     chart(X0, Y0, X1, Y1, early, 1, DIM, .6, 12, False, True, False)
     xe = lerp(X0, X1, .25)
     P.c.save(); P.c.rectangle(X0, 0, xe - X0, H); P.c.clip(); chart(X0, Y0, X1, Y1, early, 1, ACC, 1, 22, True, False, False); P.c.restore()

@@ -35,7 +35,7 @@ def s2(t):
     text('×', CX, 930, 140, GREY, a2, outline=10)
     with at(CX, 1150, k2): text('365 DAYS', CX, 1150, 190, WHITE, a2, outline=16)
 def s3(t):
-    pawn(930, FLOOR + 10, 250, 'you', 1)
+    sparkles(t, 16, ACC)
     k1, a1 = pop(t, S(3) + .1); k2, a2 = pop(t, wt(3, 'about'))
     with at(CX, 760, k1): text('7,300', CX, 760, 260, WHITE, a1, outline=18); text('MINUTES', CX, 1010, 110, GREY, a1, outline=10)
     arrow(CX, 1090, CX, 1170, seg(t, wt(3, 'about') - .2, wt(3, 'about') + .2), GOLD, 1, 16)
@@ -45,12 +45,13 @@ def s4(t):
     pre = 1 - seg(t, wt(4, 'forty') - .1, wt(4, 'forty') + .15)
     if pre > 0: text('1 WORK WEEK', CX, 1000, 150, WHITE, pre * pop(t, S(4) + .1)[1], outline=12); calendar(CX, 1230, 300, 200, 'MON-FRI', '5', pre, WHITE, WHITE, 100)
     for i in range(3):
-        k, a = pop(t, wt(4, 'three') + .25 * i if i else wt(4, 'forty')); x = 255 + i * 285
+        k, a = pop(t, wt(4, 'forty') + .35 * i); x = 255 + i * 285
         with at(x, 880, k): calendar(x, 880, 250, 300, f'WEEK {i + 1}', '40H', a, WHITE, ACC, 150)
     text('3 WORK WEEKS', 480, 1230, 110, WHITE, pop(t, wt(4, 'three'))[1], outline=12)
     pawn(940, FLOOR + 10, 250, 'you', 1)
 
 def s5(t):
+    sparkles(t, 14, ACC)
     tick(CX, 820, 230, seg(t, S(5) + .1, S(5) + .7), ACC, 1, 64)
     clock(CX, 1220, 110, 0, 1); wedge(CX, 1220, 98, 20 / 60, ACC, .9)
     text('TOO SMALL?', CX, 1420 if False else 1400, 100, GREY, pop(t, wt(5, 'too') - .1)[1], outline=9)

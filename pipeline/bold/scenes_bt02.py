@@ -46,6 +46,7 @@ def s4(t):
     with at(1340, 560, kb): text('FUND B', 1340, 460, 100, RED, ab, outline=9); text('6%', 1340, 640, 260, RED, ab, outline=14)
     pawn(960, FLOOR, 260, 'you', 1)
 def s5(t):
+    sparkles(t, 16, GOLD)
     z = eo(seg(t, S(5) + .8, S(5) + 2.8)); r = lerp(150, 45, z)
     circle(CX, 590, r, GOLD, 1); text('1%', CX, 590, lerp(220, 80, z), (0.2, .13, 0), 1)
     text('TINY', CX - 520, 560, 150, WHITE, pop(t, S(5) + .2)[1], outline=12); text('NOTHING', CX + 520, 560, 130, GREY, pop(t, S(5) + .5)[1], outline=10)
@@ -96,14 +97,17 @@ def s13(t):
     pawn(250, FLOOR, 300, 'you', 1)
 
 def s14(t):
+    sparkles(t, 16, ACC)
     circle(760, 610, 190, WHITE, 1, 18); ln(900, 750, 1100, 920, WHITE, 1, 30)
     text('0.1%', 760, 600, 130, ACC, 1, outline=10, glow=True); text('1%', 1450, 600, 220, RED, pop(t, wt(14, 'lower', 0) + .5)[1], outline=14)
     text('VS', 1160, 600, 90, GREY, 1, outline=8)
 def s15(t):
+    sparkles(t, 16, GOLD)
     k1, a1 = pop(t, S(15) + .1); k2, a2 = pop(t, wt(15, 'much') - .3)
     with at(520, 600, k1): text('LOW FEE', 520, 460, 100, ACC, a1, outline=9); text('0.1%', 520, 650, 230, ACC, a1, outline=14, glow=True)
     with at(1400, 600, k2): text('HIGH FEE', 1400, 460, 100, RED, a2, outline=9); text('1%+', 1400, 650, 230, RED, a2, outline=14)
 def s16(t):
+    sparkles(t, 12, WHITE)
     box(CX, 590, 1500, 190, GREY, 1, 6, None, 10); wobble(300, 1620, 590, 60, t, 1, RED); text('AN EXAMPLE, NOT A PROMISE', CX, 430, 100, WHITE, 1, outline=9)
 def s17(t):
     ya = [fv(m, .07) for m in (120, 240, 360)]; yb = [fv(m, .06) for m in (120, 240, 360)]; sc = 420 / ya[-1]

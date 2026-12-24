@@ -27,12 +27,12 @@ def s0(t):
     pocket(1540, 430, 1.4, pop(t, .7)[1], eo(seg(t, .7, 1.2)))
     ring(1540, 430, 210, t, 1.2, .7, GOLD)
 def s1(t):
-    shop('CAFE'); person(520, FLOOR + 40, 576, 'stand', 'you', to='carry', u=eo(seg(t, wt(1, 'dinners'), wt(1, 'dinners') + .6)))
-    person(1250, FLOOR + 40, 576, 'stand', 'white', to='refuse', u=.5 + .5 * math.sin(t * 5), face=-1)
+    shop(''); person(520, FLOOR + 40, 576, 'stand', 'you', to='carry', u=eo(seg(t, wt(1, 'dinners'), wt(1, 'dinners') + .6)))
+    person(1500, FLOOR + 40, 576, 'stand', 'white', to='refuse', u=.5 + .5 * math.sin(t * 5), face=-1)
     k, a = pop(t, wt(1, 'dinners') - .1); n = 3
     for i in range(n):
         k2, a2 = pop(t, wt(1, ('dinners', 'drinks', 'birthdays')[i]) - .1)
-        with at(820 + i * 190, 420, k2 * 1.2): coin(820 + i * 190, 420, 60, a2)
+        with at(820 + i * 190, 300, k2 * 1.2): coin(820 + i * 190, 300, 60, a2)
     k3, a3 = pop(t, wt(1, 'next') - .1)
     with at(1000, 560, k3): text('NEXT TIME', 1000, 580, 150, GOLD, a3, outline=12, glow=True)
 def s2(t):
@@ -92,7 +92,7 @@ def s9(t):
     person(1560, FLOOR + 40, 563, 'stand', 'white', face=-1, a=1)
     phone(900, 560, .6, a)
 def s10(t):
-    classroom('NEXT'); xs = (480, 960, 1440)
+    classroom(''); xs = (480, 960, 1440)
     for x, kd in zip(xs, ('grey', 'grey', 'white')):
         desk(x, w=320); person(x - 150, FLOOR, 460, 'sit', kd, to='think' if x == 1440 else 'sit', u=eo(seg(t, S(10), S(10) + .6)))
     stage_glow(1440 - 30, 620, 240, GOLD, .35 * (.6 + .4 * math.sin(t * 3)))

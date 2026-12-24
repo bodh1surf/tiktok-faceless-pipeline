@@ -36,7 +36,7 @@ def s0(t):
     kitchen(); k, a = pop(t, .4)
     person(560, FLOOR + 40, 600, 'stand', 'you', to='point', u=eo(seg(t, .2, .8)))
     with at(930, 470, k): receipt(930, 470, 1.45, a, glow=eo(seg(t, .4, 1.0)))
-    text('40', 1480, 470, 330, GOLD, pop(t, .5)[1], outline=12, glow=True); text('YEARS', 1480, 640, 120, WHITE, pop(t, .6)[1], outline=9)
+    text('40', 1480, 420, 300, GOLD, pop(t, .5)[1], outline=12, glow=True); text('YEARS', 1480, 650, 100, WHITE, pop(t, .6)[1], outline=9)
     ring(930, 470, 260, t, 1.2, .7, GOLD)
 def s1(t):
     kitchen(); wy = FLOOR - 170
@@ -50,7 +50,7 @@ def s2(t):
         receipt(800, 450, 1.55, 1, price=True)
         k2, a2 = pop(t, wt(2, 'pair') - .1)
         with at(1450, 620, k2 * 2.8): shoe(1450, 620, 1, a2)
-        person(160, FLOOR + 40, 486, 'stand', 'you', 1)
+        person(300, FLOOR + 40, 486, 'stand', 'you', 1)
 def s3(t):
     kitchen(); door(1520, FLOOR, 240, 420, 1, WHITE, eo(seg(t, S(3) + 2.0, S(3) + 2.6)), True)
     p = eio(seg(t, S(3) + .3, S(3) + 3.6)); person(lerp(500, 1400, p), FLOOR + 40, 600, 'walk', 'white', swing=p)

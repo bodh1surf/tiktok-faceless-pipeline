@@ -34,7 +34,7 @@ def laptop(x, y, s=1.0, a=1.0):
 def s0(t):
     livingroom(); k, a = pop(t, .4)
     couch(700); person(700, FLOOR - 70, 520, 'sit', 'you'); tv(1340, 420, 480, 1, .4 + .3 * math.sin(t * 8))
-    text('27', 1340, 400, 270, GOLD, pop(t, .3)[1], outline=12, glow=True); text('WEEKS', 1340, 520, 100, WHITE, pop(t, .4)[1], outline=9)
+    text('27', 1340, 380, 230, GOLD, pop(t, .3)[1], outline=12, glow=True); text('WEEKS', 1340, 560, 90, WHITE, pop(t, .4)[1], outline=9)
     stack(1740, FLOOR - 20, int(14 * k) + 1, 1.2, a)
     ring(1740, 560, 200, t, 1.2, .7, GOLD)
 def s1(t):

@@ -19,6 +19,6 @@ Bodhi, UK time, TikTok **@xnqds** (about 1k followers). Business partner, not a 
 |---|---|
 | `scripts/`, `pipeline/v2/<id>/` | writing rules; one folder per video (script, voice, timings) |
 | `pipeline/bold/` | current drawing kit (`bkit.py`, `people.py`) and engine. `pipeline/motiv/` = old look |
-| `tools/` | setup, layoutcheck, selfcheck, phonesheet, stoptest, postcheck, sfx, buffer, hear |
+| `tools/` | setup, layoutcheck, selfcheck, phonesheet, stoptest, postcheck, sfx, buffer, getrender, hear |
 | `reviews/`, `covers/`, `ready/` | gate, covers, ready-to-post folders + QUEUE |
 | `posting/`, `analytics/`, `research/`, `references/` | logs, numbers, studies, clips for study only |

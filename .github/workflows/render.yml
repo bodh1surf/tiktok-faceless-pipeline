@@ -7,7 +7,7 @@ on:
       ids: { description: "space-separated ids", required: true }
       kind: { description: "growth or money (length rule)", required: false, default: growth }
 permissions:
-  contents: read
+  contents: write   # to put the results on the "renders" release
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -49,6 +49,10 @@ jobs:
           bash tools/selfcheck.sh "out/$ID.mp4" "pipeline/v2/$ID/words.json" "$KIND" | tee "out/$ID-checks.txt"
           python3 tools/phonesheet.py "out/$ID.mp4" "out/$ID-phone.jpg"
           { echo "### $ID"; echo '```'; cat "out/$ID-checks.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      # A release, not an artifact: cloud sessions can download release files, and nothing is added to the repo's history.
+      - name: Hand back the files
         if: always()
-        with: { name: "${{ matrix.id }}", path: out, retention-days: 14 }
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view renders >/dev/null 2>&1 || gh release create renders --title "Rendered videos" --notes "Written by the render workflow. Newest render of each id." || true
+          for t in 1 2 3; do gh release upload renders out/* --clobber && break; sleep 5; done

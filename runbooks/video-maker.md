@@ -42,7 +42,7 @@ Only build a script whose idea the Reviewer has passed. Lengths and sound: `RULE
 (The old blue look is `pipeline/motiv`; only held videos use it.)
 
 ## 4. Render + checks
-1. Push, then render on GitHub, several at once: `gh api -X POST repos/bodh1surf/tiktok-faceless-pipeline/actions/workflows/render.yml/dispatches -f ref=main -f 'inputs[ids]=bt07 bt08'`. It makes the upload copy, runs every check and keeps the results 14 days. Fetch: `gh api repos/bodh1surf/tiktok-faceless-pipeline/actions/runs/<run>/artifacts`, then the `archive_download_url` with `gh api <url> > x.zip`.
+1. Push, then render on GitHub, several at once: `gh api -X POST repos/bodh1surf/tiktok-faceless-pipeline/actions/workflows/render.yml/dispatches -f ref=main -f 'inputs[ids]=bt07 bt08'`. It makes the upload copy, runs every check and puts `<id>.mp4`, `<id>-checks.txt` and `<id>-phone.jpg` on the `renders` release. Fetch: `bash tools/getrender.sh bt07 <folder>`. About 5 min for a 50 s video.
    Or here: `python3 engine.py ../v2/<id> scenes_<id>` (about 4 min per 50 s), `bash pipeline/bold/upload.sh pipeline/v2/<id> <dest>.mp4`, `bash tools/selfcheck.sh <dest>.mp4 pipeline/v2/<id>/words.json`.
 2. Fixes: M2 peak too high, re-run upload.sh with `LIM=0.62 VOL=2.2`; too quiet, raise VOL by 0.5. M7, `regap.py <id> --gap 0.5 --punch 0.5` and re-render. M9, pop the next object earlier. M10, draw the object from t=0. M11, it names the line and the text.
 3. Look at `python3 tools/phonesheet.py <mp4>` and `python3 tools/stoptest.py <mp4>` yourself before the Reviewer does.

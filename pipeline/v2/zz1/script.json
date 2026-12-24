@@ -1,0 +1,19 @@
+{
+ "id": "zz1",
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "lines": [
+  {
+   "text": "This is a test of the voice machine.",
+   "caps": "THIS IS A TEST|OF THE VOICE MACHINE.",
+   "gap": 0.2
+  },
+  {
+   "text": "It should save each voice on its own.",
+   "caps": "IT SHOULD SAVE|EACH VOICE ON ITS OWN.",
+   "gap": 0.2
+  }
+ ]
+}

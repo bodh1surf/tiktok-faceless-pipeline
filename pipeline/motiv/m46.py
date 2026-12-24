@@ -52,7 +52,7 @@ def s3(t):
     tf = wt(3, 'fine')
     pawn(560, FLOOR, 300, 'you', 1, hdy=14)
     bedbig(1150, FLOOR - 120, 1.0, 1.4)
-    stamp("THAT'S FINE", 1500, 330, t, tf - 0.1, BLUE_L, 56)
+    okay(1500, 330, t, tf - 0.1)
 
 def s4(t):
     td = wt(4, 'dream')
@@ -121,11 +121,11 @@ def s10(t):
     tb = wt(10, 'couch'); tt = wt(10, 'small')
     armchair(1450); text('"SIT"', 1450, 330, 40, GREY, pop(t, tb - 0.2)[1], 0.14)
     u = seg(t, tt, tt + 1.0)
-    pawn(500 + 500 * u, FLOOR, 300, 'you', 1)
+    pawn(500 + 300 * u, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(10) + 0.05)
     with at(1000, 640, 1.0): pill('ONE SMALL THING FIRST', 1000, 720, t, S(10) + 0.1, 32, BLUE_L, glow=True)
     k, a = pop(t, tt - 0.1)
-    with at(800, 440, 1.2 * k): card(800, 440, 150, 150, a); tick(800, 445, 40, a)
+    with at(1080, 440, 1.2 * k): card(1080, 440, 150, 150, a); tick(1080, 445, 40, a)
 
 def s11(t):
     te = wt(11, 'earned')

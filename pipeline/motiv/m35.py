@@ -14,7 +14,7 @@ def s0(t):
     line(block + [block[0]], GREY, 0.7, 4, close=True, fill=((0.08, 0.1, 0.14), 1.0))
     shadow(1150, 330, t)
     k, a = pop(t, tc)
-    with at(1150, 330, 1.2 * k): text('?', 1150, 330, 90, WHITE, a, 0.1)
+    with at(1400, 380, 1.6 * k): text('?', 1400, 380, 90, WHITE, a, 0.1)
     stamp('LAZY', 260, 420, t, 0.15, GREY, 48)
     xmark(260, 420, 130, 60, seg(t, tc, tc + 0.3))
     ring(1150, FLOOR - 170, 190, t, 1.2)
@@ -76,7 +76,7 @@ def s5(t):
         line([(900, y - 25), (980, y - 25), (980, y + 25), (900, y + 25)], WHITE, a, 4, close=True)
         text('TASK', 1100, y, 34, GREY, a, 0.1)
         tick(940, y, 22, a * seg(t, wt(5, 'progress') - 0.6 + 0.2 * i, wt(5, 'progress') - 0.4 + 0.2 * i))
-    stamp("THAT'S FINE", 1500, 360, t, S(5) + 0.05, BLUE_L, 56)
+    okay(1500, 360, t, S(5) + 0.05)
 
 def s6(t):
     td = wt(6, 'daydream'); tn = wt(6, 'nobody')

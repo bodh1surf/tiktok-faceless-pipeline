@@ -7,7 +7,8 @@ v,wj,kind=sys.argv[1:4]
 def ok(c,name,msg): print(('PASS' if c else 'FAIL'),name,msg); return c
 pr=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','stream=width,height,r_frame_rate,codec_name:format=duration,size','-of','json',v],capture_output=True,text=True).stdout)
 vs=[s for s in pr['streams'] if s.get('width')][0]; dur=float(pr['format']['duration']); mb=int(pr['format']['size'])/1e6
-ok(vs['width']==1920 and vs['height']==1080 and vs['r_frame_rate'] in('60/1','60000/1001') and mb<10,'M1',f"{vs['width']}x{vs['height']} {vs['r_frame_rate']} {mb:.1f}MB")
+VERT=vs['height']>vs['width']
+ok((vs['width'],vs['height']) in((1920,1080),(1080,1920)) and vs['r_frame_rate'] in('60/1','60000/1001') and mb<10,'M1',f"{vs['width']}x{vs['height']} {vs['r_frame_rate']} {mb:.1f}MB")
 e=subprocess.run(['ffmpeg','-nostats','-i',v,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr
 I=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1]); tp=float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',e)[-1])
 ok(abs(I+15)<=0.5 and tp<=-1.5,'M2',f'{I} LUFS, TP {tp}')
@@ -17,8 +18,8 @@ sd=subprocess.run(['ffmpeg','-nostats','-i',v,'-af','silencedetect=n=-40dB:d=0.3
 ss=[float(x) for x in re.findall(r'silence_start: (-?[\d.]+)',sd)]; se=[float(x) for x in re.findall(r'silence_end: (-?[\d.]+)',sd)]
 tail=dur-ss[-1] if ss and (len(ss)>len(se) or se[-1]>=dur-0.05) else 0.0
 ok(tail<=1.0,'M4',f"tail {tail:.2f}s after last sound")
-p=subprocess.run(['ffmpeg','-v','error','-i',v,'-vf','fps=10,scale=320:180,format=gray','-f','rawvideo','-'],capture_output=True).stdout
-fr=np.frombuffer(p,np.uint8).reshape(-1,180,320).astype(np.int16); st=np.abs(np.diff(fr,axis=0)).mean((1,2))<0.6
+p=subprocess.run(['ffmpeg','-v','error','-i',v,'-vf','fps=10,scale='+('180:320' if VERT else '320:180')+',format=gray','-f','rawvideo','-'],capture_output=True).stdout
+fr=np.frombuffer(p,np.uint8).reshape(-1,*((320,180) if VERT else (180,320))).astype(np.int16); st=np.abs(np.diff(fr,axis=0)).mean((1,2))<0.6
 runs=[];i=0
 while i<len(st):
   if st[i]:
@@ -28,8 +29,8 @@ while i<len(st):
     i=j
   else: i+=1
 ok(not runs and st.mean()<0.10,'M5',f'still {st.mean():.2f}, holds>0.8s {runs or "none"}')
-p=subprocess.run(['ffmpeg','-loglevel','error','-i',v,'-vf','fps=20,crop=1920:150:0:0,scale=480:38,format=gray','-f','rawvideo','-'],capture_output=True).stdout
-mx=np.frombuffer(p,np.uint8).reshape(-1,38*480).max(1)
+p=subprocess.run(['ffmpeg','-loglevel','error','-i',v,'-vf','fps=20,crop='+('1080:420:0:0,scale=108:42' if VERT else '1920:150:0:0,scale=480:38')+',format=gray','-f','rawvideo','-'],capture_output=True).stdout
+mx=np.frombuffer(p,np.uint8).reshape(-1,42*108 if VERT else 38*480).max(1)
 bl=[i/20 for i,m in enumerate(mx) if m<120 and any(x['s']-0.05<=i/20<=x['e'] for x in Wd)]
 gaps=[];
 for t in bl:
@@ -44,3 +45,7 @@ ok(lo<=dur<=hi,'M8',f'{dur:.1f}s ({kind} {lo}-{hi})')
 PY
 # M9 (WARN, judged by Reviewer): near-empty spans = YOU alone or YOU + a thin pill/outline for >=0.5 s. Look at every listed span; fill it or have a reason.
 python3 "$R/reviews/tools/emptyscan.py" "$V" 300 | sed 's/^RUNS \[\]$/WARN M9 near-empty spans: none/; s/^RUNS /WARN M9 near-empty spans (check frames): /'
+# M10 (gate): first two seconds, incl. an object on screen at frame 0. M11 (gate): layout (missing symbols, cut edges, caption band, heads, overlaps).
+SJ="$(dirname "$W")/script.json"; ID="$(basename "$(dirname "$W")")"
+python3 "$R/reviews/tools/first2s.py" "$V" "$W" "$SJ" | sed 's/^PASS /PASS M10 /; s/^FAIL /FAIL M10 /; /^FIRST-2S/d'
+if [ -f "$R/pipeline/motiv/$ID.py" ] || [ -f "$R/pipeline/bold/scenes_$ID.py" ]; then python3 "$R/tools/layoutcheck.py" "$ID" | sed 's/^FAIL /FAIL M11 /; s/^LAYOUT [^:]*: PASS/PASS M11 layout/; /^LAYOUT/d'; fi

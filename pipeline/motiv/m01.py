@@ -48,7 +48,7 @@ def star(x, y, r, a=1.0, k=1.0):
 
 def card(x, y, w, h, a=1.0, fill=0.12):
     if a <= 0.01: return
-    c = P.c; rrect(x - w / 2, y - h / 2, w, h, 16)
+    note_box(x, y, w, h); c = P.c; rrect(x - w / 2, y - h / 2, w, h, 16)
     if not P.glow: rgba(BLUE, fill * a); c.fill_preserve()
     rgba(BLUE_L, a); c.set_line_width(3); c.stroke()
 

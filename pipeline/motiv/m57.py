@@ -7,12 +7,12 @@ RED = (1.0, 0.36, 0.36)
 
 def moon(x, y, a=1.0, s=1.0):
     with at(x, y, s):
-        line([(x + 70 * math.cos(i / 14 * 6.283), y + 70 * math.sin(i / 14 * 6.283)) for i in range(15)], WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
+        line([(x + 70 * math.cos(i / 48 * 6.283), y + 70 * math.sin(i / 48 * 6.283)) for i in range(49)], WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
 
 def brain(x, y, a=1.0, s=1.0, col=BLUE_L):
     with at(x, y, s):
         for dx in (-45, 45):
-            line([(x + dx + 70 * math.cos(i / 14 * 6.283), y + 55 * math.sin(i / 14 * 6.283)) for i in range(15)], col, a, 8, close=True, fill=(col, 0.25), glow=True)
+            line([(x + dx + 70 * math.cos(i / 48 * 6.283), y + 55 * math.sin(i / 48 * 6.283)) for i in range(49)], col, a, 8, close=True, fill=(col, 0.25), glow=True)
         line([(x, y - 55), (x, y + 55)], WHITE, a, 6)
         line([(x - 80, y - 10), (x - 30, y + 10)], WHITE, a, 5); line([(x + 30, y - 10), (x + 80, y + 15)], WHITE, a, 5)
 
@@ -52,7 +52,7 @@ def s3(t):
 
 def plate(x, y, a=1.0, s=1.0):
     with at(x, y, s):
-        line([(x + 100 * math.cos(i / 16 * 6.283), y + 40 * math.sin(i / 16 * 6.283)) for i in range(17)], WHITE, a, 8, close=True, fill=((0.12, 0.18, 0.26), 1.0))
+        line([(x + 100 * math.cos(i / 48 * 6.283), y + 40 * math.sin(i / 48 * 6.283)) for i in range(49)], WHITE, a, 8, close=True, fill=((0.12, 0.18, 0.26), 1.0))
         line([(x - 50, y - 10), (x - 20, y - 50), (x + 20, y - 40), (x + 50, y - 5)], BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.4))
 
 def fork(x, y, a=1.0, s=1.0):
@@ -103,7 +103,7 @@ def s8(t):
     k, a = pop(t, S(8) + 0.1)
     clockface(700, 400, 110 * k, 3.5, a)
     k2, a2 = pop(t, wt(8, 'phone'))
-    phonebig(1150, 460, a2, 1.0)
+    phonebig(1150, 460, a2, 1.0, 'OFF')
     xmark(1150, 460, 130, 190, seg(t, wt(8, 'away'), wt(8, 'away') + 0.4))
     k3, a3 = pop(t, wt(8, 'dark'))
     moon(1650, 360, a3, 1.5 * k3)

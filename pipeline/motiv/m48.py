@@ -66,7 +66,7 @@ def s4(t):
 def tok(x, y, ok, a=1.0, s=1.0):
     col = BLUE_L if ok else RED
     with at(x, y, s):
-        line([(x + 100 * math.cos(i / 20 * 6.283), y + 100 * math.sin(i / 20 * 6.283)) for i in range(21)], col, a, 10, close=True, fill=(col, 0.2), glow=True)
+        line([(x + 100 * math.cos(i / 48 * 6.283), y + 100 * math.sin(i / 48 * 6.283)) for i in range(49)], col, a, 10, close=True, fill=(col, 0.2), glow=True)
         if ok: tick(x, y, 55, a, col)
         else: xmark(x, y, 55, 55, a)
 

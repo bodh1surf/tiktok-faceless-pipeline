@@ -62,7 +62,7 @@ def s4(t):
     line([(500, FLOOR - 140), (500, FLOOR - 230), (560, FLOOR - 230), (560, FLOOR - 140)], WHITE, 1, 7)
     pawn(700, FLOOR - 140, 220, 'you', 1)
     ring(700, FLOOR - 250, 220, t, S(4) + 0.1)
-    stamp("THAT'S FINE", 1350, 330, t, tf - 0.1, BLUE_L, 60)
+    okay(1350, 330, t, tf - 0.1)
     bigphone(1350, 520, 0.6, 0.8)
 
 def s5(t):

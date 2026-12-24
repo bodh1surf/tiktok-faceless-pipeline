@@ -21,7 +21,22 @@ def eio(x): x = cl(x); return 4 * x ** 3 if x < .5 else 1 - (-2 * x + 2) ** 3 / 
 def eb(x): x = cl(x); c1 = 1.70158; c3 = c1 + 1; return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
 def lerp(a, b, u): return a + (b - a) * u
 
-class P: c = None; glow = False; t = 0.0
+class P: c = None; glow = False; t = 0.0; log = None   # log: list while tools/layoutcheck.py measures a frame
+def _dev(x0, y0, x1, y1):
+    q = [P.c.user_to_device(a, b) for a, b in ((x0, y0), (x1, y0), (x0, y1), (x1, y1))]
+    return min(p[0] for p in q), min(p[1] for p in q), max(p[0] for p in q), max(p[1] for p in q)
+_GLYPH_OK = {}
+def check_glyphs(s):
+    """fail loudly instead of rendering an empty box (Anton has no tick/cross/heart: use tick(), cross(), heart())."""
+    for ch in s:
+        if ch not in _GLYPH_OK: _GLYPH_OK[ch] = ch.isspace() or all(q.index != 0 for q in P.c.get_scaled_font().text_to_glyphs(0, 0, ch, False))
+        if not _GLYPH_OK[ch]: raise ValueError(f'no glyph for {ch!r} (U+{ord(ch):04X}) in the font: draw it as a shape')
+def fit(s, max_w, size, f='Anton'):
+    """largest size <= size at which s fits max_w."""
+    w = tw(s, size, f); return size if w <= max_w else size * max_w / w
+def boxed(s, x, y, w, h, size=90, col=WHITE, a=1.0, pad=30, **kw):
+    """box with text that always fits inside it."""
+    box(x, y, w, h, kw.pop('edge', WHITE), a, **kw); text(s, x, y, fit(s, w - 2 * pad, min(size, h * .72)), col, a)
 def rgba(col, a=1.0): P.c.set_source_rgba(col[0], col[1], col[2], a)
 
 def noglow(f):
@@ -54,11 +69,13 @@ def text(s, x, y, size, col=WHITE, a=1.0, anchor='c', outline=0, glow=False, f='
     """y = vertical centre of the caps."""
     glow = False
     if a <= 0.01 or (P.glow and not glow): return 0
-    c = P.c; font(size, f); e = c.text_extents(s); capH = c.text_extents('H').height
+    c = P.c; font(size, f); check_glyphs(s); e = c.text_extents(s); capH = c.text_extents('H').height
     x0 = x - e.x_advance / 2 if anchor == 'c' else x if anchor == 'l' else x - e.x_advance
     c.new_path(); c.move_to(x0, y + capH / 2); c.text_path(s)
     if outline: c.set_line_width(outline); c.set_line_join(cairo.LINE_JOIN_ROUND); rgba((0, 0, 0), a); c.stroke_preserve()
-    rgba(col, a); c.fill(); return e.x_advance
+    rgba(col, a); c.fill()
+    if P.log is not None: P.log.append(('text', s, _dev(x0, y - capH / 2, x0 + e.x_advance, y + capH / 2), a, size))
+    return e.x_advance
 
 def rrect(x, y, w, h, r):
     c = P.c; r = min(r, h / 2, w / 2); c.new_path()
@@ -118,6 +135,7 @@ def pawn(x, yf, h, kind='white', a=1.0, hdx=0.0, arm=0.0, arm_side=1, bob=True):
     c = P.c; you = kind == 'you'
     if P.glow and not you: return
     r = 0.19 * h; wt, wb, yt, rr = 0.50 * h, 0.66 * h, yf - 0.56 * h, 0.21 * h
+    if P.log is not None: P.log.append(('pawn', kind, _dev(x + hdx - r, yf - h, x + hdx + r, yf - h + 2 * r), a, h))
     if arm > 0.02:
         sx = x + arm_side * 0.20 * h; sy = yf - 0.46 * h; ex = x + arm_side * (0.20 + 0.16 * arm) * h; ey = sy - 0.52 * arm * h
         c.set_line_width(0.10 * h); c.set_line_cap(cairo.LINE_CAP_ROUND); c.move_to(sx, sy); c.line_to(ex, ey)

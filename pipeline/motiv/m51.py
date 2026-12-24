@@ -8,10 +8,7 @@ def button(x, y, lab, a=1.0, s=1.0, col=BLUE_L, w=320, h=130):
     with at(x, y, s):
         card(x, y, w, h, a); text(lab, x, y, 52, col, a, 0.14, glow=True)
 
-def bulb(x, y, a=1.0, s=1.0, col=BLUE_L):
-    with at(x, y, s):
-        line([(x - 60, y - 40), (x - 30, y - 100), (x + 30, y - 100), (x + 60, y - 40), (x + 30, y + 20), (x - 30, y + 20)], col, a, 8, close=True, fill=(col, 0.3), glow=True)
-        line([(x - 30, y + 40), (x + 30, y + 40)], WHITE, a, 8); line([(x - 22, y + 62), (x + 22, y + 62)], WHITE, a, 8)
+def bulb(x, y, a=1.0, s=1.0, col=BLUE_L): lightbulb(x, y - 30, 58 * s, a, 1.0, col)
 
 def bug(x, y, a=1.0, s=1.0):
     with at(x, y, s):
@@ -39,7 +36,7 @@ def lock(x, y, a=1.0, s=1.0, col=RED):
 def snail(x, y, a=1.0, s=1.0):
     import math
     with at(x, y, s):
-        sh = [(x - 10 + 60 * math.cos(i / 16 * 6.283), y - 60 + 60 * math.sin(i / 16 * 6.283)) for i in range(17)]
+        sh = [(x - 10 + 60 * math.cos(i / 48 * 6.283), y - 60 + 60 * math.sin(i / 48 * 6.283)) for i in range(49)]
         line(sh, BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.3), glow=True)
         line([(x - 90, y), (x + 90, y), (x + 120, y - 40)], WHITE, a, 10); line([(x + 120, y - 40), (x + 130, y - 80)], WHITE, a, 6)
 

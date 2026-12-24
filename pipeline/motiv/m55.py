@@ -14,12 +14,12 @@ def gift(x, y, a=1.0, s=1.0):
 
 def moon(x, y, a=1.0, s=1.0):
     with at(x, y, s):
-        line([(x + 70 * math.cos(i / 16 * 6.283), y + 70 * math.sin(i / 16 * 6.283)) for i in range(17)], WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
+        line([(x + 70 * math.cos(i / 48 * 6.283), y + 70 * math.sin(i / 48 * 6.283)) for i in range(49)], WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
 
 def btn(x, y, lab, col, a=1.0, s=1.0, w=300, h=150):
     with at(x, y, s):
         r = 90
-        line([(x + r * math.cos(i / 20 * 6.283), y - 20 + r * math.sin(i / 20 * 6.283)) for i in range(21)], col, a, 10, close=True, fill=(col, 0.2), glow=True)
+        line([(x + r * math.cos(i / 48 * 6.283), y - 20 + r * math.sin(i / 48 * 6.283)) for i in range(49)], col, a, 10, close=True, fill=(col, 0.2), glow=True)
         if lab.startswith('NO'): xmark(x, y - 20, 50, 50, a)
         else: tick(x, y - 20, 50, a, col)
         text(lab, x, y + 125, 40, col, a, 0.14)
@@ -94,7 +94,7 @@ def s6(t):
     pawn(1500, FLOOR, 300, 'grey', 1)
     for i in range(3):
         g = eio(seg(t, S(6) + 0.3 + 0.35 * i, S(6) + 0.9 + 0.35 * i))
-        coin(420 + 1000 * g + 0 * i, 400 - 60 * math.sin(g * 3.14), 1 - g if False else (1.0 if 0 < g < 1 else 0), 1.2)
+        coin(560 + 800 * g, 400 - 60 * math.sin(g * 3.14), 1 - g if False else (1.0 if 0 < g < 1 else 0), 1.2)
     pill('BORROWED FROM YOU', 960, 780, t, tb, 34, RED)
 
 def s7(t):

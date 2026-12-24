@@ -158,13 +158,13 @@ def s16(t):
     k, a = pop(t, S(16) + 0.05)
     jar2(1000, 430, 0.5, a, 1.4 * k, BLUE_L, '')
     k2, a2 = pop(t, wt(16, 'never') - 0.2)
-    phonebig(1550, 440, a2 * 0.6, 1.3 * k2)
+    phonebig(1550, 440, a2 * 0.6, 1.3 * k2, 'SAVED')
     xmark(1550, 440, 110, 180, seg(t, wt(16, 'never'), wt(16, 'never') + 0.5))
 
 def s17(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(17) + 0.05)
-    phonebig(1000, 440, a, 1.4 * k)
+    phonebig(1000, 440, a, 1.4 * k, 'AUTO')
     k2, a2 = pop(t, wt(17, 'beats'))
     tick(1550, 430, 90 * k2, a2)
     pill('AUTOMATIC', 1550, 640, t, wt(17, 'automatic'), 34, BLUE_L, glow=True)

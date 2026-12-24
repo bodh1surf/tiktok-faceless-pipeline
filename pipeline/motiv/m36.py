@@ -42,8 +42,8 @@ def s2(t):
     pawn(520, FLOOR, 300, 'you', 1)
     pawn(1250, FLOOR - 80, 300, 'grey', 1)
     line([(1050, FLOOR), (1450, FLOOR), (1450, FLOOR - 80), (1050, FLOOR - 80)], WHITE, 0.8, 4, close=True, fill=((0.08, 0.1, 0.14), 1.0))
-    pill('READY', 1250, 300, t, tr - 0.1, 34, WHITE)
-    xmark(1250, 300, 100, 40, seg(t, tr + 0.5, tr + 0.8))
+    pill('READY', 1620, 400, t, tr - 0.1, 40, WHITE)
+    xmark(1620, 400, 110, 46, seg(t, tr + 0.5, tr + 0.8))
 
 def s3(t):
     tg = wt(3, 'anyway'); tt = wt(3, 'do')
@@ -61,7 +61,7 @@ def s4(t):
         line([(1000, 400), (1200, 400), (1200, 520), (1000, 520)], WHITE, a, 6, close=True, fill=((0.08, 0.1, 0.14), 1.0))
         line([(1040, 400), (1040, 340), (1160, 340), (1160, 400)], WHITE, a, 6)
         text('SAFE', 1100, 460, 36, BLUE_L, a, 0.12)
-    stamp("THAT'S FINE", 1520, 330, t, S(4) + 0.1, BLUE_L, 62)
+    okay(1520, 330, t, S(4) + 0.1)
 
 def s5(t):
     pawn(460, FLOOR, 340, 'you', 1)

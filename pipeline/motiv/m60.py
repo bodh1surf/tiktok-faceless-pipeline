@@ -17,12 +17,9 @@ def camera(x, y, a=1.0, s=1.0):
     with at(x, y, s):
         line([(x - 110, y - 60), (x + 70, y - 60), (x + 70, y + 60), (x - 110, y + 60)], WHITE, a, 8, close=True, fill=((0.1, 0.14, 0.2), 1.0))
         line([(x + 70, y - 20), (x + 130, y - 50), (x + 130, y + 50), (x + 70, y + 20)], BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.4))
-        line([(x - 70 + 40 * math.cos(i / 12 * 6.283), y + 40 * math.sin(i / 12 * 6.283)) for i in range(13)], BLUE_L, a, 7, close=True)
+        line([(x - 70 + 40 * math.cos(i / 48 * 6.283), y + 40 * math.sin(i / 48 * 6.283)) for i in range(49)], BLUE_L, a, 7, close=True)
 
-def trophy(x, y, a=1.0, s=1.0):
-    with at(x, y, s):
-        line([(x - 70, y - 90), (x + 70, y - 90), (x + 50, y + 10), (x - 50, y + 10)], BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.4), glow=True)
-        line([(x, y + 10), (x, y + 70)], WHITE, a, 10); line([(x - 50, y + 70), (x + 50, y + 70)], WHITE, a, 10)
+def trophy(x, y, a=1.0, s=1.0): cup_trophy(x, y, a, s)
 
 def scales(x, y, a=1.0, s=1.0, tilt=0.0):
     with at(x, y, s):

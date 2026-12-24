@@ -25,7 +25,7 @@ def car(x, y, a=1.0, s=1.0):
     with at(x, y, s):
         line([(x - 140, y + 40), (x - 140, y - 10), (x - 80, y - 20), (x - 40, y - 70), (x + 70, y - 70), (x + 110, y - 20), (x + 140, y - 10), (x + 140, y + 40)], WHITE, a, 8, close=True, fill=((0.1, 0.14, 0.2), 1.0))
         for dx in (-80, 80):
-            line([(dx + x + 28 * math.cos(i / 10 * 6.283), y + 45 + 28 * math.sin(i / 10 * 6.283)) for i in range(11)], BLUE_L, a, 8, close=True)
+            line([(dx + x + 28 * math.cos(i / 48 * 6.283), y + 45 + 28 * math.sin(i / 48 * 6.283)) for i in range(49)], BLUE_L, a, 8, close=True)
 
 def tagp(x, y, a=1.0, s=1.0, lab='$160'):
     with at(x, y, s):

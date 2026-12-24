@@ -36,7 +36,7 @@ def s1(t):
     bub(850, 400, a, 1.4 * k, WHITE, 'PLAN')
     k2, a2 = pop(t, tp)
     with at(1450, 420, 1.6 * k2): 
-        line([(1450 + 80 * math.cos(i / 5 * 6.283 + 1.57) * (1 if i % 2 == 0 else 0.45), 420 + 80 * math.sin(i / 5 * 6.283 + 1.57) * (1 if i % 2 == 0 else 0.45)) for i in range(10)], BLUE_L, a2, 8, close=True, fill=(BLUE_L, 0.5), glow=True)
+        line([(1450 + 80 * math.cos(i / 48 * 6.283 + 1.57) * (1 if i % 2 == 0 else 0.45), 420 + 80 * math.sin(i / 48 * 6.283 + 1.57) * (1 if i % 2 == 0 else 0.45)) for i in range(10)], BLUE_L, a2, 8, close=True, fill=(BLUE_L, 0.5), glow=True)
     pill('PRIDE', 1450, 640, t, tp, 34, BLUE_L, glow=True)
 
 def s2(t):
@@ -62,7 +62,7 @@ def s4(t):
     k, a = pop(t, S(4) + 0.05)
     with at(1000, 420, 1.0 * k):
         for dx in (-45, 45):
-            line([(1000 + dx + 70 * math.cos(i / 14 * 6.283), 420 + 55 * math.sin(i / 14 * 6.283)) for i in range(15)], BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.25), glow=True)
+            line([(1000 + dx + 70 * math.cos(i / 48 * 6.283), 420 + 55 * math.sin(i / 48 * 6.283)) for i in range(49)], BLUE_L, a, 8, close=True, fill=(BLUE_L, 0.25), glow=True)
     k2, a2 = pop(t, wt(4, 'trick'))
     xmark(1000, 420, 190, 130, seg(t, wt(4, 'trick'), wt(4, 'trick') + 0.5))
     k3, a3 = pop(t, wt(4, 'progress'))
@@ -84,7 +84,7 @@ def s6(t):
         k, a = pop(t, S(6) + 0.1 + 0.2 * i)
         pawn(x, FLOOR, 280, 'grey', a)
     k, a = pop(t, wt(6, 'months') - 0.2)
-    with at(1250, 300, 1.2 * k): calendar(1250, 300, '3 MONTHS', a)
+    with at(1250, 215, 1.2 * k): calendar(1250, 215, '3 MONTHS', a)
 
 def s7(t):
     pawn(520, FLOOR, 320, 'grey', 1)

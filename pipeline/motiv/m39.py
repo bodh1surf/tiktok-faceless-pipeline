@@ -1,10 +1,7 @@
 """m39 "Discipline beats talent. Always." YOU cyan; genius grey with bulb."""
 from mkit import *
 
-def bulb(x, y, a=1.0, lit=1.0, s=1.0):
-    r = 36 * s
-    line([(x - r, y), (x - r * .6, y - r * 1.2), (x + r * .6, y - r * 1.2), (x + r, y)], YELLOW if False else WHITE, a, 5, close=True, fill=(BLUE_L, 0.35 * lit))
-    line([(x - r * .5, y + r * .5), (x + r * .5, y + r * .5)], WHITE, a, 5)
+def bulb(x, y, a=1.0, lit=1.0, s=1.0): lightbulb(x, y - 10, 34 * s, a, lit)
 
 def genius(x, y=None, h=300, a=1.0):
     y = FLOOR if y is None else y
@@ -62,7 +59,7 @@ def s3(t):
     text('START', 500, FLOOR - 230, 34, WHITE, aa, 0.12)
     line([(700, 480), (x0 - 120, 480)], BLUE_L, aa, 8); line([(x0 - 150, 450), (x0 - 120, 480), (x0 - 150, 510)], BLUE_L, aa, 8)
     pill('HEAD START', 800, 330, t, S(3) + 0.1, 40, BLUE_L, glow=True)
-    stamp("THAT'S FINE", 1500, 300, t, tf - 0.1, BLUE_L, 46)
+    okay(1500, 300, t, tf - 0.1)
 
 def s4(t):
     ts = wt(4, 'keep'); tr = wt(4, 'running')
@@ -92,7 +89,7 @@ def s6(t):
         with at(900 + 160 * i, FLOOR - 70 * i - 80, k):
             card(900 + 160 * i, FLOOR - 70 * i - 80, 140, 130, a); text(f'Y{i + 1}', 900 + 160 * i, FLOOR - 70 * i - 80, 40, BLUE_L if i < n else GREY, a, 0.1)
     k0, a0 = pop(t, S(6) + 0.05)
-    with at(700, 330, 1.2 * k0): card(700, 330, 300, 120, a0); text('SAME TASK', 700, 330, 40, WHITE, a0, 0.12)
+    with at(790, 330, 1.2 * k0): card(790, 330, 300, 120, a0); text('SAME TASK', 790, 330, 40, WHITE, a0, 0.12)
 
 def s7(t):
     tu = wt(7, 'unstoppable')

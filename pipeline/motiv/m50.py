@@ -56,7 +56,7 @@ def s4(t):
     line([(930, 350), (930 + 140 * u, 350)], (0.02, 0.02, 0.03), 1.0, 40)
     k, a = pop(t, S(4) + 0.1)
     with at(1450, 480 + 20 * math.sin(t * 6) * u, 1.0): line([(1390, 440), (1510, 440), (1510, 520), (1390, 520)], WHITE, a, 6, close=True, fill=((0.2, 0.2, 0.24), 1.0))
-    stamp("THAT'S FINE", 1500, 300, t, tf - 0.1, BLUE_L, 52)
+    okay(1500, 300, t, tf - 0.1)
 
 def s5(t):
     th = wt(5, 'haven') if False else wt(5, 'isn')

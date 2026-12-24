@@ -20,11 +20,11 @@ def pocket(x, y, s, a, out):
         if out > 0: poly([(x - 55, y + 70), (x - 55, y + 70 + 110 * out), (x + 55, y + 70 + 110 * out), (x + 55, y + 70)], WHITE, a, 8, (.88, .88, .86))
 
 def s0(t):
-    shop('DINER'); table(1000); k, a = pop(t, .4)
+    shop('DINER'); table(1000); k, a = 1.0, 1.0
     p = eo(seg(t, .3, 1.4)); bx = lerp(1180, 760, p)
     person(480, FLOOR + 40, 576, 'sit', 'you'); person(1540, FLOOR + 40, 576, 'sit', 'white', face=-1)
     with at(bx, FLOOR - 190, k * 1.5): box(bx, FLOOR - 190, 230, 170, WHITE, a, 8, (.93, .91, .80), 8); ln(bx - 70, FLOOR - 220, bx + 70, FLOOR - 220, (.3, .3, .3), a, 8); ln(bx - 70, FLOOR - 190, bx + 40, FLOOR - 190, (.3, .3, .3), a, 8)
-    pocket(1540, 430, 1.4, pop(t, .7)[1], eo(seg(t, .7, 1.2)))
+    pocket(1540, 430, 1.4, 1.0, eo(seg(t, .7, 1.2)))
     ring(1540, 430, 210, t, 1.2, .7, GOLD)
 def s1(t):
     shop(''); person(520, FLOOR + 40, 576, 'stand', 'you', to='carry', u=eo(seg(t, wt(1, 'dinners'), wt(1, 'dinners') + .6)))

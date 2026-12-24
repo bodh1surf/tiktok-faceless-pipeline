@@ -33,7 +33,7 @@ def heart(x, y, s=1.0, a=1.0, col=GOLD):
         circle(x - 45, y - 25, 55, col, a); circle(x + 45, y - 25, 55, col, a); poly([(x - 92, y + 10), (x + 92, y + 10), (x, y + 110)], col, a, 4, col)
 
 def s0(t):
-    kitchen(); k, a = pop(t, .4)
+    kitchen(); k, a = 1.0, 1.0
     person(560, FLOOR + 40, 600, 'stand', 'you', to='point', u=eo(seg(t, .2, .8)))
     with at(930, 470, k): receipt(930, 470, 1.45, a, glow=eo(seg(t, .4, 1.0)))
     text('40', 1480, 420, 300, GOLD, pop(t, .5)[1], outline=12, glow=True); text('YEARS', 1480, 650, 100, WHITE, pop(t, .6)[1], outline=9)

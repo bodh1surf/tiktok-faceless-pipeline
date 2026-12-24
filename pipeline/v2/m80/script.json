@@ -1,0 +1,96 @@
+{
+ "id": "m80",
+ "title": "Your TV costs twenty-seven work weeks",
+ "series": "The Real Price",
+ "part": 1,
+ "hooks": [
+  "Your TV costs twenty-seven work weeks.",
+  "Your couch costs more than your car.",
+  "You work half a year for the sofa.",
+  "The cheapest habit costs twenty-seven weeks.",
+  "Three hours a day is a whole job.",
+  "Your remote costs one thousand ninety-five hours.",
+  "Your evenings cost more than your rent.",
+  "Netflix costs you nine weeks per hour a day.",
+  "The free thing costs half a year.",
+  "Your TV has a day job. It's you."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "How many weeks a year does your TV cost you? Be honest. #realprice #time #habits #lifehacks #fyp",
+ "facts": "Computed, illustrative: 3 h/day x 365 = 1,095 h; /40 h = 27.4 work weeks; one hour a day less = 365 h = 9.1 weeks. Assumes 3 hours a day; adjust to your own.",
+ "lines": [
+  {
+   "text": "Your TV costs twenty-seven work weeks.",
+   "caps": "YOUR TV COSTS *TWENTY-SEVEN*|WORK WEEKS.",
+   "gap": 0.3,
+   "picture": "frame 0: living room, cyan YOU on a sofa, giant 27 WEEKS above the TV, ? ring; pop 0.4 s number, 1.2 s ring"
+  },
+  {
+   "text": "Not dollars. Time. Let's count it together.",
+   "caps": "NOT DOLLARS.|*TIME*.|LET'S COUNT IT TOGETHER.",
+   "gap": 0.3,
+   "picture": "a calendar of fifty-two tiles flips over, all green"
+  },
+  {
+   "text": "Say three hours a day on the couch. Maybe less. Maybe more.",
+   "caps": "SAY THREE HOURS A|DAY ON THE *COUCH*.|MAYBE LESS.|MAYBE MORE.",
+   "gap": 0.3,
+   "picture": "clock hands spin three hours beside the sofa"
+  },
+  {
+   "text": "Three hours, every day. That's one thousand ninety-five hours a year.",
+   "caps": "THREE HOURS,|EVERY DAY.|THAT'S ONE *THOUSAND* NINETY-FIVE|HOURS A YEAR.",
+   "gap": 0.3,
+   "picture": "counter rolls up to 1,095 on the TV screen"
+  },
+  {
+   "text": "A work week is forty hours. So that's twenty-seven weeks of full-time work.",
+   "caps": "A WORK WEEK IS|*FORTY* HOURS.|SO THAT'S TWENTY-SEVEN WEEKS|OF FULL-TIME WORK.",
+   "gap": 0.3,
+   "picture": "tiles flip grey one by one, 27 of 52"
+  },
+  {
+   "text": "More than half a year, spent sitting down.",
+   "caps": "MORE THAN *HALF* A YEAR,|SPENT SITTING DOWN.",
+   "gap": 0.3,
+   "picture": "over half the calendar is grey, YOU slumped on the sofa"
+  },
+  {
+   "text": "Twenty-seven weeks could teach you a language. Or build a small business.",
+   "caps": "TWENTY-SEVEN WEEKS COULD TEACH|YOU A *LANGUAGE*.|OR BUILD A SMALL BUSINESS.",
+   "gap": 0.3,
+   "picture": "the grey tiles turn to a book, a laptop, a shop front"
+  },
+  {
+   "text": "I'm not saying throw the TV out. I'm saying know the price.",
+   "caps": "I'M NOT SAYING THROW|THE TV OUT.|I'M SAYING KNOW THE *PRICE*.",
+   "gap": 0.3,
+   "picture": "a price tag on the remote reads WEEKS"
+  },
+  {
+   "text": "You don't pay for TV in dollars. You pay in weeks.",
+   "caps": "YOU DON'T PAY FOR|TV IN DOLLARS.|YOU PAY IN *WEEKS*.",
+   "gap": 0.55,
+   "picture": "a till rings up 27 WEEKS and YOU hands over a clock",
+   "punch": true
+  },
+  {
+   "text": "Cut one hour a day, and you get nine weeks back every year.",
+   "caps": "CUT ONE HOUR A DAY,|AND YOU GET *NINE*|WEEKS BACK EVERY YEAR.",
+   "gap": 0.3,
+   "picture": "nine grey tiles flip back to green"
+  },
+  {
+   "text": "Next in The Real Price: your commute.",
+   "caps": "NEXT IN THE REAL|PRICE: YOUR *COMMUTE*.",
+   "gap": 0.15,
+   "picture": "a car in traffic at dawn, clock ticks"
+  }
+ ]
+}

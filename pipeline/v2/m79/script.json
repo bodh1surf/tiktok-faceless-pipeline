@@ -1,0 +1,96 @@
+{
+ "id": "m79",
+ "title": "The friend who never pays",
+ "series": "People You Know",
+ "part": 2,
+ "hooks": [
+  "My friend never pays. He always comes.",
+  "The friend who never pays owes me three hundred.",
+  "He never has cash. He has keys to my flat.",
+  "Eight years of next time.",
+  "He split nothing and shared everything.",
+  "My cheapest friend carried my dad's coffin.",
+  "I stopped keeping score on a Tuesday.",
+  "The one who never paid showed up first.",
+  "He owes me money. I owe him more.",
+  "Who still says I'll get you next time?"
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Who in your life pays in showing up? Name them. #friendship #loyalty #story #family #fyp",
+ "facts": "First-person story, no statistics.",
+ "lines": [
+  {
+   "text": "My friend never pays. He always comes.",
+   "caps": "MY FRIEND NEVER *PAYS*.|HE ALWAYS COMES.",
+   "gap": 0.3,
+   "picture": "frame 0: restaurant table, bill slides toward cyan YOU, friend's empty pocket turned out, ? ring; pop 0.4 s bill, 1.2 s ring"
+  },
+  {
+   "text": "Dinners, drinks, birthdays. He always says, I'll get you next time.",
+   "caps": "DINNERS, DRINKS, BIRTHDAYS.|HE ALWAYS SAYS,|I'LL GET YOU *NEXT* TIME.",
+   "gap": 0.3,
+   "picture": "friend pats pockets at a till, YOU pays"
+  },
+  {
+   "text": "Eight years of next time. I stopped counting around three hundred.",
+   "caps": "*EIGHT* YEARS OF NEXT TIME.|I STOPPED COUNTING AROUND|THREE HUNDRED.",
+   "gap": 0.3,
+   "picture": "a notebook tally crossed out, number 300 fades"
+  },
+  {
+   "text": "Then my dad died, on a Tuesday. I didn't call anyone.",
+   "caps": "THEN MY DAD DIED,|ON A *TUESDAY*.|I DIDN'T CALL ANYONE.",
+   "gap": 0.3,
+   "picture": "YOU sits on a bed in a dark bedroom, phone face down"
+  },
+  {
+   "text": "At six in the morning, he was on my doorstep with bread and milk.",
+   "caps": "AT SIX IN THE MORNING,|HE WAS ON MY|*DOORSTEP* WITH BREAD AND MILK.",
+   "gap": 0.3,
+   "picture": "friend at the front door holding a bag, early light"
+  },
+  {
+   "text": "He didn't say much. He did the dishes. He stayed three days.",
+   "caps": "HE DIDN'T SAY MUCH.|HE DID THE *DISHES*.|HE STAYED THREE DAYS.",
+   "gap": 0.3,
+   "picture": "friend washes dishes in the kitchen, calendar flips three days"
+  },
+  {
+   "text": "He never had money. He had time, and he spent all of it on me.",
+   "caps": "HE NEVER HAD MONEY.|HE HAD *TIME*,|AND HE SPENT ALL|OF IT ON ME.",
+   "gap": 0.3,
+   "picture": "empty wallet beside a glowing clock"
+  },
+  {
+   "text": "So I stopped keeping score.",
+   "caps": "SO I STOPPED KEEPING *SCORE*.",
+   "gap": 0.3,
+   "picture": "YOU tears the tally page, pieces drift down"
+  },
+  {
+   "text": "Some people pay with money. Some people pay by showing up.",
+   "caps": "SOME PEOPLE PAY WITH MONEY.|SOME PEOPLE PAY BY|*SHOWING* UP.",
+   "gap": 0.55,
+   "picture": "friend knocks on YOUR door, door opens, gold glow",
+   "punch": true
+  },
+  {
+   "text": "Send this to the one who never pays. They already did.",
+   "caps": "*SEND* THIS TO THE|ONE WHO NEVER PAYS.|THEY ALREADY DID.",
+   "gap": 0.3,
+   "picture": "phone sends a heart to the friend"
+  },
+  {
+   "text": "Next in People You Know: the quiet kid in class.",
+   "caps": "NEXT IN PEOPLE YOU|KNOW: THE *QUIET* KID|IN CLASS.",
+   "gap": 0.15,
+   "picture": "a classroom, one kid at the back writing, desk glows"
+  }
+ ]
+}

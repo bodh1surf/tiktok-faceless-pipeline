@@ -1,0 +1,96 @@
+{
+ "id": "m78",
+ "title": "Mum kept the receipt",
+ "series": "People You Know",
+ "part": 1,
+ "hooks": [
+  "Mum kept the receipt for forty years.",
+  "My dad never missed a bus. He missed every birthday.",
+  "Grandad's hands shook. His writing never did.",
+  "The quiet one in class now signs the cheques.",
+  "My brother lent two hundred. Eight years, still waiting.",
+  "Dad's wallet held one photo. Not mine.",
+  "She cleaned offices at four a.m. and paid for three degrees.",
+  "My boss never said thank you. The raise did.",
+  "Nobody at his funeral knew his job.",
+  "My friend never pays. He always comes."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "Why do parents keep old things? Who kept something for you? #family #parents #gratitude #story #fyp",
+ "facts": "Story told in first person; no statistics. Nine dollars ninety-five is the story's invented price.",
+ "lines": [
+  {
+   "text": "Mum kept one receipt for forty years.",
+   "caps": "MUM KEPT ONE *RECEIPT*|FOR FORTY YEARS.",
+   "gap": 0.3,
+   "picture": "frame 0: kitchen, cyan YOU holds a yellowed receipt, giant 40 YEARS, ? ring; pop 0.4 s receipt glows, 1.2 s ring"
+  },
+  {
+   "text": "I found it in a biscuit tin, under the spare keys.",
+   "caps": "I FOUND IT IN|A BISCUIT *TIN*,|UNDER THE SPARE KEYS.",
+   "gap": 0.3,
+   "picture": "YOU opens a tin on the kitchen table, keys inside"
+  },
+  {
+   "text": "Nine dollars and ninety-five cents. A pair of small shoes.",
+   "caps": "NINE DOLLARS AND NINETY-FIVE CENTS.|A PAIR OF SMALL *SHOES*.",
+   "gap": 0.3,
+   "picture": "close on the receipt, tiny red shoes drawn beside it"
+  },
+  {
+   "text": "My first pair. I was four. She worked two jobs back then.",
+   "caps": "MY FIRST PAIR.|I WAS *FOUR*.|SHE WORKED TWO JOBS|BACK THEN.",
+   "gap": 0.3,
+   "picture": "mum walks out a door with two work badges"
+  },
+  {
+   "text": "She never told me what they cost. She just wiped them clean every night.",
+   "caps": "SHE NEVER TOLD ME|WHAT THEY COST.|SHE JUST *WIPED* THEM|CLEAN EVERY NIGHT.",
+   "gap": 0.3,
+   "picture": "mum kneels in the hallway wiping little shoes"
+  },
+  {
+   "text": "Forty years of moving house, and the receipt came with her every time.",
+   "caps": "FORTY YEARS OF *MOVING* HOUSE,|AND THE RECEIPT CAME|WITH HER EVERY TIME.",
+   "gap": 0.3,
+   "picture": "a moving van, a hand dropping the tin in a box"
+  },
+  {
+   "text": "I asked why she kept it. She laughed.",
+   "caps": "I ASKED WHY SHE|KEPT IT.|SHE *LAUGHED*.",
+   "gap": 0.3,
+   "picture": "YOU leans over the table, mum laughs"
+  },
+  {
+   "text": "She said, that was the day I knew I could do it.",
+   "caps": "SHE SAID,|THAT WAS THE DAY|I KNEW I *COULD*|DO IT.",
+   "gap": 0.3,
+   "picture": "mum points at the shoes, a green tick pops"
+  },
+  {
+   "text": "Parents keep the receipts of what they gave up.",
+   "caps": "PARENTS KEEP THE *RECEIPTS*|OF WHAT THEY GAVE UP.",
+   "gap": 0.55,
+   "picture": "mum holds the receipt over her heart, a small gold glow",
+   "punch": true
+  },
+  {
+   "text": "Ask yours what they remember buying you. Then listen.",
+   "caps": "ASK YOURS WHAT THEY|REMEMBER BUYING YOU.|THEN *LISTEN*.",
+   "gap": 0.3,
+   "picture": "YOU on a phone call, mum's face on screen"
+  },
+  {
+   "text": "Next in People You Know: the friend who never pays.",
+   "caps": "NEXT IN PEOPLE YOU|KNOW: THE *FRIEND* WHO|NEVER PAYS.",
+   "gap": 0.15,
+   "picture": "a wallet with a cobweb, a friend waves from a doorway"
+  }
+ ]
+}

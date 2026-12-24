@@ -1,5 +1,5 @@
 # POST bt05: Twenty minutes is three weeks  (NO. 80)
-Status: **READY**  ·  Target slot: **Fri 25 Dec 2026 20:00 UK**  ·  BOLDER TEST video (9:16 VERTICAL (bolder test exception), ~54 s), check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Fri 25 Dec 2026 20:00 UK**  ·  BOLDER TEST video (9:16 VERTICAL (bolder test exception), ~54 s), check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bolder-test/bt05-twenty-minutes-is-three-weeks.mp4` (PC: `C:\repo\tikok auto account\videos\bolder-test\bt05-twenty-minutes-is-three-weeks.mp4`) |

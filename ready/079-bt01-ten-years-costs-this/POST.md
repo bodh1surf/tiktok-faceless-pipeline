@@ -1,5 +1,5 @@
 # POST bt01: Ten years costs this  (NO. 79)
-Status: **READY**  ·  Target slot: **Thu 24 Dec 2026 20:00 UK**  ·  BOLDER TEST video (16:9, ~80 s), check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Thu 24 Dec 2026 20:00 UK**  ·  BOLDER TEST video (16:9, ~80 s), check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bolder-test/bt01-ten-years-costs-this.mp4` (PC: `C:\repo\tikok auto account\videos\bolder-test\bt01-ten-years-costs-this.mp4`) |

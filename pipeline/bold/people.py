@@ -1,0 +1,148 @@
+"""Posed people + real places for the bold look. In a scenes file: from people import *   (after from bkit import *)
+person(x, FLOOR, 420, 'walk', kind='you')          one pose (feet or seat on y)
+person(x, FLOOR, 420, 'stand', to='cheer', u=seg(t, t0, t0 + .4))   blend two poses on a word = show the verb
+Poses: """
+from bkit import *
+import bkit
+
+# angles in degrees from straight down, + = towards the facing side: (torso lean, head nod, R upper arm, R forearm, L upper arm, L forearm, R thigh, R shin, L thigh, L shin)
+POSES = {
+ 'stand':  (2, 0, 10, 14, -10, -4, 5, 3, -5, -3),
+ 'walk':   (6, 4, 34, 60, -30, -8, 28, 6, -24, -40),
+ 'run':    (18, 6, 60, 140, -50, 30, 62, -10, -30, -85),
+ 'sit':    (4, 6, 26, 70, 18, 60, 88, 2, 84, -4),
+ 'slump':  (24, 34, 14, 22, 8, 14, 6, -2, -4, -8),
+ 'cheer':  (-3, -8, 165, 172, -165, -172, 12, 4, -12, -4),
+ 'point':  (2, 0, 88, 90, -12, 10, 8, 2, -8, -4),
+ 'phone':  (6, 24, 30, 140, -8, 4, 5, 2, -5, -3),
+ 'think':  (4, 10, 22, 158, 20, 80, 5, 2, -5, -3),
+ 'carry':  (-6, 0, 62, 88, 56, 84, 14, 0, -12, -10),
+ 'push':   (26, 4, 82, 88, 76, 84, 34, -4, -34, -44),
+ 'refuse': (-8, -4, 84, 170, 70, 160, 8, 2, -8, -4),
+ 'kneel':  (10, 8, 40, 60, 20, 40, 88, 0, 6, -88),
+ 'talk':   (3, 0, 48, 100, -8, 10, 6, 3, -6, -3),
+}
+__doc__ += ', '.join(POSES) + ". 'lie' = asleep on (x, y).  Places: bedroom, shop, classroom, office, street, kitchen."
+SEG = dict(torso=.30, ua=.155, fa=.15, th=.225, sh=.225, head=.105)   # lengths as a share of height
+SKIN = {'you': (CYAN_C, CYAN_E), 'white': ((.95, .95, .92), (.95, .95, .92)), 'grey': ((.52, .53, .55), (.52, .53, .55)), 'dim': ((.30, .31, .33), (.30, .31, .33)), 'gold': (GOLD, GOLD), 'red': (RED, RED)}
+
+def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, bob=True, swing=0.0):
+    """x = hips, y = ground under the feet. face 1 right, -1 left. to/u blends into a second pose.
+    walk/run cycle the limbs by themselves. Returns hand points ((rx, ry), (lx, ly)) and the head centre, to attach props."""
+    if a <= 0.01: return
+    t = P.t
+    def ang(p):
+        v = list(POSES[p])
+        if p in ('walk', 'run'):
+            s = math.sin(t * (7 if p == 'walk' else 12) + x * 0); k = (1 + s) / 2; w = list(v)
+            for i, j in ((2, 4), (3, 5), (6, 8), (7, 9)): w[i], w[j] = lerp(v[i], v[j], k), lerp(v[j], v[i], k)
+            v = w
+        elif bob:
+            b = math.sin(t * 2.6 + x * .01); v[0] += 1.6 * b; v[2] += 3 * b; v[4] -= 3 * b; v[1] += 2 * math.sin(t * 1.7 + x)
+        return v
+    A = ang(pose)
+    if to: B = ang(to); q = eio(u); A = [lerp(m, n, q) for m, n in zip(A, B)]
+    def step(p, deg, L): r = math.radians(deg); return p[0] + face * math.sin(r) * L * h, p[1] + math.cos(r) * L * h
+    # hips at origin first, then drop so the lowest foot touches y
+    hip = (0.0, 0.0); k1 = step(hip, A[6], SEG['th']); f1 = step(k1, A[7], SEG['sh']); k2 = step(hip, A[8], SEG['th']); f2 = step(k2, A[9], SEG['sh'])
+    oy = y - max(f1[1], f2[1], 0) - .028 * h
+    mv = lambda p: (p[0] + x, p[1] + oy)
+    r = math.radians(A[0]); neck = (face * math.sin(r) * SEG['torso'] * h, -math.cos(r) * SEG['torso'] * h)
+    sh = (neck[0] * .90, neck[1] * .90); e1 = step(sh, A[2], SEG['ua']); h1 = step(e1, A[3], SEG['fa']); e2 = step(sh, A[4], SEG['ua']); h2 = step(e2, A[5], SEG['fa'])
+    rn = math.radians(A[0] + A[1]); head = (neck[0] + face * math.sin(rn) * .115 * h, neck[1] - math.cos(rn) * .115 * h)
+    c = P.c
+    if P.glow and kind != 'you': return mv(h1), mv(h2), mv(head)
+    col = SKIN[kind][1 if P.glow else 0]; back = tuple(v * .72 for v in col)
+    def limb(pts, w, cc):
+        c.new_path(); c.move_to(*mv(pts[0]))
+        for p in pts[1:]: c.line_to(*mv(p))
+        rgba(cc, a * (.7 if P.glow else 1)); c.set_line_width(w * h); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+    limb((sh, e2, h2), .058, back); limb((hip, k2, f2, (f2[0] + face * .05 * h, f2[1])), .070, back)      # far side, darker
+    limb((hip, k1, f1, (f1[0] + face * .05 * h, f1[1])), .070, col); limb((hip, (neck[0], neck[1])), .135, col)
+    c.new_path(); c.arc(*mv(head), SEG['head'] * h, 0, 7); rgba(col, a * (.7 if P.glow else 1)); c.fill()
+    limb((sh, e1, h1), .058, tuple(min(1, v * 1.0) for v in col) if kind == 'you' else tuple(min(1, v * 1.08) for v in col))
+    if P.log is not None:
+        hx, hy = mv(head); q = SEG['head'] * h; P.log.append(('pawn', kind, bkit._dev(hx - q, hy - q, hx + q, hy + q), a, h))
+    return mv(h1), mv(h2), mv(head)
+
+def lie(x, y, h, kind='you', a=1.0, zzz=True):
+    """asleep on a surface at y, head to the left."""
+    c = P.c; b = 1 + .03 * math.sin(P.t * 2)
+    if a <= .01 or (P.glow and kind != 'you'): return
+    col = SKIN[kind][1 if P.glow else 0]; rgba(col, a * (.7 if P.glow else 1))
+    c.new_path(); c.arc(x - .36 * h, y - .11 * h, .105 * h, 0, 7); c.fill()
+    rrect(x - .24 * h, y - .19 * h * b, .74 * h, .17 * h * b, .08 * h); c.fill()
+    if zzz and not P.glow:
+        for i in range(3):
+            q = (P.t * .5 + i / 3) % 1; text('Z', x - .22 * h + 90 * q, y - .30 * h - 150 * q, 40 + 34 * q, WHITE, a * math.sin(q * math.pi), outline=5)
+
+# ---- places: dark, low-contrast sets that fill the frame behind the action ----
+WALL, EDGE = (.075, .09, .115), (.23, .27, .33)
+def _wall(col=WALL, a=1.0):
+    y0 = TOP - 40; rgba(col, a); P.c.rectangle(-40, y0, W + 80, FLOOR - y0); P.c.fill()
+    rgba(tuple(v * .72 for v in col), a); P.c.rectangle(-40, FLOOR, W + 80, H - FLOOR + 40); P.c.fill(); ln(-40, FLOOR, W + 40, FLOOR, EDGE, a, 6)
+def _panel(x, y, w, h, fill, a=1.0, r=10, edge=EDGE, lw=6): box(x, y, w, h, edge, a, lw, fill, r)
+
+@noglow
+def bedroom(a=1.0, bed_x=None, night=True):
+    _wall((.06, .075, .12) if night else (.12, .115, .10), a); wx = W * .80
+    _panel(wx, TOP + 110, 230, 230, (.03, .05, .11) if night else (.42, .55, .62), a); ln(wx, TOP, wx, TOP + 220, EDGE, a, 6); circle(wx + 50, TOP + 70, 28, (.92, .92, .82) if night else GOLD, a)
+    bx = W * .42 if bed_x is None else bed_x; bw = min(760, W * .72)
+    _panel(bx - bw / 2 + 12, FLOOR - 150, 34, 300, (.24, .17, .11), a); _panel(bx, FLOOR - 70, bw, 110, (.18, .24, .38), a, 26); _panel(bx - bw * .36, FLOOR - 140, 170, 56, (.75, .77, .80), a, 24)
+    return bx, FLOOR - 125        # lie() here
+@noglow
+def shop(name='SHOP', a=1.0, x=None):
+    _wall(a=a); x = W * .64 if x is None else x; w = min(760, W * .78); h = FLOOR - TOP - 20
+    _panel(x, FLOOR - h / 2, w, h, (.11, .13, .16), a, 6); _panel(x - w * .20, FLOOR - h * .32, w * .46, h * .46, (.40, .34, .18), a, 6); _panel(x + w * .29, FLOOR - h * .30, w * .24, h * .60, (.05, .06, .07), a, 6)
+    n = 8
+    for i in range(n):
+        q = x - w / 2 + w * i / n; poly([(q, FLOOR - h * .74), (q + w / n, FLOOR - h * .74), (q + w / n, FLOOR - h * .60), (q, FLOOR - h * .60)], EDGE, a, 0, (.80, .20, .18) if i % 2 else (.90, .89, .85))
+    text(name, x, FLOOR - h * .87, fit(name, w * .9, h * .15), WHITE, a)
+    return x + w * .29            # door x
+@noglow
+def classroom(board='', a=1.0):
+    _wall((.10, .11, .12), a); bw = min(900, W * .8); cy = TOP + 120
+    _panel(CX, cy, bw, 250, (.07, .19, .14), a, 6, (.45, .33, .20), 14)
+    if board: text(board, CX, cy, fit(board, bw - 80, 120), (.90, .94, .90), a)
+    return FLOOR
+@noglow
+def desk(x, y=None, w=330, a=1.0, laptop=False):
+    y = FLOOR if y is None else y; ln(x - w * .42, y - 130, x - w * .42, y, (.42, .31, .20), a, 16); ln(x + w * .42, y - 130, x + w * .42, y, (.42, .31, .20), a, 16); frect(x - w / 2, y - 152, w, 26, 8, (.62, .45, .28), a)
+    if laptop: poly([(x - 80, y - 152), (x - 60, y - 270), (x + 90, y - 270), (x + 80, y - 152)], (.75, .78, .82), a, 6, (.16, .30, .38))
+@noglow
+def chair(x, y=None, a=1.0, face=1):
+    y = FLOOR if y is None else y
+    for d in (-45, 45): ln(x + d, y - 105, x + d, y, EDGE, a, 14)
+    frect(x - 62, y - 118, 124, 22, 8, (.34, .39, .47), a); ln(x - face * 58, y - 110, x - face * 72, y - 290, (.34, .39, .47), a, 20)
+@noglow
+def office(a=1.0):
+    _wall((.085, .10, .125), a); n = 5 if not VERT else 3
+    for i in range(n): _panel(W * (i + .5) / n, TOP + 95, W / n - 50, 210, (.09, .13, .20), a, 4)
+    for i in range(18):
+        r = random.Random(i); circle(r.uniform(40, W - 40), TOP + r.uniform(15, 180), 5, GOLD, a * .55)
+@noglow
+def street(a=1.0):
+    y0 = TOP - 40; rgba((.045, .055, .085), a); P.c.rectangle(-40, y0, W + 80, FLOOR - y0); P.c.fill(); r = random.Random(4); x = -60
+    while x < W + 60:
+        w = r.uniform(150, 270); h = r.uniform(.45, .98) * (FLOOR - TOP); frect(x, FLOOR - h, w - 10, h, 0, (.09, .105, .135), a)
+        for i in range(int((w - 50) // 46)):
+            for j in range(int((h - 60) // 62)):
+                if r.random() < .38: frect(x + 26 + i * 46, FLOOR - h + 30 + j * 62, 22, 30, 2, GOLD, a * r.uniform(.25, .7))
+        x += w
+    rgba((.055, .06, .07), a); P.c.rectangle(-40, FLOOR, W + 80, H - FLOOR + 40); P.c.fill(); ln(-40, FLOOR, W + 40, FLOOR, EDGE, a, 8)
+    for i in range(9): frect(((i * 260 - P.t * 0) % (W + 260)) - 130, FLOOR + (H - FLOOR) * .55, 130, 14, 4, (.45, .43, .33), a)
+@noglow
+def kitchen(a=1.0):
+    _wall((.115, .11, .10), a)
+    for i in range(4 if not VERT else 2): _panel(W * .14 + i * 270, TOP + 70, 245, 160, (.20, .17, .13), a, 6)
+    frect(-40, FLOOR - 170, W + 80, 26, 0, (.60, .58, .54), a); frect(-40, FLOOR - 144, W + 80, 144, 0, (.17, .15, .12), a)
+    return FLOOR - 170            # worktop y
+
+# ---- camera: wrap a scene body so it moves with a purpose. with shot(t, t0, t1, z0=1, z1=1.25, at_=(x, y)): ... ----
+class shot:
+    """push in on (z1 > z0), pull back from (z1 < z0) or follow (pan=(dx, dy)) a point between t0 and t1."""
+    def __init__(s, t, t0, t1, z0=1.0, z1=1.25, at_=None, pan=(0, 0)):
+        s.u = eio(seg(t, t0, t1)); s.z = lerp(z0, z1, s.u); s.p = at_ or (CX, FLOOR); s.pan = pan
+    def __enter__(s):
+        c = P.c; c.save(); c.translate(s.p[0] + s.pan[0] * s.u, s.p[1] + s.pan[1] * s.u); c.scale(s.z, s.z); c.translate(-s.p[0], -s.p[1])
+    def __exit__(s, *e): P.c.restore()

@@ -20,22 +20,29 @@ jobs:
         with: { python-version: "3.11" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q edge-tts numpy soundfile
-      - name: Make voices
-        run: |
-          IDS="${{ github.event.inputs.ids }}"
-          if [ -z "$IDS" ]; then IDS=$(grep -E '\| *QUEUED *\|' production/voice-queue.md | awk -F'|' '{gsub(/ /,"",$2); print $2}'); fi
-          IDS=$(echo $IDS); echo "ids: $IDS"
-          cd pipeline/v2
-          for id in $IDS; do
-            python tts2.py "$id"
-            test -s "$id/voice.wav" && test -s "$id/words.json"
-            sed -i "s/^| $id | \(.*\) | QUEUED |/| $id | \1 | DONE (GitHub Actions) |/" ../../production/voice-queue.md
-          done
-          echo "IDS=$IDS" >> $GITHUB_ENV
-      - name: Commit
+      - name: Make voices (each one is saved to main as soon as it is done)
+        env:
+          IDS: ${{ github.event.inputs.ids }}
         run: |
           git config user.name "voices-bot"; git config user.email "actions@users.noreply.github.com"
-          for id in $IDS; do git add -f pipeline/v2/$id/voice.wav pipeline/v2/$id/timing.json pipeline/v2/$id/words.json; git add -f pipeline/v2/$id/edge_words.json 2>/dev/null || true; done
-          git add production/voice-queue.md
-          git commit -m "voices: $IDS (GitHub Actions edge-tts)" || exit 0
-          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
+          if [ -z "$IDS" ]; then IDS=$(grep -E '\| *QUEUED *\|' production/voice-queue.md | awk -F'|' '{gsub(/ /,"",$2); print $2}'); fi
+          failed=""
+          save() {   # one voice = one commit; keep trying if someone else pushed meanwhile
+            git add -f pipeline/v2/$1/voice.wav pipeline/v2/$1/timing.json pipeline/v2/$1/words.json
+            git add -f pipeline/v2/$1/edge_words.json 2>/dev/null || true
+            sed -i "s/^| $1 | \(.*\) | QUEUED |/| $1 | \1 | DONE (GitHub Actions) |/" production/voice-queue.md; git add production/voice-queue.md
+            git diff --cached --quiet && return 0
+            git commit -q -m "voice: $1 (GitHub Actions edge-tts)"
+            for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin HEAD:main && return 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
+            return 1
+          }
+          for id in $IDS; do
+            [[ "$id" =~ ^[a-z]+[0-9]+[a-z]?$ ]] || { echo "bad id: $id"; failed="$failed $id"; continue; }
+            ok=""
+            for try in 1 2 3; do
+              if (cd pipeline/v2 && python tts2.py "$id") && test -s "pipeline/v2/$id/voice.wav" && test -s "pipeline/v2/$id/words.json"; then ok=1; break; fi
+              sleep $((try * 10))
+            done
+            if [ -n "$ok" ] && save "$id"; then echo "saved $id"; else failed="$failed $id"; fi
+          done
+          if [ -n "$failed" ]; then echo "::error::not made:$failed (the rest are saved)"; exit 1; fi

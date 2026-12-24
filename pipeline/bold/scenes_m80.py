@@ -39,7 +39,7 @@ def s0(t):
     ring(1740, 560, 200, t, 1.2, .7, GOLD)
 def s1(t):
     livingroom(); k, a = pop(t, S(1) + .1)
-    stack(1400, FLOOR - 20, 22, 1.5, 1, t * 2)
+    stack(1400, FLOOR - 20, 18, 1.5, 1, t * 2)
     person(560, FLOOR + 30, 588, 'stand', 'you', to='point', u=eo(seg(t, S(1) + .3, S(1) + .8)))
     u = eo(seg(t, wt(1, 'dollars') - .2, wt(1, 'dollars') + .3)); coin(CX, 470, 90, u); cross(CX, 470, 170, seg(t, wt(1, 'dollars') + .1, wt(1, 'dollars') + .5), RED, u)
     k2, a2 = pop(t, wt(1, 'time') - .1)
@@ -54,13 +54,13 @@ def s2(t):
             with at(1000, 360, k * 1.4): clock(1000, 360, 90, t * 1.5, a, WHITE, 1.0)
 def s3(t):
     livingroom(); couch(560); person(560, FLOOR - 70, 520, 'sit', 'you'); tv(1380, 440, 520, 1, .5 + .3 * math.sin(t * 9))
-    stack(300, FLOOR - 20, 24, 1.5, 1)
+    stack(300, FLOOR - 20, 18, 1.5, 1)
     for i in range(8):
         u = eo(seg(t, S(3) + 1.0 + .35 * i, S(3) + 2.2 + .35 * i)); x = lerp(300, 1380, u); y = lerp(FLOOR - 260, 420, u) - 220 * math.sin(u * math.pi)
         if 0 < u < .98: page(x, y, 1.0 - .3 * u, 1, u * 6)
     n = int(1095 * eo(seg(t, S(3) + 1.0, S(3) + 4.0))); text(f'{n:,}', 1380, 400, 150, GOLD, pop(t, wt(3, 'thousand') - .6)[1], outline=10, glow=True)
 def s4(t):
-    livingroom(); couch(1000, w=760); stack(280, FLOOR - 20, 18, 1.5, 1)
+    livingroom(); couch(1000, w=760); stack(280, FLOOR - 20, 16, 1.5, 1)
     for i in range(27):
         u = eo(seg(t, S(4) + .8 + .09 * i, S(4) + 1.4 + .09 * i)); x = lerp(280, 760 + (i % 9) * 55, u); y = lerp(FLOOR - 40 - i * 12, FLOOR - 190 - (i // 9) * 18, u) - 140 * math.sin(u * math.pi)
         if u > 0: page(x, y, .55, 1, (1 - u) * 2)

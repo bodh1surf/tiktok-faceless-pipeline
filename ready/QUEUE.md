@@ -73,3 +73,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 84 | bt04 | Twelve said no | Tue 29 Dec 2026 20:00 UK | Les (Instrumental Slowed) - aurelia & dopuu | SCHEDULED (AI off) | `ready/084-bt04-twelve-said-no/POST.md` |
 
 **Bolder test (rows 79-84), Studio notes 24 Dec:** all six scheduled 20:00 UK, AI off, Everyone. bt03 (26 Dec) and bt06 (28 Dec) are two days apart; bt05 and bt06 are the only vertical ones. bt01 (24 Dec) shared 20:00 with an older post, so it was deleted and redone at 23:00 UK (content check passed, last 35 s played with voice and music) (Studio cannot edit scheduled posts). Content check showed "Something went wrong. Try again later. Retry" on bt01 and bt03 after the editor save; bt05 showed "No issues found".
+| 85 | m78 | Mom kept the receipt | Wed 6 Jan 2027 17:00 (proposed) | Solas - Jamie Duffy (-20 dB) | READY (new look, approved) | `ready/085-m78-mom-kept-the-receipt/POST.md` |
+| 86 | m79 | The friend who never pays | Thu 7 Jan 2027 17:00 (proposed) | where am i supposed to go? - ridgeclub (-12 dB) | READY (new look, approved) | `ready/086-m79-friend-never-pays/POST.md` |

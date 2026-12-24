@@ -1,0 +1,160 @@
+[
+ {
+  "id": "m78-mom-kept-the-receipt",
+  "frame": "covers/stills/m78.png",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.62,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 1.5,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 85",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "SHE KEPT IT FOR 40 YEARS",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "THE",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "RECEIPT.",
+    "x": 40,
+    "y": 919,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 979,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "WHAT DID YOUR MOM GIVE UP?",
+    "x": 52,
+    "y": 1055,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m79-friend-never-pays",
+  "frame": "covers/stills/m79.png",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.62,
+   "px": 0.5,
+   "py": 0.97,
+   "h": 1.5,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 86",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "EIGHT YEARS OF NEXT TIME",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "NEVER",
+    "x": 40,
+    "y": 807,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "PAYS.",
+    "x": 40,
+    "y": 1130,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 1190,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "HE ALWAYS COMES",
+    "x": 52,
+    "y": 1266,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ }
+]

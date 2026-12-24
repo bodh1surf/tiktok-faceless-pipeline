@@ -1,5 +1,5 @@
 # POST bt04: Twelve said no  (NO. 84)
-Status: **READY**  ·  Target slot: **Tue 29 Dec 2026 20:00 UK**  ·  BOLDER TEST video (16:9, ~42 s), check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Tue 29 Dec 2026 20:00 UK**  ·  BOLDER TEST video (16:9, ~42 s), check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bolder-test/bt04-twelve-said-no.mp4` (PC: `C:\repo\tikok auto account\videos\bolder-test\bt04-twelve-said-no.mp4`) |

@@ -32,7 +32,7 @@ def gift(x, y, a=1.0, s=1.0):
 def moon(x, y, a=1.0, s=1.0):
     import math
     with at(x, y, s):
-        line([(x + 70 * math.cos(i / 12 * 6.283), y + 70 * math.sin(i / 12 * 6.283)) for i in range(13)], WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
+        line([(x + 70 * math.cos(i / 48 * 6.283), y + 70 * math.sin(i / 48 * 6.283)) for i in range(49)], WHITE, a, 8, close=True, fill=(WHITE, 0.25), glow=True)
 
 def old(x, h=380, a=1.0):
     pawn(x, FLOOR, h, 'you', a * 0.9)
@@ -51,7 +51,7 @@ def s1(t):
     for i in range(3):
         g = seg(t, tc + 0.2 * i, tc + 0.2 * i + 0.6)
         line([(620 + 200 * g, 480), (800 + 200 * g, 480)], BLUE_L, g * (1 - g) * 4 * 0.9 if g < 1 else 0.0, 8) if False else ring(1500, 440, 60 + 80 * g + 60 * i, t, tc + 0.2 * i)
-    pill('FEELS IT', 1500, 260, t, wt(1, 'feel'), 34, BLUE_L, glow=True)
+    pill('FEELS IT', 1500, 720, t, wt(1, 'feel'), 34, BLUE_L, glow=True)
 
 def s2(t):
     pawn(420, FLOOR, 300, 'you', 1)
@@ -129,7 +129,7 @@ def s9(t):
     xmark(1350, 500, 170, 120, seg(t, wt(9, 'never'), wt(9, 'never') + 0.5))
     k2, a2 = pop(t, wt(9, 'why'))
     old(1600, 400, a2)
-    with at(1600, 250, 1.4 * k2): text('?', 1600, 250, 100, RED, a2, 0.1, glow=True)
+    with at(1350, 290, 1.4 * k2): text('?', 1350, 290, 100, RED, a2, 0.1, glow=True)
 
 def s10(t):
     pawn(420, FLOOR, 300, 'you', 1)

@@ -41,9 +41,10 @@ def lamp(x, y, a=1.0, s=1.0):
         line([(x - 60, y - 60), (x + 60, y - 60), (x + 35, y - 130), (x - 35, y - 130)], BLUE_L, a, 6, close=True, fill=(BLUE_L, 0.4))
         line([(x, y - 60), (x, y + 80)], WHITE, a, 6); line([(x - 40, y + 80), (x + 40, y + 80)], WHITE, a, 8)
 
-def phonebig(x, y, a=1.0, s=1.0):
+def phonebig(x, y, a=1.0, s=1.0, lab='CALL'):
+    """lab = what the line is about; never leave CALL on a phone that isn't calling."""
     with at(x, y, s):
-        phone(x, y, 150, 280, a); text('CALL', x, y, 34, BLUE_L, a, 0.1)
+        phone(x, y, 150, 280, a); text(lab, x, y, fit(lab, 124, 34, 0.1), BLUE_L, a, 0.1)
 
 def s0(t):
     armchair(560); pawn(560, FLOOR - 70, 300, 'you', 1)
@@ -76,7 +77,7 @@ def s3(t):
     ring(560, FLOOR - 200, 260, t, S(3) + 0.1)
     k, a = pop(t, S(3) + 0.05)
     lamp(1000, 420, a, 1.5 * k)
-    stamp("THAT'S FINE", 1350, 380, t, S(3) + 0.1, BLUE_L, 56)
+    okay(1350, 380, t, S(3) + 0.1)
     bedbig(1400, FLOOR - 120, pop(t, tp - 0.2)[1], 1.0)
 
 def s4(t):
@@ -101,7 +102,7 @@ def s5(t):
     pill('STAY SAFE', 500, 720, t, tf - 0.1, 30, GREY)
     u = seg(t, tr - 0.2, tr + 0.8)
     line([(1000, FLOOR), (1700, FLOOR - 120 * u)], BLUE_L, u, 8)
-    pill('PEACE', 1400, 330, t, tr - 0.1, 34, BLUE_L, glow=True)
+    pill('PEACE', 1500, 250, t, tr - 0.1, 34, BLUE_L, glow=True)
     pawn(1100 + 400 * u, FLOOR - 30 * u, 280, 'you', u)
 
 def s6(t):

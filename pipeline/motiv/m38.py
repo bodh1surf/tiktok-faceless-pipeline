@@ -39,7 +39,7 @@ def s1(t):
 
 def s2(t):
     tm = wt(2, 'match')
-    stamp('MATCH', 960, 330, t, tm - 0.3, BLUE_L, 120)
+    stamp('MATCH', 810, 330, t, tm - 0.3, BLUE_L, 100)
     pawn(380, FLOOR, 300, 'you', 1)
     for i, x in enumerate((1250, 1550)):
         pawn(x, FLOOR, 240, 'grey', 0.95)

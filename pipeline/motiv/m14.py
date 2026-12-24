@@ -144,7 +144,7 @@ def s7(t):
 def calendar(x, y, label, a=1.0, rot=0.0):
     if a <= 0.01: return
     with at(x, y, 1, rot):
-        c = P.c; c.rectangle(x - 110, y - 80, 220, 160)
+        note_box(x, y, 220, 160); c = P.c; c.rectangle(x - 110, y - 80, 220, 160)
         if not P.glow: rgba((0.08, 0.08, 0.09), a); c.fill_preserve()
         rgba(WHITE, a); c.set_line_width(3); c.stroke()
         c.rectangle(x - 110, y - 80, 220, 40); rgba(BLUE, 0.8 * a); c.fill()

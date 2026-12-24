@@ -42,7 +42,7 @@ def s2(t):
     k, a = pop(t, S(2) + 0.05)
     bedbig(1000, 520, a, 1.5 * k)
     k2, a2 = pop(t, wt(2, 'phone'))
-    phonebig(1550, 440, a2, 1.4 * k2)
+    phonebig(1550, 440, a2, 1.4 * k2, '99+')
 
 def s3(t):
     pawn(300, FLOOR, 270, 'grey', 1)
@@ -88,7 +88,7 @@ def s7(t):
     tw = wt(7, 'water'); tg = wt(7, 'goal')
     pawn(300, FLOOR, 280, 'you', 1)
     k, a = pop(t, S(7) + 0.05)
-    phonebig(700, 440, a, 1.1 * k)
+    phonebig(700, 440, a, 1.1 * k, '99+')
     xmark(700, 440, 120, 190, seg(t, S(7) + 0.4, S(7) + 0.9))
     k2, a2 = pop(t, tw)
     glass(1150, 460, a2, 1.8 * k2)
@@ -135,7 +135,7 @@ def s12(t):
     k, a = pop(t, S(12) + 0.05)
     bedbig(950, 520, a, 1.5 * k)
     k2, a2 = pop(t, wt(12, 'phone'))
-    phonebig(1650, 440, a2, 1.2 * k2)
+    phonebig(1650, 440, a2, 1.2 * k2, 'ALARM')
     line([(1250, 500), (1450, 500)], BLUE_L, a2, 10); line([(1410, 460), (1460, 500), (1410, 540)], BLUE_L, a2, 10)
 
 def s13(t):

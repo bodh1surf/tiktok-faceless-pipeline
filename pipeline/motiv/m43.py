@@ -29,7 +29,7 @@ def s0(t):
 def s1(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(1) + 0.05)
-    phonebig(1000, 440, a, 1.5 * k)
+    phonebig(1000, 440, a, 1.5 * k, '0.5%')
     k2, a2 = pop(t, wt(1, 'rate'))
     with at(1550, 440, 1.5 * k2): text('RATE?', 1550, 440, 80, BLUE_L, a2, 0.12, glow=True)
     ring(1550, 440, 220, t, wt(1, 'rate'))
@@ -70,9 +70,9 @@ def s6(t):
     pawn(300, FLOOR, 270, 'you', 1)
     k, a = pop(t, S(6) + 0.05)
     laptopbig(750, 440, a, 2.0 * min(k, 1.0))
-    jar2(1350, 430, 1.0, a, 1.1 * k, BLUE_L, '$10,000')
+    jar2(1290, 430, 1.0, a, 1.1 * k, BLUE_L, '$10,000')
     k2, a2 = pop(t, wt(6, 'four'))
-    with at(1600, 440, 1.8 * k2): text('4%', 1600, 440, 130, BLUE_L, a2, 0.1, glow=True)
+    with at(1610, 440, 1.3 * k2): text('4%', 1610, 440, 130, BLUE_L, a2, 0.1, glow=True)
     pill('ONLINE SAVINGS', 1600, 640, t, wt(6, 'online'), 30, BLUE_L, glow=True)
 
 def s7(t):
@@ -135,7 +135,7 @@ def s13(t):
 def s14(t):
     pawn(420, FLOOR, 320, 'you', 1)
     k, a = pop(t, S(14) + 0.05)
-    phonebig(900, 440, a, 1.4 * k)
+    phonebig(900, 440, a, 1.4 * k, 'RATES')
     k2, a2 = pop(t, wt(14, 'compare'))
     laptopbig(1450, 440, a2, 1.4 * k2)
     pill('COMPARE', 1180, 720, t, wt(14, 'compare'), 32, BLUE_L, glow=True)

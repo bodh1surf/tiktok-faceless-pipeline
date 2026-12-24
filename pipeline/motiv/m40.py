@@ -46,7 +46,7 @@ def s2(t):
         r = 40 + 330 * u
         x = 1250 + r * math.cos(ang); y = 380 + r * 0.7 * math.sin(ang)
         line([(x, y), (x + 14, y + 8)], [WHITE, BLUE_L, GREY][i % 3], a, 8)
-    stamp("THAT'S FINE", 1250, 300, t, tf - 0.2, BLUE_L, 44)
+    okay(1250, 300, t, tf - 0.2)
 
 def s3(t):
     tb = wt(3, 'real')

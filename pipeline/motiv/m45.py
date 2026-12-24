@@ -37,7 +37,7 @@ def s2(t):
     pawn(560, FLOOR, 300, 'you', 1)
     for x in (1000, 1250, 1500): pawn(x, FLOOR, 260, 'grey', 0.95)
     ring(1250, FLOOR - 130, 380, t, S(2) + 0.1)
-    stamp("THAT'S FINE", 1250, 270, t, tf - 0.1, BLUE_L, 58)
+    okay(1250, 270, t, tf - 0.1)
     for x in (1000, 1250, 1500): text('♥', x, FLOOR - 300, 36, BLUE_L, 0.9, 0.05)
 
 def s3(t):

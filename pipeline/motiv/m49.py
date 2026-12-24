@@ -18,7 +18,7 @@ def member(x, y, a=1.0, s=1.0, col=BLUE_L):
     with at(x, y, s):
         card(x, y, 300, 190, a)
         line([(x - 110, y - 50), (x - 20, y - 50)], col, a, 8); line([(x - 110, y), (x + 60, y)], GREY, a, 6); line([(x - 110, y + 40), (x + 20, y + 40)], GREY, a, 6)
-        line([(x + 60 + 30 * math.cos(i / 10 * 6.283), y - 55 + 30 * math.sin(i / 10 * 6.283)) for i in range(11)], col, a, 6, close=True)
+        line([(x + 60 + 30 * math.cos(i / 48 * 6.283), y - 55 + 30 * math.sin(i / 48 * 6.283)) for i in range(49)], col, a, 6, close=True)
 
 def door(x, y, a=1.0, s=1.0):
     with at(x, y, s):
@@ -144,7 +144,7 @@ def s13(t):
 def s14(t):
     pawn(420, FLOOR, 300, 'you', 1)
     k, a = pop(t, S(14) + 0.05)
-    phonebig(1000, 440, a, 1.5 * k)
+    phonebig(1000, 440, a, 1.5 * k, 'BANK')
     k2, a2 = pop(t, wt(14, 'cancel'))
     xmark(1500, 440, 130, 130, seg(t, wt(14, 'cancel'), wt(14, 'cancel') + 0.5))
     member(1500, 440, a2 * 0.7, 1.0)

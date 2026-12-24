@@ -80,7 +80,7 @@ def s5(t):
     tf = wt(5, 'fine')
     pawn(380, FLOOR, 300, 'you', 1)
     cup(980, 480, 1.0, 1.5, True, True, t)
-    stamp("THAT'S FINE", 1500, 360, t, tf - 0.1, BLUE_L, 56)
+    okay(1500, 360, t, tf - 0.1)
 
 def s6(t):
     ti = wt(6, 'invests') if False else wt(6, 'imagine')
@@ -154,7 +154,7 @@ def s12(t):
         u = seg(t, S(12) + 0.2 * i, S(12) + 0.2 * i + 0.8)
         coin(700 + 70 * (i % 6) + 40 * u * 0, 600 - 300 * (u > 0) * (1 - u) - 80 * (i // 6), 1.0, 0.7)
     jar2(1450, 440, 0.15 + 0.8 * seg(t, S(12), E(12) - 0.3), 1.0, 1.1)
-    pill('SMALL DAILY THINGS', 900, 250, t, S(12) + 0.1, 30, WHITE)
+    pill('SMALL DAILY THINGS', 875, 730, t, S(12) + 0.1, 30, WHITE)
 
 def s13(t):
     tp = wt(13, 'pick')

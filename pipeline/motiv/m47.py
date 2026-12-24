@@ -65,7 +65,7 @@ def s4(t):
     shelf(1100, 520, 0, 1.0, 700)
     k, a = pop(t, S(4) + 0.05)
     with at(1100, 400, 1.6 * k): text('0', 1100, 400, 140, GREY, a, 0.05)
-    stamp("THAT'S FINE", 1550, 300, t, tf - 0.1, BLUE_L, 52)
+    okay(1550, 300, t, tf - 0.1)
     pill('EVERYBODY STARTS AT ZERO', 1100, 650, t, tz - 0.2, 28, WHITE)
 
 def s5(t):

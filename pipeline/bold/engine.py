@@ -17,7 +17,7 @@ def build_caps(cfg, words):
         for ch in l['caps'].split('|'):
             items = []
             for tk in ch.split():
-                key = tk.startswith('*') or tk.endswith('*'); tk = tk.strip('*'); n = 1
+                key = '*' in tk; tk = tk.replace('*', ''); n = 1
                 if '=' in tk: tk, n = tk.rsplit('=', 1); n = int(n)
                 items.append((tk.replace('_', ' ').rstrip(',:;') if '$' not in tk else tk, key, n))
             chunks.append(items)

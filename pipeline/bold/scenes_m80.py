@@ -54,13 +54,13 @@ def s2(t):
             with at(1000, 360, k * 1.4): clock(1000, 360, 90, t * 1.5, a, WHITE, 1.0)
 def s3(t):
     livingroom(); couch(560); person(560, FLOOR - 70, 520, 'sit', 'you'); tv(1380, 440, 520, 1, .5 + .3 * math.sin(t * 9))
-    stack(300, FLOOR - 20, 14, 1.0, 1)
+    stack(300, FLOOR - 20, 24, 1.5, 1)
     for i in range(8):
         u = eo(seg(t, S(3) + 1.0 + .35 * i, S(3) + 2.2 + .35 * i)); x = lerp(300, 1380, u); y = lerp(FLOOR - 260, 420, u) - 220 * math.sin(u * math.pi)
         if 0 < u < .98: page(x, y, 1.0 - .3 * u, 1, u * 6)
     n = int(1095 * eo(seg(t, S(3) + 1.0, S(3) + 4.0))); text(f'{n:,}', 1380, 400, 150, GOLD, pop(t, wt(3, 'thousand') - .6)[1], outline=10, glow=True)
 def s4(t):
-    livingroom(); couch(1000, w=760); stack(280, FLOOR - 20, 8, 1.1, 1)
+    livingroom(); couch(1000, w=760); stack(280, FLOOR - 20, 18, 1.5, 1)
     for i in range(27):
         u = eo(seg(t, S(4) + .8 + .09 * i, S(4) + 1.4 + .09 * i)); x = lerp(280, 760 + (i % 9) * 55, u); y = lerp(FLOOR - 40 - i * 12, FLOOR - 190 - (i // 9) * 18, u) - 140 * math.sin(u * math.pi)
         if u > 0: page(x, y, .55, 1, (1 - u) * 2)
@@ -100,11 +100,16 @@ def s9(t):
         if 0 < u < .97: page(x, y, .8, 1, (1 - u) * 5)
     text('-1', 1000, 380, 190, ACC, pop(t, wt(9, 'cut') + .2)[1], outline=12, glow=True)
 def s10(t):
-    street(); p = eio(seg(t, S(10), S(10) + 3.0)); x = lerp(520, 1100, p) + 20 * math.sin(t * 2)
+    livingroom(); couch(1350, w=700); person(1350, FLOOR - 70, 520, 'sit', 'white', face=-1); tv(1000, 380, 380, 1, .4 + .3 * math.sin(t * 8))
+    person(330, FLOOR + 40, 560, 'phone', 'you')
+    u = eo(seg(t, wt(10, 'send') + .1, wt(10, 'send') + 1.6)); k, a = pop(t, wt(10, 'send') - .1)
+    with at(lerp(560, 1150, u), lerp(500, 560, u) - 160 * math.sin(u * math.pi), k * 1.6): envelope(lerp(560, 1150, u), lerp(500, 560, u) - 160 * math.sin(u * math.pi), 230, a, GOLD, u)
+def s11(t):
+    street(); p = eio(seg(t, S(11), S(11) + 3.0)); x = lerp(520, 1100, p) + 20 * math.sin(t * 2)
     car(x, FLOOR - 40, 1.7, 1)
     for i in range(3):
-        k, a = pop(t, S(10) + .5 + .3 * i)
+        k, a = pop(t, S(11) + .5 + .3 * i)
         page(x + 60 + 10 * i, FLOOR - 180 + 12 * i, .45, a, .2 * i)
     for j, c in enumerate((1500, 1720)): car(c, FLOOR - 40, 1.2, .55)
     stage_glow(1900, TOP + 60, 500, GOLD, .25)
-SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10]
+SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11]

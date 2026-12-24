@@ -87,6 +87,12 @@
    "picture": "nine pages fly back from the TV to the stack"
   },
   {
+   "text": "Send this to the friend who says, I watch more than I work.",
+   "caps": "SEND THIS TO THE|FRIEND WHO SAYS,|I *WATCH* MORE THAN I WORK.",
+   "gap": 0.3,
+   "picture": "YOU sends an envelope to a friend slumped on the couch with a remote"
+  },
+  {
    "text": "Next in The Real Price: your commute.",
    "caps": "NEXT IN THE REAL|PRICE: YOUR *COMMUTE*.",
    "gap": 0.15,

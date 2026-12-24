@@ -1,0 +1,401 @@
+[
+ {
+  "id": "bt01-ten-years-costs-this",
+  "frame": "covers/stills/bt01.png",
+  "crop": {
+   "fx": 0.42,
+   "fy": 0.66,
+   "px": 0.5,
+   "py": 0.8,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 79",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "STARTING 10 YEARS LATE COSTS",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "~$420K",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "35 TO 65. SAME $300 A MONTH.",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "bt05-twenty-minutes-three-weeks",
+  "frame": "covers/stills/bt05.png",
+  "crop": {
+   "fx": 0.75,
+   "fy": 0.75,
+   "px": 0.5,
+   "py": 0.9,
+   "h": 0.8,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 80",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "20 MINUTES A DAY IS",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "3 WEEKS.",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 777,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "OF WORK EVERY YEAR.",
+    "x": 52,
+    "y": 827,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "bt03-sanders-sixties",
+  "frame": "covers/stills/bt03.png",
+  "crop": {
+   "fx": 0.35,
+   "fy": 0.66,
+   "px": 0.5,
+   "py": 0.85,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 81",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "COLONEL SANDERS STARTED IN HIS",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "SIXTIES.",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 777,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "IT'S NOT TOO LATE.",
+    "x": 52,
+    "y": 827,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "bt02-one-percent-costs-this",
+  "frame": "covers/stills/bt02.png",
+  "crop": {
+   "fx": 0.58,
+   "fy": 0.66,
+   "px": 0.5,
+   "py": 0.8,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 82",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "ONE PERCENT IN FEES COSTS",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "$107K.",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 827,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "FEES EAT YOUR RETURNS.",
+    "x": 52,
+    "y": 877,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "bt06-four-thousand-weeks",
+  "frame": "covers/stills/bt06.png",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.7,
+   "px": 0.5,
+   "py": 0.85,
+   "h": 0.8,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 83",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "A LONG LIFE IS ONLY",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "4,160",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "WEEKS.",
+    "x": 40,
+    "y": 1036,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 1096,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "HOW WILL YOU SPEND YOURS?",
+    "x": 52,
+    "y": 1146,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ },
+ {
+  "id": "bt04-twelve-said-no",
+  "frame": "covers/stills/bt04.png",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.66,
+   "px": 0.5,
+   "py": 0.8,
+   "h": 1.0,
+   "grey": true,
+   "dim": 0.25
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 330,
+  "fade_bottom": 1600,
+  "items": [
+   {
+    "text": "NO. 84",
+    "x": 64,
+    "y": 300,
+    "size": 24,
+    "track": 6,
+    "col": "green"
+   },
+   {
+    "text": "J.K. ROWLING WAS REJECTED",
+    "x": 52,
+    "y": 500,
+    "size": 28,
+    "track": 5,
+    "col": "white",
+    "fit": 980
+   },
+   {
+    "text": "12 TIMES.",
+    "x": 40,
+    "y": 700,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 252,
+    "y": 760,
+    "col": "green",
+    "a": 1
+   },
+   {
+    "text": "THEN CAME HARRY POTTER.",
+    "x": 52,
+    "y": 810,
+    "size": 24,
+    "track": 3,
+    "col": "grey",
+    "fit": 980
+   }
+  ]
+ }
+]

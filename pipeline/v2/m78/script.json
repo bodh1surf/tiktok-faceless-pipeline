@@ -1,10 +1,10 @@
 {
  "id": "m78",
- "title": "Mum kept the receipt",
+ "title": "Mom kept the receipt",
  "series": "People You Know",
  "part": 1,
  "hooks": [
-  "Mum kept the receipt for forty years.",
+  "Mom kept the receipt for forty years.",
   "My dad never missed a bus. He missed every birthday.",
   "Grandad's hands shook. His writing never did.",
   "The quiet one in class now signs the cheques.",
@@ -26,14 +26,14 @@
  "facts": "Story told in first person; no statistics. Nine dollars ninety-five is the story's invented price.",
  "lines": [
   {
-   "text": "Mum kept one receipt for forty years.",
-   "caps": "MUM KEPT ONE *RECEIPT*|FOR FORTY YEARS.",
+   "text": "Mom kept one receipt for forty years.",
+   "caps": "MOM KEPT ONE *RECEIPT*|FOR FORTY YEARS.",
    "gap": 0.3,
    "picture": "frame 0: kitchen, cyan YOU holds a yellowed receipt, giant 40 YEARS, ? ring; pop 0.4 s receipt glows, 1.2 s ring"
   },
   {
-   "text": "I found it in a biscuit tin, under the spare keys.",
-   "caps": "I FOUND IT IN|A BISCUIT *TIN*,|UNDER THE SPARE KEYS.",
+   "text": "I found it in a cookie tin, under the spare keys.",
+   "caps": "I FOUND IT IN|A COOKIE *TIN*,|UNDER THE SPARE KEYS.",
    "gap": 0.3,
    "picture": "YOU opens a tin on the kitchen table, keys inside"
   },
@@ -47,13 +47,13 @@
    "text": "My first pair. I was four. She worked two jobs back then.",
    "caps": "MY FIRST PAIR.|I WAS *FOUR*.|SHE WORKED TWO JOBS|BACK THEN.",
    "gap": 0.3,
-   "picture": "mum walks out a door with two work badges"
+   "picture": "mom walks out a door with two work badges"
   },
   {
    "text": "She never told me what they cost. She just wiped them clean every night.",
    "caps": "SHE NEVER TOLD ME|WHAT THEY COST.|SHE JUST *WIPED* THEM|CLEAN EVERY NIGHT.",
    "gap": 0.3,
-   "picture": "mum kneels in the hallway wiping little shoes"
+   "picture": "mom kneels in the hallway wiping little shoes"
   },
   {
    "text": "Forty years of moving house, and the receipt came with her every time.",
@@ -65,26 +65,26 @@
    "text": "I asked why she kept it. She laughed.",
    "caps": "I ASKED WHY SHE|KEPT IT.|SHE *LAUGHED*.",
    "gap": 0.3,
-   "picture": "YOU leans over the table, mum laughs"
+   "picture": "YOU leans over the table, mom laughs"
   },
   {
    "text": "She said, that was the day I knew I could do it.",
    "caps": "SHE SAID,|THAT WAS THE DAY|I KNEW I *COULD*|DO IT.",
    "gap": 0.3,
-   "picture": "mum points at the shoes, a green tick pops"
+   "picture": "mom points at the shoes, a green tick pops"
   },
   {
    "text": "Parents keep the receipts of what they gave up.",
    "caps": "PARENTS KEEP THE *RECEIPTS*|OF WHAT THEY GAVE UP.",
    "gap": 0.55,
-   "picture": "mum holds the receipt over her heart, a small gold glow",
+   "picture": "mom holds the receipt over her heart, a small gold glow",
    "punch": true
   },
   {
    "text": "Ask yours what they remember buying you. Then listen.",
    "caps": "ASK YOURS WHAT THEY|REMEMBER BUYING YOU.|THEN *LISTEN*.",
    "gap": 0.3,
-   "picture": "YOU on a phone call, mum's face on screen"
+   "picture": "YOU on a phone call, mom's face on screen"
   },
   {
    "text": "Next in People You Know: the friend who never pays.",

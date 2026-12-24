@@ -29,68 +29,68 @@
    "text": "Your TV costs twenty-seven work weeks.",
    "caps": "YOUR TV COSTS *TWENTY-SEVEN*|WORK WEEKS.",
    "gap": 0.3,
-   "picture": "frame 0: living room, cyan YOU on a sofa, giant 27 WEEKS above the TV, ? ring; pop 0.4 s number, 1.2 s ring"
+   "picture": "frame 0: living room, cyan YOU slumped on a big couch, a towering stack of calendar weeks beside it, giant 27 WEEKS on the TV, ? ring; pop 0.4 s stack, 1.2 s ring"
   },
   {
    "text": "Not dollars. Time. Let's count it together.",
    "caps": "NOT DOLLARS.|*TIME*.|LET'S COUNT IT TOGETHER.",
    "gap": 0.3,
-   "picture": "a calendar of fifty-two tiles flips over, all green"
+   "picture": "a stack of calendar week pages stands next to the couch"
   },
   {
    "text": "Say three hours a day on the couch. Maybe less. Maybe more.",
    "caps": "SAY THREE HOURS A|DAY ON THE *COUCH*.|MAYBE LESS.|MAYBE MORE.",
    "gap": 0.3,
-   "picture": "clock hands spin three hours beside the sofa"
+   "picture": "YOU sits on the couch, the TV flickers, evening light goes dark through the window"
   },
   {
    "text": "Three hours, every day. That's one thousand ninety-five hours a year.",
    "caps": "THREE HOURS,|EVERY DAY.|THAT'S ONE *THOUSAND* NINETY-FIVE|HOURS A YEAR.",
    "gap": 0.3,
-   "picture": "counter rolls up to 1,095 on the TV screen"
+   "picture": "calendar pages peel off the stack and fly into the TV, counter reads 1,095"
   },
   {
    "text": "A work week is forty hours. So that's twenty-seven weeks of full-time work.",
    "caps": "A WORK WEEK IS|*FORTY* HOURS.|SO THAT'S TWENTY-SEVEN WEEKS|OF FULL-TIME WORK.",
    "gap": 0.3,
-   "picture": "tiles flip grey one by one, 27 of 52"
+   "picture": "twenty-seven pages slide from the stack onto the couch cushions"
   },
   {
    "text": "More than half a year, spent sitting down.",
    "caps": "MORE THAN *HALF* A YEAR,|SPENT SITTING DOWN.",
    "gap": 0.3,
-   "picture": "over half the calendar is grey, YOU slumped on the sofa"
+   "picture": "the couch sinks under a pile of more than half the stack, YOU slumped on top"
   },
   {
    "text": "Twenty-seven weeks could teach you a language. Or build a small business.",
    "caps": "TWENTY-SEVEN WEEKS COULD TEACH|YOU A *LANGUAGE*.|OR BUILD A SMALL BUSINESS.",
    "gap": 0.3,
-   "picture": "the grey tiles turn to a book, a laptop, a shop front"
+   "picture": "pages from the couch pile turn into a book, a laptop and a shop front"
   },
   {
    "text": "I'm not saying throw the TV out. I'm saying know the price.",
    "caps": "I'M NOT SAYING THROW|THE TV OUT.|I'M SAYING KNOW THE *PRICE*.",
    "gap": 0.3,
-   "picture": "a price tag on the remote reads WEEKS"
+   "picture": "price tag hangs on the remote: WEEKS"
   },
   {
    "text": "You don't pay for TV in dollars. You pay in weeks.",
    "caps": "YOU DON'T PAY FOR|TV IN DOLLARS.|YOU PAY IN *WEEKS*.",
    "gap": 0.55,
-   "picture": "a till rings up 27 WEEKS and YOU hands over a clock",
+   "picture": "a till rings up 27 WEEKS, YOU hands over a thick stack of pages",
    "punch": true
   },
   {
    "text": "Cut one hour a day, and you get nine weeks back every year.",
    "caps": "CUT ONE HOUR A DAY,|AND YOU GET *NINE*|WEEKS BACK EVERY YEAR.",
    "gap": 0.3,
-   "picture": "nine grey tiles flip back to green"
+   "picture": "nine pages fly back from the TV to the stack"
   },
   {
    "text": "Next in The Real Price: your commute.",
    "caps": "NEXT IN THE REAL|PRICE: YOUR *COMMUTE*.",
    "gap": 0.15,
-   "picture": "a car in traffic at dawn, clock ticks"
+   "picture": "a car stuck in traffic at dawn, calendar pages in the passenger seat"
   }
  ]
 }

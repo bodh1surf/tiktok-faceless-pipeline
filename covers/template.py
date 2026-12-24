@@ -1,4 +1,5 @@
 """THE cover template (owner 2026-12-06): one look on every video so the grid reads as one series.
+SINCE 24 DEC: new covers use entry2() via covers/new_covers.py. The list below is history; its PNGs stay as they are.
 Greyscale film still from the video + giant white mono hero (number or 1-2 words) + one emerald rule,
 small mono label above, small mono sub below, "NO. NN" series mark top-left. Only text/number/still change.
 No pills, no rounded shapes. Edit VIDEOS, then: python covers/template.py  (writes covers_template.json + out/<id>.png)"""
@@ -18,6 +19,16 @@ def entry(n, vid, still, crop, label, hero, sub, dim=.25):
     items.append({"text": sub, "x": 52, "y": round(y + 50), "size": 24, "track": 3, "col": "grey", "fit": 980})
     return {"id": vid, "frame": f"covers/stills/{still}", "crop": dict(crop, grey=True, dim=dim), "accent": G,
             "fade_top": 330, "fade_bottom": 1600, "items": items}
+
+def entry2(n, vid, still, crop, label, hero, sub, dim=.12):
+    """Covers from 24 Dec 2026 (audit changes 47-50): the video's own colours, its main OBJECT in the still (not just a figure), text you can
+    read at grid size (nothing under 40 px), giant word kept. label <= 26 characters, sub <= 30, or they shrink: check() refuses that."""
+    e = entry(n, vid, still, crop, label, hero, sub, dim); e["crop"]["grey"] = False; e["jpg"] = True
+    lab, small = e["items"][1], e["items"][-1]; e["items"][0].update(size=42, track=4, x=52, y=290); lab.update(size=58, track=1, weight="xbold", y=488); small.update(size=48, track=0, weight="xbold", col="white", y=small["y"] + 26)
+    e["items"][-2].update(x1=400, w=8); e.update(fade_top=200, fade_bottom=None, vig=.3)
+    for t, lim in ((label, 26), (sub, 30)):
+        if len(t) > lim: raise SystemExit(f'{vid}: "{t}" is {len(t)} characters, limit {lim} (it would be too small to read)')
+    return e
 
 VIDEOS = [  # posting order = series number
  ("o01-credit-card-trap", "o01.png", {"fx": .193, "fy": .82, "px": .62, "py": .9, "h": .95}, "A $5,000 CARD BILL REALLY COSTS", ["$13.7K"], "22% APR, PAYING $100 A MONTH"),

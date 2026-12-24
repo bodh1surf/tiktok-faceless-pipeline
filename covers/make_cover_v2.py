@@ -103,7 +103,7 @@ def tag(ctx, t):
 
 def hline(ctx, l):
     ctx.move_to(l["x0"], l["y"]); ctx.line_to(l["x1"], l["y"])
-    ctx.set_source_rgba(*COLS[l.get("col", "grey")], l.get("a", 0.6)); ctx.set_line_width(1.5); ctx.stroke()
+    ctx.set_source_rgba(*COLS[l.get("col", "grey")], l.get("a", 0.6)); ctx.set_line_width(l.get("w", 1.5)); ctx.stroke()
 
 
 def finish(img, grain=7, vig=0.55, seed=11, fade_bottom=None, fade_top=None):
@@ -134,9 +134,10 @@ def make(c):
     rgb, al = ov[..., [2, 1, 0]], ov[..., 3:4] / 255.0
     base = np.asarray(bg, np.float32)
     out = base * (1 - al) + rgb  # premultiplied over
-    img = finish(Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)), c.get("grain", 7), fade_bottom=c.get("fade_bottom"), fade_top=c.get("fade_top"))
-    path = os.path.join(HERE, "out", c["id"] + ".png")
-    img.save(path)
+    img = finish(Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)), c.get("grain", 7), fade_bottom=c.get("fade_bottom"), fade_top=c.get("fade_top"), vig=c.get("vig", 0.55))
+    # new covers are JPG (~10x smaller than PNG, TikTok re-compresses anyway); ids that already have a PNG in a POST.md keep it
+    png = os.path.join(HERE, "out", c["id"] + ".png"); path = png if os.path.exists(png) and not c.get("jpg") else png[:-4] + ".jpg"
+    img.save(path, **({} if path == png else {"quality": 92, "subsampling": 0}))
     return path
 
 

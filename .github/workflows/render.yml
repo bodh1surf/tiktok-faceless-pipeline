@@ -1,0 +1,54 @@
+name: render
+# Renders finished scenes on GitHub's free machines, several videos at once, runs every automatic check and hands back the <10 MB upload copies.
+# Run: Actions -> render -> Run workflow, ids "bt07 bt08". Each id needs pipeline/v2/<id>/ (script.json, voice.wav, timing.json, words.json) + a scenes file.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "space-separated ids", required: true }
+      kind: { description: "growth or money (length rule)", required: false, default: growth }
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { ids: "${{ steps.p.outputs.ids }}" }
+    steps:
+      - id: p
+        env: { IDS: "${{ inputs.ids }}" }
+        run: |
+          for i in $IDS; do [[ "$i" =~ ^[a-z]+[0-9]+[a-z]?$ ]] || { echo "bad id: $i"; exit 1; }; done
+          echo "ids=$(jq -cn --arg s "$IDS" '$s | split(" ") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { id: "${{ fromJSON(needs.plan.outputs.ids) }}" }
+    env: { ID: "${{ matrix.id }}", KIND: "${{ inputs.kind }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            pipeline
+            tools
+            reviews/tools
+            covers/fonts
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: bash tools/setup.sh
+      - name: Layout check (seconds, before the slow part)
+        run: python3 tools/layoutcheck.py "$ID"
+      - name: Render
+        run: |
+          python3 -c "import json;exit('sfx' not in json.load(open('pipeline/v2/$ID/script.json')))" && python3 tools/sfx.py mix "pipeline/v2/$ID" || true
+          if [ -f "pipeline/bold/scenes_$ID.py" ]; then cd pipeline/bold; python3 engine.py "../v2/$ID" "scenes_$ID"; else cd pipeline/motiv; python3 engine.py "../v2/$ID" "$ID"; fi
+      - name: Upload copy + checks
+        run: |
+          mkdir -p out; bash pipeline/bold/upload.sh "pipeline/v2/$ID" "out/$ID.mp4"
+          bash tools/selfcheck.sh "out/$ID.mp4" "pipeline/v2/$ID/words.json" "$KIND" | tee "out/$ID-checks.txt"
+          python3 tools/phonesheet.py "out/$ID.mp4" "out/$ID-phone.jpg"
+          { echo "### $ID"; echo '```'; cat "out/$ID-checks.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ matrix.id }}", path: out, retention-days: 14 }

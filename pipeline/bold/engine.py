@@ -102,7 +102,7 @@ def main():
         return
     from multiprocessing import Pool
     n = int(total * FPS); out = f'{vdir}/out.mp4'
-    ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', f'{vdir}/voice.wav',
+    ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', f'{vdir}/voice_sfx.wav' if os.path.exists(f'{vdir}/voice_sfx.wav') else f'{vdir}/voice.wav',
         '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,apad', '-c:v', 'libx264', '-preset', os.environ.get('VM_PRESET', 'medium'), '-crf', '17', '-pix_fmt', 'yuv420p',
         '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     with Pool(int(os.environ.get('JOBS', os.cpu_count())), _init, (vdir, mod)) as pool:

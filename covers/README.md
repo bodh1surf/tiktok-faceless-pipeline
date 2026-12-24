@@ -1,5 +1,7 @@
 # Covers (Cover Designer)
 
+> **CURRENT (24 Dec 2026):** new covers = `new_covers.py` (uses `entry2()` in `template.py`): the video's own colours, its main object big in the still, giant white word, no text under 40 px, saved as JPG. The older sections below are history; covers already made are left alone.
+
 Cover images (1080x1920) so the TikTok profile grid reads as a series. Rules come from `research/covers/README.md`.
 
 ## Current style (v2, 2026-12-05)

@@ -190,3 +190,7 @@ Bolder test r2 (24 Dec): bt01 7.5 D, bt02 7.5 D, bt03 7.0 D, bt04 7.5 D, bt05 7.
 Bolder test r3 (24 Dec): bt03 8.5 APPROVED; bt01 8.0 D, bt02 8.0 D, bt04 7.5 D, bt05 7.5 D, bt06 8.0 D - bolder-test/REVIEW-r3.md
 
 Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approved r3) - bolder-test/REVIEW-r4.md
+
+| m78 mom-kept-receipt | 1 | DENIED | 8 (2 2 1 2 1) | motiv/m78.md |
+| m79 friend-never-pays | 1 | DENIED | 8 (2 2 1 2 1) | motiv/m79.md |
+| m80 tv-27-weeks | 1 | DENIED | 6 (2 1 1 1 1) | motiv/m80.md |

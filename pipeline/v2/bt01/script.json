@@ -17,7 +17,7 @@
   {
    "text": "Ten years costs four hundred twenty thousand dollars.",
    "picture": "BIG CHART frame 0: two rising curves, YOU at the top of the tall one, a $420,000 gap bracket pops by 0.4 s, ? ring by 1.2 s",
-   "caps": "TEN YEARS COSTS|*$420,000=5*",
+   "caps": "TEN YEARS COSTS|*~$420,000=5*",
    "gap": 0.22
   },
   {

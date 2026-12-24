@@ -1,5 +1,5 @@
 # POST bt03: Sanders started in his sixties  (NO. 81)
-Status: **READY**  ·  Target slot: **Sat 26 Dec 2026 20:00 UK**  ·  BOLDER TEST video (16:9, ~49 s), check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sat 26 Dec 2026 20:00 UK**  ·  BOLDER TEST video (16:9, ~49 s), check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bolder-test/bt03-sanders-started-in-his-sixties.mp4` (PC: `C:\repo\tikok auto account\videos\bolder-test\bt03-sanders-started-in-his-sixties.mp4`) |

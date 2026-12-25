@@ -111,6 +111,13 @@ def tin(x, y, w, a=1.0, openp=0.0, inside='receipt'):
         else: oval(0, -.36, .48, .075, None, a, (.80, .70, .38), .014)
     if openp >= .15:
         with _u(x + w * .30 * openp, y - w * (.36 + .34 * openp), w, .45 * openp): oval(0, 0, .50, .085, (.20, .37, .66), a, (.80, .70, .38), .014)
+def bill(x, y, w, a=1.0, total='$38', rot=0.0):
+    """short restaurant bill standing on y, 1.25 w tall: the total is readable on a phone from w = 180."""
+    with _u(x, y, w, rot):
+        shape([('M', -.5, -1.25), ('L', .5, -1.25), ('L', .5, -.05)] + [('L', .5 - .1 * (i + 1), 0 if i % 2 == 0 else -.06) for i in range(9)] + [('L', -.5, -.05)], CREAM, a, (.70, .66, .55), .015)
+        for i, l in enumerate((.70, .48)): shape([('M', -.36, -1.05 + .17 * i), ('L', -.36 + l, -1.05 + .17 * i)], None, a, (.36, .33, .27), .05, False)
+    with at(x, y, 1, rot): text(total, x, y - w * .42, fit(total, w * .84, w * .52), (.16, .13, .08), a)
+@place
 def receipt(x, y, w, a=1.0, total='$9.95', rot=0.0):
     """long till receipt, top-middle at (x, y - 1.9 w): stands on y."""
     shadow(x, y, w * 1.1, a * (rot == 0))
@@ -166,7 +173,7 @@ def cal_page(x, y, w, a=1.0, rot=0.0, top='WEEK', big=''):
     """one calendar page centred on (x, y)."""
     with at(x, y, 1, rot):
         box(x, y, w, w * .86, (.75, .75, .73), a, max(3, w * .025), (.96, .96, .93), w * .05); frect(x - w * .5, y - w * .43, w, w * .24, w * .05, RED, a)
-        if w > 90: text(top, x, y - w * .31, w * .15, WHITE, a)
+        if w > 90: text(top, x, y - w * .31, fit(top, w * .8, w * .21), WHITE, a)
         if big: text(big, x, y + w * .13, fit(big, w * .8, w * .50), INK, a)
 def cal_stack(x, y, w, n, a=1.0, top='WEEK', big=''):
     """n pages piled up from y; top one shows the text."""
@@ -206,7 +213,7 @@ def building(x, y, w, floors=6, a=1.0, col=(.20, .27, .38), name=''):
         for c in range(4): r = random.Random(f * 9 + c).random(); frect(x - w * .42 + c * w * .22, y - h + w * .09 + f * w * .20, w * .16, w * .12, 3, (.98, .82, .45) if r > .45 else shade(col, 1.5), a)
     P.quiet -= 1
     frect(x - w * .10, y - w * .20, w * .20, w * .20, 2, (.10, .12, .16), a)
-    if name: text(name, x, y - h - w * .08, fit(name, w, w * .13), GOLD, a, outline=6)
+    if name: text(name, x, y - h - 48, fit(name, w * 1.5, 92), GOLD, a, outline=9)
 @place
 def train(a=1.0, t=0.0):
     """inside a train carriage: windows with the city going past, a bench and hanging straps."""

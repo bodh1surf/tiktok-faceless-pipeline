@@ -134,11 +134,14 @@ def bedroom(a=1.0, bed_x=None, night=True):
 @place
 def shop(name='SHOP', a=1.0, x=None):
     _wall(a=a); x = W * .64 if x is None else x; w = min(760, W * .78); h = FLOOR - TOP - 20
-    _panel(x, FLOOR - h / 2, w, h, (.11, .13, .16), a, 6); _panel(x - w * .20, FLOOR - h * .32, w * .46, h * .46, (.40, .34, .18), a, 6); _panel(x + w * .29, FLOOR - h * .30, w * .24, h * .60, (.05, .06, .07), a, 6)
+    _panel(x, FLOOR - h / 2, w, h, (.11, .13, .16), a, 6); _panel(x - w * .20, FLOOR - h * .32, w * .46, h * .46, (.62, .48, .24), a, 6, EDGE); lampglow(x - w * .2, FLOOR - h * .4, w * .42, a)
+    for i, c in enumerate(((.80, .30, .26), (.24, .52, .50), (.93, .72, .30), (.36, .42, .66), (.80, .30, .26))): bx = x - w * .365 + w * .083 * i; bh = h * (.13 + .05 * (i % 2)); frect(bx - w * .028, FLOOR - h * .12 - bh, w * .056, bh, 6, c, a); frect(bx - w * .013, FLOOR - h * .12 - bh - h * .03, w * .026, h * .035, 3, (.92, .90, .84), a)
+    frect(x - w * .42, FLOOR - h * .12, w * .44, h * .03, 3, (.36, .23, .14), a); _panel(x + w * .29, FLOOR - h * .30, w * .24, h * .60, (.05, .06, .07), a, 6)
     n = 8
     for i in range(n):
         q = x - w / 2 + w * i / n; poly([(q, FLOOR - h * .74), (q + w / n, FLOOR - h * .74), (q + w / n, FLOOR - h * .60), (q, FLOOR - h * .60)], EDGE, a, 0, (.80, .20, .18) if i % 2 else (.90, .89, .85))
     text(name, x, FLOOR - h * .87, fit(name, w * .9, h * .15), WHITE, a)
+    lampglow(x, FLOOR - h * .87, w * .5, a * .6)
     return x + w * .29            # door x
 @place
 def classroom(board='', a=1.0):
@@ -191,7 +194,7 @@ def diner(a=1.0, name='DINER', nx=None):
     frect(-40, FLOOR - 250, W + 80, 18, 0, (.85, .80, .70), a)
     for i in range(int(W / 120) + 1): frect(i * 120 - 30, FLOOR + 6, 60, 22, 0, (.72, .68, .60), a * .5); frect(i * 120 + 30, FLOOR + 28, 60, 26, 0, (.72, .68, .60), a * .5)
     for lx in ((W * .26, W * .74) if not VERT else (W * .5,)): ln(lx, TOP - 40, lx, TOP + 10, (.4, .34, .3), a, 7); lampglow(lx, TOP + 50, 460, a); poly([(lx - 70, TOP + 60), (lx + 70, TOP + 60), (lx + 26, TOP + 5), (lx - 26, TOP + 5)], GOLD, a, 0, (.90, .30, .26))
-    if name: nx = nx or CX; lampglow(nx, TOP - 70, 330, a, (1.0, .25, .22)); text(name, nx, TOP - 74, 105, (1.0, .42, .38), a)
+    if name: nx = nx or CX; lampglow(nx, TOP - 70, 330, a, (1.0, .25, .22)); text(name, nx, TOP - 84, 125, (1.0, .42, .38), a)
     return FLOOR
 @place
 def livingroom(a=1.0, night=0.0, window=True):

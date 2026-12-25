@@ -21,7 +21,11 @@ def s3(t):
     livingroom(night=1); couch_you(420, 620); v = eo(seg(t, S(3) + .1, Q(3, 'ninety') + .4)); text(f'{int(1095 * v):,}', 1290, 390, 400, GOLD, 1, outline=16); text('HOURS A YEAR', 1290, 690, 140, WHITE, 1, outline=10)
 def s4(t):
     office(); desk(700, w=460, laptop=True); chair(430); person(430, F, 560, 'sit', 'you'); u = Q.u(t, 4, 'twenty', 1.0, .3); n = 1 + int(26 * u)
-    cal_stack(1330, F, 215, n, 1, 'WORK WEEK', '40 H' if u <= 0 else str(n))
+    if u > 0: cal_stack(1330, F, 215, n, 1, 'WORK WEEK', str(n)); return
+    for i, d in enumerate(('MON', 'TUE', 'WED', 'THU', 'FRI')):
+        k, a = pop(t, S(4) + .1 + .26 * i)
+        with at(1040 + 165 * i, F - 70, k): cal_page(1040 + 165 * i, F - 70, 150, a, .05 * math.sin(t * 5 + i), d, '8 H')
+    h = 8 * min(5, 1 + int(max(0, t - S(4) - .1) / .26)); text(f'{h} HOURS', 1370, 450, 230 * (1 + .05 * math.sin(t * 6)), GOLD, 1, outline=13)
 def s5(t):
     livingroom(night=1, window=False); couch_you(420, 620); n = int(27 * eo(seg(t, S(5), Q(5, 'year') + .2)))
     frect(855, 225, 910, 385, 18, (.05, .06, .08))

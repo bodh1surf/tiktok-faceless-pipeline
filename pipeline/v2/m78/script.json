@@ -76,5 +76,65 @@
    "caps": "ASK YOURS WHAT|THEY *REMEMBER*|BUYING YOU.",
    "gap": 0.22
   }
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "s": "thud",
+   "word": "forty"
+  },
+  {
+   "line": 1,
+   "s": "pop",
+   "word": "cookie"
+  },
+  {
+   "line": 2,
+   "s": "pop",
+   "word": "one"
+  },
+  {
+   "line": 3,
+   "s": "pop",
+   "word": "two"
+  },
+  {
+   "line": 3,
+   "s": "thud",
+   "word": "nothing"
+  },
+  {
+   "line": 4,
+   "s": "whoosh"
+  },
+  {
+   "line": 5,
+   "s": "whoosh"
+  },
+  {
+   "line": 6,
+   "s": "tick",
+   "word": "why"
+  },
+  {
+   "line": 7,
+   "s": "whoosh",
+   "word": "day"
+  },
+  {
+   "line": 7,
+   "s": "ding",
+   "word": "could"
+  },
+  {
+   "line": 8,
+   "s": "pop",
+   "word": "keep"
+  },
+  {
+   "line": 9,
+   "s": "pop",
+   "word": "remember"
+  }
  ]
 }

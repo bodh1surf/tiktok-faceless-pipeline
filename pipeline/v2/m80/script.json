@@ -76,5 +76,71 @@
    "caps": "SEND THIS TO|SOMEONE WHO SAYS|THEY HAVE NO *TIME*.",
    "gap": 0.22
   }
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "s": "thud",
+   "word": "twenty"
+  },
+  {
+   "line": 1,
+   "s": "scratch",
+   "word": "dollars"
+  },
+  {
+   "line": 1,
+   "s": "tick",
+   "word": "time"
+  },
+  {
+   "line": 2,
+   "s": "pop",
+   "word": "three"
+  },
+  {
+   "line": 3,
+   "s": "whoosh"
+  },
+  {
+   "line": 3,
+   "s": "thud",
+   "word": "ninety"
+  },
+  {
+   "line": 4,
+   "s": "riser",
+   "word": "twenty"
+  },
+  {
+   "line": 5,
+   "s": "thud",
+   "word": "half"
+  },
+  {
+   "line": 6,
+   "s": "pop",
+   "word": "language"
+  },
+  {
+   "line": 6,
+   "s": "ding",
+   "word": "build"
+  },
+  {
+   "line": 7,
+   "s": "pop",
+   "word": "know"
+  },
+  {
+   "line": 8,
+   "s": "ding",
+   "word": "nine"
+  },
+  {
+   "line": 9,
+   "s": "pop",
+   "word": "no"
+  }
  ]
 }

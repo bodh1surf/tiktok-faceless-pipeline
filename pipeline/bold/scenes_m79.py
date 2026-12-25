@@ -7,12 +7,13 @@ Q = Cue(); init = Q.init; S = Q.S
 YOU = dict(kind='you'); PAL = dict(look='friend')
 
 def s0(t):
-    livingroom(window=False); text('DINER', 960, 340, 130, RED, .75, outline=6)
+    diner(nx=750)
+    for bx, f in ((455, 1), (1465, -1)): frect(bx - 110, F - 190, 220, 190, 24, (.66, .18, .17)); frect(bx - 110 if f > 0 else bx + 40, F - 400, 70, 400, 24, (.76, .22, .20))
     person(500, F, 640, 'sit', **YOU); person(1420, F, 640, 'sit', face=-1, to='refuse' if t > .5 else None, u=0, **PAL); y = table(960, F, 660, 230)
     p = eio(seg(t, .25, 1.0)); meal(1120, y, 210); mug(860, y, 90, t=t); receipt(lerp(1010, 740, p), y, 125, 1, '$38', -.08 * math.sin(p * math.pi))
     k, a = Q.pop(t, 0, 'pays'); u = seg(t, Q(0, 'pays'), Q(0, 'pays') + .9); note(lerp(560, 830, u), 430 - 60 * math.sin(u * 3.1), 230, a * (1 - .0 * u), -.2 + .3 * u)
 def s1(t):
-    livingroom(window=False); u = Q.u(t, 1, 'next', .4)
+    diner(name=''); u = Q.u(t, 1, 'next', .4)
     for key_, x, f in (('dinners', 260, lambda x, a: meal(x, F, 400, a)), ('drinks', 660, lambda x, a: mug(x, F, 210, a, t=t)), ('birthdays', 1040, lambda x, a: gift(x, F, 290, a))):
         k, a = Q.pop(t, 1, key_, .15)
         with at(x, F, k): f(x, a)
@@ -37,7 +38,7 @@ def s4(t):
 def s5(t):
     y = kitchen(); w = math.sin(t * 8); person(720, F, 580, 'carry', to='push', u=.18 + .12 * w, **PAL); sink(1040, y, 460, t=t); oval(935 + 14 * w, y - 90, 88, 88, (.95, .95, .93), 1, (.62, .66, .72), 7); oval(935 + 14 * w, y - 90, 50, 50, (.86, .88, .90))
     n = 1 + int(5 * seg(t, S(5) + .2, S(5) + 1.6)); plates(1500, y, 330, n)
-    d = 1 + (t > Q(5, 'three') - .05) + (t > Q(5, 'days') - .05); k, a = Q.pop(t, 5, 'stayed')
+    d = 1 + (t > Q(5, 'three') - .05) + (t > Q(5, 'days') - .05); k, a = Q.pop(t, 5, 'stays')
     with at(330, 420, k): cal_page(330, 420, 300, a, -.05, 'DAY', str(d))
 def s6(t):
     livingroom(night=.8, window=False); u = Q.u(t, 6, 'time', .4); sofa(1240, F, 760); person(1090, F, 520, 'sit', to='slump' if t < Q(6, 'spent') else None, u=.25, **YOU); person(1400, F, 520, 'sit', face=-1, to='talk' if t > Q(6, 'spent') else None, u=.0, **PAL)

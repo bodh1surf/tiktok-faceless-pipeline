@@ -31,6 +31,23 @@ def build_caps(cfg, words):
     for i in range(len(caps)): caps[i][1] = caps[i + 1][0] if i + 1 < len(caps) else caps[i][0] + 4
     return caps
 
+def split_caps(caps):
+    """a chunk that would shrink below 3/4 size is shown as two, so every caption is big. Needs a cairo context; run once on the first frame."""
+    if VERT: return caps
+    out = []
+    for s, e, wl in caps:
+        w = sum(tw(q, CAP_SIZE) for q, _ in wl) + tw(' ', CAP_SIZE) * (len(wl) - 1)
+        if w <= W * .84 / .75 or len(wl) < 2 or e - s < .5: out.append([s, e, wl]); continue
+        ln_ = [len(q) + 1 for q, _ in wl]; k = min(range(1, len(wl)), key=lambda i: abs(sum(ln_[:i]) - sum(ln_[i:]))); m = s + (e - s) * sum(ln_[:k]) / sum(ln_); out += [[s, m, wl[:k]], [m, e, wl[k:]]]
+    return out
+
+def draw_tag(t, a=1.0):
+    """the series name, on screen from the first second: only 1-2% of viewers reach a spoken 'next in...' at the end."""
+    c = CTX['cfg']; s = c.get('series')
+    if not s: return
+    n = f"  {c['part']}" if c.get('part') else ''; a = eo(seg(t, .9, 1.3)); sz = 58; y = H - 46 if not VERT else 1500; w = tw(s.upper(), sz); frect(60, y - 26, 10, 52, 3, ACC, a)
+    text(s.upper(), 90, y, sz, WHITE, a * .92, 'l', outline=7); text(n, 90 + w, y, sz, GOLD, a, 'l', outline=7)
+
 def draw_caption(t, caps, end_t):
     cur = None
     for s, e, wl in caps:
@@ -53,7 +70,7 @@ def draw_caption(t, caps, end_t):
                 ww = tw(w, size); text(w, x, y, size, ACC if key else WHITE, a, 'l', outline=size * .09); x += ww + tw(' ', size)
 
 def scene_group(S, i, t, a, dx, zoom):
-    c = P.c; c.save(); c.translate(dx + 8 * math.sin(t * 1.2 + i), H * .045 * math.sin(t * 1.3 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = 1.0 + .012 * math.sin(t * .9 + i) + (.03 if VERT else 0); c.scale(zz, zz); c.translate(-CX, -CY)
+    c = P.c; c.save(); c.translate(dx + 8 * math.sin(t * 1.2 + i), H * (.006 if CTX['cfg'].get('cut') != 'slide' else .045) * math.sin(t * 1.3 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = zoom + (.03 if VERT else 0); c.scale(zz, zz); c.translate(-CX, -CY)
     c.push_group(); S.SCENES[i](t); c.pop_group_to_source(); c.paint_with_alpha(a); c.restore()
 
 def draw(t, glow):
@@ -64,14 +81,20 @@ def draw(t, glow):
         for x, y, r, al, vx, vy in DUST:
             px, py = (x + vx * t) % W, (y + vy * t) % H; g = cairo.RadialGradient(px, py, 0, px, py, r); g.add_color_stop_rgba(0, 1, 1, 1, al); g.add_color_stop_rgba(1, 1, 1, 1, 0); c.set_source(g); c.arc(px, py, r, 0, 7); c.fill()
     n = len(st); i = max([k for k in range(n) if t >= st[k] - .0] or [0])
-    zoom = 1.0 + .014 * (t - st[i]) + .02 * math.sin(t * .8); u = eo(seg(t, st[i], st[i] + .22)) if i > 0 else 1.0
+    d = max(.5, (st[i + 1] if i + 1 < n else CTX['total']) - st[i]); q = (t - st[i]) / d      # camera: every scene pushes in, or every third one pulls back; a clean cut lands with a small punch
+    zoom = (1.0 + .055 * eio(q) if i % 3 != 2 else 1.055 - .055 * eio(q)) + (.05 * (1 - eo((t - st[i]) / .22)) if i else 0)
+    if CTX['cfg'].get('cut') != 'slide': u = 1.0
+    else: zoom = 1.0 + .012 * math.sin(t * .9 + i); u = eo(seg(t, st[i], st[i] + .22)) if i > 0 else 1.0
     if i > 0 and u < 1: scene_group(S, i - 1, t, 1 - u, -u * W * .12, 1.0)
     if i > 0 and u < 1: scene_group(S, i, t, u, (1 - u) * W * .14, zoom)
     else: scene_group(S, i, t, 1.0, 0, zoom)
     c.identity_matrix()
+    if not glow:                                    # vignette: the corners fall away, the eye stays on the middle
+        g = cairo.RadialGradient(CX, H * .52, min(W, H) * .42, CX, H * .52, math.hypot(W, H) * .56); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, .62); c.set_source(g); c.paint()
     if glow: c.scale(1 / GS, 1 / GS)
     else:
-        if not os.environ.get('NOCAP'): draw_caption(t, CTX['caps'], CTX['voice_end'] + S.LOOP_AT + .2)
+        if not CTX.get('split'): CTX['caps'] = split_caps(CTX['caps']); CTX['split'] = True
+        if not os.environ.get('NOCAP'): draw_tag(t); draw_caption(t, CTX['caps'], CTX['voice_end'] + S.LOOP_AT + .2)
 
 def setup(vdir, mod):
     cfg = json.load(open(f'{vdir}/script.json', encoding='utf-8')); words = json.load(open(f'{vdir}/words.json')); timing = json.load(open(f'{vdir}/timing.json'))

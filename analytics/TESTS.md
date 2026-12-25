@@ -12,4 +12,14 @@ The Analyst owns this. The Writer and Maker build the next test in the list; not
 | T7 | Is our 10 MB upload copy too soft? | file size only (25-40 MB, same settings) | 3 posts at the larger size | looks the same on a phone and no difference in views -> stay at 10 MB | first video after T1 where the PC picker allows it |
 | T8 | 3 a day? | number of posts | six posts at 2 a day must hold 85% first | median of last 3 is 85% of the 3 before, none under 70% | **PASSED 25 Dec**: six posts at 2 a day held (median of last 3 = 692 vs 718, lowest 633 = 88%). 3 a day allowed while the buffer is 7+ days |
 
+| T9 | How many posts a day can we hold? | posts per day, one step at a time | six posts at each new step against the 9 posts before the step | **Pass:** median of the 6 posts at the new step is at least 85% of the baseline B (median views of the 9 posts before the step) and at most 1 of the 6 is under 70% of B. **Drop:** median of any 3 posts in a row is under 70% of B, or the 6-post median is under 85% of B. | **Running: step 3 a day started 25 Dec, B = 718.** Next step 4 a day when the pass holds |
 bt01-bt06 also differ in topic, voice and slot (20:00), so T1 is a strong hint, not proof; that's why it asks for a big gap.
+
+## T9: the step-up ladder (cadence, owner 25 Dec: "slowly increase the videos per day while watching the views")
+Steps are whole numbers of posts a day. Slots are at least 2 h apart; the order slots are added in is 17:00, 23:00, 20:00 (3 a day), then 14:00 (4), 11:00 (5), 08:00 (6), then 2 h gaps after that.
+1. **Baseline B** = median views of the 9 judged posts (24 h+) before the step. Today B = 718 (the nine posts from 19 Dec). If T1 shows the bold look differs from the old look by 1.3x or more, compute B only from posts of the look being posted.
+2. **Step up** by exactly 1 a day only when ALL are true: six posts at the current step are 24 h old and passed (rule in the table row), `python3 tools/buffer.py` shows 7+ days scheduled at the NEW rate (posts per day x 7 in Studio), no step-up in the last 6 posts, and followers per post and the For You share did not fall (For You share stays above 85%).
+3. **Step down** by 1 a day the same day any Drop rule fires. Hold there for six posts before trying again.
+4. **Judge** on the 2-day run. Count only posts 24 h old or more. Never judge on fewer than 6 posts at a step.
+5. **Why slow:** on 19 Sept 2026 nine posts in one day sent views to 76 a post. More posts only help if views a post hold: total daily views = posts per day x median.
+6. Every change of step: update this table, `RULES.md` line 17 and `RULES-FROM-DATA.md`; tell the coordinator and the production thread the same day.

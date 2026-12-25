@@ -21,7 +21,7 @@ _Last run: Fri 25 Dec 2026, 10:55 UK. 22 posts judged (24 h+). Chrome offline: p
 1. Openings with a specific person or number and an unexpected verdict (`scripts/WRITING-RULES.md`). Most viewers leave in the first 2 seconds, so this comes before everything else.
 2. People-you-know stories, half of all scripts. "200 days with your parents" held longest (12.5 s).
 3. A named series with a real next part, and a caption question: views bring 0-1 followers a post.
-4. Up to 3 posts a day (17:00, 20:00, 23:00) while the buffer is 7+ days (T8 passed 25 Dec). Skip a slot rather than fill it.
+4. Posts a day follow the T9 ladder in `TESTS.md`: 3 a day now (25 Dec, baseline 718 views), +1 only after six posts at the step hold 85% of baseline, -1 on three in a row under 70%. Needs 7+ days scheduled at the new rate. Skip a slot rather than fill it.
 
 ## STOP
 1. New videos in the old blue look. 2. Testing colour, cover, sound or time slot: no effect seen. 3. Ranking anything with fewer than 3 posts. 4. Advice hooks.

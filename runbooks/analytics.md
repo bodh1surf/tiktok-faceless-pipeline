@@ -59,7 +59,7 @@ If you hit a login page or a CAPTCHA: stop, go to B, and write "Studio sign-in n
 - **Judged post** = age 24 h or more. Younger = ignore.
 - **Flat ceiling** = best views / worst views among judged posts is under 1.3.
 - **Views hold** = analyser says YES (median of last 3 posts is at least 85% of the 3 before, none under 70%).
-- **Posts/day:** if views hold, keep or move to 2/day; 3/day only if the last 6 posts at 2/day hold. If NOT holding, drop one slot per day.
+- **Posts/day:** follow test T9 in `analytics/TESTS.md` exactly (baseline B, 6 posts per step, pass 85% of B and at most 1 under 70%, drop on 3 in a row under 70% of B). Step up or down by 1. After any change: update TESTS.md T9 row, RULES.md line 17, RULES-FROM-DATA.md; message the coordinator and the production thread.
 - **Winner** (per video): views at least 2x the median of judged posts, OR avg watch at least 50% of video length (under 40 s) / 40% (40 s+), OR likes at least 12% AND saves at least 2.5%. 3 of those = WINNER. 10,000+ views = BREAKOUT. Tell the owner (step 9) on any BREAKOUT.
 - **Loser:** none of the above and views under the median. A format needs 3 posts before you call it a loser; under 3 = "keep testing".
 - **Compare groups** (type, length, hook, sound, cover, theme, post-time slot) only when each group has 3+ judged posts and the median views differ by 25% or more. Otherwise write "no difference".

@@ -3,6 +3,7 @@
  "title": "The quiet kid now signs the checks",
  "series": "People You Know",
  "part": 3,
+ "series_tag": "PEOPLE YOU KNOW 3",
  "hooks": [
   "The quiet kid now signs the checks.",
   "Nobody picked him. Now he picks everyone.",
@@ -23,74 +24,56 @@
  "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
  "backup": "where am i supposed to go? (ridgeclub)",
  "caption": "Who was the quiet kid in your class? What happened to them? #people #school #kindness #story #fyp",
- "facts": "First-person story, no statistics.",
+ "facts": "Invented story, third person; no statistics.",
  "lines": [
   {
    "text": "The quiet kid now signs the checks.",
    "caps": "THE QUIET KID NOW|SIGNS THE *CHECKS*.",
    "gap": 0.3,
-   "picture": "frame 0: office doorway, cyan YOU holds a resume, behind a desk sits the grown quiet kid with a pen, giant CHECK, ? ring; pop 0.4 s pen, 1.2 s ring"
+   "picture": "frame 0: office doorway, cyan YOU holds a resume, the grown quiet kid behind a desk holds a pen, giant CHECK, ? ring; pop 0.4 s pen, 1.2 s ring"
   },
   {
-   "text": "Back then he sat at the back and never raised his hand.",
-   "caps": "*BACK* THEN HE SAT|AT THE *BACK* AND|NEVER RAISED HIS HAND.",
+   "text": "Leo sat at the back of class. Nobody picked him for teams.",
+   "caps": "*LEO* SAT AT THE|BACK OF CLASS.|NOBODY PICKED HIM|FOR TEAMS.",
    "gap": 0.3,
-   "picture": "a classroom, one boy alone at the last desk, others laughing"
+   "picture": "a classroom, a boy alone at the last desk, others laughing"
   },
   {
-   "text": "Nobody picked him for teams. I laughed along with everyone else.",
-   "caps": "NOBODY PICKED HIM FOR TEAMS.|I *LAUGHED* ALONG WITH|EVERYONE ELSE.",
+   "text": "One day he forgot his pencil. Mia handed him hers without thinking.",
+   "caps": "ONE DAY HE FORGOT|HIS *PENCIL*.|MIA HANDED HIM|HERS WITHOUT|THINKING.",
    "gap": 0.3,
-   "picture": "a playground, kids choosing teams, one boy left standing, YOU smirking"
+   "picture": "a GIANT yellow pencil fills the frame between Mia and Leo, hand to hand"
   },
   {
-   "text": "One day he forgot his pencil. I handed him mine without thinking.",
-   "caps": "ONE DAY HE FORGOT|HIS *PENCIL*.|I HANDED HIM MINE|WITHOUT THINKING.",
+   "text": "Twenty years later, Mia was out of work, sitting in a glass office.",
+   "caps": "TWENTY YEARS|LATER,|MIA WAS OUT OF|*WORK*,|SITTING IN A GLASS|OFFICE.",
    "gap": 0.3,
-   "picture": "a GIANT yellow pencil fills the frame between YOU and the boy, hand to hand"
+   "picture": "adult Mia in a suit, rejection letters stacked, a glass tower"
   },
   {
-   "text": "He said thanks, quietly. I forgot about it by lunch.",
-   "caps": "HE SAID *THANKS*, QUIETLY.|I FORGOT ABOUT IT|BY LUNCH.",
+   "text": "The owner walked in. It was Leo.",
+   "caps": "THE OWNER WALKED|IN.|IT WAS *LEO*.",
    "gap": 0.3,
-   "picture": "a small speech bubble, lunch bell rings, YOU walks away"
+   "picture": "a door opens, grown Leo in a sharp suit"
   },
   {
-   "text": "Twenty years later, I was out of work, sitting in a glass office.",
-   "caps": "TWENTY YEARS LATER,|I WAS OUT OF *WORK*,|SITTING IN A GLASS OFFICE.",
+   "text": "He said, you gave me a pencil once, when nobody would look at me.",
+   "caps": "HE SAID,|YOU GAVE ME A|*PENCIL* ONCE,|WHEN NOBODY WOULD|LOOK AT ME.",
    "gap": 0.3,
-   "picture": "adult YOU in a suit, a stack of rejection letters, a glass tower"
+   "picture": "the same GIANT yellow pencil glows in his hand, bigger than both figures"
   },
   {
-   "text": "The owner walked in. It was him. He looked right at me.",
-   "caps": "THE *OWNER* WALKED IN.|IT WAS HIM.|HE LOOKED RIGHT AT ME.",
-   "gap": 0.3,
-   "picture": "a door opens, the grown quiet boy in a sharp suit"
-  },
-  {
-   "text": "He said, you gave me a pencil once. When nobody else would look at me.",
-   "caps": "HE SAID,|YOU GAVE ME A|*PENCIL* ONCE.|WHEN NOBODY ELSE WOULD|LOOK AT ME.",
-   "gap": 0.3,
-   "picture": "the same GIANT yellow pencil glows in the grown man's hand, bigger than both figures"
-  },
-  {
-   "text": "He hired me that afternoon.",
-   "caps": "HE *HIRED* ME THAT AFTERNOON.",
+   "text": "He hired her that afternoon.",
+   "caps": "HE *HIRED* HER THAT|AFTERNOON.",
    "gap": 0.3,
    "picture": "a handshake, a contract slides across the desk"
   },
   {
    "text": "Be kind to the quiet ones. They remember everything.",
-   "caps": "BE *KIND* TO THE|QUIET ONES.|THEY REMEMBER EVERYTHING.",
-   "gap": 0.55,
-   "picture": "a giant glowing pencil standing like a tower, the two figures small beside it",
-   "punch": true
-  },
-  {
-   "text": "Next in People You Know: the dad who never said it.",
-   "caps": "NEXT IN PEOPLE YOU|KNOW: THE *DAD* WHO|NEVER SAID IT.",
+   "caps": "BE *KIND* TO THE|QUIET ONES.|THEY REMEMBER|EVERYTHING.",
    "gap": 0.15,
-   "picture": "a man with a worn wallet turns away at a kitchen door"
+   "picture": "a giant glowing pencil stands like a tower, figures small beside it",
+   "punch": true
   }
  ]
 }

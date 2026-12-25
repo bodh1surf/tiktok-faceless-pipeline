@@ -3,6 +3,7 @@
  "title": "Her first cookbook came at forty-nine",
  "series": "Started Late",
  "part": 2,
+ "series_tag": "STARTED LATE 2",
  "hooks": [
   "Her first cookbook came at forty-nine.",
   "She couldn't cook until her thirties.",
@@ -27,70 +28,46 @@
  "lines": [
   {
    "text": "Her first cookbook came at forty-nine.",
-   "caps": "HER FIRST *COOKBOOK* CAME|AT FORTY-NINE.",
+   "caps": "HER FIRST *COOKBOOK*|CAME AT|FORTY-NINE.",
    "gap": 0.3,
-   "picture": "frame 0: Paris kitchen, tall cyan YOU in an apron beside a huge cookbook, giant 49, ? ring; pop 0.4 s book, 1.2 s ring"
+   "picture": "frame 0: Paris kitchen, tall cyan YOU in an apron beside a GIANT cookbook, giant 49, ? ring; pop 0.4 s book, 1.2 s ring"
   },
   {
-   "text": "Julia Child spent her twenties and thirties not cooking at all.",
-   "caps": "JULIA CHILD SPENT HER|TWENTIES AND THIRTIES *NOT*|COOKING AT ALL.",
+   "text": "Julia Child hadn't cooked much before her thirties.",
+   "caps": "JULIA CHILD HADN'T|*COOKED* MUCH BEFORE|HER THIRTIES.",
    "gap": 0.3,
    "picture": "a young woman at an office desk, no stove in sight"
   },
   {
-   "text": "She was in her thirties when she followed her husband to Paris.",
-   "caps": "SHE WAS IN HER|THIRTIES WHEN SHE FOLLOWED|HER HUSBAND TO *PARIS*.",
-   "gap": 0.3,
-   "picture": "a suitcase, a ship, the Eiffel Tower"
-  },
-  {
-   "text": "There, she walked into a cooking school and sat with the professionals.",
-   "caps": "THERE, SHE WALKED INTO A|COOKING *SCHOOL* AND SAT|WITH THE PROFESSIONALS.",
+   "text": "In Paris, she signed up for cooking school, surrounded by professionals.",
+   "caps": "IN PARIS,|SHE SIGNED UP FOR|COOKING *SCHOOL*,|SURROUNDED BY|PROFESSIONALS.",
    "gap": 0.3,
    "picture": "a classroom of men in white hats, one tall woman in the front"
   },
   {
-   "text": "She burned things, and kept going back to the stove.",
-   "caps": "SHE *BURNED* THINGS,|AND KEPT GOING BACK|TO THE STOVE.",
+   "text": "She burned things. She kept going back to the stove.",
+   "caps": "SHE *BURNED* THINGS.|SHE KEPT GOING|BACK TO THE STOVE.",
    "gap": 0.3,
    "picture": "a smoking pan, a hand waving the smoke"
   },
   {
-   "text": "Then came the book. Years of drafts, tests, and notes.",
-   "caps": "THEN CAME THE *BOOK*.|YEARS OF DRAFTS, TESTS,|AND NOTES.",
+   "text": "Years of testing the same recipes led to one thick book.",
+   "caps": "YEARS OF *TESTING*|THE SAME RECIPES|LED TO ONE THICK|BOOK.",
    "gap": 0.3,
-   "picture": "a tall stack of typed pages and recipe cards"
+   "picture": "a tall stack of recipe cards, a GIANT thick book"
   },
   {
-   "text": "It came out when she was forty-nine, and it was huge.",
-   "caps": "IT CAME OUT WHEN|SHE WAS FORTY-NINE,|AND IT WAS *HUGE*.",
-   "gap": 0.3,
-   "picture": "a thick cookbook thumps onto a table"
-  },
-  {
-   "text": "Millions of Americans learned French cooking from her kitchen table.",
-   "caps": "MILLIONS OF AMERICANS LEARNED|FRENCH COOKING FROM HER|*KITCHEN* TABLE.",
+   "text": "Millions of Americans learned French cooking from it.",
+   "caps": "*MILLIONS* OF|AMERICANS LEARNED|FRENCH COOKING|FROM IT.",
    "gap": 0.3,
    "picture": "a TV glows with a woman cooking, families watching"
   },
   {
-   "text": "She wasn't late. She was learning the whole time.",
-   "caps": "SHE WASN'T LATE.|SHE WAS *LEARNING* THE|WHOLE TIME.",
-   "gap": 0.3,
-   "picture": "a calendar of years filling with small chef hats"
-  },
-  {
-   "text": "Late is just early for the thing you were practicing.",
-   "caps": "LATE IS JUST EARLY|FOR THE THING YOU|WERE *PRACTICING*.",
-   "gap": 0.55,
-   "picture": "the chef hat turns into a crown, gold glow",
-   "punch": true
-  },
-  {
-   "text": "What are you quietly practicing right now?",
-   "caps": "WHAT ARE YOU QUIETLY|*PRACTICING* RIGHT NOW?",
+   "text": "She didn't wait to be good. She started while she was bad.",
+   "caps": "SHE DIDN'T WAIT TO|BE GOOD.|SHE STARTED WHILE|SHE WAS *BAD*.",
    "gap": 0.15,
-   "picture": "YOU stirs a pot, notes pinned behind"
+   "picture": "a charred pan turns into a golden dish",
+   "punch": true
   }
  ]
 }

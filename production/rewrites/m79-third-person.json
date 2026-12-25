@@ -1,0 +1,79 @@
+{
+ "id": "m79",
+ "title": "The friend who never pays",
+ "series": "People You Know",
+ "part": 2,
+ "series_tag": "PEOPLE YOU KNOW 2",
+ "hooks": [
+  "He never pays. He always shows up.",
+  "My friend never pays. He always comes.",
+  "The friend who never pays owes me three hundred.",
+  "He never has cash. He has keys to my flat.",
+  "Eight years of next time.",
+  "He split nothing and shared everything.",
+  "My cheapest friend carried my dad's coffin.",
+  "I stopped keeping score on a Tuesday.",
+  "The one who never paid showed up first.",
+  "He owes me money. I owe him more."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Who in your life pays in showing up? Name them. #friendship #loyalty #story #family #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "He never pays. He always shows up.",
+   "caps": "HE NEVER *PAYS*.|HE ALWAYS SHOWS|UP.",
+   "gap": 0.3,
+   "picture": "frame 0: restaurant table, a bill slides toward cyan YOU, friend's empty pocket turned out, ? ring; pop 0.4 s bill, 1.2 s ring"
+  },
+  {
+   "text": "Sam's friend Pete never had cash. Every bill, he said, next time.",
+   "caps": "SAM'S FRIEND PETE|NEVER HAD CASH.|EVERY BILL,|HE SAID,|*NEXT* TIME.",
+   "gap": 0.3,
+   "picture": "Pete pats his pockets at a till, Sam pays"
+  },
+  {
+   "text": "Sam stopped counting at three hundred dollars.",
+   "caps": "SAM STOPPED|COUNTING AT *THREE*|HUNDRED DOLLARS.",
+   "gap": 0.3,
+   "picture": "a notebook tally crossed out, a giant 300 fades"
+  },
+  {
+   "text": "Then Sam lost his job and told nobody.",
+   "caps": "THEN SAM LOST HIS|*JOB* AND TOLD|NOBODY.",
+   "gap": 0.3,
+   "picture": "Sam sits at a kitchen table, a box of desk things beside him"
+  },
+  {
+   "text": "At six the next morning, Pete was at the door with groceries.",
+   "caps": "AT SIX THE NEXT|MORNING,|PETE WAS AT THE|DOOR WITH|*GROCERIES*.",
+   "gap": 0.3,
+   "picture": "Pete at the doorstep holding a GIANT grocery bag, early light"
+  },
+  {
+   "text": "He fixed the leaking tap and stayed for three days.",
+   "caps": "HE FIXED THE|LEAKING *TAP* AND|STAYED FOR THREE|DAYS.",
+   "gap": 0.3,
+   "picture": "Pete under the sink with a wrench, calendar flips three days"
+  },
+  {
+   "text": "Some people pay with money. Some pay by showing up.",
+   "caps": "SOME PEOPLE PAY|WITH MONEY.|SOME PAY BY|*SHOWING* UP.",
+   "gap": 0.55,
+   "picture": "the GIANT grocery bag glows, a door open in gold light",
+   "punch": true
+  },
+  {
+   "text": "Sam never asked for a dollar back.",
+   "caps": "SAM NEVER ASKED|FOR A *DOLLAR* BACK.",
+   "gap": 0.15,
+   "picture": "Sam hands Pete a coffee, a thin smile"
+  }
+ ]
+}

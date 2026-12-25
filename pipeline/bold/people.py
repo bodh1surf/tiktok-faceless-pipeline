@@ -140,7 +140,7 @@ def shop(name='SHOP', a=1.0, x=None):
     n = 8
     for i in range(n):
         q = x - w / 2 + w * i / n; poly([(q, FLOOR - h * .74), (q + w / n, FLOOR - h * .74), (q + w / n, FLOOR - h * .60), (q, FLOOR - h * .60)], EDGE, a, 0, (.80, .20, .18) if i % 2 else (.90, .89, .85))
-    text(name, x, FLOOR - h * .87, fit(name, w * .9, h * .15), WHITE, a)
+    text(name, x, FLOOR - h * .87, fit(name, w * .9, h * .20), WHITE, a)
     lampglow(x, FLOOR - h * .87, w * .5, a * .6)
     return x + w * .29            # door x
 @place

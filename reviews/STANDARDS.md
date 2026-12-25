@@ -44,9 +44,15 @@ Anchors, so 8 means something: old look m45-m62 = about **4** (hook 0-1, picture
 ## Next to the best
 `python3 tools/versus.py V /tmp/x/versus.jpg`: ours above four similar creators with millions of views. Write the one biggest gap in the review. If ours is plainly the least finished row, picture is 1.
 
+## Two short looks instead of one long one
+1. **Stills, before the render** (about 2 minutes): `<id>-phone.jpg`, `<id>-blind.jpg`, `<id>-stills.jpg` from `tools/precheck.py`, which has already checked layout, label size and stillness. Give all five marks, the blind test and every fault here. Verdict: **STILLS PASSED** or DENIED.
+2. **The finished file** (about 2 minutes): stop test, versus sheet, selfcheck, movement and sound. Only a fault that needs the moving picture may be new here. Verdict: APPROVED or DENIED.
+The bar is the same; the two rounds count together.
+
 ## Order of looking
 1. `python3 tools/phonesheet.py V /tmp/x/phone.jpg` first: judge it as a viewer. 2. Stop test. 3. Blind picture test. 4. Next to the best. 5. Faults. 6. Full-size frames only to prove a fault you suspect.
 
 ## Changelog
+- 26 Dec 2026: stills are judged before the render, the finished file after it.
 - 25 Dec 2026: raised. Picture and phone must both be 2. Added: blind picture test, next-to-the-best sheet, ranking against the last three, objects anyone can name, people who look different, surprise within 5 s, no invented deaths.
 - 24 Dec 2026: rewritten. Scrapped: 8.5 score, 64 px captions, 16:9 only, compulsory loop ending, one object kit. Added: idea gate, five marks, stop test, phone sheet first, M10/M11, two-round limit.

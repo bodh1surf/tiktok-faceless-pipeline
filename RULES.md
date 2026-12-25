@@ -32,6 +32,7 @@ Every thread reads this first. If any other file disagrees, this file wins; fix 
 
 ## Quality gate (Reviewer, `reviews/STANDARDS.md`)
 15. Faults are pass/fail, then five marks out of 2. **APPROVED = no faults, picture 2, phone 2 and 8/10 or more.** Phone-size sheet first, zoom second. Must place top 3 of 6 in the stop test, and pass the blind picture test (captions off, a stranger can tell what happens).
+15b. **Stills are reviewed before the render** (`tools/precheck.py`, 8 s), the finished file after it. Nothing is rendered until its stills pass.
 16. The Reviewer can reject the **idea**. **Two fix rounds at most**, then the video is dropped or re-scripted.
 
 ## Posting (Maker)

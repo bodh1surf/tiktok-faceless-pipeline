@@ -120,3 +120,14 @@ Bodhi, 25 Dec 23:07 and 23:17: do it again, find more, make the changes; better 
 | 106 | Nobody compared a finished video with the best creators | `tools/versus.py` | Done |
 | 107 | A voice run could hang for good | Gives up after 150 s and tries again | Done |
 | 108 | 21 profile visits a week from 8.5K views | Series tag, cover and pinned comment name the next part (test T5) | Testing |
+
+# Speed (Bodhi, 25 Dec 23:47: "also speed up the creating process")
+Measured from the last 30 GitHub runs: render 4.5-5 min a round and m78-m80 needed 2-3 rounds each; voice runs waited for each other and one hung 15 min on an installer.
+
+| # | Slow | Changed | Status |
+|---|---|---|---|
+| 109 | Faults were found after the render, a round costs 8-10 min | `tools/precheck.py`: every automatic check and three review pictures in 8 s, no render | Done |
+| 110 | The Reviewer only saw finished files | Stills are reviewed first; only passed stills are rendered | In force |
+| 111 | Voices made one by one, runs queued | Five at once, no queue between runs, 75 s download cut | Done |
+| 112 | An installer hung for 15 min, a voice line for 7 | Installer dropped from voices, 25 s limit a line, time limits on setup | Done |
+| 113 | Small labels only noticed by the Reviewer | The layout check measures every label | Done |

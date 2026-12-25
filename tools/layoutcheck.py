@@ -6,6 +6,7 @@ Draws every scene of pipeline/motiv/<id>.py or pipeline/bold/scenes_<id>.py at a
  L4 text or a box over a head
  L5 two texts on top of each other
  L6 an almost empty picture for half a second or more (one figure alone, or less)
+ L7 text too small to read on a phone (bold look: under 50 px at 1080p fails, under 70 px warns; TikTok shows 1920 px as 390)
  Bold look: every solid object counts for L3 and L4, but backdrops (places) don't, and an object only covers a head if it is drawn after it.
 Transitions (0.3 s around a scene change) are skipped. Every line lists the time to look at."""
 import json, os, sys, cairo
@@ -48,6 +49,12 @@ while t < end:
             for m2, h in enumerate(L):
                 if h[0] != 'pawn' or (k == 'box' and m2 > n): continue        # drawn behind the person
                 if hit(b, h[2], (h[2][2] - h[2][0]) * .4 if k == 'box' else 6): add('L4', f'{what} over a {h[1]} head', t)
+        if bold:
+            c0 = cairo.Context(cairo.ImageSurface(cairo.FORMAT_A8, 8, 8)); P.c, keep_c = c0, P.c; K.font(100); capr = c0.text_extents('H').height / 100; P.c = keep_c
+            for k, s, b, a, z in tx:
+                px = (b[3] - b[1]) / capr
+                if a > .8 and px < 68 and s not in ('RECEIPT', '20'):      # print on the receipt and the banknote: the shape says what they are
+                    add('L7' if px < 49 else 'L7w', f'"{s}" is too small for a phone (about {round(px, -1):.0f} px, needs 70)', t)
         if bold:                                                             # how much of the stage is covered by things that aren't backdrop
             g = np.zeros((54, 96), bool)
             for k, s, b, a, z in L:
@@ -65,6 +72,7 @@ for (c, m), ts in sorted(probs.items()):
     keep = [r for r in runs if len(r) / fps >= (.75 if c == 'L6' else .4) or (c != 'L6' and r[0] == 0) or c == 'L1']       # shorter = something moving past
     if not keep: continue
     when = ', '.join(f'{r[0]:.1f}-{r[-1]:.1f}' for r in keep)
-    if c == 'L6': print(f'WARN L6 {when} s: {m}: bigger art, a second object, or a reason')
+    if c == 'L7w': print(f'WARN L7 {when} s: {m}')
+    elif c == 'L6': print(f'WARN L6 {when} s: {m}: bigger art, a second object, or a reason')
     else: bad += 1; print(f'FAIL {c} {when} s: {m}')
 print(f'LAYOUT {vid}:', 'FAIL' if bad else 'PASS'); sys.exit(1 if bad else 0)

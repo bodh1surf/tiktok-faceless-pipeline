@@ -76,8 +76,8 @@ class EdgeTTS:
         for attempt in range(12):
             self.words = []
             try:
-                self.asyncio.run(run()); break
-            except self.edge_tts.exceptions.NoAudioReceived:
+                self.asyncio.run(self.asyncio.wait_for(run(), 25)); break      # a line takes 1-3 s; the service sometimes just hangs
+            except (self.edge_tts.exceptions.NoAudioReceived, self.asyncio.TimeoutError, OSError):
                 if attempt == 11: raise
                 import time; time.sleep(1 + attempt)
         return decode(path)

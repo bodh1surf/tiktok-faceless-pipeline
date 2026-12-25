@@ -173,7 +173,7 @@ def cal_page(x, y, w, a=1.0, rot=0.0, top='WEEK', big=''):
     """one calendar page centred on (x, y)."""
     with at(x, y, 1, rot):
         box(x, y, w, w * .86, (.75, .75, .73), a, max(3, w * .025), (.96, .96, .93), w * .05); frect(x - w * .5, y - w * .43, w, w * .24, w * .05, RED, a)
-        if w > 90: text(top, x, y - w * .31, fit(top, w * .8, w * .21), WHITE, a)
+        if w > 235: text(top, x, y - w * .31, fit(top, w * .88, w * .23), WHITE, a)
         if big: text(big, x, y + w * .13, fit(big, w * .8, w * .50), INK, a)
 def cal_stack(x, y, w, n, a=1.0, top='WEEK', big=''):
     """n pages piled up from y; top one shows the text."""

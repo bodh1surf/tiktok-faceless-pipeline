@@ -5,10 +5,14 @@ from props import *
 TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
+def resume(x, y, w, a=1.0, rot=0.0):
+    with at(x, y, 1, rot):
+        box(x, y - w * .7, w, w * 1.4, (.72, .70, .64), a, 5, (.95, .94, .90), 8); circle(x - w * .22, y - w * 1.05, w * .1, (.5, .5, .55), a)
+        for i in range(5): ln(x - w * .35, y - w * .8 + i * w * .17, x + w * (.35 - .12 * (i % 2)), y - w * .8 + i * w * .17, (.45, .45, .48), a, 6)
 def s0(t):
     office(); u = eo(seg(t, 0, .5)); y = F; desk(1330, y, 520); chair(1040, y, 1, -1)
     person(1040, F, 540, 'sit', look='boss', face=-1, to='carry', u=.5); pencil(1250, F - 190, 260, 1, -.3)
-    person(480, F, 560, 'stand', 'you', to='carry', u=u); receipt(640, F - 330, 150, 1, total='')
+    person(480, F, 560, 'stand', 'you', to='carry', u=u); resume(640, F - 250, 170, 1, .05)
     k, a = pop(t, .4)
     with at(960, 400, k): tick(960, 430, 190, 1, ACC, a, 60)
     ring(1250, F - 190, 160, t, 1.2, .7, GOLD)
@@ -39,11 +43,11 @@ def s5(t):
     with at(960, F - 300, k): pencil(960, F - 300, 1000, a, -.1)
 def s6(t):
     office(); y = table(960, F, 700, 190); person(430, F, 560, 'stand', look='boss', to='point', u=.4); person(1490, F, 560, 'stand', look='woman', face=-1, to='carry', u=.6)
-    x = lerp(1250, 700, eo(seg(t, S(6) + .5, S(6) + 1.5))); receipt(x, y, 260, 1, total=''); pencil(960, y - 12, 220, 1, .1)
+    x = lerp(1250, 700, eo(seg(t, S(6) + .5, S(6) + 1.5))); resume(x, y - 10, 200, 1); pencil(960, y - 12, 220, 1, .1)
     k, a = Q.pop(t, 6, 'afternoon'); tick(960, 430, 200 * k, 1, ACC, a, 60)
 def s7(t):
     livingroom(night=.8); stage_glow(960, F - 300, 680, GOLD, .5); k, a = Q.pop(t, 7, 'kind')
-    with at(960, F - 300, k): pencil(960, F - 300, 1100, a, -1.2)
+    with at(960, F - 300, k): pencil(960, F - 260, 760, a, -1.3)
     person(430, F, 430, 'stand', look='boss'); person(1490, F, 430, 'stand', look='woman', face=-1)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): office(); stage_glow(900, F - 300, 500, GOLD, .5); pencil(900, F - 260, 900, 1, -.3)

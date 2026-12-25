@@ -36,7 +36,7 @@ jobs:
             covers/fonts
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: bash tools/setup.sh
+      - run: timeout 180 bash tools/setup.sh || timeout 240 bash tools/setup.sh
       - name: Layout check (seconds, before the slow part)
         run: python3 tools/layoutcheck.py "$ID"
       - name: Render

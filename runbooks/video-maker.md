@@ -22,7 +22,8 @@ Only build a script whose idea the Reviewer has passed. Lengths and sound: `RULE
 1. Add a row to `production/voice-queue.md`: `| <id> | pipeline/v2/<id>/script.json | as script.json | QUEUED |`. Commit and push.
 2. Dispatch:
    `gh api -X POST repos/bodh1surf/tiktok-faceless-pipeline/actions/workflows/voices.yml/dispatches -f ref=main -f 'inputs[ids]=<id1> <id2>'`
-3. Wait (about 2 min per voice):
+   Five voices are made at once and runs don't queue behind each other: dispatch each script the moment it is ready, and keep drawing meanwhile.
+3. Wait (about 2 min for the whole batch):
    `until [ "$(gh api 'repos/bodh1surf/tiktok-faceless-pipeline/actions/runs?per_page=1' --jq '.workflow_runs[0].status')" = completed ]; do sleep 20; done`
    Then run `git pull --no-rebase origin main`.
 4. Each voice is saved to main as soon as it is made. If the run is red, the error line names only the ids that failed: dispatch those again.
@@ -39,11 +40,12 @@ Only build a script whose idea the Reviewer has passed. Lengths and sound: `RULE
 4. Per scene: one lit place, one hero object or person, one giant word or number, the action on its word with something in the hands, a big change every 2-3 s. Counters run from the first frame. Green good, red loss, gold second accent. The engine adds the camera push, clean cuts, lighting, series tag and splits long captions.
 5. script.json: `"series"`, `"part"`, `"sfx"` cues (see m78). Leave `"cut"` out (`"slide"` is the old crossfade, only bt01-bt06).
 6. Symbols (tick, cross, heart) are drawn: `tick()`, `cross()`, never typed. Text in a box: `boxed()`/`fit()`.
-7. `python3 tools/layoutcheck.py <id>` (seconds) until PASS, and look at every L6 "almost empty" span; then stills of every line: `cd pipeline/bold && python3 engine.py ../v2/<id> scenes_<id> 0.0,1.3,4,8`. Delete `prev_*` after.
+7. `python3 tools/precheck.py <id>` (8 seconds) until PASS: layout, small labels, nothing still, and three pictures (phone, stills, blind). Fix everything you see here.
+8. **Send the Reviewer the stills before rendering**: push the scenes file and name the id; the pictures are remade from it in 8 s. Draw the next video while you wait. Render only what passed.
 (The old blue look is `pipeline/motiv`; only held videos use it.)
 
 ## 4. Render + checks
-1. Push, then render on GitHub, several at once: `gh api -X POST repos/bodh1surf/tiktok-faceless-pipeline/actions/workflows/render.yml/dispatches -f ref=main -f 'inputs[ids]=bt07 bt08'`. It makes the upload copy, runs every check and puts `<id>.mp4`, `<id>-checks.txt` and `<id>-phone.jpg` on the `renders` release. Fetch: `bash tools/getrender.sh bt07 <folder>`. About 5 min for a 50 s video.
+1. Only ids whose stills passed. Push, then render on GitHub, all together in one run (they render side by side): `gh api -X POST repos/bodh1surf/tiktok-faceless-pipeline/actions/workflows/render.yml/dispatches -f ref=main -f 'inputs[ids]=bt07 bt08'`. It makes the upload copy, runs every check and puts `<id>.mp4`, `<id>-checks.txt` and `<id>-phone.jpg` on the `renders` release. Fetch: `bash tools/getrender.sh bt07 <folder>`. About 5 min for a 50 s video.
    Or here: `python3 engine.py ../v2/<id> scenes_<id>` (about 4 min per 50 s), `bash pipeline/bold/upload.sh pipeline/v2/<id> <dest>.mp4`, `bash tools/selfcheck.sh <dest>.mp4 pipeline/v2/<id>/words.json`.
 2. Fixes: M2 peak too high, re-run upload.sh with `LIM=0.62 VOL=2.2`; too quiet, raise VOL by 0.5. M7, `regap.py <id> --gap 0.5 --punch 0.5` and re-render. M9, pop the next object earlier. M10, draw the object from t=0. M11, it names the line and the text.
 3. Look at `tools/phonesheet.py`, `tools/stoptest.py`, `tools/blindtest.py <mp4> <words.json>` and `tools/versus.py <mp4>` yourself before the Reviewer does. A picture mark of 1 is a no since 25 Dec.

@@ -19,6 +19,9 @@ Video on the `renders` release: `bash tools/getrender.sh <id> /tmp/x` gets the m
 
 If the video or commit in the hand-off does not exist, reply to the Video Maker "file not found, resend" and stop.
 
+## 0b. Stills first
+Most hand-offs now come twice (STANDARDS, "Two short looks"). For stills: pull main and make them in 8 s with `python3 tools/precheck.py <id> /tmp/x`. Judge, answer STILLS PASSED or DENIED with every fault. No file, no sha, no stop test yet.
+
 ## 1. Look as a viewer first
 V = the mp4. W = `pipeline/v2/<id>/words.json`. Read `reviews/STANDARDS.md` fresh each time; it holds the limits and the marks.
 ```

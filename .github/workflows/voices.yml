@@ -1,6 +1,7 @@
 name: voices
 # Makes Edge TTS voices on a GitHub runner, so voices no longer need the owner's PC.
 # Run: Actions -> voices -> Run workflow (ids blank = every QUEUED row in production/voice-queue.md).
+# Up to five voices at once, and runs no longer wait for each other: start one as soon as a script is ready.
 on:
   workflow_dispatch:
     inputs:
@@ -10,39 +11,54 @@ on:
         default: ""
 permissions:
   contents: write
-concurrency: voices
 jobs:
   tts:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /pipeline/v2/*.py
+            /pipeline/v2/*.json
+            /pipeline/v2/*/script.json
+            /production/voice-queue.md
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q edge-tts numpy soundfile
-      - name: Make voices (each one is saved to main as soon as it is done)
+      # ffmpeg comes with a Python package: the system installer once hung for 15 minutes.
+      - run: |
+          for t in 1 2 3; do timeout 90 pip install -q edge-tts numpy soundfile imageio-ffmpeg && break; done
+          mkdir -p ~/bin; ln -s "$(python -c 'import imageio_ffmpeg as f; print(f.get_ffmpeg_exe())')" ~/bin/ffmpeg; echo "$HOME/bin" >> "$GITHUB_PATH"
+      - name: Make voices, five at a time
         env:
           IDS: ${{ github.event.inputs.ids }}
         run: |
-          git config user.name "voices-bot"; git config user.email "actions@users.noreply.github.com"
           if [ -z "$IDS" ]; then IDS=$(grep -E '\| *QUEUED *\|' production/voice-queue.md | awk -F'|' '{gsub(/ /,"",$2); print $2}'); fi
-          failed=""
-          save() {   # one voice = one commit; keep trying if someone else pushed meanwhile
-            git add -f pipeline/v2/$1/voice.wav pipeline/v2/$1/timing.json pipeline/v2/$1/words.json
-            git add -f pipeline/v2/$1/edge_words.json 2>/dev/null || true
-            sed -i "s/^| $1 | \(.*\) | QUEUED |/| $1 | \1 | DONE (GitHub Actions) |/" production/voice-queue.md; git add production/voice-queue.md
-            git diff --cached --quiet && return 0
-            git commit -q -m "voice: $1 (GitHub Actions edge-tts)"
-            for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin HEAD:main && return 0; git rebase --abort 2>/dev/null || true; sleep $((i * 5)); done
-            return 1
-          }
-          for id in $IDS; do
-            [[ "$id" =~ ^[a-z]+[0-9]+[a-z]?$ ]] || { echo "bad id: $id"; failed="$failed $id"; continue; }
-            ok=""
+          make_one() {
+            [[ "$1" =~ ^[a-z]+[0-9]+[a-z]?$ ]] || { echo "bad id: $1"; return 0; }
             for try in 1 2 3; do
-              if (cd pipeline/v2 && timeout 150 python tts2.py "$id") && test -s "pipeline/v2/$id/voice.wav" && test -s "pipeline/v2/$id/words.json"; then ok=1; break; fi
-              sleep $((try * 10))
+              if (cd pipeline/v2 && timeout 150 python tts2.py "$1") && test -s "pipeline/v2/$1/voice.wav" && test -s "pipeline/v2/$1/words.json"; then
+                mkdir -p "/tmp/done/$1"; cp pipeline/v2/$1/{voice.wav,timing.json,words.json} "/tmp/done/$1/"; cp "pipeline/v2/$1/edge_words.json" "/tmp/done/$1/" 2>/dev/null || true; return 0
+              fi
+              sleep $((try * 8))
             done
-            if [ -n "$ok" ] && save "$id"; then echo "saved $id"; else failed="$failed $id"; fi
-          done
+          }
+          export -f make_one; mkdir -p /tmp/done; echo "$IDS" | tr ' ' '\n' | grep . | xargs -P 5 -I{} bash -c 'make_one {}'
+          echo "$IDS" > /tmp/ids
+      - name: Save them to main
+        run: |
+          git config user.name "voices-bot"; git config user.email "actions@users.noreply.github.com"
+          ids=$(ls /tmp/done); saved=""
+          if [ -n "$ids" ]; then
+            for i in 1 2 3 4 5 6 7 8; do      # start again from the newest main each time, so another run's push can't clash
+              git fetch -q --filter=blob:none origin main && git reset -q --hard origin/main
+              for id in $ids; do mkdir -p pipeline/v2/$id; cp /tmp/done/$id/* pipeline/v2/$id/; git add -f --sparse pipeline/v2/$id; sed -i "s/^| $id | \(.*\) | QUEUED |/| $id | \1 | DONE (GitHub Actions) |/" production/voice-queue.md; done
+              git add --sparse production/voice-queue.md; git diff --cached --quiet && { saved=1; break; }
+              git commit -q -m "voice: $(echo $ids) (GitHub Actions edge-tts)"; git push -q origin HEAD:main && { saved=1; break; }; sleep $((RANDOM % 8 + 2))
+            done
+            [ -n "$saved" ] || { echo "::error::voices made but not saved"; exit 1; }
+          fi
+          failed=""; for id in $(cat /tmp/ids); do [ -d "/tmp/done/$id" ] || failed="$failed $id"; done
           if [ -n "$failed" ]; then echo "::error::not made:$failed (the rest are saved)"; exit 1; fi

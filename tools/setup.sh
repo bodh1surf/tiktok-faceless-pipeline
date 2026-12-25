@@ -4,7 +4,7 @@ set -e
 R=$(cd "$(dirname "$0")/.." && pwd); S=""; [ "$(id -u)" = 0 ] || S=sudo
 need=(); command -v ffmpeg >/dev/null || need+=(ffmpeg); command -v bc >/dev/null || need+=(bc); command -v fc-cache >/dev/null || need+=(fontconfig)
 python3 -c "import cairo" 2>/dev/null || need+=(libcairo2-dev pkg-config python3-dev gcc)
-if [ ${#need[@]} -gt 0 ]; then $S apt-get update -qq; $S apt-get install -y -qq "${need[@]}" >/dev/null; fi
+if [ ${#need[@]} -gt 0 ]; then A="-o Acquire::http::Timeout=15 -o Acquire::Retries=4"; $S apt-get $A update -qq; $S apt-get $A install -y -qq "${need[@]}" >/dev/null; fi
 miss=$(python3 - <<'P'
 import importlib.util as u
 print(*[p for m,p in (('cairo','pycairo'),('numpy','numpy'),('PIL','pillow'),('scipy','scipy'),('soundfile','soundfile')) if not u.find_spec(m)])

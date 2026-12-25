@@ -1,0 +1,96 @@
+{
+ "id": "m82",
+ "title": "The quiet kid now signs the checks",
+ "series": "People You Know",
+ "part": 3,
+ "hooks": [
+  "The quiet kid now signs the checks.",
+  "Nobody picked him. Now he picks everyone.",
+  "I lent the quiet kid a pencil. He remembered.",
+  "The kid at the back owns the building.",
+  "I laughed at the quiet kid. He hired me.",
+  "He never raised his hand. He raised a company.",
+  "The quietest kid in school signs my paycheck.",
+  "Nobody sat with him. Everyone wants to now.",
+  "One pencil changed my whole career.",
+  "He remembered everyone who was kind."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "Who was the quiet kid in your class? What happened to them? #people #school #kindness #story #fyp",
+ "facts": "First-person story, no statistics.",
+ "lines": [
+  {
+   "text": "The quiet kid now signs the checks.",
+   "caps": "THE QUIET KID NOW|SIGNS THE *CHECKS*.",
+   "gap": 0.3,
+   "picture": "frame 0: office doorway, cyan YOU holds a resume, behind a desk sits the grown quiet kid with a pen, giant CHECK, ? ring; pop 0.4 s pen, 1.2 s ring"
+  },
+  {
+   "text": "Back then he sat at the back and never raised his hand.",
+   "caps": "*BACK* THEN HE SAT|AT THE *BACK* AND|NEVER RAISED HIS HAND.",
+   "gap": 0.3,
+   "picture": "a classroom, one boy alone at the last desk, others laughing"
+  },
+  {
+   "text": "Nobody picked him for teams. I laughed along with everyone else.",
+   "caps": "NOBODY PICKED HIM FOR TEAMS.|I *LAUGHED* ALONG WITH|EVERYONE ELSE.",
+   "gap": 0.3,
+   "picture": "a playground, kids choosing teams, one boy left standing, YOU smirking"
+  },
+  {
+   "text": "One day he forgot his pencil. I handed him mine without thinking.",
+   "caps": "ONE DAY HE FORGOT|HIS *PENCIL*.|I HANDED HIM MINE|WITHOUT THINKING.",
+   "gap": 0.3,
+   "picture": "YOU hands a yellow pencil across the aisle, the boy looks up"
+  },
+  {
+   "text": "He said thanks, quietly. I forgot about it by lunch.",
+   "caps": "HE SAID *THANKS*, QUIETLY.|I FORGOT ABOUT IT|BY LUNCH.",
+   "gap": 0.3,
+   "picture": "a small speech bubble, lunch bell rings, YOU walks away"
+  },
+  {
+   "text": "Twenty years later, I was out of work, sitting in a glass office.",
+   "caps": "TWENTY YEARS LATER,|I WAS OUT OF *WORK*,|SITTING IN A GLASS OFFICE.",
+   "gap": 0.3,
+   "picture": "adult YOU in a suit, a stack of rejection letters, a glass tower"
+  },
+  {
+   "text": "The owner walked in. It was him. He looked right at me.",
+   "caps": "THE *OWNER* WALKED IN.|IT WAS HIM.|HE LOOKED RIGHT AT ME.",
+   "gap": 0.3,
+   "picture": "a door opens, the grown quiet boy in a sharp suit"
+  },
+  {
+   "text": "He said, you gave me a pencil once. When nobody else would look at me.",
+   "caps": "HE SAID,|YOU GAVE ME A|*PENCIL* ONCE.|WHEN NOBODY ELSE WOULD|LOOK AT ME.",
+   "gap": 0.3,
+   "picture": "the same yellow pencil glows in his hand"
+  },
+  {
+   "text": "He hired me that afternoon.",
+   "caps": "HE *HIRED* ME THAT AFTERNOON.",
+   "gap": 0.3,
+   "picture": "a handshake, a contract slides across the desk"
+  },
+  {
+   "text": "Be kind to the quiet ones. They remember everything.",
+   "caps": "BE *KIND* TO THE|QUIET ONES.|THEY REMEMBER EVERYTHING.",
+   "gap": 0.55,
+   "picture": "a glowing pencil, a long line of grown-up kids behind it",
+   "punch": true
+  },
+  {
+   "text": "Next in People You Know: the dad who never said it.",
+   "caps": "NEXT IN PEOPLE YOU|KNOW: THE *DAD* WHO|NEVER SAID IT.",
+   "gap": 0.15,
+   "picture": "a man with a worn wallet turns away at a kitchen door"
+  }
+ ]
+}

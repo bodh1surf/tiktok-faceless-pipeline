@@ -82,7 +82,7 @@ def draw(t, glow):
             px, py = (x + vx * t) % W, (y + vy * t) % H; g = cairo.RadialGradient(px, py, 0, px, py, r); g.add_color_stop_rgba(0, 1, 1, 1, al); g.add_color_stop_rgba(1, 1, 1, 1, 0); c.set_source(g); c.arc(px, py, r, 0, 7); c.fill()
     n = len(st); i = max([k for k in range(n) if t >= st[k] - .0] or [0])
     d = max(.5, (st[i + 1] if i + 1 < n else CTX['total']) - st[i]); q = (t - st[i]) / d      # camera: every scene pushes in, or every third one pulls back; a clean cut lands with a small punch
-    zoom = (1.0 + .055 * eio(q) if i % 3 != 2 else 1.055 - .055 * eio(q)) + (.05 * (1 - eo((t - st[i]) / .22)) if i else 0)
+    zoom = (1.0 + .075 * q if i % 3 != 2 else 1.075 - .075 * q) + (.05 * (1 - eo((t - st[i]) / .22)) if i else 0)
     if CTX['cfg'].get('cut') != 'slide': u = 1.0
     else: zoom = 1.0 + .012 * math.sin(t * .9 + i); u = eo(seg(t, st[i], st[i] + .22)) if i > 0 else 1.0
     if i > 0 and u < 1: scene_group(S, i - 1, t, 1 - u, -u * W * .12, 1.0)

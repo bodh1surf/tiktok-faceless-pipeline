@@ -38,7 +38,7 @@ LOOKS = {
  'boss':   ((.20, .24, .34), (.20, .24, .34), (.24, .20, .18), 'suit'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
-def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, bob=True, swing=0.0, look=None):
+def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, bob=True, swing=0.0, look=None, mood=None):
     """x = hips, y = ground under the feet. face 1 right, -1 left. to/u blends into a second pose.
     look = clothes and hair (LOOKS); 'you' is always plain cyan, so leave look out for the viewer's own figure.
     walk/run cycle the limbs by themselves. Returns hand points ((rx, ry), (lx, ly)) and the head centre, to attach props."""
@@ -88,7 +88,7 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
         if lk[3] == 'cap': c.arc(0, -q * .12, q * 1.04, math.pi, 0); c.close_path(); c.fill(); rrect(q * .55, -q * .26, q * 1.0, q * .22, q * .1); c.fill()
         elif lk[3] == 'sides': c.arc(-q * .82, q * .02, q * .36, 0, 7); c.fill()
         else: c.arc(0, 0, q * 1.05, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill()
-        m = 1 if (to or pose) in ('cheer', 'talk') else -1 if (to or pose) in ('slump', 'think') else 0; sq = .12 if (t + x * .013) % 3.1 < .12 else 1      # eyes (they blink) and a mouth that fits the pose
+        m = mood if mood is not None else 1 if (to or pose) in ('cheer', 'talk') else -1 if (to or pose) in ('slump', 'think') else 0; sq = .12 if (t + x * .013) % 3.1 < .12 else 1      # eyes (they blink) and a mouth that fits the pose
         for ex in (.34, .72): c.save(); c.translate(q * ex, q * .10); c.scale(1, sq); c.new_path(); c.arc(0, 0, q * .085, 0, 7); rgba((.12, .11, .13), a); c.fill(); c.restore()
         c.new_path(); c.set_line_width(q * .075); c.set_line_cap(cairo.LINE_CAP_ROUND)
         if m > 0: c.arc(q * .54, q * .38, q * .20, .25, math.pi - .25)

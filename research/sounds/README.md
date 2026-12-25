@@ -44,3 +44,29 @@ particles (super slowed) by velours · Golden Eyes by MBK Killa Tre (only "Golde
 - Match the mood to the script type above; the discplined.mind-style "you" scripts suit #1, #2, #5, #6, #18.
 - Start the music so a swell or drop lands on the punch line (most beds build at ~0:15-0:25).
 - Trend sounds change weekly; the Researcher re-checks in each trend sweep (`research/trends/`).
+
+## Update 25 Dec 2026: sounds of similar creators, measured levels, Studio-checked picks
+**Identified from the 48 competitor clips in research/videos (Shazam results in research/shazam_results.json) plus yt-dlp metadata.** Rivals that bake the music into "original sound" (@cryothum, @discplined.mind, @motivxmab) have no readable track name: cryothum's 6 clips are NO MATCH in Shazam (music is under the voice or edited), so the sound can't be named. Say so rather than guess.
+
+| Track (Studio name) | Artist | Used by (views) | Studio 25 Dec | Vocals? | Note |
+|---|---|---|---|---|---|
+| Goldeneye 007 - Slowed | prodXXKTJSX | @notchnoir 242K and 201K (Nov 9, 30) | found, 01:00 | beat only per the producer tag; **listen before use** (Shazam names the rap "Golden Eyes" MBK Killa Tre, which has vocals) | this is the "Golden Eyes" sound we thought missing |
+| Succession Main Theme | Geek Music | @notchnoir 915 views (low) | found, 01:00 | no (orchestral) | exists but weak proof; also "Succession (Main Title Theme)" Nicholas Britell 01:00 |
+| Lost and Found (Slowed) | XdrianGM | @nodecash (clip bot2) | found, 01:00 | check | sound ID by Shazam, views unread |
+| where am i supposed to go? | ridgeclub | @veriternal 254.6K top1 and top3 | already on list | no | rivals' top sound confirms list pick #3 |
+| addiction (Slowed) | LONOWN & Asenssia | @nodecash top4 | on list | no | |
+| particles (super slowed) | velours | @nodecash top3 114.5K | not in Studio | | |
+| Dunkin | Hoper Lopez | @noaudiences top3 | not in Studio | | |
+| S0N6F0RMYD34TH Fatal/Ultra Slowed | STAKILLAZ & DISGRACEMODE | @_.anti_cheat._ 980K and others | on list | no | |
+| VYZEE / Vyzee | SOPHIE (Murat edit) | anti_cheat, noaudiences 646.9K | on list | edit has no singing | |
+| Tuesday | Burak Yeter feat. Danelle Sandoval | @lucerum 353.9K x4 | BANNED, vocals | yes | |
+
+**Chopin candidates from the 25 Dec chart, checked in the Studio picker 25 Dec (nothing saved):**
+- Chopin Nocturne No. 2 Piano Playing, moshimo sound design: **04:06**, piano only. Best pick for 61 s+ videos. 679.6K videos use it.
+- Nocturne Op. 9 No. 2, Frederic Chopin & P..., 01:00, piano. OK for shorter videos.
+- Nocturne in E-flat major..., MIZHEGA SERGIY, 04:07, piano. Backup long track.
+- Nocturne in E-Flat Major, Op. 9 No. 2-Chopin-Essential, Sebastian Ardent: **only 00:21**, too short, do not use.
+(Chopin is instrumental, so no singing check needed beyond a normal listen.)
+
+**Measured music level (cloud, ffmpeg, 48 clips).** Method: loudness in 50 ms windows; the quiet 10% of windows (gaps between words, intros) is the music, the loud 90th percentile is voice+music. Result: music sits **about 9-13 dB below voice peaks** in most competitor clips (median 11 dB; cryothum steady at 11 dB; veriternal 13; richardknows22 10-11; notchnoir 9; nodecash 8-10; noaudiences 9-11). The extremes (22-47 dB) are clips with true silence, not measurements. So the working target is **bed 10-12 dB under the voice peaks**, which in Studio terms is roughly bed 25-30% when voice is at 100%, far louder than our old 8-10% (-20 dB). Confidence: medium (+-4 dB), because the quiet windows also hold breaths and room tone and voice peaks vary. Verify on our own render: bed windows at about -11 dB relative to voice windows, voice -15 LUFS final, never clip. Hype phonk sits tighter: 7-9 dB under the voice (anti_cheat, noaudiences).
+Not identifiable: none unrecovered except cryothum's 6 clips (music not matched by Shazam at 2 s and 25 s).

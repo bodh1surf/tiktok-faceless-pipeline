@@ -1,5 +1,5 @@
 # POST m79: The friend who never pays  (NO. 86)
-Status: **READY**  ·  Target slot: **Thu 7 Jan 2027 20:00 UK**  ·  NEW LOOK (bold + people), 16:9, check Drafts first, never upload twice
+Status: **READY**  ·  Target slot: **Thu 31 Dec 2026 20:00 UK**  ·  NEW LOOK (bold + people), 16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m79-friend-never-pays.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m79-friend-never-pays.mp4`) |

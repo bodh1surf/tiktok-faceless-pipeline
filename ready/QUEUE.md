@@ -34,12 +34,12 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 46 | m28 | Your car loan costs you a second car | Mon 4 Jan 2027 23:00 (2nd slot; m27 at 17:00) | Can You Hear The Music - Ludwig Göransson (-20 dB) | SCHEDULED (AI off) | `ready/046-m28-car-loan-second-car/POST.md` |
 | 47 | m31 | You're paying for apps you forgot | Tue 5 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/047-m31-forgotten-apps/POST.md` |
 | 48 | m32 | The kid who saved his first paycheck | Tue 5 Jan 2027 23:00 (2nd slot; m31 at 17:00) | Time - Hans Zimmer (-20 dB) | SCHEDULED (AI off) | `ready/048-m32-first-paycheck/POST.md` |
-| 49 | m36 | Stop waiting for motivation | Wed 6 Jan 2027 17:00 | THE NIGHT - Slowed - nevermore (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/049-m36-stop-waiting-motivation/POST.md` |
+| 49 | m36 | Stop waiting for motivation | Wed 30 Dec 2026 20:00 | THE NIGHT - Slowed - nevermore (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/049-m36-stop-waiting-motivation/POST.md` |
 | 50 | m39 | Discipline beats talent. Always. | Wed 6 Jan 2027 23:00 (2nd slot; m36 at 17:00) | HOPUR - Slowed - cankick & NEVERLOSE (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/050-m39-discipline-beats-talent/POST.md` |
 | 51 | m42 | Comfort is expensive | Thu 7 Jan 2027 17:00 | Memory Reboot - VOJ & Narvent (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/051-m42-comfort-is-expensive/POST.md` |
 | 52 | m35 | You're not lazy. You're scared. | Thu 7 Jan 2027 23:00 (2nd slot; m42 at 17:00) | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/052-m35-not-lazy-scared/POST.md` |
 | 53 | m40 | Be boring for five years | Fri 8 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-20 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/053-m40-be-boring-five-years/POST.md` |
-| 54 | m37 | Your phone is winning | Fri 8 Jan 2027 23:00 (2nd slot; m40 at 17:00) | Destroy it All / YUJI! (Slowed) (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/054-m37-phone-is-winning/POST.md` |
+| 54 | m37 | Your phone is winning | Fri 1 Jan 2027 20:00 (2nd slot; m40 at 17:00) | Destroy it All / YUJI! (Slowed) (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/054-m37-phone-is-winning/POST.md` |
 | 55 | m34 | Your coffee costs a fortune | Sat 9 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/055-m34-coffee-costs-fortune/POST.md` |
 | 56 | m33 | One number doubles your money | Sun 10 Jan 2027 17:00 | Inspiring Violins - D'MICHEL LEB (-20 dB, 3:51 covers full video) | HOLD (owner 23 Dec: test bolder look first) | `ready/056-m33-rule-of-72/POST.md` |
 | 57 | m45 | Your circle sets your ceiling | Sun 10 Jan 2027 23:00 (2nd slot; m33 at 17:00) | where am i supposed to go? - ridgeclub (-12 dB) | HOLD (owner 23 Dec: test bolder look first) | `ready/057-m45-circle-sets-ceiling/POST.md` |
@@ -73,6 +73,6 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 84 | bt04 | Twelve said no | Tue 29 Dec 2026 20:00 UK | Les (Instrumental Slowed) - aurelia & dopuu | SCHEDULED (AI off) | `ready/084-bt04-twelve-said-no/POST.md` |
 
 **Bolder test (rows 79-84), Studio notes 24 Dec:** all six scheduled 20:00 UK, AI off, Everyone. bt03 (26 Dec) and bt06 (28 Dec) are two days apart; bt05 and bt06 are the only vertical ones. bt01 (24 Dec) shared 20:00 with an older post, so it was deleted and redone at 23:00 UK (content check passed, last 35 s played with voice and music) (Studio cannot edit scheduled posts). Content check showed "Something went wrong. Try again later. Retry" on bt01 and bt03 after the editor save; bt05 showed "No issues found".
-| 85 | m78 | Mom kept the receipt | Wed 6 Jan 2027 17:00 | Solas - Jamie Duffy (-20 dB) | READY (new look, approved) | `ready/085-m78-mom-kept-the-receipt/POST.md` |
-| 86 | m79 | The friend who never pays | Thu 7 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY (new look, approved) | `ready/086-m79-friend-never-pays/POST.md` |
-| 87 | m80 | Your TV costs twenty-seven work weeks | Fri 8 Jan 2027 23:00 | Time - Hans Zimmer (-20 dB) | READY (new look, approved) | `ready/087-m80-tv-27-work-weeks/POST.md` |
+| 85 | m78 | Mom kept the receipt | Wed 30 Dec 2026 20:00 | Solas - Jamie Duffy (-20 dB) | READY (new look, approved) | `ready/085-m78-mom-kept-the-receipt/POST.md` |
+| 86 | m79 | The friend who never pays | Thu 31 Dec 2026 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY (new look, approved) | `ready/086-m79-friend-never-pays/POST.md` |
+| 87 | m80 | Your TV costs twenty-seven work weeks | Fri 1 Jan 2027 20:00 | Time - Hans Zimmer (-20 dB) | READY (new look, approved) | `ready/087-m80-tv-27-work-weeks/POST.md` |

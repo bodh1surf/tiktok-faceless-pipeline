@@ -40,7 +40,7 @@ jobs:
             [[ "$id" =~ ^[a-z]+[0-9]+[a-z]?$ ]] || { echo "bad id: $id"; failed="$failed $id"; continue; }
             ok=""
             for try in 1 2 3; do
-              if (cd pipeline/v2 && python tts2.py "$id") && test -s "pipeline/v2/$id/voice.wav" && test -s "pipeline/v2/$id/words.json"; then ok=1; break; fi
+              if (cd pipeline/v2 && timeout 150 python tts2.py "$id") && test -s "pipeline/v2/$id/voice.wav" && test -s "pipeline/v2/$id/words.json"; then ok=1; break; fi
               sleep $((try * 10))
             done
             if [ -n "$ok" ] && save "$id"; then echo "saved $id"; else failed="$failed $id"; fi

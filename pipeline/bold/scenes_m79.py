@@ -1,99 +1,58 @@
-"""m79 The friend who never pays - 16:9 story, bold look (people + places)."""
+"""m79 The friend who never pays - 16:9 story, bold look, second-audit objects and clothes."""
 from bkit import *
 from people import *
-from scenes_m78 import heart
-TAIL = 0.9; LOOP_AT = 0.0
-WORDS = []; ST = []
-def init(cfg, words, timing, starts):
-    global WORDS, ST; WORDS = words; ST = starts
-def S(i): return ST[i]
-def wt(i, key, nth=0):
-    hits = [w['s'] for w in WORDS[i] if w['w'].lower().strip('.,!?:;').startswith(key)]
-    return hits[nth] if len(hits) > nth else ST[i] + .3 * (nth + 1)
-
-def table(x, y=None, w=620, a=1.0):
-    y = FLOOR - 150 if y is None else y; frect(x - w / 2, y, w, 26, 8, (.62, .45, .28), a)
-    ln(x - w * .4, y + 26, x - w * .4, FLOOR, (.42, .31, .20), a, 16); ln(x + w * .4, y + 26, x + w * .4, FLOOR, (.42, .31, .20), a, 16)
-def pocket(x, y, s, a, out):
-    with at(x, y, s):
-        box(x, y, 120, 150, WHITE, a, 8, (.20, .22, .28), 10)
-        if out > 0: poly([(x - 55, y + 70), (x - 55, y + 70 + 110 * out), (x + 55, y + 70 + 110 * out), (x + 55, y + 70)], WHITE, a, 8, (.88, .88, .86))
+from props import *
+TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
+Q = Cue(); init = Q.init; S = Q.S
+YOU = dict(kind='you'); PAL = dict(look='friend')
 
 def s0(t):
-    shop('DINER'); table(1000); k, a = 1.0, 1.0
-    p = eo(seg(t, .3, 1.4)); bx = lerp(1180, 760, p)
-    person(480, FLOOR + 40, 576, 'sit', 'you'); person(1540, FLOOR + 40, 576, 'sit', 'white', face=-1)
-    with at(bx, FLOOR - 190, k * 1.5): box(bx, FLOOR - 190, 230, 170, WHITE, a, 8, (.93, .91, .80), 8); ln(bx - 70, FLOOR - 220, bx + 70, FLOOR - 220, (.3, .3, .3), a, 8); ln(bx - 70, FLOOR - 190, bx + 40, FLOOR - 190, (.3, .3, .3), a, 8)
-    pocket(1540, 430, 1.4, 1.0, eo(seg(t, .7, 1.2)))
-    ring(1540, 430, 210, t, 1.2, .7, GOLD)
+    diner(nx=750)
+    for bx, f in ((455, 1), (1465, -1)): frect(bx - 110, F - 190, 220, 190, 24, (.66, .18, .17)); frect(bx - 110 if f > 0 else bx + 40, F - 400, 70, 400, 24, (.76, .22, .20))
+    person(500, F, 640, 'sit', **YOU); person(1420, F, 640, 'sit', face=-1, to='refuse' if t > .5 else None, u=0, **PAL); y = table(960, F, 660, 230)
+    p = eio(seg(t, .25, 1.0)); meal(1120, y, 210); mug(860, y, 90, t=t); receipt(lerp(1010, 740, p), y, 125, 1, '$38', -.08 * math.sin(p * math.pi))
+    k, a = Q.pop(t, 0, 'pays'); u = seg(t, Q(0, 'pays'), Q(0, 'pays') + .9); note(lerp(560, 830, u), 430 - 60 * math.sin(u * 3.1), 230, a * (1 - .0 * u), -.2 + .3 * u)
 def s1(t):
-    shop(''); person(520, FLOOR + 40, 576, 'stand', 'you', to='carry', u=eo(seg(t, wt(1, 'dinners'), wt(1, 'dinners') + .6)))
-    person(1500, FLOOR + 40, 576, 'stand', 'white', to='refuse', u=.5 + .5 * math.sin(t * 5), face=-1)
-    k, a = pop(t, wt(1, 'dinners') - .1); n = 3
-    for i in range(n):
-        k2, a2 = pop(t, wt(1, ('dinners', 'drinks', 'birthdays')[i]) - .1)
-        with at(820 + i * 190, 300, k2 * 1.2): coin(820 + i * 190, 300, 60, a2)
-    k3, a3 = pop(t, wt(1, 'next') - .1)
-    with at(1000, 560, k3): text('NEXT TIME', 1000, 580, 150, GOLD, a3, outline=12, glow=True)
+    diner(name=''); u = Q.u(t, 1, 'next', .4)
+    for key_, x, f in (('dinners', 260, lambda x, a: meal(x, F, 400, a)), ('drinks', 660, lambda x, a: mug(x, F, 210, a, t=t)), ('birthdays', 1040, lambda x, a: gift(x, F, 290, a))):
+        k, a = Q.pop(t, 1, key_, .15)
+        with at(x, F, k): f(x, a)
+    person(1530, F, 560, 'stand', face=-1, to='refuse', u=u, **PAL)
+    k, a = Q.pop(t, 1, "i'll", .1)
+    with at(1000, 330, k): bubble('NEXT TIME!', 1000, 330, 560, 170, a, tail=1)
 def s2(t):
-    kitchen(); k, a = pop(t, S(2) + .05); x0 = 640
-    with at(x0, 520, 1.5): box(x0, 520, 330, 420, WHITE, a, 8, (.90, .88, .76), 10)
-    n = int(seg(t, wt(2, 'eight'), wt(2, 'stopped')) * 12)
-    for i in range(n): ln(x0 - 120 + (i % 4) * 56, 380 + (i // 4) * 120, x0 - 80 + (i % 4) * 56, 470 + (i // 4) * 120, (.2, .2, .25), a, 8)
-    k2, a2 = pop(t, wt(2, 'three') - .2)
-    with at(1350, 520, k2): text('300', 1350, 520, 360, GOLD, a2, outline=14, glow=True)
-    cross(1350, 520, 360, seg(t, wt(2, 'three') + .2, wt(2, 'three') + .7), RED, a2)
-    person(130, FLOOR + 40, 448, 'stand', 'you')
+    livingroom(window=False); wallet(480, F, 560, cash=3 if t < Q(2, 'three') else 1); v = eo(seg(t, S(2) + .2, Q(2, 'hundred') + .2))
+    for i in range(6):
+        u = seg(t, S(2) + .25 * i, S(2) + .25 * i + .9)
+        if 0 < u < 1: note(lerp(560, 1240, u), 420 - 150 * math.sin(u * math.pi), 200, math.sin(u * math.pi), u * 2)
+    text(f'${int(300 * v)}', 1330, 440, 400, GOLD, 1, outline=16); text('8 YEARS', 1330, 690, 130, WHITE, eo(seg(t, S(2) + .1, S(2) + .4)), outline=10)
 def s3(t):
-    r = bedroom(night=True); bx = r[0] if r else W * .42; person(bx, FLOOR + 10, 563, 'sit', 'you', to='slump', u=.7)
-    k, a = pop(t, wt(3, 'died') - .1)
-    with at(bx + 330, FLOOR - 90, k * 1.1): phone(bx + 330, FLOOR - 90, 0.9, a)
-    fade = eo(seg(t, wt(3, 'died'), wt(3, 'died') + 1)); rgba((0, 0, 0), .35 * fade); P.c.rectangle(0, 0, W, H); P.c.fill()
+    office(); door(1640, F, 230, 440, 1, WHITE, eo(seg(t, S(3) + .8, S(3) + 1.4)), True); person(360, F, 580, 'stand', look='boss', to='point', u=eo(seg(t, Q(3, 'tuesday'), Q(3, 'tuesday') + .4)))
+    p = eio(seg(t, Q(3, 'lose') - .1, Q(3, 'nobody') + .3)); x = lerp(820, 1240, p); person(x, F, 560, 'slump', to='carry', u=.75, **YOU)
+    bx = x + 190; y = F - 270; mug(bx + 40, y - 60, 60, t=t); pencil(bx - 40, y - 90, 130, 1, -1.2); frect(bx - 100, y - 80, 200, 150, 6, TAN); frect(bx - 100, y - 80, 200, 26, 6, shade(TAN, .75))
 def s4(t):
-    street(); p = eo(seg(t, S(4) + .2, S(4) + 1.6)); dx = 1380
-    door(dx, FLOOR, 260, 440, 1, WHITE, eo(seg(t, S(4) + 1.0, S(4) + 1.6)), True)
-    person(lerp(700, 1100, p), FLOOR + 40, 588, 'walk', 'white', swing=p)
-    k, a = pop(t, wt(4, 'bread') - .1)
-    with at(950, 480, k * 1.4): box(950, 520, 140, 170, WHITE, a, 8, (.72, .55, .35), 8); ln(930, 430, 930, 380, WHITE, a, 8)
-    person(260, FLOOR + 40, 512, 'sit', 'you', a=pop(t, 0)[1] * 0 + 1)
-    stage_glow(300, 350, 360, GOLD, .15 + .15 * math.sin(t))
+    street(); door(1500, F, 270, 480, 1, WHITE, Q.u(t, 4, 'door', .5, .3), True); o = Q.u(t, 4, 'door', .4, 0)
+    if o > 0: person(1510, F, 440, 'slump', to='stand', u=o, a=o, face=-1, **YOU)
+    p = eo(seg(t, S(4), Q(4, 'door'))); x = lerp(420, 960, p); person(x, F, 560, 'walk' if p < .96 else 'stand', to='carry', u=.75, **PAL); k, a = 1, 1
+    groceries(x + 185, F - 170, 190); text('6 AM', 420, 330, 230, GOLD, eo(seg(t, S(4) + .1, S(4) + .4)) * (1 - eo(seg(t, Q(4, 'door') - .3, Q(4, 'door')))), outline=12)
 def s5(t):
-    kitchen(); wy = FLOOR - 170; w = math.sin(t * 6)
-    person(1000 + 12 * w, FLOOR + 40, 600, 'push', 'white')
-    for i in range(3):
-        k, a = pop(t, wt(5, 'dishes') + .3 * i - .2)
-        with at(1500, wy - 50 - 40 * i, k): box(1500, wy - 30 - 28 * i, 200, 22, WHITE, a, 7, (.88, .88, .86), 6)
-    for i in range(3):
-        k, a = pop(t, wt(5, 'stayed') - .2 + .35 * i)
-        with at(380 + i * 190, 500, k * 1.1): calendar(380 + i * 190, 500, 170, 190, 'DAY', str(i + 1), a, WHITE, GOLD, 90)
-    person(300, FLOOR + 40, 422, 'stand', 'you', a=0)
+    y = kitchen(); w = math.sin(t * 8); person(720, F, 580, 'carry', to='push', u=.18 + .12 * w, **PAL); sink(1040, y, 460, t=t); oval(935 + 14 * w, y - 90, 88, 88, (.95, .95, .93), 1, (.62, .66, .72), 7); oval(935 + 14 * w, y - 90, 50, 50, (.86, .88, .90))
+    n = 1 + int(5 * seg(t, S(5) + .2, S(5) + 1.6)); plates(1500, y, 330, n)
+    d = 1 + (t > Q(5, 'three') - .05) + (t > Q(5, 'days') - .05); k, a = Q.pop(t, 5, 'stays')
+    with at(330, 420, k): cal_page(330, 420, 300, a, -.05, 'DAY', str(d))
 def s6(t):
-    kitchen(); k, a = pop(t, S(6) + .05)
-    with at(640, 560, k * 1.8): box(640, 560, 260, 170, WHITE, a, 9, (.30, .22, .15), 16); ln(560, 540, 720, 540, GREY, a * .6, 6)
-    with at(1300, 500, k * 1.5): clock(1300, 500, 160, t * .5, a, GOLD, 1.0)
-    stage_glow(1300, 500, 400, GOLD, .25 * a); person(330, FLOOR + 40, 460, 'stand', 'you')
+    livingroom(night=.8, window=False); u = Q.u(t, 6, 'time', .4); sofa(1240, F, 760); person(1090, F, 520, 'sit', to='slump' if t < Q(6, 'spent') else None, u=.25, **YOU); person(1400, F, 520, 'sit', face=-1, to='talk' if t > Q(6, 'spent') else None, u=.0, **PAL)
+    if u < 1: wallet(430, F - 60, 480, 1 - u)
+    if u > 0: stage_glow(430, 500, 400, GOLD, .5 * u); circle(430, 500, 240 * u, (.12, .10, .05), u); clock(430, 500, 240 * u, t, u, GOLD, 1.0)
+    h = Q.pop(t, 6, 'spent', 0)[1]; stage_glow(1240, 480, 420, GOLD, .4 * h)
 def s7(t):
-    kitchen(); u = eo(seg(t, S(7) + .2, S(7) + 1.4))
-    with at(CX, 520, 2.0): box(CX, 520, 330, 420, WHITE, 1 - u, 8, (.90, .88, .76), 10)
-    for i in range(8):
-        x = CX - 130 + (i % 4) * 90; y = 420 + (i // 4) * 120 + 340 * u * u * (1 + .2 * i); r = .5 * u * (i - 3.5)
-        with at(x, y, 1.0, r): box(x, y, 84, 110, WHITE, 1 - u * .6, 7, (.90, .88, .76), 8)
-    person(380, FLOOR + 40, 600, 'stand', 'you', to='cheer', u=.55 * eo(seg(t, S(7), S(7) + 1.0)))
+    livingroom(window=False); u = eo(seg(t, Q(7, 'keeping') - .1, Q(7, 'keeping') + .8)); person(460, F, 560, 'stand', to='cheer', u=u, **YOU)
+    torn(1200, F, 330, u, lambda: receipt(1200, F, 300, 1, '$300'))
 def s8(t):
-    street(); door(1320, FLOOR, 280, 460, 1, WHITE, eo(seg(t, wt(8, 'showing') - .5, wt(8, 'showing') + .3)), True)
-    person(640, FLOOR + 40, 600, 'stand', 'white', to='point', u=eo(seg(t, S(8) + .2, S(8) + .8)))
-    stage_glow(1320, 560, 420, GOLD, .4 * eo(seg(t, wt(8, 'showing'), wt(8, 'showing') + .5)))
-    person(1320, FLOOR + 40, 563, 'stand', 'you', a=eo(seg(t, wt(8, 'showing') + .1, wt(8, 'showing') + .6)))
-    coin(250, 460, 80, pop(t, wt(8, 'money') - .1)[1])
+    street(); person(300, F, 540, 'stand', look='man', to='point', u=eo(seg(t, S(8), S(8) + .4))); note(640 + 12 * math.sin(t * 3), 500, 330, 1, -.06); note(690 + 12 * math.sin(t * 3), 560, 330, 1, .05)
+    o = Q.u(t, 8, 'showing', .5, .4); stage_glow(1380, 540, 480, GOLD, .55 * o); door(1380, F, 320, 520, 1, WHITE, o, True); person(1370, F, 470, 'carry', a=max(0, o), face=-1, **PAL)
+    if o > .3: groceries(1190, F - 130, 170, o)
 def s9(t):
-    kitchen(); person(420, FLOOR + 40, 600, 'phone', 'you')
-    k, a = pop(t, S(9) + .2); u = eo(seg(t, wt(9, 'send') + .2, wt(9, 'send') + 1.6))
-    with at(1000 + 500 * u, 560 - 140 * u, k * 1.2): heart(1000 + 500 * u, 560 - 140 * u, .9, a * (1 - .3 * u), GOLD)
-    person(1560, FLOOR + 40, 563, 'stand', 'white', face=-1, a=1)
-    phone(900, 560, .6, a)
-def s10(t):
-    classroom(''); xs = (480, 960, 1440)
-    for x, kd in zip(xs, ('grey', 'grey', 'white')):
-        desk(x, w=320); person(x - 150, FLOOR, 460, 'sit', kd, to='think' if x == 1440 else 'sit', u=eo(seg(t, S(10), S(10) + .6)))
-    stage_glow(1440 - 30, 620, 240, GOLD, .35 * (.6 + .4 * math.sin(t * 3)))
-SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10]
+    livingroom(night=.6); person(420, F, 560, 'phone', **YOU); a2 = Q.u(t, 9, 'already', .4); person(1500, F, 560, 'phone', face=-1, to='cheer', u=a2, **PAL)
+    u = eio(seg(t, S(9) + .2, S(9) + 1.4)); x = lerp(760, 1060, u); bubble('THANK YOU.', x, 400 - 20 * math.sin(t * 2), 560, 190, eo(seg(t, S(9), S(9) + .3)), ACC, INK, -1 if u < .5 else 1)
+SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9]

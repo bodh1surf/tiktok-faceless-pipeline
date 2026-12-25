@@ -21,10 +21,19 @@ def eio(x): x = cl(x); return 4 * x ** 3 if x < .5 else 1 - (-2 * x + 2) ** 3 / 
 def eb(x): x = cl(x); c1 = 1.70158; c3 = c1 + 1; return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
 def lerp(a, b, u): return a + (b - a) * u
 
-class P: c = None; glow = False; t = 0.0; log = None   # log: list while tools/layoutcheck.py measures a frame
+class P: c = None; glow = False; t = 0.0; log = None; quiet = 0   # log: list while tools/layoutcheck.py measures a frame; quiet > 0 = drawing a backdrop, not an object
 def _dev(x0, y0, x1, y1):
     q = [P.c.user_to_device(a, b) for a, b in ((x0, y0), (x1, y0), (x0, y1), (x1, y1))]
     return min(p[0] for p in q), min(p[1] for p in q), max(p[0] for p in q), max(p[1] for p in q)
+def logbox(name, x0, y0, x1, y1, a):
+    if P.log is not None and not P.quiet: P.log.append(('box', name, _dev(x0, y0, x1, y1), a, 0))
+def place(f):
+    """a backdrop: draws nothing in the glow pass (every primitive skips itself) but still returns its door/bed position; the layout check doesn't count it as an object."""
+    def g(*a, **k):
+        P.quiet += 1
+        try: return f(*a, **k)
+        finally: P.quiet -= 1
+    g.__name__ = f.__name__; return g
 _GLYPH_OK = {}
 def check_glyphs(s):
     """fail loudly instead of rendering an empty box (Anton has no tick/cross/heart: use tick(), cross(), heart())."""
@@ -45,9 +54,18 @@ def noglow(f):
         return f(*a, **k)
     g.__name__ = f.__name__; return g
 
+def lit(col, y0, y1, a=1.0, k=.16):
+    """set the brush to col lit from above: a touch lighter at the top, darker at the bottom, so shapes look solid instead of flat."""
+    if y1 - y0 < 1e-6: return rgba(col, a)
+    g = cairo.LinearGradient(0, y0, 0, y1); g.add_color_stop_rgba(0, *[min(1, v * (1 + k)) for v in col], a); g.add_color_stop_rgba(1, *[v * (1 - k) for v in col], a); P.c.set_source(g)
+def shadow(x, y, w, a=1.0):
+    """soft contact shadow under anything w wide that stands on y."""
+    if P.glow or a <= .01 or w <= 0: return
+    c = P.c; c.save(); c.translate(x, y); c.scale(w * .58, w * .58 * .13); g = cairo.RadialGradient(0, 0, 0, 0, 0, 1); g.add_color_stop_rgba(0, 0, 0, 0, .62 * a); g.add_color_stop_rgba(.6, 0, 0, 0, .32 * a); g.add_color_stop_rgba(1, 0, 0, 0, 0); c.set_source(g); c.new_path(); c.arc(0, 0, 1, 0, 7); c.fill(); c.restore()
+
 def frect(x, y, w, h, r, col, a=1.0, glow=False):
     if P.glow and not glow: return
-    rrect(x, y, w, h, r); rgba(col, a); P.c.fill()
+    rrect(x, y, w, h, r); lit(col, y, y + h, a, 0 if P.quiet else .14); P.c.fill(); logbox('block', x, y, x + w, y + h, a)
 
 def pop(t, t0, d=0.22):
     if t < t0: return 0.7, 0.0
@@ -84,6 +102,7 @@ def rrect(x, y, w, h, r):
 
 def poly(pts, col=WHITE, a=1.0, w=8, fill=None, close=True, glow=False):
     if a <= 0.01 or (P.glow and not glow): return
+    logbox('shape', min(p[0] for p in pts), min(p[1] for p in pts), max(p[0] for p in pts), max(p[1] for p in pts), a if fill is not None else 0)
     c = P.c; c.new_path(); c.move_to(*pts[0])
     for p in pts[1:]: c.line_to(*p)
     if close: c.close_path()
@@ -93,12 +112,13 @@ def poly(pts, col=WHITE, a=1.0, w=8, fill=None, close=True, glow=False):
 
 def box(x, y, w, h, col=WHITE, a=1.0, lw=8, fill=(0.07, 0.08, 0.09), r=14, glow=False):
     if a <= 0.01 or (P.glow and not glow): return
-    rrect(x - w / 2, y - h / 2, w, h, r)
-    if fill is not None: rgba(fill, a); P.c.fill_preserve()
+    rrect(x - w / 2, y - h / 2, w, h, r); logbox('box', x - w / 2, y - h / 2, x + w / 2, y + h / 2, a)
+    if fill is not None: lit(fill, y - h / 2, y + h / 2, a, 0 if P.quiet else .12); P.c.fill_preserve()
     rgba(col, a); P.c.set_line_width(lw); P.c.stroke()
 
 def circle(x, y, r, col=WHITE, a=1.0, lw=0, glow=False):
     if a <= 0.01 or (P.glow and not glow): return
+    logbox('circle', x - r, y - r, x + r, y + r, 0 if lw else a)
     P.c.new_path(); P.c.arc(x, y, r, 0, 2 * math.pi); rgba(col, a)
     if lw: P.c.set_line_width(lw); P.c.stroke()
     else: P.c.fill()

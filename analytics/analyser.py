@@ -155,11 +155,7 @@ def main():
             lines.append('- FLAT CEILING: every post stops at the same first test batch. Nothing has broken out, so '
                          'type/time/sound/cover differences are noise. Fix the first 1-3 seconds before anything else.')
     lines.append(f'- Views holding: {"YES" if ok else "NO" if ok is False else "UNKNOWN"} ({why}).')
-    per_day = max(defaultdict(int, {d: sum(1 for r in rows if r['posted'][:10] == d) for d in {r['posted'][:10] for r in rows}}).values() or [1])
-    if ok:
-        call = f'views hold at {per_day}/day -> keep it; {min(per_day + 1, 3)}/day only once six posts at {per_day}/day have held; judge again after 6 posts at the new rate (max 3).'
-    else:
-        call = f'views NOT holding at {per_day}/day -> step back to {max(per_day - 1, 1)}/day.' if ok is False else 'keep current rate.'
+    call = 'follow the T9 ladder in analytics/TESTS.md (baseline, six posts per step, pass 85%, drop on three under 70%); the "holding" line above is only the quick check.'
     lines.append('- Posts/day call: ' + call)
     lines.append('- ' + followers())
     if rows:

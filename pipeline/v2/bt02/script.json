@@ -137,5 +137,6 @@
   }
  ],
  "aspect": "16:9",
- "look": "bold"
+ "look": "bold",
+ "cut": "slide"
 }

@@ -77,5 +77,75 @@
    "gap": 0.22
   }
  ],
- "vol": 2.1
+ "vol": 2.1,
+ "sfx": [
+  {
+   "line": 0,
+   "s": "coin",
+   "word": "pays"
+  },
+  {
+   "line": 1,
+   "s": "pop",
+   "word": "dinners"
+  },
+  {
+   "line": 1,
+   "s": "pop",
+   "word": "drinks"
+  },
+  {
+   "line": 1,
+   "s": "pop",
+   "word": "birthdays"
+  },
+  {
+   "line": 2,
+   "s": "whoosh"
+  },
+  {
+   "line": 2,
+   "s": "coin",
+   "word": "three"
+  },
+  {
+   "line": 3,
+   "s": "thud",
+   "word": "lose"
+  },
+  {
+   "line": 4,
+   "s": "ding",
+   "word": "door"
+  },
+  {
+   "line": 5,
+   "s": "whoosh"
+  },
+  {
+   "line": 5,
+   "s": "pop",
+   "word": "stays"
+  },
+  {
+   "line": 6,
+   "s": "tick",
+   "word": "time"
+  },
+  {
+   "line": 7,
+   "s": "crack",
+   "word": "keeping"
+  },
+  {
+   "line": 8,
+   "s": "whoosh",
+   "word": "showing"
+  },
+  {
+   "line": 9,
+   "s": "ding",
+   "word": "already"
+  }
+ ]
 }

@@ -13,6 +13,7 @@ The Analyst owns this. The Writer and Maker build the next test in the list; not
 | T8 | 3 a day? | number of posts | six posts at 2 a day must hold 85% first | median of last 3 is 85% of the 3 before, none under 70% | **PASSED 25 Dec**: six posts at 2 a day held (median of last 3 = 692 vs 718, lowest 633 = 88%). 3 a day allowed while the buffer is 7+ days |
 
 | T9 | How many posts a day can we hold? | posts per day, one step at a time | six posts at each new step against the 9 posts before the step | **Pass:** median of the 6 posts at the new step is at least 85% of the baseline B (median views of the 9 posts before the step) and at most 1 of the 6 is under 70% of B. **Drop:** median of any 3 posts in a row is under 70% of B, or the 6-post median is under 85% of B. | **Running: step 3 a day started 25 Dec, B = 718.** Next step 4 a day when the pass holds |
+| T10 | Does the post text work better as a statement than a question? | first line of the TikTok caption: the hook as a statement, against our question | 6 + 6, alternate | likes and comments per 1,000 views, then profile visits | after T5 (from research/reference-study: none of the winners there asked a question, but that's 48 clips from other accounts, not ours) |
 bt01-bt06 also differ in topic, voice and slot (20:00), so T1 is a strong hint, not proof; that's why it asks for a big gap.
 
 ## T9: the step-up ladder (cadence, owner 25 Dec: "slowly increase the videos per day while watching the views")

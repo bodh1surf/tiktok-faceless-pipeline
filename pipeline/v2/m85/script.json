@@ -1,0 +1,96 @@
+{
+ "id": "m85",
+ "title": "Her first cookbook came at forty-nine",
+ "series": "Started Late",
+ "part": 2,
+ "hooks": [
+  "Her first cookbook came at forty-nine.",
+  "She couldn't cook until her thirties.",
+  "Forty-nine and nobody knew her name.",
+  "Julia Child was forty-nine before she published.",
+  "She spent ten years on one book.",
+  "The woman who taught America to cook was forty-nine.",
+  "She started cooking school at thirty-six.",
+  "Ten years, one cookbook, still unknown at forty-nine.",
+  "The late bloomer who made French cooking easy.",
+  "Her first cookbook weighed more than a toddler."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Who started something big in their forties or later? #startedlate #neverlate #cooking #story #fyp",
+ "facts": "Julia Child (born 15 Aug 1912): Mastering the Art of French Cooking, Vol. 1, published Oct 1961 (age 49; co-authors Simone Beck and Louisette Bertholle). Began cooking study in Paris in the late 1940s. SOURCES: Julia Child Foundation / Smithsonian / Britannica. Researcher to confirm before voicing.",
+ "lines": [
+  {
+   "text": "Her first cookbook came at forty-nine.",
+   "caps": "HER FIRST *COOKBOOK* CAME|AT FORTY-NINE.",
+   "gap": 0.3,
+   "picture": "frame 0: Paris kitchen, tall cyan YOU in an apron beside a huge cookbook, giant 49, ? ring; pop 0.4 s book, 1.2 s ring"
+  },
+  {
+   "text": "Julia Child spent her twenties and thirties not cooking at all.",
+   "caps": "JULIA CHILD SPENT HER|TWENTIES AND THIRTIES *NOT*|COOKING AT ALL.",
+   "gap": 0.3,
+   "picture": "a young woman at an office desk, no stove in sight"
+  },
+  {
+   "text": "She was in her thirties when she followed her husband to Paris.",
+   "caps": "SHE WAS IN HER|THIRTIES WHEN SHE FOLLOWED|HER HUSBAND TO *PARIS*.",
+   "gap": 0.3,
+   "picture": "a suitcase, a ship, the Eiffel Tower"
+  },
+  {
+   "text": "There, she walked into a cooking school and sat with the professionals.",
+   "caps": "THERE, SHE WALKED INTO A|COOKING *SCHOOL* AND SAT|WITH THE PROFESSIONALS.",
+   "gap": 0.3,
+   "picture": "a classroom of men in white hats, one tall woman in the front"
+  },
+  {
+   "text": "She burned things, and kept going back to the stove.",
+   "caps": "SHE *BURNED* THINGS,|AND KEPT GOING BACK|TO THE STOVE.",
+   "gap": 0.3,
+   "picture": "a smoking pan, a hand waving the smoke"
+  },
+  {
+   "text": "Then came the book. Years of drafts, tests, and notes.",
+   "caps": "THEN CAME THE *BOOK*.|YEARS OF DRAFTS, TESTS,|AND NOTES.",
+   "gap": 0.3,
+   "picture": "a tall stack of typed pages and recipe cards"
+  },
+  {
+   "text": "It came out when she was forty-nine, and it was huge.",
+   "caps": "IT CAME OUT WHEN|SHE WAS FORTY-NINE,|AND IT WAS *HUGE*.",
+   "gap": 0.3,
+   "picture": "a thick cookbook thumps onto a table"
+  },
+  {
+   "text": "Millions of Americans learned French cooking from her kitchen table.",
+   "caps": "MILLIONS OF AMERICANS LEARNED|FRENCH COOKING FROM HER|*KITCHEN* TABLE.",
+   "gap": 0.3,
+   "picture": "a TV glows with a woman cooking, families watching"
+  },
+  {
+   "text": "She wasn't late. She was learning the whole time.",
+   "caps": "SHE WASN'T LATE.|SHE WAS *LEARNING* THE|WHOLE TIME.",
+   "gap": 0.3,
+   "picture": "a calendar of years filling with small chef hats"
+  },
+  {
+   "text": "Late is just early for the thing you were practicing.",
+   "caps": "LATE IS JUST EARLY|FOR THE THING YOU|WERE *PRACTICING*.",
+   "gap": 0.55,
+   "picture": "the chef hat turns into a crown, gold glow",
+   "punch": true
+  },
+  {
+   "text": "What are you quietly practicing right now?",
+   "caps": "WHAT ARE YOU QUIETLY|*PRACTICING* RIGHT NOW?",
+   "gap": 0.15,
+   "picture": "YOU stirs a pot, notes pinned behind"
+  }
+ ]
+}

@@ -13,25 +13,25 @@ Every thread reads this first. If any other file disagrees, this file wins; fix 
 
 ## Idea and script (Writer, `scripts/WRITING-RULES.md`)
 3. Write **10 hooks, keep 1**, and note in script.json (`"hooks"`) all ten. A hook = a **specific person or number + a surprising verdict**, 8 words or fewer. Advice hooks ("Stop waiting for motivation", "Be more disciplined") are banned.
-4. At least half are about **people you know** (parents, friend who never pays, the quiet one). US-only topics (401k, tax refund) at most 1 in 6.
-5. No fixed 12-line template, no fake-acceptance line, no obligatory loop ending. One line per video must be worth sending to one friend.
-6. Every video belongs to a **named series** and gives a reason to follow for the next part. Caption ends in a **question people can answer about themselves**.
+4. At least half are **true, surprising numbers about people** ("What People Really Do": lost wallets, days left with your parents: our two longest watches). The rest: people you know (parents, friend who never pays, the quiet one). US-only topics (401k, tax refund) at most 1 in 6.
+5. No fixed 12-line template, no fake-acceptance line, no obligatory loop ending. One line per video must be worth sending to one friend. **The surprise lands in the first 5 seconds** (the average viewer leaves there). Never the same shape or closing line as the last three. Invented people: told as "this mom" or "your friend", never "my", and nobody dies or falls ill.
+6. Every video belongs to a **named series** shown on screen the whole time (`"series"` and `"part"` in script.json; the engine draws it). No spoken "next in...": only 1-2% of viewers get that far. Caption ends in a **question people can answer about themselves**.
 7. Length: 20-30 s or 35-55 s. 60 s+ only for a story that needs it, until the account qualifies for payouts (10k followers).
 8. One voice: **Andrew**. (bt01-bt06 keep the voice they were made with.)
 
 ## Picture (Maker, `pipeline/bold`)
 9. Bold look: captions about double the old size (bold 16:9 fits 84% width), drawn shapes for ticks/crosses/hearts, art fills the frame, **one giant word or number per scene**, green for good, red for loss, **gold as the second accent**.
-10. People have **limbs and do the verb** (`people.py`: walk, slump, cheer, refuse, phone...). Scenes happen in **places** (bedroom, shop, classroom, office, street, kitchen), not beside floating icons. Show the action, never a label naming it.
+10. People have **limbs and do the verb** (`people.py`: walk, slump, cheer, refuse, phone...). Everyone but the viewer gets a `look=` (mom, dad, boss...), so no two people look the same. Scenes happen in **places** (kitchen, living room, diner, office, street...), not beside floating icons. Objects come from `props.py`; a new object is drawn properly there first, never a box with a label. Show the action, never a label naming it.
 11. A big change every **2-3 s**; the main figure is not always bottom-left; use `shot()` to push in, pull back or follow.
 12. Rotate looks; never three posts in a row that could be mistaken for each other.
 
 ## Sound and cover
-13. Music goes on in Studio. No sound on back-to-back posts, and it must be at least as long as the video (`tools/postcheck.py` checks). Own effects via `tools/sfx.py`, about one every 2-3 s. Listen to voice + music together before scheduling.
-14. Covers: `covers/new_covers.py`. The video's own colours, its main object, a giant word, nothing under 40 px, JPG.
+13. Music goes on in Studio. No sound on back-to-back posts, and it must be at least as long as the video (`tools/postcheck.py` checks). Own effects: `"sfx"` cues in script.json, about one every 2-3 s; the render mixes them in. Listen to voice + music together before scheduling.
+14. Covers: `covers/new_covers.py`, with a picture drawn for the cover (`pipeline/bold/cover_still.py`), not a cropped video frame. The video's own colours, its main object whole, a giant word, nothing under 40 px, JPG.
     Profile bio, exact: "stories about money and people. new part daily." Nothing on the profile hints at how videos are made.
 
 ## Quality gate (Reviewer, `reviews/STANDARDS.md`)
-15. Faults are pass/fail, then five marks out of 2. **APPROVED = no faults and 8/10 or more.** Phone-size sheet first, zoom second. Must place top 3 of 6 in the stop test.
+15. Faults are pass/fail, then five marks out of 2. **APPROVED = no faults, picture 2, phone 2 and 8/10 or more.** Phone-size sheet first, zoom second. Must place top 3 of 6 in the stop test, and pass the blind picture test (captions off, a stranger can tell what happens).
 16. The Reviewer can reject the **idea**. **Two fix rounds at most**, then the video is dropped or re-scripted.
 
 ## Posting (Maker)

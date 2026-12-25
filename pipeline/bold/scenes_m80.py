@@ -50,3 +50,4 @@ def s9(t):
     u = seg(t, S(9) + .1, S(9) + 1.2)
     if 0 < u < 1: envelope(lerp(470, 900, u), 460 - 120 * math.sin(u * math.pi), 210, math.sin(u * math.pi) ** .4, GOLD, u)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9]
+def cover(F, T): livingroom(night=1, window=False); sofa(330, F, 520); person(330, F, 470, 'sit', 'you'); tv(810, F, 440, 1, .7)

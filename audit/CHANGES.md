@@ -95,3 +95,28 @@ Full reasoning: the audit doc. Approved by Bodhi 24 Dec 15:26 ("ALL OF THEM").
 | 87 | Best model for hooks + review | In force | Rule 22 |  |
 | 88 | Save usage for quality | In force | Rule 22 |  |
 | 89 | PC-off plan | Done | buffer.py in the Analyst's run every 2 days; under 7 days = same-day alert |  |
+
+# Second audit (25 Dec 2026)
+Bodhi, 25 Dec 23:07 and 23:17: do it again, find more, make the changes; better pictures, more engaging. What the first 89 missed:
+
+| # | Found | Changed | Status |
+|---|---|---|---|
+| 90 | The layout check never saw objects in the bold look, only text, so a receipt over the captions passed | It logs every drawn object now, and warns about almost empty pictures | Done |
+| 91 | m78-m80 all scored the same 8 with a weak picture mark | Picture and phone must both be 2; ranked against the last three | Done |
+| 92 | Nobody could name some objects (a red lump for a shoe, a box for a wallet) | 25 real objects in `props.py` | Done |
+| 93 | Everyone was the same white figure | Nine looks with clothes, hair and faces | Done |
+| 94 | Flat, dark, empty rooms | Lit rooms, lamps, shadows, diner and living room | Done |
+| 95 | The camera move was worked out but never applied; crossfades showed two pictures at once | Push in and pull back on every scene, clean cuts | Done |
+| 96 | Scenes timed on guessed seconds | `Cue`: timed on the spoken word, stops if the word isn't there | Done |
+| 97 | Long captions shrank | Split in two instead | Done |
+| 98 | "Next in..." spoken at the end, where 1-2% are left | Series name and part on screen | Done |
+| 99 | The longest watches (o08, o11) are true surprising numbers about people | New series "What People Really Do", at least half of new scripts | In force |
+| 100 | The average viewer leaves at about 5 s | The surprise lands in the first 5 s; 58-85 words | In force |
+| 101 | Series turned into templates (same shape, same closing line) | Never the same as the last three | In force |
+| 102 | Invented "my mom" stories with a death | Third person or "you", nobody dies | Done (m78, m79 rewritten) |
+| 103 | Sound effects tool made, never used | Cues in script.json, mixed by the render | Done (m78-m80) |
+| 104 | Covers cropped heads and numbers, and fell back to a wrong font | Pictures drawn for the cover | Done (m78-m80) |
+| 105 | Nobody checked the picture without words | `tools/blindtest.py` | Done |
+| 106 | Nobody compared a finished video with the best creators | `tools/versus.py` | Done |
+| 107 | A voice run could hang for good | Gives up after 150 s and tries again | Done |
+| 108 | 21 profile visits a week from 8.5K views | Series tag, cover and pinned comment name the next part (test T5) | Testing |

@@ -56,3 +56,4 @@ def s9(t):
     livingroom(night=.6); person(420, F, 560, 'phone', **YOU); a2 = Q.u(t, 9, 'already', .4); person(1500, F, 560, 'phone', face=-1, to='cheer', u=a2, **PAL)
     u = eio(seg(t, S(9) + .2, S(9) + 1.4)); x = lerp(760, 1060, u); bubble('THANK YOU.', x, 400 - 20 * math.sin(t * 2), 560, 190, eo(seg(t, S(9), S(9) + .3)), ACC, INK, -1 if u < .5 else 1)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9]
+def cover(F, T): diner(name=''); stage_glow(330, F - 250, 380, GOLD, .4); receipt(320, F, 280, total='$300'); person(790, F, 500, 'refuse', look='friend', face=-1)

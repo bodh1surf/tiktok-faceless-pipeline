@@ -7,11 +7,11 @@ Q = Cue(); init = Q.init; S = Q.S
 YOU = dict(kind='you'); PAL = dict(look='friend')
 
 def s0(t):
-    diner(nx=1190)
+    diner(nx=960)
     for bx, f in ((455, 1), (1465, -1)): frect(bx - 110, F - 190, 220, 190, 24, (.66, .18, .17)); frect(bx - 110 if f > 0 else bx + 40, F - 400, 70, 400, 24, (.76, .22, .20))
     person(500, F, 640, 'sit', **YOU); person(1420, F, 640, 'sit', face=-1, to='refuse' if t > .5 else None, u=0, **PAL); y = table(960, F, 660, 230)
-    p = eio(seg(t, .25, 1.0)); meal(1120, y, 210); mug(860, y, 90, t=t); receipt(lerp(1010, 740, p), y, 125, 1, '$38', -.08 * math.sin(p * math.pi))
-    k, a = Q.pop(t, 0, 'pays'); u = seg(t, Q(0, 'pays'), Q(0, 'pays') + .9); note(lerp(560, 830, u), 430 - 60 * math.sin(u * 3.1), 230, a * (1 - .0 * u), -.2 + .3 * u)
+    p = eio(seg(t, .25, 1.0)); meal(1210, y, 230); mug(880, y, 95, t=t); bill(lerp(1000, 730, p), y, 172, 1, '$38', -.08 * math.sin(p * math.pi))
+    k, a = Q.pop(t, 0, 'pays'); u = seg(t, Q(0, 'pays'), Q(0, 'pays') + .9); note(lerp(560, 985, u), 430 - 60 * math.sin(u * 3.1), 230, a * (1 - .0 * u), -.2 + .3 * u)
 def s1(t):
     diner(name=''); u = Q.u(t, 1, 'next', .4)
     for key_, x, f in (('dinners', 260, lambda x, a: meal(x, F, 400, a)), ('drinks', 660, lambda x, a: mug(x, F, 210, a, t=t)), ('birthdays', 1040, lambda x, a: gift(x, F, 290, a))):
@@ -25,7 +25,7 @@ def s2(t):
     for i in range(6):
         u = seg(t, S(2) + .25 * i, S(2) + .25 * i + .9)
         if 0 < u < 1: note(lerp(560, 1240, u), 420 - 150 * math.sin(u * math.pi), 200, math.sin(u * math.pi), u * 2)
-    text(f'${int(300 * v)}', 1330, 440, 400, GOLD, 1, outline=16); text('8 YEARS', 1330, 690, 130, WHITE, eo(seg(t, S(2) + .1, S(2) + .4)), outline=10)
+    text(f'~${int(300 * v + .5)}', 1330, 440, 350, GOLD, 1, outline=16); text('8 YEARS', 1330, 690, 130, WHITE, eo(seg(t, S(2) + .1, S(2) + .4)), outline=10)
 def s3(t):
     office(); door(1640, F, 230, 440, 1, WHITE, eo(seg(t, S(3) + .8, S(3) + 1.4)), True); person(360, F, 580, 'stand', look='boss', to='point', u=eo(seg(t, Q(3, 'tuesday'), Q(3, 'tuesday') + .4)))
     p = eio(seg(t, Q(3, 'lose') - .1, Q(3, 'nobody') + .3)); x = lerp(820, 1240, p); person(x, F, 560, 'slump', to='carry', u=.75, **YOU)
@@ -39,7 +39,7 @@ def s5(t):
     y = kitchen(); w = math.sin(t * 8); person(720, F, 580, 'carry', to='push', u=.18 + .12 * w, **PAL); sink(1040, y, 460, t=t); oval(935 + 14 * w, y - 90, 88, 88, (.95, .95, .93), 1, (.62, .66, .72), 7); oval(935 + 14 * w, y - 90, 50, 50, (.86, .88, .90))
     n = 1 + int(5 * seg(t, S(5) + .2, S(5) + 1.6)); plates(1500, y, 330, n)
     d = 1 + (t > Q(5, 'three') - .05) + (t > Q(5, 'days') - .05); k, a = Q.pop(t, 5, 'stays')
-    with at(330, 420, k): cal_page(330, 420, 300, a, -.05, 'DAY', str(d))
+    with at(330, 420, k): cal_page(330, 420, 330, a, -.05, 'DAY', str(d))
 def s6(t):
     livingroom(night=.8, window=False); u = Q.u(t, 6, 'time', .4); sofa(1240, F, 760); person(1090, F, 520, 'sit', to='slump' if t < Q(6, 'spent') else None, u=.25, **YOU); person(1400, F, 520, 'sit', face=-1, to='talk' if t > Q(6, 'spent') else None, u=.0, **PAL)
     if u < 1: wallet(430, F - 60, 480, 1 - u)

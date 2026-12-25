@@ -30,7 +30,7 @@ By eye: every number matches the voice and a source or sum in `facts`, rounded o
 | **Picture** | icons beside a standing figure | real objects, some action | people doing things in a place; big change every 2-3 s; works with the sound off |
 | **New** | could be swapped with one of our last 10 posts | new topic, same look or shape | a stranger would not know it's the same maker's formula |
 | **Payoff** | ends on a slogan | one line worth saving | a line you'd send to a friend **and** a reason to follow for the next one |
-| **On a phone** | have to squint | captions clear, some art too small | everything reads at 390 px wide, one giant word or number per scene |
+| **On a phone** (no label under 70 px at 1080p) | have to squint | captions clear, some art too small | everything reads at 390 px wide, one giant word or number per scene |
 
 Anchors, so 8 means something: old look m45-m62 = about **4** (hook 0-1, picture 1, new 0, payoff 1, phone 1). m31 forgotten apps = **6**. bt03 Sanders = **7** now (picture 1: would no longer pass). The first m78-m80 = **6** (picture 1, phone 1). Picture 2 looks like the re-made m78 (`pipeline/bold/scenes_m78.py`): lit rooms, dressed people, real shoes, tin, van. A 10 should be rare.
 **Rank, don't only mark**: write where this one sits among the last three you marked (best to worst) and why. Two equal totals in a row = re-mark both against each other.

@@ -45,7 +45,7 @@ def draw_tag(t, a=1.0):
     """the series name, on screen from the first second: only 1-2% of viewers reach a spoken 'next in...' at the end."""
     c = CTX['cfg']; s = c.get('series')
     if not s: return
-    n = f"  {c['part']}" if c.get('part') else ''; a = eo(seg(t, .9, 1.3)); sz = 58; y = H - 46 if not VERT else 1500; w = tw(s.upper(), sz); frect(60, y - 26, 10, 52, 3, ACC, a)
+    n = f"  {c['part']}" if c.get('part') else ''; a = eo(seg(t, .9, 1.3)); sz = 78; y = H - 58 if not VERT else 1500; w = tw(s.upper(), sz); frect(56, y - 35, 13, 70, 3, ACC, a)
     text(s.upper(), 90, y, sz, WHITE, a * .92, 'l', outline=7); text(n, 90 + w, y, sz, GOLD, a, 'l', outline=7)
 
 def draw_caption(t, caps, end_t):

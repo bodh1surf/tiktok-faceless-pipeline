@@ -194,7 +194,7 @@ def diner(a=1.0, name='DINER', nx=None):
     frect(-40, FLOOR - 250, W + 80, 18, 0, (.85, .80, .70), a)
     for i in range(int(W / 120) + 1): frect(i * 120 - 30, FLOOR + 6, 60, 22, 0, (.72, .68, .60), a * .5); frect(i * 120 + 30, FLOOR + 28, 60, 26, 0, (.72, .68, .60), a * .5)
     for lx in ((W * .26, W * .74) if not VERT else (W * .5,)): ln(lx, TOP - 40, lx, TOP + 10, (.4, .34, .3), a, 7); lampglow(lx, TOP + 50, 460, a); poly([(lx - 70, TOP + 60), (lx + 70, TOP + 60), (lx + 26, TOP + 5), (lx - 26, TOP + 5)], GOLD, a, 0, (.90, .30, .26))
-    if name: nx = nx or CX; lampglow(nx, TOP - 70, 330, a, (1.0, .25, .22)); text(name, nx, TOP - 74, 105, (1.0, .42, .38), a)
+    if name: nx = nx or CX; lampglow(nx, TOP - 70, 330, a, (1.0, .25, .22)); text(name, nx, TOP - 84, 125, (1.0, .42, .38), a)
     return FLOOR
 @place
 def livingroom(a=1.0, night=0.0, window=True):

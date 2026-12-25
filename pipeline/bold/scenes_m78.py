@@ -54,3 +54,4 @@ def s9(t):
         k, a = Q.pop(t, 9, 'buying')
         with at(1500, F, k): shoes(1240, F, 230, RED, a)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9]
+def cover(F, T): kitchen(); stage_glow(700, F - 260, 420, GOLD, .5); receipt(330, F, 270); shoes(730, F, 560, RED)

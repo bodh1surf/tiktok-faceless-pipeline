@@ -45,8 +45,8 @@
    "picture": "two train rows: a silent row, a chatting row"
   },
   {
-   "text": "Everyone predicted that talking would be worse.",
-   "caps": "EVERYONE PREDICTED|THAT TALKING WOULD|BE *WORSE*.",
+   "text": "People predicted that talking would be worse.",
+   "caps": "PEOPLE PREDICTED|THAT TALKING WOULD|BE *WORSE*.",
    "gap": 0.3,
    "picture": "a red frown bubble over the chatting row"
   },
@@ -57,8 +57,8 @@
    "picture": "the frowns flip into smiles, a green tick"
   },
   {
-   "text": "We assume strangers don't want to hear from us. They do.",
-   "caps": "WE *ASSUME*|STRANGERS DON'T|WANT TO HEAR FROM|US.|THEY DO.",
+   "text": "We assume strangers don't want to hear from us. They don't mind.",
+   "caps": "WE *ASSUME*|STRANGERS DON'T|WANT TO HEAR FROM|US.|THEY DON'T MIND.",
    "gap": 0.55,
    "picture": "a stranger lights up as YOU turns to speak",
    "punch": true

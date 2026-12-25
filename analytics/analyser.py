@@ -155,12 +155,10 @@ def main():
             lines.append('- FLAT CEILING: every post stops at the same first test batch. Nothing has broken out, so '
                          'type/time/sound/cover differences are noise. Fix the first 1-3 seconds before anything else.')
     lines.append(f'- Views holding: {"YES" if ok else "NO" if ok is False else "UNKNOWN"} ({why}).')
-    per_day = max(defaultdict(int, {d: sum(1 for r in rows if r['posted'][:10] == d) for d in {r['posted'][:10] for r in rows}}).values() or [1])
-    if ok:
-        call = f'views hold at {per_day}/day -> keep it; {min(per_day + 1, 3)}/day only once six posts at {per_day}/day have held; judge again after 6 posts at the new rate (max 3).'
-    else:
-        call = f'views NOT holding at {per_day}/day -> step back to {max(per_day - 1, 1)}/day.' if ok is False else 'keep current rate.'
+    call = 'follow the T9 ladder in analytics/TESTS.md (baseline, six posts per step, pass 85%, drop on three under 70%); the "holding" line above is only the quick check.'
     lines.append('- Posts/day call: ' + call)
+    fl=[r['full'] for r in rows if r['full'] is not None]; sh=[r['share_pct']*10 for r in rows if r['share_pct'] is not None]
+    lines.append(f"- Watched to the end: median {fmt(med(fl), '%')}; shares per 1,000 views: median {fmt(med(sh))} (read these first; compare with views once posts under 30 s go out).")
     lines.append('- ' + followers())
     if rows:
         top = max(rows, key=lambda r: r['views'])
@@ -174,11 +172,12 @@ def main():
     for key, title in (('look', 'Look'), ('series', 'Series'), ('ai', 'AI label (before/after split at 19 Dec, not a test)'), ('slot', 'Post time (UK)'), ('type', 'Video type'), ('length_b', 'Length'), ('hook', 'Hook style'),
                        ('sound', 'Sound'), ('cover', 'Cover'), ('theme', 'Colour theme')):
         lines += ['', f'## {title}', table(rows, key)]
-    lines += ['', '## Per video', '| id | posted | age h | views | vs last 10 | 3 s hold | avg watch s | watch % | full % | likes % | saves % | follows | FYP % |',
-              '|---|---|---|---|---|---|---|---|---|---|---|---|---|']
+    lines += ['', '## Per video', '| id | posted | age h | views | full % | shares /1k | vs last 10 | 3 s hold | avg watch s | watch % | likes % | saves % | follows | FYP % |',
+              '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|']
     for r in allrows:
-        lines.append(f"| {r['tid']} | {r['posted']} | {r['age']:.0f} | {r['views']:.0f} | {fmt(vs.get(r['tid']), 'x')} | {fmt(r['hold3'], '%')} | {fmt(r['avg_watch'])} | "
-                     f"{fmt(r['watch_pct'], '%')} | {fmt(r['full'], '%')} | {fmt(r['like_pct'], '%')} | "
+        sh = None if r['share_pct'] is None else r['share_pct'] * 10
+        lines.append(f"| {r['tid']} | {r['posted']} | {r['age']:.0f} | {r['views']:.0f} | {fmt(r['full'], '%')} | {fmt(sh)} | {fmt(vs.get(r['tid']), 'x')} | {fmt(r['hold3'], '%')} | {fmt(r['avg_watch'])} | "
+                     f"{fmt(r['watch_pct'], '%')} | {fmt(r['like_pct'], '%')} | "
                      f"{fmt(r['save_pct'], '%')} | {fmt(r['follows'])} | {fmt(r['fyp'], '%')} |")
     open(os.path.join(HERE, 'latest.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     print('\n'.join(lines[:14]))

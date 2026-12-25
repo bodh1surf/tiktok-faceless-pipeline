@@ -12,7 +12,7 @@ POSES = {
  'run':    (18, 6, 60, 140, -50, 30, 62, -10, -30, -85),
  'sit':    (4, 6, 26, 70, 18, 60, 88, 2, 84, -4),
  'slump':  (24, 34, 14, 22, 8, 14, 6, -2, -4, -8),
- 'cheer':  (-3, -8, 165, 172, -165, -172, 12, 4, -12, -4),
+ 'cheer':  (-3, -8, 132, 160, -132, -160, 12, 4, -12, -4),
  'point':  (2, 0, 88, 90, -12, 10, 8, 2, -8, -4),
  'phone':  (6, 24, 30, 140, -8, 4, 5, 2, -5, -3),
  'think':  (4, 10, 22, 158, 20, 80, 5, 2, -5, -3),
@@ -22,7 +22,7 @@ POSES = {
  'kneel':  (10, 8, 40, 60, 20, 40, 88, 0, 6, -88),
  'talk':   (3, 0, 48, 100, -8, 10, 6, 3, -6, -3),
 }
-__doc__ += ', '.join(POSES) + ". 'lie' = asleep on (x, y).  Places: bedroom, shop, classroom, office, street, kitchen, livingroom."
+__doc__ += ', '.join(POSES) + ". 'lie' = asleep on (x, y).  Places: bedroom, shop, classroom, office, street, kitchen, livingroom, diner."
 SEG = dict(torso=.30, ua=.155, fa=.15, th=.225, sh=.225, head=.105)   # lengths as a share of height
 SKIN = {'you': (CYAN_C, CYAN_E), 'white': ((.95, .95, .92), (.95, .95, .92)), 'grey': ((.52, .53, .55), (.52, .53, .55)), 'dim': ((.30, .31, .33), (.30, .31, .33)), 'gold': (GOLD, GOLD), 'red': (RED, RED)}
 
@@ -174,14 +174,31 @@ def street(a=1.0):
     for i in range(9): frect(((i * 260 - P.t * 0) % (W + 260)) - 130, FLOOR + (H - FLOOR) * .55, 130, 14, 4, (.45, .43, .33), a)
 @place
 def kitchen(a=1.0):
-    _wall((.115, .11, .10), a)
-    for i in range(4 if not VERT else 2): _panel(W * .14 + i * 270, TOP + 70, 245, 160, (.20, .17, .13), a, 6)
-    frect(-40, FLOOR - 170, W + 80, 26, 0, (.60, .58, .54), a); frect(-40, FLOOR - 144, W + 80, 144, 0, (.17, .15, .12), a)
+    _wall((.15, .125, .10), a)
+    for i in range(4 if not VERT else 2): _panel(W * .14 + i * 270, TOP + 70, 245, 160, (.27, .20, .14), a, 6, (.36, .27, .18)); ln(W * .14 + i * 270 + 90, TOP + 95, W * .14 + i * 270 + 90, TOP + 130, (.62, .56, .46), a, 7)
+    lx = W * .82; ln(lx, TOP - 40, lx, TOP + 30, (.34, .30, .26), a, 7); lampglow(lx, TOP + 70, 440, a * .8); poly([(lx - 75, TOP + 80), (lx + 75, TOP + 80), (lx + 28, TOP + 25), (lx - 28, TOP + 25)], GOLD, a, 0, (.80, .30, .24))
+    frect(-40, FLOOR - 170, W + 80, 26, 0, (.66, .60, .52), a); frect(-40, FLOOR - 144, W + 80, 144, 0, (.21, .16, .12), a)
+    for i in range(8): ln(i * 270 + 40, FLOOR - 130, i * 270 + 40, FLOOR - 10, (.28, .21, .15), a, 6)
     return FLOOR - 170            # worktop y
 
+def lampglow(x, y, r, a=1.0, col=(1.0, .80, .48)):
+    if P.glow or a <= .01: return
+    g = cairo.RadialGradient(x, y, 0, x, y, r); g.add_color_stop_rgba(0, *col, .34 * a); g.add_color_stop_rgba(.4, *col, .12 * a); g.add_color_stop_rgba(1, *col, 0); P.c.set_source(g); P.c.new_path(); P.c.arc(x, y, r, 0, 7); P.c.fill()
+@place
+def diner(a=1.0, name='DINER', nx=None):
+    """red booths, checkered floor, neon sign, two hanging lamps."""
+    _wall((.19, .10, .095), a); n = 4 if not VERT else 2
+    frect(-40, FLOOR - 250, W + 80, 18, 0, (.85, .80, .70), a)
+    for i in range(int(W / 120) + 1): frect(i * 120 - 30, FLOOR + 6, 60, 22, 0, (.72, .68, .60), a * .5); frect(i * 120 + 30, FLOOR + 28, 60, 26, 0, (.72, .68, .60), a * .5)
+    for lx in ((W * .26, W * .74) if not VERT else (W * .5,)): ln(lx, TOP - 40, lx, TOP + 10, (.4, .34, .3), a, 7); lampglow(lx, TOP + 50, 460, a); poly([(lx - 70, TOP + 60), (lx + 70, TOP + 60), (lx + 26, TOP + 5), (lx - 26, TOP + 5)], GOLD, a, 0, (.90, .30, .26))
+    if name: nx = nx or CX; lampglow(nx, TOP - 70, 330, a, (1.0, .25, .22)); text(name, nx, TOP - 74, 105, (1.0, .42, .38), a)
+    return FLOOR
 @place
 def livingroom(a=1.0, night=0.0, window=True):
-    _wall((.12, .115, .10), a)
+    _wall((.17, .13, .105) if night < .5 else (.13, .105, .115), a)
+    lx = W - 150 if not VERT else W - 110; ln(lx, FLOOR, lx, TOP + 90, (.34, .27, .20), a, 12); lampglow(lx, TOP + 90, 420, a * (.55 + .35 * night)); poly([(lx - 62, TOP + 110), (lx + 62, TOP + 110), (lx + 38, TOP + 10), (lx - 38, TOP + 10)], GOLD, a, 0, (.93, .76, .45))
+    for px, pw, ph, pc in ((W * .40, 150, 110, (.26, .34, .36)), (W * .49, 90, 120, (.38, .27, .24))): _panel(px, TOP + 60, pw, ph, pc, a, 4, (.36, .28, .20), 8)
+    frect(W * .18, FLOOR + 24, W * .64, 40, 20, (.25, .13, .13), a)
     if window:
         wx = 230; _panel(wx, TOP + 190, 260, 260, (.42 - .36 * night, .55 - .46 * night, .62 - .44 * night), a, 8); ln(wx, TOP + 60, wx, TOP + 320, EDGE, a, 6)
     return FLOOR

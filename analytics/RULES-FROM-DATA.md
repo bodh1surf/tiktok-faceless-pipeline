@@ -3,9 +3,15 @@
 Owned by **Analytics**. Every role reads this before making, reviewing or scheduling a video.
 Updated every analyser run (every 2 days). Newest run wins. Numbers: `analytics/latest.md`. Steps: `runbooks/analytics.md`.
 
-_Last run: Fri 25 Dec 2026, 10:55 UK. 22 posts judged (24 h+). Chrome offline: public counts only (GitHub bot), no watch time, 3 s hold or followers this run. bt01 (first bold-look post, 24 Dec 23:00) and m05 are not in the tracker with a live id, so they are not measured yet._
+_Last run: Fri 25 Dec 2026, 23:40 UK. 24 posts judged. Full Studio pull (watch time, 3 s hold, followers) for the 11 newest posts; public counts for the rest._
 
-**25 Dec: T8 PASSED, 3 a day is allowed.** The last six posts at 2 a day: median of last 3 = 692 vs 718 before (96%), lowest 633 = 88% of 718. All nine AI-label-OFF posts sit at 633-761 views, no decay as they age. Allowed only while `tools/buffer.py` shows 7+ days scheduled (29 posts, 12 days now). Next: T1 judged 31 Dec.
+**25 Dec night: reach is solved, conversion is not.** 12 posts since 19 Dec all got 633-761 views (nothing past 761) but followers are **876**, the same as 5 Dec, and Studio shows only **21 profile views in 7 days on 8,500 video views (0.25%)**. 4 new followers from 12 posts. Viewers watch and leave; almost nobody opens the profile.
+- **3 s hold** (share still watching at 0:03): median 33%, range 23-51%. It does NOT move views: o08 at 51% and m10 at 23% both got ~720. So hold is for quality, views are stuck at ~700 for another reason we have not found.
+- **Best by engagement (sample 12, treat as hints):** o08 "200 days with your parents" hold 51%, avg watch 12.5 s, 45 likes. m04 "Get rich with your day ones" hold 37%, 6 shares (0.9%, 3x any other), 3 saves, 3.2% watched to the end, 1 follow. m12 "sweets kid" hold 40%, 4.0% watched to the end. Worst: m10 "Stay where you are, or go up" hold 23%, 3.3 s.
+- Pattern: hooks about a person you know (parents, day ones, a kid at school) hold 37-51%; abstract advice ("stay where you are", "how to stay motivated") holds 23-30%. Money explainer o05 holds 33%.
+- **Read these first from now on:** watched to the end and shares per 1,000 views (m04 8.6 shares/1k, 3.2% to the end; m12 4.0% to the end; median of all posts 1.4% and 0.0). Posts from 30 Dec carry the new pictures (tracker `look` = new pictures).
+- Bold look (T1): only bt01 is old enough (692 views, hold 37%, 1.0% likes, 80 s long). One post, no verdict.
+- Time slot, look, length, sound: still no effect on views.
 
 ## AI label: stays OFF (Bodhi's rule)
 - 13 posts with it ON (6-18 Dec): median 234 views. 5 judged posts with it OFF (from 19 Dec): median 718.
@@ -18,17 +24,18 @@ _Last run: Fri 25 Dec 2026, 10:55 UK. 22 posts judged (24 h+). Chrome offline: p
 - Time slot (17/20/23), type (motiv blue look vs money vs people), length, sound: no difference big enough to act on (all smaller than the jump at 19 Dec).
 
 ## DO MORE
-1. Openings with a specific person or number and an unexpected verdict (`scripts/WRITING-RULES.md`). Most viewers leave in the first 2 seconds, so this comes before everything else.
-2. People-you-know stories, half of all scripts. "200 days with your parents" held longest (12.5 s).
-3. A named series with a real next part, and a caption question: views bring 0-1 followers a post.
-4. Posts a day follow the T9 ladder in `TESTS.md`: 3 a day now (25 Dec, baseline 718 views), +1 only after six posts at the step hold 85% of baseline, -1 on three in a row under 70%. Needs 7+ days scheduled at the new rate. Skip a slot rather than fill it.
+1. Openings about a person you know (parents, a friend, a classmate) with a number or a verdict. Target 3 s hold 40%+ (median now 33%).
+2. **Make viewers open the profile** (nobody does today): a named series with "Part N", the last line says what comes next, caption ends with a question, Writer and Maker build the first six that way (test T5). Bio now reads "stories about money and people. new part daily." so every video must be a part of something.
+3. **Share-bait on 1 in 3:** a line people send to one person ("send this to your day one"). m04 got 6 shares, the only post that did; shares may be what lifts a video past ~700 (unproven, one post). Test: next six such posts against the last six.
+4. Posts a day follow T9 in `TESTS.md` (3 a day now, baseline 718).
+5. First-second rules stay (hook text at frame 0, voice at 0.0 s, first line done by 1.5 s).
 
 ## STOP
-1. New videos in the old blue look. 2. Testing colour, cover, sound or time slot: no effect seen. 3. Ranking anything with fewer than 3 posts. 4. Advice hooks.
+1. New videos in the old blue look. 2. Testing colour, cover, sound or time slot: no effect seen. 3. Ranking anything with fewer than 3 posts. 4. Advice hooks, especially abstract ones ("stay where you are", "how to stay motivated": hold 23-30%).
 
 ## Open items
 - Every run: total followers into `studio/followers.csv`, 3-second hold into `snapshots.csv`. What we test: `TESTS.md`.
-- Watch time and 3 s hold for o03-m12 not pulled (Chrome was offline 25 Dec). Tracker needs rows for bt01 (24 Dec 23:00) and m05's current Studio id; get both from Studio next run.
+- 3 s hold still missing for the 12 AI-on posts and o03 (not worth chasing). Pull bt05 (25 Dec 20:00) and m13 (25 Dec 23:00) next run; add their ids to the tracker.
 
 ## How this is decided
 `python3 analytics/analyser.py` reads `analytics/studio/snapshots.csv` + `analytics/tracker.csv` (notes column carries `AI label ON/OFF`) and writes `analytics/latest.md`, including an AI-label table. Views "hold" if the last 3 posts' median is at least 85% of the 3 before and none is under 70%.

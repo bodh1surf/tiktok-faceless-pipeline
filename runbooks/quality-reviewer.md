@@ -23,10 +23,13 @@ If the video or commit in the hand-off does not exist, reply to the Video Maker 
 V = the mp4. W = `pipeline/v2/<id>/words.json`. Read `reviews/STANDARDS.md` fresh each time; it holds the limits and the marks.
 ```
 mkdir -p /tmp/x; python3 tools/phonesheet.py V /tmp/x/phone.jpg; python3 tools/stoptest.py V /tmp/x/stop.jpg; bash reviews/tools/sheets.sh V /tmp/x
+python3 tools/blindtest.py V W /tmp/x/blind.jpg; python3 tools/versus.py V /tmp/x/versus.jpg
 ```
 1. Open phone.jpg. Can you read it and tell what happens? Write one sentence.
 2. Open stop.jpg. Rank A-F by which you would stop for, write it down, then `cat /tmp/x/stop.key`. Ours 4th or lower = DENIED, new opening.
 3. Is the idea worth making (STANDARDS section 0)? If not: IDEA REJECTED, stop here.
+4. Open blind.jpg before reading the script. Write what each picture shows and name its objects, then `cat /tmp/x/blind.key`. Fewer than 8 in 10 right, or an object you can't name = DENIED.
+5. Open versus.jpg. Write the one biggest gap between our row and the best ones.
 
 ## 2. Faults
 ```
@@ -36,10 +39,10 @@ python3 reviews/tools/capscan.py V W
 Any FAIL = DENIED (still list every other fault you find, so one round fixes all). Open every M9 span, sheet_0N.jpg, hook.jpg and ending.jpg. For each suspected fault grab the frame (`ffmpeg -v error -y -ss 12.4 -i V -frames:v 1 /tmp/x/t.png`) and look before writing it down. Recompute the sums yourself. Check the sound with `python3 tools/postcheck.py ready/<folder>` when POST.md exists.
 
 ## 3. Mark it
-Five marks of 0, 1 or 2 with one reason each (table in STANDARDS B), compared with the anchors there and the last three videos you marked. Do not start from a "usual" number.
+Five marks of 0, 1 or 2 with one reason each (table in STANDARDS B), compared with the anchors there. Then rank it against the last three you marked, best to worst, and say why. Do not start from a "usual" number.
 
 ## 4. Verdict
-- **APPROVED**: no faults, stop test top 3, 8 or more.
+- **APPROVED**: no faults, stop test top 3, picture 2, phone 2, total 8 or more.
 - **DENIED**: anything else. The fix prompt lists faults first, then the one change that would lift the lowest mark.
 - **Two rounds at most.** r2 still fails: write DROPPED (or IDEA REJECTED), tell the Writer why in one line, move on.
 - The marks per video go in the log so the Analyst can compare them with views: a score that doesn't track views gets changed.
@@ -51,7 +54,7 @@ Template (copy exactly):
 # <id> "<title>" (money explainer if it is one) - review r<N>
 
 - File: <video path> @ <commit> (<duration> s, 1080p60)
-- Verdict: **APPROVED / DENIED / DROPPED / IDEA REJECTED** <total>/10 = hook _ picture _ new _ payoff _ phone _. Stop test: ranked _ of 6. <one line summary>
+- Verdict: **APPROVED / DENIED / DROPPED / IDEA REJECTED** <total>/10 = hook _ picture _ new _ payoff _ phone _. Stop test: ranked _ of 6. Blind test: _ of _. Biggest gap to the best: <one line>. Against the last three: <order>. <one line summary>
 - Sound: <name> (researched list #<n>) OK / NOT ON LIST
 
 ## Facts / maths

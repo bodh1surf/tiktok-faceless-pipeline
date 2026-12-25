@@ -33,19 +33,20 @@ Only build a script whose idea the Reviewer has passed. Lengths and sound: `RULE
 6. Mispronounced word: add it to `pipeline/v2/pronunciations.json` and re-voice.
 
 ## 3. Scenes file (`pipeline/bold/scenes_<id>.py`)
-1. Start with `from bkit import *` and `from people import *`, `TAIL = 0.9`, `LOOP_AT = 0.0`; copy the `init`, `S`, `wt` helpers from `scenes_bt03.py`. One function per spoken line, `SCENES = [s0, s1, ...]`.
-2. See everything you can draw: `cd pipeline/bold && python3 people_demo.py /tmp/demo.png`. `person(x, FLOOR, 420, 'stand', 'you', to='cheer', u=seg(t, t0, t0 + .4))` does a verb on its word. Places: `bedroom()`, `shop(name)`, `classroom(board)`, `office()`, `street()`, `kitchen()`. Camera: `with shot(t, t0, t1, 1, 1.25, at_=(x, y)):`.
-3. Per scene: one place or a full frame of art, one giant word or number, something big changing every 2-3 s, the action on its word. Green good, red loss, gold second accent. Don't leave YOU bottom-left every time.
-4. Symbols (tick, cross, heart) are drawn: `tick()`, `cross()`, never typed. Text in a box: `boxed()`/`fit()`.
-5. `python3 tools/layoutcheck.py <id>` (seconds) until PASS, then stills: `cd pipeline/bold && python3 engine.py ../v2/<id> scenes_<id> 0.0,1.3,4,8` and look. Delete `prev_*` after.
-6. Sound effects: put `"sfx"` cues in script.json, `python3 tools/sfx.py mix pipeline/v2/<id>`. The engine picks them up.
+1. Copy `scenes_m78.py`: `from bkit import *`, `from people import *`, `from props import *`, `Q = Cue(); init = Q.init; S = Q.S`. One function per spoken line, `SCENES = [s0, s1, ...]`.
+2. See everything you can draw: `cd pipeline/bold && python3 people_demo.py /tmp/demo.png` (people, places, 25 objects). `person(x, FLOOR, 560, 'stand', look='mom', to='cheer', u=...)`: looks are mom, dad, gran, grandad, friend, woman, man, boss, kid; `'you'` = the cyan viewer. Places: `kitchen() livingroom() diner() bedroom() office() street() shop(name) classroom(board)`. An object that isn't in `props.py` gets drawn there properly first; never a box with a label.
+3. Time things on words, never on guessed seconds: `Q.pop(t, line, 'word')`, `Q.u(t, line, 'word', length)`, `Q(line, 'word')`. It stops with an error if the word isn't spoken.
+4. Per scene: one lit place, one hero object or person, one giant word or number, the action on its word with something in the hands, a big change every 2-3 s. Counters run from the first frame. Green good, red loss, gold second accent. The engine adds the camera push, clean cuts, lighting, series tag and splits long captions.
+5. script.json: `"series"`, `"part"`, `"sfx"` cues (see m78). Leave `"cut"` out (`"slide"` is the old crossfade, only bt01-bt06).
+6. Symbols (tick, cross, heart) are drawn: `tick()`, `cross()`, never typed. Text in a box: `boxed()`/`fit()`.
+7. `python3 tools/layoutcheck.py <id>` (seconds) until PASS, and look at every L6 "almost empty" span; then stills of every line: `cd pipeline/bold && python3 engine.py ../v2/<id> scenes_<id> 0.0,1.3,4,8`. Delete `prev_*` after.
 (The old blue look is `pipeline/motiv`; only held videos use it.)
 
 ## 4. Render + checks
 1. Push, then render on GitHub, several at once: `gh api -X POST repos/bodh1surf/tiktok-faceless-pipeline/actions/workflows/render.yml/dispatches -f ref=main -f 'inputs[ids]=bt07 bt08'`. It makes the upload copy, runs every check and puts `<id>.mp4`, `<id>-checks.txt` and `<id>-phone.jpg` on the `renders` release. Fetch: `bash tools/getrender.sh bt07 <folder>`. About 5 min for a 50 s video.
    Or here: `python3 engine.py ../v2/<id> scenes_<id>` (about 4 min per 50 s), `bash pipeline/bold/upload.sh pipeline/v2/<id> <dest>.mp4`, `bash tools/selfcheck.sh <dest>.mp4 pipeline/v2/<id>/words.json`.
 2. Fixes: M2 peak too high, re-run upload.sh with `LIM=0.62 VOL=2.2`; too quiet, raise VOL by 0.5. M7, `regap.py <id> --gap 0.5 --punch 0.5` and re-render. M9, pop the next object earlier. M10, draw the object from t=0. M11, it names the line and the text.
-3. Look at `python3 tools/phonesheet.py <mp4>` and `python3 tools/stoptest.py <mp4>` yourself before the Reviewer does.
+3. Look at `tools/phonesheet.py`, `tools/stoptest.py`, `tools/blindtest.py <mp4> <words.json>` and `tools/versus.py <mp4>` yourself before the Reviewer does. A picture mark of 1 is a no since 25 Dec.
 4. Commit the scenes and script. The draft video stays on the `renders` release: it is replaced by the next render of the same id, so commit the video file only once it is APPROVED (`bash tools/getrender.sh <id> <folder>`, then check the file is the one the Reviewer passed). A video rendered here instead of on GitHub has no release copy, so commit it.
 
 ## 5. Quality Reviewer
@@ -62,7 +63,7 @@ Only build a script whose idea the Reviewer has passed. Lengths and sound: `RULE
 3. **APPROVED**: commit the approved video file, then go to step 6.
 
 ## 6. Cover
-`covers/new_covers.py` (instructions at its top): one line per video, the video's main object big in the lower half, giant word, output JPG. Look at it at 130 px wide.
+Add `def cover(F, T):` to the scenes file (one hero object, one person at most, nothing cropped), `cd pipeline/bold && python3 cover_still.py <id>`, add a line to `covers/new_covers.py`, run it. Look at it at 130 px wide.
 
 ## 7. POST.md + QUEUE
 1. Copy the last `ready/NNN-*/POST.md` to `ready/<NO>-<id>-<slug>/POST.md`. Change these fields:

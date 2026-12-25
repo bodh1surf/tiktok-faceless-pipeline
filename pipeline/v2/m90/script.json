@@ -1,0 +1,81 @@
+{
+ "id": "m90",
+ "title": "Buffett made ninety-nine percent after fifty",
+ "series": "The Real Price",
+ "part": 3,
+ "series_tag": "THE REAL PRICE 3",
+ "hooks": [
+  "Buffett made ninety-nine percent after fifty.",
+  "Buffett's first stock came at eleven. The fortune came at sixty.",
+  "Ninety-nine percent of his money came after fifty.",
+  "The age counter tells the story.",
+  "He was rich at fifty. He was richer after.",
+  "Almost all of Buffett's fortune came after his fiftieth birthday.",
+  "Patience was the whole strategy.",
+  "Eighty-four billion dollars, and almost none before fifty.",
+  "Buffett's bar stays flat for decades.",
+  "The price of Buffett's fortune was time."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "How long are you willing to stay in the game? #realprice #buffett #patience #money #fyp",
+ "facts": "Morgan Housel, The Psychology of Money (2020), reported in CNBC 3 May 2024: Buffett's net worth about $84.5B, of which about $84.2B accumulated after his 50th birthday (99.6%) and about $81.5B after age 65. First stock at age 11 (well-known biography detail; Researcher to cite). Net worth moves; say 'about'. No year in voice.",
+ "lines": [
+  {
+   "text": "Buffett made ninety-nine percent after fifty.",
+   "caps": "BUFFETT MADE|*NINETY-NINE*|PERCENT AFTER|FIFTY.",
+   "gap": 0.3,
+   "picture": "frame 0 vertical: a giant age counter 50 over a tall empty money bar, a tiny figure at its base, ? ring; pop 0.4 s counter, 1.2 s bar jumps"
+  },
+  {
+   "text": "Author Morgan Housel did the math on his fortune.",
+   "caps": "AUTHOR MORGAN|HOUSEL DID THE|*MATH* ON HIS|FORTUNE.",
+   "gap": 0.3,
+   "picture": "a hand with a pencil over a long ledger sheet"
+  },
+  {
+   "text": "It comes to about eighty-four billion dollars.",
+   "caps": "IT COMES TO ABOUT|*EIGHTY-FOUR*|BILLION DOLLARS.",
+   "gap": 0.3,
+   "picture": "a giant 84B stacks up beside the empty bar"
+  },
+  {
+   "text": "He bought his first stock at eleven.",
+   "caps": "HE BOUGHT HIS|FIRST STOCK AT|*ELEVEN*.",
+   "gap": 0.3,
+   "picture": "counter spins to 11, a tiny kid holds a stock slip, bar flat"
+  },
+  {
+   "text": "At thirty, the bar was flat. At forty, still flat.",
+   "caps": "AT THIRTY,|THE BAR WAS *FLAT*.|AT FORTY,|STILL *FLAT*.",
+   "gap": 0.3,
+   "picture": "counter ticks 30, 40, the bar a thin line"
+  },
+  {
+   "text": "Everything he made before fifty is a sliver of the total.",
+   "caps": "EVERYTHING HE MADE|BEFORE FIFTY IS A|*SLIVER* OF THE|TOTAL.",
+   "gap": 0.3,
+   "picture": "counter 50, a hair-thin sliver at the base of the bar glows"
+  },
+  {
+   "text": "After sixty-five, he added about eighty-one billion more.",
+   "caps": "AFTER *SIXTY-FIVE*,|HE ADDED ABOUT|EIGHTY-ONE BILLION|MORE.",
+   "gap": 0.3,
+   "picture": "counter climbs 65 to 90, the bar rockets to the top"
+  },
+  {
+   "text": "He didn't start late. He stayed long enough.",
+   "caps": "HE DIDN'T START|LATE.|HE *STAYED* LONG|ENOUGH.",
+   "gap": 0.15,
+   "picture": "the full bar glows gold, the age counter reads 90",
+   "punch": true
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

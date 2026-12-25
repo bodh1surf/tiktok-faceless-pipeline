@@ -144,6 +144,11 @@ def tv(x, y, w, a=1.0, flick=0.0, stand=True):
     if stand: shadow(x, y, w, a); frect(x - w * .42, y - w * .20, w * .84, w * .20, 8, (.40, .28, .18), a); frect(x - w * .40, y - w * .17, w * .39, w * .14, 5, (.30, .20, .13), a); frect(x + w * .01, y - w * .17, w * .39, w * .14, 5, (.30, .20, .13), a)
     ln(x, y - w * .30, x, y - w * .21, GREY, a, 18); ln(x - w * .14, y - w * .21, x + w * .14, y - w * .21, GREY, a, 14)
     box(x, y - w * .60, w, w * .58, (.62, .63, .66), a, 10, (.05 + .10 * flick, .12 + .16 * flick, .22 + .26 * flick), 12)
+    if flick > .05:      # something is on: a cartoon sunset with hills
+        c = P.c; c.save(); c.new_path(); c.rectangle(x - w * .488, y - w * .878, w * .976, w * .556); c.clip(); sy = y - w * .50; f = a * (.7 + .3 * flick)
+        frect(x - w * .5, y - w * .89, w, w * .58, 0, (.16, .24, .46), f); circle(x + w * .37, sy - w * .24, w * .085, (.98, .70, .30), f)
+        for hx, hr, hc in ((-.32, .30, (.16, .36, .34)), (.10, .26, (.12, .30, .30)), (.42, .32, (.10, .25, .27))): circle(x + w * hx, sy + w * (.10 + hr * .72), w * hr, hc, f)
+        c.restore()
     return y - w * .60
 def sofa(x, y, w, a=1.0, col=(.62, .27, .29)):
     """sofa standing on y; sit people with their feet at y (seat height about .27 w)."""

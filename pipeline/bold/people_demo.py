@@ -1,16 +1,34 @@
-"""Picture sheet of every pose and place: cd pipeline/bold && python3 people_demo.py [out.png]"""
-import sys; out = sys.argv[1] if len(sys.argv) > 1 else 'people_demo.png'; sys.argv = sys.argv[:1]
-from bkit import *; from people import *; import people
-N = 6; names = list(people.POSES); S = cairo.ImageSurface(cairo.FORMAT_RGB24, W * 2, H * 4); C = cairo.Context(S)
-def cell(i, f):
-    s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); P.c = cairo.Context(s); P.t = 1.3; P.c.set_source_rgb(.03, .035, .04); P.c.paint(); f(); C.set_source_surface(s, (i % 2) * W, (i // 2) * H); C.paint()
-def poses(ns):
-    for k, n in enumerate(ns): person(170 + k * 265, FLOOR, 400, n, 'you' if k % 3 == 0 else 'white'); text(n.upper(), 170 + k * 265, FLOOR + 70, 48)
+"""Picture sheet of every pose, look, place and object.  python3 people_demo.py [out.png]   (run from pipeline/bold)"""
+import sys; OUT = sys.argv[1] if len(sys.argv) > 1 else '/tmp/people.png'; sys.argv = sys.argv[:1]
+from people import *; from props import *; from PIL import Image
+def poses(names):
+    def f():
+        for i, n in enumerate(names): x = 160 + i * 270; person(x, FLOOR, 420, n, 'you' if i % 2 else 'white'); text(n, x, FLOOR + 70, 60)
+    return f
+def looks():
+    for i, n in enumerate(LOOKS): person(130 + i * 208, FLOOR, 330 if n == 'kid' else 420, 'talk' if i % 2 else 'stand', look=n, face=1 if i % 3 else -1); text(n, 130 + i * 208, FLOOR + 70, 52)
+def row(*items):
+    def f():
+        n = len(items)
+        for i, (nm, d) in enumerate(items): x = W * (i + .5) / n; d(x); text(nm, x, FLOOR + 80, 56, GOLD)
+    return f
 def bed(): x, y = bedroom(); lie(x, y, 520)
-def sh(): d = shop('CORNER SHOP'); person(330, FLOOR, 420, 'point', 'you'); person(d, FLOOR, 330, 'stand', 'grey')
-def cl_(): classroom('WHY?'); [(desk(x, w=300), person(x - 150, FLOOR, 360, 'sit', k)) for x, k in ((500, 'you'), (1000, 'grey'), (1500, 'grey'))]
-def of(): office(); chair(800); desk(1080, laptop=True, w=420); person(800, FLOOR, 470, 'sit', 'you')
-def st(): street(); person(500, FLOOR, 430, 'run', 'you'); person(1100, FLOOR, 400, 'phone', 'grey'); person(1500, FLOOR, 400, 'slump', 'white', face=-1)
-def ki(): kitchen(); person(CX, FLOOR + 40, 460, 'carry', 'you')
-for i, f in enumerate((lambda: poses(names[:7]), lambda: poses(names[7:]), bed, sh, cl_, of, st, ki)): cell(i, f)
-S.write_to_png(out); print('wrote', out)
+def sh(): d = shop('CORNER SHOP'); person(330, FLOOR, 420, 'point', 'you'); person(d, FLOOR, 330, 'stand', look='man')
+def cr(): classroom('2 + 2 = ?'); desk(1350, laptop=True); person(1250, FLOOR, 400, 'sit', look='kid'); person(420, FLOOR, 420, 'phone', 'you')
+def off(): office(); desk(960, w=460, laptop=True); chair(700); person(700, FLOOR, 400, 'sit', 'you'); person(1500, FLOOR, 420, 'refuse', look='boss', face=-1)
+def stre(): street(); person(700, FLOOR, 420, 'run', 'you'); person(1300, FLOOR, 420, 'slump', look='gran')
+def kit(): y = kitchen(); person(900, FLOOR, 420, 'carry', look='mom')
+def lr(): livingroom(); sofa(620, FLOOR, 620); person(620, FLOOR, 420, 'sit', 'you'); tv(1450, FLOOR, 520, 1, .5)
+def tr(): train(1, 1.0); person(500, FLOOR, 400, 'sit', 'you'); person(1300, FLOOR, 420, 'phone', look='woman')
+P1 = row(('shoes', lambda x: shoes(x, FLOOR, 330)), ('wallet', lambda x: wallet(x, FLOOR, 330, cash=2)), ('wallet+photo', lambda x: wallet(x, FLOOR, 330, pic=True)), ('groceries', lambda x: groceries(x, FLOOR, 230)), ('plates', lambda x: plates(x, FLOOR, 260)))
+P2 = row(('van', lambda x: van(x, FLOOR, 600)), ('car2', lambda x: car2(x, FLOOR, 520)), ('sink', lambda x: sink(x, FLOOR - 100, 380, t=1)))
+P3 = row(('tin', lambda x: tin(x, FLOOR, 330)), ('tin open', lambda x: tin(x, FLOOR, 330, openp=1)), ('receipt', lambda x: receipt(x, FLOOR, 190)), ('photo', lambda x: photo(x, FLOOR, 240, who='mom', person=person)), ('meal', lambda x: meal(x, FLOOR, 330)))
+P4 = row(('remote', lambda x: remote(x, FLOOR, 110)), ('cal_page', lambda x: cal_page(x, FLOOR - 160, 280, big='27')), ('cal_stack', lambda x: cal_stack(x, FLOOR, 190, 14, big='27')), ('key', lambda x: key(x, FLOOR - 120, 280)), ('pencil', lambda x: pencil(x, FLOOR - 120, 320, rot=-.4)), ('mug', lambda x: mug(x, FLOOR, 190, t=1)))
+P5 = row(('tshirt', lambda x: tshirt(x, FLOOR, 330, print_='1')), ('note', lambda x: note(x, FLOOR - 120, 290)), ('gift', lambda x: gift(x, FLOOR, 230)), ('phone_call', lambda x: phone_call(x, FLOOR, 190, t=.1)), ('building', lambda x: building(x, FLOOR, 250, 6, name='HQ')), ('table', lambda x: table(x, FLOOR, 280)))
+SHEETS = [poses(list(POSES)[:7]), poses(list(POSES)[7:]), looks, P1, P2, P3, P4, P5, bed, sh, cr, off, stre, kit, lr, tr]
+ims = []
+for f in SHEETS:
+    m = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); P.c = cairo.Context(m); P.c.set_source_rgb(.03, .035, .04); P.c.paint(); P.t = 1.0; P.glow = False; f(); m.write_to_png('/tmp/_s.png'); ims.append(Image.open('/tmp/_s.png').convert('RGB').resize((960, 540), Image.LANCZOS))
+S = Image.new('RGB', (1920, 540 * ((len(ims) + 1) // 2)))
+for i, im in enumerate(ims): S.paste(im, (i % 2 * 960, i // 2 * 540))
+S.save(OUT); print('wrote', OUT)

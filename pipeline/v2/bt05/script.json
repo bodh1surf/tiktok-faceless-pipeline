@@ -101,5 +101,6 @@
   }
  ],
  "aspect": "9:16",
- "look": "bold"
+ "look": "bold",
+ "cut": "slide"
 }

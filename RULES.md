@@ -35,7 +35,7 @@ Every thread reads this first. If any other file disagrees, this file wins; fix 
 16. The Reviewer can reject the **idea**. **Two fix rounds at most**, then the video is dropped or re-scripted.
 
 ## Posting (Maker)
-17. 2 a day (17:00, 23:00 UK) plus the one bold test at 20:00; 3 a day only if the last six posts at 2 a day hold. Skip a slot rather than fill it.
+17. 3 a day is allowed (T8 passed 25 Dec: the last six posts at 2 a day held, median 692 vs 718): 17:00, 20:00, 23:00 UK, only while `python3 tools/buffer.py` shows 7+ days scheduled. Skip a slot rather than fill it.
 18. Keep **7-10 days** scheduled, not 30, so results can change what comes next. `python3 tools/buffer.py` shows how many days are left; under 7 = tell the coordinator that day.
 19. After a post: reply to comments in the first hour, answer good ones with a video, pin the best three videos (jobs for the next PC session).
 

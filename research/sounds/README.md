@@ -44,3 +44,18 @@ particles (super slowed) by velours · Golden Eyes by MBK Killa Tre (only "Golde
 - Match the mood to the script type above; the discplined.mind-style "you" scripts suit #1, #2, #5, #6, #18.
 - Start the music so a swell or drop lands on the punch line (most beds build at ~0:15-0:25).
 - Trend sounds change weekly; the Researcher re-checks in each trend sweep (`research/trends/`).
+
+## Update 25 Dec 2026: what similar creators use now
+Owner asked for the popular sounds of similar creators, with loudness. Findings (one TikTok page at a time, owner's PC):
+- **Our closest rivals bake the music into "original sound"**, so no named track exists to copy: @cryothum (132.6K followers, recent 7K-52K views, 52.2K = 65 s "best age to start getting rich"), @discplined.mind (56.2K, recent posts under 1K), @motivxmab (16.5K, recent 253 views). Their music level cannot be read from a page; it sits under the voice as in our "bed" rule below.
+- Reading the music field of a video page is the only way to get a name, so named-sound data stays with the older research above (anti_cheat, credora07, richardknows22, noapplauseneeded_, owner refs). Those rows still stand.
+- TikTok `/discover/songs-for-motivational-edits` froze the owner's Chrome tab on 25 Dec: do not open it again; the earlier pass (6 Dec) already took THE NIGHT from it.
+
+**New instrumental candidates from the 25 Dec trend chart (trendrole.com, counts = videos using the sound).** NOT yet checked in Studio: the Maker must search the exact name in the picker before use, record the length, and fall back to the list above if missing.
+| Exact name (chart) | Artist | Videos | Weekly | Mood | Use | Vol |
+|---|---|---|---|---|---|---|
+| Nocturne in E-Flat Major, Op. 9 No. 2-Chopin-Essential | Sebastian Ardent | 338.2K | +11% | calm piano, wistful | people stories, "late bloomer" (Started Late series) | 8-10% |
+| Chopin Nocturne No. 2 Piano Playing | moshimo sound design | 679.6K | +2.1% | calm piano | same | 8-10% |
+| Chopin Nocturne No. 2(110090) | soundweaver (S.O) | 281.3K | +3.9% | calm piano | same | 8-10% |
+Rule stays: instrumental only, listen before use, voice 0 dB, bed about -20 dB (8-10%), hype about -15 dB (15-20%). The chart also lists vocal tracks (Go Get That Money, MONEYMONEYMONEY, Everything On Fire): banned.
+Good-sounding loudness: voice -15 LUFS final mix, bed never louder than the quietest word of the voice.

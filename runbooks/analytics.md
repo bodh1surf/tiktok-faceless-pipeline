@@ -52,6 +52,9 @@ If you hit a login page or a CAPTCHA: stop, go to B, and write "Studio sign-in n
 - Every row needs: `style`, `length_s`, `hook`, `sound`, `post_time_local`, `url`, `cover_style`, `theme`. Fill blanks from `ready/*/POST.md` or the script. Style text must contain one of these words so the analyser groups it: `money`, `people`, `hype`, `growth`, `motivxmab` (blue look).
 - Add a column note `AI label ON` or `AI label OFF` in `notes` for every row. Rule: all posts up to and including b06 (posted before 19 Dec) = ON. Posts from the Video Maker's "AI redo" (19 Dec on) = OFF. Check `ready/QUEUE.md` or `posting/` log if unsure.
 
+- `look` column: posts from 30 Dec 2026 on use the new pictures. Write `new pictures` for them. bt01-bt06 stay `bolder` (T1 on 31 Dec judges only those).
+- Report **watched to the end (full %)** and **shares per 1,000 views** first, then 3 s hold, then views (headline and per-video table do this). Compare them with views once posts under 30 s are out.
+
 ## Step 4. Run the analyser
 `python3 analytics/analyser.py`. Read the top of `analytics/latest.md` (Headline) and the tables.
 

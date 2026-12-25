@@ -7,7 +7,7 @@ Q = Cue(); init = Q.init; S = Q.S
 YOU = dict(kind='you'); PAL = dict(look='friend')
 
 def s0(t):
-    diner(nx=750)
+    diner(nx=1190)
     for bx, f in ((455, 1), (1465, -1)): frect(bx - 110, F - 190, 220, 190, 24, (.66, .18, .17)); frect(bx - 110 if f > 0 else bx + 40, F - 400, 70, 400, 24, (.76, .22, .20))
     person(500, F, 640, 'sit', **YOU); person(1420, F, 640, 'sit', face=-1, to='refuse' if t > .5 else None, u=0, **PAL); y = table(960, F, 660, 230)
     p = eio(seg(t, .25, 1.0)); meal(1120, y, 210); mug(860, y, 90, t=t); receipt(lerp(1010, 740, p), y, 125, 1, '$38', -.08 * math.sin(p * math.pi))
@@ -33,7 +33,7 @@ def s3(t):
 def s4(t):
     street(); door(1500, F, 270, 480, 1, WHITE, Q.u(t, 4, 'door', .5, .3), True); o = Q.u(t, 4, 'door', .4, 0)
     if o > 0: person(1510, F, 440, 'slump', to='stand', u=o, a=o, face=-1, **YOU)
-    p = eo(seg(t, S(4), Q(4, 'door'))); x = lerp(420, 960, p); person(x, F, 560, 'walk' if p < .96 else 'stand', to='carry', u=.75, **PAL); k, a = 1, 1
+    p = eo(seg(t, S(4), Q(4, 'door'))); x = lerp(420, 960, p); person(x, F, 560, 'walk' if p < .96 else 'stand', to='carry', u=.75, mood=1, **PAL); k, a = 1, 1
     groceries(x + 185, F - 170, 190); text('6 AM', 420, 330, 230, GOLD, eo(seg(t, S(4) + .1, S(4) + .4)) * (1 - eo(seg(t, Q(4, 'door') - .3, Q(4, 'door')))), outline=12)
 def s5(t):
     y = kitchen(); w = math.sin(t * 8); person(720, F, 580, 'carry', to='push', u=.18 + .12 * w, **PAL); sink(1040, y, 460, t=t); oval(935 + 14 * w, y - 90, 88, 88, (.95, .95, .93), 1, (.62, .66, .72), 7); oval(935 + 14 * w, y - 90, 50, 50, (.86, .88, .90))
@@ -50,7 +50,7 @@ def s7(t):
     torn(1200, F, 330, u, lambda: receipt(1200, F, 300, 1, '$300'))
 def s8(t):
     street(); person(300, F, 540, 'stand', look='man', to='point', u=eo(seg(t, S(8), S(8) + .4))); note(640 + 12 * math.sin(t * 3), 500, 330, 1, -.06); note(690 + 12 * math.sin(t * 3), 560, 330, 1, .05)
-    o = Q.u(t, 8, 'showing', .5, .4); stage_glow(1380, 540, 480, GOLD, .55 * o); door(1380, F, 320, 520, 1, WHITE, o, True); person(1370, F, 470, 'carry', a=max(0, o), face=-1, **PAL)
+    o = Q.u(t, 8, 'showing', .5, .4); stage_glow(1380, 540, 480, GOLD, .55 * o); door(1380, F, 320, 520, 1, WHITE, o, True); person(1370, F, 470, 'carry', a=max(0, o), face=-1, mood=1, **PAL)
     if o > .3: groceries(1190, F - 130, 170, o)
 def s9(t):
     livingroom(night=.6); person(420, F, 560, 'phone', **YOU); a2 = Q.u(t, 9, 'already', .4); person(1500, F, 560, 'phone', face=-1, to='cheer', u=a2, **PAL)

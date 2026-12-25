@@ -1,9 +1,11 @@
 {
  "id": "m84",
- "title": "Your commute costs twelve work weeks",
+ "title": "Your commute costs six work weeks",
  "series": "The Real Price",
  "part": 2,
+ "series_tag": "THE REAL PRICE 2",
  "hooks": [
+  "Your commute costs almost six work weeks.",
   "Your commute costs twelve work weeks.",
   "Your drive is a quarter of your work year.",
   "Five hundred hours a year, spent in traffic.",
@@ -12,85 +14,60 @@
   "The traffic jam takes three months of work.",
   "You work for free for twelve weeks.",
   "Your car eats half a quarter.",
-  "Two hours a day costs a whole season.",
-  "The longest meeting you attend is your drive."
+  "Two hours a day costs a whole season."
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+14%",
+ "rate": "+4%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "Time (Hans Zimmer)",
- "caption": "How long is your commute each day? Do the math. #realprice #commute #time #life #fyp",
- "facts": "Computed, illustrative assumption: 2 hours a day round trip x 250 working days = 500 h; /40 h = 12.5 forty-hour weeks. Adjust to your own commute.",
+ "caption": "How long is your commute? Do the math: do you lose weeks too? #realprice #commute #time #life #fyp",
+ "facts": "Source: US Census Bureau American Community Survey, mean one-way travel time to work 27.6 minutes (2019), census.gov newsroom 'One-way travel time to work rises'. Computed: 27.6 x 2 = 55.2 min/day; x 250 working days = 13,800 min = 230 h; / 40 h = 5.75 work weeks. Illustrative; assumes 250 commute days; remote days not counted.",
  "lines": [
   {
-   "text": "Your commute costs twelve work weeks.",
-   "caps": "YOUR COMMUTE COSTS *TWELVE*|WORK WEEKS.",
+   "text": "Your commute costs almost six work weeks.",
+   "caps": "YOUR COMMUTE COSTS|ALMOST *SIX* WORK|WEEKS.",
    "gap": 0.3,
-   "picture": "frame 0: highway at dawn, cyan YOU at the wheel, a giant 12 WEEKS floats over the road, ? ring; pop 0.4 s number, 1.2 s ring"
+   "picture": "frame 0: a dashboard view down a long highway, a giant 5.75 on the odometer, ? ring; pop 0.4 s number, 1.2 s ring"
   },
   {
-   "text": "Let's count it. Say two hours a day, there and back.",
-   "caps": "LET'S COUNT IT.|SAY *TWO* HOURS A DAY,|THERE AND BACK.",
+   "text": "The average American spends nearly twenty-eight minutes getting to work.",
+   "caps": "THE AVERAGE|AMERICAN SPENDS|NEARLY|*TWENTY-EIGHT*|MINUTES GETTING TO|WORK.",
    "gap": 0.3,
-   "picture": "a car icon drives out and back, a clock reads 2 HOURS"
+   "picture": "a car on a road, a clock hand sweeping 28 minutes"
   },
   {
-   "text": "Maybe yours is less. Maybe yours is more. This is the math.",
-   "caps": "MAYBE YOURS IS LESS.|MAYBE YOURS IS MORE.|THIS IS THE *MATH*.",
+   "text": "Each way. So that's about fifty-five minutes, every working day.",
+   "caps": "EACH WAY.|SO THAT'S ABOUT|*FIFTY-FIVE*|MINUTES,|EVERY WORKING DAY.",
    "gap": 0.3,
-   "picture": "a calculator pops up on the dashboard"
+   "picture": "the car turns around at the office and drives back, odometer ticks"
   },
   {
-   "text": "Two hours, two hundred fifty working days. That's five hundred hours.",
-   "caps": "TWO HOURS,|TWO HUNDRED FIFTY WORKING DAYS.|THAT'S *FIVE* HUNDRED HOURS.",
+   "text": "Two hundred fifty working days adds up to two hundred thirty hours.",
+   "caps": "TWO HUNDRED FIFTY|WORKING DAYS ADDS|UP TO TWO HUNDRED|*THIRTY* HOURS.",
    "gap": 0.3,
-   "picture": "two hundred fifty tally marks sweep, counter reaches 500"
+   "picture": "a long road unrolling, tally marks stack along its edge"
   },
   {
-   "text": "A work week is forty hours. Five hundred divided by forty is twelve and a half.",
-   "caps": "A WORK WEEK IS|FORTY HOURS.|FIVE HUNDRED DIVIDED BY|FORTY IS TWELVE AND|A *HALF*.",
+   "text": "A work week is forty hours. That's almost six weeks, unpaid.",
+   "caps": "A WORK WEEK IS|FORTY HOURS.|THAT'S ALMOST *SIX*|WEEKS, UNPAID.",
    "gap": 0.3,
-   "picture": "500 ÷ 40 = 12.5 on a road sign"
+   "picture": "a giant road sign: 230 H ÷ 40 = 5.75, a pay slip blank"
   },
   {
-   "text": "Twelve and a half work weeks, a year, spent between home and the office.",
-   "caps": "TWELVE AND A HALF|WORK WEEKS,|A YEAR,|SPENT BETWEEN HOME AND|THE *OFFICE*.",
-   "gap": 0.3,
-   "picture": "a stack of twelve calendar weeks beside the road, half a week on top"
-  },
-  {
-   "text": "Nobody pays you for that time. You also pay for the gas.",
-   "caps": "NOBODY PAYS YOU FOR|THAT TIME.|YOU ALSO PAY FOR|THE *GAS*.",
-   "gap": 0.3,
-   "picture": "a gas pump, coins draining, an empty pay slip"
-  },
-  {
-   "text": "It's the longest meeting you attend, and it has no agenda.",
-   "caps": "IT'S THE LONGEST *MEETING*|YOU ATTEND,|AND IT HAS NO AGENDA.",
-   "gap": 0.3,
-   "picture": "a meeting table in a car, an empty agenda board"
-  },
-  {
-   "text": "Move closer, or work from home one day, and you win weeks back.",
-   "caps": "MOVE *CLOSER*,|OR WORK FROM HOME|ONE DAY,|AND YOU WIN WEEKS BACK.",
-   "gap": 0.3,
-   "picture": "a house moves next to the office, calendar pages flip back"
-  },
-  {
-   "text": "You don't just pay for the commute in gas. You pay in weeks.",
-   "caps": "YOU DON'T JUST PAY|FOR THE COMMUTE IN GAS.|YOU PAY IN *WEEKS*.",
+   "text": "You pay for the job twice: once with gas, once with weeks.",
+   "caps": "YOU PAY FOR THE|JOB *TWICE:* ONCE|WITH GAS,|ONCE WITH WEEKS.",
    "gap": 0.55,
-   "picture": "a gas pump hose turns into calendar pages poured into the tank",
+   "picture": "a gas pump hose pouring calendar pages into a car tank",
    "punch": true
   },
   {
-   "text": "Next in The Real Price: what your phone really costs.",
-   "caps": "NEXT IN THE REAL|PRICE: WHAT YOUR *PHONE*|REALLY COSTS.",
+   "text": "Work from home one day a week, and you win back over a week.",
+   "caps": "WORK FROM *HOME* ONE|DAY A WEEK,|AND YOU WIN BACK|OVER A WEEK.",
    "gap": 0.15,
-   "picture": "a phone with a price tag swinging from a cord"
+   "picture": "a house slides next to the office, the road shrinks"
   }
  ]
 }

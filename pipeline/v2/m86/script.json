@@ -1,0 +1,79 @@
+{
+ "id": "m86",
+ "title": "Ten percent stopped",
+ "series": "What People Really Do",
+ "part": 1,
+ "series_tag": "WHAT PEOPLE REALLY DO 1",
+ "hooks": [
+  "Ten percent of seminary students stopped.",
+  "They were rushing to give a talk on kindness.",
+  "Same students. Same talk. Different clock.",
+  "Sixty-three percent helped when they had time.",
+  "A man groaned in a doorway. Most walked past.",
+  "The Good Samaritan experiment, in sixty seconds.",
+  "Hurry cut helping from sixty-three to ten percent.",
+  "Seminary students walked past a man in pain.",
+  "They were late to talk about helping.",
+  "Kindness has a deadline."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "What makes people stop to help? Would you have stopped? #psychology #kindness #study #people #fyp",
+ "facts": "Darley & Batson (1973), 'From Jerusalem to Jericho', Journal of Personality and Social Psychology 27(1): 100-108. 67 seminary students; a slumped man in a doorway on the way to give a talk; 63% helped when not in a hurry, 10% when in a high hurry. Sources via Stanford SPARQ summary. Researcher to confirm figures before voicing.",
+ "lines": [
+  {
+   "text": "Ten percent of seminary students stopped.",
+   "caps": "*TEN* PERCENT OF|SEMINARY STUDENTS|STOPPED.",
+   "gap": 0.3,
+   "picture": "frame 0: a campus path, a man slumped in a doorway, a student in a hurry runs past a giant 10%, ? ring; pop 0.4 s number, 1.2 s ring"
+  },
+  {
+   "text": "Researchers told them to cross campus and give a talk on the Good Samaritan.",
+   "caps": "RESEARCHERS TOLD|THEM TO CROSS|CAMPUS AND GIVE A|*TALK* ON THE GOOD|SAMARITAN.",
+   "gap": 0.3,
+   "picture": "students with notes, a signpost to a lecture hall"
+  },
+  {
+   "text": "On the way, a man sat slumped in a doorway, coughing.",
+   "caps": "ON THE WAY,|A MAN SAT *SLUMPED*|IN A DOORWAY,|COUGHING.",
+   "gap": 0.3,
+   "picture": "a GIANT slumped man in a doorway, a student passes close"
+  },
+  {
+   "text": "Some were told they were late. Others had plenty of time.",
+   "caps": "SOME WERE TOLD|THEY WERE *LATE*.|OTHERS HAD PLENTY|OF TIME.",
+   "gap": 0.3,
+   "picture": "a big clock racing for some, a slow clock for others"
+  },
+  {
+   "text": "With time to spare, sixty-three percent stopped to help.",
+   "caps": "WITH TIME TO|SPARE, *SIXTY-THREE*|PERCENT STOPPED TO|HELP.",
+   "gap": 0.3,
+   "picture": "a student kneels by the man, a green tick"
+  },
+  {
+   "text": "In a hurry, only ten percent did.",
+   "caps": "IN A HURRY,|ONLY *TEN* PERCENT|DID.",
+   "gap": 0.3,
+   "picture": "a student sprints past, a red cross over a giant 10"
+  },
+  {
+   "text": "Same people. Same talk about kindness. Only the clock changed.",
+   "caps": "SAME PEOPLE.|SAME TALK ABOUT|KINDNESS.|ONLY THE *CLOCK*|CHANGED.",
+   "gap": 0.3,
+   "picture": "a giant clock between two students, one helping, one running"
+  },
+  {
+   "text": "Most people don't ignore help. They're just late.",
+   "caps": "MOST PEOPLE DON'T|IGNORE HELP.|THEY'RE JUST *LATE*.",
+   "gap": 0.15,
+   "picture": "the man in the doorway glows as a student slows down",
+   "punch": true
+  }
+ ]
+}

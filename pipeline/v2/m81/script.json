@@ -77,14 +77,9 @@
   {
    "text": "What have you been collecting all these years? Write it down.",
    "caps": "WHAT HAVE YOU BEEN|*COLLECTING* ALL THESE YEARS?|WRITE IT DOWN.",
-   "gap": 0.3,
-   "picture": "YOU writes at a desk, pages flying out"
-  },
-  {
-   "text": "Next in Started Late: a woman whose first cookbook came at forty-nine.",
-   "caps": "NEXT IN STARTED LATE:|A WOMAN WHOSE FIRST|*COOKBOOK* CAME AT FORTY-NINE.",
    "gap": 0.15,
-   "picture": "a stove, a whisk, a hand-lettered cover"
+   "picture": "YOU writes at a desk, pages flying out"
   }
- ]
+ ],
+ "series_tag": "STARTED LATE 1"
 }

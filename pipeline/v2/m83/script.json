@@ -1,9 +1,11 @@
 {
  "id": "m83",
- "title": "Dad's wallet held one photo",
+ "title": "Ray carried one photo",
  "series": "People You Know",
  "part": 4,
+ "series_tag": "PEOPLE YOU KNOW 4",
  "hooks": [
+  "Ray carried one photo. Not of his kids.",
   "Dad's wallet held one photo. Not mine.",
   "My dad carried a stranger for forty years.",
   "Dad never said her name. The wallet did.",
@@ -12,8 +14,7 @@
   "Dad's wallet had one picture. We never asked.",
   "The only photo he kept was my grandma.",
   "He carried her. He never said it.",
-  "The wallet that explained my dad.",
-  "Dad's worn wallet held a woman we'd never met."
+  "The wallet that explained my dad."
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
@@ -23,74 +24,56 @@
  "sound": "Solas (Jamie Duffy)",
  "backup": "snowfall (Øneheart & reidenshi)",
  "caption": "Who does your dad carry with him? Have you asked? #dad #family #story #love #fyp",
- "facts": "First-person story, no statistics.",
+ "facts": "Invented story, third person; no statistics.",
  "lines": [
   {
-   "text": "Dad's wallet held one photo. Not mine.",
-   "caps": "DAD'S WALLET HELD ONE *PHOTO*.|NOT MINE.",
+   "text": "Ray carried one photo. Not of his kids.",
+   "caps": "RAY CARRIED ONE|*PHOTO*.|NOT OF HIS KIDS.",
    "gap": 0.3,
-   "picture": "frame 0: bedroom, cyan YOU holds an old brown wallet open, a small faded photo glows, giant 1 PHOTO, ? ring; pop 0.4 s photo, 1.2 s ring"
+   "picture": "frame 0: bedroom, cyan YOU holds an old brown wallet open, a faded photo glows, giant 1 PHOTO, ? ring; pop 0.4 s photo, 1.2 s ring"
   },
   {
-   "text": "After he passed, I opened it, expecting us. Me, my sister, Mom.",
-   "caps": "AFTER HE PASSED,|I OPENED IT,|*EXPECTING* US.|ME, MY SISTER, MOM.",
+   "text": "His daughter Jo found it when she borrowed his wallet for gas money.",
+   "caps": "HIS DAUGHTER JO|FOUND IT WHEN SHE|BORROWED HIS|*WALLET* FOR GAS|MONEY.",
    "gap": 0.3,
-   "picture": "YOU opens the wallet at a table, three family faces ghost above it"
+   "picture": "a giant worn wallet fills the frame, Jo's hand pulling out a photo"
   },
   {
-   "text": "There was just one picture. A young woman I had never seen.",
-   "caps": "THERE WAS JUST ONE PICTURE.|A YOUNG *WOMAN* I|HAD NEVER SEEN.",
+   "text": "A young woman in a plain dress, standing outside a small house.",
+   "caps": "A YOUNG *WOMAN* IN A|PLAIN DRESS,|STANDING OUTSIDE A|SMALL HOUSE.",
    "gap": 0.3,
-   "picture": "the photo: a young woman in a plain dress by a house"
+   "picture": "a GIANT faded photo of a young woman fills the frame, Jo small beside it"
   },
   {
-   "text": "On the back, in his handwriting: Mom. Cleaning houses.",
-   "caps": "ON THE BACK,|IN HIS HANDWRITING: *MOM*.|CLEANING HOUSES.",
+   "text": "On the back, in his handwriting: Mom. Cleaned offices at night.",
+   "caps": "ON THE BACK,|IN HIS|HANDWRITING: *MOM*.|CLEANED OFFICES AT|NIGHT.",
    "gap": 0.3,
-   "picture": "photo flipped over, shaky handwriting"
+   "picture": "the giant photo flipped over, big shaky handwriting MOM"
   },
   {
-   "text": "My grandmother. He raised us never saying her name.",
-   "caps": "MY *GRANDMOTHER*.|HE RAISED US NEVER|SAYING HER NAME.",
+   "text": "Ray's mother was eighty-one now. He hadn't visited in two years.",
+   "caps": "RAY'S MOTHER WAS|*EIGHTY-ONE* NOW.|HE HADN'T VISITED|IN TWO YEARS.",
    "gap": 0.3,
-   "picture": "a quiet dinner table, an empty chair"
+   "picture": "a lonely porch light on a small house, calendar pages flying"
   },
   {
-   "text": "She cleaned houses at night so he could go to school.",
-   "caps": "SHE *CLEANED* HOUSES AT|NIGHT SO HE COULD|GO TO SCHOOL.",
+   "text": "Jo had never met her. Dad had never said a word.",
+   "caps": "JO HAD *NEVER* MET|HER.|DAD HAD *NEVER* SAID|A WORD.",
    "gap": 0.3,
-   "picture": "a woman scrubbing floors in a dark house, a boy asleep on a sofa"
+   "picture": "an empty chair at a family table"
   },
   {
-   "text": "He carried her in his pocket for forty years. He never said it.",
-   "caps": "HE *CARRIED* HER IN|HIS POCKET FOR FORTY YEARS.|HE NEVER SAID IT.",
+   "text": "That evening, Jo called her grandmother. A shaky voice said, is that Ray's girl? Come hungry.",
+   "caps": "THAT EVENING,|JO CALLED HER|GRANDMOTHER.|A SHAKY VOICE|SAID,|IS THAT RAY'S|GIRL?|COME *HUNGRY*.",
    "gap": 0.3,
-   "picture": "the wallet in a back pocket, years flipping by"
+   "picture": "Jo on the phone, an old woman smiling in a warm kitchen"
   },
   {
-   "text": "That night I did something I hadn't done in a year. I called her.",
-   "caps": "THAT NIGHT I DID|SOMETHING I HADN'T DONE|IN A YEAR.|I *CALLED* HER.",
-   "gap": 0.3,
-   "picture": "YOU on the phone, an elderly voice, a lamp glow"
-  },
-  {
-   "text": "She cried. Then she laughed. She said, he finally told you.",
-   "caps": "SHE CRIED.|THEN SHE *LAUGHED*.|SHE SAID,|HE FINALLY TOLD YOU.",
-   "gap": 0.3,
-   "picture": "the old woman smiling in her kitchen, a bubble: HE TOLD YOU"
-  },
-  {
-   "text": "Dads don't say it. They carry it.",
-   "caps": "DADS DON'T SAY IT.|THEY *CARRY* IT.",
-   "gap": 0.55,
-   "picture": "a hand holding a worn wallet to the heart, gold glow",
-   "punch": true
-  },
-  {
-   "text": "Call someone tonight. Don't wait for the wallet.",
-   "caps": "CALL SOMEONE TONIGHT.|DON'T WAIT FOR THE *WALLET*.",
+   "text": "Some people don't say it. They carry it.",
+   "caps": "SOME PEOPLE DON'T|SAY IT.|THEY *CARRY* IT.",
    "gap": 0.15,
-   "picture": "YOU dials a phone, the photo shines beside it"
+   "picture": "a GIANT wallet with the photo glowing inside, gold glow",
+   "punch": true
   }
  ]
 }

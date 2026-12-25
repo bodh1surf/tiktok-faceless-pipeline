@@ -1,0 +1,73 @@
+{
+ "id": "m78",
+ "title": "Her mom kept the receipt",
+ "series": "People You Know",
+ "part": 1,
+ "series_tag": "PEOPLE YOU KNOW 1",
+ "hooks": [
+  "Her mom kept one receipt for forty years.",
+  "Mom kept the receipt for forty years.",
+  "My dad never missed a bus. He missed every birthday.",
+  "Grandad's hands shook. His writing never did.",
+  "The quiet one in class now signs the cheques.",
+  "My brother lent two hundred. Eight years, still waiting.",
+  "Dad's wallet held one photo. Not mine.",
+  "She cleaned offices at four a.m. and paid for three degrees.",
+  "My boss never said thank you. The raise did.",
+  "Nobody at his funeral knew his job."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "Why do parents keep old things? What did yours keep? #family #parents #gratitude #story #fyp",
+ "facts": "Invented story, third person; no statistics. Nine dollars ninety-five is the story's invented price.",
+ "lines": [
+  {
+   "text": "Her mom kept one receipt for forty years.",
+   "caps": "HER MOM KEPT ONE|*RECEIPT* FOR FORTY|YEARS.",
+   "gap": 0.3,
+   "picture": "frame 0: kitchen, a woman cyan YOU holds a yellowed receipt, giant 40 YEARS, ? ring; pop 0.4 s receipt, 1.2 s ring"
+  },
+  {
+   "text": "Nina found it in a cookie tin, under the spare keys.",
+   "caps": "NINA FOUND IT IN A|COOKIE *TIN*,|UNDER THE SPARE|KEYS.",
+   "gap": 0.3,
+   "picture": "a GIANT receipt fills the frame, Nina small beside the open tin"
+  },
+  {
+   "text": "Nine dollars and ninety-five cents. A pair of small shoes.",
+   "caps": "NINE DOLLARS AND|NINETY-FIVE CENTS.|A PAIR OF SMALL|*SHOES*.",
+   "gap": 0.3,
+   "picture": "giant receipt, tiny red shoes drawn beside it"
+  },
+  {
+   "text": "Her first pair. She was four. Her mom worked two jobs back then.",
+   "caps": "HER FIRST PAIR.|SHE WAS *FOUR*.|HER MOM WORKED TWO|JOBS BACK THEN.",
+   "gap": 0.3,
+   "picture": "mom walks out a door with two work badges"
+  },
+  {
+   "text": "Forty years of moving house, and the receipt came along every time.",
+   "caps": "FORTY YEARS OF|*MOVING* HOUSE,|AND THE RECEIPT|CAME ALONG EVERY|TIME.",
+   "gap": 0.3,
+   "picture": "a moving van, a hand dropping the tin in a box"
+  },
+  {
+   "text": "Nina asked why. Her mom smiled and said, that was the day I knew I could do it.",
+   "caps": "NINA ASKED WHY.|HER MOM SMILED AND|SAID,|THAT WAS THE DAY I|KNEW I *COULD* DO|IT.",
+   "gap": 0.3,
+   "picture": "mom points at the giant receipt, a green tick pops"
+  },
+  {
+   "text": "Parents keep the receipts of what they gave up.",
+   "caps": "PARENTS KEEP THE|*RECEIPTS* OF WHAT|THEY GAVE UP.",
+   "gap": 0.15,
+   "picture": "mom holds the giant receipt over her heart, gold glow",
+   "punch": true
+  }
+ ]
+}

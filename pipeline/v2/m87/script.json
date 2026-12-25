@@ -1,0 +1,73 @@
+{
+ "id": "m87",
+ "title": "Talk to the stranger",
+ "series": "What People Really Do",
+ "part": 2,
+ "series_tag": "WHAT PEOPLE REALLY DO 2",
+ "hooks": [
+  "Nine experiments say talk to the stranger.",
+  "Commuters predicted a worse ride. They had a better one.",
+  "The quiet train car crushes your spirit.",
+  "Strangers wanted to talk. Nobody asked.",
+  "We assume the stranger won't care.",
+  "They sat in silence. Then they were told to talk.",
+  "Solitude felt safe. It was worse.",
+  "The commute got better when they spoke.",
+  "Talking to strangers beats staying silent.",
+  "Your seatmate wants to talk."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "When did a stranger make your day better? Tell the story. #psychology #commute #strangers #study #fyp",
+ "facts": "Epley & Schroeder (2014), 'Mistakenly Seeking Solitude', Journal of Experimental Psychology: General; nine experiments with train and bus commuters assigned to connect with a stranger, sit in solitude, or commute as usual; participants predicted solitude would be better, but those who connected reported a significantly more positive commute. Chicago Booth press release 17 Jul 2014. Researcher to confirm before voicing.",
+ "lines": [
+  {
+   "text": "Nine experiments say: talk to the stranger.",
+   "caps": "NINE EXPERIMENTS|SAY: TALK TO THE|*STRANGER*.",
+   "gap": 0.3,
+   "picture": "frame 0: a crowded train, cyan YOU in a seat looks at a stranger, a giant ? bubble between them, ring; pop 0.4 s bubble, 1.2 s ring"
+  },
+  {
+   "text": "Researchers asked commuters to guess how a train ride would feel.",
+   "caps": "RESEARCHERS ASKED|COMMUTERS TO *GUESS*|HOW A TRAIN RIDE|WOULD FEEL.",
+   "gap": 0.3,
+   "picture": "commuters on a train each with a thought bubble"
+  },
+  {
+   "text": "Some had to sit quietly. Some had to talk to the stranger beside them.",
+   "caps": "SOME HAD TO SIT|*QUIETLY*.|SOME HAD TO TALK|TO THE STRANGER|BESIDE THEM.",
+   "gap": 0.3,
+   "picture": "two train rows: a silent row, a chatting row"
+  },
+  {
+   "text": "Everyone predicted that talking would be worse.",
+   "caps": "EVERYONE PREDICTED|THAT TALKING WOULD|BE *WORSE*.",
+   "gap": 0.3,
+   "picture": "a red frown bubble over the chatting row"
+  },
+  {
+   "text": "They were wrong. The talkers reported a better ride.",
+   "caps": "THEY WERE *WRONG*.|THE TALKERS|REPORTED A BETTER|RIDE.",
+   "gap": 0.3,
+   "picture": "the frowns flip into smiles, a green tick"
+  },
+  {
+   "text": "We assume strangers don't want to hear from us. They do.",
+   "caps": "WE *ASSUME*|STRANGERS DON'T|WANT TO HEAR FROM|US.|THEY DO.",
+   "gap": 0.55,
+   "picture": "a stranger lights up as YOU turns to speak",
+   "punch": true
+  },
+  {
+   "text": "The quiet seat feels safe. It's just lonelier.",
+   "caps": "THE QUIET SEAT|FEELS SAFE.|IT'S JUST|*LONELIER*.",
+   "gap": 0.15,
+   "picture": "a lone seat in a dim grey carriage"
+  }
+ ]
+}

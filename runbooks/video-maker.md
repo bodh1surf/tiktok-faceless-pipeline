@@ -85,7 +85,7 @@ Only build a script whose idea the Reviewer has passed. Lengths and sound: `RULE
 
 ## 8. Schedule in Studio (owner's PC via Remote Control)
 1. Only one PC session at a time. This thread owns it. Check with `remote_control_status`.
-1b. `python3 tools/buffer.py`: keep 7-10 days scheduled, not 30. Leave the rest READY.
+1b. `python3 tools/buffer.py`: schedule as far ahead as Studio allows (30 days) at the daily number from RULES.md 17; no cap (Bodhi, 25 Dec). Rows beyond the limit stay READY in ready/QUEUE.md and are scheduled when a slot frees.
 2. Send the job with `start_remote_control`, folder `C:\repo\tikok auto account`, using this exact text:
    > git pull. For each READY row in ready/QUEUE.md (top to bottom), one Studio page at a time: check Drafts + Scheduled so nothing is uploaded twice; upload the video file from POST.md; paste the caption exactly; set the cover from covers/out; in the editor add the exact sound at the listed volume (voice 0 dB, sound covers the whole video; if the exact track is missing use the backup and note it); AI-generated content OFF (never click it); Everyone can view; Schedule (never Post now) at the POST.md UK date/time. Open the scheduled post and check sound/cover/caption. Mark the row SCHEDULED (AI off) in QUEUE.md and POST.md, screenshot to posting/screenshots/, commit + push after each. If blocked, note it and move to the next.
 3. If the PC is asleep, the job starts when it wakes. Don't send it twice.
@@ -96,7 +96,7 @@ Only build a script whose idea the Reviewer has passed. Lengths and sound: `RULE
 
 ## 8b. After posting (add to the next PC session)
 - Reply to comments on posts under a day old; turn a good question into a video reply idea for the Writer. Pin the three best videos to the profile. Never write anything that hints how the videos are made.
-- PC off when a slot needs filling: `buffer.py` under 7 days = message the coordinator **that day**, not when it hits zero.
+- PC off when a slot needs filling: `buffer.py` under 7 days = message the coordinator **that day**, not when it hits zero (the old 7-10 day ceiling is gone).
 
 ## 9. End of day
 1. Add a row to `production/daily-log.md`: scripts written, rendered, approved (and how many first-pass), scheduled, and days of buffer. No daily target to beat.

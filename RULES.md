@@ -36,7 +36,7 @@ Every thread reads this first. If any other file disagrees, this file wins; fix 
 
 ## Posting (Maker)
 17. Posts a day = the step in `analytics/TESTS.md` T9 (3 a day on 25 Dec). Analytics raises or lowers it by 1 only on the T9 thresholds (6 posts at the step hold 85% of baseline views), and only with 7+ days scheduled at the new rate (`python3 tools/buffer.py`). Slots 2 h+ apart: 17:00, 23:00, 20:00, then 14:00, 11:00, 08:00. Skip a slot rather than fill it.
-18. Keep **7-10 days** scheduled, not 30, so results can change what comes next. `python3 tools/buffer.py` shows how many days are left; under 7 = tell the coordinator that day.
+18. **No cap on videos made or scheduled** (Bodhi, 25 Dec): schedule every APPROVED video as far ahead as Studio allows (30 days), at the daily number from rule 17. When Studio is full, keep each finished video in `ready/` with caption, cover, sound and volume, and schedule the next one the moment a slot frees up. The review gate and the quality bar still come first. `python3 tools/buffer.py` shows how many days are scheduled; Analytics needs 7+ days at the new rate before raising it.
 19. After a post: reply to comments in the first hour, answer good ones with a video, pin the best three videos (jobs for the next PC session).
 
 ## Learning (Analyst, `analytics/TESTS.md`)

@@ -1,5 +1,7 @@
 # Ready-to-post queue (scheduler reads this first)
 
+**25 Dec update (Bodhi):** no cap on videos made or scheduled. Schedule approved rows as far ahead as Studio allows at the daily number set by Analytics (RULES.md 17, now 3 a day: 17:00, 20:00, 23:00 UK). When Studio is full, rows stay READY here and are scheduled as soon as a slot frees. The older slot rules below (13 Dec, 2 a day) are superseded where they differ. Rows 49-78 stay on HOLD; m78-m80 (rows 85-87) are held for audit fixes.
+
 One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed (file, cover, caption, exact sound, AI label, slot). No thinking at upload time: open POST.md, fill Studio, schedule, mark SCHEDULED.
 
 **Slot rules (Analytics 13 Dec, analytics/RULES-FROM-DATA.md):** views held at 1/day, so **2 posts/day now, 4 h+ apart** (17:00 + 23:00 UK on days that have one post at either; on 20:00 days stay at 1). 3/day only after the next 6 posts hold. Keep money explainers at least 1 in 3. Studio schedules up to **30 days ahead** (Buffer guide, 2026; our 11 Dec -> 24 Dec schedule confirms > 10 days): keep the next 30 days full, everything beyond waits here in the bank. Never the same sound on back-to-back days. Analytics may re-rank the bank (winners' style first).

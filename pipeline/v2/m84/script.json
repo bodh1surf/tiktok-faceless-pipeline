@@ -59,13 +59,13 @@
    "text": "Twelve and a half work weeks, a year, spent between home and the office.",
    "caps": "TWELVE AND A HALF|WORK WEEKS,|A YEAR,|SPENT BETWEEN HOME AND|THE *OFFICE*.",
    "gap": 0.3,
-   "picture": "a stack of twelve calendar weeks beside the road, half a week on top"
+   "picture": "a giant 12.5 road sign beside the highway, a long road unrolling to the office tower"
   },
   {
-   "text": "Nobody pays you for that time. You also pay for the gas.",
-   "caps": "NOBODY PAYS YOU FOR|THAT TIME.|YOU ALSO PAY FOR|THE *GAS*.",
+   "text": "Nobody pays you for that time.",
+   "caps": "NOBODY *PAYS* YOU FOR|THAT TIME.",
    "gap": 0.3,
-   "picture": "a gas pump, coins draining, an empty pay slip"
+   "picture": "an empty pay slip drifts past the car window"
   },
   {
    "text": "It's the longest meeting you attend, and it has no agenda.",
@@ -77,13 +77,13 @@
    "text": "Move closer, or work from home one day, and you win weeks back.",
    "caps": "MOVE *CLOSER*,|OR WORK FROM HOME|ONE DAY,|AND YOU WIN WEEKS BACK.",
    "gap": 0.3,
-   "picture": "a house moves next to the office, calendar pages flip back"
+   "picture": "a house slides along the road next to the office, the road shrinks"
   },
   {
    "text": "You don't just pay for the commute in gas. You pay in weeks.",
    "caps": "YOU DON'T JUST PAY|FOR THE COMMUTE IN GAS.|YOU PAY IN *WEEKS*.",
    "gap": 0.55,
-   "picture": "a gas pump hose turns into calendar pages poured into the tank",
+   "picture": "a car on a road whose asphalt unrolls like a giant ribbon of calendar pages, gas pump beside it",
    "punch": true
   },
   {

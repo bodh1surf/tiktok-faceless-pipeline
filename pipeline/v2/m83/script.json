@@ -41,13 +41,13 @@
    "text": "There was just one picture. A young woman I had never seen.",
    "caps": "THERE WAS JUST ONE PICTURE.|A YOUNG *WOMAN* I|HAD NEVER SEEN.",
    "gap": 0.3,
-   "picture": "the photo: a young woman in a plain dress by a house"
+   "picture": "a GIANT faded photo of a young woman fills the frame, YOU small beside it"
   },
   {
    "text": "On the back, in his handwriting: Mom. Cleaning houses.",
    "caps": "ON THE BACK,|IN HIS HANDWRITING: *MOM*.|CLEANING HOUSES.",
    "gap": 0.3,
-   "picture": "photo flipped over, shaky handwriting"
+   "picture": "the giant photo flipped over, big shaky handwriting MOM fills the frame"
   },
   {
    "text": "My grandmother. He raised us never saying her name.",
@@ -65,7 +65,7 @@
    "text": "He carried her in his pocket for forty years. He never said it.",
    "caps": "HE *CARRIED* HER IN|HIS POCKET FOR FORTY YEARS.|HE NEVER SAID IT.",
    "gap": 0.3,
-   "picture": "the wallet in a back pocket, years flipping by"
+   "picture": "a giant worn wallet fills the frame, tiny years flipping behind it"
   },
   {
    "text": "That night I did something I hadn't done in a year. I called her.",
@@ -83,7 +83,7 @@
    "text": "Dads don't say it. They carry it.",
    "caps": "DADS DON'T SAY IT.|THEY *CARRY* IT.",
    "gap": 0.55,
-   "picture": "a hand holding a worn wallet to the heart, gold glow",
+   "picture": "a giant wallet with the photo glowing inside, gold glow, figures tiny beside it",
    "punch": true
   },
   {

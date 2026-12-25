@@ -47,7 +47,7 @@
    "text": "One day he forgot his pencil. I handed him mine without thinking.",
    "caps": "ONE DAY HE FORGOT|HIS *PENCIL*.|I HANDED HIM MINE|WITHOUT THINKING.",
    "gap": 0.3,
-   "picture": "YOU hands a yellow pencil across the aisle, the boy looks up"
+   "picture": "a GIANT yellow pencil fills the frame between YOU and the boy, hand to hand"
   },
   {
    "text": "He said thanks, quietly. I forgot about it by lunch.",
@@ -71,7 +71,7 @@
    "text": "He said, you gave me a pencil once. When nobody else would look at me.",
    "caps": "HE SAID,|YOU GAVE ME A|*PENCIL* ONCE.|WHEN NOBODY ELSE WOULD|LOOK AT ME.",
    "gap": 0.3,
-   "picture": "the same yellow pencil glows in his hand"
+   "picture": "the same GIANT yellow pencil glows in the grown man's hand, bigger than both figures"
   },
   {
    "text": "He hired me that afternoon.",
@@ -83,7 +83,7 @@
    "text": "Be kind to the quiet ones. They remember everything.",
    "caps": "BE *KIND* TO THE|QUIET ONES.|THEY REMEMBER EVERYTHING.",
    "gap": 0.55,
-   "picture": "a glowing pencil, a long line of grown-up kids behind it",
+   "picture": "a giant glowing pencil standing like a tower, the two figures small beside it",
    "punch": true
   },
   {

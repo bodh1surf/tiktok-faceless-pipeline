@@ -9,6 +9,7 @@ _Last run: Fri 25 Dec 2026, 23:40 UK. 24 posts judged. Full Studio pull (watch t
 - **3 s hold** (share still watching at 0:03): median 33%, range 23-51%. It does NOT move views: o08 at 51% and m10 at 23% both got ~720. So hold is for quality, views are stuck at ~700 for another reason we have not found.
 - **Best by engagement (sample 12, treat as hints):** o08 "200 days with your parents" hold 51%, avg watch 12.5 s, 45 likes. m04 "Get rich with your day ones" hold 37%, 6 shares (0.9%, 3x any other), 3 saves, 3.2% watched to the end, 1 follow. m12 "sweets kid" hold 40%, 4.0% watched to the end. Worst: m10 "Stay where you are, or go up" hold 23%, 3.3 s.
 - Pattern: hooks about a person you know (parents, day ones, a kid at school) hold 37-51%; abstract advice ("stay where you are", "how to stay motivated") holds 23-30%. Money explainer o05 holds 33%.
+- **Read these first from now on:** watched to the end and shares per 1,000 views (m04 8.6 shares/1k, 3.2% to the end; m12 4.0% to the end; median of all posts 1.4% and 0.0). Posts from 30 Dec carry the new pictures (tracker `look` = new pictures).
 - Bold look (T1): only bt01 is old enough (692 views, hold 37%, 1.0% likes, 80 s long). One post, no verdict.
 - Time slot, look, length, sound: still no effect on views.
 

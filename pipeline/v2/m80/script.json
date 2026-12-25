@@ -22,81 +22,59 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "How many weeks a year does your TV cost you? Be honest. #realprice #time #habits #lifehacks #fyp",
- "facts": "Computed, illustrative: 3 h/day x 365 = 1,095 h; /40 h = 27.4 work weeks; one hour a day less = 365 h = 9.1 weeks. Assumes 3 hours a day; adjust to your own.",
+ "caption": "How many hours a day do you really watch? Be honest. #realprice #time #habits #tv #fyp",
+ "facts": "Assumes 3 h/day (stated in the video): x365 = 1,095 h; /40 = 27.4 forty-hour weeks; 1 h/day = 365 h = 9.1 weeks. Language: the US Foreign Service Institute gives about 600-750 class hours for Spanish or French, under 1,095.",
  "lines": [
   {
    "text": "Your TV costs twenty-seven work weeks.",
-   "caps": "YOUR TV COSTS *TWENTY-SEVEN*|WORK WEEKS.",
-   "gap": 0.3,
-   "picture": "frame 0: living room, cyan YOU slumped on a big couch, a towering stack of calendar weeks beside it, giant 27 WEEKS on the TV, ? ring; pop 0.4 s stack, 1.2 s ring"
+   "caps": "YOUR *TV* COSTS|*TWENTY-SEVEN*|WORK WEEKS.",
+   "gap": 0.22
   },
   {
-   "text": "Not dollars. Time. Let's count it together.",
-   "caps": "NOT DOLLARS.|*TIME*.|LET'S COUNT IT TOGETHER.",
-   "gap": 0.3,
-   "picture": "a stack of calendar week pages stands next to the couch"
+   "text": "Not dollars. Time.",
+   "caps": "NOT DOLLARS.|*TIME*.",
+   "gap": 0.22
   },
   {
-   "text": "Say three hours a day on the couch. Maybe less. Maybe more.",
-   "caps": "SAY THREE HOURS A|DAY ON THE *COUCH*.|MAYBE LESS.|MAYBE MORE.",
-   "gap": 0.3,
-   "picture": "YOU sits on the couch, the TV flickers, evening light goes dark through the window"
+   "text": "Say three hours a day on the couch.",
+   "caps": "SAY *THREE* HOURS|A DAY|ON THE COUCH.",
+   "gap": 0.22
   },
   {
-   "text": "Three hours, every day. That's one thousand ninety-five hours a year.",
-   "caps": "THREE HOURS,|EVERY DAY.|THAT'S ONE *THOUSAND* NINETY-FIVE|HOURS A YEAR.",
-   "gap": 0.3,
-   "picture": "calendar pages peel off the stack and fly into the TV, counter reads 1,095"
+   "text": "That's one thousand ninety-five hours a year.",
+   "caps": "THAT'S ONE|THOUSAND|*NINETY-FIVE*|HOURS A YEAR.",
+   "gap": 0.22
   },
   {
    "text": "A work week is forty hours. So that's twenty-seven weeks of full-time work.",
-   "caps": "A WORK WEEK IS|*FORTY* HOURS.|SO THAT'S TWENTY-SEVEN WEEKS|OF FULL-TIME WORK.",
-   "gap": 0.3,
-   "picture": "twenty-seven pages slide from the stack onto the couch cushions"
+   "caps": "A WORK WEEK|IS *FORTY* HOURS.|SO THAT'S|*TWENTY-SEVEN*|WEEKS OF|FULL-TIME WORK.",
+   "gap": 0.22
   },
   {
-   "text": "More than half a year, spent sitting down.",
-   "caps": "MORE THAN *HALF* A YEAR,|SPENT SITTING DOWN.",
-   "gap": 0.3,
-   "picture": "the couch sinks under a pile of more than half the stack, YOU slumped on top"
+   "text": "Over half a year. Sitting down.",
+   "caps": "OVER *HALF* A YEAR.|SITTING DOWN.",
+   "gap": 0.3
   },
   {
-   "text": "Twenty-seven weeks could teach you a language. Or build a small business.",
-   "caps": "TWENTY-SEVEN WEEKS COULD TEACH|YOU A *LANGUAGE*.|OR BUILD A SMALL BUSINESS.",
-   "gap": 0.3,
-   "picture": "pages from the couch pile turn into a book, a laptop and a shop front"
+   "text": "Enough to learn a language. Or build a small business.",
+   "caps": "ENOUGH TO LEARN|A *LANGUAGE*.|OR BUILD|A SMALL *BUSINESS*.",
+   "gap": 0.22
   },
   {
-   "text": "I'm not saying throw the TV out. I'm saying know the price.",
-   "caps": "I'M NOT SAYING THROW|THE TV OUT.|I'M SAYING KNOW THE *PRICE*.",
+   "text": "Keep the TV. Just know the price.",
+   "caps": "KEEP THE TV.|JUST KNOW|THE *PRICE*.",
    "gap": 0.3,
-   "picture": "price tag hangs on the remote: WEEKS"
-  },
-  {
-   "text": "You don't pay for TV in dollars. You pay in weeks.",
-   "caps": "YOU DON'T PAY FOR|TV IN DOLLARS.|YOU PAY IN *WEEKS*.",
-   "gap": 0.55,
-   "picture": "a till rings up 27 WEEKS, YOU hands over a thick stack of pages",
    "punch": true
   },
   {
-   "text": "Cut one hour a day, and you get nine weeks back every year.",
-   "caps": "CUT ONE HOUR A DAY,|AND YOU GET *NINE*|WEEKS BACK EVERY YEAR.",
-   "gap": 0.3,
-   "picture": "nine pages fly back from the TV to the stack"
+   "text": "One hour less a day gives you nine weeks back.",
+   "caps": "ONE HOUR *LESS*|A DAY|GIVES YOU|*NINE* WEEKS BACK.",
+   "gap": 0.22
   },
   {
-   "text": "Send this to the friend who says, I watch more than I work.",
-   "caps": "SEND THIS TO THE|FRIEND WHO SAYS,|I *WATCH* MORE THAN I WORK.",
-   "gap": 0.3,
-   "picture": "YOU sends an envelope to a friend slumped on the couch with a remote"
-  },
-  {
-   "text": "Next in The Real Price: your commute.",
-   "caps": "NEXT IN THE REAL|PRICE: YOUR *COMMUTE*.",
-   "gap": 0.15,
-   "picture": "a car stuck in traffic at dawn, calendar pages in the passenger seat"
+   "text": "Send this to someone who says they have no time.",
+   "caps": "SEND THIS TO|SOMEONE WHO SAYS|THEY HAVE NO *TIME*.",
+   "gap": 0.22
   }
  ]
 }

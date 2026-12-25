@@ -1,6 +1,6 @@
 {
  "id": "m78",
- "title": "Mom kept the receipt",
+ "title": "This mom kept one receipt",
  "series": "People You Know",
  "part": 1,
  "hooks": [
@@ -23,74 +23,58 @@
  "sound": "Solas (Jamie Duffy)",
  "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
  "caption": "Why do parents keep old things? Who kept something for you? #family #parents #gratitude #story #fyp",
- "facts": "Story told in first person; no statistics. Nine dollars ninety-five is the story's invented price.",
+ "facts": "Invented story told in the third person as a story; no claim it is ours. $9.95 is the story's own price.",
  "lines": [
   {
-   "text": "Mom kept one receipt for forty years.",
-   "caps": "MOM KEPT ONE *RECEIPT*|FOR FORTY YEARS.",
-   "gap": 0.55,
-   "picture": "frame 0: kitchen, cyan YOU holds a yellowed receipt, giant 40 YEARS, ? ring; pop 0.4 s receipt glows, 1.2 s ring"
+   "text": "This mom kept one receipt for forty years.",
+   "caps": "THIS MOM KEPT ONE|*RECEIPT*|FOR FORTY YEARS.",
+   "gap": 0.22
   },
   {
-   "text": "I found it in a cookie tin, under the spare keys.",
-   "caps": "I FOUND IT IN|A COOKIE *TIN*,|UNDER THE SPARE KEYS.",
-   "gap": 0.55,
-   "picture": "YOU opens a tin on the kitchen table, keys inside"
+   "text": "Her son found it in a cookie tin.",
+   "caps": "HER SON FOUND IT|IN A COOKIE *TIN*.",
+   "gap": 0.22
   },
   {
-   "text": "Nine dollars and ninety-five cents. A pair of small shoes.",
-   "caps": "NINE DOLLARS AND NINETY-FIVE CENTS.|A PAIR OF SMALL *SHOES*.",
-   "gap": 0.55,
-   "picture": "close on the receipt, tiny red shoes drawn beside it"
+   "text": "Nine dollars, ninety-five. One pair of small red shoes.",
+   "caps": "NINE DOLLARS,|NINETY-FIVE.|ONE PAIR OF|SMALL RED *SHOES*.",
+   "gap": 0.22
   },
   {
-   "text": "My first pair. I was four. She worked two jobs back then.",
-   "caps": "MY FIRST PAIR.|I WAS *FOUR*.|SHE WORKED TWO JOBS|BACK THEN.",
-   "gap": 0.55,
-   "picture": "mom walks out a door with two work badges"
+   "text": "He was four. She had two jobs, and nothing left over.",
+   "caps": "HE WAS FOUR.|SHE HAD TWO *JOBS*,|AND NOTHING LEFT|OVER.",
+   "gap": 0.22
   },
   {
-   "text": "She never told me what they cost. She just wiped them clean every night.",
-   "caps": "SHE NEVER TOLD ME|WHAT THEY COST.|SHE JUST *WIPED* THEM|CLEAN EVERY NIGHT.",
-   "gap": 0.55,
-   "picture": "mom kneels in the hallway wiping little shoes"
+   "text": "She wiped those shoes clean every night, so they would last.",
+   "caps": "SHE WIPED|THOSE SHOES *CLEAN*|EVERY NIGHT,|SO THEY|WOULD LAST.",
+   "gap": 0.22
   },
   {
-   "text": "Forty years of moving house, and the receipt came with her every time.",
-   "caps": "FORTY YEARS OF *MOVING* HOUSE,|AND THE RECEIPT CAME|WITH HER EVERY TIME.",
-   "gap": 0.55,
-   "picture": "a moving van, a hand dropping the tin in a box"
+   "text": "They moved house six times. The receipt always came too.",
+   "caps": "THEY MOVED HOUSE|SIX TIMES.|THE *RECEIPT*|ALWAYS CAME TOO.",
+   "gap": 0.22
   },
   {
-   "text": "I asked why she kept it. She laughed.",
-   "caps": "I ASKED WHY SHE|KEPT IT.|SHE *LAUGHED*.",
-   "gap": 0.55,
-   "picture": "YOU leans over the table, mom laughs"
+   "text": "So he asked her why.",
+   "caps": "SO HE ASKED HER|*WHY*.",
+   "gap": 0.35
   },
   {
-   "text": "She said, that was the day I knew I could do it.",
-   "caps": "SHE SAID,|THAT WAS THE DAY|I KNEW I *COULD*|DO IT.",
-   "gap": 0.55,
-   "picture": "mom points at the shoes, a green tick pops"
-  },
-  {
-   "text": "Parents keep the receipts of what they gave up.",
-   "caps": "PARENTS KEEP THE *RECEIPTS*|OF WHAT THEY GAVE UP.",
-   "gap": 0.55,
-   "picture": "mom holds the receipt over her heart, a small gold glow",
+   "text": "She laughed. That was the day I knew I could do it.",
+   "caps": "SHE LAUGHED.|THAT WAS THE DAY|I KNEW I *COULD*|DO IT.",
+   "gap": 0.35,
    "punch": true
   },
   {
-   "text": "Ask yours what they remember buying you. Then listen.",
-   "caps": "ASK YOURS WHAT THEY|REMEMBER BUYING YOU.|THEN *LISTEN*.",
-   "gap": 0.55,
-   "picture": "YOU on a phone call, mom's face on screen"
+   "text": "Parents never tell you what it cost. They just keep the receipt.",
+   "caps": "PARENTS NEVER|TELL YOU WHAT|IT *COST*.|THEY JUST KEEP|THE *RECEIPT*.",
+   "gap": 0.22
   },
   {
-   "text": "Next in People You Know: the friend who never pays.",
-   "caps": "NEXT IN PEOPLE YOU|KNOW: THE *FRIEND* WHO|NEVER PAYS.",
-   "gap": 0.15,
-   "picture": "a wallet with a cobweb, a friend waves from a doorway"
+   "text": "Ask yours what they remember buying you.",
+   "caps": "ASK YOURS WHAT|THEY *REMEMBER*|BUYING YOU.",
+   "gap": 0.22
   }
  ]
 }

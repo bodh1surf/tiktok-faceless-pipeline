@@ -1,0 +1,79 @@
+{
+ "id": "m89",
+ "title": "The waitress and table six",
+ "series": "People You Know",
+ "part": 5,
+ "series_tag": "PEOPLE YOU KNOW 5",
+ "hooks": [
+  "The waitress remembered his order for eleven years.",
+  "Walt stopped coming. She kept table six.",
+  "Eggs, rye toast, black coffee. For eleven years.",
+  "She never asked his name. She knew his order.",
+  "The regular who vanished on a Tuesday.",
+  "A stranger sat at table six and said one sentence.",
+  "Marla kept a cup upside down for a year.",
+  "Someone said, Dad said you'd remember.",
+  "The best tip was being remembered.",
+  "Nobody remembers your order like she did."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "Who remembers your order? Who is your regular? #story #people #kindness #life #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "The waitress remembered his order for eleven years.",
+   "caps": "THE WAITRESS|REMEMBERED HIS|*ORDER* FOR ELEVEN|YEARS.",
+   "gap": 0.3,
+   "picture": "frame 0: a diner counter, a waitress cyan YOU sets down eggs, rye toast and black coffee, giant 11 YEARS, ? ring; pop 0.4 s plate, 1.2 s ring"
+  },
+  {
+   "text": "Walt sat at table six. Eggs, rye toast, black coffee. Never changed.",
+   "caps": "*WALT* SAT AT TABLE|SIX.|EGGS,|RYE TOAST,|BLACK COFFEE.|NEVER CHANGED.",
+   "gap": 0.3,
+   "picture": "a GIANT plate of eggs and toast, Walt at table six"
+  },
+  {
+   "text": "Marla never asked his name. She just knew his order.",
+   "caps": "MARLA NEVER ASKED|HIS NAME.|SHE JUST KNEW HIS|*ORDER*.",
+   "gap": 0.3,
+   "picture": "Marla pours coffee before he sits"
+  },
+  {
+   "text": "Then one Tuesday, Walt didn't come. Or the next Tuesday.",
+   "caps": "THEN ONE *TUESDAY*,|WALT DIDN'T COME.|OR THE NEXT|*TUESDAY*.",
+   "gap": 0.3,
+   "picture": "an empty table six, a calendar page flips"
+  },
+  {
+   "text": "For a year, she kept a clean cup turned over at table six.",
+   "caps": "FOR A YEAR,|SHE KEPT A CLEAN|*CUP* TURNED OVER AT|TABLE SIX.",
+   "gap": 0.3,
+   "picture": "a GIANT upside-down cup on the empty table"
+  },
+  {
+   "text": "Then a young man sat down there and said, Dad said you'd remember.",
+   "caps": "THEN A YOUNG MAN|SAT DOWN THERE AND|SAID,|DAD SAID YOU'D|*REMEMBER*.",
+   "gap": 0.3,
+   "picture": "a young man in Walt's seat, Marla's hand stops"
+  },
+  {
+   "text": "Marla set down eggs, rye toast, and black coffee.",
+   "caps": "MARLA SET DOWN|*EGGS*,|RYE TOAST,|AND BLACK COFFEE.",
+   "gap": 0.3,
+   "picture": "the GIANT plate lands in front of the young man, steam rises"
+  },
+  {
+   "text": "Being remembered is the best tip.",
+   "caps": "BEING REMEMBERED|IS THE BEST *TIP*.",
+   "gap": 0.15,
+   "picture": "a cup with a gold glow, a small tip jar overflowing",
+   "punch": true
+  }
+ ]
+}

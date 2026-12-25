@@ -1,0 +1,73 @@
+{
+ "id": "m88",
+ "title": "Five dollars did what twenty did",
+ "series": "What People Really Do",
+ "part": 3,
+ "series_tag": "WHAT PEOPLE REALLY DO 3",
+ "hooks": [
+  "Five dollars made students as happy as twenty.",
+  "They were given twenty dollars. Others got five.",
+  "The amount made no difference.",
+  "Spend it on someone else by tonight.",
+  "Students spent an envelope of cash by evening.",
+  "Happiness had nothing to do with the amount.",
+  "Five dollars on a friend beat twenty on yourself.",
+  "The study that says money buys happiness, if you give it.",
+  "Researchers gave students cash. The giving mattered.",
+  "Give it away by evening."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "When did you last spend on someone else? What did it feel like? #psychology #happiness #study #kindness #fyp",
+ "facts": "Dunn, Aknin & Norton (2008), 'Spending money on others promotes happiness', Science 319(5870): 1687-1688. UBC students given $5 or $20 to spend by that evening on themselves or on others; those who spent on others were happier, and the amount ($5 vs $20) made no difference. Harvard Gazette summary (news.harvard.edu, Apr 2008). Researcher to confirm figures before voicing.",
+ "lines": [
+  {
+   "text": "Five dollars made students as happy as twenty.",
+   "caps": "*FIVE* DOLLARS MADE|STUDENTS AS HAPPY|AS TWENTY.",
+   "gap": 0.3,
+   "picture": "frame 0: a campus, two envelopes with $5 and $20, a student holds the $5 one smiling, ? ring; pop 0.4 s envelopes, 1.2 s ring"
+  },
+  {
+   "text": "Researchers gave students an envelope with five or twenty dollars.",
+   "caps": "RESEARCHERS GAVE|STUDENTS AN|*ENVELOPE* WITH FIVE|OR TWENTY DOLLARS.",
+   "gap": 0.3,
+   "picture": "a GIANT envelope opens, a $5 bill and a $20 bill slide out"
+  },
+  {
+   "text": "The rule was simple. Spend it by evening, on yourself or on someone else.",
+   "caps": "THE RULE WAS|SIMPLE.|SPEND IT BY|*EVENING*,|ON YOURSELF OR ON|SOMEONE ELSE.",
+   "gap": 0.3,
+   "picture": "a sunset clock, two arrows: ME and THEM"
+  },
+  {
+   "text": "That night, the ones who spent it on others were happier.",
+   "caps": "THAT NIGHT,|THE ONES WHO SPENT|IT ON *OTHERS* WERE|HAPPIER.",
+   "gap": 0.3,
+   "picture": "a student hands a coffee to a stranger, a gold glow"
+  },
+  {
+   "text": "The amount made no difference. Five dollars worked like twenty.",
+   "caps": "THE AMOUNT MADE NO|*DIFFERENCE*.|FIVE DOLLARS|WORKED LIKE|TWENTY.",
+   "gap": 0.3,
+   "picture": "the $5 bill and the $20 bill glow the same on a balance scale"
+  },
+  {
+   "text": "Giving, not the number on the bill, made the lift.",
+   "caps": "*GIVING*,|NOT THE NUMBER ON|THE BILL,|MADE THE LIFT.",
+   "gap": 0.55,
+   "picture": "a GIANT hand passing a small coin, hearts rise",
+   "punch": true
+  },
+  {
+   "text": "So buy someone's coffee today.",
+   "caps": "SO BUY SOMEONE'S|*COFFEE* TODAY.",
+   "gap": 0.15,
+   "picture": "a coffee cup with a heart sleeve"
+  }
+ ]
+}

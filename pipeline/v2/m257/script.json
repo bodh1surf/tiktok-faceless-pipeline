@@ -18,7 +18,7 @@
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+4%",
+ "rate": "+2%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
@@ -29,32 +29,32 @@
   {
    "text": "You spot lies about as well as a coin.",
    "caps": "YOU SPOT LIES|ABOUT AS WELL AS|A *COIN*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "Researchers added up two hundred studies, and twenty-four thousand people.",
    "caps": "RESEARCHERS ADDED|UP TWO HUNDRED|STUDIES,|AND TWENTY-FOUR|THOUSAND *PEOPLE*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "A coin would get fifty percent.",
    "caps": "A COIN WOULD GET|FIFTY *PERCENT*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "People got fifty-four.",
    "caps": "PEOPLE GOT|FIFTY-*FOUR*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "Police officers and judges did no better.",
    "caps": "POLICE OFFICERS|AND JUDGES DID NO|*BETTER*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "Watching a face with no sound made it even harder.",
    "caps": "WATCHING A FACE|WITH NO SOUND|MADE IT EVEN|*HARDER*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "So stop staring, and start listening.",

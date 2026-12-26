@@ -18,7 +18,7 @@
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+14%",
+ "rate": "+1%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "Can You Hear The Music (Ludwig Göransson)",
@@ -29,37 +29,37 @@
   {
    "text": "He flew to the wrong country.",
    "caps": "HE FLEW TO THE|WRONG *COUNTRY*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "Douglas Corrigan asked to fly across the ocean.",
    "caps": "DOUGLAS CORRIGAN|ASKED TO FLY|ACROSS THE *OCEAN*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "They said no. His plane wasn't safe.",
    "caps": "THEY SAID NO.|HIS PLANE WASN'T|*SAFE*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "So he said he'd fly home to California.",
    "caps": "SO HE SAID HE'D|FLY HOME TO|*CALIFORNIA*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "He took off from New York, and went the wrong way.",
    "caps": "HE TOOK OFF FROM|NEW YORK,|AND WENT THE|WRONG *WAY*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "About twenty-eight hours later, he landed in Ireland.",
    "caps": "ABOUT|TWENTY-EIGHT|HOURS LATER,|HE LANDED IN|*IRELAND*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "He blamed his compass.",
    "caps": "HE BLAMED HIS|*COMPASS*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "New York threw him a parade.",

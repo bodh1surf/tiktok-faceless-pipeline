@@ -18,7 +18,7 @@
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+14%",
+ "rate": "+0%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
@@ -29,32 +29,32 @@
   {
    "text": "He left one word out of the Bible.",
    "caps": "HE LEFT ONE WORD|OUT OF THE *BIBLE*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "Robert Barker was the king's own printer.",
    "caps": "ROBERT BARKER WAS|THE KING'S OWN|*PRINTER*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "One line was supposed to say, thou shalt not commit adultery.",
    "caps": "ONE LINE WAS|SUPPOSED TO SAY,|THOU SHALT NOT|COMMIT *ADULTERY*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "He lost the word not.",
    "caps": "HE LOST THE WORD|*NOT*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "So the Bible told everyone to go ahead.",
    "caps": "SO THE BIBLE TOLD|EVERYONE TO GO|*AHEAD*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "He was fined, and most copies were destroyed.",
    "caps": "HE WAS FINED,|AND MOST COPIES|WERE *DESTROYED*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "A few got away.",

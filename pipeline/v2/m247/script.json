@@ -18,7 +18,7 @@
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+4%",
+ "rate": "+0%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "where am i supposed to go? (ridgeclub)",
@@ -29,32 +29,32 @@
   {
    "text": "In Italy, sitting down can double your bill.",
    "caps": "IN ITALY,|SITTING DOWN CAN|*DOUBLE* YOUR BILL.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "A coffee at the bar is about one euro.",
    "caps": "A COFFEE AT THE|BAR IS ABOUT ONE|*EURO*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "Take the same cup to a table, and it can cost twice that.",
    "caps": "TAKE THE SAME CUP|TO A TABLE,|AND IT CAN COST|*TWICE* THAT.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "The coffee didn't change.",
    "caps": "THE COFFEE DIDN'T|*CHANGE*.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
    "text": "You're paying for the chair, and the waiter.",
    "caps": "YOU'RE PAYING FOR|THE *CHAIR*,|AND THE WAITER.",
-   "gap": 0.3
+   "gap": 0.38
   },
   {
-   "text": "So the locals drink it standing up.",
-   "caps": "SO THE LOCALS|DRINK IT STANDING|*UP*.",
-   "gap": 0.3
+   "text": "So the locals drink it standing up, right at the bar.",
+   "caps": "SO THE LOCALS|DRINK IT STANDING|*UP*,|RIGHT AT THE BAR.",
+   "gap": 0.38
   },
   {
    "text": "A few quick sips, and they're gone.",

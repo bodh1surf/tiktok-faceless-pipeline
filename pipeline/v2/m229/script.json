@@ -18,7 +18,7 @@
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+4%",
+ "rate": "+0%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "where am i supposed to go? (ridgeclub)",
@@ -29,32 +29,32 @@
   {
    "text": "He made thirty-two dollars in the subway.",
    "caps": "HE MADE|THIRTY-TWO|DOLLARS IN THE|*SUBWAY*.",
-   "gap": 0.3
+   "gap": 0.4
   },
   {
    "text": "His violin was almost three hundred years old.",
    "caps": "HIS VIOLIN WAS|ALMOST THREE|HUNDRED YEARS|*OLD*.",
-   "gap": 0.3
+   "gap": 0.4
   },
   {
    "text": "Most nights, he fills concert halls.",
    "caps": "MOST NIGHTS,|HE FILLS CONCERT|*HALLS*.",
-   "gap": 0.3
+   "gap": 0.4
   },
   {
-   "text": "That morning, more than a thousand people walked past.",
-   "caps": "THAT MORNING,|MORE THAN A|THOUSAND PEOPLE|WALKED *PAST*.",
-   "gap": 0.3
+   "text": "That morning, more than a thousand people walked right past.",
+   "caps": "THAT MORNING,|MORE THAN A|THOUSAND PEOPLE|WALKED RIGHT|*PAST*.",
+   "gap": 0.4
   },
   {
-   "text": "Seven stopped to listen.",
-   "caps": "SEVEN STOPPED TO|*LISTEN*.",
-   "gap": 0.3
+   "text": "Seven stopped to listen, for at least a minute.",
+   "caps": "SEVEN STOPPED TO|*LISTEN*,|FOR AT LEAST A|MINUTE.",
+   "gap": 0.4
   },
   {
-   "text": "One person knew who he was.",
-   "caps": "ONE PERSON KNEW|WHO HE *WAS*.",
-   "gap": 0.3
+   "text": "Only one person knew who he was.",
+   "caps": "ONLY ONE PERSON|KNEW WHO HE *WAS*.",
+   "gap": 0.4
   },
   {
    "text": "His name is Joshua Bell.",

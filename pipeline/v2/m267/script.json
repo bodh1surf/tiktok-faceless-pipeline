@@ -1,6 +1,6 @@
 {
  "id": "m267",
- "title": "A hill in Mexico hid a giant pyramid",
+ "title": "The biggest pyramid on Earth looks like a hill",
  "series": "It Really Happened",
  "part": 45,
  "series_tag": "IT REALLY HAPPENED 45",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Can You Hear The Music (Ludwig Göransson)",
- "caption": "A hill in Mexico hid a giant pyramid. Comment what is hiding near you. #itreallyhappened #truestory #mexico #history #fyp",
- "facts": "Great Pyramid of Cholula (Puebla, Mexico): largest pyramid by volume, about 4.45 million cubic metres, bigger than Giza (Wikipedia; ScienceAlert); looked like a natural hill covered in plants (both); the Spanish built a church on top (both); tunnels dug to show it was man-made (Wikipedia: first tunnels 1931). Sources: https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula ; https://www.sciencealert.com/the-world-s-largest-pyramid-is-hidden-under-a-mountain-in-mexico . Base and height differ (Wikipedia 300 by 315 m, 25 m; ScienceAlert 450 m, 66 m): no sizes said. Mexico.",
+ "caption": "They built a church on it and never noticed. What's hiding near you? #mexico #history #pyramid #truestory #travel",
+ "facts": "Great Pyramid of Cholula (Puebla, Mexico): largest pyramid by volume, about 4.45 million cubic metres, bigger than Giza (Wikipedia; ScienceAlert); looked like a natural hill covered in plants (both); the Spanish built a church on top (both); tunnels dug to show it was man-made (Wikipedia: first tunnels 1931). Sources: https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula ; https://www.sciencealert.com/the-world-s-largest-pyramid-is-hidden-under-a-mountain-in-mexico . Base and height differ (Wikipedia 300 by 315 m, 25 m; ScienceAlert 450 m, 66 m): no sizes said. Mexico. Bigger by volume, not height; 8 km of tunnels; built in stages. Cortes 'completely missed it': ScienceAlert. Bigger by volume, not height; 8 km of tunnels; built in stages. Cortes 'completely missed it': ScienceAlert. Checked 26 Dec.",
  "lines": [
   {
-   "text": "A hill in Mexico hid a giant pyramid.",
-   "caps": "A HILL IN MEXICO|HID A GIANT|*PYRAMID*.",
-   "gap": 0.3,
-   "picture": "frame 0: a green hill with a church on top that cuts away to show stone steps inside, a visitor cyan YOU, giant ? ring; pop 0.4 s church, 1.2 s ring"
+   "text": "The biggest pyramid on Earth looks like a hill.",
+   "caps": "THE BIGGEST|PYRAMID ON EARTH|LOOKS LIKE A|*HILL*.",
+   "gap": 0.36
   },
   {
-   "text": "For centuries it looked like an ordinary hill covered in plants.",
-   "caps": "FOR CENTURIES IT|LOOKED LIKE AN|*ORDINARY* HILL|COVERED IN PLANTS.",
-   "gap": 0.3,
-   "picture": "a grassy hill under blue sky"
+   "text": "So when the Spanish came to Mexico, they built a church on top of it.",
+   "caps": "SO WHEN THE|SPANISH CAME TO|MEXICO,|THEY BUILT A|CHURCH ON *TOP* OF|IT.",
+   "gap": 0.36
   },
   {
-   "text": "The Spanish even built a church on its summit.",
-   "caps": "THE SPANISH EVEN|BUILT A *CHURCH* ON|ITS SUMMIT.",
-   "gap": 0.3,
-   "picture": "a white church on top of the hill"
+   "text": "They had no idea.",
+   "caps": "THEY HAD NO *IDEA*.",
+   "gap": 0.36
   },
   {
-   "text": "Underneath was a pyramid built in layers over many generations.",
-   "caps": "UNDERNEATH WAS A|PYRAMID BUILT IN|*LAYERS* OVER MANY|GENERATIONS.",
-   "gap": 0.3,
-   "picture": "cutaway showing stacked layers of adobe"
+   "text": "It isn't the tallest. But there's more of it than the Great Pyramid in Egypt.",
+   "caps": "IT ISN'T THE|TALLEST.|BUT THERE'S MORE|OF IT THAN THE|GREAT PYRAMID IN|*EGYPT*.",
+   "gap": 0.36
   },
   {
-   "text": "Archaeologists dug tunnels to prove it was man-made.",
-   "caps": "ARCHAEOLOGISTS DUG|*TUNNELS* TO PROVE|IT WAS MAN-MADE.",
-   "gap": 0.3,
-   "picture": "an archaeologist with a lamp inside a tunnel"
+   "text": "Archaeologists dug five miles of tunnels inside.",
+   "caps": "ARCHAEOLOGISTS|DUG FIVE MILES OF|TUNNELS *INSIDE*.",
+   "gap": 0.36
   },
   {
-   "text": "By volume, it is bigger than Egypt's Great Pyramid.",
-   "caps": "BY *VOLUME*,|IT IS BIGGER THAN|EGYPT'S GREAT|PYRAMID.",
-   "gap": 0.55,
-   "picture": "two pyramids side by side, the wide one larger",
-   "punch": true
+   "text": "They found a pyramid, on top of a smaller pyramid, on top of a smaller one.",
+   "caps": "THEY FOUND A|PYRAMID,|ON TOP OF A|SMALLER PYRAMID,|ON TOP OF A|SMALLER *ONE*.",
+   "gap": 0.36
   },
   {
-   "text": "Maybe check what your local hill is hiding.",
-   "caps": "MAYBE CHECK WHAT|YOUR LOCAL *HILL* IS|HIDING.",
+   "text": "And the church is still there.",
+   "caps": "AND THE CHURCH IS|STILL *THERE*.",
+   "gap": 0.45
+  },
+  {
+   "text": "What are you standing on, without knowing?",
+   "caps": "WHAT ARE YOU|STANDING ON,|WITHOUT *KNOWING*?",
    "gap": 0.15,
-   "picture": "a cyan YOU looking up at a hill, gold glow"
+   "punch": true
   }
  ]
 }

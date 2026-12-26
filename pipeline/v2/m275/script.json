@@ -1,6 +1,6 @@
 {
  "id": "m275",
- "title": "He guessed half the room saw his shirt",
+ "title": "Hardly anyone noticed your embarrassing shirt",
  "series": "What People Really Do",
  "part": 31,
  "series_tag": "WHAT PEOPLE REALLY DO 31",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "He guessed half the room saw his shirt. Comment your most embarrassing moment. #whatpeoplereallydo #psychology #facts #fyp",
- "facts": "Spotlight effect (Gilovich, Medvec, Savitsky 2000): students wore a shirt with Barry Manilow's face into a room of students filling out questionnaires; wearers estimated about 46% noticed, only about 23% did (Deseret News 1996 report); wearers 'drastically overestimated' how many would remember it (Psychology Today blog). Sources: https://www.deseret.com/1996/8/12/19259726/good-news-about-bad-hair-days-other-people-often-don-t-notice/ ; https://www.psychologytoday.com/us/blog/between-you-and-me/201311/have-you-fallen-prey-to-the-spotlight-effect . Only Deseret gives the percentages; say 'about half' and 'about a quarter'. US.",
+ "caption": "Nobody is looking at you as much as you think. What are you still embarrassed about? #psychology #anxiety #confidence #spotlighteffect #facts",
+ "facts": "Spotlight effect (Gilovich, Medvec, Savitsky 2000): students wore a shirt with Barry Manilow's face into a room of students filling out questionnaires; wearers estimated about 46% noticed, only about 23% did (Deseret News 1996 report); wearers 'drastically overestimated' how many would remember it (Psychology Today blog). Sources: https://www.deseret.com/1996/8/12/19259726/good-news-about-bad-hair-days-other-people-often-don-t-notice/ ; https://www.psychologytoday.com/us/blog/between-you-and-me/201311/have-you-fallen-prey-to-the-spotlight-effect . Only Deseret gives the percentages; say 'about half' and 'about a quarter'. US. Checked 26 Dec.",
  "lines": [
   {
-   "text": "He guessed half the room saw his shirt.",
-   "caps": "HE GUESSED HALF|THE ROOM SAW HIS|*SHIRT*.",
-   "gap": 0.3,
-   "picture": "frame 0: a student cyan YOU in a shirt with a face on it in front of a crowd, giant 50%, ? ring; pop 0.4 s shirt, 1.2 s ring"
+   "text": "Hardly anyone noticed your embarrassing shirt.",
+   "caps": "HARDLY ANYONE|NOTICED YOUR|EMBARRASSING|*SHIRT*.",
+   "gap": 0.36
   },
   {
-   "text": "Students wore a shirt with Barry Manilow's face on it.",
-   "caps": "STUDENTS WORE A|SHIRT WITH BARRY|*MANILOW'S* FACE ON|IT.",
-   "gap": 0.3,
-   "picture": "a shirt with a cartoon singer face"
+   "text": "Researchers made students wear a T-shirt with a singer's giant face on it.",
+   "caps": "RESEARCHERS MADE|STUDENTS WEAR A|T-SHIRT WITH A|SINGER'S GIANT|*FACE* ON IT.",
+   "gap": 0.36
   },
   {
-   "text": "They walked into a room of strangers filling out questionnaires.",
-   "caps": "THEY WALKED INTO A|ROOM OF *STRANGERS*|FILLING OUT|QUESTIONNAIRES.",
-   "gap": 0.3,
-   "picture": "students at desks with forms"
+   "text": "Then they sent them into a room full of other students.",
+   "caps": "THEN THEY SENT|THEM INTO A ROOM|FULL OF OTHER|*STUDENTS*.",
+   "gap": 0.36
   },
   {
-   "text": "Afterward, the wearers guessed about half the room had noticed.",
-   "caps": "AFTERWARD,|THE WEARERS|GUESSED ABOUT *HALF*|THE ROOM HAD|NOTICED.",
-   "gap": 0.3,
-   "picture": "a thought bubble with half the crowd highlighted"
+   "text": "They guessed half the room had noticed.",
+   "caps": "THEY GUESSED HALF|THE ROOM HAD|*NOTICED*.",
+   "gap": 0.36
   },
   {
-   "text": "Then researchers asked the people in that room.",
-   "caps": "THEN *RESEARCHERS*|ASKED THE PEOPLE|IN THAT ROOM.",
-   "gap": 0.3,
-   "picture": "a researcher with a clipboard questioning students"
+   "text": "It was only about a quarter.",
+   "caps": "IT WAS ONLY ABOUT|A *QUARTER*.",
+   "gap": 0.36
   },
   {
-   "text": "Only about a quarter had actually noticed the shirt.",
-   "caps": "ONLY ABOUT A|*QUARTER* HAD|ACTUALLY NOTICED|THE SHIRT.",
-   "gap": 0.55,
-   "picture": "a crowd with one quarter highlighted, giant 25%",
-   "punch": true
+   "text": "Psychologists call it the spotlight effect.",
+   "caps": "PSYCHOLOGISTS|CALL IT THE|*SPOTLIGHT* EFFECT.",
+   "gap": 0.36
   },
   {
-   "text": "We watch ourselves much more closely than anyone else does.",
-   "caps": "WE *WATCH* OURSELVES|MUCH MORE CLOSELY|THAN ANYONE ELSE|DOES.",
-   "gap": 0.3,
-   "picture": "a cyan YOU under a spotlight alone"
+   "text": "You think everyone is watching. They're busy worrying about themselves.",
+   "caps": "YOU THINK|EVERYONE IS|WATCHING.|THEY'RE BUSY|WORRYING ABOUT|*THEMSELVES*.",
+   "gap": 0.45
   },
   {
-   "text": "So go ahead and wear the shirt.",
-   "caps": "SO GO AHEAD AND|*WEAR* THE SHIRT.",
+   "text": "So what are you still embarrassed about, that nobody remembers?",
+   "caps": "SO WHAT ARE YOU|STILL EMBARRASSED|ABOUT,|THAT NOBODY|*REMEMBERS*?",
    "gap": 0.15,
-   "picture": "a cyan YOU smiling in the shirt, gold glow"
+   "punch": true
   }
  ]
 }

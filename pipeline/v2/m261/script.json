@@ -1,6 +1,6 @@
 {
  "id": "m261",
- "title": "A man found a cave, then lost it",
+ "title": "He found the biggest cave on Earth, then lost it",
  "series": "It Really Happened",
  "part": 42,
  "series_tag": "IT REALLY HAPPENED 42",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "A man found a cave, then lost it. Comment the last thing you lost and found. #itreallyhappened #truestory #vietnam #nature #fyp",
- "facts": "Hang Son Doong (Quang Binh, Vietnam): local man Ho Khanh found the entrance in 1990 (Wikipedia: searching for agarwood, turned back by rushing water and strong wind; Futura: logger sheltering from a storm), lost it for about 17 years, found it again in 2008 and led British cavers back in 2009 (both); 2009 survey volume about 38.5 million cubic metres (both). Sources: https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng ; https://www.futura-sciences.com/en/in-december-1990-a-man-sheltering-from-a-storm-in-a-vietnamese-jungle-found-the-entrance-to-a-huge-cave-it-took-him-about-17-years-to-find-it-again-c1_903208/ . Cave height and length differ between sources: not said. Vietnam.",
+ "caption": "He was too scared to go in. What did you walk away from? #truestory #vietnam #cave #nature #explore",
+ "facts": "Hang Son Doong (Quang Binh, Vietnam): local man Ho Khanh found the entrance in 1990 (Wikipedia: searching for agarwood, turned back by rushing water and strong wind; Futura: logger sheltering from a storm), lost it for about 17 years, found it again in 2008 and led British cavers back in 2009 (both); 2009 survey volume about 38.5 million cubic metres (both). Sources: https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng ; https://www.futura-sciences.com/en/in-december-1990-a-man-sheltering-from-a-storm-in-a-vietnamese-jungle-found-the-entrance-to-a-huge-cave-it-took-him-about-17-years-to-find-it-again-c1_903208/ . Cave height and length differ between sources: not said. Vietnam. 'Did not dare go inside', two jungles inside, Boeing 747 comparison: Futura; 747 and river also Wikipedia. 'About 17 years'. 'Did not dare go inside', two jungles inside, Boeing 747 comparison: Futura; 747 and river also Wikipedia. 'About 17 years'. Checked 26 Dec.",
  "lines": [
   {
-   "text": "A man found a cave, then lost it.",
-   "caps": "A MAN FOUND A|CAVE,|THEN *LOST* IT.",
-   "gap": 0.3,
-   "picture": "frame 0: a jungle with a huge dark cave mouth and a man cyan YOU with a lantern, giant ? ring; pop 0.4 s cave, 1.2 s ring"
+   "text": "He found the biggest cave on Earth. Then he lost it.",
+   "caps": "HE FOUND THE|BIGGEST CAVE ON|EARTH.|THEN HE *LOST* IT.",
+   "gap": 0.36
   },
   {
-   "text": "A local man in Vietnam sheltered from a storm in the jungle.",
-   "caps": "A LOCAL MAN IN|VIETNAM *SHELTERED*|FROM A STORM IN|THE JUNGLE.",
-   "gap": 0.3,
-   "picture": "a man under big leaves in heavy rain"
+   "text": "Ho Khanh was in the jungle in Vietnam, looking for shelter from a storm.",
+   "caps": "HO KHANH WAS IN|THE JUNGLE IN|VIETNAM,|LOOKING FOR|SHELTER FROM A|*STORM*.",
+   "gap": 0.36
   },
   {
-   "text": "He found a cave mouth, but the wind and water turned him back.",
-   "caps": "HE FOUND A CAVE|MOUTH,|BUT THE *WIND* AND|WATER TURNED HIM|BACK.",
-   "gap": 0.3,
-   "picture": "a dark cave entrance with wind lines"
+   "text": "He found a hole in the rock, with wind roaring out of it.",
+   "caps": "HE FOUND A HOLE|IN THE ROCK,|WITH WIND ROARING|*OUT* OF IT.",
+   "gap": 0.36
   },
   {
-   "text": "Then he could not find it again for nearly two decades.",
-   "caps": "THEN HE COULD NOT|FIND IT AGAIN FOR|NEARLY TWO|*DECADES*.",
-   "gap": 0.3,
-   "picture": "a man searching a jungle, calendar pages flying"
+   "text": "He didn't dare go in. So he went home.",
+   "caps": "HE DIDN'T DARE GO|IN.|SO HE WENT *HOME*.",
+   "gap": 0.36
   },
   {
-   "text": "Finally he found it and led British cavers back inside.",
-   "caps": "FINALLY HE FOUND|IT AND LED BRITISH|*CAVERS* BACK|INSIDE.",
-   "gap": 0.3,
-   "picture": "cavers following a man into the jungle"
+   "text": "When he tried to find it again, it took him seventeen years.",
+   "caps": "WHEN HE TRIED TO|FIND IT AGAIN,|IT TOOK HIM|SEVENTEEN *YEARS*.",
+   "gap": 0.36
   },
   {
-   "text": "They surveyed it and measured thirty-eight million cubic meters of space.",
-   "caps": "THEY SURVEYED IT|AND MEASURED|*THIRTY-EIGHT*|MILLION CUBIC|METERS OF SPACE.",
-   "gap": 0.55,
-   "picture": "a giant cave with tiny cavers, giant 38M",
-   "punch": true
+   "text": "It has a river inside. It even has its own jungle.",
+   "caps": "IT HAS A RIVER|INSIDE.|IT EVEN HAS ITS|OWN *JUNGLE*.",
+   "gap": 0.36
   },
   {
-   "text": "Sometimes the biggest discoveries begin with ducking out of the rain.",
-   "caps": "SOMETIMES THE|BIGGEST|DISCOVERIES BEGIN|WITH DUCKING OUT|OF THE *RAIN*.",
+   "text": "You could fly a jumbo jet through it, without touching the walls.",
+   "caps": "YOU COULD FLY A|JUMBO JET THROUGH|IT,|WITHOUT TOUCHING|THE *WALLS*.",
+   "gap": 0.45
+  },
+  {
+   "text": "What did you walk away from, because it looked scary?",
+   "caps": "WHAT DID YOU WALK|AWAY FROM,|BECAUSE IT LOOKED|*SCARY*?",
    "gap": 0.15,
-   "picture": "a glow from inside the cave, gold glow"
+   "punch": true
   }
  ]
 }

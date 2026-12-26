@@ -1,6 +1,6 @@
 {
  "id": "m277",
- "title": "Tappers thought half the songs would be guessed",
+ "title": "Tap a song on the table and nobody will guess it",
  "series": "What People Really Do",
  "part": 32,
  "series_tag": "WHAT PEOPLE REALLY DO 32",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "two faced (purc)",
- "caption": "Tappers thought half the songs would be guessed. Comment a song you'd tap. #whatpeoplereallydo #psychology #facts #fyp",
- "facts": "Newton 1990 tapping study (Stanford): people tapped out well-known songs on a table; tappers predicted listeners would name about 50% of songs; listeners named about 2.5-3% (3 of 120 songs per Koji; Gizmodo: about 3%; Concepts page: 2.5%); song count differs between pages (Gizmodo: about fifty students), so do not say it. Sources: https://gizmodo.com/the-psychological-test-that-explains-why-youre-bad-at-c-504854349 ; https://www.koji.so/visuals/curse-of-knowledge-tapping-study-stat ; Wikipedia Curse of knowledge (always overestimate). Say 'about three percent'. US.",
+ "caption": "Try it on someone tonight. Did they guess it? #psychology #music #study #facts #communication",
+ "facts": "Newton 1990 tapping study (Stanford): people tapped out well-known songs on a table; tappers predicted listeners would name about 50% of songs; listeners named about 2.5-3% (3 of 120 songs per Koji; Gizmodo: about 3%; Concepts page: 2.5%); song count differs between pages (Gizmodo: about fifty students), so do not say it. Sources: https://gizmodo.com/the-psychological-test-that-explains-why-youre-bad-at-c-504854349 ; https://www.koji.so/visuals/curse-of-knowledge-tapping-study-stat ; Wikipedia Curse of knowledge (always overestimate). Say 'about three percent'. US. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Tappers thought half the songs would be guessed.",
-   "caps": "*TAPPERS* THOUGHT|HALF THE SONGS|WOULD BE GUESSED.",
-   "gap": 0.3,
-   "picture": "frame 0: a hand tapping a table with musical notes in its head, a listener cyan YOU confused, giant 50%, ? ring; pop 0.4 s hand, 1.2 s ring"
+   "text": "Tap a song on the table. Nobody will guess it.",
+   "caps": "TAP A SONG ON THE|TABLE.|NOBODY WILL *GUESS*|IT.",
+   "gap": 0.36
   },
   {
-   "text": "In a Stanford study, people tapped out famous songs on a table.",
-   "caps": "IN A *STANFORD*|STUDY,|PEOPLE TAPPED OUT|FAMOUS SONGS ON A|TABLE.",
-   "gap": 0.3,
-   "picture": "a hand tapping rhythm on a desk"
+   "text": "In a study at Stanford, people tapped out famous songs.",
+   "caps": "IN A STUDY AT|STANFORD,|PEOPLE TAPPED OUT|FAMOUS *SONGS*.",
+   "gap": 0.36
   },
   {
-   "text": "Listeners had to guess the song from the taps alone.",
-   "caps": "LISTENERS HAD TO|GUESS THE SONG|FROM THE *TAPS*|ALONE.",
-   "gap": 0.3,
-   "picture": "a listener with a puzzled face"
+   "text": "Other people had to guess the song, just from the taps.",
+   "caps": "OTHER PEOPLE HAD|TO GUESS THE|SONG,|JUST FROM THE|*TAPS*.",
+   "gap": 0.36
   },
   {
-   "text": "Before the test, tappers predicted listeners would name about half.",
-   "caps": "BEFORE THE TEST,|TAPPERS *PREDICTED*|LISTENERS WOULD|NAME ABOUT HALF.",
-   "gap": 0.3,
-   "picture": "a bar showing 50 percent"
+   "text": "The tappers were sure that half of them would get it.",
+   "caps": "THE TAPPERS WERE|SURE THAT HALF OF|THEM WOULD *GET*|IT.",
+   "gap": 0.36
   },
   {
-   "text": "In their own heads, they could hear the whole tune playing.",
-   "caps": "IN THEIR OWN|HEADS,|THEY COULD HEAR|THE WHOLE *TUNE*|PLAYING.",
-   "gap": 0.3,
-   "picture": "a head full of colorful notes"
+   "text": "It was about three out of a hundred.",
+   "caps": "IT WAS ABOUT|THREE OUT OF A|*HUNDRED*.",
+   "gap": 0.36
   },
   {
-   "text": "Listeners actually named about three percent of the songs.",
-   "caps": "LISTENERS ACTUALLY|NAMED ABOUT *THREE*|PERCENT OF THE|SONGS.",
-   "gap": 0.55,
-   "picture": "a nearly empty bar, giant 3%",
-   "punch": true
+   "text": "Because you can hear the music in your head. They only hear knocking.",
+   "caps": "BECAUSE YOU CAN|HEAR THE MUSIC IN|YOUR HEAD.|THEY ONLY HEAR|*KNOCKING*.",
+   "gap": 0.36
   },
   {
-   "text": "When you know something, it is hard to remember not knowing it.",
-   "caps": "WHEN YOU KNOW|SOMETHING,|IT IS HARD TO|*REMEMBER* NOT|KNOWING IT.",
-   "gap": 0.3,
-   "picture": "a cyan YOU with a lit head and a blank listener"
+   "text": "It's the same when you explain something you already know.",
+   "caps": "IT'S THE SAME|WHEN YOU EXPLAIN|SOMETHING YOU|ALREADY *KNOW*.",
+   "gap": 0.45
   },
   {
-   "text": "So explain it as if they cannot hear your song.",
-   "caps": "SO *EXPLAIN* IT AS|IF THEY CANNOT|HEAR YOUR SONG.",
+   "text": "So if they don't get it, maybe you're just tapping.",
+   "caps": "SO IF THEY DON'T|GET IT,|MAYBE YOU'RE JUST|*TAPPING*.",
    "gap": 0.15,
-   "picture": "a person drawing a simple diagram, gold glow"
+   "punch": true
   }
  ]
 }

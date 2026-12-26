@@ -1,6 +1,6 @@
 {
  "id": "m271",
- "title": "Everything in his shop cost the same price",
+ "title": "He got sick of price tags, so everything cost the same",
  "series": "The Real Price",
  "part": 21,
  "series_tag": "THE REAL PRICE 21",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "two faced (purc)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "Everything in his shop cost the same price. Comment the best thing you've bought for cheap. #therealprice #japan #money #business #fyp",
- "facts": "Daiso (Japan): Hirotake Yano began selling goods from the back of a truck at a wooden stand (Wikipedia; Tokyo Weekender); in 1977 he set a single price of 100 yen because tagging many prices took too long for him and his wife (both); he called the 100 yen coin the minimum an economy can be maintained at (Tokyo Weekender only); thousands of stores (about 2,000 in 2001 per Tokyo Weekender; about 3,620 in Japan per Wikipedia Daiso page, https://en.wikipedia.org/wiki/Daiso). Sources: https://en.wikipedia.org/wiki/Hirotake_Yano ; https://www.tokyoweekender.com/2001/09/daiso-the-story-behind-the-%C2%A5100-phenomenon/ . Years left out. Japan.",
+ "caption": "One price for everything, thousands of shops. What would you simplify? #japan #daiso #business #money #truestory",
+ "facts": "Daiso (Japan): Hirotake Yano began selling goods from the back of a truck at a wooden stand (Wikipedia; Tokyo Weekender); in 1977 he set a single price of 100 yen because tagging many prices took too long for him and his wife (both); he called the 100 yen coin the minimum an economy can be maintained at (Tokyo Weekender only); thousands of stores (about 2,000 in 2001 per Tokyo Weekender; about 3,620 in Japan per Wikipedia Daiso page, https://en.wikipedia.org/wiki/Daiso). Sources: https://en.wikipedia.org/wiki/Hirotake_Yano ; https://www.tokyoweekender.com/2001/09/daiso-the-story-behind-the-%C2%A5100-phenomenon/ . Years left out. Japan. 'It is fun to shop here' is a frequent customer comment: Tokyo Weekender. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Everything in his shop cost the same price.",
-   "caps": "EVERYTHING IN HIS|SHOP COST THE SAME|*PRICE*.",
-   "gap": 0.3,
-   "picture": "frame 0: a shelf of random goods each with a 100 tag, a shopper cyan YOU, giant 100, ? ring; pop 0.4 s tags, 1.2 s ring"
+   "text": "He got sick of price tags. So everything cost the same.",
+   "caps": "HE GOT SICK OF|PRICE TAGS.|SO EVERYTHING|COST THE *SAME*.",
+   "gap": 0.36
   },
   {
-   "text": "Hirotake Yano started by selling goods from the back of a truck.",
-   "caps": "HIROTAKE YANO|STARTED BY SELLING|GOODS FROM THE|BACK OF A *TRUCK*.",
-   "gap": 0.3,
-   "picture": "a man at a truck with a wooden stand"
+   "text": "Hirotake Yano sold things from the back of a truck, with his wife.",
+   "caps": "HIROTAKE YANO|SOLD THINGS FROM|THE BACK OF A|TRUCK,|WITH HIS *WIFE*.",
+   "gap": 0.36
   },
   {
-   "text": "Pricing every item took far too much time.",
-   "caps": "*PRICING* EVERY ITEM|TOOK FAR TOO MUCH|TIME.",
-   "gap": 0.3,
-   "picture": "a pile of tiny price tags and a tired couple"
+   "text": "Every single item needed its own price.",
+   "caps": "EVERY SINGLE ITEM|NEEDED ITS OWN|*PRICE*.",
+   "gap": 0.36
   },
   {
-   "text": "So he set one price for everything: one hundred yen.",
-   "caps": "SO HE SET ONE|PRICE FOR|EVERYTHING: ONE|*HUNDRED* YEN.",
-   "gap": 0.3,
-   "picture": "a single 100 yen coin over all the goods"
+   "text": "It took them forever.",
+   "caps": "IT TOOK THEM|*FOREVER*.",
+   "gap": 0.36
   },
   {
-   "text": "He called that coin the lowest price a business can survive on.",
-   "caps": "HE CALLED THAT|COIN THE LOWEST|PRICE A BUSINESS|CAN *SURVIVE* ON.",
-   "gap": 0.3,
-   "picture": "a coin balancing on a scale"
+   "text": "So he picked one number. A hundred yen, for everything.",
+   "caps": "SO HE PICKED ONE|NUMBER.|A HUNDRED YEN,|FOR *EVERYTHING*.",
+   "gap": 0.36
   },
   {
-   "text": "That shortcut grew into thousands of stores.",
-   "caps": "THAT SHORTCUT GREW|INTO *THOUSANDS* OF|STORES.",
-   "gap": 0.55,
-   "picture": "a map of Japan covered in shop dots",
-   "punch": true
+   "text": "Customers said it made shopping fun.",
+   "caps": "CUSTOMERS SAID IT|MADE SHOPPING|*FUN*.",
+   "gap": 0.36
   },
   {
-   "text": "Sometimes the lazy shortcut turns out to be the whole idea.",
-   "caps": "SOMETIMES THE *LAZY*|SHORTCUT TURNS OUT|TO BE THE WHOLE|IDEA.",
+   "text": "Now there are thousands of his shops in Japan.",
+   "caps": "NOW THERE ARE|THOUSANDS OF HIS|SHOPS IN *JAPAN*.",
+   "gap": 0.45
+  },
+  {
+   "text": "What could you make simpler, by just picking one?",
+   "caps": "WHAT COULD YOU|MAKE SIMPLER,|BY JUST PICKING|*ONE*?",
    "gap": 0.15,
-   "picture": "a shortcut sign over a path to a big store, gold glow"
+   "punch": true
   }
  ]
 }

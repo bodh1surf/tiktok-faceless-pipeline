@@ -1,6 +1,6 @@
 {
  "id": "m273",
- "title": "He lost everything, then invented instant noodles",
+ "title": "Broke at forty-seven, he invented instant noodles",
  "series": "Started Late",
  "part": 16,
  "series_tag": "STARTED LATE 16",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "He lost everything, then invented instant noodles. Comment what you'd start over. #startedlate #ramen #japan #inspiration #fyp",
- "facts": "Momofuku Ando (Japan): lost his company/wealth (Wikipedia: chain-reaction bankruptcy; nippon.com: a credit union he headed went bust in 1957, he lost everything except a rental property); months of trial and error to perfect flash-frying (Wikipedia; nippon.com says about one year in a small workshop); Chicken Ramen went on sale in 1958 when he was 48 (both). Sources: https://en.wikipedia.org/wiki/Momofuku_Ando ; https://www.nippon.com/en/views/b07206/ando-momofuku-an-inventor-who-used-his-noodle-to-change-global-food-culture.html . Cup Noodles age (Wikipedia only) left out. Japan.",
+ "caption": "Four hours of sleep and one frying pan. What are you still working on? #startedlate #ramen #japan #nevertoolate #truestory",
+ "facts": "Momofuku Ando (Japan): lost his company/wealth (Wikipedia: chain-reaction bankruptcy; nippon.com: a credit union he headed went bust in 1957, he lost everything except a rental property); months of trial and error to perfect flash-frying (Wikipedia; nippon.com says about one year in a small workshop); Chicken Ramen went on sale in 1958 when he was 48 (both). Sources: https://en.wikipedia.org/wiki/Momofuku_Ando ; https://www.nippon.com/en/views/b07206/ando-momofuku-an-inventor-who-used-his-noodle-to-change-global-food-culture.html . Cup Noodles age (Wikipedia only) left out. Japan. Lost his wealth 'overnight' in 1957 (born March 1910, so 47), workshop behind his house, four hours of sleep a night for a year, tempura idea, 'It took me forty-eight years to invent this product': nippon.com. Lost his wealth 'overnight' in 1957 (born March 1910, so 47), workshop behind his house, four hours of sleep a night for a year, tempura idea, 'It took me forty-eight years to invent this product': nippon.com. Checked 26 Dec.",
  "lines": [
   {
-   "text": "He lost everything, then invented instant noodles.",
-   "caps": "HE LOST|EVERYTHING,|THEN INVENTED|INSTANT *NOODLES*.",
-   "gap": 0.3,
-   "picture": "frame 0: a man cyan YOU holding a steaming cup of noodles with a giant 48, ? ring; pop 0.4 s cup, 1.2 s ring"
+   "text": "He went broke at forty-seven. Then he invented instant noodles.",
+   "caps": "HE WENT BROKE AT|FORTY-SEVEN.|THEN HE INVENTED|INSTANT *NOODLES*.",
+   "gap": 0.36
   },
   {
-   "text": "Momofuku Ando lost nearly all of his money when his business collapsed.",
-   "caps": "MOMOFUKU ANDO LOST|NEARLY ALL OF HIS|MONEY WHEN HIS|BUSINESS|*COLLAPSED*.",
-   "gap": 0.3,
-   "picture": "an empty wallet and a collapsing office"
+   "text": "Momofuku Ando lost all his money, almost overnight.",
+   "caps": "MOMOFUKU ANDO|LOST ALL HIS|MONEY,|ALMOST *OVERNIGHT*.",
+   "gap": 0.36
   },
   {
-   "text": "He set out to invent a food anyone could make in minutes.",
-   "caps": "HE SET OUT TO|INVENT A FOOD|ANYONE COULD MAKE|IN *MINUTES*.",
-   "gap": 0.3,
-   "picture": "a clock above a bowl of hot noodles"
+   "text": "So he built a little shed behind his house.",
+   "caps": "SO HE BUILT A|LITTLE SHED|BEHIND HIS *HOUSE*.",
+   "gap": 0.36
   },
   {
-   "text": "After months of trial and error, he found a way to flash-fry noodles to dry them.",
-   "caps": "AFTER MONTHS OF|TRIAL AND ERROR,|HE FOUND A WAY TO|*FLASH-FRY* NOODLES|TO DRY THEM.",
-   "gap": 0.3,
-   "picture": "noodles sizzling in oil in a small workshop"
+   "text": "He slept four hours a night, for a whole year.",
+   "caps": "HE SLEPT FOUR|HOURS A NIGHT,|FOR A WHOLE *YEAR*.",
+   "gap": 0.36
   },
   {
-   "text": "Chicken Ramen went on sale when he was forty-eight.",
-   "caps": "CHICKEN RAMEN WENT|ON SALE WHEN HE|WAS *FORTY-EIGHT*.",
-   "gap": 0.55,
-   "picture": "a package of chicken ramen, giant 48",
-   "punch": true
+   "text": "But he couldn't get the noodles to dry.",
+   "caps": "BUT HE COULDN'T|GET THE NOODLES|TO *DRY*.",
+   "gap": 0.36
   },
   {
-   "text": "Today instant noodles are sold all over the world.",
-   "caps": "TODAY INSTANT|NOODLES ARE SOLD|ALL OVER THE|*WORLD*.",
-   "gap": 0.3,
-   "picture": "a world map covered in noodle cups"
+   "text": "Then he watched his wife fry some tempura.",
+   "caps": "THEN HE WATCHED|HIS WIFE FRY SOME|*TEMPURA*.",
+   "gap": 0.36
   },
   {
-   "text": "Maybe your biggest idea is still ahead of you.",
-   "caps": "MAYBE YOUR BIGGEST|IDEA IS STILL|*AHEAD* OF YOU.",
+   "text": "So he fried the noodles too. It worked.",
+   "caps": "SO HE FRIED THE|NOODLES *TOO*.|IT WORKED.",
+   "gap": 0.45
+  },
+  {
+   "text": "He said it took him forty-eight years, to invent a dinner that takes minutes.",
+   "caps": "HE SAID IT TOOK|HIM FORTY-EIGHT|*YEARS*,|TO INVENT A|DINNER THAT TAKES|MINUTES.",
    "gap": 0.15,
-   "picture": "a road ahead with a glowing cup, gold glow"
+   "punch": true
   }
  ]
 }

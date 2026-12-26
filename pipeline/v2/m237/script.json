@@ -1,9 +1,9 @@
 {
  "id": "m237",
- "title": "A lawyer and his neighbor cleaned a beach",
- "series": "People You Know",
- "part": 14,
- "series_tag": "PEOPLE YOU KNOW 14",
+ "title": "Two neighbors and four thousand tons of trash",
+ "series": "It Really Happened",
+ "part": 37,
+ "series_tag": "IT REALLY HAPPENED 37",
  "hooks": [
   "A lawyer and his neighbor cleaned a beach.",
   "He cleaned a beach with his eighty-four-year-old neighbor.",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "snowfall (Øneheart & reidenshi)",
- "caption": "A lawyer and his neighbor cleaned a beach. Comment where you'd start cleaning. #peopleyouknow #truestory #india #environment #fyp",
- "facts": "Afroz Shah (Mumbai lawyer): from October 2015 began clearing Versova Beach (about 2.5 km) of plastic piled high, starting with his 84-year-old neighbor; volunteers joined and local authorities later supplied trucks and excavators; more than 4,000 tons removed (UNEP: 4,000 tons; Global Voices: 5 million kg / 5,000 metric tons by March 2017); UN Environment Programme Champion of the Earth award (2016). Sources: https://www.unep.org/en/news-and-stories/story/organizer-worlds-largest-beach-clean-wins-top-un-environmental-award ; https://globalvoices.org/2017/06/28/mumbai-locals-transform-the-versova-shore-with-their-worlds-largest-beach-clean-up/ . Say 'more than four thousand tons'. Do not mention the neighbor's death. India.",
+ "caption": "It started with two people and one beach. Where would you start? #ocean #turtles #truestory #hope #india",
+ "facts": "Afroz Shah (Mumbai lawyer): from October 2015 began clearing Versova Beach (about 2.5 km) of plastic piled high, starting with his 84-year-old neighbor; volunteers joined and local authorities later supplied trucks and excavators; more than 4,000 tons removed (UNEP: 4,000 tons; Global Voices: 5 million kg / 5,000 metric tons by March 2017); UN Environment Programme Champion of the Earth award (2016). Sources: https://www.unep.org/en/news-and-stories/story/organizer-worlds-largest-beach-clean-wins-top-un-environmental-award ; https://globalvoices.org/2017/06/28/mumbai-locals-transform-the-versova-shore-with-their-worlds-largest-beach-clean-up/ . Say 'more than four thousand tons'. Do not mention the neighbor's death. India. Five feet high, view from his flat, every weekend: https://www.aljazeera.com/amp/features/2018/4/22/filthy-mumbai-beach-rebreeds-turtles-thanks-to-a-city-lawyer ; roughly 80 hatchlings: https://www.smithsonianmag.com/smart-news/first-sea-turtles-20-years-born-mumbai-beach-180968622/ . 2.5 km = 1.55 miles. The '20 years' claim is disputed: not said. Checked 26 Dec.",
  "lines": [
   {
-   "text": "A lawyer and his neighbor cleaned a beach.",
-   "caps": "A LAWYER AND HIS|NEIGHBOR CLEANED A|*BEACH*.",
-   "gap": 0.3,
-   "picture": "frame 0: a beach buried in plastic bottles, a lawyer cyan YOU in a suit jacket with a trash bag beside an old man, giant ? ring; pop 0.4 s bag, 1.2 s ring"
+   "text": "Two neighbors took on four thousand tons of trash.",
+   "caps": "TWO NEIGHBORS|TOOK ON FOUR|THOUSAND TONS OF|*TRASH*.",
+   "gap": 0.3
   },
   {
-   "text": "Afroz Shah, a Mumbai lawyer, saw plastic piled high on Versova beach.",
-   "caps": "AFROZ SHAH,|A MUMBAI LAWYER,|SAW *PLASTIC* PILED|HIGH ON VERSOVA|BEACH.",
-   "gap": 0.3,
-   "picture": "a tall pile of plastic on a beach"
+   "text": "Afroz Shah could see the beach from his window.",
+   "caps": "AFROZ SHAH COULD|SEE THE BEACH|FROM HIS *WINDOW*.",
+   "gap": 0.3
   },
   {
-   "text": "So he started picking it up with his neighbor, who was eighty-four.",
-   "caps": "SO HE STARTED|PICKING IT UP WITH|HIS *NEIGHBOR*,|WHO WAS|EIGHTY-FOUR.",
-   "gap": 0.3,
-   "picture": "two men with gloves picking up trash"
+   "text": "The plastic was five feet high.",
+   "caps": "THE PLASTIC WAS|FIVE FEET *HIGH*.",
+   "gap": 0.3
   },
   {
-   "text": "The beach was more than two kilometers long.",
-   "caps": "THE BEACH WAS MORE|THAN TWO|*KILOMETERS* LONG.",
-   "gap": 0.3,
-   "picture": "a long shoreline with a 2.5 km ruler"
+   "text": "So he went down there, with a neighbor who was eighty-four.",
+   "caps": "SO HE WENT DOWN|THERE,|WITH A NEIGHBOR|WHO WAS|EIGHTY-*FOUR*.",
+   "gap": 0.3
   },
   {
-   "text": "Locals joined, then more locals, then trucks and excavators.",
-   "caps": "LOCALS JOINED,|THEN MORE LOCALS,|THEN *TRUCKS* AND|EXCAVATORS.",
-   "gap": 0.3,
-   "picture": "a crowd of volunteers and an excavator"
+   "text": "Just two people, and a mile and a half of garbage.",
+   "caps": "JUST TWO PEOPLE,|AND A MILE AND A|HALF OF *GARBAGE*.",
+   "gap": 0.3
   },
   {
-   "text": "In the end, they removed more than four thousand tons of trash.",
-   "caps": "IN THE END,|THEY REMOVED MORE|THAN FOUR THOUSAND|*TONS* OF TRASH.",
-   "gap": 0.55,
-   "picture": "a mountain of bags on a scale reading 4,000 TONS",
-   "punch": true
+   "text": "Then other people started showing up, every weekend, for years.",
+   "caps": "THEN OTHER PEOPLE|STARTED SHOWING|*UP*,|EVERY WEEKEND,|FOR YEARS.",
+   "gap": 0.3
   },
   {
-   "text": "The United Nations gave the lawyer a top environmental award.",
-   "caps": "THE UNITED NATIONS|GAVE THE LAWYER A|TOP ENVIRONMENTAL|*AWARD*.",
+   "text": "And one morning, baby turtles hatched there.",
+   "caps": "AND ONE MORNING,|BABY TURTLES|*HATCHED* THERE.",
+   "gap": 0.45
+  },
+  {
+   "text": "About eighty of them, walking to the sea.",
+   "caps": "ABOUT EIGHTY OF|THEM,|WALKING TO THE|*SEA*.",
    "gap": 0.15,
-   "picture": "a UN medal on a lawyer's jacket, gold glow"
+   "punch": true
   }
  ]
 }

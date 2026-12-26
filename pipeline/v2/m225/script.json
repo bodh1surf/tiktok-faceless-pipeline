@@ -1,9 +1,9 @@
 {
  "id": "m225",
- "title": "He hiccupped for sixty-eight years straight",
+ "title": "He hiccupped for sixty-eight years",
  "series": "It Really Happened",
- "part": 34,
- "series_tag": "IT REALLY HAPPENED 34",
+ "part": 35,
+ "series_tag": "IT REALLY HAPPENED 35",
  "hooks": [
   "He hiccupped for sixty-eight years straight.",
   "A hog started a sixty-eight year hiccup.",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Memory Reboot (VØJ & Narvent)",
- "caption": "He hiccupped for sixty-eight years straight. Comment your best hiccup cure. #itreallyhappened #truestory #record #funny #fyp",
- "facts": "Charles Osborne (Nebraska farmer): hiccups began in 1922 when he fell while preparing to butcher a 350-pound hog (Guinness: fell hanging the hog; Wikipedia: hog collapsed on him); lasted about 68 years and stopped in 1990; estimated more than 430 million hiccups (Wikipedia 430 million; Guinness 420-430 million); married twice with eight children (Guinness); Guinness lists him for the longest attack of hiccups. Sources: https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877 ; https://en.wikipedia.org/wiki/Charles_Osborne_(farmer) . Say 'more than four hundred million'. Do not mention his death. US.",
+ "caption": "Sixty-eight years of hiccups. What's your best cure? #truestory #hiccups #worldrecord #weird #facts",
+ "facts": "Charles Osborne (Nebraska farmer): hiccups began in 1922 when he fell while preparing to butcher a 350-pound hog (Guinness: fell hanging the hog; Wikipedia: hog collapsed on him); lasted about 68 years and stopped in 1990; estimated more than 430 million hiccups (Wikipedia 430 million; Guinness 420-430 million); married twice with eight children (Guinness); Guinness lists him for the longest attack of hiccups. Sources: https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877 ; https://en.wikipedia.org/wiki/Charles_Osborne_(farmer) . Say 'more than four hundred million'. Do not mention his death. US. Quotes, 20 to 40 a minute, shotgun, one morning in February 1990: Guinness page. Checked 26 Dec.",
  "lines": [
   {
-   "text": "He hiccupped for sixty-eight years straight.",
-   "caps": "HE HICCUPPED FOR|*SIXTY-EIGHT* YEARS|STRAIGHT.",
-   "gap": 0.3,
-   "picture": "frame 0: a farmer cyan YOU clutching his chest with HIC bubbles, giant 68 YEARS, ? ring; pop 0.4 s bubbles, 1.2 s ring"
+   "text": "He hiccupped for sixty-eight years.",
+   "caps": "HE HICCUPPED FOR|SIXTY-EIGHT|*YEARS*.",
+   "gap": 0.3
   },
   {
-   "text": "Charles Osborne was preparing to butcher a hog when he fell.",
-   "caps": "CHARLES OSBORNE|WAS PREPARING TO|BUTCHER A HOG WHEN|HE *FELL*.",
-   "gap": 0.3,
-   "picture": "a farmer slipping beside a hanging hog"
+   "text": "Charles Osborne picked up a huge hog, and fell over.",
+   "caps": "CHARLES OSBORNE|PICKED UP A HUGE|*HOG*,|AND FELL OVER.",
+   "gap": 0.3
   },
   {
-   "text": "Right after the fall, he started hiccupping.",
-   "caps": "RIGHT AFTER THE|FALL,|HE STARTED|*HICCUPPING*.",
-   "gap": 0.3,
-   "picture": "HIC speech bubbles over a farmer"
+   "text": "He felt nothing. Then the hiccups started.",
+   "caps": "HE FELT NOTHING.|THEN THE HICCUPS|*STARTED*.",
+   "gap": 0.3
   },
   {
-   "text": "They didn't stop for more than sixty-eight years.",
-   "caps": "THEY DIDN'T *STOP*|FOR MORE THAN|SIXTY-EIGHT YEARS.",
-   "gap": 0.3,
-   "picture": "a calendar flipping through decades with HIC marks"
+   "text": "Up to forty a minute. Day and night.",
+   "caps": "UP TO FORTY A|MINUTE.|DAY AND *NIGHT*.",
+   "gap": 0.3
   },
   {
-   "text": "He hiccupped more than four hundred million times.",
-   "caps": "HE HICCUPPED MORE|THAN FOUR HUNDRED|*MILLION* TIMES.",
-   "gap": 0.3,
-   "picture": "a counter climbing past 400,000,000"
+   "text": "A friend fired a shotgun behind him to scare them away.",
+   "caps": "A FRIEND FIRED A|SHOTGUN BEHIND|HIM TO SCARE THEM|*AWAY*.",
+   "gap": 0.3
   },
   {
-   "text": "He still married, farmed, and raised a family.",
-   "caps": "HE STILL MARRIED,|*FARMED*,|AND RAISED A|FAMILY.",
-   "gap": 0.3,
-   "picture": "a farm, a wedding ring, kids"
+   "text": "It scared him. It didn't scare the hiccups.",
+   "caps": "IT SCARED HIM.|IT DIDN'T SCARE|THE *HICCUPS*.",
+   "gap": 0.3
   },
   {
-   "text": "Then, one morning, they just stopped.",
-   "caps": "THEN,|ONE MORNING,|THEY JUST *STOPPED*.",
-   "gap": 0.55,
-   "picture": "a quiet farmhouse morning with sunrise",
-   "punch": true
+   "text": "He married twice and had eight kids.",
+   "caps": "HE MARRIED TWICE|AND HAD EIGHT|*KIDS*.",
+   "gap": 0.45
   },
   {
-   "text": "Guinness still lists it as the longest attack of hiccups.",
-   "caps": "*GUINNESS* STILL|LISTS IT AS THE|LONGEST ATTACK OF|HICCUPS.",
+   "text": "Then one morning, they just stopped.",
+   "caps": "THEN ONE MORNING,|THEY JUST|*STOPPED*.",
    "gap": 0.15,
-   "picture": "a gold record certificate, gold glow"
+   "punch": true
   }
  ]
 }

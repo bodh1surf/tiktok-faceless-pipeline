@@ -1,0 +1,70 @@
+{
+ "id": "m105",
+ "title": "Nobody knew the janitor's name",
+ "series": "People You Know",
+ "part": 11,
+ "series_tag": "PEOPLE YOU KNOW 11",
+ "hooks": [
+  "Nobody knew the janitor's name."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Who did your school never thank? #story #school #kindness #people #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "Nobody knew the janitor's name.",
+   "caps": "*NOBODY* KNEW THE|JANITOR'S NAME.",
+   "gap": 0.3,
+   "picture": "school hallway, janitor with a mop, students walk past"
+  },
+  {
+   "text": "For twenty years, he fixed every locker in that hallway. Kids walked right past him.",
+   "caps": "FOR TWENTY YEARS,|HE FIXED EVERY|*LOCKER* IN THAT|HALLWAY.|KIDS WALKED RIGHT|PAST HIM.",
+   "gap": 0.3,
+   "picture": "janitor with a wrench at a locker"
+  },
+  {
+   "text": "When one was stuck, he opened it. When one was empty, he left a snack inside.",
+   "caps": "WHEN ONE WAS STUCK,|HE OPENED IT.|WHEN ONE WAS EMPTY,|HE LEFT A *SNACK*|INSIDE.",
+   "gap": 0.3,
+   "picture": "open locker with an apple and a sandwich"
+  },
+  {
+   "text": "He never told anyone. But one girl saw him.",
+   "caps": "HE NEVER TOLD|ANYONE.|BUT ONE GIRL *SAW*|HIM.",
+   "gap": 0.3,
+   "picture": "girl peeks round the lockers"
+  },
+  {
+   "text": "On his last day, the hallway was silent. Then every locker opened at once.",
+   "caps": "ON HIS LAST DAY,|THE HALLWAY WAS|SILENT.|THEN *EVERY* LOCKER|OPENED AT ONCE.",
+   "gap": 0.3,
+   "picture": "row of lockers swing open"
+  },
+  {
+   "text": "Four hundred notes. All of them started the same way.",
+   "caps": "*FOUR HUNDRED*|NOTES.|ALL OF THEM STARTED|THE SAME WAY.",
+   "gap": 0.3,
+   "picture": "notes fly, counter 400"
+  },
+  {
+   "text": "Thank you, Walter.",
+   "caps": "THANK YOU,|*WALTER*.",
+   "gap": 0.3,
+   "picture": "giant note, janitor smiles"
+  },
+  {
+   "text": "Learn one name today.",
+   "caps": "LEARN ONE *NAME*|TODAY.",
+   "gap": 0.3,
+   "picture": "you shake hands with someone",
+   "punch": true
+  }
+ ]
+}

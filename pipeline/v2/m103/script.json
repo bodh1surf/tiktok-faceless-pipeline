@@ -1,0 +1,70 @@
+{
+ "id": "m103",
+ "title": "The bus driver always waited for him",
+ "series": "People You Know",
+ "part": 10,
+ "series_tag": "PEOPLE YOU KNOW 10",
+ "hooks": [
+  "The bus driver always waited for him."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "Who waited for you when nobody else did? #story #kindness #people #life #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "The bus driver always waited for him.",
+   "caps": "THE BUS DRIVER|ALWAYS *WAITED*|FOR HIM.",
+   "gap": 0.3,
+   "picture": "bus, open door, a boy running"
+  },
+  {
+   "text": "Every morning, Sam was late. And every morning, Ray held the door one more minute.",
+   "caps": "EVERY MORNING,|SAM WAS LATE.|AND EVERY MORNING,|RAY HELD THE DOOR|ONE MORE *MINUTE*.",
+   "gap": 0.3,
+   "picture": "clock, driver holding the door"
+  },
+  {
+   "text": "The other drivers told him to just go.",
+   "caps": "THE OTHER DRIVERS|TOLD HIM TO|JUST *GO*.",
+   "gap": 0.3,
+   "picture": "two other drivers point"
+  },
+  {
+   "text": "Ray said, one day that kid is going somewhere.",
+   "caps": "RAY SAID,|ONE DAY THAT KID|IS GOING *SOMEWHERE*.",
+   "gap": 0.3,
+   "picture": "Ray and Sam on the bus steps"
+  },
+  {
+   "text": "Thirty years later, an old man was running through an airport. His gate was closing.",
+   "caps": "THIRTY YEARS LATER,|AN OLD MAN WAS|RUNNING THROUGH|AN *AIRPORT*.|HIS GATE WAS|CLOSING.",
+   "gap": 0.3,
+   "picture": "old Ray runs with a suitcase, gate clock"
+  },
+  {
+   "text": "But the plane didn't leave. The captain was standing at the door.",
+   "caps": "BUT THE PLANE|DIDN'T LEAVE.|THE *CAPTAIN* WAS|STANDING AT THE|DOOR.",
+   "gap": 0.3,
+   "picture": "plane, captain at the open door"
+  },
+  {
+   "text": "It was Sam. He said, take your time, Ray.",
+   "caps": "IT WAS SAM.|HE SAID,|TAKE YOUR *TIME*,|RAY.",
+   "gap": 0.3,
+   "picture": "Sam holds the door for Ray"
+  },
+  {
+   "text": "Hold the door. You never know who's running.",
+   "caps": "HOLD THE DOOR.|YOU NEVER KNOW|WHO'S *RUNNING*.",
+   "gap": 0.3,
+   "picture": "you hold a door, someone runs to it",
+   "punch": true
+  }
+ ]
+}

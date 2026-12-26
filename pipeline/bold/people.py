@@ -62,7 +62,7 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
             for i, j in ((2, 4), (3, 5), (6, 8), (7, 9)): w[i], w[j] = lerp(v[i], v[j], k), lerp(v[j], v[i], k)
             v = w
         elif bob:
-            b = math.sin(t * 2.6 + x * .01); v[0] += 1.6 * b; v[2] += 3 * b; v[4] -= 3 * b; v[1] += 2 * math.sin(t * 1.7 + x)
+            b = math.sin(t * 3.0 + x * .01); v[0] += 2.2 * b; v[2] += 4.5 * b; v[4] -= 4 * b; v[1] += 3 * math.sin(t * 2.1 + x)
         return v
     A = ang(pose)
     if to:
@@ -283,5 +283,5 @@ def lot(a=1.0, night=0.0, store=True):
     lx = W * .08; ln(lx, FLOOR, lx, TOP + 10, (.34, .36, .40), a, 12); ln(lx, TOP + 12, lx + 80, TOP + 12, (.34, .36, .40), a, 10); lampglow(lx + 80, TOP + 30, 380, a); return FLOOR
 @place
 def bareroom(a=1.0, dark=0.0):
-    """empty test room: one hanging bulb, nothing else."""
-    _wall(tuple(v * (1 - .6 * dark) for v in (.15, .16, .17)), a); ln(CX, TOP - 40, CX, TOP + 20, (.36, .38, .42), a, 6); lampglow(CX, TOP + 40, 620, a * (1 - dark)); circle(CX, TOP + 36, 20, (.98, .92, .72), a * (1 - .8 * dark)); frect(-40, FLOOR - 26, W + 80, 26, 0, (.20, .21, .23), a); return FLOOR
+    """empty test room: one swinging bulb, nothing else."""
+    _wall(tuple(v * (1 - .6 * dark) for v in (.15, .16, .17)), a); q = CX + 95 * math.sin(P.t * 1.9); ln(CX, TOP - 40, q, TOP + 40, (.36, .38, .42), a, 6); lampglow(q, TOP + 60, 640, a * (1 - dark)); circle(q, TOP + 56, 20, (.98, .92, .72), a * (1 - .8 * dark)); frect(-40, FLOOR - 26, W + 80, 26, 0, (.20, .21, .23), a); return FLOOR

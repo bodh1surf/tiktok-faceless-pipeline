@@ -1,0 +1,85 @@
+{
+ "id": "m99",
+ "title": "Grandpa fished forty years and caught nothing",
+ "series": "People You Know",
+ "part": 8,
+ "series_tag": "PEOPLE YOU KNOW 8",
+ "hooks": [
+  "Grandpa fished for forty years. Caught nothing.",
+  "The hook was bare. He never wanted fish.",
+  "He fished every Sunday and never caught one.",
+  "Grandpa's bucket was always empty.",
+  "The bare hook in Grandpa's hand.",
+  "Theo found the hook had no bait.",
+  "He wasn't fishing for fish.",
+  "Grandpa came for the hour nobody could find him.",
+  "Some people go fishing to catch silence.",
+  "The bare hook that explained Grandpa."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "Grandpa fished for forty years and caught nothing. Comment where you go to be alone. #story #family #grandpa #peace #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "Grandpa fished for forty years. Caught nothing.",
+   "caps": "GRANDPA FISHED FOR|FORTY YEARS.|CAUGHT *NOTHING*.",
+   "gap": 0.3,
+   "picture": "frame 0: a lake dock at dawn, an old man cyan YOU with a rod, an empty bucket, giant 40 YEARS, ? ring; pop 0.4 s bucket, 1.2 s ring"
+  },
+  {
+   "text": "Every Sunday at dawn, Theo's grandpa sat on the same dock with a rod in the water.",
+   "caps": "EVERY SUNDAY AT|DAWN,|THEO'S GRANDPA SAT|ON THE SAME *DOCK*|WITH A ROD IN THE|WATER.",
+   "gap": 0.3,
+   "picture": "the old man and a boy on the dock, fog on the lake"
+  },
+  {
+   "text": "The bucket was always empty. Theo teased him every time.",
+   "caps": "THE BUCKET WAS|ALWAYS *EMPTY*.|THEO TEASED HIM|EVERY TIME.",
+   "gap": 0.3,
+   "picture": "a GIANT empty bucket, the boy laughs"
+  },
+  {
+   "text": "One morning Theo reeled in the line. The hook was bare.",
+   "caps": "ONE MORNING THEO|REELED IN THE|LINE.|THE HOOK WAS *BARE*.",
+   "gap": 0.3,
+   "picture": "a GIANT bare hook swings from the line, a boy staring"
+  },
+  {
+   "text": "No bait. Not once, in forty years.",
+   "caps": "NO *BAIT*.|NOT ONCE,|IN FORTY YEARS.",
+   "gap": 0.3,
+   "picture": "a bait tin, shut and rusty, on the dock"
+  },
+  {
+   "text": "Grandpa smiled and said, I never came for the fish.",
+   "caps": "GRANDPA SMILED AND|SAID,|I NEVER CAME FOR|THE *FISH*.",
+   "gap": 0.3,
+   "picture": "the old man smiles, the lake glows"
+  },
+  {
+   "text": "It was the one hour nobody could find him. The hour he could think.",
+   "caps": "IT WAS THE ONE|*HOUR* NOBODY COULD|FIND HIM.|THE *HOUR* HE COULD|THINK.",
+   "gap": 0.3,
+   "picture": "a clock reading one hour, a quiet lake around him"
+  },
+  {
+   "text": "Some people go fishing to catch silence.",
+   "caps": "SOME PEOPLE GO|FISHING TO CATCH|*SILENCE*.",
+   "gap": 0.55,
+   "picture": "the bare hook glows in a gold ripple",
+   "punch": true
+  },
+  {
+   "text": "Theo left his phone in the car and sat down beside him.",
+   "caps": "THEO LEFT HIS|*PHONE* IN THE CAR|AND SAT DOWN|BESIDE HIM.",
+   "gap": 0.15,
+   "picture": "the boy leaves a phone on the car seat, walks to the dock"
+  }
+ ]
+}

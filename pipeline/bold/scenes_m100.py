@@ -18,15 +18,16 @@ def mag(x, y, w, a=1.0, rot=0.0):
     with at(x, y, 1, rot): box(x, y, w, w * 1.25, WHITE, a, 6, (.10, .10, .13), 8); text('VOGUE', x, y - w * .35, w * .26, (.95, .95, .95), a, outline=0)
 def s0(t):
     office(); k, a = pop(t, .3); person(430, F, 560, 'stand', 'you', to='carry', u=.8); notebook(760, F - 250, 200, 1, 1, .1)
-    with at(1300, 480, k): text('40', 1300, 480, 460, GOLD, a, outline=20)
-    ring(1300, 470, 270, t, 1.2, .7, GOLD)
+    for i in range(3): mag(1000 + 10 * i, F - 40 - i * 52, 260, 1, .05 * i)
+    with at(1500, 480, k): text('40', 1500, 480, 400, GOLD, a, outline=20)
+    ring(1500, 470, 240, t, 1.2, .7, GOLD)
 def s1(t):
     office(); n = 1 + int(8 * seg(t, S(1) + .2, S(1) + 2.0)); person(330, F, 520, 'stand', look='woman', to='carry', u=.6)
     for i in range(n): mag(1000 + 12 * math.sin(i * 2), F - 40 - i * 52, 300, 1, .04 * math.sin(i * 3))
     k, a = Q.pop(t, 1, 'seventeen')
     with at(1560, 420, k): text('17', 1560, 420, 330, GOLD, a, outline=16); text('YEARS', 1560, 640, 110, WHITE, a, outline=9)
 def s2(t):
-    office(); desk(1350, F, 560); person(1230, F, 540, 'sit', look='boss', face=-1, to='point', u=.4); chair(1230, F, 1, -1)
+    office(); desk(1350, F, 560); person(1230, F, 540, 'sit', look='woman', face=-1, to='point', u=.4); chair(1230, F, 1, -1)
     person(420, F, 540, 'stand', 'you', to='slump', u=.6); k, a = Q.pop(t, 2, 'wintour')
     with at(1450, F - 120, k): box(1450, F - 120, 360, 110, GOLD, a, 6, (.14, .12, .06), 10); text('EDITOR', 1450, F - 120, 84, GOLD, a, outline=0)
 def s3(t):

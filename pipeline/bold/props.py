@@ -360,3 +360,52 @@ def dog(x, y, w, a=1.0, t=0.0, face=1, col=(.72, .49, .27)):
         for lx in (-.30, -.20, .16, .26): shape([('M', lx, -.30), ('L', lx, -.02)], None, a, shade(col, .8 if lx in (-.20, .26) else 1), .085, False)
         shape([('M', -.36, -.42), ('C', -.48, -.52, -.52 + s, -.62, -.48 + s, -.72)], None, a, col, .06, False); shape([('M', -.38, -.26), ('C', -.42, -.52, -.20, -.54, .22, -.52), ('C', .40, -.50, .36, -.24, .22, -.24)], col, a)
         shape([('M', .20, -.46), ('C', .16, -.76, .36, -.86, .46, -.76), ('L', .62, -.64), ('C', .66, -.56, .60, -.52, .50, -.54), ('L', .38, -.42)], col, a); shape([('M', .26, -.78), ('C', .14, -.80, .12, -.60, .20, -.54), ('C', .28, -.56, .32, -.68, .30, -.76)], shade(col, .62), a); oval(.62, -.62, .035, .028, INK, a); oval(.44, -.69, .022, .026, INK, a)
+
+# ---- third set, 26 Dec 2026 ----
+def bolt(x, y, w, a=1.0, col=GOLD):
+    """lightning bolt centred on (x, y), w tall."""
+    poly([(x + w * .10, y - w * .5), (x - w * .28, y + w * .08), (x - w * .03, y + w * .08), (x - w * .12, y + w * .5), (x + w * .28, y - w * .12), (x + w * .03, y - w * .12)], INK, a, 6, col)
+def button(x, y, w, a=1.0, press=0.0):
+    """big red push button in a steel base standing on y; press 0-1. Returns the top of the cap."""
+    shadow(x, y, w * 1.1, a); frect(x - w * .5, y - w * .24, w, w * .24, w * .06, (.62, .64, .68), a); oval(x, y - w * .24, w * .42, w * .08, (.44, .46, .50), a)
+    k = w * (.26 - .16 * press); frect(x - w * .32, y - w * .22 - k, w * .64, k, 4, (.68, .12, .11), a); oval(x, y - w * .22 - k, w * .32, w * .10, (.93, .24, .21), a, (.70, .12, .11), 3); return y - w * .30 - k
+def grade(x, y, w, a=1.0, s='C', rot=0.0, frame=False, line=''):
+    """marked exam paper centred on (x, y), 1.25 w tall; frame=True hangs it in a gold frame; line = red handwriting at the top."""
+    h = w * 1.25
+    with at(x, y, 1, rot):
+        if frame: box(x, y, w * 1.22, h * 1.18, (.86, .64, .24), a, w * .07, (.20, .16, .12), 6)
+        frect(x - w * .5, y - h * .5, w, h, 5, CREAM, a)
+        P.quiet += 1; [ln(x - w * .38, y - h * .20 + h * .115 * i, x + w * (.38 - .13 * (i % 3)), y - h * .20 + h * .115 * i, (.66, .64, .58), a, max(3, w * .014)) for i in range(6)]; P.quiet -= 1
+        if line: text(line, x, y - h * .36, fit(line, w * .86, w * .16), RED, a)
+        k = w * .34; ring_ = (x, y + h * .08); circle(*ring_, k, RED, a, max(6, w * .03)); text(s, x, y + h * .08, w * .52, RED, a)
+def cone(x, y, w, a=1.0, rot=0.0):
+    """traffic cone standing on y, 1.3 w tall."""
+    shadow(x, y, w, a * (rot == 0))
+    with _u(x, y, w, rot):
+        shape([('M', -.5, 0), ('L', .5, 0), ('L', .5, -.10), ('L', -.5, -.10)], (.80, .36, .10), a); shape([('M', -.33, -.10), ('L', .33, -.10), ('L', .07, -1.3), ('L', -.07, -1.3)], (.96, .47, .14), a)
+        for lo, hi in ((.38, .58), (.80, .96)): q = lambda v: .33 - .26 * (v - .10) / 1.2; shape([('M', -q(lo), -lo), ('L', q(lo), -lo), ('L', q(hi), -hi), ('L', -q(hi), -hi)], (.96, .96, .94), a)
+def riders(x, y, w, looks, looks_of, a=1.0, face=1, bounce=0.0):
+    """heads in the windows of car2(x, y, w): looks = (back seat, front seat), looks_of = people.LOOKS, None = empty, 'you' = cyan."""
+    for dx, l in zip((-.115, .065), looks):
+        if not l: continue
+        px, py, r = x + face * dx * w, y - w * .315 + bounce, w * .043
+        circle(px, py, r, (.57, .94, .97) if l == 'you' else (.95, .95, .92), a)
+        if l != 'you': P.c.save(); P.c.rectangle(px - r * 1.3, py - r * 1.3, r * 2.6, r * 1.0); P.c.clip(); circle(px, py, r * 1.08, looks_of[l][2], a); P.c.restore(); [circle(px + face * r * q, py + r * .05, max(2, r * .11), INK, a) for q in (.25, .70)]
+def licence(x, y, w, a=1.0, rot=0.0):
+    """driving licence card centred on (x, y), .62 w tall."""
+    h = w * .62
+    with at(x, y, 1, rot):
+        box(x, y, w, h, (.40, .62, .80), a, 7, (.86, .93, .96), w * .05); frect(x - w * .5, y - h * .5, w, h * .28, w * .04, (.22, .46, .70), a); text('LICENSE', x, y - h * .36, h * .24, WHITE, a); frect(x - w * .42, y - h * .14, w * .30, h * .54, 4, (.62, .76, .84), a)
+        circle(x - w * .27, y + h * .06, h * .13, (.95, .95, .92), a); frect(x - w * .36, y + h * .20, w * .18, h * .20, 6, (.90, .62, .22), a); [ln(x - w * .04, y - h * .02 + h * .15 * i, x + w * (.40 - .1 * i), y - h * .02 + h * .15 * i, (.35, .42, .50), a, max(4, h * .04)) for i in range(3)]
+def smiley(x, y, r, m=1.0, a=1.0):
+    """round face centred on (x, y): m 1 happy, 0 flat, -1 sad (goes from gold to blue-grey)."""
+    u = (m + 1) / 2; circle(x, y, r, tuple(lerp(p, q, u) for p, q in zip((.46, .56, .72), GOLD)), a)
+    for s in (-1, 1): oval(x + s * r * .34, y - r * .20, r * .10, r * .15, INK, a)
+    with _u(x, y + r * .36, r): shape([('M', -.44, -.16 * m), ('C', -.22, .22 * m, .22, .22 * m, .44, -.16 * m)], None, a, INK, .11, False)
+def postcard(x, y, w, a=1.0, rot=0.0, s='HELLO!'):
+    """picture postcard centred on (x, y): sun, hills and sea, .68 w tall."""
+    h = w * .68
+    with at(x, y, 1, rot):
+        frect(x - w * .5, y - h * .5, w, h, 5, (.97, .96, .92), a); frect(x - w * .46, y - h * .45, w * .92, h * .90, 3, (.42, .72, .86), a); P.quiet += 1
+        circle(x + w * .24, y - h * .16, h * .15, (.99, .84, .36), a); poly([(x - w * .46, y + h * .12), (x - w * .20, y - h * .22), (x + w * .06, y + h * .12)], (.36, .60, .40), a, 0, (.36, .60, .40)); poly([(x - w * .16, y + h * .12), (x + w * .10, y - h * .08), (x + w * .34, y + h * .12)], (.28, .50, .34), a, 0, (.28, .50, .34)); frect(x - w * .46, y + h * .10, w * .92, h * .35, 3, (.16, .42, .66), a); P.quiet -= 1
+        text(s, x, y + h * .28, fit(s, w * .8, h * .30), WHITE, a)

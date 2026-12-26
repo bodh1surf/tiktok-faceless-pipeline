@@ -31,7 +31,7 @@ def s3(t):      # two groups, two clocks
     if b > 0: ln(960, TOP + 10, 960, F, GREY, b, 8); circle(1640, 480, 150 * b, (.05, .14, .09), b); clock(1640, 480, 150 * b, t * .8, b, ACC, .5); person(1210, F, 560, 'walk', look='student2', a=b, mood=1); papers(1345, F - 330, 80, b); text('TIME', 1640, 700, 130 * b, ACC, b, outline=10)
 def s4(t):      # with time: he kneels down to help
     campus(dx=D); u = eo(seg(t, S(4) + .2, S(4) + 1.4)); person(D, F - 12, 500, 'huddle', look='poor', face=-1); x = lerp(350, D - 400, u); person(x, F + 10, 560, 'walk' if u < .97 else 'kneel', look='student2', to='carry', u=0 if u < .97 else .4); mug(D - 235, F - 175, 85, seg(u, .97, 1), t=t); k, a = Q.pop(t, 4, 'sixty')
-    with at(480, 420, k): text('63%', 480, 420, 340, ACC, a, outline=18)
+    with at(480, 420, k): text('63%', 505, 420, 340, ACC, a, outline=18)
 def s5(t):      # in a hurry: nine of ten run by
     campus(dx=3000); crowd(t, 1, S(5) + .02); k, a = Q.pop(t, 5, 'ten', .15); text('10%', 960, 350, 165 * k, RED, a, outline=16)
 def s6(t):      # only the clock is different

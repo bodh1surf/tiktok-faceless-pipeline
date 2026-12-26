@@ -27,8 +27,8 @@
  "facts": "Epley & Schroeder (2014), 'Mistakenly Seeking Solitude', Journal of Experimental Psychology: General; nine experiments with train and bus commuters assigned to connect with a stranger, sit in solitude, or commute as usual; participants predicted solitude would be better, but those who connected reported a significantly more positive commute. Chicago Booth press release 17 Jul 2014. Researcher to confirm before voicing.",
  "lines": [
   {
-   "text": "Nine experiments say: talk to the stranger.",
-   "caps": "NINE EXPERIMENTS|SAY: TALK TO THE|*STRANGER*.",
+   "text": "Nobody wants to talk to strangers. Nine experiments disagree.",
+   "caps": "NOBODY WANTS TO|TALK TO STRANGERS.|*NINE* EXPERIMENTS|DISAGREE.",
    "gap": 0.3,
    "picture": "frame 0: a crowded train, cyan YOU in a seat looks at a stranger, a giant ? bubble between them, ring; pop 0.4 s bubble, 1.2 s ring"
   },

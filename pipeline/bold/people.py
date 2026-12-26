@@ -271,3 +271,17 @@ class shot:
     def __enter__(s):
         c = P.c; c.save(); c.translate(s.p[0] + s.pan[0] * s.u, s.p[1] + s.pan[1] * s.u); c.scale(s.z, s.z); c.translate(-s.p[0], -s.p[1])
     def __exit__(s, *e): P.c.restore()
+@place
+def lot(a=1.0, night=0.0, store=True):
+    """empty car park behind a closed store: painted bays, a lamp post, evening sky."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .08, .09, .17); g.add_color_stop_rgb(1, *(lerp(p, q, night) for p, q in zip((.42, .24, .20), (.10, .11, .20)))); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    if store: frect(W * .52, FLOOR - 270, W * .40, 270, 4, (.16, .17, .21), a); frect(W * .52, FLOOR - 270, W * .40, 46, 0, (.24, .25, .30), a); [frect(W * .55 + i * W * .12, FLOOR - 190, W * .09, 190, 4, (.10, .11, .14), a) for i in range(3)]
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.10, .105, .12), a)
+    for i in range(9): x = W * (i + .5) / 9; poly([(x - 6, FLOOR + 8), (x + 6, FLOOR + 8), (x + (x - CX) * .28 + 12, FLOOR + 150), (x + (x - CX) * .28 - 12, FLOOR + 150)], (.62, .62, .58), a * .8, 0, (.62, .62, .58))
+    lx = W * .08; ln(lx, FLOOR, lx, TOP + 10, (.34, .36, .40), a, 12); ln(lx, TOP + 12, lx + 80, TOP + 12, (.34, .36, .40), a, 10); lampglow(lx + 80, TOP + 30, 380, a); return FLOOR
+@place
+def bareroom(a=1.0, dark=0.0):
+    """empty test room: one hanging bulb, nothing else."""
+    _wall(tuple(v * (1 - .6 * dark) for v in (.15, .16, .17)), a); ln(CX, TOP - 40, CX, TOP + 20, (.36, .38, .42), a, 6); lampglow(CX, TOP + 40, 620, a * (1 - dark)); circle(CX, TOP + 36, 20, (.98, .92, .72), a * (1 - .8 * dark)); frect(-40, FLOOR - 26, W + 80, 26, 0, (.20, .21, .23), a); return FLOOR

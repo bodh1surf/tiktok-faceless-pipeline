@@ -59,6 +59,7 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (126, "m100-vera-wang-at-forty", "m100.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "PASSED OVER AT VOGUE", ["AT 40."], "SHE BUILT HER OWN"),
  (127, "m102-smashed-vs-hit", "m102.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE WORD IN A QUESTION", ["+7 MPH."], "SMASHED INSTEAD OF HIT"),
  (128, "m104-copier-because", "m104.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CUTTING IN LINE", ["BECAUSE."], "ANY REASON WORKED"),
+ (129, "m108-painting-at-78", "m108.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE PICKED UP A BRUSH AT", ["78."], "THEN PAINTED 1,500 CANVASES"),
  (141, "m159-paperclip-to-house", "m159.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE RED PAPERCLIP", ["A HOUSE."], "FOURTEEN TRADES LATER"),
  (142, "m161-drank-the-bacteria", "m161.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A DOCTOR HAD A THEORY", ["HE DRANK IT."], "THEN HE WON A NOBEL PRIZE"),
  (143, "m163-one-man-forest", "m163.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE PLANTED IT HIMSELF", ["A FOREST."], "THEN TIGERS MOVED IN"),

@@ -106,6 +106,17 @@ LOOKS = {
  'schoolgirl':((.18, .24, .42), (.18, .24, .42), (.12, .10, .12), 'long'),
  'bedman': ((.62, .74, .84), (.62, .74, .84), (.30, .22, .16), 'short'),
  'cabbie': ((.44, .36, .30), (.26, .28, .34), (.32, .28, .28), 'cap'),
+ 'mp':     ((.22, .20, .26), (.26, .24, .30), (.24, .20, .18), 'stovepipe'),
+ 'mp2':    ((.34, .26, .22), (.24, .22, .26), (.70, .68, .66), 'sides'),
+ 'baza':   ((.28, .34, .44), (.24, .24, .30), (.30, .26, .24), 'stovepipe'),
+ 'bates':  ((.24, .34, .50), (.22, .26, .36), (.20, .26, .40), 'cap'),
+ 'joan':   ((.82, .30, .46), (.30, .26, .40), (.86, .70, .40), 'long'),
+ 'dexter': ((.44, .30, .52), (.72, .66, .54), (.34, .28, .24), 'fedora'),
+ 'barber': ((.92, .94, .96), (.24, .28, .38), (.12, .11, .13), 'short'),
+ 'barista':((.18, .40, .34), (.16, .18, .22), (.22, .16, .13), 'short'),
+ 'nonna':  ((.62, .30, .34), (.28, .26, .32), (.78, .78, .80), 'bun'),
+ 'wesley': ((.36, .52, .48), (.30, .30, .38), (.82, .82, .84), 'bun'),
+ 'moses':  ((.42, .46, .62), (.42, .46, .62), (.92, .92, .94), 'bun'),
  'marysmith':((.40, .34, .42), (.30, .26, .30), (.34, .30, .34), 'bonnet'),
  'miner':  ((.86, .44, .20), (.30, .34, .46), (.92, .92, .92), 'hat', (.80, .60, .46)),
  'foreman':((.24, .46, .40), (.30, .34, .46), (.94, .78, .20), 'hat', (.80, .60, .46)),
@@ -816,4 +827,48 @@ def subway(a=1.0):
     for x in (60, 660, 1260, 1860): frect(x - 40, y0, 80, FLOOR - y0, 0, (.42, .45, .48), a); frect(x - 40, y0, 18, FLOOR - y0, 0, (.52, .55, .58), a)
     for x in (360, 960, 1560): frect(x - 130, y0 + 8, 260, 14, 5, (.94, .96, 1), a); lampglow(x, y0 + 30, 300, a * .5, (.86, .92, 1))
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.20, .21, .24), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.86, .72, .26), a, 9)
+    return FLOOR
+
+def parliament(a=1.0, drip=0.0):
+    """green benches, tall windows on the river with heavy curtains; drip 0-1 = curtains soaked in lime."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    frect(-40, y0, W + 80, FLOOR - y0, 0, (.24, .17, .12), a); [frect(x, y0, 10, FLOOR - y0, 0, (.32, .23, .16), a) for x in range(0, W, 120)]
+    for x in (520, 1400):
+        frect(x - 130, y0 + 20, 260, 270, 4, (.60, .66, .44), a); ln(x, y0 + 20, x, y0 + 290, (.42, .30, .18), a, 9); ln(x - 130, y0 + 150, x + 130, y0 + 150, (.42, .30, .18), a, 9)
+        for s_ in (-1, 1): frect(x + s_ * 128 - 52, y0 + 6, 104, 340, 10, lerpc((.52, .14, .18), (.62, .62, .52), drip), a); [ln(x + s_ * 128 - 34 + 24 * i, y0 + 14, x + s_ * 128 - 34 + 24 * i, y0 + 336, (.30, .08, .11), a * .6, 6) for i in range(4)]
+        if drip > 0: [shape_drop(x + s_ * 128 - 34 + 24 * i, y0 + 350 + ((P.t * 160 + i * 53 + x) % 120), 9, (.86, .92, .70), a * drip) for s_ in (-1, 1) for i in range(4)]
+        ln(x - 200, y0 + 6, x + 200, y0 + 6, (.76, .60, .28), a, 13)
+    frect(-40, FLOOR - 110, W + 80, 110, 6, (.12, .32, .22), a); [ln(x, FLOOR - 110, x, FLOOR, (.08, .24, .16), a, 6) for x in range(60, W, 150)]; frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.15, .11, .09), a)
+    return FLOOR
+def lerpc(p, q, u): return tuple(lerp(i, j, max(0, min(1, u))) for i, j in zip(p, q))
+def shape_drop(x, y, r, col, a=1.0): circle(x, y, r, col, a); c = P.c; c.new_path(); c.move_to(x - r * .9, y - r * .3); c.line_to(x, y - r * 2.2); c.line_to(x + r * .9, y - r * .3); c.close_path(); rgba(col, a); c.fill()
+def sewer(a=1.0):
+    """inside a round brick sewer, clean water running along the floor."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    frect(-40, y0, W + 80, H - y0 + 40, 0, (.42, .25, .19), a)
+    for j in range(9):
+        for i in range(17): frect(i * 124 - 60 * (j % 2) - 20, y0 + j * 53, 116, 45, 4, ((.50, .31, .23), (.46, .28, .21), (.54, .34, .25))[(i * 5 + j * 3) % 3], a)
+    [circle(960, FLOOR - 40, r, (.10, .07, .07), a * k) for r, k in ((330, .35), (290, .5), (250, 1))]; c.new_path(); c.arc(960, FLOOR - 40, 330, 0, 7); rgba((.62, .40, .30), a); c.set_line_width(26); c.stroke()
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.16, .34, .42), a); [ln((i * 233 + 160 * P.t) % (W + 200) - 100, FLOOR + 24 + 26 * (i % 4), (i * 233 + 160 * P.t) % (W + 200) + 20, FLOOR + 24 + 26 * (i % 4), (.54, .74, .82), a * .8, 6) for i in range(12)]
+    for x in (330, 1590): circle(x, y0 + 90, 18, (1, .86, .5), a); lampglow(x, y0 + 100, 300, a * .6)
+    return FLOOR
+def barbershop(a=1.0):
+    """small bright Japanese-style shop: mirrors, shelf, signal lamp."""
+    y0 = TOP - 40
+    if P.glow: return FLOOR
+    frect(-40, y0, W + 80, FLOOR - y0, 0, (.20, .27, .33), a); [ln(-40, y0 + 90 * i, W + 40, y0 + 90 * i, (.24, .32, .38), a, 4) for i in range(6)]
+    for x in (420, 960, 1500): frect(x - 150, y0 + 40, 300, 260, 12, (.72, .78, .84), a); frect(x - 136, y0 + 54, 272, 232, 8, (.40, .52, .62), a); ln(x - 90, y0 + 240, x + 10, y0 + 80, WHITE, a * .35, 16); frect(x - 170, y0 + 330, 340, 18, 4, (.80, .84, .88), a); [frect(x - 130 + 46 * i, y0 + 330 - 44 - 10 * (i % 2), 28, 44 + 10 * (i % 2), 5, ((.86, .36, .34), (.36, .64, .84), (.94, .76, .34), (.48, .72, .52))[i % 4], a) for i in range(5)]
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.16, .18, .21), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.46, .54, .60), a, 7)
+    return FLOOR
+def coffeebar(a=1.0):
+    """Italian bar: bottles on lit shelves, a brass espresso machine at the back, warm light. Put counter() in front."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    frect(-40, y0, W + 80, FLOOR - y0, 0, (.30, .17, .12), a)
+    for j in range(2):
+        yy = y0 + 130 + 130 * j; frect(120, yy, 760, 14, 3, (.62, .42, .24), a); [(frect(150 + 58 * i, yy - 78 - 12 * (i % 3), 30, 78 + 12 * (i % 3), 8, ((.34, .56, .38), (.74, .40, .22), (.82, .70, .40), (.42, .34, .54), (.72, .24, .26))[(i + 2 * j) % 5], a), frect(159 + 58 * i, yy - 104 - 12 * (i % 3), 12, 30, 3, (.86, .80, .66), a)) for i in range(12)]
+    for x in (500, 1420): lampglow(x, y0 + 60, 460, a * .8); ln(x, y0, x, y0 + 36, (.2, .14, .1), a, 6); c.new_path(); c.move_to(x - 56, y0 + 84); c.line_to(x + 56, y0 + 84); c.line_to(x + 20, y0 + 34); c.line_to(x - 20, y0 + 34); c.close_path(); rgba((.90, .66, .28), a); c.fill()
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.17, .11, .09), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.58, .40, .24), a, 7)
     return FLOOR

@@ -1,5 +1,5 @@
 # POST m105: The janitor graduated from the school he cleaned  (NO. 104)
-Status: **READY**  ·  Target slot: **Mon 11 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Mon 11 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m105-janitor-graduated.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m105-janitor-graduated.mp4`) |

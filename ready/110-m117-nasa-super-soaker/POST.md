@@ -1,5 +1,5 @@
 # POST m117: A NASA engineer invented the Super Soaker  (NO. 110)
-Status: **READY**  ·  Target slot: **Wed 13 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Wed 13 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m117-nasa-super-soaker.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m117-nasa-super-soaker.mp4`) |

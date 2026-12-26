@@ -19,7 +19,7 @@ def s0(t):
     ring(1450, 450, 240, t, 1.2, .7, GOLD)
 def s1(t):
     office(); k, a = Q.pop(t, 1, 'government'); desk(1000, F, 480); person(900, F, 520, 'sit', look='woman', to='carry', u=.7); chair(900, F, 1, 1)
-    stamp('APPROVED', 1450, F - 200, 250 * k, 1.0, -.14); peaks(1580, 540, 360 * k, a)
+    frect(1120 - 170 * k, F - 390, 340 * k, 220 * k, 6, (.95, .94, .88), a); [ln(1120 - 130 * k, F - 350 + i * 36 * k, 1120 + 130 * k, F - 350 + i * 36 * k, GREY, a, 6) for i in range(3)]; stamp('APPROVED', 1120, F - 260, 360 * k, 1.0, -.14); peaks(1580, 540, 360 * k, a)
 def s2(t):
     snowhill(a=1.0, jump=False); k, a = Q.pop(t, 2, 'climbing'); person(540, F, 540, 'walk', look='hiker', u=.8); axe(760, F - 160, 330 * k, a, -1.0)
     shoes(1300, F - 30, 220 * k, a) if False else None; text('AGE 28', 1400, 480, 130, WHITE, a, outline=10)

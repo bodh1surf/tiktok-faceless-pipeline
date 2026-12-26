@@ -826,3 +826,59 @@ def saletag(x, y, w, old='$65', new='$45', a=1.0, rot=0.0):
     """shop price tag with the old price crossed out, centre x, y."""
     if a <= .01 or P.glow: return
     c = P.c; h = w * .62; c.save(); c.translate(x, y); c.rotate(rot); poly([(-w * .5, 0), (-w * .32, -h / 2), (w * .5, -h / 2), (w * .5, h / 2), (-w * .32, h / 2)], (.90, .26, .24), a, 14, (.90, .26, .24)); circle(-w * .36, 0, w * .035, (.10, .10, .12), a); text(old, w * .08, -h * .29, w * .19, (1, .84, .82), a); ln(-w * .12, -h * .29, w * .28, -h * .29, WHITE, a, w * .022); text(new, w * .08, h * .20, w * .30, WHITE, a); c.restore()
+
+# ---- sixth set, 26 Dec 2026 (m149-m157) ----
+def leaf(x, y, l, rot, col=(.26, .54, .28), a=1.0): c = P.c; c.save(); c.translate(x, y); c.rotate(rot); c.new_path(); c.move_to(0, 0); c.curve_to(l * .3, -l * .28, l * .8, -l * .20, l, 0); c.curve_to(l * .8, l * .20, l * .3, l * .28, 0, 0); c.restore(); rgba(col, a); c.fill()
+def orchid(x, y, r, a=1.0, lift=0.0, rot=0.0):
+    """vanilla flower: five pale petals round a frilly tube; lift 0-1 raises the little flap in the tube."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); [leaf(0, 0, r, -math.pi / 2 + (i - 2) * .92, (.80, .88, .58) if i % 2 else (.88, .93, .68), a) for i in range(5)]
+    c.new_path(); c.move_to(-r * .20, -r * .16); c.curve_to(-r * .34, r * .30, -r * .40, r * .50, -r * .36, r * .62); [c.line_to(-r * .36 + r * .72 * i / 8, r * (.62 + (.09 if i % 2 else 0))) for i in range(1, 9)]; c.curve_to(r * .40, r * .50, r * .34, r * .30, r * .20, -r * .16); c.close_path(); rgba((.97, .88, .46), a); c.fill()
+    shape_e(0, r * .18, r * .15, r * .24, (.72, .50, .16), a); c.save(); c.translate(0, r * .02); c.rotate(-1.5 * lift); frect(-r * .05, 0, r * .10, r * .24, r * .04, (1, .97, .84), a); c.restore(); circle(0, r * .36, r * .06, (.98, .96, .86), a); c.restore()
+def pods(x, y, l, n=3, a=1.0, col=(.36, .60, .28), rot=0.0):
+    """vanilla pods hanging from x, y."""
+    if a <= .01 or P.glow: return
+    c = P.c
+    for i in range(n): q = (i - (n - 1) / 2) * .22 + rot; c.save(); c.translate(x, y); c.rotate(q); c.new_path(); c.move_to(0, 0); c.curve_to(l * .05, l * .3, -l * .05, l * .7, l * .04, l); rgba(tuple(v * (.85 + .15 * (i % 2)) for v in col), a); c.set_line_width(l * .085); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke(); c.restore()
+def vine(x, y, h, a=1.0, t=0.0, flowers=1.0, podk=0.0):
+    """vanilla vine climbing a wooden pole."""
+    if a <= .01 or P.glow: return
+    frect(x - h * .022, y - h, h * .044, h, 6, (.44, .31, .20), a); c = P.c; c.new_path(); c.move_to(x, y); [c.line_to(x + h * .05 * math.sin(i * .9), y - h * i / 16) for i in range(1, 16)]; rgba((.24, .46, .22), a); c.set_line_width(h * .022); c.stroke()
+    for i in range(9): q = (i + .7) / 9.6; s = 1 if i % 2 else -1; leaf(x + h * .03 * s, y - h * q, h * .17, (0 if s > 0 else math.pi) + .25 * s + .05 * math.sin(t * 2 + i), (.24, .50, .26) if i % 3 else (.32, .60, .30), a)
+    if flowers > 0: [orchid(x + h * .10 * (1 if i % 2 else -1), y - h * (.30 + .22 * i), h * .085 * flowers, a) for i in range(3)]
+    if podk > 0: [pods(x + h * .08 * (1 if i % 2 else -1), y - h * (.86 - .24 * i), h * .22 * podk, 3, a) for i in range(3)]
+def bee(x, y, w, a=1.0, t=0.0, face=1):
+    if a <= .01 or P.glow: return
+    c = P.c; y += w * .10 * math.sin(t * 7); [shape_e(x + q * w * .12, y - w * .34, w * .13, w * (.20 + .06 * math.sin(t * 40)), (.86, .92, .98), a * .75) for q in (-1, .6)]; shape_e(x, y, w * .40, w * .25, (.96, .76, .22), a); c.save(); c.translate(x, y); c.scale(w * .40, w * .25); c.new_path(); c.arc(0, 0, 1, 0, 7); c.restore(); c.save(); c.clip(); [frect(x + q * w - w * .05, y - w * .3, w * .10, w * .6, 0, (.16, .13, .10), a) for q in (-.20, .04)]; c.restore(); circle(x + face * w * .38, y - w * .02, w * .13, (.16, .13, .10), a); circle(x + face * w * .42, y - w * .05, w * .03, WHITE, a)
+def melon(x, y, r, a=1.0, bow=False):
+    """netted green melon with a T stem, resting on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; cy = y - r; circle(x, cy, r, (.58, .72, .44), a); c.save(); c.new_path(); c.arc(x, cy, r, 0, 7); c.clip(); rgba((.86, .90, .70), a * .8); c.set_line_width(r * .035)
+    for i in range(-5, 6): c.new_path(); c.move_to(x + i * r * .24 - r * .2, cy - r); c.curve_to(x + i * r * .30, cy - r * .3, x + i * r * .22, cy + r * .3, x + i * r * .28 + r * .14, cy + r); c.stroke(); c.new_path(); c.move_to(x - r, cy + i * r * .22); c.curve_to(x - r * .3, cy + i * r * .28 + r * .1, x + r * .3, cy + i * r * .20 - r * .1, x + r, cy + i * r * .25); c.stroke()
+    shape_e(x - r * .38, cy - r * .42, r * .26, r * .18, (1, 1, 1), a * .28); c.restore(); ln(x, cy - r * .96, x, cy - r * 1.24, (.46, .56, .30), a, r * .09); ln(x - r * .26, cy - r * 1.24, x + r * .26, cy - r * 1.24, (.46, .56, .30), a, r * .10)
+def pedestal(x, y, w, h, a=1.0, col=(.86, .84, .80)):
+    if a <= .01 or P.glow: return
+    frect(x - w * .44, y - h, w * .88, h, 4, tuple(v * .82 for v in col), a); frect(x - w / 2, y - h, w, h * .16, 6, col, a); frect(x - w / 2, y - h * .12, w, h * .12, 6, col, a)
+def soda(x, y, h, a=1.0, t=0.0):
+    """green melon soda in a glass bottle with a melon label, base on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; w = h * .17; c.new_path(); c.move_to(x - w, y); c.line_to(x - w, y - h * .58); c.curve_to(x - w, y - h * .74, x - w * .42, y - h * .74, x - w * .42, y - h * .94); c.line_to(x + w * .42, y - h * .94); c.curve_to(x + w * .42, y - h * .74, x + w, y - h * .74, x + w, y - h * .58); c.line_to(x + w, y); c.close_path(); rgba((.36, .82, .46), a); c.fill(); frect(x - w * .52, y - h, w * 1.04, h * .075, 6, (.92, .92, .92), a); frect(x - w, y - h * .50, w * 2, h * .34, 0, (.97, .96, .90), a); melon(x, y - h * .20, w * .62, a); frect(x - w * .78, y - h * .60, w * .16, h * .50, 4, (.80, 1, .84), a * .5)
+    [circle(x + w * .6 * math.sin(i * 2.3), y - h * (.04 + .54 * ((t * .5 + i / 7) % 1)), h * .010, (.90, 1, .92), a * .8) for i in range(7) if not .14 < (.04 + .54 * ((t * .5 + i / 7) % 1)) < .52]
+def finish(x, y, w, h, s='', a=1.0, top='FINISH', col=(.84, .26, .26)):
+    """race arch standing on y, open in the middle; s = the big digital clock under it."""
+    if a <= .01 or P.glow: return
+    [frect(x + q * w / 2 - 22, y - h, 44, h, 6, (.80, .82, .86), a) for q in (-1, 1)]; frect(x - w / 2 - 34, y - h - 20, w + 68, 116, 10, col, a); text(top, x, y - h + 38, 92, WHITE, a)
+    if s: frect(x - w * .30, y - h + 104, w * .60, 122, 10, (.06, .07, .08), a); text(s, x, y - h + 165, 104, GOLD, a)
+def bicycle(x, y, w, a=1.0, t=0.0, rider=None, col=(.88, .32, .26), face=1):
+    """road bike on y, w long; rider(hx, hy) is drawn between the wheels: the saddle is at hx, hy."""
+    if a <= .01: return
+    r = w * .205; c = P.c; L, R, ax = (x - face * w * .29, y - r), (x + face * w * .29, y - r), (x - face * w * .03, y - r * .92); st, hb = (x - face * w * .12, y - w * .48), (x + face * w * .20, y - w * .50)
+    if not P.glow:
+        for q in (L, R): c.new_path(); c.arc(*q, r, 0, 7); rgba((.12, .13, .16), a); c.set_line_width(w * .030); c.stroke(); c.new_path(); c.arc(*q, r * .93, 0, 7); rgba((.76, .80, .84), a); c.set_line_width(w * .010); c.stroke(); [ln(q[0], q[1], q[0] + r * .92 * math.cos(t * 9 * face + i * 1.0472), q[1] + r * .92 * math.sin(t * 9 * face + i * 1.0472), (.76, .80, .84), a * .7, 3) for i in range(6)]
+        [ln(*p, *q, col, a, w * .026) for p, q in ((L, ax), (L, st), (ax, st), (ax, (hb[0] - face * w * .02, hb[1] + w * .08)), ((x - face * w * .11, y - w * .42), (hb[0] - face * w * .02, hb[1] + w * .06)), (hb, R))]; ln(st[0] - w * .05, st[1], st[0] + w * .05, st[1], (.12, .13, .16), a, w * .030); ln(hb[0] - face * w * .02, hb[1], hb[0] + face * w * .08, hb[1] - w * .01, (.12, .13, .16), a, w * .026)
+    if rider: rider(*st)
+def passport(x, y, w, a=1.0, face_=None, rot=0.0):
+    """open passport page: photo box (face_() draws in it, feet at 0, 0) and lines."""
+    if a <= .01 or P.glow: return
+    c = P.c; h = w * .70; c.save(); c.translate(x, y); c.rotate(rot); frect(-w / 2 - 12, -h / 2 - 12, w + 24, h + 24, 16, (.42, .13, .18), a); frect(-w / 2, -h / 2, w, h, 8, (.93, .91, .82), a); text('PASSPORT', w * .13, -h * .36, w * .115, (.42, .13, .18), a); frect(-w * .44, -h * .22, w * .36, h * .58, 6, (.66, .76, .82), a)
+    c.save(); c.rectangle(-w * .44, -h * .22, w * .36, h * .58); c.clip(); c.translate(-w * .26, h * 1.62); face_() if face_ else None; c.restore(); [frect(0, -h * .16 + h * .13 * i, w * (.42, .34, .40, .26)[i], h * .045, 4, (.62, .60, .54), a) for i in range(4)]; c.restore()

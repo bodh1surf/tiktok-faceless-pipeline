@@ -46,6 +46,11 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (133, "m143-rigged-wheel", "m143.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A STRANGE EXPERIMENT", ["IT WAS RIGGED."], "AND IT STILL WORKED"),
  (134, "m145-lost-in-the-mall", "m145.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THEY REMEMBERED IT", ["NEVER HAPPENED."], "LOST IN THE MALL"),
  (135, "m147-smoke-filled-room", "m147.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THREE STUDENTS, ONE ROOM", ["NOBODY MOVED."], "THE ROOM FILLED WITH SMOKE"),
+ (136, "m149-marathon-in-a-suit", "m149.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "FIRST DAY OF TRAINING", ["HE WORE A SUIT."], "HE WAS EIGHTY-NINE"),
+ (137, "m151-iron-nun", "m151.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE IRON NUN", ["AGE GROUP: NONE."], "SO THEY MADE ONE FOR HER"),
+ (138, "m153-vanilla-boy", "m153.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHO SOLVED VANILLA?", ["HE WAS TWELVE."], "BOTANISTS COULD NOT DO IT"),
+ (139, "m155-two-melons", "m155.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SOLD AT AUCTION", ["TWO MELONS."], "FORTY-FIVE THOUSAND DOLLARS"),
+ (140, "m157-21-mile-commute", "m157.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HIS COMMUTE", ["21 MILES."], "HE WALKED IT"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

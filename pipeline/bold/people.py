@@ -74,6 +74,17 @@ LOOKS = {
  'princess':((.30, .52, .58), (.66, .44, .22), (.76, .24, .32), 'turban'),
  'lincoln':((.25, .27, .36), (.20, .21, .29), (.17, .17, .22), 'stovepipe'),
  'lincolnb':((.25, .27, .36), (.20, .21, .29), (.17, .17, .22), 'stovepipe beard'),
+ 'fauja':  ((.24, .27, .40), (.24, .27, .40), (.92, .52, .16), 'pagri', (.80, .60, .44)),
+ 'faujarun':((.96, .82, .22), (.18, .24, .40), (.92, .52, .16), 'pagri', (.80, .60, .44)),
+ 'villageboy':((.90, .88, .80), (.62, .56, .44), (.14, .11, .10), 'short', (.80, .60, .44)),
+ 'villager':((.44, .62, .56), (.86, .82, .72), (.14, .11, .10), 'short', (.78, .58, .42)),
+ 'nun':    ((.17, .18, .24), (.17, .18, .24), (.17, .18, .24), 'veil'),
+ 'nunrun': ((.24, .56, .72), (.17, .20, .30), (.17, .18, .24), 'veil'),
+ 'priest': ((.14, .14, .18), (.14, .14, .18), (.60, .58, .56), 'collar'),
+ 'edmond': ((.90, .86, .74), (.52, .42, .30), (.10, .08, .08), 'short', (.52, .35, .25)),
+ 'planthand':((.72, .52, .36), (.40, .36, .30), (.10, .08, .08), 'short', (.50, .34, .25)),
+ 'planter':((.88, .84, .72), (.72, .66, .52), (.80, .72, .48), 'hat'),
+ 'james':  ((.30, .36, .44), (.22, .24, .32), (.12, .13, .18), 'beanie', (.54, .37, .27)),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -114,10 +125,12 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
         for p in pts[1:]: c.line_to(*mv(p))
         rgba(cc, a * (.7 if P.glow else 1)); c.set_line_width(w * h); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
     lk = LOOKS[look] if look and kind != 'you' else None; dk = lambda v: tuple(q * .70 for q in v); foot = lambda f: (f[0] + face * .05 * h, f[1])
+    if lk and len(lk) > 4 and not P.glow: col = lk[4]; back = tuple(v * .72 for v in col)
     limb((sh, e2, h2), .058, back); limb((hip, k2, f2, foot(f2)), .070, back)      # far side, darker
     if lk: limb((sh, e2), .066, dk(lk[0])); limb((hip, k2, f2), .074, dk(lk[1]))
     limb((hip, k1, f1, foot(f1)), .070, col)
-    if lk: limb((hip, k1, f1), .074, lk[1])
+    if lk and len(lk) > 4 and look not in ('edmond', 'planthand', 'villageboy'): limb((f2, foot(f2)), .070, (.62, .62, .60)); limb((f1, foot(f1)), .070, (.93, .93, .90))      # shoes, not bare feet
+    if lk: limb((hip, k2, f2), .074, dk(lk[1])) if len(lk) > 4 else None; limb((hip, k1, f1), .074, lk[1])
     if lk and lk[3] in ('bun', 'long'):                                             # hair behind the head
         q = SEG['head'] * h; hx, hy = mv(head); c.new_path()
         if lk[3] == 'bun': c.arc(hx - face * q * .95, hy - q * .55, q * .48, 0, 7)
@@ -141,6 +154,13 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
         elif lk[3][:9] == 'stovepipe':
             rrect(-q * .80, -q * 2.05, q * 1.60, q * 1.65, q * .06); c.fill(); rrect(-q * 1.32, -q * .52, q * 2.64, q * .20, q * .1); c.fill(); rrect(-q * .80, -q * .78, q * 1.60, q * .22, 0); rgba((.34, .34, .40), a); c.fill(); c.arc(-q * .62, q * .02, q * .34, 0, 7); rgba((.20, .15, .12), a); c.fill()
             if 'beard' in lk[3]: c.new_path(); c.move_to(q * 1.0, q * .42); c.curve_to(q * 1.15, q * 1.0, q * .85, q * 1.62, q * .50, q * 1.66); c.curve_to(-q * .15, q * 1.55, -q * .95, q * .95, -q * .98, 0); c.curve_to(-q * .60, -q * .12, -q * .28, q * .02, -q * .02, q * .44); c.curve_to(q * .12, q * .82, q * .80, q * .84, q * 1.0, q * .42); c.close_path(); rgba((.20, .15, .12), a); c.fill()
+        elif lk[3] == 'pagri':
+            c.save(); c.new_path(); c.move_to(q * 1.0, q * .42); c.curve_to(q * 1.2, q * 1.2, q * .8, q * 1.95, q * .42, q * 2.0); c.curve_to(-q * .1, q * 1.8, -q * .7, q * 1.0, -q * .78, q * .05); c.curve_to(-q * .5, 0, -q * .2, q * .2, q * .05, q * .44); c.curve_to(q * .2, q * .84, q * .84, q * .84, q * 1.0, q * .42); c.close_path(); rgba((.94, .94, .92), a); c.fill(); c.restore(); rgba(lk[2], a)
+            c.new_path(); c.arc(0, -q * .34, q * 1.12, math.radians(165), math.radians(372)); c.curve_to(q * .6, -q * .46, q * .1, -q * .62, -q * .1, -q * .30); c.curve_to(-q * .4, -q * .10, -q * .8, -q * .06, -q * 1.08, -q * .06); c.close_path(); c.fill(); rgba(tuple(v * .74 for v in lk[2]), a); c.set_line_width(q * .09); [(c.new_path(), c.move_to(-q * (1.02 - .12 * i), -q * (.22 + .26 * i)), c.curve_to(-q * .4, -q * (.42 + .26 * i), q * .1, -q * (.80 + .20 * i), q * .45, -q * (1.10 + .10 * i)), c.stroke()) for i in range(3)]
+        elif lk[3] == 'veil':
+            c.new_path(); c.arc(0, -q * .06, q * 1.12, math.radians(128), math.radians(318)); c.curve_to(q * .30, -q * .42, -q * .10, -q * .30, -q * .18, q * .30); c.curve_to(-q * .22, q * .8, -q * .5, q * 1.5, -q * .9, q * 2.0); c.line_to(-q * 1.75, q * 1.7); c.close_path(); c.fill(); rgba((.95, .95, .95), a); c.set_line_width(q * .24); c.new_path(); c.arc(0, -q * .02, q * .98, math.radians(196), math.radians(312)); c.stroke()
+        elif lk[3] == 'collar': c.arc(-q * .1, 0, q * 1.02, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill(); rrect(-q * .55, q * .98, q * 1.0, q * .24, q * .06); rgba((.97, .97, .97), a); c.fill()
+        elif lk[3] == 'beanie': c.arc(0, -q * .10, q * 1.07, math.pi, 0); c.close_path(); c.fill(); rrect(-q * 1.10, -q * .34, q * 2.20, q * .32, q * .14); rgba(tuple(v * 1.7 for v in lk[2]), a); c.fill()
         elif lk[3] == 'turban': c.arc(0, -q * .22, q * 1.10, math.radians(172), math.radians(368)); c.close_path(); c.fill(); c.set_line_width(q * .10); rgba((.92, .74, .34), a); [(c.new_path(), c.arc(q * .1, q * (.45 - .32 * i), q * 1.15, math.radians(225), math.radians(315)), c.stroke()) for i in range(3)]; c.new_path(); c.arc(q * .55, -q * .55, q * .17, 0, 7); c.fill(); c.move_to(q * .45, -q * .65); c.curve_to(q * .30, -q * 1.5, -q * .1, -q * 1.9, -q * .5, -q * 1.9); c.curve_to(q * .1, -q * 1.6, q * .45, -q * 1.2, q * .62, -q * .65); c.close_path(); rgba((.94, .94, .90), a); c.fill()
         elif lk[3] == 'bonnet': c.arc(0, 0, q * 1.05, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill(); rrect(-q * 1.15, -q * .92, q * 2.3, q * .20, q * .1); rgba((.20, .15, .24), a); c.fill(); rrect(-q * .66, -q * 1.45, q * 1.32, q * .60, q * .16); c.fill(); c.arc(-q * .35, -q * 1.0, q * .20, 0, 7); rgba((.82, .34, .44), a); c.fill()
         elif lk[3] == 'sides': c.arc(-q * .82, q * .02, q * .36, 0, 7); c.fill()
@@ -460,6 +480,39 @@ def trail(a=1.0, u=0.0):
     for i in range(15):
         r = random.Random(i); x = (i * 150 - u * 900 + r.uniform(-30, 30)) % (W + 330) - 150; h = r.uniform(150, 230); col = ((.80, .38, .20), (.88, .62, .24), (.62, .26, .20), (.36, .44, .24))[i % 4]; ln(x, FLOOR, x, FLOOR - h * .6, (.26, .18, .14), a, 14); [circle(x + dx * h, FLOOR - h * dy, h * .24, tuple(v * k for v in col), a) for dx, dy, k in ((-.16, .62, .82), (.17, .66, .9), (0, .84, 1.0))]
     frect(-40, FLOOR - 6, W + 80, H - FLOOR + 46, 0, (.30, .22, .16), a); [oval_((i * 137 - u * 1500) % (W + 120) - 60, FLOOR + 24 + 44 * (i % 4), 26, 8, ((.70, .36, .20), (.80, .58, .26), (.42, .32, .24))[i % 3], a) for i in range(26)]; return FLOOR
+@place
+def london(a=1.0):
+    """the Thames at dusk: clock tower, long roofline, bridge, road in front."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .10, .13, .26); g.add_color_stop_rgb(1, .52, .36, .38); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); d = (.13, .13, .20)
+    x = W * .80; frect(x - 48, FLOOR - 420, 96, 340, 0, d, a); poly([(x - 60, FLOOR - 420), (x + 60, FLOOR - 420), (x, FLOOR - 520)], d, a, 0, d); circle(x, FLOOR - 362, 38, (.98, .90, .66), a); ln(x, FLOOR - 362, x, FLOOR - 388, d, a, 6); ln(x, FLOOR - 362, x + 18, FLOOR - 352, d, a, 6)
+    frect(W * .22, FLOOR - 230, W * .56, 160, 0, d, a); [poly([(W * .22 + 90 * i, FLOOR - 230), (W * .22 + 90 * i + 20, FLOOR - 300), (W * .22 + 90 * i + 40, FLOOR - 230)], d, a, 0, d) for i in range(12)]; [frect(W * .24 + 62 * i, FLOOR - 196, 22, 60, 3, (.86, .66, .36), a * .7) for i in range(17)]
+    frect(-40, FLOOR - 92, W + 80, 92, 0, (.16, .24, .36), a); [ln((i * 173 + 40 * math.sin(P.t + i)) % W, FLOOR - 70 + 16 * (i % 4), (i * 173 + 40 * math.sin(P.t + i)) % W + 90, FLOOR - 70 + 16 * (i % 4), (.80, .60, .50), a * .35, 5) for i in range(16)]
+    frect(-40, FLOOR - 10, W + 80, H - FLOOR + 50, 0, (.15, .16, .20), a); ln(-40, FLOOR - 10, W + 40, FLOOR - 10, (.70, .70, .74), a, 8); return FLOOR
+@place
+def plantation(a=1.0, xs=(200, 560, 1420, 1760), pods=0.0, flowers=1.0):
+    """tropical island: green hills, sea line, palms, vanilla vines climbing on poles at xs."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .16, .34, .46); g.add_color_stop_rgb(1, .60, .66, .52); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    frect(-40, FLOOR - 210, W + 80, 210, 0, (.20, .44, .54), a)
+    for x, r, k in ((W * .16, 420, (.20, .38, .28)), (W * .58, 520, (.16, .34, .26)), (W * .96, 440, (.21, .40, .28))): c.save(); c.translate(x, FLOOR); c.scale(r, r * .62); c.new_path(); c.arc(0, 0, 1, math.pi, 0); c.close_path(); c.restore(); rgba(k, a); c.fill()
+    frect(-40, FLOOR - 60, W + 80, 62, 0, (.20, .36, .20), a); frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.22, .17, .12), a); import props; [props.vine(x, FLOOR, 420, a, P.t + x, flowers, pods) for x in xs]; return FLOOR
+@place
+def factory(a=1.0):
+    """factory floor: high windows, big press machines, yellow line."""
+    if P.glow: return FLOOR
+    _wall((.11, .12, .15), a); [_panel(150 + 270 * i, TOP + 50, 220, 90, (.30, .38, .46), a, 4) for i in range(7)]
+    for x in (300, 1640): _panel(x, FLOOR - 170, 380, 340, (.24, .36, .40), a, 10); frect(x - 150, FLOOR - 300, 300, 90, 8, (.10, .12, .14), a); q = .5 + .5 * math.sin(P.t * 4 + x); frect(x - 90, FLOOR - 300 + 40 * q, 180, 40, 4, (.72, .74, .78), a); circle(x + 130, FLOOR - 160, 20, RED if q > .5 else (.30, .12, .12), a); [frect(x - 140 + 60 * i, FLOOR - 180, 40, 40, 5, (.50, .56, .60), a) for i in range(3)]
+    frect(-40, FLOOR + 40, W + 80, 14, 0, (.86, .70, .22), a); return FLOOR
+@place
+def arena(a=1.0):
+    """packed stadium under a big dome, floodlit field."""
+    if P.glow: return FLOOR
+    y0 = TOP - 40; frect(-40, y0, W + 80, FLOOR - y0, 0, (.10, .13, .20), a); [ln(W * .5, y0 - 330, -100 + 212 * i, FLOOR - 330, (.26, .31, .40), a, 7) for i in range(11)]
+    for r in range(6): [circle(20 + 47 * i + 22 * (r % 2), FLOOR - 320 + 42 * r + 4 * math.sin(P.t * 6 + i * 2 + r), 15, ((.80, .42, .36), (.40, .56, .76), (.88, .74, .42), (.56, .66, .56))[(i * 3 + r) % 4], a * .55) for i in range(42)]
+    frect(-40, FLOOR - 76, W + 80, 76, 0, (.18, .24, .34), a); frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.16, .36, .22), a); return FLOOR
 @place
 def mall(a=1.0):
     """bright shopping mall: two floors of lit shops, an escalator, a fountain light, shiny floor."""

@@ -41,7 +41,7 @@ def s6(t):
     hall(a=1.0, seats=False); curtains(); k, a = Q.pop(t, 6, 'remembers'); u = eo(seg(t, S(6) + .6, S(6) + 2.0)); stage_glow(960, F - 400, 520, GOLD, .5 * u)
     (pencil(960, F - 330, 320 * (1 - u), 1 - u, -.5) if u < .98 else None); star(960, F - 420, 150 * u * k, u, GOLD, t * .3); person(480, F, 560, 'stand', look='boss', to='cheer', u=.8)
 def cover(F, T):
-    office(); stage_glow(540, F - 400, 520, GOLD, .5); person(540, F, 760, 'stand', look='boss', to='carry', u=.8); clapboard(540, F - 420, 300, 1, 'TAKE 1')
+    office(); stage_glow(540, F - 400, 520, GOLD, .5); person(540, F, 640, 'stand', look='boss', to='carry', u=.8); clapboard(540, F - 360, 260, 1, 'TAKE 1')
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

@@ -161,5 +161,6 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 188 | m213 | Canada lost money by making money | Fri 5 Mar 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/188-m213-penny-cost-too-much/POST.md` |
 | 183 | m203 | Two pizzas for a billion dollars | Sat 6 Mar 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/183-m203-billion-dollar-pizzas/POST.md` |
 | 190 | m217 | The train station that stayed open for one girl | Sun 7 Mar 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/190-m217-station-for-one-girl/POST.md` |
+| 151 | m110 | His first film role came at forty-two | Sun 17 Jan 2027 23:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/151-m110-rickman-at-42/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

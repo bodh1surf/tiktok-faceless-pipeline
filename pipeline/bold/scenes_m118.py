@@ -19,7 +19,7 @@ def s0(t):
     ring(730, F - 640, 150, t, 1.2, .7, GOLD)
 def s1(t):
     airport(); k, a = Q.pop(t, 1, 'airport'); person(230, F, 520, 'stand', 'you', to='point', u=.7); fly(780, F - 330, 120 * k, a)
-    sign(CX, 800, 560 * k, 'SCHIPHOL', a, (.10, .30, .55), WHITE, 0, 'AMSTERDAM')
+    sign(700, 800, 480 * k, 'SCHIPHOL', a, (.10, .30, .55), WHITE, 0); text('AMSTERDAM', 700, 980, 90, GOLD, a, outline=8)
 def s2(t):
     bareroom(); k, a = Q.pop(t, 2, 'aimed'); person(230, F, 520, 'stand', 'you', to='point', u=.7); urinal(740, F - 240, 300, 1)
     arrow(420, F - 640, 600, F - 640, k, ACC, 1, 18); oval(740, F + 10, 200, 26, (.55, .60, .65), .35 * k)

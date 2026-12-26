@@ -1,69 +1,78 @@
 {
  "id": "m103",
- "title": "The bus driver always waited for him",
- "series": "People You Know",
- "part": 10,
- "series_tag": "PEOPLE YOU KNOW 10",
+ "title": "He drove his city bus to Florida",
+ "series": "What People Really Do",
+ "part": 12,
+ "series_tag": "WHAT PEOPLE REALLY DO 12",
  "hooks": [
-  "The bus driver always waited for him."
+  "He drove his city bus to Florida.",
+  "One morning, he turned left.",
+  "The bus was missing for days.",
+  "He parked a city bus at the White House.",
+  "Send fifty dollars, said the stolen bus.",
+  "He stole a bus and got his job back.",
+  "Thirteen hundred miles off route.",
+  "The bus driver who just kept driving.",
+  "Bus number 1310 went swimming.",
+  "New York cheered the man who took a bus."
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+14%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
- "sound": "Time (Hans Zimmer)",
- "backup": "snowfall (Øneheart & reidenshi)",
- "caption": "Who waited for you when nobody else did? #story #kindness #people #life #fyp",
- "facts": "Invented story, third person; no statistics.",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "In 1947 William Cimillo turned left instead of right. If you just kept driving, where would you go? #story #history #newyork #work #fyp",
+ "facts": "TRUE: William Cimillo, 1947. This American Life 539 \"The Leap\" transcript (Radio Diaries interviews with him and his sons): 17 years with the Surface Transportation System; turned left instead of right from the garage; breakfast in New Jersey; parked in front of the White House; third day reached Hollywood, Florida, moonlight swim; about 1,300 miles; telegram asking for $50; two detectives and a mechanic sent; hundreds of people cheering at the police station; charges dropped, job back; first day back 350 high school girls tried to board his 44-seat bus; drove 16 more years. Also 6sqft and Untapped Cities (2 of 3 agree on 17 years).",
  "lines": [
   {
-   "text": "The bus driver always waited for him.",
-   "caps": "THE BUS DRIVER|ALWAYS *WAITED*|FOR HIM.",
+   "text": "He drove his city bus to Florida.",
+   "caps": "HE DROVE HIS CITY|BUS TO *FLORIDA*.",
    "gap": 0.3,
-   "picture": "bus, open door, a boy running"
+   "picture": "bus on a beach"
   },
   {
-   "text": "Every morning, Sam was late. And every morning, Ray held the door one more minute.",
-   "caps": "EVERY MORNING,|SAM WAS LATE.|AND EVERY MORNING,|RAY HELD THE DOOR|ONE MORE *MINUTE*.",
+   "text": "For seventeen years, he drove the same route in the Bronx. One morning, he turned left instead of right.",
+   "caps": "FOR SEVENTEEN YEARS,|HE DROVE THE SAME|ROUTE IN THE BRONX.|ONE MORNING,|HE TURNED *LEFT*|INSTEAD OF RIGHT.",
    "gap": 0.3,
-   "picture": "clock, driver holding the door"
+   "picture": "signpost"
   },
   {
-   "text": "The other drivers told him to just go.",
-   "caps": "THE OTHER DRIVERS|TOLD HIM TO|JUST *GO*.",
+   "text": "He had breakfast in New Jersey. Then he parked outside the White House.",
+   "caps": "HE HAD BREAKFAST|IN NEW JERSEY.|THEN HE PARKED|OUTSIDE THE|*WHITE HOUSE*.",
    "gap": 0.3,
-   "picture": "two other drivers point"
+   "picture": "white house and bus"
   },
   {
-   "text": "Ray said, one day that kid is going somewhere.",
-   "caps": "RAY SAID,|ONE DAY THAT KID|IS GOING *SOMEWHERE*.",
+   "text": "By day three, he was swimming in Florida, thirteen hundred miles off his route.",
+   "caps": "BY DAY THREE,|HE WAS *SWIMMING*|IN FLORIDA,|THIRTEEN HUNDRED|MILES OFF HIS|ROUTE.",
    "gap": 0.3,
-   "picture": "Ray and Sam on the bus steps"
+   "picture": "sea"
   },
   {
-   "text": "Thirty years later, an old man was running through an airport. His gate was closing.",
-   "caps": "THIRTY YEARS LATER,|AN OLD MAN WAS|RUNNING THROUGH|AN *AIRPORT*.|HIS GATE WAS|CLOSING.",
+   "text": "Then his boss got a telegram. Send fifty dollars.",
+   "caps": "THEN HIS BOSS GOT|A TELEGRAM.|SEND *FIFTY*|DOLLARS.",
    "gap": 0.3,
-   "picture": "old Ray runs with a suitcase, gate clock"
+   "picture": "telegram"
   },
   {
-   "text": "But the plane didn't leave. The captain was standing at the door.",
-   "caps": "BUT THE PLANE|DIDN'T LEAVE.|THE *CAPTAIN* WAS|STANDING AT THE|DOOR.",
+   "text": "Detectives brought him home. Hundreds of people were waiting. They were cheering.",
+   "caps": "DETECTIVES BROUGHT|HIM HOME.|HUNDREDS OF PEOPLE|WERE WAITING.|THEY WERE|*CHEERING*.",
    "gap": 0.3,
-   "picture": "plane, captain at the open door"
+   "picture": "crowd"
   },
   {
-   "text": "It was Sam. He said, take your time, Ray.",
-   "caps": "IT WAS SAM.|HE SAID,|TAKE YOUR *TIME*,|RAY.",
+   "text": "The charges were dropped. He got his job back.",
+   "caps": "THE CHARGES WERE|DROPPED.|HE GOT HIS *JOB*|BACK.",
    "gap": 0.3,
-   "picture": "Sam holds the door for Ray"
+   "picture": "boss hands key"
   },
   {
-   "text": "Hold the door. You never know who's running.",
-   "caps": "HOLD THE DOOR.|YOU NEVER KNOW|WHO'S *RUNNING*.",
-   "gap": 0.3,
-   "picture": "you hold a door, someone runs to it",
+   "text": "On his first day, three hundred and fifty people tried to get on his bus. It had forty-four seats.",
+   "caps": "ON HIS FIRST DAY,|THREE HUNDRED AND|*FIFTY* PEOPLE|TRIED TO GET ON|HIS BUS.|IT HAD FORTY-FOUR|SEATS.",
+   "gap": 0.15,
+   "picture": "queue at bus",
    "punch": true
   }
  ]

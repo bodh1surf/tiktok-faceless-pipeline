@@ -1362,7 +1362,7 @@ def violin(x, y, l, a=1.0, rot=0.0, bow_=None):
     """violin centred on (x, y), scroll to the right; bow_ = -1..1 bow position, None = no bow."""
     if a <= .01 or P.glow: return
     with on_(x, y, rot, l) as c:
-        wd = (.70, .34, .14); path(c, [(.0, 0), (.44, 0)], (.18, .12, .10), a, .045); shape_e(.47, 0, .035, .035, wd, a); [shape_e(.42, s * .035, .012, .02, (.18, .12, .10), a) for s in (-1, 1)]; shape_e(-.32, 0, .17, .17, wd, a); shape_e(-.06, 0, .13, .135, wd, a); frectc(c, -.27, -.095, .17, .19, .02, wd, a); shape_e(-.32, 0, .125, .125, (.82, .46, .20), a * .7); path(c, [(-.42, 0), (.42, 0)], (.92, .90, .84), a, .010); [path(c, [(-.24, s * .075), (-.15, s * .055)], (.16, .10, .08), a, .014) for s in (-1, 1)]; path(c, [(-.24, -.05), (-.24, .05)], (.90, .80, .60), a, .016)
+        wd = (.70, .34, .14); path(c, [(.0, 0), (.44, 0)], (.18, .12, .10), a, .045); shape_e(.47, 0, .035, .035, wd, a); [shape_e(.42, s * .035, .012, .02, (.18, .12, .10), a) for s in (-1, 1)]; shape_e(-.32, 0, .17, .17, wd, a); shape_e(-.06, 0, .13, .135, wd, a); frectc(c, -.27, -.095, .17, .19, .02, wd, a); shape_e(-.32, 0, .13, .13, (.80, .44, .19), a); shape_e(-.06, 0, .095, .10, (.80, .44, .19), a); frectc(c, -.27, -.065, .17, .13, .02, (.80, .44, .19), a); path(c, [(-.42, 0), (.42, 0)], (.92, .90, .84), a, .010); [path(c, [(-.24, s * .075), (-.15, s * .055)], (.16, .10, .08), a, .014) for s in (-1, 1)]; path(c, [(-.24, -.05), (-.24, .05)], (.90, .80, .60), a, .016)
         if bow_ is not None: path(c, [(-.19 + .03 * bow_, -.46 + .16 * bow_), (-.15 + .03 * bow_, .46 + .16 * bow_)], (.46, .26, .14), a, .018); path(c, [(-.17 + .03 * bow_, -.44 + .16 * bow_), (-.13 + .03 * bow_, .44 + .16 * bow_)], (.95, .94, .88), a, .010)
 def violincase(x, y, w, a=1.0, cash=1.0, t=0.0):
     if a <= .01 or P.glow: return
@@ -1373,7 +1373,7 @@ def plasticbag(x, y, w, a=1.0, t=0.0, rot=0.0, full=0.0, s='5p'):
     with on_(x, y, rot + .04 * math.sin(t * 3 + x)) as c:
         w2 = w / 2; [path(c, [(sx * w2 * .72, -w * .86), (sx * w2 * .74, -w * 1.24, sx * w2 * .16, -w * 1.24, sx * w2 * .18, -w * .86)], (.90, .92, .95), a, w * .07) for sx in (-1, 1)]
         if full: [shape_e(dx * w, -w * .90, w * .11, w * .13, q, a) for dx, q in ((-.2, (.86, .30, .26)), (.02, (.94, .72, .26)), (.24, (.42, .66, .34)))]
-        path(c, [(-w2, -w * .88), (w2, -w * .88), (w2 * .92, -w * .06), (w2 * .5, 0, -w2 * .5, 0, -w2 * .92, -w * .06)], (.90, .92, .95), a * .94); path(c, [(-w2 * .5, -w * .80), (-w2 * .58, -w * .14)], (.74, .78, .84), a, w * .02); path(c, [(w2 * .6, -w * .78), (w2 * .52, -w * .2)], (.74, .78, .84), a, w * .02); circle(0, -w * .44, w * .25, (.20, .52, .40), a); text(s, 0, -w * .44 + w * .10, w * .26, WHITE, a) if s else None
+        path(c, [(-w2, -w * .88), (w2, -w * .88), (w2 * .92, -w * .06), (w2 * .5, 0, -w2 * .5, 0, -w2 * .92, -w * .06)], (.90, .92, .95), a * .94); path(c, [(-w2 * .5, -w * .80), (-w2 * .58, -w * .14)], (.74, .78, .84), a, w * .02); path(c, [(w2 * .6, -w * .78), (w2 * .52, -w * .2)], (.74, .78, .84), a, w * .02); circle(0, -w * .44, w * .25, (.20, .52, .40), a); text(s, 0, -w * .44, w * .26, WHITE, a) if s else None
 def totebag(x, y, w, a=1.0, t=0.0, rot=0.0):
     """reusable cloth bag, (x, y) = bottom centre."""
     if a <= .01 or P.glow: return
@@ -1381,14 +1381,14 @@ def totebag(x, y, w, a=1.0, t=0.0, rot=0.0):
 def fivepence(x, y, r, a=1.0, sq=1.0):
     if a <= .01 or P.glow: return
     with on_(x, y, 0, r * max(.08, abs(sq)), r) as c: shape_e(0, 0, 1, 1, (.50, .54, .60), a); shape_e(0, 0, .88, .88, (.82, .85, .90), a)
-    text('5p', x, y + r * .36, r * .95 * max(.3, abs(sq)), (.30, .34, .42), a) if abs(sq) > .5 else None
+    text('5p', x, y + r * .04, r * .95 * max(.3, abs(sq)), (.30, .34, .42), a) if abs(sq) > .5 else None
 def trashpile(x, y, w, a=1.0, k=1.0, t=0.0, h=.45, seed=2):
     """heap of plastic bottles, bags and cups standing on y; k 0-1 = how much is left."""
     if a <= .01 or P.glow or k <= .02: return
     r = random.Random(seed); c = P.c; hh = w * h * k; path(c, [(x - w * .5, y), (x - w * .34, y - hh * .7, x - w * .16, y - hh, x, y - hh), (x + w * .2, y - hh, x + w * .36, y - hh * .6, x + w * .5, y)], (.34, .38, .42), a)
-    its = sorted([(r.random(), r.random(), r.uniform(-1.4, 1.4), r.randrange(5)) for _ in range(34)], key=lambda q: -q[1])
+    its = sorted([(r.random(), r.random(), r.uniform(-1.4, 1.4), r.randrange(5)) for _ in range(96)], key=lambda q: -q[1])
     for u, v, ro, kd in its:
-        px = x + (u - .5) * w * .92; top = hh * (1 - (abs(u - .5) * 2) ** 2); py = y - v * top - 8; s = w * .075
+        px = x + (u - .5) * w * .92; top = hh * (1 - (abs(u - .5) * 2) ** 1.8); py = y - v ** .8 * top * .97 - 8; s = w * .062
         with on_(px, py, ro, s) as q:
             if kd == 0: frectc(q, -.8, -.28, 1.2, .56, .2, (.56, .80, .92), a); frectc(q, .4, -.14, .3, .28, .05, (.56, .80, .92), a); frectc(q, .7, -.17, .16, .34, .05, (.24, .46, .82), a); frectc(q, -.4, -.28, .4, .56, 0, WHITE, a)
             elif kd == 1: path(q, [(-.6, .6), (-.7, -.4, -.3, -.7, 0, -.5), (.4, -.8, .8, -.2, .6, .6)], (.92, .93, .95), a)

@@ -19,7 +19,7 @@ def s3(t):      # stopped
 def s4(t):      # rounded coffee
     diner(name=''); up, dn = Q.u(t, 4, 'up', .3, .1), Q.u(t, 4, 'down', .3, .1); person(330, F, 590, 'stand', look='waitress', to='point', u=.5 + .2 * math.sin(t * 6), mood=1); table(860, F, 460); mug(860, F - 150, 230); [arrow(1330, 620, 1330, 360, up, ACC, 1, 30, 80), text('+1c', 1330, 700, 110, ACC, up, outline=9)] if up > 0 else None; [arrow(1620, 360, 1620, 620, dn, RED, 1, 30, 80), text('-1c', 1620, 700, 110, RED, dn, outline=9)] if dn > 0 else None; sparkles(t, 18, GOLD, .7)
 def s5(t):      # back to the bank
-    street(); building(1330, F, 420, 3, 1, (.40, .44, .54)); text('BANK', 1330, F - 90, 130, GOLD, 1, outline=11); person(420, F, 590, 'stand', look='woman', to='carry', u=.7 + .1 * math.sin(t * 6), mood=1); [penny(lerp(600, 1250, q), 470 - 200 * math.sin(math.pi * q) + 200 * q, 42, 1, math.cos(t * 7 + i)) for i, q in ((i, (t * .7 + i / 5) % 1) for i in range(5))]
+    street(); building(1330, F, 420, 3, 1, (.40, .44, .54)); text('BANK', 1330, F - 90, 130, GOLD, 1, outline=11); person(420, F, 590, 'stand', look='woman', to='carry', u=.7 + .1 * math.sin(t * 6), mood=1); [penny(lerp(600, 1240, q), 470 - 150 * math.sin(math.pi * q) - 20 * q, 42, 1, math.cos(t * 7 + i)) for i, q in ((i, (t * .7 + i / 5) % 1) for i in range(5))]
 def pjar(x, y, w, n):
     if P.glow: return
     frect(x - w / 2, y - w * 1.25, w, w * 1.25, w * .14, (.80, .90, .94), .32); r = random.Random(3); [penny(x + r.uniform(-.38, .38) * w, y - w * (.10 + .075 * (i // 4)), w * .10, 1, r.uniform(.5, 1)) for i in range(n)]; frect(x - w * .42, y - w * 1.36, w * .84, w * .15, 8, (.60, .64, .70), 1); frect(x - w * .40, y - w * 1.10, w * .08, w * .9, 8, WHITE, .4)

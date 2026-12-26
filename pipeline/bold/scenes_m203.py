@@ -6,7 +6,7 @@ TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
 def s0(t):      # two pizzas, a silly number
-    kitchen(); n = lerp(.1, 1.1, eo(seg(t, .1, 1.4))); [pizza(x, 520, 165, 1, t + x) for x in (820, 1170)]; person(420, F, 600, 'stand', look='student2', to='cheer', u=.45 + .2 * math.sin(t * 7), mood=1); text(f'${n:.1f}B', 1580, 470, 260, GOLD, 1, outline=17); sparkles(t, 18, GOLD, .7)
+    kitchen(); n = lerp(.1, 1.1, eo(seg(t, .1, 1.4))); [pizza(x, 520, 155, 1, t + x) for x in (720, 1040)]; person(340, F, 600, 'stand', look='student2', to='cheer', u=.45 + .2 * math.sin(t * 7), mood=1); text(f'${n:.1f}B', 1500, 480, 215, GOLD, 1, outline=17); sparkles(t, 18, GOLD, .7)
 def s1(t):      # forty-one dollars then
     bedroom(bed_x=-900); k, a = Q.pop(t, 1, 'forty-one'); person(380, F, 590, 'stand', look='student2', to='carry', u=.7 + .15 * math.sin(t * 6), mood=0); [bitcoin(700 + 130 * (i % 4), 640 - 125 * (i // 4) + 6 * math.sin(t * 4 + i), 58, 1, t) for i in range(12)]; text('$41', 1510, 460, 370 * max(.4, k), WHITE, a, outline=20)
 def s2(t):      # the post

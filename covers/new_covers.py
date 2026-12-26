@@ -92,6 +92,16 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
 (188, "m213-penny-cost-too-much", "m213.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CANADA'S PENNY", ["1.6 CENTS."], "TO MAKE ONE CENT"),
 (189, "m215-oldest-bodybuilder", "m215.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE STARTED AT 56", ["AT 74."], "OLDEST IN THE WORLD"),
 (190, "m217-station-for-one-girl", "m217.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE STATION, ONE GIRL", ["NOT QUITE."], "THE SWEET PART WAS ADDED"),
+(201, "m219-pea-shooter-alarm", "m219.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HER JOB BEFORE DAWN", ["SHE SHOT PEAS."], "TO WAKE THE WHOLE STREET"),
+(202, "m221-two-days-of-food", "m221.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "TRAPPED UNDERGROUND", ["33 MEN."], "AND TWO DAYS OF FOOD"),
+(203, "m223-one-missing-word", "m223.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE LOST ONE WORD", ["NOT."], "IN THE KING'S OWN BIBLE"),
+(204, "m225-sixty-eight-years-hiccups", "m225.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE COULDN'T STOP", ["68 YEARS."], "OF HICCUPS, DAY AND NIGHT"),
+(205, "m227-wrong-way-pilot", "m227.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "BOUND FOR CALIFORNIA", ["WRONG WAY."], "HE LANDED IN IRELAND"),
+(206, "m229-violin-in-the-subway", "m229.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE PERSON KNEW HIM", ["$32."], "THE REST WALKED PAST"),
+(207, "m231-lost-wallets", "m231.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "17,000 LOST WALLETS", ["72% BACK."], "THE FULLEST CAME HOME MOST"),
+(208, "m233-five-pence-bags", "m233.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE TINY PRICE", ["5 PENCE."], "SEVEN BILLION FEWER BAGS"),
+(209, "m235-seventy-seven-year-degree", "m235.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE STARTED AT 18", ["77 YEARS."], "TO FINISH HER DEGREE"),
+(210, "m237-two-neighbors-beach", "m237.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "IT TOOK TWO PEOPLE", ["4,000 TONS."], "THEN THE TURTLES HATCHED"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

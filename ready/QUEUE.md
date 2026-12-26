@@ -188,5 +188,15 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 216 | m249 | In Germany, people leave money next to the trash | Wed 31 Mar 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/216-m249-bottles-by-the-bin/POST.md` |
 | 156 | m120 | Photos of eyes made people pay nearly triple | Thu 21 Jan 2027 23:00 | Memory Reboot - VØJ & Narvent (-12 dB) | READY | `ready/156-m120-eyes-honesty-box/POST.md` |
 | 157 | m122 | She washed laundry for seventy-five years | Sun 31 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/157-m122-laundry-75-years/POST.md` |
+| 232 | m261 | He found the biggest cave on Earth, then lost it | Thu 25 Mar 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/232-m261-the-lost-cave/POST.md` |
+| 233 | m263 | Monks built a temple out of beer bottles | Sat 27 Mar 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/233-m263-beer-bottle-temple/POST.md` |
+| 239 | m275 | Hardly anyone noticed your embarrassing shirt | Mon 29 Mar 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/239-m275-the-embarrassing-shirt/POST.md` |
+| 231 | m259 | He cut a road through a mountain with a hammer | Tue 30 Mar 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/231-m259-the-mountain-road/POST.md` |
+| 234 | m265 | Iceland's famous spa started as power plant leftovers | Thu 1 Apr 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/234-m265-the-leftovers-spa/POST.md` |
+| 235 | m267 | The biggest pyramid on Earth looks like a hill | Fri 2 Apr 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/235-m267-the-hidden-pyramid/POST.md` |
+| 240 | m277 | Tap a song on the table and nobody will guess it | Sat 3 Apr 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/240-m277-tap-a-song/POST.md` |
+| 238 | m273 | Broke at forty-seven, he invented instant noodles | Sun 4 Apr 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/238-m273-the-noodle-inventor/POST.md` |
+| 236 | m269 | He signed a lease for nine thousand years | Mon 5 Apr 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/236-m269-nine-thousand-year-lease/POST.md` |
+| 237 | m271 | He got sick of price tags, so everything cost the same | Sat 10 Apr 2027 17:00 | two faced - purc (-12 dB) | READY | `ready/237-m271-one-price/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

@@ -1,6 +1,6 @@
 {
  "id": "m229",
- "title": "A famous violinist made thirty-two dollars",
+ "title": "He made thirty-two dollars in the subway",
  "series": "What People Really Do",
  "part": 27,
  "series_tag": "WHAT PEOPLE REALLY DO 27",
@@ -27,18 +27,8 @@
  "facts": "Washington Post Magazine experiment (Gene Weingarten, 'Pearls Before Breakfast', Pulitzer for feature writing): violinist Joshua Bell played a 1713 Stradivarius in a Washington Metro station at morning rush hour; played 43 minutes (six pieces, Classic FM); 1,097 people walked past (Classic FM only); seven stopped to listen; about $32 in change from passersby ($32.17; Classic FM total $52.17 includes a $20 note from the one person who recognized him); exactly one person recognized him (NPR). Sources: https://www.npr.org/transcripts/89443778 ; https://www.classicfm.com/artists/joshua-bell/violin-busking-washington-subway/ . Say 'more than a thousand'. US. Checked 26 Dec.",
  "lines": [
   {
-   "text": "A famous violinist made thirty-two dollars.",
-   "caps": "A FAMOUS|VIOLINIST MADE|THIRTY-TWO|*DOLLARS*.",
-   "gap": 0.3
-  },
-  {
-   "text": "Joshua Bell usually fills concert halls.",
-   "caps": "JOSHUA BELL|USUALLY FILLS|CONCERT *HALLS*.",
-   "gap": 0.3
-  },
-  {
-   "text": "One morning, he played in a subway station.",
-   "caps": "ONE MORNING,|HE PLAYED IN A|SUBWAY *STATION*.",
+   "text": "He made thirty-two dollars in the subway.",
+   "caps": "HE MADE|THIRTY-TWO|DOLLARS IN THE|*SUBWAY*.",
    "gap": 0.3
   },
   {
@@ -47,8 +37,13 @@
    "gap": 0.3
   },
   {
-   "text": "More than a thousand people walked past.",
-   "caps": "MORE THAN A|THOUSAND PEOPLE|WALKED *PAST*.",
+   "text": "Most nights, he fills concert halls.",
+   "caps": "MOST NIGHTS,|HE FILLS CONCERT|*HALLS*.",
+   "gap": 0.3
+  },
+  {
+   "text": "That morning, more than a thousand people walked past.",
+   "caps": "THAT MORNING,|MORE THAN A|THOUSAND PEOPLE|WALKED *PAST*.",
    "gap": 0.3
   },
   {
@@ -59,6 +54,11 @@
   {
    "text": "One person knew who he was.",
    "caps": "ONE PERSON KNEW|WHO HE *WAS*.",
+   "gap": 0.3
+  },
+  {
+   "text": "His name is Joshua Bell.",
+   "caps": "HIS NAME IS|JOSHUA *BELL*.",
    "gap": 0.45
   },
   {

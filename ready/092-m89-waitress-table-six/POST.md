@@ -1,5 +1,5 @@
 # POST m89: The waitress and table six  (NO. 92)
-Status: **READY**  ·  Target slot: **Tue 5 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Tue 5 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m89-waitress-table-six.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m89-waitress-table-six.mp4`) |

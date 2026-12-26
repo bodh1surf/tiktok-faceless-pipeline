@@ -1,5 +1,5 @@
 # POST m101: She traded her dad's sandwich every day  (NO. 101)
-Status: **READY**  ·  Target slot: **Sun 10 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sun 10 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m101-traded-dads-sandwich.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m101-traded-dads-sandwich.mp4`) |

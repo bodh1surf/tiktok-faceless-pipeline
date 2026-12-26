@@ -53,13 +53,13 @@
   {
    "text": "He's done about four thousand jobs in four years.",
    "caps": "HE'S DONE ABOUT|*FOUR* THOUSAND JOBS|IN *FOUR* YEARS.",
-   "gap": 0.3,
+   "gap": 0.7,
    "picture": "a calendar with 4000 ticks"
   },
   {
    "text": "One client hired him two hundred seventy times.",
    "caps": "ONE CLIENT HIRED|HIM TWO HUNDRED|*SEVENTY* TIMES.",
-   "gap": 0.55,
+   "gap": 1.0,
    "picture": "a counter reaching 270, a man shrugging",
    "punch": true
   },

@@ -81,10 +81,10 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 88 | m81 | She published her first book at sixty-five | Fri 1 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/088-m81-first-book-at-65/POST.md` |
 | 90 | m86 | Ten percent stopped | Sat 2 Jan 2027 20:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/090-m86-ten-percent-stopped/POST.md` |
 | 91 | m87 | Talk to the stranger | Sun 3 Jan 2027 20:00 | snowfall - Øneheart & reidenshi (-12 dB) | SCHEDULED (AI off) | `ready/091-m87-talk-to-the-stranger/POST.md` |
-| 89 | m85 | Her first cookbook came at forty-nine | Mon 4 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/089-m85-cookbook-at-49/POST.md` |
+| 89 | m85 | Her first cookbook came at forty-nine | Mon 4 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/089-m85-cookbook-at-49/POST.md` |
 | 92 | m89 | The waitress and table six | Tue 5 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/092-m89-waitress-table-six/POST.md` |
-| 97 | m91 | They shocked themselves rather than think | Fri 8 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/097-m91-shocked-themselves/POST.md` |
-| 98 | m93 | She framed the only C she ever got | Fri 8 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/098-m93-framed-the-c/POST.md` |
+| 97 | m91 | They shocked themselves rather than think | Fri 8 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/097-m91-shocked-themselves/POST.md` |
+| 98 | m93 | She framed the only C she ever got | Fri 8 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | SCHEDULED (AI off) | `ready/098-m93-framed-the-c/POST.md` |
 | 99 | m95 | He taught her to drive in one parking lot for a year | Sat 9 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/099-m95-one-parking-lot/POST.md` |
 | 100 | m99 | Grandpa fished forty years and caught nothing | Sat 9 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/100-m99-fished-forty-years/POST.md` |
 | 101 | m101 | She traded her dad's sandwich every day | Sun 10 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/101-m101-traded-dads-sandwich/POST.md` |

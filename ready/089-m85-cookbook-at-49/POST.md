@@ -1,5 +1,5 @@
 # POST m85: Her first cookbook came at forty-nine  (NO. 89)
-Status: **READY**  ·  Target slot: **Mon 4 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Mon 4 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m85-cookbook-at-49.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m85-cookbook-at-49.mp4`) |

@@ -1,5 +1,5 @@
 # POST m91: They shocked themselves rather than think  (NO. 97)
-Status: **READY**  ·  Target slot: **Fri 8 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Fri 8 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m91-shocked-themselves.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m91-shocked-themselves.mp4`) |

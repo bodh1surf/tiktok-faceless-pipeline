@@ -21,7 +21,7 @@ def eio(x): x = cl(x); return 4 * x ** 3 if x < .5 else 1 - (-2 * x + 2) ** 3 / 
 def eb(x): x = cl(x); c1 = 1.70158; c3 = c1 + 1; return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
 def lerp(a, b, u): return a + (b - a) * u
 
-class P: c = None; glow = False; t = 0.0; log = None; quiet = 0   # log: list while tools/layoutcheck.py measures a frame; quiet > 0 = drawing a backdrop, not an object
+class P: c = None; glow = False; t = 0.0; log = None; quiet = 0; zoom = 1.0; truck = 0.0   # zoom, truck: this scene's camera, set by engine; log: list while tools/layoutcheck.py measures a frame; quiet > 0 = drawing a backdrop, not an object
 def _dev(x0, y0, x1, y1):
     q = [P.c.user_to_device(a, b) for a, b in ((x0, y0), (x1, y0), (x0, y1), (x1, y1))]
     return min(p[0] for p in q), min(p[1] for p in q), max(p[0] for p in q), max(p[1] for p in q)
@@ -30,9 +30,10 @@ def logbox(name, x0, y0, x1, y1, a):
 def place(f):
     """a backdrop: draws nothing in the glow pass (every primitive skips itself) but still returns its door/bed position; the layout check doesn't count it as an object."""
     def g(*a, **k):
-        P.quiet += 1
+        P.quiet += 1; c = P.c; c.save()
+        if P.zoom != 1.0 or P.truck: q = 1.035 / (1 + .6 * (P.zoom - 1)); c.translate(CX + P.truck, FLOOR); c.scale(q, q); c.translate(-CX, -FLOOR)      # depth: the backdrop moves less than the people in front, feet stay on the floor
         try: return f(*a, **k)
-        finally: P.quiet -= 1
+        finally: P.quiet -= 1; c.restore()
     g.__name__ = f.__name__; return g
 _GLYPH_OK = {}
 def check_glyphs(s):

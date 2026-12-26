@@ -12,6 +12,7 @@ def s0(t):      # money goes out of the back door, a finger on his lips
 def s1(t):      # duty free shops
     airport(plane=True); k = eo(seg(t, S(1) + .1, S(1) + .5)); dx = 1330; shop('DUTY FREE', 1, dx) if k > 0 else None; x = lerp(200, 520, eo(seg(t, S(1), S(1) + 1.2))); person(x, F, 590, 'walk' if x < 515 else 'stand', look='boss', to='cheer' if k > 0 else 'stand', u=.3 * k, mood=1); stage_glow(1330, F - 260, 420, GOLD, .4 * k)
     if k <= 0: suitcase(x + 170, F, 170)
+    w = lerp(520, 740, seg(t, S(1) + .8, S(2))); person(w + 170, F + 30, 470, 'walk', look='mom', a=eo(seg(t, S(1) + .8, S(1) + 1.1)), mood=1)      # a traveller heads for the shop
 def s2(t):      # the whole stake, handed over at night
     office(); g = eio(seg(t, Q(2, 'handed') - .2, Q(2, 'stake') + .6)); person(400, F, 590, 'stand', look='boss', to='carry', u=.85, mood=1); person(1600, F, 590, 'stand', look='mom', face=-1, to='carry', u=.8 * g, mood=1); desk(1000, F, 700); x = lerp(700, 1300, g); folder(x, 520 - 60 * math.sin(math.pi * g), 380, 1, 'SHARES'); m = Q.u(t, 2, 'five', .3, .1)
     if m > 0: text('$500M', 1000, 270, 190 * m, GOLD, m, outline=14)

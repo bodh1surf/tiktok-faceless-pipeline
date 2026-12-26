@@ -6,7 +6,7 @@ TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
 def s0(t):      # one man in the leaves, the years climb
-    jungle(); person(520, F, 590, 'stand', look='soldier', to='think', u=.5 + .35 * math.sin(t * 5), mood=0); n = 1 + int(28 * eo(seg(t, 0, 1.5))); text(str(n), 1200, 420, 400, GOLD, 1, outline=18); text('YEARS', 1200, 660, 160, WHITE, 1, outline=12)
+    jungle(); person(520, F, 590, 'stand', look='soldier', to='think', u=.5 + .35 * math.sin(t * 5), mood=0); n = 20 + int(9.01 * eo(seg(t, 0, 1.5))); text(str(n), 1200, 420, 400, GOLD, 1, outline=18); text('YEARS', 1200, 660, 160, WHITE, 1, outline=12)
 def s1(t):      # a small island
     k = Q.u(t, 1, 'small', .5, .3)
     if k <= 0: jungle(); person(lerp(300, 820, seg(t, S(1), Q(1, 'small'))), F, 590, 'walk', look='soldier'); plant(1500, F, 260)

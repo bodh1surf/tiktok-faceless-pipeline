@@ -70,7 +70,7 @@ def draw_caption(t, caps, end_t):
                 ww = tw(w, size); text(w, x, y, size, ACC if key else WHITE, a, 'l', outline=size * .09); x += ww + tw(' ', size)
 
 def scene_group(S, i, t, a, dx, zoom):
-    c = P.c; c.save(); c.translate(dx + 8 * math.sin(t * 1.2 + i), H * (.006 if CTX['cfg'].get('cut') != 'slide' else .045) * math.sin(t * 1.3 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = zoom + (.03 if VERT else 0); c.scale(zz, zz); c.translate(-CX, -CY)
+    P.zoom = zoom; c = P.c; c.save(); c.translate(dx + 8 * math.sin(t * 1.2 + i), H * (.006 if CTX['cfg'].get('cut') != 'slide' else .045) * math.sin(t * 1.3 + i * 2) + (70 if VERT else 150)); c.translate(CX, CY); zz = zoom + (.03 if VERT else 0); c.scale(zz, zz); c.translate(-CX, -CY)
     c.push_group(); S.SCENES[i](t); c.pop_group_to_source(); c.paint_with_alpha(a); c.restore()
 
 def draw(t, glow):
@@ -82,7 +82,7 @@ def draw(t, glow):
             px, py = (x + vx * t) % W, (y + vy * t) % H; g = cairo.RadialGradient(px, py, 0, px, py, r); g.add_color_stop_rgba(0, 1, 1, 1, al); g.add_color_stop_rgba(1, 1, 1, 1, 0); c.set_source(g); c.arc(px, py, r, 0, 7); c.fill()
     n = len(st); i = max([k for k in range(n) if t >= st[k] - .0] or [0])
     d = max(.5, (st[i + 1] if i + 1 < n else CTX['total']) - st[i]); q = (t - st[i]) / d      # camera: every scene pushes in, or every third one pulls back; a clean cut lands with a small punch
-    zoom = (1.0 + .075 * q if i % 3 != 2 else 1.075 - .075 * q) + (.05 * (1 - eo((t - st[i]) / .22)) if i else 0)
+    zoom = (1.0 + .075 * q if i % 3 != 2 else 1.075 - .075 * q) + (.05 * (1 - eo((t - st[i]) / .22)) if i else 0); zoom = 1.0 + .055 * eo(t / .8) + .025 * q if i == 0 else zoom; P.truck = (18 - 36 * q) * (1 if i % 2 else -1)      # first scene: a fast push in that shows depth at once
     if CTX['cfg'].get('cut') != 'slide': u = 1.0
     else: zoom = 1.0 + .012 * math.sin(t * .9 + i); u = eo(seg(t, st[i], st[i] + .22)) if i > 0 else 1.0
     if i > 0 and u < 1: scene_group(S, i - 1, t, 1 - u, -u * W * .12, 1.0)

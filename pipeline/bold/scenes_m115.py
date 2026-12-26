@@ -7,7 +7,7 @@ Q = Cue(); init = Q.init; S = Q.S
 
 def fl(t, n=5.0): return max(0, math.sin(t * n)) ** 8
 def s0(t):      # bolt after bolt
-    f = fl(t + .28); storm(flash=f); person(430 + 40 * t, F, 520, 'run', look='ranger', mood=-1); bolt(890, 440, 480, .8 + .2 * f); n = 1 + int(6 * seg(t, 0, 1.4)); text(str(n), 1420, 440, 400, GOLD, 1, outline=18); text('TIMES', 1420, 680, 150, WHITE, 1, outline=11)
+    f = fl(t + .28); storm(flash=f); person(430 + 40 * t, F, 520, 'run', look='ranger', mood=-1); bolt(890, 440, 480, .8 + .2 * f); n = 2 + int(5.01 * seg(t, 0, 1.4)); text(str(n), 1420, 440, 400, GOLD, 1, outline=18); text('TIMES', 1420, 680, 150, WHITE, 1, outline=11)
 def s1(t):      # the ranger at work
     storm(); lookout(1400, F, 540); person(lerp(260, 720, seg(t, S(1), S(2))), F, 590, 'walk', look='ranger', mood=1); signpost(1040, F, 330, 'PARK', 1, 1)
 def s2(t):      # tower, then truck

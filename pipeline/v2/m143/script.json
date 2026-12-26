@@ -1,6 +1,6 @@
 {
  "id": "m143",
- "title": "A rigged wheel moved their guesses by twenty",
+ "title": "A rigged wheel got inside their heads",
  "series": "What People Really Do",
  "part": 14,
  "series_tag": "WHAT PEOPLE REALLY DO 14",
@@ -23,45 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "A rigged wheel moved their guesses by twenty. Comment a number that's been steering you. #psychology #study #decisions #mindset #fyp",
- "facts": "Tversky & Kahneman (1974), 'Judgment under uncertainty: heuristics and biases', Science 185: 1124-1131: a wheel of fortune rigged to stop on 10 or 65; participants were asked whether the percentage of African countries in the United Nations was higher or lower than that number, and to estimate it; average estimates were about 25% (wheel on 10) and about 45% (wheel on 65). Sources: https://en.wikipedia.org/wiki/Anchoring_effect ; the Science paper (doi:10.1126/science.185.4157.1124). Researcher to confirm in the paper.",
+ "caption": "A rigged wheel got inside their heads. What was the last sale tag you believed? #psychology #money #study #whatpeoplereallydo #fyp",
+ "facts": "Tversky and Kahneman 1974, Judgment under Uncertainty, Science 185, 1124-1131: wheel of fortune spun in the subjects' presence, rigged to stop at 10 or 65; percentage of African countries in the United Nations; median estimates 25 and 45 (https://www.science.org/doi/10.1126/science.185.4157.1124 ; https://en.wikipedia.org/wiki/Anchoring_effect ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "A rigged wheel moved their guesses by twenty.",
-   "caps": "A *RIGGED* WHEEL|MOVED THEIR|GUESSES BY TWENTY.",
-   "gap": 0.3,
-   "picture": "frame 0: a giant wheel of fortune, a student cyan YOU at a desk, two numbers 10 and 65 on the wheel, ? ring; pop 0.4 s wheel, 1.2 s ring"
+   "text": "A rigged wheel got inside their heads.",
+   "caps": "A RIGGED *WHEEL*|GOT INSIDE THEIR|HEADS.",
+   "gap": 0.3
   },
   {
-   "text": "Researchers had people spin a wheel. It was rigged to stop on ten or sixty-five.",
-   "caps": "RESEARCHERS HAD|PEOPLE *SPIN* A|WHEEL.|IT WAS RIGGED TO|STOP ON TEN OR|SIXTY-FIVE.",
-   "gap": 0.3,
-   "picture": "the wheel spins and clicks to 10, then 65 for another student"
+   "text": "Researchers spun it in front of people. It only ever stopped on ten, or on sixty-five.",
+   "caps": "RESEARCHERS SPUN|IT IN FRONT OF|PEOPLE.|IT ONLY EVER|STOPPED ON *TEN*,|OR ON SIXTY-FIVE.",
+   "gap": 0.3
   },
   {
-   "text": "Then they asked: what percent of African countries are in the United Nations?",
-   "caps": "THEN THEY ASKED:|WHAT *PERCENT* OF|AFRICAN COUNTRIES|ARE IN THE UNITED|NATIONS?",
-   "gap": 0.3,
-   "picture": "a world map with the UN logo and a big question mark"
+   "text": "Then they asked a question that had nothing to do with it.",
+   "caps": "THEN THEY ASKED A|QUESTION THAT HAD|*NOTHING* TO DO|WITH IT.",
+   "gap": 0.3
   },
   {
-   "text": "The ten group guessed about twenty-five percent. The sixty-five group, about forty-five.",
-   "caps": "THE TEN GROUP|*GUESSED* ABOUT|TWENTY-FIVE|PERCENT.|THE SIXTY-FIVE|GROUP,|ABOUT FORTY-FIVE.",
-   "gap": 0.3,
-   "picture": "two guess bars: 25% and 45%, gold glow on the gap"
+   "text": "What percentage of the United Nations is African countries?",
+   "caps": "WHAT PERCENTAGE|OF THE UNITED|NATIONS IS|*AFRICAN*|COUNTRIES?",
+   "gap": 0.3
   },
   {
-   "text": "A number that meant nothing moved their answer.",
-   "caps": "A NUMBER THAT|MEANT *NOTHING*|MOVED THEIR|ANSWER.",
-   "gap": 0.55,
-   "picture": "the wheel's number floats into the student's head and tugs the answer up",
-   "punch": true
+   "text": "People who saw ten guessed twenty-five.",
+   "caps": "PEOPLE WHO SAW|TEN GUESSED|*TWENTY-FIVE*.",
+   "gap": 0.3
   },
   {
-   "text": "What number is steering you?",
-   "caps": "WHAT NUMBER IS|*STEERING* YOU?",
+   "text": "People who saw sixty-five guessed forty-five.",
+   "caps": "PEOPLE WHO SAW|SIXTY-FIVE|GUESSED|*FORTY-FIVE*.",
+   "gap": 0.3
+  },
+  {
+   "text": "The wheel meant nothing. It moved them anyway.",
+   "caps": "THE WHEEL MEANT|NOTHING.|IT MOVED THEM|*ANYWAY*.",
+   "gap": 0.45
+  },
+  {
+   "text": "Now think about the last sale tag you saw.",
+   "caps": "NOW THINK ABOUT|THE LAST *SALE* TAG|YOU SAW.",
    "gap": 0.15,
-   "picture": "a price tag steering a wheel"
+   "punch": true
   }
  ]
 }

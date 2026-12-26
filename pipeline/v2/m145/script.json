@@ -1,6 +1,6 @@
 {
  "id": "m145",
- "title": "Researchers planted a memory of being lost",
+ "title": "They remembered getting lost",
  "series": "What People Really Do",
  "part": 15,
  "series_tag": "WHAT PEOPLE REALLY DO 15",
@@ -23,45 +23,44 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "snowfall (Øneheart & reidenshi)",
- "caption": "Researchers planted a memory of being lost. Comment your oldest memory and how sure you are. #psychology #memory #study #mindset #fyp",
- "facts": "Loftus & Pickrell (1995), 'The formation of false memories', Psychiatric Annals 25(12): 720-725: 24 participants; each was given short stories about childhood events supplied by relatives, three true and one false (being lost in a shopping mall); about 25% (six people) remembered the false event, and kept reporting it in later interviews; the other 75% said they had no memory of it. Sources: https://en.wikipedia.org/wiki/Lost_in_the_mall_technique ; https://www.fit.edu/psychology/about-sop/psychology-science-minute/minutes/name-184137-en.php . Researcher to confirm in the paper.",
+ "caption": "They remembered getting lost. It never happened. What's your oldest memory? #psychology #memory #study #whatpeoplereallydo #fyp",
+ "facts": "Loftus and Pickrell 1995, The formation of false memories, Psychiatric Annals 25: 24 participants, three true events from relatives and one false (lost in a mall); about 25% reported remembering the false one; told that one was false, 5 of 24 picked a true event (https://en.wikipedia.org/wiki/Lost_in_the_mall_technique ; https://www.fit.edu/psychology/about-sop/psychology-science-minute/minutes/name-184137-en.php ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Researchers planted a memory of being lost.",
-   "caps": "RESEARCHERS|*PLANTED* A MEMORY|OF BEING LOST.",
-   "gap": 0.3,
-   "picture": "frame 0: a shopping mall, a child cyan YOU alone by a fountain with a giant ? ring, a speech bubble from a relative, pop 0.4 s bubble, 1.2 s ring"
+   "text": "They remembered getting lost. It never happened.",
+   "caps": "THEY REMEMBERED|GETTING LOST.|IT *NEVER*|HAPPENED.",
+   "gap": 0.3
   },
   {
-   "text": "Twenty-four people were given short stories about their childhood, written with help from relatives.",
-   "caps": "TWENTY-FOUR PEOPLE|WERE GIVEN SHORT|*STORIES* ABOUT|THEIR CHILDHOOD,|WRITTEN WITH HELP|FROM RELATIVES.",
-   "gap": 0.3,
-   "picture": "a stack of story cards, a relative handing them over"
+   "text": "Twenty-four people read four short stories about their own childhood.",
+   "caps": "TWENTY-FOUR|PEOPLE READ FOUR|SHORT STORIES|ABOUT THEIR OWN|*CHILDHOOD*.",
+   "gap": 0.3
   },
   {
-   "text": "Three were true. One was fake. It said they were lost in a shopping mall.",
-   "caps": "THREE WERE TRUE.|ONE WAS *FAKE*.|IT SAID THEY WERE|LOST IN A SHOPPING|MALL.",
-   "gap": 0.3,
-   "picture": "three green cards and one red card, a mall icon"
+   "text": "Three were true. They came from their families.",
+   "caps": "THREE WERE TRUE.|THEY CAME FROM|THEIR *FAMILIES*.",
+   "gap": 0.3
   },
   {
-   "text": "It never happened. But about a quarter of them said they remembered it.",
-   "caps": "IT NEVER HAPPENED.|BUT ABOUT A|*QUARTER* OF THEM|SAID THEY|REMEMBERED IT.",
-   "gap": 0.3,
-   "picture": "six of twenty-four figures light up gold, thought bubbles of the mall"
+   "text": "The fourth was made up. It said they got lost in a shopping mall as a kid.",
+   "caps": "THE FOURTH WAS|MADE UP.|IT SAID THEY GOT|LOST IN A|SHOPPING *MALL* AS|A KID.",
+   "gap": 0.3
   },
   {
-   "text": "A quarter remembered something that never happened.",
-   "caps": "A QUARTER|*REMEMBERED*|SOMETHING THAT|NEVER HAPPENED.",
-   "gap": 0.55,
-   "picture": "the mall bubble glows, the real memory blank",
-   "punch": true
+   "text": "About one in four of them remembered it.",
+   "caps": "ABOUT ONE IN *FOUR*|OF THEM|REMEMBERED IT.",
+   "gap": 0.3
   },
   {
-   "text": "How sure are you about your earliest memory?",
-   "caps": "HOW *SURE* ARE YOU|ABOUT YOUR|EARLIEST MEMORY?",
+   "text": "Then they heard that one story was fake. Five people picked a real one.",
+   "caps": "THEN THEY HEARD|THAT ONE STORY|WAS FAKE.|FIVE PEOPLE|PICKED A *REAL*|ONE.",
+   "gap": 0.45
+  },
+  {
+   "text": "So how sure are you about your oldest memory?",
+   "caps": "SO HOW SURE ARE|YOU ABOUT YOUR|*OLDEST* MEMORY?",
    "gap": 0.15,
-   "picture": "a childhood photo with a glowing question mark"
+   "punch": true
   }
  ]
 }

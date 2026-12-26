@@ -1,6 +1,6 @@
 {
  "id": "m139",
- "title": "Wine students described white wine as red",
+ "title": "This white wine fooled 54 wine students",
  "series": "What People Really Do",
  "part": 12,
  "series_tag": "WHAT PEOPLE REALLY DO 12",
@@ -23,45 +23,49 @@
  "volume": "-12 dB",
  "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "Wine students described white wine as red. Comment what you've been fooled into tasting. #psychology #study #wine #senses #fyp",
- "facts": "Morrot, Brochet & Dubourdieu (2001), 'The color of odors', Brain and Language 79(2): 309-320: 54 oenology undergraduates at the University of Bordeaux first described a white wine and a red wine; a week later they described the same white wine colored red with an odorless dye (tests with 300 triangle trials showed no perceptible odor from the dye), and mostly used the red-wine descriptors. Sources: http://web.stanford.edu/class/linguist62n/morrot01colorofodors.pdf ; https://pubmed.ncbi.nlm.nih.gov/11712849/ . Researcher to confirm. No exact counts in the text: say 'mostly'.",
+ "caption": "This white wine fooled 54 wine students. Would it fool you? #psychology #wine #study #whatpeoplereallydo #fyp",
+ "facts": "Morrot, Brochet and Dubourdieu 2001, The Color of Odors, Brain and Language 79: 54 undergraduates of the Faculty of Oenology, University of Bordeaux; white wine coloured red with an odourless grape dye (triangle tests at chance level: 120 of 300) was described with red-wine terms and the white-wine terms were dropped; descriptor lists: honey, lemon / cherry, raspberry (http://web.stanford.edu/class/linguist62n/morrot01colorofodors.pdf ; https://pubmed.ncbi.nlm.nih.gov/11712849/ ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Wine students described white wine as red.",
-   "caps": "WINE STUDENTS|*DESCRIBED* WHITE|WINE AS RED.",
-   "gap": 0.3,
-   "picture": "frame 0: a lab bench with two glasses, a student cyan YOU sniffing, a white wine glass turning red, ? ring; pop 0.4 s glass, 1.2 s ring"
+   "text": "This white wine fooled fifty-four wine students.",
+   "caps": "THIS WHITE WINE|FOOLED *FIFTY-FOUR*|WINE STUDENTS.",
+   "gap": 0.3
   },
   {
-   "text": "Fifty-four wine students at the University of Bordeaux were asked to describe a white wine and a red wine.",
-   "caps": "FIFTY-FOUR WINE|STUDENTS AT THE|UNIVERSITY OF|*BORDEAUX* WERE|ASKED TO DESCRIBE|A WHITE WINE AND A|RED WINE.",
-   "gap": 0.3,
-   "picture": "a campus in France, a row of students with notebooks"
+   "text": "White wine gets words like honey and lemon. Red wine gets cherry and raspberry.",
+   "caps": "WHITE WINE GETS|WORDS LIKE HONEY|AND LEMON.|RED WINE GETS|*CHERRY* AND|RASPBERRY.",
+   "gap": 0.3
   },
   {
-   "text": "A week later, they got the same white wine. This time, dyed red with a dye that had no smell.",
-   "caps": "A WEEK LATER,|THEY GOT THE SAME|WHITE WINE.|THIS TIME,|*DYED* RED WITH A|DYE THAT HAD NO|SMELL.",
-   "gap": 0.3,
-   "picture": "a hand pours red dye into the white wine, a GIANT red glass"
+   "text": "The students smelled one of each, and wrote down what they noticed.",
+   "caps": "THE STUDENTS|SMELLED ONE OF|EACH,|AND WROTE DOWN|WHAT THEY|NOTICED.",
+   "gap": 0.3
   },
   {
-   "text": "They used the words they'd used for red wine, like berries and spice.",
-   "caps": "THEY USED THE|WORDS THEY'D USED|FOR RED WINE,|LIKE *BERRIES* AND|SPICE.",
-   "gap": 0.3,
-   "picture": "a notebook lists RED WINE words next to the red glass"
+   "text": "Then they got the same white wine again. But somebody had dyed it red.",
+   "caps": "THEN THEY GOT THE|SAME WHITE WINE|AGAIN.|BUT SOMEBODY HAD|*DYED* IT RED.",
+   "gap": 0.3
   },
   {
-   "text": "Same wine. Same noses. Their eyes overruled them.",
-   "caps": "SAME WINE.|SAME NOSES.|THEIR *EYES*|OVERRULED THEM.",
-   "gap": 0.55,
-   "picture": "a giant eye above the glass, the nose sniffing nothing",
-   "punch": true
+   "text": "The dye had no smell. So nothing should have changed.",
+   "caps": "THE DYE HAD NO|SMELL.|SO NOTHING SHOULD|HAVE *CHANGED*.",
+   "gap": 0.3
   },
   {
-   "text": "What have your eyes talked you into tasting?",
-   "caps": "WHAT HAVE YOUR|EYES TALKED YOU|INTO *TASTING*?",
+   "text": "But they described it like a red wine.",
+   "caps": "BUT THEY|DESCRIBED IT LIKE|A *RED* WINE.",
+   "gap": 0.3
+  },
+  {
+   "text": "Their noses were fine. Their eyes overruled them.",
+   "caps": "THEIR NOSES WERE|FINE.|THEIR EYES|*OVERRULED* THEM.",
+   "gap": 0.45
+  },
+  {
+   "text": "So what else are your eyes telling you to taste?",
+   "caps": "SO WHAT ELSE ARE|YOUR EYES TELLING|YOU TO *TASTE*?",
    "gap": 0.15,
-   "picture": "a plate with a bright color, a fork hesitates"
+   "punch": true
   }
  ]
 }

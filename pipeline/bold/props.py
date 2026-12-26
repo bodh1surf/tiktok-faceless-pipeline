@@ -1546,3 +1546,122 @@ def battery(x, y, w, a=1.0, charge=1.0, rot=0.0, t=0.0, open_=False):
         frectc(c, .47, -.10, .08, .20, .02, (.80, .84, .90), a); frectc(c, -.5, -.25, 1.0, .50, .06, (.26, .30, .38), a); frectc(c, -.45, -.20, .90, .40, .03, (.10, .13, .18), a)
         if open_: [frectc(c, -.42 + .12 * i, -.17, .10, .34, .01, ((.30, .62, .94), (.90, .92, .94), (.94, .66, .28))[i % 3], a) for i in range(7)]
         else: [frectc(c, -.42 + .215 * i, -.17, .19, .34, .02, (.30, .84, .50) if charge > .3 else (.92, .32, .28), a) for i in range(4) if charge > i / 4 + .02]
+
+# ---- twelfth set, 26 Dec 2026: mountain road, cave, bottle temple, lagoon, hidden pyramid, lease, noodles, tapping ----
+def hammer(x, y, l, a=1.0, rot=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, l) as c: path(c, [(0, 0), (0, -.80)], (.62, .42, .25), a, .09); frectc(c, -.24, -.98, .48, .22, .03, (.66, .70, .78), a); frectc(c, .12, -.98, .12, .22, .02, (.50, .54, .62), a)
+def chisel(x, y, l, a=1.0, rot=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, l) as c: path(c, [(-.5, -.06), (.30, -.06), (.5, 0), (.30, .06), (-.5, .06)], (.72, .76, .84), a); frectc(c, -.56, -.09, .08, .18, .02, (.52, .56, .64), a)
+def rockbits(x, y, w, a=1.0, t=0.0, n=9):
+    if a <= .01 or P.glow: return
+    for i in range(n): q = (t * 1.6 + i / n) % 1; an = -2.7 + 2.2 * (i / n); px, py = x + w * q * math.cos(an), y + w * q * math.sin(an) + w * .9 * q * q; r = w * .055 * (1 + .5 * (i % 3)); path(P.c, [(px - r, py), (px, py - r), (px + r, py - r * .2), (px + r * .4, py + r)], (.66, .48, .38), a * (1 - q * .6))
+def cavemouth(x, y, w, a=1.0, t=0.0, wind=1.0):
+    """dark hole in a limestone cliff standing on y, wind lines rushing out."""
+    if a <= .01 or P.glow: return
+    c = P.c; path(c, [(x - w * .62, y), (x - w * .54, y - w * .52), (x - w * .30, y - w * .82), (x + w * .10, y - w * .90), (x + w * .46, y - w * .70), (x + w * .62, y - w * .36), (x + w * .66, y)], (.44, .46, .50), a); [path(c, [(x + dx * w, y - dy * w), (x + dx * w + w * .07, y - dy * w + w * .13)], (.32, .34, .38), a, 8) for dx, dy in ((-.44, .40), (-.24, .72), (.12, .82), (.42, .58), (.52, .24))]
+    path(c, [(x - w * .34, y), (x - w * .36, y - w * .40, x - w * .16, y - w * .62, x + w * .02, y - w * .62), (x + w * .26, y - w * .62, x + w * .38, y - w * .34, x + w * .36, y)], (.05, .06, .08), a)
+    [path(c, [(x - w * (.25 + q), y - w * yy), (x - w * (.42 + q), y - w * (yy + .05), x - w * (.52 + q), y - w * (yy - .05), x - w * (.70 + q), y - w * yy)], (.86, .92, .98), a * wind * math.sin(math.pi * min(1, q * 2)), 9) for yy, q in ((k, ((t * .9 + k * 2.3) % 1) * .5) for k in (.14, .26, .38, .50))]
+def jumbo(x, y, w, a=1.0, rot=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w) as c: path(c, [(-.5, -.02), (-.44, -.24), (-.36, -.24), (-.28, -.05)], (.30, .50, .82), a); path(c, [(-.5, 0), (-.40, -.07), (.30, -.08), (.40, -.08, .5, -.02, .5, .02), (.48, .07, .36, .07, .30, .07), (-.36, .06)], (.95, .96, .98), a); path(c, [(-.04, .02), (-.24, .22), (-.14, .22), (.14, .03)], (.74, .78, .86), a); [shape_e(-.30 + .065 * i, -.02, .012, .014, (.24, .40, .60), a) for i in range(10)]; path(c, [(.40, -.04), (.46, -.02), (.40, 0)], (.24, .40, .60), a); [frectc(c, dx, .12, .09, .05, .02, (.54, .58, .66), a) for dx in (-.10, .0)]
+def beerbottle(x, y, h, a=1.0, rot=0.0, brown=False):
+    if a <= .01 or P.glow: return
+    col = (.52, .32, .16) if brown else (.20, .54, .30)
+    with on_(x, y, rot, h) as c: path(c, [(-.13, 0), (-.13, -.52), (-.13, -.66, -.05, -.68, -.05, -.80), (-.05, -.96), (.05, -.96), (.05, -.80), (.05, -.68, .13, -.66, .13, -.52), (.13, 0)], col, a); frectc(c, -.13, -.44, .26, .24, 0, (.94, .92, .84), a); shape_e(0, -.32, .05, .05, (.84, .26, .24), a); frectc(c, -.065, -1.0, .13, .07, .02, GOLD, a)
+def bottletemple(x, y, w, a=1.0, u=1.0, t=0.0):
+    """Thai temple whose walls are rows of green and brown bottles, standing on y; u 0-1 = built so far."""
+    if a <= .01 or P.glow: return
+    c = P.c; h = w * .92; c.save(); c.rectangle(x - w, y - h * max(.001, u) - 4, 2 * w, h * u + 8); c.clip(); frect(x - w * .5, y - w * .10, w, w * .10, 4, (.70, .66, .58), a); frect(x - w * .40, y - w * .46, w * .80, w * .37, 0, (.12, .26, .18), a)
+    cols = 16; r = w * .80 / cols / 2
+    for j in range(7):
+        for i in range(cols): circle(x - w * .40 + r * (2 * i + 1), y - w * .12 - r * 2.0 * j - r * .4, r * .84, ((.24, .62, .36), (.24, .62, .36), (.58, .36, .18))[(i + 2 * j) % 3], a); circle(x - w * .40 + r * (2 * i + 1) - r * .25, y - w * .12 - r * 2.0 * j - r * .7, r * .24, (.74, .94, .78), a * .8)
+    frect(x - w * .10, y - w * .34, w * .20, w * .25, 6, (.10, .10, .10), a); frect(x - w * .115, y - w * .36, w * .23, w * .03, 3, GOLD, a)
+    for k, (ww, yy, hh) in enumerate(((.56, .46, .18), (.42, .60, .16), (.27, .72, .16))): path(c, [(x - w * ww, y - w * (yy - .03)), (x - w * ww * .62, y - w * yy - w * .03, x - w * ww * .25, y - w * (yy + hh * .8), x, y - w * (yy + hh)), (x + w * ww * .25, y - w * (yy + hh * .8), x + w * ww * .62, y - w * yy - w * .03, x + w * ww, y - w * (yy - .03))], ((.78, .30, .20), (.86, .40, .22), (.78, .30, .20))[k], a); path(c, [(x - w * ww, y - w * (yy - .03)), (x + w * ww, y - w * (yy - .03))], GOLD, a, w * .018)
+    ln(x, y - w * .86, x, y - w * .92, GOLD, a, w * .02); c.restore()
+def mosaic(x, y, w, a=1.0, t=0.0):
+    """wall panel with a lotus made of bottle caps."""
+    if a <= .01 or P.glow: return
+    frect(x - w / 2, y - w / 2, w, w, 6, (.78, .72, .60), a); n = 13; r = w / n / 2
+    for j in range(n):
+        for i in range(n):
+            u, v = (i - 6) / 6, (j - 7) / 6; an = math.atan2(-v, u); d = math.hypot(u, v); pet = v < .25 and d < .55 + .38 * abs(math.cos(an * 3 - math.pi / 2)); col = GOLD if d < .22 else (.88, .34, .40) if pet else (.24, .54, .66) if v > .35 else (.94, .92, .86); circle(x - w / 2 + r * (2 * i + 1), y - w / 2 + r * (2 * j + 1), r * .86, col, a); circle(x - w / 2 + r * (2 * i + 1), y - w / 2 + r * (2 * j + 1), r * .5, tuple(min(1, q * 1.15) for q in col), a)
+def powerplant(x, y, w, a=1.0, t=0.0, spill=0.0):
+    """geothermal plant on y with steam and a pipe; spill = water pouring from the pipe to the right."""
+    if a <= .01 or P.glow: return
+    frect(x - w * .5, y - w * .34, w * .66, w * .34, 4, (.72, .76, .82), a); [frect(x - w * .46 + w * .15 * i, y - w * .26, w * .10, w * .10, 2, (.30, .44, .58), a) for i in range(4)]; frect(x - w * .5, y - w * .38, w * .66, w * .06, 3, (.30, .46, .66), a)
+    for k in (.24, .38): path(P.c, [(x + w * (k - .055), y), (x + w * (k - .04), y - w * .56), (x + w * (k + .04), y - w * .56), (x + w * (k + .055), y)], (.86, .88, .92), a); [puff(x + w * k + 30 * math.sin(t * 1.4 + i + k * 9) + 14 * i, y - w * .60 - ((t * 60 + i * 38) % 150), w * .05 + 7 * i, (.94, .96, 1), a * .6 * (1 - ((t * 60 + i * 38) % 150) / 170)) for i in range(4)]
+    path(P.c, [(x + w * .10, y - w * .12), (x + w * .62, y - w * .12)], (.54, .58, .66), a, w * .06); path(P.c, [(x + w * .10, y - w * .14), (x + w * .62, y - w * .14)], (.80, .84, .90), a, w * .014)
+    if spill > 0: path(P.c, [(x + w * .62, y - w * .15), (x + w * (.62 + .16), y - w * .15, x + w * (.62 + .20), y - w * .02, x + w * .84, y + w * .10), (x + w * .70, y + w * .10), (x + w * .72, y - w * .04, x + w * .68, y - w * .09, x + w * .62, y - w * .09)], (.58, .84, .93), a * spill); [ln(x + w * (.70 + .03 * i), y - w * .06 + 8 * ((t * 9 + i) % 3), x + w * (.72 + .03 * i), y + w * .04 + 8 * ((t * 9 + i) % 3), WHITE, a * .7 * spill, 5) for i in range(3)]
+def church(x, y, w, a=1.0):
+    """small yellow Mexican church with a red dome, standing on y."""
+    if a <= .01 or P.glow: return
+    frect(x - w * .36, y - w * .46, w * .72, w * .46, 3, (.96, .78, .36), a); P.c.new_path(); P.c.arc(x + w * .08, y - w * .46, w * .22, math.pi, 0); P.c.close_path(); rgba((.82, .36, .26), a); P.c.fill(); ln(x + w * .08, y - w * .68, x + w * .08, y - w * .84, WHITE, a, max(4, w * .03)); ln(x + w * .02, y - w * .78, x + w * .14, y - w * .78, WHITE, a, max(4, w * .03)); frect(x - w * .42, y - w * .80, w * .20, w * .80, 3, (.98, .84, .48), a); path(P.c, [(x - w * .45, y - w * .80), (x - w * .32, y - w * .98), (x - w * .19, y - w * .80)], (.82, .36, .26), a); frect(x - w * .06, y - w * .26, w * .16, w * .26, 6, (.36, .22, .16), a); frect(x - w * .36, y - w * .66, w * .08, w * .12, 5, (.36, .22, .16), a)
+def hidden(x, y, w, a=1.0, u=0.0, t=0.0, top=True, tunnel=0.0):
+    """grassy hill with a church on top; u 0-1 fades in the stepped pyramid inside it."""
+    if a <= .01 or P.glow: return
+    c = P.c; h = w * .40; path(c, [(x - w * .5, y), (x - w * .36, y - h * .42, x - w * .24, y - h * .96, x - w * .06, y - h), (x + w * .06, y - h), (x + w * .24, y - h * .96, x + w * .36, y - h * .42, x + w * .5, y)], (.30, .52, .30), a); [circle(x + w * dx, y - h * dy, w * .022, (.22, .42, .24), a * (1 - u)) for dx, dy in ((-.34, .2), (-.26, .5), (-.14, .76), (-.05, .4), (.08, .7), (.18, .34), (.28, .5), (.36, .16), (-.18, .22), (.03, .15))]
+    if u > 0:
+        for k, (ww, hh, col) in enumerate(((.84, .88, (.84, .66, .42)), (.58, .62, (.72, .52, .34)), (.32, .36, (.58, .40, .28)))):
+            n = 4; g = max(0, min(1, u * 3 - k)); [frect(x - w * ww / 2 * (1 - j / n * .72), y - h * hh * (j + 1) / n, w * ww * (1 - j / n * .72), h * hh / n + 1, 0, tuple(q * (1 - .05 * (j % 2)) for q in col), a * g) for j in range(n)]
+    if tunnel > 0: path(c, [(x - w * .48, y - h * .07), (x - w * .48 + w * .62 * tunnel, y - h * .07)], (.10, .08, .08), a, h * .13); [circle(x - w * .44 + w * .10 * i, y - h * .10, 7, (1, .84, .44), a) for i in range(int(6 * tunnel))]
+    church(x, y - h + 4, w * .16, a) if top else None
+def giza(x, y, w, a=1.0):
+    if a <= .01 or P.glow: return
+    path(P.c, [(x - w / 2, y), (x, y - w * .64), (x + w / 2, y)], (.92, .76, .46), a); path(P.c, [(x + w * .12, y), (x, y - w * .64), (x + w / 2, y)], (.76, .58, .34), a); [ln(x - w / 2 * (1 - k), y - w * .64 * k, x + w * .12 * (1 - k), y - w * .64 * k, (.80, .63, .38), a, 5) for k in (.16, .32, .48, .64, .80)]
+def pint(x, y, h, a=1.0, fill=1.0, t=0.0):
+    """pint of black stout with a cream head, standing on y."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, 0, h) as c: path(c, [(-.24, 0), (-.32, -1.0), (.32, -1.0), (.24, 0)], (.72, .80, .88), a * .35); f = fill; path(c, [(-.225, -.03), (-.225 - .075 * .80 * f, -.03 - .80 * f), (.225 + .075 * .80 * f, -.03 - .80 * f), (.225, -.03)], (.14, .08, .07), a); path(c, [(-.225 - .075 * .80 * f, -.03 - .80 * f), (-.225 - .075 * .97 * f, -.03 - .97 * f), (.225 + .075 * .97 * f, -.03 - .97 * f), (.225 + .075 * .80 * f, -.03 - .80 * f)], (.96, .90, .76), a); path(c, [(-.22, -.86), (-.17, -.12)], WHITE, a * .35, .03)
+def lease(x, y, w, a=1.0, t=0.0, yrs='9,000 YEARS', sub='LEASE', rot=0.0, pen=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot + .012 * math.sin(t * 3)) as c: h = w * .74; frect(-w / 2, -h / 2, w, h, 5, (.95, .90, .76), a); frect(-w * .54, -h * .56, w * 1.08, h * .10, 12, (.80, .68, .46), a); frect(-w * .54, h * .46, w * 1.08, h * .10, 12, (.80, .68, .46), a); text(sub, 0, -h * .27, w * .15, (.46, .30, .18), a); text(yrs, 0, h * .02, fit(yrs, w * .86, w * .23), (.60, .16, .14), a); circle(w * .34, h * .33, w * .065, (.74, .16, .16), a); path(c, [(-w * .38, h * .34), (-w * .30, h * .22, -w * .26, h * .42, -w * .18, h * .30), (-w * .10, h * .24, -w * .06, h * .40, w * (-.38 + .52 * max(.6, pen)), h * .32)], INK, a, 7)
+def brewery(x, y, w, a=1.0, dusty=True, name='BREWERY', t=0.0):
+    if a <= .01 or P.glow: return
+    c = P.c; frect(x - w * .5, y - w * .52, w, w * .52, 3, (.50, .28, .22), a); path(c, [(x - w * .54, y - w * .52), (x - w * .30, y - w * .74), (x + w * .30, y - w * .74), (x + w * .54, y - w * .52)], (.26, .24, .30), a); frect(x + w * .24, y - w * .98, w * .11, w * .40, 2, (.42, .23, .18), a); [frect(x - w * .43 + w * .23 * i, y - w * .27, w * .13, w * .15, 2, (.12, .12, .16) if dusty else (1, .84, .48), a) for i in (0, 1, 3)]; frect(x + w * .02, y - w * .30, w * .17, w * .30, 60, (.22, .14, .10), a); frect(x - w * .40, y - w * .47, w * .80, w * .13, 4, (.90, .84, .68), a); text(name, x, y - w * .405, fit(name, w * .72, w * .11), INK, a)
+    if dusty: [ln(x - w * .47 + w * .23 * i, y - w * .29, x - w * .27 + w * .23 * i, y - w * .10, (.62, .46, .30), a, 12) for i in (0, 1, 3)]
+    else: [puff(x + w * .295 + 24 * math.sin(t + i), y - w * 1.02 - ((t * 50 + i * 40) % 120), 26 + 6 * i, (.86, .86, .90), a * .6) for i in range(3)]
+def cartwheel(x, y, r, a=1.0, rot=0.0):
+    """heavy ancient plank wheel."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, r) as c: shape_e(0, 0, 1, 1, (.46, .31, .20), a); shape_e(0, 0, .93, .93, (.66, .46, .29), a); [path(c, [(dx, -math.sqrt(.86 - dx * dx)), (dx, math.sqrt(.86 - dx * dx))], (.46, .31, .20), a, .035) for dx in (-.32, .32)]; [path(c, [(-.66, dy), (.66, dy)], (.52, .36, .23), a, .10) for dy in (-.46, .46)]; shape_e(0, 0, .17, .17, (.24, .16, .11), a)
+def pricegun(x, y, w, a=1.0, rot=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w) as c: frectc(c, -.5, -.30, .84, .30, .06, (.92, .74, .20), a); path(c, [(-.40, -.04), (-.20, -.04), (-.28, .46), (-.48, .46)], (.84, .30, .26), a); path(c, [(-.10, 0), (-.16, .20), (-.24, .22)], (.40, .44, .52), a, .06); frectc(c, .32, -.22, .20, .14, .01, WHITE, a); shape_e(-.22, -.34, .16, .16, (.96, .95, .90), a); shape_e(-.22, -.34, .06, .06, (.40, .44, .52), a)
+def noodlebrick(x, y, w, a=1.0, rot=0.0, wet=0.0, t=0.0):
+    """dry block of instant noodles; wet 0-1 = limp and dripping."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w) as c:
+        frectc(c, -.5, -.32, 1.0, .64, .09, (.90, .70, .32) if wet < .5 else (.86, .78, .58), a); [path(c, [(-.46, -.25 + .125 * j), (-.34, -.33 + .125 * j, -.26, -.17 + .125 * j, -.15, -.25 + .125 * j), (-.04, -.33 + .125 * j, .04, -.17 + .125 * j, .15, -.25 + .125 * j), (.26, -.33 + .125 * j, .34, -.17 + .125 * j, .46, -.25 + .125 * j)], (.99, .86, .52) if wet < .5 else (.98, .94, .80), a, .045) for j in range(5)]
+        if wet > 0: [path(c, [(dx, .28), (dx + .03 * math.sin(t * 4 + dx * 9), .44, dx - .03, .52, dx + .02, .62)], (.98, .94, .80), a * wet, .045) for dx in (-.36, -.18, 0, .18, .36)]
+    if wet > 0: [shape_e(x + dx * w, y + w * .66 + ((t * 170 + dx * 400) % 90), 8, 12, (.60, .82, .94), a * wet) for dx in (-.30, .02, .28)]
+def ramenbowl(x, y, w, a=1.0, t=0.0):
+    if a <= .01 or P.glow: return
+    c = P.c; path(c, [(x - w * .5, y - w * .42), (x - w * .46, y - w * .12, x - w * .24, y, x - w * .16, y), (x + w * .16, y), (x + w * .24, y, x + w * .46, y - w * .12, x + w * .5, y - w * .42)], (.84, .24, .22), a); shape_e(x, y - w * .42, w * .5, w * .10, (.94, .92, .86), a); shape_e(x, y - w * .42, w * .44, w * .08, (.90, .62, .28), a); [path(c, [(x + w * dx, y - w * .40), (x + w * (dx + .06), y - w * .48, x + w * (dx + .12), y - w * .36, x + w * (dx + .18), y - w * .43)], (.99, .88, .56), a, w * .022) for dx in (-.36, -.22, -.08, .06, .18)]; shape_e(x + w * .20, y - w * .45, w * .09, w * .055, WHITE, a); shape_e(x + w * .20, y - w * .45, w * .045, w * .03, GOLD, a)
+    [path(c, [(x + dx * w, y - w * .56), (x + (dx - .08) * w + 9 * math.sin(t * 3 + dx * 9), y - w * .70, x + (dx + .08) * w, y - w * .78, x + dx * w + 9 * math.sin(t * 3), y - w * .92)], WHITE, a * .45, w * .03) for dx in (-.16, .06)]; [path(c, [(x + w * .28, y - w * (.44 + .02 * k)), (x + w * .74, y - w * (.86 + .05 * k))], (.60, .36, .20), a, w * .026) for k in (0, 1)]
+def tempura(x, y, w, a=1.0, t=0.0):
+    """wok of bubbling oil with prawns frying, standing on y over a flame."""
+    if a <= .01 or P.glow: return
+    c = P.c; [flame(x + dx * w, y, w * .16, a, t + dx) for dx in (-.16, 0, .16)]; path(c, [(x - w * .5, y - w * .46), (x - w * .40, y - w * .18, x - w * .16, y - w * .14, x, y - w * .14), (x + w * .16, y - w * .14, x + w * .40, y - w * .18, x + w * .5, y - w * .46)], (.20, .22, .27), a); path(c, [(x + w * .48, y - w * .44), (x + w * .84, y - w * .56)], (.50, .32, .20), a, w * .06); shape_e(x, y - w * .46, w * .5, w * .09, (.34, .37, .44), a); shape_e(x, y - w * .46, w * .45, w * .072, (.94, .74, .28), a); [circle(x + w * .38 * math.sin(i * 2.3), y - w * .47 + w * .04 * math.cos(i * 3.1), w * .018 * (1 + math.sin(t * 9 + i)), (1, .94, .66), a) for i in range(12)]
+    for k in (-.22, .02, .24): yy = y - w * .53 + 5 * math.sin(t * 5 + k * 9); path(c, [(x + w * (k - .09), yy + w * .03), (x + w * (k - .06), yy - w * .09, x + w * (k + .06), yy - w * .09, x + w * (k + .09), yy + w * .01)], (.96, .72, .36), a, w * .075); path(c, [(x + w * (k + .09), yy), (x + w * (k + .14), yy - w * .06)], (.92, .36, .28), a, w * .035)
+def shed(x, y, w, a=1.0, lit_=True):
+    if a <= .01 or P.glow: return
+    frect(x - w * .44, y - w * .62, w * .88, w * .62, 2, (.50, .36, .25), a); [ln(x - w * .44 + w * .11 * i, y - w * .62, x - w * .44 + w * .11 * i, y, (.40, .28, .19), a, 5) for i in range(1, 8)]; path(P.c, [(x - w * .54, y - w * .60), (x - w * .30, y - w * .84), (x + w * .54, y - w * .70), (x + w * .54, y - w * .60)], (.44, .46, .52), a); frect(x - w * .32, y - w * .46, w * .30, w * .24, 3, (1, .86, .50) if lit_ else (.18, .20, .26), a); frect(x + w * .10, y - w * .48, w * .24, w * .48, 3, (.32, .22, .15), a)
+def spotlight(x, y, r, a=1.0, sx=None):
+    """theatre beam from above landing at (x, y) with radius r; paint before the figure."""
+    if a <= .01 or P.glow: return
+    c = P.c; sx = x if sx is None else sx; c.new_path(); c.move_to(sx - 26, 300); c.line_to(sx + 26, 300); c.line_to(x + r, y); c.line_to(x - r, y); c.close_path(); rgba((1, .94, .70), a * .28); c.fill(); shape_e(x, y, r, r * .16, (1, .94, .70), a * .5); frect(sx - 46, 262, 92, 50, 12, (.24, .27, .34), a)
+def musicnote(x, y, w, a=1.0, col=GOLD, dbl=True):
+    if a <= .01 or P.glow: return
+    circle(x - w * .3, y + w * .5, w * .22, col, a); ln(x - w * .10, y + w * .5, x - w * .10, y - w * .5, col, a, w * .12)
+    if dbl: circle(x + w * .3, y + w * .4, w * .22, col, a); ln(x + w * .50, y + w * .4, x + w * .50, y - w * .6, col, a, w * .12); ln(x - w * .10, y - w * .5, x + w * .50, y - w * .6, col, a, w * .24)
+def knocks(x, y, w, a=1.0, t=0.0, n=3):
+    """small impact marks round a tapping hand at (x, y)."""
+    if a <= .01 or P.glow: return
+    q = (t * 2.6) % 1; [ln(x + w * (.5 + .3 * q) * math.cos(k), y + w * (.5 + .3 * q) * math.sin(k), x + w * (.8 + .5 * q) * math.cos(k), y + w * (.8 + .5 * q) * math.sin(k), WHITE, a * (1 - q), w * .10) for k in (-2.7, -2.2, -1.57, -.95, -.45)]
+def facetee(x, y, w, a=1.0, col=(.95, .80, .30)):
+    """T-shirt printed with a big smiling singer, centred on (x, y)."""
+    if a <= .01 or P.glow: return
+    tshirt(x, y, w, a, col); r = w * .19; yy = y - w * .33; circle(x, yy, r, (.95, .80, .66), a); P.c.new_path(); P.c.arc(x, yy - r * .10, r * 1.16, math.pi * .92, math.pi * 2.08); P.c.curve_to(x + r * .6, yy - r * .62, x - r * .4, yy - r * .7, x - r * 1.12, yy + r * .16); P.c.close_path(); rgba((.80, .56, .24), a); P.c.fill(); [circle(x + s_ * r * .36, yy + r * .05, r * .11, INK, a) for s_ in (-1, 1)]; path(P.c, [(x - r * .42, yy + r * .42), (x - r * .2, yy + r * .72, x + r * .2, yy + r * .72, x + r * .42, yy + r * .42)], WHITE, a); 
+

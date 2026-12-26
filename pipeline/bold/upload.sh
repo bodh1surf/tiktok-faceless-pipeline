@@ -1,9 +1,15 @@
 #!/bin/bash
-# Usage: pipeline/motiv/upload.sh <video_dir> <dest.mp4>   -> <10 MB 1080p60 Studio copy, voice -15 LUFS / TP <= -3 dB after AAC (13 Dec fix: old chain let m08 hit 0.0 dBTP)
-# VOL=<dB> overrides the 2.0 dB make-up gain when a voice lands outside -15 +-0.5 LUFS (m14: 2.2).
-# MB=30 makes a bigger, un-denoised copy (test T7: is the 10 MB copy too soft?). Default stays under 10 MB.
+# Usage: pipeline/bold/upload.sh <video_dir> <dest.mp4>   -> <10 MB 1080p60 Studio copy, voice -15 LUFS / TP <= -3 dB after AAC
+# The sound is made first and measured; the make-up gain is corrected until it lands within 0.2 of -15 LUFS (26 Dec: m97 and m89 kept missing by 0.1).
+# VOL=<dB> or "vol" in script.json sets the first guess. MB=30 makes a bigger, un-denoised copy (test T7). Default stays under 10 MB.
 set -e
 MB=${MB:-9.4}; VF="-vf hqdn3d=2:2:3:3"; python3 -c "import sys;sys.exit(not $MB>12)" && VF=""
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$1/out.mp4"); KB=$(python3 -c "print(int($MB*8*1024/$DUR-160))")
-ffmpeg -y -v error -i "$1/out.mp4" $VF -c:v libx264 -preset slow -b:v ${KB}k -maxrate $((KB*2))k -bufsize $((KB*2))k -pix_fmt yuv420p -r 60 \
-  -af loudnorm=I=-15:TP=-1:LRA=11,aresample=192000,volume=${VOL:-$(python3 -c "import json,sys;print(json.load(open('$1/script.json')).get('vol',2.0))")}dB,alimiter=limit=${LIM:-0.66}:level=false:attack=5:release=50,aresample=48000,alimiter=limit=${LIM:-0.66}:level=false:attack=5:release=50 -c:a aac -b:a 160k -movflags +faststart "$2"
+V=${VOL:-$(python3 -c "import json;print(json.load(open('$1/script.json')).get('vol',2.0))")}; L=${LIM:-0.66}; A=$(mktemp --suffix=.m4a)
+for try in 1 2 3 4 5; do
+  ffmpeg -y -v error -i "$1/out.mp4" -vn -af "loudnorm=I=-15:TP=-1:LRA=11,aresample=192000,volume=${V}dB,alimiter=limit=$L:level=false:attack=5:release=50,aresample=48000,alimiter=limit=$L:level=false:attack=5:release=50" -c:a aac -b:a 160k "$A"
+  I=$(ffmpeg -nostats -i "$A" -af ebur128 -f null - 2>&1 | grep -oE "I: +-?[0-9.]+" | tail -1 | grep -oE "\-?[0-9.]+$"); echo "sound pass $try: gain $V dB -> $I LUFS"
+  python3 -c "import sys;sys.exit(not abs($I+15)<=.2)" && break
+  V=$(python3 -c "print(round($V+1.4*(-15-($I)),2))")
+done
+ffmpeg -y -v error -i "$1/out.mp4" -i "$A" -map 0:v -map 1:a $VF -c:v libx264 -preset slow -b:v ${KB}k -maxrate $((KB*2))k -bufsize $((KB*2))k -pix_fmt yuv420p -r 60 -c:a copy -movflags +faststart "$2"; rm -f "$A"

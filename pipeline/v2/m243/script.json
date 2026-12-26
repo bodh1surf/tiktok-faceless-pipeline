@@ -1,6 +1,6 @@
 {
  "id": "m243",
- "title": "He sold warming pans to a tropical island",
+ "title": "Every bad idea made this man richer",
  "series": "It Really Happened",
  "part": 40,
  "series_tag": "IT REALLY HAPPENED 40",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "two faced (purc)",
- "caption": "He sold warming pans to a tropical island. Comment the luckiest thing that happened to you. #itreallyhappened #truestory #history #funny #fyp",
- "facts": "Timothy Dexter (Newburyport, Massachusetts merchant): advised to ship bed warmers to the West Indies; they were sold as molasses ladles and made a profit (Wikipedia; Public Domain Review says bed warmers proved vital to molasses refinement); shipped coal to Newcastle, arriving during a miners' strike (both); his book A Pickle for the Knowing Ones has no punctuation, and later editions add a page of punctuation marks to put in 'as they please' (both). Sources: https://en.wikipedia.org/wiki/Timothy_Dexter ; https://publicdomainreview.org/collection/dexter-pickle . 'Rivals hoped to ruin him' is Wikipedia only (says 'reportedly'): keep as 'some hoped'. Fake funeral and death left out. US.",
+ "caption": "He failed upwards every single time. What's the luckiest mistake you've made? #history #truestory #luck #funny #business",
+ "facts": "Timothy Dexter (Newburyport, Massachusetts merchant): advised to ship bed warmers to the West Indies; they were sold as molasses ladles and made a profit (Wikipedia; Public Domain Review says bed warmers proved vital to molasses refinement); shipped coal to Newcastle, arriving during a miners' strike (both); his book A Pickle for the Knowing Ones has no punctuation, and later editions add a page of punctuation marks to put in 'as they please' (both). Sources: https://en.wikipedia.org/wiki/Timothy_Dexter ; https://publicdomainreview.org/collection/dexter-pickle . 'Rivals hoped to ruin him' is Wikipedia only (says 'reportedly'): keep as 'some hoped'. Fake funeral and death left out. US. 'Thay may peper and solt as they please': Public Domain Review. Checked 26 Dec.",
  "lines": [
   {
-   "text": "He sold warming pans to a tropical island.",
-   "caps": "HE SOLD *WARMING*|PANS TO A TROPICAL|ISLAND.",
-   "gap": 0.3,
-   "picture": "frame 0: a stack of copper warming pans on a sunny beach, a merchant cyan YOU, giant ? ring; pop 0.4 s pans, 1.2 s ring"
+   "text": "Every bad idea made this man richer.",
+   "caps": "EVERY BAD IDEA|MADE THIS MAN|*RICHER*.",
+   "gap": 0.3
   },
   {
-   "text": "Timothy Dexter was told to ship bed warmers to the West Indies.",
-   "caps": "TIMOTHY DEXTER WAS|TOLD TO SHIP *BED*|WARMERS TO THE|WEST INDIES.",
-   "gap": 0.3,
-   "picture": "a ship loaded with warming pans"
+   "text": "Timothy Dexter shipped bed warmers to the tropics.",
+   "caps": "TIMOTHY DEXTER|SHIPPED BED|WARMERS TO THE|*TROPICS*.",
+   "gap": 0.3
   },
   {
-   "text": "Some people hoped it would ruin him.",
-   "caps": "SOME PEOPLE HOPED|IT WOULD *RUIN* HIM.",
-   "gap": 0.3,
-   "picture": "two men whispering and grinning"
+   "text": "People there used them as ladles for molasses. He made a profit.",
+   "caps": "PEOPLE THERE USED|THEM AS LADLES|FOR *MOLASSES*.|HE MADE A PROFIT.",
+   "gap": 0.3
   },
   {
-   "text": "But the captain sold them as ladles for making molasses.",
-   "caps": "BUT THE CAPTAIN|SOLD THEM AS|*LADLES* FOR MAKING|MOLASSES.",
-   "gap": 0.3,
-   "picture": "a pan used as a ladle at a molasses vat"
+   "text": "Then he sent coal to Newcastle, a city full of coal.",
+   "caps": "THEN HE SENT COAL|TO NEWCASTLE,|A CITY FULL OF|*COAL*.",
+   "gap": 0.3
   },
   {
-   "text": "He turned a profit, then shipped coal to the city of Newcastle.",
-   "caps": "HE TURNED A|PROFIT,|THEN SHIPPED COAL|TO THE CITY OF|*NEWCASTLE*.",
-   "gap": 0.3,
-   "picture": "a coal ship arriving at a town"
+   "text": "The miners were on strike. It sold for extra.",
+   "caps": "THE MINERS WERE|ON *STRIKE*.|IT SOLD FOR|EXTRA.",
+   "gap": 0.3
   },
   {
-   "text": "The coal landed in the middle of a miners' strike and sold for extra.",
-   "caps": "THE COAL LANDED IN|THE MIDDLE OF A|MINERS' *STRIKE* AND|SOLD FOR EXTRA.",
-   "gap": 0.55,
-   "picture": "a miners' picket sign beside piles of coal",
-   "punch": true
+   "text": "He even wrote a book with no punctuation at all.",
+   "caps": "HE EVEN WROTE A|BOOK WITH NO|PUNCTUATION AT|*ALL*.",
+   "gap": 0.3
   },
   {
-   "text": "Later he wrote a book with no punctuation at all.",
-   "caps": "LATER HE WROTE A|BOOK WITH NO|*PUNCTUATION* AT|ALL.",
-   "gap": 0.3,
-   "picture": "a page of words with no commas"
+   "text": "Readers complained, so he added a whole page of it.",
+   "caps": "READERS|COMPLAINED,|SO HE ADDED A|WHOLE PAGE OF *IT*.",
+   "gap": 0.45
   },
   {
-   "text": "Readers complained, so he added a page of commas to sprinkle wherever they liked.",
-   "caps": "READERS|COMPLAINED,|SO HE ADDED A PAGE|OF COMMAS TO|*SPRINKLE* WHEREVER|THEY LIKED.",
+   "text": "And told them to sprinkle it on, like salt.",
+   "caps": "AND TOLD THEM TO|SPRINKLE IT ON,|LIKE *SALT*.",
    "gap": 0.15,
-   "picture": "a page of full stops and commas, a hand sprinkling them, gold glow"
+   "punch": true
   }
  ]
 }

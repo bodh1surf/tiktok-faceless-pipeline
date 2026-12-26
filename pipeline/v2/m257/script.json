@@ -1,6 +1,6 @@
 {
  "id": "m257",
- "title": "Humans spot lies like flipping coins",
+ "title": "You spot lies about as well as a coin",
  "series": "What People Really Do",
  "part": 30,
  "series_tag": "WHAT PEOPLE REALLY DO 30",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "two faced (purc)",
- "caption": "Humans spot lies like flipping coins. Comment how often you catch a liar. #whatpeoplereallydo #psychology #facts #fyp",
- "facts": "Bond and DePaulo 2006 meta-analysis (Personality and Social Psychology Review): 206 documents, 24,483 judges; average accuracy 54 percent; 47 percent of lies correctly identified, 61 percent of truths correctly identified (abstract, ACLU-hosted PDF). Sources: https://assets.aclu.org/live/uploads/document/foia/2006-Personality-and-Social-Psychology-Review-Accuracy-of-Deception-Judgements.pdf ; https://pubmed.ncbi.nlm.nih.gov/16859438/ (same paper's PubMed record; page body blocked, Researcher: confirm the numbers or find an independent page). Say 'papers' for documents. International.",
+ "caption": "Your gut is barely better than a coin. Who fooled you? #psychology #lies #study #truth #people",
+ "facts": "Bond and DePaulo 2006 meta-analysis (Personality and Social Psychology Review): 206 documents, 24,483 judges; average accuracy 54 percent; 47 percent of lies correctly identified, 61 percent of truths correctly identified (abstract, ACLU-hosted PDF). Sources: https://assets.aclu.org/live/uploads/document/foia/2006-Personality-and-Social-Psychology-Review-Accuracy-of-Deception-Judgements.pdf ; https://pubmed.ncbi.nlm.nih.gov/16859438/ (same paper's PubMed record; page body blocked, Researcher: confirm the numbers or find an independent page). Say 'papers' for documents. International. Experts not superior to nonexperts (d = -.025); accuracy lower for video than for audio or audiovisual: same paper. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Humans spot lies like flipping coins.",
-   "caps": "HUMANS SPOT LIES|LIKE FLIPPING|*COINS*.",
-   "gap": 0.3,
-   "picture": "frame 0: a giant coin flipping above a face, a detective cyan YOU with a magnifier, giant 54, ? ring; pop 0.4 s coin, 1.2 s ring"
+   "text": "You spot lies about as well as a coin.",
+   "caps": "YOU SPOT LIES|ABOUT AS WELL AS|A *COIN*.",
+   "gap": 0.3
   },
   {
-   "text": "Researchers combined two hundred and six papers on spotting lies.",
-   "caps": "RESEARCHERS|*COMBINED* TWO|HUNDRED AND SIX|PAPERS ON SPOTTING|LIES.",
-   "gap": 0.3,
-   "picture": "a tall stack of research papers"
+   "text": "Researchers added up two hundred studies, and twenty-four thousand people.",
+   "caps": "RESEARCHERS ADDED|UP TWO HUNDRED|STUDIES,|AND TWENTY-FOUR|THOUSAND *PEOPLE*.",
+   "gap": 0.3
   },
   {
-   "text": "Those papers covered more than twenty-four thousand people judging.",
-   "caps": "THOSE PAPERS|*COVERED* MORE THAN|TWENTY-FOUR|THOUSAND PEOPLE|JUDGING.",
-   "gap": 0.3,
-   "picture": "a crowd of people pointing at speakers"
+   "text": "A coin would get fifty percent.",
+   "caps": "A COIN WOULD GET|FIFTY *PERCENT*.",
+   "gap": 0.3
   },
   {
-   "text": "Average accuracy was only fifty-four percent.",
-   "caps": "AVERAGE ACCURACY|WAS ONLY|*FIFTY-FOUR*|PERCENT.",
-   "gap": 0.3,
-   "picture": "a gauge stuck near the middle at 54"
+   "text": "People got fifty-four.",
+   "caps": "PEOPLE GOT|FIFTY-*FOUR*.",
+   "gap": 0.3
   },
   {
-   "text": "That is barely above the fifty percent you get from guessing.",
-   "caps": "THAT IS BARELY|ABOVE THE FIFTY|PERCENT YOU GET|FROM *GUESSING*.",
-   "gap": 0.3,
-   "picture": "a coin hovering above a 50 line"
+   "text": "Police officers and judges did no better.",
+   "caps": "POLICE OFFICERS|AND JUDGES DID NO|*BETTER*.",
+   "gap": 0.3
   },
   {
-   "text": "People caught only forty-seven percent of lies.",
-   "caps": "PEOPLE CAUGHT ONLY|*FORTY-SEVEN*|PERCENT OF LIES.",
-   "gap": 0.3,
-   "picture": "a liar with Pinocchio nose escaping, giant 47"
+   "text": "Watching a face with no sound made it even harder.",
+   "caps": "WATCHING A FACE|WITH NO SOUND|MADE IT EVEN|*HARDER*.",
+   "gap": 0.3
   },
   {
-   "text": "But they correctly trusted sixty-one percent of honest people.",
-   "caps": "BUT THEY CORRECTLY|*TRUSTED* SIXTY-ONE|PERCENT OF HONEST|PEOPLE.",
-   "gap": 0.55,
-   "picture": "an honest person getting a thumbs up, giant 61",
-   "punch": true
+   "text": "So stop staring, and start listening.",
+   "caps": "SO STOP STARING,|AND START|*LISTENING*.",
+   "gap": 0.45
   },
   {
-   "text": "Your gut is a worse lie detector than you think.",
-   "caps": "YOUR *GUT* IS A|WORSE LIE DETECTOR|THAN YOU THINK.",
+   "text": "Who fooled you the longest?",
+   "caps": "WHO FOOLED YOU|THE *LONGEST*?",
    "gap": 0.15,
-   "picture": "a gut-feeling gauge pointing to a coin, gold glow"
+   "punch": true
   }
  ]
 }

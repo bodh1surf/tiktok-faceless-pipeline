@@ -1,6 +1,6 @@
 {
  "id": "m247",
- "title": "Italians pay double to sit with their coffee",
+ "title": "In Italy, sitting down can double your bill",
  "series": "The Real Price",
  "part": 18,
  "series_tag": "THE REAL PRICE 18",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "where am i supposed to go? (ridgeclub)",
  "backup": "snowfall (Øneheart & reidenshi)",
- "caption": "Italians pay double to sit with their coffee. Comment standing or sitting. #therealprice #italy #money #coffee #fyp",
- "facts": "Italy: an espresso at the bar (al banco) costs about one euro (Mashed: 'typical 1 euro', sitting often about double; Italy Handbook: 1.00-1.30 euro standing, 2.50-5.00 euro sitting); the table price pays for the chair, waiter's time and cleaning (Italy Handbook); bars must display separate prices for bar and table (Italy Handbook only; Researcher: find a second page). Sources: https://www.mashed.com/2197446/why-coffee-in-italy-more-expensive-sitting-down/ ; https://italyhandbook.com/how-much-should-coffee-cost-at-an-italian-bar/ . Say 'about'. Italy.",
+ "caption": "Same coffee, double the price. Would you sit? #italy #coffee #money #travel #espresso",
+ "facts": "Italy: an espresso at the bar (al banco) costs about one euro (Mashed: 'typical 1 euro', sitting often about double; Italy Handbook: 1.00-1.30 euro standing, 2.50-5.00 euro sitting); the table price pays for the chair, waiter's time and cleaning (Italy Handbook); bars must display separate prices for bar and table (Italy Handbook only; Researcher: find a second page). Sources: https://www.mashed.com/2197446/why-coffee-in-italy-more-expensive-sitting-down/ ; https://italyhandbook.com/how-much-should-coffee-cost-at-an-italian-bar/ . Say 'about'. Italy. The law about posting both prices has one source only: not said. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Italians pay double to sit with their coffee.",
-   "caps": "ITALIANS PAY|*DOUBLE* TO SIT WITH|THEIR COFFEE.",
-   "gap": 0.3,
-   "picture": "frame 0: two identical espresso cups, one at a bar with 1, one at a table with 2, a tourist cyan YOU, ? ring; pop 0.4 s cups, 1.2 s ring"
+   "text": "In Italy, sitting down can double your bill.",
+   "caps": "IN ITALY,|SITTING DOWN CAN|*DOUBLE* YOUR BILL.",
+   "gap": 0.3
   },
   {
-   "text": "Standing at the bar, an espresso costs about one euro.",
-   "caps": "*STANDING* AT THE|BAR,|AN ESPRESSO COSTS|ABOUT ONE EURO.",
-   "gap": 0.3,
-   "picture": "a bar counter, a coin and a small cup"
+   "text": "A coffee at the bar is about one euro.",
+   "caps": "A COFFEE AT THE|BAR IS ABOUT ONE|*EURO*.",
+   "gap": 0.3
   },
   {
-   "text": "Sitting at a table, the same cup often costs double or more.",
-   "caps": "SITTING AT A|*TABLE*,|THE SAME CUP OFTEN|COSTS DOUBLE OR|MORE.",
-   "gap": 0.3,
-   "picture": "the same cup on a table with a bigger price"
+   "text": "Take the same cup to a table, and it can cost twice that.",
+   "caps": "TAKE THE SAME CUP|TO A TABLE,|AND IT CAN COST|*TWICE* THAT.",
+   "gap": 0.3
   },
   {
-   "text": "You are paying for the waiter, the chair, and your time.",
-   "caps": "YOU ARE PAYING FOR|THE *WAITER*,|THE CHAIR,|AND YOUR TIME.",
-   "gap": 0.3,
-   "picture": "a waiter, a chair and a clock"
+   "text": "The coffee didn't change.",
+   "caps": "THE COFFEE DIDN'T|*CHANGE*.",
+   "gap": 0.3
   },
   {
-   "text": "So locals drink it standing, in a few quick sips.",
-   "caps": "SO *LOCALS* DRINK IT|STANDING,|IN A FEW QUICK|SIPS.",
-   "gap": 0.3,
-   "picture": "a local downing an espresso at the bar"
+   "text": "You're paying for the chair, and the waiter.",
+   "caps": "YOU'RE PAYING FOR|THE *CHAIR*,|AND THE WAITER.",
+   "gap": 0.3
   },
   {
-   "text": "Bars must even post both prices on the wall.",
-   "caps": "BARS MUST EVEN|*POST* BOTH PRICES|ON THE WALL.",
-   "gap": 0.55,
-   "picture": "a price board with two columns BAR and TABLE",
-   "punch": true
+   "text": "So the locals drink it standing up.",
+   "caps": "SO THE LOCALS|DRINK IT STANDING|*UP*.",
+   "gap": 0.3
   },
   {
-   "text": "Choose: pay for the coffee, or pay to stay.",
-   "caps": "CHOOSE: PAY FOR|THE COFFEE,|OR PAY TO *STAY*.",
+   "text": "A few quick sips, and they're gone.",
+   "caps": "A FEW QUICK SIPS,|AND THEY'RE *GONE*.",
+   "gap": 0.45
+  },
+  {
+   "text": "Would you stand up, to save a euro?",
+   "caps": "WOULD YOU STAND|UP,|TO SAVE A *EURO*?",
    "gap": 0.15,
-   "picture": "a person choosing between a stool and the door, gold glow"
+   "punch": true
   }
  ]
 }

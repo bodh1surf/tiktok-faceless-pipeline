@@ -1,6 +1,6 @@
 {
  "id": "m253",
- "title": "Arthritis made her trade needles for paint",
+ "title": "She sold her paintings for three dollars",
  "series": "Started Late",
  "part": 15,
  "series_tag": "STARTED LATE 15",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "Arthritis made her trade needles for paint. Comment what changed your plans. #startedlate #grandmamoses #art #inspiration #fyp",
- "facts": "Grandma Moses (Anna Mary Robertson Moses, US): arthritis ended her embroidery and she turned to painting (Wikipedia; Smithsonian Magazine); began painting in earnest at 78 (Wikipedia) / 'in her late 70s' (Smithsonian): say 'late seventies'; more than 1,500 works/canvases (both; Wikipedia says in three decades). Sources: https://en.wikipedia.org/wiki/Grandma_Moses ; https://www.smithsonianmag.com/smithsonian-institution/in-her-70s-grandma-moses-began-painting-lovely-scenes-of-rural-life-then-she-became-an-icon-180987732/ . Wikipedia's sister story and sale prices left out. US.",
+ "caption": "Three dollars then, a million now. What would you start at seventy-eight? #startedlate #art #grandma #nevertoolate #truestory",
+ "facts": "Grandma Moses (Anna Mary Robertson Moses, US): arthritis ended her embroidery and she turned to painting (Wikipedia; Smithsonian Magazine); began painting in earnest at 78 (Wikipedia) / 'in her late 70s' (Smithsonian): say 'late seventies'; more than 1,500 works/canvases (both; Wikipedia says in three decades). Sources: https://en.wikipedia.org/wiki/Grandma_Moses ; https://www.smithsonianmag.com/smithsonian-institution/in-her-70s-grandma-moses-began-painting-lovely-scenes-of-rural-life-then-she-became-an-icon-180987732/ . Wikipedia's sister story and sale prices left out. US. 3 to 5 dollars a painting, Sugaring Off sold for 1.36 million dollars in 2006 (Wikipedia); drugstore window and paintings among the preserves at the fair (Smithsonian). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Arthritis made her trade needles for paint.",
-   "caps": "*ARTHRITIS* MADE HER|TRADE NEEDLES FOR|PAINT.",
-   "gap": 0.3,
-   "picture": "frame 0: an elderly farm wife cyan YOU holding a needle in one hand and a brush in the other, giant ? ring; pop 0.4 s brush, 1.2 s ring"
+   "text": "She sold her paintings for three dollars.",
+   "caps": "SHE SOLD HER|PAINTINGS FOR|THREE *DOLLARS*.",
+   "gap": 0.3
   },
   {
-   "text": "Grandma Moses made embroidered pictures for years.",
-   "caps": "GRANDMA MOSES MADE|*EMBROIDERED*|PICTURES FOR|YEARS.",
-   "gap": 0.3,
-   "picture": "a woman stitching a farm scene"
+   "text": "Grandma Moses was a farmer in her seventies.",
+   "caps": "GRANDMA MOSES WAS|A FARMER IN HER|*SEVENTIES*.",
+   "gap": 0.3
   },
   {
-   "text": "Then her arthritis made stitching too painful.",
-   "caps": "THEN HER ARTHRITIS|MADE STITCHING TOO|*PAINFUL*.",
-   "gap": 0.3,
-   "picture": "a sore hand dropping a needle"
+   "text": "She loved embroidery, until her hands started to hurt.",
+   "caps": "SHE LOVED|EMBROIDERY,|UNTIL HER HANDS|STARTED TO *HURT*.",
+   "gap": 0.3
   },
   {
-   "text": "Painting turned out to be easier on her hands.",
-   "caps": "PAINTING TURNED|OUT TO BE *EASIER*|ON HER HANDS.",
-   "gap": 0.3,
-   "picture": "a hand holding a brush with ease"
+   "text": "So she picked up a brush instead.",
+   "caps": "SO SHE PICKED UP|A *BRUSH* INSTEAD.",
+   "gap": 0.3
   },
   {
-   "text": "She began painting in earnest in her late seventies.",
-   "caps": "SHE BEGAN PAINTING|IN EARNEST IN HER|*LATE* SEVENTIES.",
-   "gap": 0.3,
-   "picture": "a farm scene on a canvas, giant 70s"
+   "text": "At the county fair, she hung her paintings next to her jam.",
+   "caps": "AT THE COUNTY|FAIR,|SHE HUNG HER|PAINTINGS NEXT TO|HER *JAM*.",
+   "gap": 0.3
   },
   {
-   "text": "She went on to make more than fifteen hundred paintings.",
-   "caps": "SHE WENT ON TO|MAKE MORE THAN|*FIFTEEN* HUNDRED|PAINTINGS.",
-   "gap": 0.55,
-   "picture": "a wall of paintings, giant 1500",
-   "punch": true
+   "text": "Then a collector saw some in a drugstore window, and bought every single one.",
+   "caps": "THEN A COLLECTOR|SAW SOME IN A|DRUGSTORE WINDOW,|AND BOUGHT EVERY|SINGLE *ONE*.",
+   "gap": 0.3
   },
   {
-   "text": "Sometimes the thing that stops you points somewhere new.",
-   "caps": "SOMETIMES THE|THING THAT STOPS|YOU *POINTS*|SOMEWHERE NEW.",
+   "text": "She made more than fifteen hundred.",
+   "caps": "SHE MADE MORE|THAN FIFTEEN|*HUNDRED*.",
+   "gap": 0.45
+  },
+  {
+   "text": "And one of them sold for over a million.",
+   "caps": "AND ONE OF THEM|SOLD FOR OVER A|*MILLION*.",
    "gap": 0.15,
-   "picture": "a road sign pointing to a new path, gold glow"
+   "punch": true
   }
  ]
 }

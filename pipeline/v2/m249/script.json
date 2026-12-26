@@ -1,6 +1,6 @@
 {
  "id": "m249",
- "title": "Germans get paid to return empty bottles",
+ "title": "In Germany, people leave money next to the trash",
  "series": "The Real Price",
  "part": 19,
  "series_tag": "THE REAL PRICE 19",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "Germans get paid to return empty bottles. Comment what you would do with the deposits. #therealprice #germany #money #recycling #fyp",
- "facts": "Germany deposit (Pfand): the deposit on disposable containers introduced in 2003 is now 25 cents (Goethe-Institut); reusable glass bottles can be cleaned and refilled up to 50 times (Goethe-Institut); return rate for one-way containers more than 96 percent (DPG, footnote says sources vary 96-99); collectors often earn less than 15 euros a day (Goethe-Institut, one source: leave out numbers). Sources: https://www.goethe.de/ins/id/en/nad/tip/27021598.html ; https://dpg-pfandsystem.de/en/the-one-way-deposit-system/useful-information/notices/a-comparison-of-deposit-systems-in-europe.html . Say 'more than ninety-six percent'. Germany.",
+ "caption": "A tiny rule that quietly helps strangers. Would it work where you live? #germany #kindness #money #recycling #truestory",
+ "facts": "Germany deposit (Pfand): the deposit on disposable containers introduced in 2003 is now 25 cents (Goethe-Institut); reusable glass bottles can be cleaned and refilled up to 50 times (Goethe-Institut); return rate for one-way containers more than 96 percent (DPG, footnote says sources vary 96-99); collectors often earn less than 15 euros a day (Goethe-Institut, one source: leave out numbers). Sources: https://www.goethe.de/ins/id/en/nad/tip/27021598.html ; https://dpg-pfandsystem.de/en/the-one-way-deposit-system/useful-information/notices/a-comparison-of-deposit-systems-in-europe.html . Say 'more than ninety-six percent'. Germany. 'Many people place their deposit bottles next to public trash bins': Goethe-Institut. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Germans get paid to return empty bottles.",
-   "caps": "GERMANS GET *PAID*|TO RETURN EMPTY|BOTTLES.",
-   "gap": 0.3,
-   "picture": "frame 0: a pile of empty bottles with a coin stack, a shopper cyan YOU, giant 25, ? ring; pop 0.4 s bottles, 1.2 s ring"
+   "text": "In Germany, people leave money next to the trash.",
+   "caps": "IN GERMANY,|PEOPLE LEAVE|MONEY NEXT TO THE|*TRASH*.",
+   "gap": 0.3
   },
   {
-   "text": "Every disposable bottle carries a deposit of twenty-five cents.",
-   "caps": "EVERY DISPOSABLE|BOTTLE CARRIES A|DEPOSIT OF|*TWENTY-FIVE* CENTS.",
-   "gap": 0.3,
-   "picture": "a bottle with a 25 cent tag"
+   "text": "An empty plastic bottle is worth twenty-five cents.",
+   "caps": "AN EMPTY PLASTIC|BOTTLE IS WORTH|TWENTY-FIVE|*CENTS*.",
+   "gap": 0.3
   },
   {
-   "text": "You get it back when you return the empty bottle.",
-   "caps": "YOU GET IT BACK|WHEN YOU *RETURN*|THE EMPTY BOTTLE.",
-   "gap": 0.3,
-   "picture": "a hand dropping a bottle and getting a coin"
+   "text": "You take it back to the shop, and a machine pays you.",
+   "caps": "YOU TAKE IT BACK|TO THE SHOP,|AND A MACHINE|*PAYS* YOU.",
+   "gap": 0.3
   },
   {
-   "text": "More than ninety-six percent of them come back.",
-   "caps": "MORE THAN|*NINETY-SIX* PERCENT|OF THEM COME BACK.",
-   "gap": 0.3,
-   "picture": "a bottle crate and a 96 percent gauge"
+   "text": "So almost nobody throws them away.",
+   "caps": "SO ALMOST NOBODY|THROWS THEM *AWAY*.",
+   "gap": 0.3
   },
   {
-   "text": "Some people even collect dropped bottles for extra cash.",
-   "caps": "SOME PEOPLE EVEN|*COLLECT* DROPPED|BOTTLES FOR EXTRA|CASH.",
-   "gap": 0.3,
-   "picture": "a person with a bag picking up bottles in a park"
+   "text": "More than ninety-six percent come back.",
+   "caps": "MORE THAN|NINETY-SIX|PERCENT COME|*BACK*.",
+   "gap": 0.3
   },
   {
-   "text": "Glass bottles can be washed and refilled up to fifty times.",
-   "caps": "GLASS BOTTLES CAN|BE WASHED AND|REFILLED UP TO|*FIFTY* TIMES.",
-   "gap": 0.55,
-   "picture": "a glass bottle circling through a washer and a shelf",
-   "punch": true
+   "text": "And if you can't be bothered, you leave it beside the bin.",
+   "caps": "AND IF YOU CAN'T|BE BOTHERED,|YOU LEAVE IT|*BESIDE* THE BIN.",
+   "gap": 0.3
   },
   {
-   "text": "Your trash is somebody else's pocket money.",
-   "caps": "YOUR TRASH IS|SOMEBODY ELSE'S|*POCKET* MONEY.",
+   "text": "For someone who needs the money more.",
+   "caps": "FOR SOMEONE WHO|NEEDS THE *MONEY*|MORE.",
+   "gap": 0.45
+  },
+  {
+   "text": "What do you throw away, that someone else could use?",
+   "caps": "WHAT DO YOU THROW|AWAY,|THAT SOMEONE ELSE|COULD *USE*?",
    "gap": 0.15,
-   "picture": "coins falling into a pocket, gold glow"
+   "punch": true
   }
  ]
 }

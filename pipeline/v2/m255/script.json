@@ -1,6 +1,6 @@
 {
  "id": "m255",
- "title": "The worst scorers thought they ranked above average",
+ "title": "The worst students thought they did great",
  "series": "What People Really Do",
  "part": 29,
  "series_tag": "WHAT PEOPLE REALLY DO 29",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "The worst scorers thought they ranked above average. Comment where you rank yourself. #whatpeoplereallydo #psychology #facts #fyp",
- "facts": "Kruger and Dunning (Cornell undergraduates; tasks humor, logical reasoning, English grammar): bottom-quartile participants scored at about the 12th percentile but estimated themselves at about the 62nd; top scorers tended to underestimate themselves (Wikipedia Dunning-Kruger effect; Gwern copy of the 1999 paper). Sources: https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect ; https://www.gwern.net/doc/psychology/1999-kruger.pdf . Also PubMed 10626367 (abstract page blocked). Top-quartile figures not checked: keep 'underestimated a little'. US.",
+ "caption": "The best ones doubted themselves. Which one are you? #psychology #confidence #school #study #selfdoubt",
+ "facts": "Kruger and Dunning (Cornell undergraduates; tasks humor, logical reasoning, English grammar): bottom-quartile participants scored at about the 12th percentile but estimated themselves at about the 62nd; top scorers tended to underestimate themselves (Wikipedia Dunning-Kruger effect; Gwern copy of the 1999 paper). Sources: https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect ; https://www.gwern.net/doc/psychology/1999-kruger.pdf . Also PubMed 10626367 (abstract page blocked). Top-quartile figures not checked: keep 'underestimated a little'. US. Some researchers think the effect is partly statistical, so the last line says 'might'. Checked 26 Dec.",
  "lines": [
   {
-   "text": "The worst scorers thought they ranked above average.",
-   "caps": "THE *WORST* SCORERS|THOUGHT THEY|RANKED ABOVE|AVERAGE.",
-   "gap": 0.3,
-   "picture": "frame 0: a test paper with a red 12 and a student cyan YOU holding a trophy, giant ? ring; pop 0.4 s paper, 1.2 s ring"
+   "text": "The worst students thought they did great.",
+   "caps": "THE WORST|STUDENTS THOUGHT|THEY DID *GREAT*.",
+   "gap": 0.3
   },
   {
-   "text": "Two psychologists tested students on logic, grammar, and humor.",
-   "caps": "TWO *PSYCHOLOGISTS*|TESTED STUDENTS ON|LOGIC, GRAMMAR,|AND HUMOR.",
-   "gap": 0.3,
-   "picture": "two researchers with clipboards and a classroom"
+   "text": "Researchers gave them a test, on logic and grammar.",
+   "caps": "RESEARCHERS GAVE|THEM A TEST,|ON LOGIC AND|*GRAMMAR*.",
+   "gap": 0.3
   },
   {
-   "text": "Then they asked each student to rank themselves.",
-   "caps": "THEN THEY ASKED|EACH STUDENT TO|*RANK* THEMSELVES.",
-   "gap": 0.3,
-   "picture": "students pointing to a ladder of ranks"
+   "text": "Then they asked, how do you think you did?",
+   "caps": "THEN THEY ASKED,|HOW DO YOU THINK|YOU *DID*?",
+   "gap": 0.3
   },
   {
-   "text": "The bottom quarter actually scored around the twelfth percentile.",
-   "caps": "THE BOTTOM QUARTER|ACTUALLY SCORED|AROUND THE *TWELFTH*|PERCENTILE.",
-   "gap": 0.3,
-   "picture": "a ladder with a student at 12"
+   "text": "The bottom group really beat about twelve percent of the class.",
+   "caps": "THE BOTTOM GROUP|REALLY BEAT ABOUT|TWELVE PERCENT OF|THE *CLASS*.",
+   "gap": 0.3
   },
   {
-   "text": "But they guessed they were near the sixty-second.",
-   "caps": "BUT THEY GUESSED|THEY WERE NEAR THE|*SIXTY-SECOND*.",
-   "gap": 0.3,
-   "picture": "the same student placing himself at 62"
+   "text": "They guessed sixty-two.",
+   "caps": "THEY GUESSED|SIXTY-*TWO*.",
+   "gap": 0.3
   },
   {
-   "text": "They believed they beat more than half of everyone.",
-   "caps": "THEY BELIEVED THEY|BEAT MORE THAN|*HALF* OF EVERYONE.",
-   "gap": 0.55,
-   "picture": "a crowd with the student on a podium",
-   "punch": true
+   "text": "And the best students? They guessed too low.",
+   "caps": "AND THE BEST|STUDENTS?|THEY GUESSED TOO|*LOW*.",
+   "gap": 0.3
   },
   {
-   "text": "The best scorers actually underestimated themselves a little.",
-   "caps": "THE BEST SCORERS|ACTUALLY|*UNDERESTIMATED*|THEMSELVES A|LITTLE.",
-   "gap": 0.3,
-   "picture": "a top scorer shrugging beside a high bar"
+   "text": "So if you keep worrying you're not good enough,",
+   "caps": "SO IF YOU KEEP|WORRYING YOU'RE|NOT GOOD *ENOUGH*,",
+   "gap": 0.45
   },
   {
-   "text": "A little doubt might mean you know more than you think.",
-   "caps": "A LITTLE *DOUBT*|MIGHT MEAN YOU|KNOW MORE THAN YOU|THINK.",
+   "text": "that might be a pretty good sign.",
+   "caps": "THAT MIGHT BE A|PRETTY GOOD *SIGN*.",
    "gap": 0.15,
-   "picture": "a thoughtful person with a glowing bulb, gold glow"
+   "punch": true
   }
  ]
 }

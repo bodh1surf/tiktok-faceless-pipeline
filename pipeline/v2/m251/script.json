@@ -1,6 +1,6 @@
 {
  "id": "m251",
- "title": "Her first adult novel came in her seventies",
+ "title": "Ten bestsellers, all after seventy",
  "series": "Started Late",
  "part": 14,
  "series_tag": "STARTED LATE 14",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Memory Reboot (VØJ & Narvent)",
- "caption": "Her first adult novel came in her seventies. Comment what you would start now. #startedlate #marywesley #writing #inspiration #fyp",
- "facts": "Mary Wesley (England): first adult novel Jumping the Queue published 1983, aged 70 per Irish Times and 71 per Wikipedia, so say 'in her seventies'; she had written for years but threw most of it away (Irish Times); left without income she sold jewellery and knitted for customers (Irish Times; Wikipedia says she turned to writing to restore her finances); The Camomile Lawn was filmed for TV (Irish Times; Wikipedia lists it, 1984); novels regularly bestsellers (both). Sources: https://www.irishtimes.com/news/writer-who-found-her-voice-late-in-life-1.344360 ; https://en.wikipedia.org/wiki/Mary_Wesley . Husband's death left out. England.",
+ "caption": "She threw her writing away for years. What are you hiding in a drawer? #startedlate #writing #nevertoolate #books #truestory",
+ "facts": "Mary Wesley (England): first adult novel Jumping the Queue published 1983, aged 70 per Irish Times and 71 per Wikipedia, so say 'in her seventies'; she had written for years but threw most of it away (Irish Times); left without income she sold jewellery and knitted for customers (Irish Times; Wikipedia says she turned to writing to restore her finances); The Camomile Lawn was filmed for TV (Irish Times; Wikipedia lists it, 1984); novels regularly bestsellers (both). Sources: https://www.irishtimes.com/news/writer-who-found-her-voice-late-in-life-1.344360 ; https://en.wikipedia.org/wiki/Mary_Wesley . Husband's death left out. England. Ten bestsellers in the last twenty years of her life, three million copies, red lacquer coffin kept as a coffee table: Wikipedia. No confidence in her writing: Irish Times. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Her first adult novel came in her seventies.",
-   "caps": "HER FIRST ADULT|NOVEL CAME IN HER|*SEVENTIES*.",
-   "gap": 0.3,
-   "picture": "frame 0: an elderly woman cyan YOU at a typewriter with a giant 70s, ? ring; pop 0.4 s typewriter, 1.2 s ring"
+   "text": "She wrote ten bestsellers. All after seventy.",
+   "caps": "SHE WROTE TEN|BESTSELLERS.|ALL AFTER|*SEVENTY*.",
+   "gap": 0.3
   },
   {
-   "text": "Mary Wesley had written for years, but threw most of it away.",
-   "caps": "MARY WESLEY HAD|WRITTEN FOR YEARS,|BUT *THREW* MOST OF|IT AWAY.",
-   "gap": 0.3,
-   "picture": "a wastebasket full of crumpled pages"
+   "text": "Before that, Mary Wesley threw most of her writing away.",
+   "caps": "BEFORE THAT,|MARY WESLEY THREW|MOST OF HER|WRITING *AWAY*.",
+   "gap": 0.3
   },
   {
-   "text": "Then money ran short, so she sold her jewellery and knitted for customers.",
-   "caps": "THEN MONEY RAN|SHORT,|SO SHE SOLD HER|*JEWELLERY* AND|KNITTED FOR|CUSTOMERS.",
-   "gap": 0.3,
-   "picture": "a woman knitting beside a jewellery box"
+   "text": "She didn't think it was any good.",
+   "caps": "SHE DIDN'T THINK|IT WAS ANY *GOOD*.",
+   "gap": 0.3
   },
   {
-   "text": "She kept writing, and her novel Jumping the Queue was finally published.",
-   "caps": "SHE KEPT WRITING,|AND HER NOVEL|JUMPING THE QUEUE|WAS FINALLY|*PUBLISHED*.",
-   "gap": 0.3,
-   "picture": "a book with her name on a shop table"
+   "text": "When the money ran out, she sold her jewelry, and knitted for customers.",
+   "caps": "WHEN THE MONEY|RAN OUT,|SHE SOLD HER|*JEWELRY*,|AND KNITTED FOR|CUSTOMERS.",
+   "gap": 0.3
   },
   {
-   "text": "Her next book, The Camomile Lawn, became a television series.",
-   "caps": "HER NEXT BOOK,|THE *CAMOMILE* LAWN,|BECAME A|TELEVISION SERIES.",
-   "gap": 0.3,
-   "picture": "a TV showing a garden lawn"
+   "text": "Then somebody published one novel.",
+   "caps": "THEN SOMEBODY|PUBLISHED ONE|*NOVEL*.",
+   "gap": 0.3
   },
   {
-   "text": "Her novels kept appearing on the bestseller lists.",
-   "caps": "HER NOVELS KEPT|APPEARING ON THE|*BESTSELLER* LISTS.",
-   "gap": 0.55,
-   "picture": "a bestseller chart with her books on top",
-   "punch": true
+   "text": "Then another. Three million copies in all.",
+   "caps": "THEN ANOTHER.|THREE MILLION|COPIES IN *ALL*.",
+   "gap": 0.3
   },
   {
-   "text": "Maybe your best pages are still in a drawer.",
-   "caps": "MAYBE YOUR BEST|PAGES ARE STILL IN|A *DRAWER*.",
+   "text": "She even bought her own coffin early, in shiny red.",
+   "caps": "SHE EVEN BOUGHT|HER OWN COFFIN|EARLY,|IN SHINY *RED*.",
+   "gap": 0.45
+  },
+  {
+   "text": "And used it as a coffee table.",
+   "caps": "AND USED IT AS A|COFFEE *TABLE*.",
    "gap": 0.15,
-   "picture": "a drawer opening with a glowing page, gold glow"
+   "punch": true
   }
  ]
 }

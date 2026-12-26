@@ -1,0 +1,73 @@
+{
+ "id": "m110",
+ "title": "His first film role came at forty-two",
+ "series": "Started Late",
+ "part": 9,
+ "series_tag": "STARTED LATE 9",
+ "hooks": [
+  "His first film role came at forty-two.",
+  "A graphic designer became the villain everyone remembers.",
+  "Alan Rickman started acting at twenty-six.",
+  "He ran a design studio before he acted.",
+  "His first Hollywood film came at forty-two.",
+  "The designer who became Hollywood's villain.",
+  "He waited until forty-two for a movie.",
+  "Alan Rickman's first film was Die Hard.",
+  "He was a designer, then a villain.",
+  "Forty-two was his first film."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "His first film role came at forty-two. Comment what you'd start at forty-two. #startedlate #actor #truestory #neverlate #fyp",
+ "facts": "Alan Rickman (b. 21 Feb 1946, England): studied art and design; after graduating co-founded the graphic design studio Graphiti; applied to RADA at 26 (1972-74); stage work for years (RSC from 1978); Die Hard (1988) was his first Hollywood film, so he was 42 at its release. Sources: https://en.wikipedia.org/wiki/Alan_Rickman ; https://www.biography.com/actors/alan-rickman . Do not mention his death. England/US.",
+ "lines": [
+  {
+   "text": "His first Hollywood role came at forty-two.",
+   "caps": "HIS FIRST|HOLLYWOOD ROLE|CAME AT *FORTY-TWO*.",
+   "gap": 0.3,
+   "picture": "frame 0: a graphic designer's desk with a drafting pen, cyan YOU in a dark villain suit holding a clapperboard, giant 42, ? ring; pop 0.4 s clapperboard, 1.2 s ring"
+  },
+  {
+   "text": "Alan Rickman spent his twenties running a graphic design studio.",
+   "caps": "ALAN RICKMAN SPENT|HIS TWENTIES|RUNNING A GRAPHIC|DESIGN *STUDIO*.",
+   "gap": 0.3,
+   "picture": "a design studio, a drawing board with a poster"
+  },
+  {
+   "text": "At twenty-six, he applied to drama school.",
+   "caps": "AT *TWENTY-SIX*,|HE APPLIED TO|DRAMA SCHOOL.",
+   "gap": 0.3,
+   "picture": "an acceptance letter and a stage curtain"
+  },
+  {
+   "text": "He spent years on stage, mostly in small theaters.",
+   "caps": "HE SPENT YEARS ON|*STAGE*,|MOSTLY IN SMALL|THEATERS.",
+   "gap": 0.3,
+   "picture": "an empty theatre stage with a single spotlight"
+  },
+  {
+   "text": "Then a Hollywood studio cast him as a villain in Die Hard.",
+   "caps": "THEN A HOLLYWOOD|STUDIO CAST HIM AS|A *VILLAIN* IN DIE|HARD.",
+   "gap": 0.3,
+   "picture": "a film poster with a skyscraper and a villain silhouette"
+  },
+  {
+   "text": "It was his first film, and he was forty-two.",
+   "caps": "IT WAS HIS *FIRST*|FILM,|AND HE WAS|FORTY-TWO.",
+   "gap": 0.55,
+   "picture": "a clapperboard reading TAKE 1, a 42 candle cake",
+   "punch": true
+  },
+  {
+   "text": "The designer became the villain everyone remembers.",
+   "caps": "THE DESIGNER|BECAME THE VILLAIN|EVERYONE|*REMEMBERS*.",
+   "gap": 0.15,
+   "picture": "a pen turning into a gold star, gold glow"
+  }
+ ]
+}

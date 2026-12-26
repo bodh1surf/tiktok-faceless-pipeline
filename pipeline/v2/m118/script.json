@@ -1,0 +1,75 @@
+{
+ "id": "m118",
+ "title": "A fly cut airport spills by eighty percent",
+ "series": "What People Really Do",
+ "part": 20,
+ "series_tag": "WHAT PEOPLE REALLY DO 20",
+ "hooks": [
+  "A fly cut airport spills by eighty percent.",
+  "One tiny fly cut spills by eighty percent.",
+  "A sticker fly made men aim better.",
+  "A picture of a fly changed an airport.",
+  "The fly in the urinal cut spills.",
+  "An etched fly cut mess by eighty percent.",
+  "A target made people aim.",
+  "Eighty percent less mess from one tiny fly.",
+  "Schiphol put a fly in the urinal.",
+  "Give people a target and they use it."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "A fly cut airport spills by eighty percent. Comment the smallest fix that worked for you. #whatpeoplereallydo #psychology #nudge #study #fyp",
+ "facts": "Schiphol Airport, Amsterdam (introduced in the early 1990s per Wikipedia): an image of a fly etched into urinals; spillage fell 80% (NPR quotes manager Aad Kieboom; Wikipedia: trials showed 80%); cleaning costs about 8% lower (Wikipedia/Decision Lab only; NPR says 'major savings'). Sources: https://www.npr.org/2009/12/19/121310977/theres-a-fly-in-my-urinal ; https://en.wikipedia.org/wiki/Urinal_target . Say 'about eighty percent'. Netherlands. Idea credit differs (Kieboom vs Jos van Bedaf): do not name anyone.",
+ "lines": [
+  {
+   "text": "A fly cut airport spills by eighty percent.",
+   "caps": "A *FLY* CUT AIRPORT|SPILLS BY EIGHTY|PERCENT.",
+   "gap": 0.3,
+   "picture": "frame 0: a urinal with a tiny black fly etched in the middle, cyan YOU pointing, giant -80%, ? ring; pop 0.4 s fly, 1.2 s ring"
+  },
+  {
+   "text": "It was a tiny image etched into the urinals at Schiphol Airport in Amsterdam.",
+   "caps": "IT WAS A TINY|IMAGE *ETCHED* INTO|THE URINALS AT|SCHIPHOL AIRPORT|IN AMSTERDAM.",
+   "gap": 0.3,
+   "picture": "an airport sign, a urinal with the fly"
+  },
+  {
+   "text": "Men aimed at it, so far less ended up outside.",
+   "caps": "MEN *AIMED* AT IT,|SO FAR LESS ENDED|UP OUTSIDE.",
+   "gap": 0.3,
+   "picture": "an arrow toward the fly, a dry floor"
+  },
+  {
+   "text": "Cleaning costs dropped too.",
+   "caps": "*CLEANING* COSTS|DROPPED TOO.",
+   "gap": 0.3,
+   "picture": "a mop crossed out, a coin"
+  },
+  {
+   "text": "Nobody told them to aim. The fly just gave them a target.",
+   "caps": "NOBODY TOLD THEM|TO AIM.|THE FLY JUST GAVE|THEM A *TARGET*.",
+   "gap": 0.3,
+   "picture": "a bullseye on the fly"
+  },
+  {
+   "text": "Eighty percent less mess, from one tiny fly.",
+   "caps": "*EIGHTY* PERCENT|LESS MESS,|FROM ONE TINY FLY.",
+   "gap": 0.55,
+   "picture": "a counter falling to 20%, a fly",
+   "punch": true
+  },
+  {
+   "text": "Sometimes the best sign is a bug.",
+   "caps": "SOMETIMES THE BEST|SIGN IS A *BUG*.",
+   "gap": 0.15,
+   "picture": "a sign with a fly, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

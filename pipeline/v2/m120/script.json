@@ -1,0 +1,75 @@
+{
+ "id": "m120",
+ "title": "Photos of eyes made people pay nearly triple",
+ "series": "What People Really Do",
+ "part": 21,
+ "series_tag": "WHAT PEOPLE REALLY DO 21",
+ "hooks": [
+  "Photos of eyes made people pay nearly triple.",
+  "A picture of eyes made people pay more.",
+  "Two eyes on a poster made people honest.",
+  "Nobody was watching. They paid anyway.",
+  "The poster of eyes nearly tripled the payments.",
+  "A university coffee room tested honesty.",
+  "Eyes made people pay nearly three times as much.",
+  "A picture of eyes beat a picture of flowers.",
+  "Honesty got cheaper with eyes on the wall.",
+  "A poster made them honest."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "Photos of eyes made people pay nearly triple. Comment if you'd pay with no one watching. #whatpeoplereallydo #psychology #honesty #study #fyp",
+ "facts": "Bateson, Nettle & Roberts (2006), Biology Letters, Newcastle University: honesty box for tea, coffee and milk in a staff common room (about 48 staff); a poster above the price list alternated weekly between flowers and a pair of eyes for 10 weeks; people paid 2.76 times as much per drink in the weeks with eyes ('nearly three times'). Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC1686213 ; https://www.eurekalert.org/news-releases/537441 . UK.",
+ "lines": [
+  {
+   "text": "Photos of eyes made people pay nearly triple.",
+   "caps": "PHOTOS OF *EYES*|MADE PEOPLE PAY|NEARLY TRIPLE.",
+   "gap": 0.3,
+   "picture": "frame 0: a coffee honesty box with a poster of two big eyes above it, cyan YOU holding coins, giant x2.76 (do not say), ? ring; pop 0.4 s poster, 1.2 s ring"
+  },
+  {
+   "text": "A university office had an honesty box for tea and coffee.",
+   "caps": "A UNIVERSITY|OFFICE HAD AN|*HONESTY* BOX FOR|TEA AND COFFEE.",
+   "gap": 0.3,
+   "picture": "a coin box next to a kettle and mugs"
+  },
+  {
+   "text": "Every week, the poster above it switched between flowers and eyes.",
+   "caps": "EVERY WEEK,|THE *POSTER* ABOVE|IT SWITCHED|BETWEEN FLOWERS|AND EYES.",
+   "gap": 0.3,
+   "picture": "a poster of flowers and then a poster of eyes"
+  },
+  {
+   "text": "On eye weeks, people paid nearly three times as much.",
+   "caps": "ON EYE WEEKS,|PEOPLE PAID NEARLY|*THREE* TIMES AS|MUCH.",
+   "gap": 0.3,
+   "picture": "two stacks of coins, the eye stack nearly triple"
+  },
+  {
+   "text": "It was the same people, the same drinks.",
+   "caps": "IT WAS THE SAME|PEOPLE,|THE SAME *DRINKS*.",
+   "gap": 0.3,
+   "picture": "the same mugs and the same coffee jar"
+  },
+  {
+   "text": "Nobody was watching. The picture was enough.",
+   "caps": "NOBODY WAS|WATCHING.|THE *PICTURE* WAS|ENOUGH.",
+   "gap": 0.55,
+   "picture": "a poster of eyes watching a coin box",
+   "punch": true
+  },
+  {
+   "text": "Honesty is cheaper with eyes on you.",
+   "caps": "*HONESTY* IS CHEAPER|WITH EYES ON YOU.",
+   "gap": 0.15,
+   "picture": "a coin dropping into a box, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

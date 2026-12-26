@@ -41,6 +41,11 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (118, "m133-grandma-gatewood", "m133.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE SAID: JUST A WALK", ["2,000 MILES."], "IN SNEAKERS, AT 67"),
  (119, "m135-princess-caraboo", "m135.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NOBODY KNEW HER LANGUAGE", ["MADE UP."], "THE PRINCESS WAS CALLED MARY"),
  (120, "m137-lincolns-beard", "m137.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A LETTER FROM A GIRL OF 11", ["THE BEARD."], "LINCOLN WROTE BACK"),
+ (131, "m139-wine-dyed-red", "m139.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "54 WINE STUDENTS", ["SAME WINE?"], "ONE WAS JUST DYED RED"),
+ (132, "m141-subway-fall", "m141.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A TEST ON THE SUBWAY", ["5 SECONDS."], "OR NEARLY TWO MINUTES"),
+ (133, "m143-rigged-wheel", "m143.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A STRANGE EXPERIMENT", ["IT WAS RIGGED."], "AND IT STILL WORKED"),
+ (134, "m145-lost-in-the-mall", "m145.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THEY REMEMBERED IT", ["NEVER HAPPENED."], "LOST IN THE MALL"),
+ (135, "m147-smoke-filled-room", "m147.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THREE STUDENTS, ONE ROOM", ["NOBODY MOVED."], "THE ROOM FILLED WITH SMOKE"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

@@ -14,12 +14,11 @@ def s2(t):      # smell, write
     classroom(board=''); g = Q.u(t, 2, 'wrote', .3, .2)
     for i, (x, l) in enumerate(((330, 'student'), (840, 'cook'), (1350, 'student2'))): wineglass(x + 150, F - 175, 230, 1, WHITEWINE if i != 1 else REDWINE, .55, t + i); desk(x + 190, F, 300); person(x, F, 540, 'stand', look=l, to='point' if g <= 0 else 'talk', u=.55 + .2 * math.sin(t * 5 + i * 2), mood=0); notebook(x + 285, F - 210, 130, g, seg(t, Q(2, 'wrote') - .2, S(3)), .05) if g > 0 else None
 def s3(t):      # someone dyes it
-    lab(); d = seg(t, Q(3, 'dyed') - .5, Q(3, 'dyed') + .7); wineglass(1080, F, 540, 1, mixcol(WHITEWINE, REDWINE, seg(d, .3, 1)), .5, t, dye=d); p = person(620, F, 590, 'stand', look='engineer', to='point', u=.95, mood=1); drip(1080, 400, t, d)
-    if d > 0: stage_glow(1080, 440, 330, REDWINE, .5 * d)
+    lab(); d = seg(t, Q(3, 'dyed') - .5, Q(3, 'dyed') + .7); stage_glow(850, 470, 330, REDWINE, .6 * d); wineglass(850, F, 410, 1, mixcol(WHITEWINE, REDWINE, seg(d, .3, 1)), .5, t, dye=d); [wineglass(x, F, 410, 1, WHITEWINE, .5, t + x) for x in (1230, 1560)]; drip(850, 440, t, d); person(620, F, 590, 'stand', look='engineer', to='point', u=.95, mood=1)
 def drip(x, y, t, d): frect(x - 18, y - 210, 36, 70, 16, (.80, .30, .32), 1); frect(x - 9, y - 145, 18, 90, 4, (.80, .88, .94), 1); frect(x - 7, y - 110, 14, 52, 3, REDWINE, 1); [circle(x, y - 48 + 130 * q * q, 10, REDWINE, 1) for q in ((t * 2.4) % 1,) if 0 < d < .9]
 def s4(t):      # a nose finds nothing
-    lab(); n = Q.u(t, 4, 'no', .2, .05); wineglass(1330, F, 540, 1, REDWINE, .55, t); bighead(560, 460, 250, 1, None, 1, mood=-1 if n > 0 else 0)
-    [ln(1230 - 420 * q, 430 + 34 * math.sin(q * 16 - t * 5) + 60 * i, 1230 - 420 * q - 34, 430 + 34 * math.sin(q * 16 - .9 - t * 5) + 60 * i, (.92, .70, .78), (1 - n) * .8 * math.sin(math.pi * q), 9) for i in range(2) for q in (j / 12 for j in range(13))]; k, a = Q.pop(t, 4, 'smell'); text('NO SMELL', 1010, 300, 150 * k, GOLD, a, outline=13)
+    lab(); n = Q.u(t, 4, 'no', .2, .05); wineglass(1480, F, 540, 1, REDWINE, .55, t); bighead(400, 460, 250, 1, None, 1, mood=0)
+    [ln(1330 - 560 * q, 430 + 34 * math.sin(q * 16 - t * 5) + 60 * i, 1330 - 560 * q - 34, 430 + 34 * math.sin(q * 16 - .9 - t * 5) + 60 * i, (.92, .70, .78), (1 - n) * .8 * math.sin(math.pi * q), 9) for i in range(2) for q in (j / 12 for j in range(13))]; k, a = Q.pop(t, 4, 'smell'); text('NO SMELL', 1000, 290, 140 * k, GOLD, a, outline=13)
 def s5(t):      # red words come out anyway
     lab(); g = Q.u(t, 5, 'described', .3, .1); person(560, F, 580, 'stand', look='student', to='talk', u=.6 + .3 * math.sin(t * 7), mood=1); wineglass(330, F, 420, 1, REDWINE, .55, t); person(1700, F, 560, 'stand', look='cook', face=-1, to='talk', u=.5 + .3 * math.sin(t * 6), mood=1)
     for i in range(5): q = (t * .42 + i / 5) % 1; (cherries if i % 2 else raspberry)(lerp(760, 1520, q), 440 - 80 * math.sin(math.pi * q) + 14 * math.sin(t * 4 + i), 150, g * min(1, 6 * q * (1 - q)))

@@ -18,9 +18,9 @@ def card(x, y, w, i, t, a=1.0, rot=0.0, fake=False):
         else: [frect(-w * .42 + w * .30 * q, -h * .36, w * .24, h * .22, 3, CARDS[q], a) for q in range(3)]; person(0, h * .06, h * .30, 'stand', look='kid', mood=-1)
         c.restore(); [frect(-w * .38, h * (.13 + .09 * j), w * (.76, .66, .72, .44)[j], h * .035, 3, (.68, .67, .64), a) for j in range(4)]
     c.restore()
-def crowd(t, a=1.0): [person((x + sp * t) % (W + 300) - 150, F, 640, 'walk', look=l, face=1 if sp > 0 else -1, a=a, mood=0) for x, l, sp in ((200, 'boss', 120), (1500, 'woman', -100), (900, 'man', 90), (1800, 'mom', -130))]
+def crowd(t, a=1.0): [person(x + sp * t, F, 640, 'walk', look=l, face=1 if sp > 0 else -1, a=a, mood=0) for x, l, sp in ((230, 'boss', 80), (1450, 'woman', -60), (560, 'man', 50), (1720, 'mom', -80))]
 def s0(t):      # a lost child, then the picture breaks
-    mall(); n = Q.u(t, 0, 'never', .25, .1); crowd(t, .92 * (1 - n)); stage_glow(960, F - 150, 260, GOLD, .5 * (1 - n)); person(960, F + 40, 340, 'stand', look='kid', to='refuse', u=.5 + .25 * math.sin(t * 7), mood=-1); k, a = Q.pop(t, 0, 'never'); stamp('NEVER HAPPENED', 960, 400, 1000, k) if a > 0 else None
+    mall(); n = Q.u(t, 0, 'never', .25, .1); crowd(t, .92 * (1 - n)); stage_glow(960, F - 150, 260, GOLD, .5 * (1 - n)); person(960, F + 40, 340, 'stand', look='kid', to='refuse', u=.5 + .25 * math.sin(t * 7), mood=-1); k, a = Q.pop(t, 0, 'never'); stamp('NEVER HAPPENED', 960, 345, 700, k) if a > 0 else None
 def s1(t):      # four stories
     livingroom(); person(360, F, 580, 'stand', look='student', to='carry', u=.6 + .1 * math.sin(t * 4), mood=1); [card(750 + 300 * i, 500 + 8 * math.sin(t * 3 + i), 260, i, t, eo(seg(t, S(1) + .3 + .35 * i, S(1) + .6 + .35 * i)), .04 * math.sin(t * 2 + i * 2)) for i in range(4)]
 def s2(t):      # three real ones, from the family
@@ -28,12 +28,12 @@ def s2(t):      # three real ones, from the family
 def s3(t):      # the fourth
     m = t > Q(3, 'said') + .1; g = Q.u(t, 3, 'made', .25, .1)
     if not m: livingroom(); person(420, F, 580, 'stand', look='engineer', to='point', u=.75 + .1 * math.sin(t * 5), mood=1); card(1080, 480, 400, 3, t, 1, .03 * math.sin(t * 3)); stamp('FAKE', 1330, 600, 360, 1 + .4 * (1 - g)) if g > 0 else None
-    else: mall(); crowd(t + 3); stage_glow(960, F - 150, 260, GOLD, .5); person(960 + 40 * math.sin(t * 2), F + 40, 340, 'stand', look='kid', to='refuse', u=.5 + .25 * math.sin(t * 7), mood=-1, face=1 if math.sin(t * 2.4) > 0 else -1)
+    else: mall(); crowd(t - S(3) - 2); stage_glow(960, F - 150, 260, GOLD, .5); person(960 + 40 * math.sin(t * 2), F + 40, 340, 'stand', look='kid', to='refuse', u=.5 + .25 * math.sin(t * 7), mood=-1, face=1 if math.sin(t * 2.4) > 0 else -1)
 def s4(t):      # one in four remembers it
-    office(); g = Q.u(t, 4, 'four', .3, .1); r = Q.u(t, 4, 'remembered', .3, .1); [person(x, F, 540, 'stand', look=l, to='cheer' if i == 2 and g > 0 else 'refuse', u=.3 + .1 * math.sin(t * 5 + i), mood=1 if i == 2 and g > 0 else 0) for i, (x, l) in enumerate(((330, 'student'), (680, 'cook'), (1030, 'student2'), (1380, 'woman')))]; stage_glow(1030, 440, 260, GOLD, .7 * g)
-    if r > 0: card(1690, 470, 330 * r, 3, t, r, .04 * math.sin(t * 3)); [circle(1150 + 110 * i, 330 + 20 * i, 14 + 8 * i, WHITE, r) for i in range(3)]
+    office(); g = Q.u(t, 4, 'four', .3, .1); r = Q.u(t, 4, 'remembered', .3, .1); stage_glow(1380, 440, 280, GOLD, .8 * g); [person(x, F, 540, 'stand', look=l, to='think' if i == 3 and g > 0 else 'refuse', u=.3 + .1 * math.sin(t * 5 + i), mood=1 if i == 3 and g > 0 else 0) for i, (x, l) in enumerate(((330, 'student'), (680, 'cook'), (1030, 'student2'), (1380, 'woman')))]
+    if r > 0: card(1720, 500, 300 * r, 3, t, r, .04 * math.sin(t * 3)); [circle(1490 + 42 * i, 280 + 8 * i, 11 + 5 * i, WHITE, r) for i in range(3)]
 def s5(t):      # they throw out a real one
-    livingroom(); g = Q.u(t, 5, 'real', .25, .1); p_ = Q.u(t, 5, 'five', .3, .1); [card(650 + 330 * i, 440 + 8 * math.sin(t * 3 + i), 260, i, t, 1, .03 * math.sin(t * 2 + i)) for i in range(4)]; person(260, F, 580, 'stand', look='cook', to='think' if p_ <= 0 else 'point', u=.7 + .1 * math.sin(t * 5), mood=0); cross(980, 440, 150, g, RED, 1, 32) if g > 0 else None; tick(980, 680, 60, 1, ACC, g, 20) if g > 0 else None; k, a = Q.pop(t, 5, 'five'); text('5 OF 24', 1480, 690, 120 * k, GOLD, a, outline=11)
+    livingroom(); g = Q.u(t, 5, 'real', .25, .1); p_ = Q.u(t, 5, 'five', .3, .1); [card(650 + 330 * i, 440 + 8 * math.sin(t * 3 + i), 260, i, t, 1, .03 * math.sin(t * 2 + i)) for i in range(4)]; person(260, F, 580, 'stand', look='cook', to='think' if p_ <= 0 else 'point', u=.7 + .1 * math.sin(t * 5), mood=0); cross(980, 440, 150, g, RED, 1, 32) if g > 0 else None; text('REAL', 980, 690, 110 * max(.01, g), ACC, g, outline=11); k, a = Q.pop(t, 5, 'five'); text('5 OF 24', 1480, 690, 120 * k, GOLD, a, outline=11)
 def s6(t):      # your oldest one
     bedroom(); o = Q.u(t, 6, 'oldest', .3, .1); person(560, F, 580, 'stand', kind='you', to='think', u=.65 + .1 * math.sin(t * 4)); c = P.c; w = 380; x, y = 1220, 470; frect(x - w * .62, y - w * .56, w * 1.24, w * 1.18, 8, (.95, .94, .90), 1); frect(x - w * .54, y - w * .48, w * 1.08, w * .84, 4, (.50, .62, .66), 1)
     if not P.glow: c.save(); c.rectangle(x - w * .54, y - w * .48, w * 1.08, w * .84); c.clip(); person(x, y + w * .34, w * .72, 'stand', look='kid', to='cheer', u=.5 + .2 * math.sin(t * 5), mood=1, a=1 - .75 * o); c.restore()

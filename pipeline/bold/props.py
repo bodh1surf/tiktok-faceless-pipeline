@@ -766,7 +766,7 @@ def shape_e(x, y, rx, ry, col, a=1.0): c = P.c; c.save(); c.translate(x, y); c.s
 def honey(x, y, w, a=1.0):
     """honey jar with a dipper, centre x, y."""
     if a <= .01 or P.glow: return
-    frect(x - w * .36, y - w * .30, w * .72, w * .76, w * .12, (.93, .62, .14), a); frect(x - w * .39, y - w * .42, w * .78, w * .18, w * .05, (.96, .92, .80), a); frect(x - w * .28, y - w * .02, w * .56, w * .28, 6, (.98, .94, .82), a); text('HONEY', x, y + w * .12, w * .19, (.44, .26, .08), a); ln(x + w * .12, y - w * .42, x + w * .34, y - w * .80, (.62, .42, .24), a, w * .05)
+    frect(x - w * .36, y - w * .30, w * .72, w * .76, w * .12, (.93, .62, .14), a); frect(x - w * .39, y - w * .42, w * .78, w * .18, w * .05, (.96, .92, .80), a); frect(x - w * .28, y - w * .02, w * .56, w * .28, 6, (.98, .94, .82), a); poly([(x + w * .13 * math.cos(q * 1.0472), y + w * .12 + w * .13 * math.sin(q * 1.0472)) for q in range(6)], (.93, .62, .14), a, 3, (.70, .42, .08)); ln(x + w * .12, y - w * .42, x + w * .34, y - w * .80, (.62, .42, .24), a, w * .05)
 def cherries(x, y, w, a=1.0):
     if a <= .01 or P.glow: return
     c = P.c
@@ -779,11 +779,12 @@ def raspberry(x, y, w, a=1.0):
 def fortune(x, y, r, a=1.0, rot=0.0, stop=None, marks=(10, 65)):
     """wheel of fortune, centre x, y, pointer on top. rot turns it; stop = the number under the pointer when it stands still."""
     if a <= .01 or P.glow: return
-    c = P.c; N = 12; cols = ((.86, .30, .30), (.94, .74, .28), (.30, .58, .72), (.40, .66, .46)); nums = [stop if i == 0 and stop is not None else (10, 65, 35, 80, 20, 50, 95, 5, 65, 40, 70, 25)[i] for i in range(N)]
+    c = P.c; N = 8; cols = ((.86, .30, .30), (.94, .74, .28), (.30, .58, .72), (.40, .66, .46)); nums = [stop if i == 0 and stop is not None else (10, 65, 35, 80, 20, 50, 95, 40)[i] for i in range(N)]
     circle(x, y, r * 1.07, (.36, .24, .16), a); [circle(x + r * 1.03 * math.cos(i * .5236 + P.t * .0), y + r * 1.03 * math.sin(i * .5236), r * .026, (1, .92, .60) if (i + int(P.t * 5)) % 2 else (.76, .56, .26), a) for i in range(12)]
     for i in range(N):
         p = rot - math.pi / 2 + (i - .5) * math.tau / N; c.new_path(); c.move_to(x, y); c.arc(x, y, r * .97, p, p + math.tau / N); c.close_path(); rgba(cols[i % 4], a); c.fill_preserve(); rgba((.98, .95, .88), a); c.set_line_width(r * .012); c.stroke()
-        c.save(); c.translate(x, y); c.rotate(p + math.pi / N + math.pi / 2); text(str(nums[i]), 0, -r * .74, r * .22, WHITE, a, outline=r * .030); c.restore()
+        
+        if r > 160: c.save(); c.translate(x, y); c.rotate(p + math.pi / N + math.pi / 2); text(str(nums[i]), 0, -r * .70, r * .36, WHITE, a, outline=r * .036); c.restore()
     circle(x, y, r * .15, (.96, .92, .84), a); circle(x, y, r * .07, (.36, .24, .16), a); poly([(x - r * .11, y - r * 1.20), (x + r * .11, y - r * 1.20), (x, y - r * .93)], RED, a, 6, RED)
 def bighead(x, y, r, a=1.0, inside=None, face=1, col=(.93, .92, .89), mood=0, eyes=1.0):
     """a giant head seen from the side with a window in the skull: inside(cx, cy, r) draws what is in there."""
@@ -824,4 +825,4 @@ def africa(x, y, r, a=1.0, hot=0.0):
 def saletag(x, y, w, old='$65', new='$45', a=1.0, rot=0.0):
     """shop price tag with the old price crossed out, centre x, y."""
     if a <= .01 or P.glow: return
-    c = P.c; h = w * .62; c.save(); c.translate(x, y); c.rotate(rot); poly([(-w * .5, 0), (-w * .32, -h / 2), (w * .5, -h / 2), (w * .5, h / 2), (-w * .32, h / 2)], (.90, .26, .24), a, 14, (.90, .26, .24)); circle(-w * .36, 0, w * .035, (.10, .10, .12), a); text(old, w * .08, -h * .24, w * .19, (1, .84, .82), a); ln(-w * .12, -h * .24, w * .28, -h * .24, WHITE, a, w * .022); text(new, w * .08, h * .17, w * .34, WHITE, a); c.restore()
+    c = P.c; h = w * .62; c.save(); c.translate(x, y); c.rotate(rot); poly([(-w * .5, 0), (-w * .32, -h / 2), (w * .5, -h / 2), (w * .5, h / 2), (-w * .32, h / 2)], (.90, .26, .24), a, 14, (.90, .26, .24)); circle(-w * .36, 0, w * .035, (.10, .10, .12), a); text(old, w * .08, -h * .29, w * .19, (1, .84, .82), a); ln(-w * .12, -h * .29, w * .28, -h * .29, WHITE, a, w * .022); text(new, w * .08, h * .20, w * .30, WHITE, a); c.restore()

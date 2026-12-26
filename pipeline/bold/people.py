@@ -106,7 +106,7 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
     r = math.radians(A[0]); neck = (face * math.sin(r) * SEG['torso'] * h, -math.cos(r) * SEG['torso'] * h)
     sh = (neck[0] * .90, neck[1] * .90); e1 = step(sh, A[2], SEG['ua']); h1 = step(e1, A[3], SEG['fa']); e2 = step(sh, A[4], SEG['ua']); h2 = step(e2, A[5], SEG['fa'])
     rn = math.radians(A[0] + A[1]); head = (neck[0] + face * math.sin(rn) * .115 * h, neck[1] - math.cos(rn) * .115 * h)
-    c = P.c; shadow(x, y, h * .42, a)
+    c = P.c; None if getattr(P, 'noshadow', False) else shadow(x, y, h * .42, a)
     if P.glow and kind != 'you': return mv(h1), mv(h2), mv(head)
     col = SKIN[kind][1 if P.glow else 0]; back = tuple(v * .72 for v in col)
     def limb(pts, w, cc):

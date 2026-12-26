@@ -1,0 +1,73 @@
+{
+ "id": "m159",
+ "title": "He traded a paperclip for a house",
+ "series": "It Really Happened",
+ "part": 18,
+ "series_tag": "IT REALLY HAPPENED 18",
+ "hooks": [
+  "He traded a paperclip for a house.",
+  "One red paperclip became a two story house.",
+  "Fourteen trades turned a paperclip into a house.",
+  "Kyle MacDonald started with a paperclip.",
+  "A paperclip, a fish pen, and a house.",
+  "He bartered his way up from a paperclip.",
+  "The house cost him one red paperclip.",
+  "A paperclip bought him a house.",
+  "He kept trading up until he had a house.",
+  "A year of swaps turned a paperclip into a home."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "He traded a paperclip for a house. Comment what you'd start with. #itreallyhappened #truestory #paperclip #bartering #fyp",
+ "facts": "Kyle MacDonald, then 26, of Montreal: July 2005 offered one red paperclip online (Craigslist) for something bigger; 14 trades in all; the first was a fish-shaped pen; the 14th, about a year and a day after he started (July 2006), was a two-story house in Kipling, Saskatchewan, offered by the town in exchange for a movie role (Wikipedia list of trades: fish pen, doorknob, camp stove, generator, party, snowmobile, trip, box truck, recording contract, a year's rent, an afternoon with Alice Cooper, a snow globe, a movie role, the house). Sources: https://en.wikipedia.org/wiki/One_red_paperclip ; https://abcnews.com/Technology/story?id=2192233 (ABC confirms 26, Montreal, 14 trades, a year and a day, fish pen, Kipling house; the middle items are Wikipedia only). Canada.",
+ "lines": [
+  {
+   "text": "He traded one red paperclip for a house.",
+   "caps": "HE TRADED ONE RED|PAPERCLIP FOR A|*HOUSE*.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny red paperclip glowing in a palm of cyan YOU, giant HOUSE ghost behind it, ? ring; pop 0.4 s clip, 1.2 s house"
+  },
+  {
+   "text": "Kyle MacDonald put a red paperclip online and asked for something bigger.",
+   "caps": "KYLE MACDONALD PUT|A RED *PAPERCLIP*|ONLINE AND ASKED|FOR SOMETHING|BIGGER.",
+   "gap": 0.3,
+   "picture": "a laptop screen with a red paperclip listing"
+  },
+  {
+   "text": "First trade, a pen shaped like a fish. Then a doorknob, then a camp stove.",
+   "caps": "FIRST TRADE,|A PEN SHAPED LIKE|A *FISH*.|THEN A DOORKNOB,|THEN A CAMP STOVE.",
+   "gap": 0.3,
+   "picture": "a fish-shaped pen, a doorknob, a camp stove in a row"
+  },
+  {
+   "text": "Each swap went a little higher. Every person thought they got the better deal.",
+   "caps": "EACH *SWAP* WENT A|LITTLE HIGHER.|EVERY PERSON|THOUGHT THEY GOT|THE BETTER DEAL.",
+   "gap": 0.3,
+   "picture": "two hands swapping objects, a staircase of items rising"
+  },
+  {
+   "text": "The fourteenth trade was a movie role, and a small town in Canada gave him a house for it.",
+   "caps": "THE FOURTEENTH|TRADE WAS A MOVIE|*ROLE*,|AND A SMALL TOWN|IN CANADA GAVE HIM|A HOUSE FOR IT.",
+   "gap": 0.3,
+   "picture": "a movie clapperboard and a house key"
+  },
+  {
+   "text": "Fourteen trades. One year and one day. One house.",
+   "caps": "*FOURTEEN* TRADES.|ONE YEAR AND ONE|DAY.|ONE HOUSE.",
+   "gap": 0.55,
+   "picture": "a calendar page and a small two story house",
+   "punch": true
+  },
+  {
+   "text": "Go check your desk drawer.",
+   "caps": "GO CHECK YOUR DESK|*DRAWER*.",
+   "gap": 0.15,
+   "picture": "an open desk drawer with a single red paperclip, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "m163",
+ "title": "He planted a forest by himself",
+ "series": "It Really Happened",
+ "part": 20,
+ "series_tag": "IT REALLY HAPPENED 20",
+ "hooks": [
+  "He planted a forest by himself.",
+  "One man planted a forest bigger than a city park.",
+  "He planted bamboo on a bare sandbar.",
+  "Jadav Payeng planted a forest for forty years.",
+  "Tigers now live in a forest he planted.",
+  "The Forest Man of India started with bamboo.",
+  "He turned a sandbar into a jungle.",
+  "He planted trees every day for forty years.",
+  "A bare sandbar is now home to tigers.",
+  "He planted a jungle, and tigers moved in."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "He planted a forest by himself. Comment what you'd do for forty years. #itreallyhappened #truestory #india #forest #fyp",
+ "facts": "Jadav Payeng (born 1959, Assam, India): from 1979 planted bamboo on a bare Brahmaputra sandbar and kept planting for nearly four decades; the forest now covers about 1,300 acres (Wikipedia 1,360 acres / 550 ha); Bengal tigers, deer, monkeys, elephants, many birds; nicknamed Forest Man of India; Padma Shri 2015. Sources: https://en.wikipedia.org/wiki/Jadav_Payeng ; https://www.npr.org/sections/parallels/2017/12/26/572421590/hed-take-his-own-life-before-killing-a-tree-meet-india-s-forest-man (NPR: ~1,300 acres, nearly four decades, bamboo first, tigers/deer/monkeys/elephants). Both agree on bamboo, 1979, ~1,300 acres, nearly 40 years. India.",
+ "lines": [
+  {
+   "text": "He planted a forest by himself.",
+   "caps": "HE PLANTED A|*FOREST* BY HIMSELF.",
+   "gap": 0.3,
+   "picture": "frame 0: a bare sandbar, cyan YOU holding one tiny bamboo seedling, giant 1,300 ACRES ghost forest behind, ? ring; pop 0.4 s seedling, 1.2 s ring"
+  },
+  {
+   "text": "Jadav Payeng started with bamboo on a bare sandbar in India.",
+   "caps": "JADAV PAYENG|STARTED WITH|*BAMBOO* ON A BARE|SANDBAR IN INDIA.",
+   "gap": 0.3,
+   "picture": "a sandbar, bamboo shoots in a row"
+  },
+  {
+   "text": "He kept planting for nearly forty years.",
+   "caps": "HE KEPT PLANTING|FOR NEARLY *FORTY*|YEARS.",
+   "gap": 0.3,
+   "picture": "a calendar flipping, a hand with a shovel"
+  },
+  {
+   "text": "Today the forest covers more than thirteen hundred acres.",
+   "caps": "TODAY THE FOREST|COVERS MORE THAN|*THIRTEEN* HUNDRED|ACRES.",
+   "gap": 0.3,
+   "picture": "a green forest map beside a city park outline"
+  },
+  {
+   "text": "Tigers live there. So do deer, monkeys and elephants.",
+   "caps": "*TIGERS* LIVE THERE.|SO DO DEER,|MONKEYS AND|ELEPHANTS.",
+   "gap": 0.3,
+   "picture": "a tiger between trees, elephant silhouette"
+  },
+  {
+   "text": "People call him the Forest Man of India.",
+   "caps": "PEOPLE CALL HIM|THE *FOREST* MAN OF|INDIA.",
+   "gap": 0.55,
+   "picture": "a name banner and a gold medal",
+   "punch": true
+  },
+  {
+   "text": "The tigers moved in without sending a letter.",
+   "caps": "THE TIGERS MOVED|IN WITHOUT SENDING|A *LETTER*.",
+   "gap": 0.15,
+   "picture": "a tiger holding no letter, a mailbox crossed out, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "m169",
+ "title": "People paid more for furniture they built",
+ "series": "What People Really Do",
+ "part": 18,
+ "series_tag": "WHAT PEOPLE REALLY DO 18",
+ "hooks": [
+  "People paid more for furniture they built.",
+  "Building it made people pay sixty-three percent more.",
+  "People overpay for what they assemble.",
+  "The same box cost more when people built it.",
+  "Why you love your crooked shelf.",
+  "A paper crane is worth more when you fold it.",
+  "People paid sixty-three percent more for the same box.",
+  "We love what we build, even if it's crooked.",
+  "The IKEA effect made people pay more.",
+  "Build it yourself and it feels priceless."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "People paid more for furniture they built. Comment the last thing you built. #whatpeoplereallydo #psychology #ikea #study #fyp",
+ "facts": "Norton, Mochon & Ariely, 'The IKEA effect: when labor leads to love' (Harvard/Duke; Journal of Consumer Psychology 2012): Experiment 1A, N=52, IKEA boxes, builders bid mean $0.78 vs non-builders $0.48 for a pre-built box, described in the paper as a 63% premium; Experiment 1B (origami, N=106): builders bid $0.23 for their own crane vs $0.05 for non-builders (about 4-5x). Sources: https://dash.harvard.edu/bitstream/handle/1/12136084/norton%20mochon%20ariely%20third%20round[1].pdf ; https://en.wikipedia.org/wiki/IKEA_effect (63% more for IKEA boxes, origami about five times). Say 'nearly'.",
+ "lines": [
+  {
+   "text": "People paid more for furniture they built themselves.",
+   "caps": "PEOPLE PAID MORE|FOR FURNITURE THEY|*BUILT* THEMSELVES.",
+   "gap": 0.3,
+   "picture": "frame 0: a lopsided flat-pack box shelf, cyan YOU holding an allen key, giant +63%, ? ring; pop 0.4 s shelf, 1.2 s ring"
+  },
+  {
+   "text": "Researchers gave some people an IKEA box to build. Others got an already built box.",
+   "caps": "RESEARCHERS GAVE|SOME PEOPLE AN|*IKEA* BOX TO BUILD.|OTHERS GOT AN|ALREADY BUILT BOX.",
+   "gap": 0.3,
+   "picture": "a flat box with a hex key and one already built box"
+  },
+  {
+   "text": "Then they asked how much each person would pay for it.",
+   "caps": "THEN THEY ASKED|HOW MUCH EACH|PERSON WOULD *PAY*|FOR IT.",
+   "gap": 0.3,
+   "picture": "two paddles with price tags"
+  },
+  {
+   "text": "The builders offered sixty-three percent more.",
+   "caps": "THE BUILDERS|OFFERED|*SIXTY-THREE*|PERCENT MORE.",
+   "gap": 0.55,
+   "picture": "a bar chart, builders taller by 63%",
+   "punch": true
+  },
+  {
+   "text": "The only difference was that they put it together.",
+   "caps": "THE ONLY|*DIFFERENCE* WAS|THAT THEY PUT IT|TOGETHER.",
+   "gap": 0.3,
+   "picture": "two identical boxes, one with a small hammer"
+  },
+  {
+   "text": "Then people folded paper cranes. Builders bid nearly five times what strangers bid for them.",
+   "caps": "THEN PEOPLE FOLDED|PAPER *CRANES*.|BUILDERS BID|NEARLY FIVE TIMES|WHAT STRANGERS BID|FOR THEM.",
+   "gap": 0.3,
+   "picture": "a paper crane on a price tag, 5x arrow"
+  },
+  {
+   "text": "Even a crooked crane feels priceless when it's yours.",
+   "caps": "EVEN A *CROOKED*|CRANE FEELS|PRICELESS WHEN|IT'S YOURS.",
+   "gap": 0.15,
+   "picture": "a bent paper crane with a gold glow"
+  }
+ ]
+}

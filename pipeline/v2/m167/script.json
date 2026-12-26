@@ -1,0 +1,73 @@
+{
+ "id": "m167",
+ "title": "Eight hundred strangers guessed an ox's weight",
+ "series": "What People Really Do",
+ "part": 17,
+ "series_tag": "WHAT PEOPLE REALLY DO 17",
+ "hooks": [
+  "Eight hundred strangers guessed an ox's weight.",
+  "The crowd missed an ox's weight by nine pounds.",
+  "A crowd guessed an ox's weight almost exactly.",
+  "At a fair, eight hundred people guessed one ox.",
+  "The middle guess was nine pounds off.",
+  "A whole crowd beat the experts.",
+  "Galton asked a crowd to guess an ox.",
+  "A crowd guessed within nine pounds.",
+  "The ox weighed eleven ninety-eight pounds.",
+  "An ox, a crowd, and a pencil."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Eight hundred strangers guessed an ox's weight. Comment what you'd guess. #whatpeoplereallydo #psychology #crowd #study #fyp",
+ "facts": "Galton (1907, Nature 'Vox populi'): at the West of England Fat Stock and Poultry Exhibition, Plymouth (1906), visitors paid sixpence for a numbered card to guess the dressed weight of an ox; 800 cards issued, 787 usable (Galton) ; median guess 1,207 lb; actual dressed weight 1,198 lb; the median was 9 lb (about 0.8%) too high. Sources: https://en.wikipedia.org/wiki/Wisdom_of_the_crowd ; https://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1907-vox-populi_1.htm . Say 'about eight hundred'. UK.",
+ "lines": [
+  {
+   "text": "Eight hundred strangers guessed an ox's weight.",
+   "caps": "EIGHT HUNDRED|STRANGERS GUESSED|AN *OX'S* WEIGHT.",
+   "gap": 0.3,
+   "picture": "frame 0: a huge ox at a county fair with a number card on a pole, cyan YOU holding a ticket, giant 800, ? ring; pop 0.4 s ox, 1.2 s ring"
+  },
+  {
+   "text": "Each person wrote a number on a card, and a scientist named Francis Galton collected them.",
+   "caps": "EACH PERSON WROTE|A NUMBER ON A|CARD,|AND A SCIENTIST|NAMED FRANCIS|*GALTON* COLLECTED|THEM.",
+   "gap": 0.3,
+   "picture": "a pile of paper cards and a man with a pencil"
+  },
+  {
+   "text": "Then he took the middle guess. It was twelve hundred seven pounds.",
+   "caps": "THEN HE TOOK THE|*MIDDLE* GUESS.|IT WAS TWELVE|HUNDRED SEVEN|POUNDS.",
+   "gap": 0.3,
+   "picture": "a scale and a number 1207 LB"
+  },
+  {
+   "text": "The ox really weighed eleven hundred ninety-eight pounds.",
+   "caps": "THE OX REALLY|WEIGHED ELEVEN|HUNDRED|*NINETY-EIGHT*|POUNDS.",
+   "gap": 0.3,
+   "picture": "the ox on a scale reading 1198 LB"
+  },
+  {
+   "text": "The crowd missed by nine pounds.",
+   "caps": "THE CROWD MISSED|BY *NINE* POUNDS.",
+   "gap": 0.55,
+   "picture": "a tiny gap between 1207 and 1198, a tick mark",
+   "punch": true
+  },
+  {
+   "text": "He later published it in a journal called Nature.",
+   "caps": "HE LATER PUBLISHED|IT IN A JOURNAL|CALLED *NATURE*.",
+   "gap": 0.3,
+   "picture": "a journal cover"
+  },
+  {
+   "text": "Alone, they were guessing. Together, they were basically a scale.",
+   "caps": "ALONE,|THEY WERE|GUESSING.|TOGETHER,|THEY WERE|BASICALLY A *SCALE*.",
+   "gap": 0.15,
+   "picture": "a crowd silhouette stepping onto a scale, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "m175",
+ "title": "He published his first book at ninety-six",
+ "series": "Started Late",
+ "part": 8,
+ "series_tag": "STARTED LATE 8",
+ "hooks": [
+  "He published his first book at ninety-six.",
+  "Publishers kept rejecting him. He was ninety-three.",
+  "Harry Bernstein finally published at ninety-six.",
+  "He wrote a book at ninety-three.",
+  "A ninety-six-year-old debut author.",
+  "Publishers said no for years.",
+  "His book came out when he was ninety-six.",
+  "He tore up his rejected manuscripts.",
+  "A street split in two became his book.",
+  "He started writing at ninety-three."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "He published his first book at ninety-six. Comment what you'd start at ninety-three. #startedlate #author #truestory #neverlate #fyp",
+ "facts": "Harry Bernstein (born 1910, Stockport, England): worked as a script reader and a trade-magazine editor, wanted to be an author; publishers rejected his work and he destroyed most manuscripts (Inquirer obituary); began The Invisible Wall at 93, a memoir of his childhood in a mill town with a Jewish side and a Christian side of one street; published at 96; later books The Dream and The Golden Willow; foreign editions in several countries (Inquirer). Sources: https://en.wikipedia.org/wiki/Harry_Bernstein ; https://www.inquirer.com/philly/obituaries/20110606_Harry_Bernstein__101__author_at_age_96.html . Do not mention deaths. England/US.",
+ "lines": [
+  {
+   "text": "He published his first book at ninety-six.",
+   "caps": "HE PUBLISHED HIS|FIRST BOOK AT|*NINETY-SIX*.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny old man cyan YOU holding a thick book with a giant 96 on the cover, ? ring; pop 0.4 s book, 1.2 s ring"
+  },
+  {
+   "text": "Harry Bernstein worked on magazines and film scripts, and wanted to be an author.",
+   "caps": "HARRY BERNSTEIN|WORKED ON|*MAGAZINES* AND FILM|SCRIPTS,|AND WANTED TO BE|AN AUTHOR.",
+   "gap": 0.3,
+   "picture": "a stack of scripts and a magazine"
+  },
+  {
+   "text": "Publishers kept rejecting his books, so he tore up most of them.",
+   "caps": "PUBLISHERS KEPT|*REJECTING* HIS|BOOKS,|SO HE TORE UP MOST|OF THEM.",
+   "gap": 0.3,
+   "picture": "torn pages falling, rejection stamps"
+  },
+  {
+   "text": "At ninety-three, he sat down and wrote about his childhood in an English mill town.",
+   "caps": "AT NINETY-THREE,|HE SAT DOWN AND|WROTE ABOUT HIS|*CHILDHOOD* IN AN|ENGLISH MILL TOWN.",
+   "gap": 0.3,
+   "picture": "a typewriter, a row of small brick houses"
+  },
+  {
+   "text": "The book was about a street split between Jewish and Christian families.",
+   "caps": "THE BOOK WAS ABOUT|A *STREET* SPLIT|BETWEEN JEWISH AND|CHRISTIAN|FAMILIES.",
+   "gap": 0.3,
+   "picture": "a street with a line drawn down the middle"
+  },
+  {
+   "text": "It came out when he was ninety-six, and he went on to write more.",
+   "caps": "IT CAME OUT WHEN|HE WAS *NINETY-SIX*,|AND HE WENT ON TO|WRITE MORE.",
+   "gap": 0.55,
+   "picture": "a book on a shelf with a gold ribbon",
+   "punch": true
+  },
+  {
+   "text": "Not bad for a man the publishers had given up on.",
+   "caps": "NOT BAD FOR A MAN|THE *PUBLISHERS* HAD|GIVEN UP ON.",
+   "gap": 0.15,
+   "picture": "a shrugging publisher beside a bestseller sign, gold glow"
+  }
+ ]
+}

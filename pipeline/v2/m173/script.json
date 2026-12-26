@@ -1,0 +1,73 @@
+{
+ "id": "m173",
+ "title": "Square watermelons cost ten thousand yen",
+ "series": "The Real Price",
+ "part": 8,
+ "series_tag": "THE REAL PRICE 8",
+ "hooks": [
+  "Square watermelons cost ten thousand yen.",
+  "Japan sells watermelons you can't eat.",
+  "This watermelon is square and inedible.",
+  "A watermelon that fits in your fridge.",
+  "Why a square watermelon costs ten thousand yen.",
+  "Japan grows square watermelons in boxes.",
+  "A watermelon you can't eat or roll.",
+  "This fruit is picked before it's ripe.",
+  "A square watermelon is a very expensive ornament.",
+  "Japan's watermelon you can't eat."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "Square watermelons cost ten thousand yen. Comment if you'd buy one. #realprice #japan #food #story #fyp",
+ "facts": "Square watermelons (Zentsuji, Kagawa, Japan): grown inside transparent boxes so the fruit takes the cube shape; first designed to fit and stack in a fridge and not roll (Wikipedia: invented 1978); sold around ¥10,000 each (Wikipedia: ¥10,000 in 2001, up to ~$200; Japan Times: about ¥10,000, about $90, ~6 kg, 18 cm cube, seven growers remain); harvested unripe so inedible, sold as ornaments. Sources: https://en.wikipedia.org/wiki/Square_watermelon ; https://japantimes.co.jp/news/2021/06/30/national/inedible-square-watermelon . Both agree: boxes, ~¥10,000, picked unripe, fridge-fit, ornament. Do not say the year.",
+ "lines": [
+  {
+   "text": "Square watermelons cost ten thousand yen.",
+   "caps": "*SQUARE* WATERMELONS|COST TEN THOUSAND|YEN.",
+   "gap": 0.3,
+   "picture": "frame 0: a cube-shaped watermelon on a pedestal in a shop, cyan YOU holding a ¥10,000 note, giant ¥10,000, ? ring; pop 0.4 s melon, 1.2 s ring"
+  },
+  {
+   "text": "They grow inside square plastic cases, so the fruit takes the shape.",
+   "caps": "THEY GROW INSIDE|SQUARE PLASTIC|*CASES*,|SO THE FRUIT TAKES|THE SHAPE.",
+   "gap": 0.3,
+   "picture": "a watermelon vine and a clear square box around the fruit"
+  },
+  {
+   "text": "The idea was a fruit that fits in a refrigerator.",
+   "caps": "THE IDEA WAS A|FRUIT THAT FITS IN|A *REFRIGERATOR*.",
+   "gap": 0.3,
+   "picture": "a fridge with cube melons stacked"
+  },
+  {
+   "text": "The catch is that to keep the shape, they're picked before they ripen.",
+   "caps": "THE *CATCH* IS THAT|TO KEEP THE SHAPE,|THEY'RE PICKED|BEFORE THEY RIPEN.",
+   "gap": 0.3,
+   "picture": "a green unripe cube melon, a clock"
+  },
+  {
+   "text": "So nobody can eat them.",
+   "caps": "SO NOBODY CAN *EAT*|THEM.",
+   "gap": 0.55,
+   "picture": "a fork crossed out, a melon with a red X",
+   "punch": true
+  },
+  {
+   "text": "Shops sell them as ornaments, and buyers pay for the look.",
+   "caps": "SHOPS SELL THEM AS|*ORNAMENTS*,|AND BUYERS PAY FOR|THE LOOK.",
+   "gap": 0.3,
+   "picture": "a melon in a gift box on a shop shelf"
+  },
+  {
+   "text": "It's a watermelon you can't eat or roll.",
+   "caps": "IT'S A WATERMELON|YOU CAN'T EAT OR|*ROLL*.",
+   "gap": 0.15,
+   "picture": "a cube melon that can't roll down a slope, gold glow"
+  }
+ ]
+}

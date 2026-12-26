@@ -1,0 +1,79 @@
+{
+ "id": "m161",
+ "title": "A doctor drank a cup of bacteria",
+ "series": "It Really Happened",
+ "part": 19,
+ "series_tag": "IT REALLY HAPPENED 19",
+ "hooks": [
+  "A doctor drank a cup of bacteria.",
+  "He drank a broth of germs to prove a point.",
+  "Doctors blamed stress. He drank the germs.",
+  "Barry Marshall drank bacteria on purpose.",
+  "He proved ulcers were germs with his own stomach.",
+  "A Nobel Prize started with a broth of germs.",
+  "Nobody believed him, so he drank it.",
+  "He drank a cup of the germs. Day three, he felt sick.",
+  "The doctor who tested a germ on himself.",
+  "He gave himself an ulcer on purpose."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "A doctor drank a cup of bacteria. Comment what you'd do for proof. #itreallyhappened #truestory #science #nobelprize #fyp",
+ "facts": "Barry Marshall (Australian physician): 1984, after failed attempts to infect animals, drank a broth of cultured Helicobacter pylori; about day 3 nausea/bad breath, vomiting days 5-8; endoscopy ~day 8 showed gastritis and the bacterium was cultured; took antibiotics; shared the 2005 Nobel Prize in Physiology or Medicine with Robin Warren; at the time ulcers were blamed on stress. Sources: https://en.wikipedia.org/wiki/Barry_Marshall ; https://www.scientificamerican.com/blog/guest-blog/when-scientists-experiment-on-themselves-h-pylori-and-ulcers/ ; Nobel page https://www.nobelprize.org/prizes/medicine/2005/marshall/facts/ (confirms prize; does not mention drinking). Both sources agree: summer/1984, nausea ~3 days later, then vomiting. Say 'about'. Australia.",
+ "lines": [
+  {
+   "text": "A doctor drank a cup of bacteria.",
+   "caps": "A DOCTOR DRANK A|CUP OF *BACTERIA*.",
+   "gap": 0.3,
+   "picture": "frame 0: a cloudy beaker of broth in the hand of cyan YOU in a white coat, giant GERMS label, ? ring; pop 0.4 s beaker, 1.2 s ring"
+  },
+  {
+   "text": "Barry Marshall said stomach ulcers came from germs. Doctors blamed stress.",
+   "caps": "BARRY MARSHALL|SAID STOMACH|ULCERS CAME FROM|*GERMS*.|DOCTORS BLAMED|STRESS.",
+   "gap": 0.3,
+   "picture": "a stomach icon with a tiny germ, a stressed face crossed out"
+  },
+  {
+   "text": "Nobody believed him, and the animals he tried to infect stayed healthy.",
+   "caps": "NOBODY *BELIEVED*|HIM,|AND THE ANIMALS HE|TRIED TO INFECT|STAYED HEALTHY.",
+   "gap": 0.3,
+   "picture": "a row of doctors shaking heads, a piglet in a cage"
+  },
+  {
+   "text": "So he mixed a broth of the germs and drank it.",
+   "caps": "SO HE MIXED A|*BROTH* OF THE GERMS|AND DRANK IT.",
+   "gap": 0.3,
+   "picture": "a GIANT beaker of broth, a straw, a gulp"
+  },
+  {
+   "text": "About three days later he felt sick. Then he started vomiting.",
+   "caps": "ABOUT THREE DAYS|LATER HE FELT|SICK.|THEN HE STARTED|*VOMITING*.",
+   "gap": 0.3,
+   "picture": "a calendar day three and a green face"
+  },
+  {
+   "text": "A camera showed his stomach was badly inflamed, and the germs were in there.",
+   "caps": "A *CAMERA* SHOWED|HIS STOMACH WAS|BADLY INFLAMED,|AND THE GERMS WERE|IN THERE.",
+   "gap": 0.3,
+   "picture": "an endoscope camera view, a red stomach lining"
+  },
+  {
+   "text": "So he took antibiotics, and years later won the Nobel Prize.",
+   "caps": "SO HE TOOK|ANTIBIOTICS,|AND YEARS LATER|WON THE *NOBEL*|PRIZE.",
+   "gap": 0.55,
+   "picture": "a gold Nobel medal on a ribbon",
+   "punch": true
+  },
+  {
+   "text": "He proved it with his own stomach.",
+   "caps": "HE PROVED IT WITH|HIS OWN *STOMACH*.",
+   "gap": 0.15,
+   "picture": "a stomach with a gold star, a smiling doctor"
+  }
+ ]
+}

@@ -36,6 +36,6 @@ def s7(t):      # 350 people, 44 seats
     street(); dx = nyc(1330, F + 6, 1060, -1); person(dx, F - 40, 360, 'stand', look='driver', face=-1, to='cheer', u=.4 + .2 * abs(math.sin(t * 6)), mood=1); n = int(350 * eo(seg(t, Q(7, 'three') - .2, Q(7, 'fifty') + .2))); f = Q.u(t, 7, 'forty', .3, .1)
     for i, l in enumerate(('girl', 'student', 'mom', 'student2', 'woman', 'friend')): person(lerp(110, 770 - 130 * i, eo(seg(t, S(7) + .1 * i, S(7) + 1.4 + .1 * i))), F + 20, 440, 'run' if t < S(7) + 1.3 else 'push', look=l, mood=1, a=max(.02, seg(t, S(7) + .1 * i, S(7) + .3 + .1 * i)))
     if f <= 0: text(str(max(1, n)), 420, 260, 240, GOLD, 1, outline=16)
-    else: text('44 SEATS', 470, 260, 210 * f, RED, f, outline=15)
+    else: text('44 SEATS', 500, 215, 210 * f, RED, f, outline=15)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): beach(sea=.42); palm(170, F, 520); dx = nyc(520, F + 10, 820); person(dx, F - 30, 290, 'stand', look='driver', to='cheer', u=.4, mood=1)

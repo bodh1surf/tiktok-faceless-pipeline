@@ -213,16 +213,21 @@ def farm(a=1.0, night=0.0):
     return FLOOR
 @place
 def campus(a=1.0, dx=None):
-    """stone college building with arches and a deep doorway at dx; returns the doorway middle."""
-    _wall((.115, .11, .10), a); dx = W * .68 if dx is None else dx; n = 7 if not VERT else 4
+    """old university front: brick wall, tall arched windows with bars, a wooden double door under a stone arch at dx, lanterns, ivy. Returns the doorway middle."""
+    _wall((.20, .115, .095), a); dx = W * .68 if dx is None else dx; n = 7 if not VERT else 4; y0 = TOP - 40
+    if P.glow: return dx
+    for j in range(11):
+        yy = y0 + 20 + j * 42; ln(-40, yy, W + 40, yy, (.15, .085, .07), a, 4)
+        for i in range(17): xx = i * 124 + (62 if j % 2 else 0) - 40; ln(xx, yy, xx, yy + 42, (.15, .085, .07), a, 4)
+    def arch(x, w, h, col, base):
+        c = P.c; c.new_path(); c.move_to(x - w / 2, base); c.line_to(x - w / 2, base - h + w / 2); c.arc(x, base - h + w / 2, w / 2, math.pi, 0); c.line_to(x + w / 2, base); c.close_path(); rgba(col, a); c.fill()
     for i in range(n):
-        x = W * (i + .5) / n
-        if abs(x - dx) < 200: continue
-        _panel(x, TOP + 150, 120, 190, (.30, .24, .13) if i % 3 == 0 else (.07, .09, .12), a, 60, (.30, .28, .24), 10)
-    frect(-40, FLOOR - 118, W + 80, 12, 0, (.26, .24, .21), a)
-    for i in range(14): ln(i * 150 - 20, FLOOR - 105, i * 150 - 20, FLOOR - 5, (.19, .18, .16), a, 5)
-    _panel(dx, FLOOR - 205, 330, 420, (.035, .035, .04), a, 150, (.42, .38, .31), 22); frect(dx - 215, FLOOR - 16, 430, 26, 4, (.42, .38, .31), a); lampglow(dx, FLOOR - 330, 300, a * .7)
-    return dx
+        x = W * (i + .5) / n; on = i % 3 == 0
+        if abs(x - dx) < 230: continue
+        arch(x, 156, 300, (.55, .49, .40), FLOOR - 120); arch(x, 126, 280, (.96, .78, .42) if on else (.12, .16, .22), FLOOR - 126); ln(x, FLOOR - 126, x, FLOOR - 404, (.55, .49, .40), a, 8); [ln(x - 62, FLOOR - 126 - q, x + 62, FLOOR - 126 - q, (.55, .49, .40), a, 7) for q in (75, 150, 215)]; frect(x - 92, FLOOR - 124, 184, 16, 3, (.62, .56, .46), a)
+    arch(dx, 330, 440, (.58, .52, .43), FLOOR); arch(dx, 262, 400, (.40, .25, .14), FLOOR); ln(dx, FLOOR, dx, FLOOR - 398, (.22, .13, .07), a, 8); [frect(dx + q - 40, FLOOR - 250, 80, 110, 6, (.32, .19, .10), a) for q in (-64, 64)]; [frect(dx + q - 40, FLOOR - 115, 80, 90, 6, (.32, .19, .10), a) for q in (-64, 64)]; [circle(dx + q, FLOOR - 128, 9, GOLD, a) for q in (-14, 14)]
+    for q in (-215, 215): lampglow(dx + q, FLOOR - 330, 210, a * .8); frect(dx + q - 14, FLOOR - 350, 28, 42, 4, (1.0, .84, .50), a)
+    frect(dx - 215, FLOOR - 14, 430, 26, 4, (.55, .49, .40), a); return dx
 @place
 def hall(a=1.0, seats=True):
     """stage with a curtain, for talks, prizes and shows."""

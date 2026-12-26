@@ -57,8 +57,8 @@
    "picture": "a gavel, a check for $73M slides across a desk"
   },
   {
-   "text": "A spacecraft engineer made the most famous water gun.",
-   "caps": "A SPACECRAFT|ENGINEER MADE THE|MOST FAMOUS *WATER*|GUN.",
+   "text": "He helped power a spacecraft to Jupiter. He got rich from a water gun.",
+   "caps": "HE HELPED POWER A|SPACECRAFT TO|JUPITER.|HE GOT RICH FROM A|*WATER GUN*.",
    "gap": 0.15,
    "picture": "a Super Soaker crowned with a gold glow above a probe",
    "punch": true

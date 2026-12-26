@@ -1,6 +1,6 @@
 {
  "id": "m111",
- "title": "He fought on for nearly twenty-nine years",
+ "title": "He fought a war for 29 years after it ended",
  "series": "It Really Happened",
  "part": 3,
  "series_tag": "IT REALLY HAPPENED 3",
@@ -23,51 +23,51 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "Can You Hear The Music (Ludwig Göransson)",
- "caption": "He fought on for nearly twenty-nine years after the war ended. Comment what you'd refuse to quit. #story #history #itreallyhappened #loyalty #fyp",
- "facts": "Hiroo Onoda (1922-2014), Japanese soldier on Lubang island, Philippines. Held out 28 years, 6 months, 8 days (10,416 days) after Japan's 1945 surrender; surrendered 10 March 1974; he refused to surrender until his former commanding officer Major Yoshimi Taniguchi flew to Lubang and formally relieved him of duty; Norio Suzuki found him in Feb 1974; he was 51. Source: https://en.wikipedia.org/wiki/Hiroo_Onoda . Say 'nearly twenty-nine years', not 10,416. Researcher to confirm.",
+ "caption": "Hiroo Onoda kept fighting for nearly 29 years after the war ended. Would you have believed the leaflets? #story #history #itreallyhappened #strange #fyp",
+ "facts": "Hiroo Onoda, Lubang island, Philippines. en.wikipedia.org/wiki/Hiroo_Onoda: 'nearly 29 years after the war's end' (28 y 6 m 8 d); Oct 1945 leaflet judged propaganda; 1952 family letters and photos dropped, considered a trick; two of his companions and up to 30 islanders were killed over the years, so the video doesn't praise him; surrendered March 1974 only when Major Yoshimi Taniguchi, by then a bookseller, came and relieved him of duty.",
  "lines": [
   {
-   "text": "He fought on for nearly twenty-nine years.",
-   "caps": "HE *FOUGHT* ON FOR|NEARLY TWENTY-NINE|YEARS.",
+   "text": "He fought a war for nearly twenty-nine years after it ended.",
+   "caps": "HE FOUGHT A WAR|FOR NEARLY|*TWENTY-NINE* YEARS|AFTER IT ENDED.",
    "gap": 0.3,
    "picture": "frame 0: a dense jungle, a lone soldier cyan YOU with a rifle, a giant counter 28 YEARS climbing, ? ring; pop 0.4 s counter, 1.2 s ring"
   },
   {
-   "text": "Hiroo Onoda was a Japanese soldier posted to a small island in the Philippines.",
-   "caps": "HIROO ONODA WAS A|JAPANESE *SOLDIER*|POSTED TO A SMALL|ISLAND IN THE|PHILIPPINES.",
+   "text": "Hiroo Onoda was a Japanese soldier, hiding on a small island in the Philippines.",
+   "caps": "HIROO ONODA WAS|A JAPANESE SOLDIER,|*HIDING* ON A SMALL|ISLAND IN THE|PHILIPPINES.",
    "gap": 0.3,
    "picture": "a jungle island on a map, a soldier salutes"
   },
   {
-   "text": "When the war ended, he stayed. He believed it was still on.",
-   "caps": "WHEN THE WAR|ENDED,|HE *STAYED*.|HE BELIEVED IT WAS|STILL ON.",
+   "text": "Leaflets fell from the sky, saying the war was over. He decided they were a trick.",
+   "caps": "LEAFLETS FELL|FROM THE SKY,|SAYING THE WAR|WAS OVER.|HE DECIDED THEY|WERE A *TRICK*.",
    "gap": 0.3,
    "picture": "a calendar spinning, the soldier holding position in the leaves"
   },
   {
-   "text": "Years passed. He kept watching the trails and refusing to come out.",
-   "caps": "YEARS PASSED.|HE KEPT WATCHING|THE *TRAILS* AND|REFUSING TO COME|OUT.",
+   "text": "His family sent letters and photos. He decided those were a trick too.",
+   "caps": "HIS FAMILY SENT|LETTERS AND|*PHOTOS*.|HE DECIDED THOSE|WERE A TRICK TOO.",
    "gap": 0.3,
    "picture": "jungle trails, a giant clock spinning"
   },
   {
-   "text": "In the end, a traveler found him, and he still would not surrender.",
-   "caps": "IN THE END,|A *TRAVELER* FOUND|HIM,|AND HE STILL WOULD|NOT SURRENDER.",
+   "text": "People on the island died, in a war that was already over.",
+   "caps": "PEOPLE ON THE|ISLAND *DIED*,|IN A WAR THAT WAS|ALREADY OVER.",
    "gap": 0.3,
    "picture": "a young man in the jungle meets the soldier, who shakes his head"
   },
   {
-   "text": "He would only stop for his old commander.",
-   "caps": "HE WOULD ONLY STOP|FOR HIS OLD|*COMMANDER*.",
-   "gap": 0.55,
-   "picture": "a plane lands, an older officer steps out",
-   "punch": true
+   "text": "He would only stop if his old commander ordered it.",
+   "caps": "HE WOULD ONLY STOP|IF HIS OLD|*COMMANDER*|ORDERED IT.",
+   "gap": 0.3,
+   "picture": "a plane lands, an older officer steps out"
   },
   {
-   "text": "The major flew in, relieved him of duty, and he finally stood down. He was fifty-one.",
-   "caps": "THE MAJOR FLEW IN,|RELIEVED HIM OF|DUTY,|AND HE FINALLY|STOOD DOWN.|HE WAS *FIFTY-ONE*.",
+   "text": "So they went and found the commander. He was selling books. He flew in, gave the order, and it was finally over.",
+   "caps": "SO THEY WENT AND|FOUND THE|COMMANDER.|HE WAS SELLING|*BOOKS*.|HE FLEW IN,|GAVE THE ORDER,|AND IT WAS|FINALLY OVER.",
    "gap": 0.15,
-   "picture": "the officer hands him a paper, the soldier lowers his rifle"
+   "picture": "the officer hands him a paper, the soldier lowers his rifle",
+   "punch": true
   }
  ]
 }

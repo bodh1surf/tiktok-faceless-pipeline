@@ -39,8 +39,8 @@
    "picture": "a ranger hat and a forest trail"
   },
   {
-   "text": "The first strike hit him in a fire tower. Another hit his truck on a mountain road.",
-   "caps": "THE FIRST STRIKE|HIT HIM IN A FIRE|*TOWER*.|ANOTHER HIT HIS|TRUCK ON A|MOUNTAIN ROAD.",
+   "text": "The first bolt hit him as he ran from a fire tower. The second found him in his truck.",
+   "caps": "THE FIRST BOLT HIT|HIM AS HE RAN FROM|A FIRE *TOWER*.|THE SECOND FOUND|HIM IN HIS *TRUCK*.",
    "gap": 0.3,
    "picture": "a tower, then a truck, bolts striking each"
   },

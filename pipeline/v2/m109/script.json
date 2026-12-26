@@ -59,15 +59,15 @@
   {
    "text": "He gave away over eight billion dollars and kept two million.",
    "caps": "HE GAVE AWAY OVER|EIGHT BILLION|DOLLARS AND *KEPT*|TWO MILLION.",
-   "gap": 0.55,
-   "picture": "counter shrinks to 2,000,000, the rest flies away as coins",
-   "punch": true
+   "gap": 0.3,
+   "picture": "counter shrinks to 2,000,000, the rest flies away as coins"
   },
   {
    "text": "He only admitted it when a lawsuit was about to expose him.",
    "caps": "HE ONLY ADMITTED|IT WHEN A *LAWSUIT*|WAS ABOUT TO|EXPOSE HIM.",
    "gap": 0.15,
-   "picture": "a newspaper front page with his name appears"
+   "picture": "a newspaper front page with his name appears",
+   "punch": true
   }
  ]
 }

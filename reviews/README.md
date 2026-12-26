@@ -248,3 +248,4 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m131 taylor-barrel | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m131.md |
 | m133 gatewood | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m133.md |
 | m135 caraboo | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m135.md |
+| m137 grace-bedell | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m137.md |

@@ -32,4 +32,4 @@ def s6(t):      # just a kettle
 def s7(t):      # you, between two calm people
     vx, vy = waiting(vent=1640); smoke(vx, vy, t + 5, 1, -1000, 130, 34, 1.3); form(480, t, 'boss'); form(1330, t, 'woman'); chair(900, F); y = Q.u(t, 7, 'you', .3, .1); person(900, F, 540, 'sit', kind='you', to='think', u=.6 + .1 * math.sin(t * 4)); haze(t, .4); k, a = Q.pop(t, 7, 'fool'); text('?', 1110, 340, 250 * k, GOLD, a, outline=15)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): vx, vy = waiting(vent=880); [form(x, 1, l) for x, l in ((330, 'student'), (660, 'cook'))]; smoke(vx, F - 380, 6, 1, -700, 130, 34, 1.3); haze(2, .4)
+def cover(F, T): waiting(vent=3000); [form(x, 1, l) for x, l in ((370, 'student'), (720, 'cook'))]; smoke(1010, F - 600, 6, 1, -900, 60, 34, 1.2); haze(2, .15)

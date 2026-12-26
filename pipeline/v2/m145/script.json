@@ -52,8 +52,8 @@
    "gap": 0.3
   },
   {
-   "text": "Then they heard that one story was fake. Five people picked a real one.",
-   "caps": "THEN THEY HEARD|THAT ONE STORY|WAS FAKE.|FIVE PEOPLE|PICKED A *REAL*|ONE.",
+   "text": "Then they were told that one was fake. Five people blamed a true one.",
+   "caps": "THEN THEY WERE|TOLD THAT ONE WAS|FAKE.|FIVE PEOPLE|BLAMED A *TRUE*|ONE.",
    "gap": 0.45
   },
   {

@@ -23,45 +23,49 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "Can You Hear The Music (Ludwig Göransson)",
- "caption": "Smoke filled the room. Nobody moved. Comment when you waited for someone else to act. #psychology #study #crowd #people #fyp",
- "facts": "Latané & Darley (1968), 'Group inhibition of bystander intervention in emergencies', Journal of Personality and Social Psychology 10(3): 215-221: men were filling in a questionnaire when smoke began pouring through a wall vent; alone, about 75% reported it (24 participants); with two passive confederates, 1 of 10 reported; groups of three real participants: 3 of 8 groups had a reporter (38%), only 3 of 24 individuals reported. Sources: https://www.simplypsychology.org/darley-latane-study.html ; the paper (doi:10.1037/h0026570). Researcher to confirm. Use alone ~75% and passive confederates 1 in 10.",
+ "caption": "Smoke filled the room. Nobody moved. Would you? #psychology #study #bystander #whatpeoplereallydo #fyp",
+ "facts": "Latane and Darley 1968, Group inhibition of bystander intervention in emergencies, JPSP 10(3): alone about 75% of 24 reported the smoke; with two passive confederates 1 of 10; the other nine coughed, rubbed their eyes and waved the smoke away; they said it was probably steam or air conditioning vapour (https://www.simplypsychology.org/darley-latane-study.html ; https://doi.org/10.1037/h0026570 ). Checked 26 Dec.",
  "lines": [
   {
    "text": "Smoke filled the room. Nobody moved.",
-   "caps": "*SMOKE* FILLED THE|ROOM.|NOBODY MOVED.",
-   "gap": 0.3,
-   "picture": "frame 0: a small waiting room, grey smoke pouring from a wall vent, two calm people seated beside a student cyan YOU, ? ring; pop 0.4 s smoke, 1.2 s ring"
+   "caps": "SMOKE FILLED THE|ROOM.|NOBODY *MOVED*.",
+   "gap": 0.3
   },
   {
-   "text": "Students were filling out a questionnaire in a waiting room when smoke began pouring through a vent.",
-   "caps": "STUDENTS WERE|FILLING OUT A|*QUESTIONNAIRE* IN A|WAITING ROOM WHEN|SMOKE BEGAN|POURING THROUGH A|VENT.",
-   "gap": 0.3,
-   "picture": "a student at a desk with a form, the vent starts smoking"
+   "text": "Students were in a waiting room, filling out a form, when smoke came out of the wall.",
+   "caps": "STUDENTS WERE IN|A WAITING ROOM,|FILLING OUT A|FORM,|WHEN SMOKE CAME|OUT OF THE *WALL*.",
+   "gap": 0.3
   },
   {
-   "text": "Alone, about three in four students reported the smoke.",
-   "caps": "*ALONE*,|ABOUT THREE IN|FOUR STUDENTS|REPORTED THE|SMOKE.",
-   "gap": 0.3,
-   "picture": "one student stands and opens the door, a green tick"
+   "text": "When they were alone, three out of four went for help.",
+   "caps": "WHEN THEY WERE|ALONE,|THREE OUT OF FOUR|WENT FOR *HELP*.",
+   "gap": 0.3
   },
   {
-   "text": "But with two actors sitting calmly beside them, only one in ten did.",
-   "caps": "BUT WITH TWO|ACTORS SITTING|*CALMLY* BESIDE|THEM,|ONLY ONE IN TEN|DID.",
-   "gap": 0.3,
-   "picture": "three people sit still in rising smoke, the student looks at the actors"
+   "text": "But some of them sat next to two actors, who just kept writing.",
+   "caps": "BUT SOME OF THEM|SAT NEXT TO TWO|*ACTORS*,|WHO JUST KEPT|WRITING.",
+   "gap": 0.3
   },
   {
-   "text": "Everyone was waiting for someone else to move.",
-   "caps": "EVERYONE WAS|*WAITING* FOR|SOMEONE ELSE TO|MOVE.",
-   "gap": 0.55,
-   "picture": "a row of eyes, each looking at the others",
-   "punch": true
+   "text": "Then only one in ten said anything.",
+   "caps": "THEN ONLY ONE IN|*TEN* SAID|ANYTHING.",
+   "gap": 0.3
   },
   {
-   "text": "Next time the room goes quiet, be the one who moves.",
-   "caps": "NEXT TIME THE ROOM|GOES QUIET,|BE THE ONE WHO|*MOVES*.",
+   "text": "The rest coughed, rubbed their eyes, and waved the smoke away.",
+   "caps": "THE REST COUGHED,|RUBBED THEIR|EYES,|AND *WAVED* THE|SMOKE AWAY.",
+   "gap": 0.3
+  },
+  {
+   "text": "Afterwards, they said it was probably steam.",
+   "caps": "AFTERWARDS,|THEY SAID IT WAS|PROBABLY *STEAM*.",
+   "gap": 0.45
+  },
+  {
+   "text": "How many calm people would it take to fool you?",
+   "caps": "HOW MANY CALM|PEOPLE WOULD IT|TAKE TO FOOL *YOU*?",
    "gap": 0.15,
-   "picture": "a figure stands up in the smoke, a gold glow"
+   "punch": true
   }
  ]
 }

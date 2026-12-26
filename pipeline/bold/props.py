@@ -746,3 +746,79 @@ def steamer(x, y, w, a=1.0, t=0.0, roll=0.0):
         frect(-.20, -.38, .22, .31, .012, G, a); frect(-.23, -.40, .28, .032, .01, K, a); frect(-.155, -.33, .13, .11, .008, (.98, .84, .52), a); frect(.0, -.27, .40, .17, .05, G, a); [frect(.07 + .11 * i, -.272, .016, .174, 0, GOLD, a) for i in range(3)]; frect(.375, -.28, .035, .19, .012, K, a)
         shape([('M', .305, -.26), ('L', .295, -.37), ('L', .272, -.42), ('L', .388, -.42), ('L', .365, -.37), ('L', .355, -.26)], K, a); oval(.13, -.285, .04, .04, GOLD, a); oval(.415, -.225, .022, .028, (1, .92, .62), a); shape([('M', .38, -.09), ('L', .51, -.005), ('L', .36, -.005)], R_, a); frect(-.20, -.10, .60, .035, 0, R_, a)
         for cx, r in ((-.95, .045), (-.83, .045), (-.42, .045), (-.30, .045), (-.12, .068), (.05, .068), (.21, .05), (.32, .05)): oval(cx, -r, r, r, K, a); oval(cx, -r, r * .72, r * .72, R_, a); [ln(cx, -r, cx + r * .7 * math.cos(roll + k * 1.257), -r + r * .7 * math.sin(roll + k * 1.257), K, a, .010) for k in range(5)]
+
+# ---- fifth set, 26 Dec 2026 (m139-m147) ----
+WHITEWINE, REDWINE = (.95, .88, .52), (.62, .10, .20)
+def mixcol(p, q, u): return tuple(lerp(a, b, cl(u)) for a, b in zip(p, q))
+def wineglass(x, y, h, a=1.0, col=WHITEWINE, fill=.6, t=0.0, tilt=0.0, dye=0.0):
+    """wine glass standing on y, h tall; fill 0-1; dye 0-1 = red clouds sinking in."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(tilt); w = h * .23; top, bot = -h, -h * .44
+    def bowl(): c.new_path(); c.move_to(-w * .78, top); c.curve_to(-w * 1.25, -h * .72, -w * 1.0, bot, 0, bot); c.curve_to(w * 1.0, bot, w * 1.25, -h * .72, w * .78, top); c.close_path()
+    ln(0, bot, 0, -h * .03, (.80, .86, .92), a, h * .022); oval(0, -h * .018, w * .80, h * .020, (.80, .86, .92), a); bowl(); rgba((.80, .88, .96), a * .20); c.fill(); c.save(); bowl(); c.clip(); lv = lerp(bot, top, fill)
+    c.new_path(); c.move_to(-w * 1.5, 10); [c.line_to(-w * 1.5 + 3 * w * i / 20, lv + h * .010 * math.sin(i * .7 + t * 4)) for i in range(21)]; c.line_to(w * 1.5, 10); c.close_path(); rgba(col, a); c.fill()
+    if 0 < dye < 1: [oval(w * .5 * math.sin(i * 2.1), lv + (bot - lv) * min(1, dye * 1.4) * (i + 1) / 6, w * (.18 + .5 * dye), h * (.03 + .06 * dye), REDWINE, a * .5) for i in range(6)]
+    c.restore(); bowl(); rgba((.88, .93, .98), a * .9); c.set_line_width(h * .013); c.stroke(); c.new_path(); c.move_to(-w * .72, -h * .90); c.curve_to(-w * .98, -h * .74, -w * .88, -h * .60, -w * .62, -h * .53); rgba((1, 1, 1), a * .55); c.set_line_width(h * .018); c.stroke(); c.restore()
+def lemon(x, y, w, a=1.0, rot=-.3):
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); shape_e(0, 0, w * .42, w * .31, (.97, .84, .24), a); shape_e(w * .42, 0, w * .09, w * .08, (.93, .78, .20), a); shape_e(-w * .42, 0, w * .07, w * .06, (.93, .78, .20), a); shape_e(-w * .10, -w * .12, w * .14, w * .06, (1, .95, .62), a * .8); c.restore()
+def shape_e(x, y, rx, ry, col, a=1.0): c = P.c; c.save(); c.translate(x, y); c.scale(max(rx, .01), max(ry, .01)); c.new_path(); c.arc(0, 0, 1, 0, 7); c.restore(); rgba(col, a); c.fill()
+def honey(x, y, w, a=1.0):
+    """honey jar with a dipper, centre x, y."""
+    if a <= .01 or P.glow: return
+    frect(x - w * .36, y - w * .30, w * .72, w * .76, w * .12, (.93, .62, .14), a); frect(x - w * .39, y - w * .42, w * .78, w * .18, w * .05, (.96, .92, .80), a); frect(x - w * .28, y - w * .02, w * .56, w * .28, 6, (.98, .94, .82), a); text('HONEY', x, y + w * .12, w * .19, (.44, .26, .08), a); ln(x + w * .12, y - w * .42, x + w * .34, y - w * .80, (.62, .42, .24), a, w * .05)
+def cherries(x, y, w, a=1.0):
+    if a <= .01 or P.glow: return
+    c = P.c
+    for q in (-1, 1): c.new_path(); c.move_to(x + q * w * .22, y + w * .10); c.curve_to(x + q * w * .16, y - w * .20, x + w * .02, y - w * .38, x + w * .06, y - w * .50); rgba((.34, .50, .22), a); c.set_line_width(w * .035); c.stroke(); shape_e(x + q * w * .22, y + w * .22, w * .20, w * .19, (.80, .10, .18), a); shape_e(x + q * w * .22 - w * .07, y + w * .15, w * .05, w * .04, (1, .72, .74), a * .9)
+    shape_e(x + w * .22, y - w * .46, w * .16, w * .06, (.36, .60, .28), a)
+def raspberry(x, y, w, a=1.0):
+    if a <= .01 or P.glow: return
+    for r, (n, yy) in enumerate(((3, -.12), (4, .02), (3, .16), (2, .29), (1, .40))): [shape_e(x + (i - (n - 1) / 2) * w * .19, y + yy * w, w * .115, w * .11, (.86 - .05 * ((i + r) % 2), .20, .38), a) for i in range(n)]
+    [shape_e(x + q * w * .13, y - w * .25, w * .11, w * .05, (.36, .60, .28), a) for q in (-1, 0, 1)]
+def fortune(x, y, r, a=1.0, rot=0.0, stop=None, marks=(10, 65)):
+    """wheel of fortune, centre x, y, pointer on top. rot turns it; stop = the number under the pointer when it stands still."""
+    if a <= .01 or P.glow: return
+    c = P.c; N = 12; cols = ((.86, .30, .30), (.94, .74, .28), (.30, .58, .72), (.40, .66, .46)); nums = [stop if i == 0 and stop is not None else (10, 65, 35, 80, 20, 50, 95, 5, 65, 40, 70, 25)[i] for i in range(N)]
+    circle(x, y, r * 1.07, (.36, .24, .16), a); [circle(x + r * 1.03 * math.cos(i * .5236 + P.t * .0), y + r * 1.03 * math.sin(i * .5236), r * .026, (1, .92, .60) if (i + int(P.t * 5)) % 2 else (.76, .56, .26), a) for i in range(12)]
+    for i in range(N):
+        p = rot - math.pi / 2 + (i - .5) * math.tau / N; c.new_path(); c.move_to(x, y); c.arc(x, y, r * .97, p, p + math.tau / N); c.close_path(); rgba(cols[i % 4], a); c.fill_preserve(); rgba((.98, .95, .88), a); c.set_line_width(r * .012); c.stroke()
+        c.save(); c.translate(x, y); c.rotate(p + math.pi / N + math.pi / 2); text(str(nums[i]), 0, -r * .74, r * .22, WHITE, a, outline=r * .030); c.restore()
+    circle(x, y, r * .15, (.96, .92, .84), a); circle(x, y, r * .07, (.36, .24, .16), a); poly([(x - r * .11, y - r * 1.20), (x + r * .11, y - r * 1.20), (x, y - r * .93)], RED, a, 6, RED)
+def bighead(x, y, r, a=1.0, inside=None, face=1, col=(.93, .92, .89), mood=0, eyes=1.0):
+    """a giant head seen from the side with a window in the skull: inside(cx, cy, r) draws what is in there."""
+    if a <= .01 or P.glow: return
+    c = P.c; frect(x - r * .34, y + r * .72, r * .68, r * .8, r * .16, tuple(v * .80 for v in col), a); circle(x, y, r, col, a); c.new_path(); c.move_to(x + face * r * .93, y + r * .16); c.curve_to(x + face * r * 1.20, y + r * .22, x + face * r * 1.20, y + r * .42, x + face * r * .88, y + r * .44); c.close_path(); rgba(tuple(v * .90 for v in col), a); c.fill()
+    for q in (.42, .74): shape_e(x + face * r * q, y + r * .18, r * .062, r * .085 * (.12 if P.t % 3.1 < .12 else 1) * eyes, (.12, .11, .13), a)
+    c.new_path(); c.set_line_width(r * .05); c.set_line_cap(cairo.LINE_CAP_ROUND); rgba((.12, .11, .13), a); yy = y + r * .62; c.move_to(x + face * r * .42, yy); c.curve_to(x + face * r * .50, yy + r * .12 * mood, x + face * r * .62, yy + r * .12 * mood, x + face * r * .70, yy); c.stroke()
+    if inside: circle(x - face * r * .14, y - r * .32, r * .56, (.13, .14, .19), a); inside(x - face * r * .14, y - r * .32, r * .50)
+def cane(x, y, h, a=1.0, rot=0.0):
+    """walking stick, its foot at x, y."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); c.new_path(); c.move_to(0, 0); c.line_to(0, -h * .84); c.curve_to(0, -h * 1.04, h * .22, -h * 1.04, h * .22, -h * .84); rgba((.56, .34, .18), a); c.set_line_width(h * .055); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke(); frect(-h * .035, -h * .05, h * .07, h * .06, 4, (.14, .13, .14), a); c.restore()
+def bagbottle(x, y, h, a=1.0, rot=0.0):
+    """a bottle in a brown paper bag, base at x, y."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); frect(-h * .055, -h, h * .11, h * .36, 6, (.24, .44, .30), a); frect(-h * .07, -h * 1.01, h * .14, h * .06, 4, (.86, .72, .34), a); w = h * .19; c.new_path(); c.move_to(-w, 0); c.line_to(-w * 1.05, -h * .66); [c.line_to(-w * 1.05 + 2.1 * w * i / 6, -h * (.66 + (.05 if i % 2 else 0))) for i in range(1, 7)]; c.line_to(w, 0); c.close_path(); rgba((.70, .54, .36), a); c.fill(); [ln(-w * .5 + w * .5 * i, -h * .55, -w * .4 + w * .45 * i, -h * .1, (.56, .42, .27), a, h * .012) for i in range(3)]; c.restore()
+def smoke(x, y, t, k=1.0, dx=-520, dy=160, n=26, s=1.0):
+    """smoke pouring from x, y and spreading by dx, dy; k 0-1 = how much."""
+    if k <= .01 or P.glow: return
+    for i in range(n): r = random.Random(i); q = (t * .16 + r.random()) % 1; circle(x + dx * q + 70 * math.sin(t + i) * q, y + dy * q * r.uniform(-.6, 1.2) + 16 * math.sin(t * 2 + i), s * (34 + 150 * q), (.74, .76, .78), k * .20 * math.sin(math.pi * min(1, q * 1.15 + .12)))
+def haze(t, k):
+    """the whole room full of smoke, k 0-1."""
+    if k <= .01 or P.glow: return
+    for i in range(20): r = random.Random(i + 50); circle((r.random() * (W + 500) + t * (20 + 30 * r.random())) % (W + 500) - 250, lerp(TOP + 40, FLOOR - 40, r.random()) + 20 * math.sin(t + i), 190 + 90 * r.random(), (.74, .76, .78), k * .13)
+def kettle(x, y, w, a=1.0, t=0.0):
+    """whistling kettle standing on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; [circle(x + w * (.62 + .25 * q), y - w * (.62 + .7 * q), w * (.05 + .13 * q), (.92, .94, .96), a * .7 * (1 - q)) for q in ((t * .8 + i / 6) % 1 for i in range(6))]; poly([(x + w * .30, y - w * .20), (x + w * .60, y - w * .56), (x + w * .68, y - w * .50), (x + w * .42, y - w * .06)], (.72, .26, .24), a, 0, (.72, .26, .24)); c.new_path(); c.move_to(x - w * .42, y); c.curve_to(x - w * .50, y - w * .62, x + w * .50, y - w * .62, x + w * .42, y); c.close_path(); rgba((.84, .32, .28), a); c.fill(); c.new_path(); c.arc(x, y - w * .42, w * .30, math.pi * 1.1, math.pi * 1.9); rgba((.16, .15, .17), a); c.set_line_width(w * .06); c.stroke(); circle(x, y - w * .50, w * .05, (.16, .15, .17), a); frect(x - w * .44, y - w * .06, w * .88, w * .07, 6, (.54, .18, .17), a)
+def africa(x, y, r, a=1.0, hot=0.0):
+    """a globe turned to Africa; hot 0-1 makes the continent glow gold."""
+    if a <= .01 or P.glow: return
+    c = P.c; circle(x, y, r, (.18, .40, .60), a); c.save(); c.new_path(); c.arc(x, y, r, 0, 7); c.clip(); k = lambda p: [(x + r * u, y + r * v) for u, v in p]
+    [poly(k(p), (.34, .54, .40), a, 0, (.34, .54, .40)) for p in (((-.45, -1), (.40, -1), (.34, -.80), (.10, -.72), (-.10, -.66), (-.34, -.72)), ((.52, -.80), (1.1, -.9), (1.1, -.2), (.80, -.16), (.62, -.40)), ((-1.1, -.2), (-.86, -.02), (-.80, .28), (-1.1, .5)))]
+    af = ((-.42, -.52), (-.18, -.62), (.06, -.60), (.10, -.52), (.38, -.52), (.46, -.34), (.56, -.10), (.74, -.10), (.60, .14), (.44, .34), (.42, .54), (.28, .74), (.12, .80), (.02, .56), (-.02, .30), (-.08, .10), (-.26, .06), (-.48, .04), (-.62, -.16), (-.56, -.36)); cc = mixcol((.36, .60, .42), GOLD, hot); poly(k(af), cc, a, 10, cc); c.restore(); shape_e(x - r * .42, y - r * .48, r * .22, r * .13, (1, 1, 1), a * .14)
+def saletag(x, y, w, old='$65', new='$45', a=1.0, rot=0.0):
+    """shop price tag with the old price crossed out, centre x, y."""
+    if a <= .01 or P.glow: return
+    c = P.c; h = w * .62; c.save(); c.translate(x, y); c.rotate(rot); poly([(-w * .5, 0), (-w * .32, -h / 2), (w * .5, -h / 2), (w * .5, h / 2), (-w * .32, h / 2)], (.90, .26, .24), a, 14, (.90, .26, .24)); circle(-w * .36, 0, w * .035, (.10, .10, .12), a); text(old, w * .08, -h * .24, w * .19, (1, .84, .82), a); ln(-w * .12, -h * .24, w * .28, -h * .24, WHITE, a, w * .022); text(new, w * .08, h * .17, w * .34, WHITE, a); c.restore()

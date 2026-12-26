@@ -461,6 +461,26 @@ def trail(a=1.0, u=0.0):
         r = random.Random(i); x = (i * 150 - u * 900 + r.uniform(-30, 30)) % (W + 330) - 150; h = r.uniform(150, 230); col = ((.80, .38, .20), (.88, .62, .24), (.62, .26, .20), (.36, .44, .24))[i % 4]; ln(x, FLOOR, x, FLOOR - h * .6, (.26, .18, .14), a, 14); [circle(x + dx * h, FLOOR - h * dy, h * .24, tuple(v * k for v in col), a) for dx, dy, k in ((-.16, .62, .82), (.17, .66, .9), (0, .84, 1.0))]
     frect(-40, FLOOR - 6, W + 80, H - FLOOR + 46, 0, (.30, .22, .16), a); [oval_((i * 137 - u * 1500) % (W + 120) - 60, FLOOR + 24 + 44 * (i % 4), 26, 8, ((.70, .36, .20), (.80, .58, .26), (.42, .32, .24))[i % 3], a) for i in range(26)]; return FLOOR
 @place
+def mall(a=1.0):
+    """bright shopping mall: two floors of lit shops, an escalator, a fountain light, shiny floor."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .16, .17, .26); g.add_color_stop_rgb(1, .34, .31, .38); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); cols = ((.86, .46, .42), (.40, .62, .80), (.92, .74, .36), (.50, .72, .54), (.72, .52, .78))
+    for i in range(6):
+        x = i * 345 - 60; k = cols[i % 5]; frect(x, FLOOR - 190, 315, 190, 6, tuple(v * .34 for v in k), a); frect(x + 14, FLOOR - 150, 180, 136, 4, tuple(.35 + v * .55 for v in k), a); frect(x + 212, FLOOR - 150, 84, 150, 4, (.14, .13, .18), a); frect(x, FLOOR - 200, 315, 34, 6, k, a)
+        frect(x + 40, y0 + 34, 300, 118, 6, tuple(v * .30 for v in cols[(i + 2) % 5]), a); frect(x + 56, y0 + 58, 268, 82, 4, tuple(.25 + v * .45 for v in cols[(i + 2) % 5]), a)
+    frect(-40, FLOOR - 236, W + 80, 26, 0, (.62, .64, .72), a); [ln(x * 70, FLOOR - 236, x * 70, FLOOR - 290, (.62, .64, .72), a * .7, 5) for x in range(29)]; ln(-40, FLOOR - 290, W + 40, FLOOR - 290, (.74, .76, .84), a, 8)
+    g = cairo.LinearGradient(0, FLOOR, 0, H); g.add_color_stop_rgb(0, .42, .39, .45); g.add_color_stop_rgb(1, .12, .11, .15); c.rectangle(-40, FLOOR, W + 80, H - FLOOR + 40); c.set_source(g); c.fill(); return FLOOR
+@place
+def waiting(a=1.0, smoke=0.0, vent=1500):
+    """plain waiting room: pale green wall, picture, door on the left, a wall vent at x = vent (its middle is y = 400)."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return vent, 400
+    _wall((.20, .27, .26), a); frect(-40, FLOOR - 150, W + 80, 150, 0, (.15, .20, .20), a); ln(-40, FLOOR - 150, W + 40, FLOOR - 150, (.36, .44, .42), a, 7)
+    frect(70, FLOOR - 400, 210, 402, 6, (.44, .33, .24), a); frect(92, FLOOR - 376, 166, 376, 4, (.54, .41, .30), a); circle(236, FLOOR - 190, 11, GOLD, a)
+    frect(vent - 110, 336, 220, 128, 8, (.60, .64, .66), a); [frect(vent - 94, 352 + 26 * i, 188, 13, 4, (.10, .12, .13), a) for i in range(4)]
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.11, .13, .14), a); return vent, 400
+@place
 def pool(a=1.0, tiny=False):
     """Olympic pool hall: stands, flags, blue water with lane ropes from FLOOR - 120 down. tiny = a small hotel pool with palms and loungers. Returns the water line y."""
     y0 = TOP - 40; c = P.c; wy = FLOOR - 110

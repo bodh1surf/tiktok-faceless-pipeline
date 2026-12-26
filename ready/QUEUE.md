@@ -123,4 +123,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 125 | m98 | Owning a mug doubled its price | Wed 13 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/125-m98-mug-doubled-price/POST.md` |
 | 126 | m100 | Passed over at Vogue, she started at forty | Sat 16 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/126-m100-vera-wang-at-forty/POST.md` |
 
-**Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.
+**Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

@@ -11,12 +11,12 @@ def gauge(x, y, r, v, a=1.0, col=WHITE, label=''):
     for i in range(9):
         ang = math.pi * (.85 + 1.3 * i / 8); ln(x + r * .82 * math.cos(ang), y + r * .82 * math.sin(ang), x + r * .95 * math.cos(ang), y + r * .95 * math.sin(ang), WHITE, a, 6)
     ang = math.pi * (.85 + 1.3 * v / 80); ln(x, y, x + r * .8 * math.cos(ang), y + r * .8 * math.sin(ang), col, a, 14); circle(x, y, 18, col, a)
-    text(label, x, y + r * 1.28, r * .36, col, a, outline=8)
+    text(label, x, y + r * .46, r * .30, col, a, outline=8)
 def crash(x, y, w, a=1.0, tilt=0.0):
     car2(x - w * .52, y, w, (.78, .34, .30), a, 1); car2(x + w * .52, y, w, (.30, .52, .78), a, -1)
 def s0(t):
     street(); crash(960, F + 30, 520); k, a = pop(t, .3); k2, a2 = pop(t, .7)
-    with at(560, 380, k): text('34', 560, 380, 240, GREY, a, outline=14)
+    with at(560, 380, k): text('34', 560, 380, 240, (.85, .85, .88), a, outline=14)
     with at(1360, 380, k2): text('41', 1360, 380, 240, GOLD, a2, outline=14)
     person(180, F, 420, 'stand', 'you', to='think', u=.6); ring(960, F - 140, 150, t, 1.2, .7, GOLD)
 def s1(t):
@@ -30,10 +30,10 @@ def s2(t):
     with at(1280, 335, k2): box(1280, 335, 560, 160, WHITE, a2, 7, (.95, .85, .82), 10); text('SMASHED', 1280, 335, 84, RED, a2, outline=0)
     person(640, F, 340, 'stand', look='friend'); person(1280, F, 340, 'stand', look='woman')
 def s3(t):
-    classroom(''); k, a = Q.pop(t, 3, 'thirty'); v = lerp(0, 34, eo(seg(t, S(3) + .3, S(3) + 1.8))); gauge(1150, 520, 260, v, 1, GREY, '34 MPH')
+    classroom(''); k, a = Q.pop(t, 3, 'thirty'); v = lerp(0, 34, eo(seg(t, S(3) + .3, S(3) + 1.8))); gauge(1150, 500, 250, v, 1, (.85, .85, .88), '34 MPH')
     person(480, F, 520, 'stand', look='friend', to='point', u=.7); stage_glow(1150, 520, 400, WHITE, .2)
 def s4(t):
-    classroom(''); k, a = Q.pop(t, 4, 'forty'); v = lerp(34, 41, eo(seg(t, S(4) + .3, S(4) + 1.0))); gauge(1150, 520, 260, v, 1, GOLD, '41 MPH')
+    classroom(''); k, a = Q.pop(t, 4, 'forty'); v = lerp(34, 41, eo(seg(t, S(4) + .3, S(4) + 1.0))); gauge(1150, 500, 250, v, 1, GOLD, '41 MPH')
     person(480, F, 520, 'stand', look='woman', to='point', u=.7); stage_glow(1150, 520, 500, GOLD, .5 * a)
 def s5(t):
     classroom(''); k, a = Q.pop(t, 5, 'glass'); person(400, F, 520, 'stand', 'you', to='think', u=.6)

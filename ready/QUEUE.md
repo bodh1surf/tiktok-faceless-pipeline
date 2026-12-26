@@ -104,7 +104,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 112 | m121 | The slowest Olympic swimmer won | Mon 18 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/112-m121-slowest-swimmer-won/POST.md` |
 | 113 | m123 | A fake captain arrested a mayor | Tue 19 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/113-m123-fake-captain/POST.md` |
 | 114 | m125 | A con man sold the Eiffel Tower | Wed 20 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/114-m125-sold-the-eiffel-tower/POST.md` |
-| 115 | m127 | He shipped himself home in a box | Thu 21 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/115-m127-shipped-himself-home/POST.md` |
+| 115 | m127 | He shipped himself home in a box | Thu 21 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/115-m127-shipped-himself-home/POST.md` |
 | 96 | m84 | Your commute costs six work weeks | Fri 8 Jan 2027 23:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/096-m84-commute-six-weeks/POST.md` |
 | 116 | m129 | At fourteen, she set off around the world | Fri 22 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | IN REVIEW | `ready/116-m129-sailed-alone-at-fourteen/POST.md` |
 | 117 | m131 | She rode a barrel over Niagara at 63 | Sat 23 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/117-m131-barrel-over-niagara/POST.md` |

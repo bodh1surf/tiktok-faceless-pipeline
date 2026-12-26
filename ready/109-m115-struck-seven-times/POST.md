@@ -1,5 +1,5 @@
 # POST m115: A ranger was struck by lightning seven times  (NO. 109)
-Status: **READY**  ·  Target slot: **Thu 14 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Thu 14 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m115-struck-seven-times.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m115-struck-seven-times.mp4`) |

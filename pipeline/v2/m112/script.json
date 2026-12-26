@@ -59,14 +59,14 @@
   {
    "text": "At seventy-three, she broke her own record.",
    "caps": "AT SEVENTY-THREE,|SHE BROKE HER OWN|*RECORD*.",
-   "gap": 0.55,
+   "gap": 0.85,
    "picture": "a gold record medal over the summit",
    "punch": true
   },
   {
    "text": "Her office never had a view like that.",
    "caps": "HER OFFICE NEVER|HAD A *VIEW* LIKE|THAT.",
-   "gap": 0.45,
+   "gap": 0.15,
    "picture": "a window of snow peaks, gold glow"
   }
  ]

@@ -1,0 +1,64 @@
+{
+ "id": "m101",
+ "title": "She traded her dad's sandwich every day",
+ "series": "People You Know",
+ "part": 9,
+ "series_tag": "PEOPLE YOU KNOW 9",
+ "hooks": [
+  "She traded her dad's sandwich every day."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "What did your parents do that you only understood later? #story #dad #family #school #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "She traded her dad's sandwich every day.",
+   "caps": "SHE *TRADED* HER|DAD'S SANDWICH|EVERY DAY.",
+   "gap": 0.3,
+   "picture": "lunch table, two sandwiches swap hands"
+  },
+  {
+   "text": "Lena was the new girl. Every morning, her dad packed the biggest sandwich in the school.",
+   "caps": "LENA WAS THE|NEW GIRL.|EVERY MORNING,|HER DAD PACKED THE|*BIGGEST* SANDWICH|IN THE SCHOOL.",
+   "gap": 0.3,
+   "picture": "dad builds a giant sandwich"
+  },
+  {
+   "text": "She was embarrassed. So she swapped it for chips. Then for a cookie.",
+   "caps": "SHE WAS|*EMBARRASSED*.|SO SHE SWAPPED IT|FOR CHIPS.|THEN FOR A COOKIE.",
+   "gap": 0.3,
+   "picture": "sandwich goes one way, chips and a cookie come back"
+  },
+  {
+   "text": "By spring, the whole table was fighting over it.",
+   "caps": "BY SPRING,|THE WHOLE TABLE WAS|*FIGHTING* OVER IT.",
+   "gap": 0.3,
+   "picture": "six kids reach for the sandwich"
+  },
+  {
+   "text": "Years later, she finally told him. Dad, I never ate one.",
+   "caps": "YEARS LATER,|SHE FINALLY TOLD|HIM.|DAD,|I NEVER *ATE* ONE.",
+   "gap": 0.3,
+   "picture": "grown Lena and dad in the kitchen"
+  },
+  {
+   "text": "He laughed. I know. Nobody trades with an empty lunchbox.",
+   "caps": "HE LAUGHED.|I KNOW.|NOBODY TRADES WITH|AN *EMPTY* LUNCHBOX.",
+   "gap": 0.3,
+   "picture": "empty lunchbox beside the giant sandwich"
+  },
+  {
+   "text": "He wasn't packing lunch. He was packing friends.",
+   "caps": "HE WASN'T PACKING|LUNCH.|HE WAS PACKING|*FRIENDS*.",
+   "gap": 0.3,
+   "picture": "lunch table full of friends",
+   "punch": true
+  }
+ ]
+}

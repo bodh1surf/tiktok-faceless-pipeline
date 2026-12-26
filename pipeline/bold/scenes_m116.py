@@ -25,7 +25,9 @@ def vault(x, y, r, a=1.0, openp=0.0):
     circle(x, y, r * .14, (.85, .86, .90), a)
 def s0(t):
     office(); k, a = pop(t, .3); rack(1350, F - 20, 760, 3, 4, 1); person(430, F, 540, 'stand', 'you', to='carry', u=.8); notebook(700, F - 330, 170, 1, 1, .1)
-    text('?', 960, 420, 180, GOLD, a, outline=12); ring(960, 440, 130, t, 1.2, .7, GOLD)
+    text('BANK', 800, 340, 110, WHITE, a, outline=9)
+    for i, c in enumerate(((.10, .55, .25), (.95, .95, .95), (.82, .15, .18))): frect(930 + i * 44, 300, 44, 80, 0, c, a)
+    text('?', 1500, 350, 150, GOLD, a, outline=11); ring(1500, 370, 100, t, 1.2, .7, GOLD)
 def s1(t):
     office(); k, a = Q.pop(t, 1, 'wheels'); person(380, F, 540, 'push', look='man', to='carry', u=.6)
     cheese(900 + 20 * math.sin(t * 2), F, 320 * k, a); calendar(1500, 540, 360 * k, a) if False else None; text('1+ YEAR', 1500, 520, 130, GOLD, a, outline=10)
@@ -36,8 +38,8 @@ def s2(t):
 def s3(t):
     office(); k, a = Q.pop(t, 3, 'collateral'); cheese(1100, F, 460, 1); stamp('COLLATERAL', 1100, F - 280, 380 * k, 1.0, -.14); person(430, F, 540, 'stand', look='boss', to='carry', u=.7)
 def s4(t):
-    office(); k, a = Q.pop(t, 4, 'warehouses'); rack(960, F - 20, 1500, 3, 7, 1, seg(t, S(4) + .4, S(4) + 3.0)); person(250, F, 480, 'stand', 'you', to='point', u=.7)
-    text('100,000s', 960, 330, 100, GOLD, a, outline=10)
+    office(); k, a = Q.pop(t, 4, 'warehouses'); rack(1180, F - 20, 1200, 3, 6, 1, seg(t, S(4) + .4, S(4) + 3.0)); person(250, F, 480, 'stand', 'you', to='point', u=.7)
+    text('100,000s', 1180, 330, 100, GOLD, a, outline=10)
 def s5(t):
     office(); k, a = Q.pop(t, 5, 'sells'); cheese(1100, F, 420, 1); person(480, F, 540, 'stand', look='boss', to='carry', u=.7); desk(1620, F, 300)
     text('SOLD', 1600, 420, 150, ACC, a, outline=11)

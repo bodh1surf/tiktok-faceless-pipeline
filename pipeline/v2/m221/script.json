@@ -1,9 +1,9 @@
 {
  "id": "m221",
- "title": "Thirty-three miners vanished underground for seventeen days",
+ "title": "Thirty-three men shared two days of food",
  "series": "It Really Happened",
- "part": 32,
- "series_tag": "IT REALLY HAPPENED 32",
+ "part": 33,
+ "series_tag": "IT REALLY HAPPENED 33",
  "hooks": [
   "Thirty-three miners vanished underground for seventeen days.",
   "A note on a drill bit said they were alive.",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "Thirty-three miners vanished underground for seventeen days. Comment what you'd write in the note. #itreallyhappened #truestory #chile #rescue #fyp",
- "facts": "Copiapó mining accident, Chile (2010): 33 miners trapped by a collapse about 700 m (more than 2,000 ft) down; 17 days before contact was made via a note taped to a drill bit reading 'Estamos bien en el refugio los 33' (Wikipedia); rescued through a narrow shaft in the Phoenix capsule (Fénix 2); trapped 69 days; all 33 came out alive; shift foreman Luis Urzúa was last out (NPR). Sources: https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident ; https://www.npr.org/2010/10/13/130525146/rescuers-pull-last-trapped-chilean-miner-to-surface . Say 'more than two thousand feet'. Chile.",
+ "caption": "Thirty-three men, two days of food. What would you write on that note? #truestory #rescue #chile #hope #storytime",
+ "facts": "Copiapó mining accident, Chile (2010): 33 miners trapped by a collapse about 700 m (more than 2,000 ft) down; 17 days before contact was made via a note taped to a drill bit reading 'Estamos bien en el refugio los 33' (Wikipedia); rescued through a narrow shaft in the Phoenix capsule (Fénix 2); trapped 69 days; all 33 came out alive; shift foreman Luis Urzúa was last out (NPR). Sources: https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident ; https://www.npr.org/2010/10/13/130525146/rescuers-pull-last-trapped-chilean-miner-to-surface . Say 'more than two thousand feet'. Chile. Emergency food meant for two days, two spoonfuls of tuna every other day: https://www.cbsnews.com/news/2-days-of-food-stretched-for-weeks-in-chile-mine ; lasted about two weeks (Wikipedia). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Thirty-three miners vanished underground for seventeen days.",
-   "caps": "THIRTY-THREE|MINERS VANISHED|*UNDERGROUND* FOR|SEVENTEEN DAYS.",
-   "gap": 0.3,
-   "picture": "frame 0: a dark mine tunnel with thirty-three tiny helmets and cyan YOU holding a lamp, giant 17, ? ring; pop 0.4 s helmets, 1.2 s ring"
+   "text": "Thirty-three men shared two days of food.",
+   "caps": "THIRTY-THREE MEN|SHARED TWO DAYS|OF *FOOD*.",
+   "gap": 0.3
   },
   {
-   "text": "A collapse had trapped them more than two thousand feet down.",
-   "caps": "A *COLLAPSE* HAD|TRAPPED THEM MORE|THAN TWO THOUSAND|FEET DOWN.",
-   "gap": 0.3,
-   "picture": "a collapsed tunnel with a depth gauge"
+   "text": "A mine in Chile had collapsed on top of them.",
+   "caps": "A MINE IN CHILE|HAD COLLAPSED ON|TOP OF *THEM*.",
+   "gap": 0.3
   },
   {
-   "text": "Nobody above knew whether anyone had survived.",
-   "caps": "NOBODY ABOVE KNEW|WHETHER ANYONE HAD|*SURVIVED*.",
-   "gap": 0.3,
-   "picture": "rescuers on the surface looking at a drill rig"
+   "text": "Two spoonfuls of tuna each. Every other day.",
+   "caps": "TWO SPOONFULS OF|TUNA EACH.|EVERY OTHER *DAY*.",
+   "gap": 0.3
   },
   {
-   "text": "Then a drill came back up with a note taped to it.",
-   "caps": "THEN A DRILL CAME|BACK UP WITH A|*NOTE* TAPED TO IT.",
-   "gap": 0.3,
-   "picture": "a drill bit with a paper note taped on"
+   "text": "Up above, nobody knew if they were alive.",
+   "caps": "UP ABOVE,|NOBODY KNEW IF|THEY WERE *ALIVE*.",
+   "gap": 0.3
   },
   {
-   "text": "The note said they were all alive, all thirty-three.",
-   "caps": "THE NOTE SAID THEY|WERE ALL *ALIVE*,|ALL THIRTY-THREE.",
-   "gap": 0.3,
-   "picture": "the note reading ESTAMOS BIEN, 33 tally marks"
+   "text": "They made it last more than two weeks.",
+   "caps": "THEY MADE IT LAST|MORE THAN TWO|*WEEKS*.",
+   "gap": 0.3
   },
   {
-   "text": "A narrow capsule called Phoenix pulled them up one at a time.",
-   "caps": "A NARROW CAPSULE|CALLED *PHOENIX*|PULLED THEM UP ONE|AT A TIME.",
-   "gap": 0.3,
-   "picture": "a thin capsule rising in a shaft"
+   "text": "On day seventeen, a drill broke through. They taped a note to it.",
+   "caps": "ON DAY SEVENTEEN,|A DRILL BROKE|THROUGH.|THEY TAPED A *NOTE*|TO IT.",
+   "gap": 0.3
   },
   {
-   "text": "All thirty-three came out alive after sixty-nine days.",
-   "caps": "ALL THIRTY-THREE|CAME OUT ALIVE|AFTER *SIXTY-NINE*|DAYS.",
-   "gap": 0.55,
-   "picture": "thirty-three miners standing in the sun",
-   "punch": true
+   "text": "It said all thirty-three of them were okay.",
+   "caps": "IT SAID ALL|THIRTY-THREE OF|THEM WERE *OKAY*.",
+   "gap": 0.45
   },
   {
-   "text": "The foreman stayed to the end, and came up last.",
-   "caps": "THE *FOREMAN* STAYED|TO THE END,|AND CAME UP LAST.",
+   "text": "All thirty-three got out. The boss came up last.",
+   "caps": "ALL THIRTY-THREE|GOT OUT.|THE BOSS CAME UP|*LAST*.",
    "gap": 0.15,
-   "picture": "a foreman in a hard hat stepping out, gold glow"
+   "punch": true
   }
  ]
 }

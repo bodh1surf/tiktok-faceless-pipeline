@@ -1,6 +1,6 @@
 {
  "id": "m209",
- "title": "Learning London's streets changed taxi drivers' brains",
+ "title": "London taxi drivers grew part of their brain",
  "series": "What People Really Do",
  "part": 26,
  "series_tag": "WHAT PEOPLE REALLY DO 26",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "where am i supposed to go? (ridgeclub)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "Learning London's streets changed taxi drivers' brains. Comment the longest route you know by heart. #whatpeoplereallydo #psychology #brain #study #fyp",
- "facts": "Maguire et al. (UCL): licensed London taxi drivers must learn about 25,000 streets within a 10 km radius of Charing Cross, which takes three to four years; PNAS 2000: 16 male taxi drivers vs 50 male controls (MRI), drivers had more gray matter in the posterior hippocampus; Current Biology 2011 follow-up: successful trainees' hippocampi grew over time (Scientific American). Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC18253 ; https://www.scientificamerican.com/article/london-taxi-memory/ . Say 'about'; the later study also found drivers did worse on a visual memory test (not used). UK.",
+ "caption": "London taxi drivers grew part of their brain. When did you last find your way without a phone? #london #brain #study #whatpeoplereallydo #fyp",
+ "facts": "Woollett & Maguire, UCL: 25,000 streets within 10 km of Charing Cross, three to four years on mopeds, about 50 percent pass; 79 trainees followed for four years, 39 licensed; successful trainees' hippocampi grew; licensed drivers did worse on a visual memory test (https://www.scientificamerican.com/article/london-taxi-memory/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC18253 ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Learning London's streets changed taxi drivers' brains.",
-   "caps": "LEARNING LONDON'S|*STREETS* CHANGED|TAXI DRIVERS'|BRAINS.",
-   "gap": 0.3,
-   "picture": "frame 0: a black London cab beside a glowing brain scan, cyan YOU as a driver pointing at a map, giant 25,000, ? ring; pop 0.4 s cab, 1.2 s ring"
+   "text": "London taxi drivers grew part of their brain.",
+   "caps": "LONDON TAXI|DRIVERS *GREW* PART|OF THEIR BRAIN.",
+   "gap": 0.3
   },
   {
-   "text": "To get a licence, drivers must memorize about twenty-five thousand streets.",
-   "caps": "TO GET A LICENCE,|DRIVERS MUST|MEMORIZE ABOUT|*TWENTY-FIVE*|THOUSAND STREETS.",
-   "gap": 0.3,
-   "picture": "a huge tangle of London streets on a map"
+   "text": "To get the job, you learn twenty-five thousand streets. By heart.",
+   "caps": "TO GET THE JOB,|YOU LEARN|TWENTY-FIVE|THOUSAND *STREETS*.|BY HEART.",
+   "gap": 0.3
   },
   {
-   "text": "That takes three to four years of riding around on mopeds.",
-   "caps": "THAT TAKES THREE|TO FOUR YEARS OF|RIDING AROUND ON|*MOPEDS*.",
-   "gap": 0.3,
-   "picture": "a driver on a moped with a map clipboard"
+   "text": "It takes three or four years, riding around on a moped.",
+   "caps": "IT TAKES THREE OR|FOUR YEARS,|RIDING AROUND ON|A *MOPED*.",
+   "gap": 0.3
   },
   {
-   "text": "Scientists scanned the brains of sixteen taxi drivers and fifty other men.",
-   "caps": "SCIENTISTS *SCANNED*|THE BRAINS OF|SIXTEEN TAXI|DRIVERS AND FIFTY|OTHER MEN.",
-   "gap": 0.3,
-   "picture": "an MRI scanner with a driver's head"
+   "text": "Only about half of them pass.",
+   "caps": "ONLY ABOUT *HALF*|OF THEM PASS.",
+   "gap": 0.3
   },
   {
-   "text": "The drivers had more gray matter in the back of the hippocampus.",
-   "caps": "THE DRIVERS HAD|MORE GRAY MATTER|IN THE BACK OF THE|*HIPPOCAMPUS*.",
-   "gap": 0.3,
-   "picture": "a brain with the back region glowing"
+   "text": "Scientists scanned them over the years.",
+   "caps": "SCIENTISTS|SCANNED THEM OVER|THE *YEARS*.",
+   "gap": 0.3
   },
   {
-   "text": "Later, trainees who passed the test grew even more of it.",
-   "caps": "LATER,|*TRAINEES* WHO|PASSED THE TEST|GREW EVEN MORE OF|IT.",
-   "gap": 0.55,
-   "picture": "a brain region growing taller over time",
-   "punch": true
+   "text": "In the ones who passed, the part for finding your way had grown.",
+   "caps": "IN THE ONES WHO|PASSED,|THE PART FOR|FINDING YOUR WAY|HAD *GROWN*.",
+   "gap": 0.3
   },
   {
-   "text": "Your GPS has never grown anything.",
-   "caps": "YOUR *GPS* HAS NEVER|GROWN ANYTHING.",
+   "text": "But taxi drivers did worse on a different memory test.",
+   "caps": "BUT TAXI DRIVERS|DID *WORSE* ON A|DIFFERENT MEMORY|TEST.",
+   "gap": 0.45
+  },
+  {
+   "text": "When did you last find your way without a phone?",
+   "caps": "WHEN DID YOU LAST|FIND YOUR WAY|WITHOUT A *PHONE*?",
    "gap": 0.15,
-   "picture": "a phone map and a flat brain, gold glow"
+   "punch": true
   }
  ]
 }

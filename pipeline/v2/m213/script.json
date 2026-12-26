@@ -1,6 +1,6 @@
 {
  "id": "m213",
- "title": "Canada's penny cost more than a penny",
+ "title": "Canada lost money by making money",
  "series": "The Real Price",
  "part": 15,
  "series_tag": "THE REAL PRICE 15",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
  "backup": "Memory Reboot (VØJ & Narvent)",
- "caption": "Canada's penny cost more than a penny. Comment the last coin you picked up. #realprice #money #canada #story #fyp",
- "facts": "Royal Canadian Mint / Government of Canada: each penny cost nearly 1.6 cents to produce; government estimated about $11 million a year (canada.ca: savings; CBC: loss) from producing and distributing pennies; cost rising largely because of metal prices (CBC); the Mint produced the coin since 1908; Finance Minister Jim Flaherty struck the last penny on 4 May 2012 at the Winnipeg facility. Sources: https://www.canada.ca/en/news/archive/2013/02/government-canada-royal-canadian-mint-bid-farewell-canadian-penny.html ; https://www.cbc.ca/news/business/the-penny-s-days-are-numbered-1.1174546 . Say 'about'. Canada.",
+ "caption": "Canada lost money by making money. How much is in your penny jar? #penny #canada #money #therealprice #fyp",
+ "facts": "Canadian penny: 1.6 cents to make, about 11 million dollars a year lost, cash totals rounded to the nearest five cents, pennies returned through banks for recycling, 'except for the jars in Canadians' closets' (https://www.cbc.ca/news/business/the-penny-s-days-are-numbered-1.1174546 ; https://www.canada.ca/en/news/archive/2013/02/government-canada-royal-canadian-mint-bid-farewell-canadian-penny.html ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Canada's penny cost more than a penny.",
-   "caps": "CANADA'S *PENNY*|COST MORE THAN A|*PENNY*.",
-   "gap": 0.3,
-   "picture": "frame 0: a single copper penny on a scale against a 1.6 cent price tag, cyan YOU holding it up, giant 1.6¢, ? ring; pop 0.4 s penny, 1.2 s ring"
+   "text": "Canada was losing money by making money.",
+   "caps": "CANADA WAS *LOSING*|MONEY BY MAKING|MONEY.",
+   "gap": 0.3
   },
   {
-   "text": "Each one cost nearly one point six cents to make.",
-   "caps": "EACH ONE COST|NEARLY ONE POINT|SIX *CENTS* TO MAKE.",
-   "gap": 0.3,
-   "picture": "a penny with a 1.6¢ tag"
+   "text": "Every penny cost more than a penny and a half to make.",
+   "caps": "EVERY PENNY COST|MORE THAN A PENNY|AND A *HALF* TO|MAKE.",
+   "gap": 0.3
   },
   {
-   "text": "The government estimated it was losing about eleven million dollars a year.",
-   "caps": "THE GOVERNMENT|ESTIMATED IT WAS|LOSING ABOUT|*ELEVEN* MILLION|DOLLARS A YEAR.",
-   "gap": 0.3,
-   "picture": "a ledger with red numbers, a falling coin pile"
+   "text": "That lost about eleven million dollars a year.",
+   "caps": "THAT LOST ABOUT|ELEVEN *MILLION*|DOLLARS A YEAR.",
+   "gap": 0.3
   },
   {
-   "text": "The cost came largely from the price of metal.",
-   "caps": "THE COST CAME|LARGELY FROM THE|PRICE OF *METAL*.",
-   "gap": 0.3,
-   "picture": "copper metal bars with a rising price arrow"
+   "text": "So they stopped.",
+   "caps": "SO THEY *STOPPED*.",
+   "gap": 0.3
   },
   {
-   "text": "So, after more than a century, the mint struck its last one.",
-   "caps": "SO,|AFTER MORE THAN A|*CENTURY*,|THE MINT STRUCK|ITS LAST ONE.",
-   "gap": 0.3,
-   "picture": "a mint press with a final coin"
+   "text": "Now if you pay cash, your coffee gets rounded. Up a cent, or down a cent.",
+   "caps": "NOW IF YOU PAY|CASH,|YOUR COFFEE GETS|*ROUNDED*.|UP A CENT,|OR DOWN A CENT.",
+   "gap": 0.3
   },
   {
-   "text": "A minister pressed the final penny in Winnipeg.",
-   "caps": "A *MINISTER* PRESSED|THE FINAL PENNY IN|WINNIPEG.",
-   "gap": 0.55,
-   "picture": "a man in a suit pressing a coin press lever",
-   "punch": true
+   "text": "The old pennies went back to the banks, to be recycled.",
+   "caps": "THE OLD PENNIES|WENT BACK TO THE|BANKS,|TO BE *RECYCLED*.",
+   "gap": 0.3
   },
   {
-   "text": "Losing money on money is a bad sign.",
-   "caps": "*LOSING* MONEY ON|MONEY IS A BAD|SIGN.",
+   "text": "All except the ones in jars.",
+   "caps": "ALL EXCEPT THE|ONES IN *JARS*.",
+   "gap": 0.45
+  },
+  {
+   "text": "How much is in yours?",
+   "caps": "HOW MUCH IS IN|*YOURS*?",
    "gap": 0.15,
-   "picture": "a penny sinking in a pile of red, gold glow"
+   "punch": true
   }
  ]
 }

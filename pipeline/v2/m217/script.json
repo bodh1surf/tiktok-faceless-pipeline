@@ -1,6 +1,6 @@
 {
  "id": "m217",
- "title": "A station closed the month she graduated",
+ "title": "The train station that stayed open for one girl",
  "series": "People You Know",
  "part": 13,
  "series_tag": "PEOPLE YOU KNOW 13",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "A station closed the month she graduated. Comment who made your commute worth it. #peopleyouknow #truestory #japan #school #fyp",
- "facts": "Kyū-Shirataki Station, Hokkaido, Japan (opened 11 Feb 1947, last service 25 Mar 2016, 69 years): high school student Kana Harada rode the train to school; JR Hokkaido had planned to close the station and others for low ridership, and news reports (Inquirer) said closures were deferred until her graduation, while Wikipedia says there is no known link and that the closure matched the March timetable and end of the school year; she rode it for the last time on 1 March 2016 for graduation; media said she was the only passenger but Wikipedia says she was not the only one. Sources: https://en.wikipedia.org/wiki/Ky%C5%AB-Shirataki_Station ; https://newsinfo.inquirer.net/776481/remote-japanese-train-station-that-stayed-open-for-a-student-closes . Say 'reports said'. Do not give a number of years she rode. Japan.",
+ "caption": "They kept a train station open for one girl. Or did they? What did you share without checking? #japan #train #viral #peopleyouknow #fyp",
+ "facts": "Kyu-Shirataki Station, Hokkaido, closed March 2016: a 17-year-old student used it; 'no known causality' between her using it and it staying open; she was not the only passenger; closed with three other stations for low use at the annual timetable revision, which happened to be the end of the school year (https://en.wikipedia.org/wiki/Ky%C5%AB-Shirataki_Station ); the viral version: https://newsinfo.inquirer.net/776481/remote-japanese-train-station-that-stayed-open-for-a-student-closes . Checked 26 Dec.",
  "lines": [
   {
-   "text": "A station closed the month she graduated.",
-   "caps": "A STATION CLOSED|THE MONTH SHE|*GRADUATED*.",
-   "gap": 0.3,
-   "picture": "frame 0: a tiny rural train station in snow, a schoolgirl cyan YOU with a school bag on the platform, a single train arriving, giant ? ring; pop 0.4 s train, 1.2 s ring"
+   "text": "They kept a train station open for one girl.",
+   "caps": "THEY KEPT A TRAIN|STATION OPEN FOR|*ONE* GIRL.",
+   "gap": 0.3
   },
   {
-   "text": "Kana Harada rode the train to high school in rural Hokkaido.",
-   "caps": "KANA HARADA RODE|THE TRAIN TO HIGH|SCHOOL IN RURAL|*HOKKAIDO*.",
-   "gap": 0.3,
-   "picture": "a girl on a small train through snowy fields"
+   "text": "She was seventeen. She took the train to school, up in the north of Japan.",
+   "caps": "SHE WAS|SEVENTEEN.|SHE TOOK THE|TRAIN TO *SCHOOL*,|UP IN THE NORTH|OF JAPAN.",
+   "gap": 0.3
   },
   {
-   "text": "Her station had so few riders that the railway planned to close it.",
-   "caps": "HER STATION HAD SO|FEW *RIDERS* THAT|THE RAILWAY|PLANNED TO CLOSE|IT.",
-   "gap": 0.3,
-   "picture": "an empty platform and a closing notice"
+   "text": "That story went around the world.",
+   "caps": "THAT STORY WENT|AROUND THE *WORLD*.",
+   "gap": 0.3
   },
   {
-   "text": "Reports said the railway waited until she finished school.",
-   "caps": "REPORTS SAID THE|RAILWAY *WAITED*|UNTIL SHE FINISHED|SCHOOL.",
-   "gap": 0.3,
-   "picture": "a calendar with school year end circled"
+   "text": "There's just one problem. Nobody can show it was true.",
+   "caps": "THERE'S JUST ONE|PROBLEM.|NOBODY CAN SHOW|IT WAS *TRUE*.",
+   "gap": 0.3
   },
   {
-   "text": "The station had served the village for sixty-nine years.",
-   "caps": "THE STATION HAD|SERVED THE VILLAGE|FOR *SIXTY-NINE*|YEARS.",
-   "gap": 0.3,
-   "picture": "a station sign with 69 years"
+   "text": "She wasn't the only passenger. And three other stations closed the same day.",
+   "caps": "SHE WASN'T THE|ONLY PASSENGER.|AND THREE OTHER|STATIONS CLOSED|THE SAME *DAY*.",
+   "gap": 0.3
   },
   {
-   "text": "On her last day of school, she rode it one more time.",
-   "caps": "ON HER LAST DAY OF|SCHOOL,|SHE *RODE* IT ONE|MORE TIME.",
-   "gap": 0.55,
-   "picture": "a girl in graduation clothes boarding the train",
-   "punch": true
+   "text": "It was just the new timetable.",
+   "caps": "IT WAS JUST THE|NEW *TIMETABLE*.",
+   "gap": 0.3
   },
   {
-   "text": "It closed at the end of March.",
-   "caps": "IT CLOSED AT THE|END OF *MARCH*.",
+   "text": "The girl was real. The station was real. The sweet part got added.",
+   "caps": "THE GIRL WAS|REAL.|THE STATION WAS|REAL.|THE SWEET PART|GOT *ADDED*.",
+   "gap": 0.45
+  },
+  {
+   "text": "What did you share this year without checking?",
+   "caps": "WHAT DID YOU|SHARE THIS YEAR|WITHOUT *CHECKING*?",
    "gap": 0.15,
-   "picture": "a closed station gate, falling snow, gold glow"
+   "punch": true
   }
  ]
 }

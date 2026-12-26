@@ -1,6 +1,6 @@
 {
  "id": "m201",
- "title": "A fake town on the map became real",
+ "title": "A fake town on a map became real",
  "series": "It Really Happened",
  "part": 28,
  "series_tag": "IT REALLY HAPPENED 28",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Time (Hans Zimmer)",
- "caption": "A fake town on the map became real. Comment the strangest place name you know. #itreallyhappened #truestory #maps #history #fyp",
- "facts": "Agloe, New York: a fictional hamlet added by General Drafting Co. (Otto G. Lindberg and Ernest Alpers, name from their initials) as a copyright trap near Roscoe in the Catskills; it later appeared on a Rand McNally map, which said its designers found a business named Agloe at that spot (Wikipedia: county records; NPR: Agloe General Store taken from an Esso map); Wikipedia says longtime residents dispute that a general store existed. Sources: https://en.wikipedia.org/wiki/Agloe,_New_York ; https://www.npr.org/blogs/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story . Say 'a business named Agloe'. US.",
+ "caption": "A fake town on a map became real. What's the strangest place name near you? #maps #history #truestory #itreallyhappened #fyp",
+ "facts": "Agloe, New York: invented by Otto G. Lindberg and Ernest Alpers of General Drafting from their initials as a copyright trap; Rand McNally later showed it and said county records had an Agloe General Store there; the owners had seen the name on an Esso map; the store closed (https://www.npr.org/blogs/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story ; https://en.wikipedia.org/wiki/Agloe,_New_York , which adds that some residents dispute the store: the line gives it as the rival's claim). Checked 26 Dec.",
  "lines": [
   {
-   "text": "A town that didn't exist appeared on maps.",
-   "caps": "A TOWN THAT DIDN'T|EXIST APPEARED ON|*MAPS*.",
-   "gap": 0.3,
-   "picture": "frame 0: a paper road map with a tiny town label AGLOE on a crossroads, cyan YOU with a magnifier, giant ? ring; pop 0.4 s label, 1.2 s ring"
+   "text": "A fake town on a map became real.",
+   "caps": "A FAKE TOWN ON A|MAP BECAME *REAL*.",
+   "gap": 0.3
   },
   {
-   "text": "Mapmakers invented Agloe so they could catch anyone who copied them.",
-   "caps": "MAPMAKERS *INVENTED*|AGLOE SO THEY|COULD CATCH ANYONE|WHO COPIED THEM.",
-   "gap": 0.3,
-   "picture": "two mapmakers drawing a fake dot, a trap icon"
+   "text": "Two mapmakers made it up, to catch anyone who copied them.",
+   "caps": "TWO MAPMAKERS|MADE IT UP,|TO CATCH ANYONE|WHO *COPIED* THEM.",
+   "gap": 0.3
   },
   {
-   "text": "They built the name from their own initials.",
-   "caps": "THEY BUILT THE|NAME FROM THEIR|OWN *INITIALS*.",
-   "gap": 0.3,
-   "picture": "initials O G L and E A merging into AGLOE"
+   "text": "They mixed up their own initials, and called it Agloe.",
+   "caps": "THEY MIXED UP|THEIR OWN|*INITIALS*,|AND CALLED IT|AGLOE.",
+   "gap": 0.3
   },
   {
-   "text": "Years later, a rival company's map showed Agloe too.",
-   "caps": "YEARS LATER,|A *RIVAL* COMPANY'S|MAP SHOWED AGLOE|TOO.",
-   "gap": 0.3,
-   "picture": "a second map with the same fake town"
+   "text": "Then a rival's map showed Agloe too.",
+   "caps": "THEN A RIVAL'S|MAP SHOWED AGLOE|*TOO*.",
+   "gap": 0.3
   },
   {
-   "text": "The rival said there was a business at that spot named Agloe.",
-   "caps": "THE RIVAL SAID|THERE WAS A|*BUSINESS* AT THAT|SPOT NAMED AGLOE.",
-   "gap": 0.3,
-   "picture": "a small roadside store sign reading AGLOE"
+   "text": "The rival said, we didn't copy. There's a shop there. The Agloe General Store.",
+   "caps": "THE RIVAL SAID,|WE DIDN'T COPY.|THERE'S A *SHOP*|THERE.|THE AGLOE GENERAL|STORE.",
+   "gap": 0.3
   },
   {
-   "text": "Someone had named a real place after the fake one.",
-   "caps": "SOMEONE HAD NAMED|A *REAL* PLACE AFTER|THE FAKE ONE.",
-   "gap": 0.55,
-   "picture": "the fake town label turning into a real sign",
-   "punch": true
+   "text": "The owners had seen the name on a map.",
+   "caps": "THE OWNERS HAD|SEEN THE NAME ON|A *MAP*.",
+   "gap": 0.3
   },
   {
-   "text": "Maps are wrong on purpose sometimes.",
-   "caps": "MAPS ARE WRONG ON|*PURPOSE* SOMETIMES.",
+   "text": "The shop closed, and the town came off the maps.",
+   "caps": "THE SHOP CLOSED,|AND THE TOWN CAME|OFF THE MAPS.",
+   "gap": 0.45
+  },
+  {
+   "text": "But for a while, a lie had an address.",
+   "caps": "BUT FOR A WHILE,|A *LIE* HAD AN|ADDRESS.",
    "gap": 0.15,
-   "picture": "a map with a sly wink, gold glow"
+   "punch": true
   }
  ]
 }

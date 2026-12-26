@@ -1,6 +1,6 @@
 {
  "id": "m215",
- "title": "She started lifting weights at fifty-six",
+ "title": "The oldest female bodybuilder in the world",
  "series": "Started Late",
  "part": 12,
  "series_tag": "STARTED LATE 12",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Can You Hear The Music (Ludwig Göransson)",
- "caption": "She started lifting weights at fifty-six. Comment what you'd start at fifty-six. #startedlate #fitness #truestory #neverlate #fyp",
- "facts": "Ernestine Shepherd (US): at 56, invited to a picnic where bathing suits would be worn, she and her sister disliked how they looked and started aerobics, later weightlifting; Guinness World Records lists her as the oldest competitive female bodybuilder (Wikipedia: declared in 2010 and 2011; WaPo headline at 74; NPR page 2011: 74-year-old). Sources: https://en.wikipedia.org/wiki/Ernestine_Shepherd ; https://www.npr.org/2011/06/01/136855656/74-year-old-redefines-looking-incredible-at-any-age . Do not mention her sister's death. Do not give a miles-per-week or wake-up figure (sources disagree or missing). US.",
+ "caption": "At 74 she was the oldest female bodybuilder in the world. What would get you to start? #startedlate #fitness #gym #truestory #fyp",
+ "facts": "Ernestine Shepherd, US: picnic at 56 with swimsuits, 'Well, we need to do something about this', aerobics then weights, 'I drink liquid egg whites', 'Age is nothing but a number' (https://www.npr.org/2011/06/01/136855656/74-year-old-redefines-looking-incredible-at-any-age ); Guinness World Records, oldest competitive female bodybuilder, 2010 and 2011 (https://en.wikipedia.org/wiki/Ernestine_Shepherd ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "She started lifting weights at fifty-six.",
-   "caps": "SHE STARTED|LIFTING WEIGHTS AT|*FIFTY-SIX*.",
-   "gap": 0.3,
-   "picture": "frame 0: a gym with dumbbells, a woman cyan YOU curling a dumbbell with big biceps, giant 56, ? ring; pop 0.4 s dumbbell, 1.2 s ring"
+   "text": "At seventy-four, she was the oldest female bodybuilder in the world.",
+   "caps": "AT SEVENTY-FOUR,|SHE WAS THE|OLDEST FEMALE|*BODYBUILDER* IN|THE WORLD.",
+   "gap": 0.3
   },
   {
-   "text": "Ernestine Shepherd and her sister tried on swimsuits for a picnic.",
-   "caps": "ERNESTINE SHEPHERD|AND HER SISTER|TRIED ON *SWIMSUITS*|FOR A PICNIC.",
-   "gap": 0.3,
-   "picture": "two women holding up swimsuits in a mirror"
+   "text": "It started with a picnic. She was fifty-six.",
+   "caps": "IT STARTED WITH A|*PICNIC*.|SHE WAS|FIFTY-SIX.",
+   "gap": 0.3
   },
   {
-   "text": "They didn't like what they saw, so they signed up for aerobics.",
-   "caps": "THEY DIDN'T LIKE|WHAT THEY SAW,|SO THEY SIGNED UP|FOR *AEROBICS*.",
-   "gap": 0.3,
-   "picture": "an aerobics class with leg warmers"
+   "text": "Everyone could wear a swimsuit. She and her sister tried theirs on.",
+   "caps": "EVERYONE COULD|WEAR A SWIMSUIT.|SHE AND HER|SISTER TRIED|THEIRS *ON*.",
+   "gap": 0.3
   },
   {
-   "text": "Later, she moved on to weightlifting.",
-   "caps": "LATER,|SHE MOVED ON TO|*WEIGHTLIFTING*.",
-   "gap": 0.3,
-   "picture": "a barbell on a rack"
+   "text": "She said, we need to do something about this.",
+   "caps": "SHE SAID,|WE NEED TO DO|SOMETHING ABOUT|*THIS*.",
+   "gap": 0.3
   },
   {
-   "text": "Guinness lists her as the oldest competitive female bodybuilder.",
-   "caps": "*GUINNESS* LISTS HER|AS THE OLDEST|COMPETITIVE FEMALE|BODYBUILDER.",
-   "gap": 0.3,
-   "picture": "a gold record certificate beside a flexed arm"
+   "text": "So they went to an aerobics class.",
+   "caps": "SO THEY WENT TO|AN *AEROBICS*|CLASS.",
+   "gap": 0.3
   },
   {
-   "text": "She earned that title in her seventies.",
-   "caps": "SHE EARNED THAT|TITLE IN HER|*SEVENTIES*.",
-   "gap": 0.55,
-   "picture": "a trophy next to a birthday cake 70",
-   "punch": true
+   "text": "Then she found the weights.",
+   "caps": "THEN SHE FOUND|THE *WEIGHTS*.",
+   "gap": 0.3
   },
   {
-   "text": "A swimsuit was the best alarm clock she ever had.",
-   "caps": "A SWIMSUIT WAS THE|BEST *ALARM* CLOCK|SHE EVER HAD.",
+   "text": "She drinks egg whites. Liquid ones.",
+   "caps": "SHE DRINKS EGG|WHITES.|*LIQUID* ONES.",
+   "gap": 0.45
+  },
+  {
+   "text": "And she says age is nothing but a number.",
+   "caps": "AND SHE SAYS AGE|IS NOTHING BUT A|*NUMBER*.",
    "gap": 0.15,
-   "picture": "a swimsuit ringing like an alarm clock, gold glow"
+   "punch": true
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "m199",
- "title": "A dropped flask gave us safety glass",
+ "title": "He dropped a flask and it stayed in one piece",
  "series": "It Really Happened",
  "part": 27,
  "series_tag": "IT REALLY HAPPENED 27",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "A dropped flask gave us safety glass. Comment your luckiest accident. #itreallyhappened #truestory #invention #accident #fyp",
- "facts": "Édouard Bénédictus (French chemist): in 1903 knocked a glass flask off his desk; it broke but kept its shape because a dried film of cellulose nitrate inside held the pieces; later bonded a layer of celluloid between two sheets of glass and patented the process in 1909; slow and costly, car makers did not adopt it quickly (Wikipedia; Today I Found Out says sources conflict on what prompted the patent). Sources: https://en.wikipedia.org/wiki/Laminated_glass ; https://www.todayifoundout.com/index.php/2011/11/laminated-glass-was-invented-by-accident/ . Do not mention war uses. France.",
+ "caption": "He dropped a flask and it didn't fall apart. What's your luckiest accident? #invention #accident #truestory #itreallyhappened #fyp",
+ "facts": "Edouard Benedictus, French chemist, 1903: flask coated with cellulose nitrate shattered but did not break into pieces; filed a patent in 1909 after hearing about a car accident that injured two women; glass-plastic composite; production slow and painstaking, expensive (https://en.wikipedia.org/wiki/Laminated_glass ; https://www.todayifoundout.com/index.php/2011/11/laminated-glass-was-invented-by-accident/ ). Windshields are laminated glass. Checked 26 Dec.",
  "lines": [
   {
-   "text": "A dropped flask gave us safety glass.",
-   "caps": "A DROPPED *FLASK*|GAVE US SAFETY|GLASS.",
-   "gap": 0.3,
-   "picture": "frame 0: a cracked glass flask held together, a French chemist cyan YOU in a lab coat holding it up in amazement, giant ? ring; pop 0.4 s flask, 1.2 s ring"
+   "text": "He dropped a glass flask, and it didn't fall apart.",
+   "caps": "HE DROPPED A|GLASS FLASK,|AND IT DIDN'T|FALL *APART*.",
+   "gap": 0.3
   },
   {
-   "text": "In his lab, Édouard Bénédictus knocked a glass flask off his desk.",
-   "caps": "IN HIS LAB,|ÉDOUARD BÉNÉDICTUS|*KNOCKED* A GLASS|FLASK OFF HIS|DESK.",
-   "gap": 0.3,
-   "picture": "a flask tumbling off a lab desk"
+   "text": "He was a French chemist. He knocked it off his desk.",
+   "caps": "HE WAS A FRENCH|CHEMIST.|HE KNOCKED IT OFF|HIS *DESK*.",
+   "gap": 0.3
   },
   {
-   "text": "It cracked, but the pieces stayed in one shape.",
-   "caps": "IT *CRACKED*,|BUT THE PIECES|STAYED IN ONE|SHAPE.",
-   "gap": 0.3,
-   "picture": "a spiderweb-cracked flask still whole"
+   "text": "It cracked all over. But the pieces stayed together.",
+   "caps": "IT CRACKED ALL|OVER.|BUT THE PIECES|STAYED *TOGETHER*.",
+   "gap": 0.3
   },
   {
-   "text": "Inside the flask was a dried film of cellulose nitrate holding the glass together.",
-   "caps": "INSIDE THE FLASK|WAS A DRIED *FILM*|OF CELLULOSE|NITRATE HOLDING|THE GLASS|TOGETHER.",
-   "gap": 0.3,
-   "picture": "a thin film inside a flask holding glass"
+   "text": "Something had dried on the inside. A thin plastic film.",
+   "caps": "SOMETHING HAD|DRIED ON THE|INSIDE.|A THIN PLASTIC|*FILM*.",
+   "gap": 0.3
   },
   {
-   "text": "He later patented a sandwich: celluloid between two sheets of glass.",
-   "caps": "HE LATER PATENTED|A *SANDWICH:*|CELLULOID BETWEEN|TWO SHEETS OF|GLASS.",
-   "gap": 0.3,
-   "picture": "two glass sheets with a film in between"
+   "text": "Later he heard about two women hurt in a car crash.",
+   "caps": "LATER HE HEARD|ABOUT TWO WOMEN|HURT IN A CAR|*CRASH*.",
+   "gap": 0.3
   },
   {
-   "text": "Carmakers ignored it for years, because it was slow and costly.",
-   "caps": "*CARMAKERS* IGNORED|IT FOR YEARS,|BECAUSE IT WAS|SLOW AND COSTLY.",
-   "gap": 0.55,
-   "picture": "a car factory shaking its head at a sheet",
-   "punch": true
+   "text": "So he made a sandwich. Glass, plastic, glass.",
+   "caps": "SO HE MADE A|*SANDWICH*.|GLASS,|PLASTIC,|GLASS.",
+   "gap": 0.3
   },
   {
-   "text": "It's probably in front of your face right now.",
-   "caps": "IT'S PROBABLY IN|FRONT OF YOUR *FACE*|RIGHT NOW.",
+   "text": "It was slow to make, and it wasn't cheap.",
+   "caps": "IT WAS SLOW TO|MAKE,|AND IT WASN'T|*CHEAP*.",
+   "gap": 0.45
+  },
+  {
+   "text": "Next time you're in a car, look through the windshield. That's his sandwich.",
+   "caps": "NEXT TIME YOU'RE|IN A CAR,|LOOK THROUGH THE|*WINDSHIELD*.|THAT'S HIS|SANDWICH.",
    "gap": 0.15,
-   "picture": "a windshield with a crack that holds, gold glow"
+   "punch": true
   }
  ]
 }

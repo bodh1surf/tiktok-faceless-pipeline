@@ -1,6 +1,6 @@
 {
  "id": "m211",
- "title": "Aluminum once cost more than silver",
+ "title": "Your soda can used to be worth more than silver",
  "series": "The Real Price",
  "part": 14,
  "series_tag": "THE REAL PRICE 14",
@@ -23,57 +23,44 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "snowfall (Øneheart & reidenshi)",
- "caption": "Aluminum once cost more than silver. Comment what you'd make out of it. #realprice #history #science #story #fyp",
- "facts": "Aluminum in the 1880s: about $1.10 an ounce in 1884, roughly twice silver (National Archives, Prologue); a pound cost $16 in 1884 and about $2 by 1889 (NPR); the Washington Monument's 100-ounce aluminum tip (about 8 inches tall) was displayed at Tiffany's before installation; the modern process (electricity, alumina in cryolite) was found independently in 1886 by Charles Martin Hall (Ohio) and Paul Héroult (France), both 22 (NPR). Sources: https://www.archives.gov/publications/prologue/2014/summer/aluminum-tip-monument ; https://www.npr.org/2019/12/05/785099705/aluminums-strange-journey-from-precious-metal-to-beer-can . The Napoleon III banquet story is a legend (NPR); do not use. Do not say the year. France/US.",
+ "caption": "Your soda can used to cost more than silver. What do we throw away now that will be worth a lot? #history #money #therealprice #fyp",
+ "facts": "Aluminum about 1.10 dollars an ounce in 1884, roughly twice silver; the monument's 100-ounce tip was shown at Tiffany's (https://www.archives.gov/publications/prologue/2014/summer/aluminum-tip-monument ); 16 dollars a pound in 1884, 2 dollars by 1889; Charles Martin Hall in Ohio and Paul Heroult in France, electricity, 1886 (https://www.npr.org/2019/12/05/785099705/aluminums-strange-journey-from-precious-metal-to-beer-can ). 'Your soda can' means the metal. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Aluminum once cost more than silver.",
-   "caps": "*ALUMINUM* ONCE COST|MORE THAN SILVER.",
-   "gap": 0.3,
-   "picture": "frame 0: a shiny aluminum ingot on a velvet cushion beside a silver coin, cyan YOU with white gloves, giant $$ tag, ? ring; pop 0.4 s ingot, 1.2 s ring"
+   "text": "Your soda can used to cost more than silver.",
+   "caps": "YOUR SODA CAN|USED TO COST MORE|THAN *SILVER*.",
+   "gap": 0.3
   },
   {
-   "text": "Once, an ounce cost about a dollar, twice the price of silver.",
-   "caps": "ONCE,|AN OUNCE COST|ABOUT A DOLLAR,|TWICE THE PRICE OF|*SILVER*.",
-   "gap": 0.3,
-   "picture": "an ounce weight with $1 on one pan and a silver coin on the other"
+   "text": "There's aluminum all over the ground. Nobody could get it out.",
+   "caps": "THERE'S ALUMINUM|ALL OVER THE|GROUND.|NOBODY COULD GET|IT *OUT*.",
+   "gap": 0.3
   },
   {
-   "text": "It was a nightmare to pull out of rock, so almost nobody had any.",
-   "caps": "IT WAS A NIGHTMARE|TO PULL OUT OF|*ROCK*,|SO ALMOST NOBODY|HAD ANY.",
-   "gap": 0.3,
-   "picture": "a miner hauling a rock, a furnace failing"
+   "text": "So when they finished the Washington Monument, they put a little aluminum tip on top.",
+   "caps": "SO WHEN THEY|FINISHED THE|WASHINGTON|MONUMENT,|THEY PUT A LITTLE|ALUMINUM *TIP* ON|TOP.",
+   "gap": 0.3
   },
   {
-   "text": "So the top of the Washington Monument was made of aluminum.",
-   "caps": "SO THE TOP OF THE|WASHINGTON|*MONUMENT* WAS MADE|OF ALUMINUM.",
-   "gap": 0.3,
-   "picture": "a tall obelisk with a gleaming tip"
+   "text": "First, they showed it off at Tiffany's.",
+   "caps": "FIRST,|THEY SHOWED IT|OFF AT *TIFFANY'S*.",
+   "gap": 0.3
   },
   {
-   "text": "It weighed a hundred ounces and was shown first at Tiffany's.",
-   "caps": "IT WEIGHED A|HUNDRED OUNCES AND|WAS SHOWN FIRST AT|*TIFFANY'S*.",
-   "gap": 0.3,
-   "picture": "a jewelry shop display with the pointed tip"
+   "text": "Then two young men, an ocean apart, had the same idea. Electricity.",
+   "caps": "THEN TWO YOUNG|MEN,|AN OCEAN APART,|HAD THE SAME|IDEA.|*ELECTRICITY*.",
+   "gap": 0.3
   },
   {
-   "text": "Then two young inventors, one in Ohio and one in France, used electricity to make it.",
-   "caps": "THEN TWO YOUNG|INVENTORS,|ONE IN OHIO AND|ONE IN FRANCE,|USED *ELECTRICITY*|TO MAKE IT.",
-   "gap": 0.3,
-   "picture": "two inventors with a lightning bolt and a furnace"
+   "text": "The price fell from sixteen dollars a pound to two. In five years.",
+   "caps": "THE PRICE FELL|FROM SIXTEEN|DOLLARS A POUND|TO *TWO*.|IN FIVE YEARS.",
+   "gap": 0.45
   },
   {
-   "text": "Within five years, the price fell from sixteen dollars a pound to two.",
-   "caps": "WITHIN FIVE YEARS,|THE PRICE FELL|FROM *SIXTEEN*|DOLLARS A POUND TO|TWO.",
-   "gap": 0.55,
-   "picture": "a price tag falling from $16 to $2",
-   "punch": true
-  },
-  {
-   "text": "Today you throw it away after a soda.",
-   "caps": "TODAY YOU THROW IT|AWAY AFTER A *SODA*.",
+   "text": "Now it's the thing you crush when you're done.",
+   "caps": "NOW IT'S THE|THING YOU *CRUSH*|WHEN YOU'RE DONE.",
    "gap": 0.15,
-   "picture": "a crushed soda can in a bin, gold glow"
+   "punch": true
   }
  ]
 }

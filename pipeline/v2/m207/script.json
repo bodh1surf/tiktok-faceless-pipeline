@@ -1,6 +1,6 @@
 {
  "id": "m207",
- "title": "Children waited twelve minutes for a trusted adult",
+ "title": "Half the kids had been let down first",
  "series": "What People Really Do",
  "part": 25,
  "series_tag": "WHAT PEOPLE REALLY DO 25",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
- "caption": "Children waited twelve minutes for a trusted adult. Comment who you trust to wait for. #whatpeoplereallydo #psychology #trust #study #fyp",
- "facts": "Kidd, Palmeri & Aslin (University of Rochester, Cognition 2012/2013): 28 children aged 3 to 5, randomly split into two groups of 14; one group met an adult who twice promised better art supplies and returned empty-handed (unreliable), the other an adult who kept the promise; average wait 3 min 2 s vs 12 min 2 s; 1 of 14 vs 9 of 14 waited the full 15 minutes. Sources: https://www.rochester.edu/news/printable.php?id=4622 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3730121/ . Say 'about'. US.",
+ "caption": "Same marshmallow. Some kids waited 3 minutes, some waited 12. Who taught you not to wait? #psychology #trust #study #whatpeoplereallydo #fyp",
+ "facts": "Kidd, Palmeri & Aslin, University of Rochester: 28 children aged three to five in two groups of 14; one group twice promised better art supplies, including stickers, and the adult came back empty-handed; mean wait 3 min 2 s against 12 min 2 s; authors: wait times reflect rational decisions about the probability of reward (https://www.rochester.edu/news/printable.php?id=4622 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3730121/ ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Children waited twelve minutes for a trusted adult.",
-   "caps": "CHILDREN WAITED|*TWELVE* MINUTES FOR|A TRUSTED ADULT.",
-   "gap": 0.3,
-   "picture": "frame 0: a small child cyan YOU at a table with one marshmallow on a plate, an adult in the doorway, giant 12:00 clock, ? ring; pop 0.4 s marshmallow, 1.2 s ring"
+   "text": "These kids waited three minutes. Those kids waited twelve.",
+   "caps": "THESE KIDS WAITED|THREE MINUTES.|THOSE KIDS WAITED|*TWELVE*.",
+   "gap": 0.3
   },
   {
-   "text": "Twenty-eight small children took a marshmallow test.",
-   "caps": "TWENTY-EIGHT SMALL|CHILDREN TOOK A|*MARSHMALLOW* TEST.",
-   "gap": 0.3,
-   "picture": "a plate with a marshmallow and a timer"
+   "text": "Same test. Eat the marshmallow now, or wait, and get two.",
+   "caps": "SAME TEST.|EAT THE|MARSHMALLOW NOW,|OR WAIT,|AND GET *TWO*.",
+   "gap": 0.3
   },
   {
-   "text": "First, half of them met an adult who promised new art supplies and never brought them.",
-   "caps": "FIRST,|HALF OF THEM MET|AN ADULT WHO|*PROMISED* NEW ART|SUPPLIES AND NEVER|BROUGHT THEM.",
-   "gap": 0.3,
-   "picture": "an adult returning empty-handed with a shrug"
+   "text": "But first, a grown-up promised half of them stickers. And came back with nothing.",
+   "caps": "BUT FIRST,|A GROWN-UP|PROMISED HALF OF|THEM *STICKERS*.|AND CAME BACK|WITH NOTHING.",
+   "gap": 0.3
   },
   {
-   "text": "The other half met an adult who kept the promise.",
-   "caps": "THE OTHER HALF MET|AN ADULT WHO *KEPT*|THE PROMISE.",
-   "gap": 0.3,
-   "picture": "an adult holding fresh art supplies and stickers"
+   "text": "The other half got their stickers.",
+   "caps": "THE OTHER HALF|*GOT* THEIR|STICKERS.",
+   "gap": 0.3
   },
   {
-   "text": "The children who'd been let down waited about three minutes.",
-   "caps": "THE CHILDREN WHO'D|BEEN LET DOWN|WAITED ABOUT *THREE*|MINUTES.",
-   "gap": 0.3,
-   "picture": "a short timer bar at 3:00"
+   "text": "Then came the marshmallow. The kids who'd been let down waited three minutes.",
+   "caps": "THEN CAME THE|MARSHMALLOW.|THE KIDS WHO'D|BEEN LET *DOWN*|WAITED THREE|MINUTES.",
+   "gap": 0.3
   },
   {
-   "text": "The others waited about twelve minutes.",
-   "caps": "THE *OTHERS* WAITED|ABOUT TWELVE|MINUTES.",
-   "gap": 0.55,
-   "picture": "a long timer bar at 12:00",
-   "punch": true
+   "text": "The others waited twelve.",
+   "caps": "THE OTHERS WAITED|*TWELVE*.",
+   "gap": 0.3
   },
   {
-   "text": "Nine of fourteen waited the full fifteen minutes, against one of fourteen.",
-   "caps": "*NINE* OF FOURTEEN|WAITED THE FULL|FIFTEEN MINUTES,|AGAINST ONE OF|FOURTEEN.",
-   "gap": 0.3,
-   "picture": "nine children sitting still, one child sitting still"
+   "text": "They weren't weak. They'd learned what a promise was worth.",
+   "caps": "THEY WEREN'T|*WEAK*.|THEY'D LEARNED|WHAT A PROMISE|WAS WORTH.",
+   "gap": 0.45
   },
   {
-   "text": "Willpower looked a lot like trust.",
-   "caps": "*WILLPOWER* LOOKED A|LOT LIKE TRUST.",
+   "text": "Who taught you not to wait?",
+   "caps": "WHO TAUGHT YOU|NOT TO *WAIT*?",
    "gap": 0.15,
-   "picture": "a child's hand holding an adult's hand, gold glow"
+   "punch": true
   }
  ]
 }

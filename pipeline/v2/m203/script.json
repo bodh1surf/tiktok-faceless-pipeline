@@ -1,6 +1,6 @@
 {
  "id": "m203",
- "title": "He paid ten thousand bitcoin for two pizzas",
+ "title": "Two pizzas for a billion dollars",
  "series": "It Really Happened",
  "part": 29,
  "series_tag": "IT REALLY HAPPENED 29",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Can You Hear The Music (Ludwig Göransson)",
  "backup": "where am i supposed to go? (ridgeclub)",
- "caption": "He paid ten thousand bitcoin for two pizzas. Comment your most regretted purchase. #itreallyhappened #truestory #bitcoin #money #fyp",
- "facts": "Laszlo Hanyecz (programmer, Jacksonville, Florida): 22 May 2010 paid 10,000 bitcoin for two Papa John's pizzas, ordered for him by a bitcoin enthusiast in California; the bitcoin was worth about $41 then (Wikipedia, Fortune); later worth many millions (value changes with price, do not quote one); date now called Bitcoin Pizza Day. Sources: https://en.wikipedia.org/wiki/Bitcoin_Pizza_Day ; https://fortune.com/article/pizza-bitcoin-day-story-laszlo-hanyecz-papa-johns-pizzas-value/ . US.",
+ "caption": "He bought two pizzas for a billion dollars. What did you spend $41 on this month? #bitcoin #pizza #truestory #itreallyhappened #fyp",
+ "facts": "Laszlo Hanyecz, Florida, 22 May 2010: 10,000 bitcoin for two Papa John's pizzas, worth about 41 dollars; ordered by Jeremy Sturdivant, 19, in California; Bitcoin Pizza Day (https://en.wikipedia.org/wiki/Bitcoin_Pizza_Day ); worth 1.1 billion dollars, 'it was a great deal at the time' (https://fortune.com/article/pizza-bitcoin-day-story-laszlo-hanyecz-papa-johns-pizzas-value/ ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "He paid ten thousand bitcoin for two pizzas.",
-   "caps": "HE PAID TEN|THOUSAND *BITCOIN*|FOR TWO PIZZAS.",
-   "gap": 0.3,
-   "picture": "frame 0: two pizza boxes on a table, cyan YOU at a laptop with a BTC coin stack, giant 10,000, ? ring; pop 0.4 s pizzas, 1.2 s ring"
+   "text": "He bought two pizzas for a billion dollars.",
+   "caps": "HE BOUGHT TWO|PIZZAS FOR A|*BILLION* DOLLARS.",
+   "gap": 0.3
   },
   {
-   "text": "Laszlo Hanyecz was a programmer in Florida who mined bitcoin as a hobby.",
-   "caps": "LASZLO HANYECZ WAS|A *PROGRAMMER* IN|FLORIDA WHO MINED|BITCOIN AS A|HOBBY.",
-   "gap": 0.3,
-   "picture": "a man at a laptop with a mining rig"
+   "text": "Not that day. That day it was ten thousand bitcoin, worth about forty-one dollars.",
+   "caps": "NOT THAT DAY.|THAT DAY IT WAS|TEN THOUSAND|*BITCOIN*,|WORTH ABOUT|FORTY-ONE|DOLLARS.",
+   "gap": 0.3
   },
   {
-   "text": "He posted online, offering ten thousand bitcoin for pizza delivery.",
-   "caps": "HE *POSTED* ONLINE,|OFFERING TEN|THOUSAND BITCOIN|FOR PIZZA|DELIVERY.",
-   "gap": 0.3,
-   "picture": "a forum post with a pizza emoji (drawn pizza)"
+   "text": "He posted online. Send me two pizzas, and it's yours.",
+   "caps": "HE POSTED ONLINE.|SEND ME TWO|*PIZZAS*,|AND IT'S YOURS.",
+   "gap": 0.3
   },
   {
-   "text": "Another bitcoin fan in California ordered him two Papa John's pizzas.",
-   "caps": "ANOTHER BITCOIN|FAN IN *CALIFORNIA*|ORDERED HIM TWO|PAPA JOHN'S|PIZZAS.",
-   "gap": 0.3,
-   "picture": "a man on a phone ordering two pizzas"
+   "text": "A nineteen-year-old in California ordered them for him.",
+   "caps": "A|NINETEEN-YEAR-OLD|IN CALIFORNIA|*ORDERED* THEM FOR|HIM.",
+   "gap": 0.3
   },
   {
-   "text": "The bitcoin was worth about forty-one dollars then.",
-   "caps": "THE BITCOIN WAS|WORTH ABOUT|*FORTY-ONE* DOLLARS|THEN.",
-   "gap": 0.3,
-   "picture": "a small $41 tag on a coin pile"
+   "text": "Years later, that same bitcoin was worth over a billion.",
+   "caps": "YEARS LATER,|THAT SAME BITCOIN|WAS WORTH OVER A|*BILLION*.",
+   "gap": 0.3
   },
   {
-   "text": "Years later, those pizzas were worth many millions of dollars.",
-   "caps": "YEARS LATER,|THOSE PIZZAS WERE|WORTH MANY|*MILLIONS* OF|DOLLARS.",
-   "gap": 0.55,
-   "picture": "the same coins in a giant tower, a pizza on top",
-   "punch": true
+   "text": "He said it was a great deal at the time.",
+   "caps": "HE SAID IT WAS A|GREAT *DEAL* AT THE|TIME.",
+   "gap": 0.3
   },
   {
-   "text": "Never throw away your receipts.",
-   "caps": "NEVER THROW AWAY|YOUR *RECEIPTS*.",
+   "text": "Bitcoin fans still have a pizza day for it, every year.",
+   "caps": "BITCOIN FANS|STILL HAVE A|PIZZA *DAY* FOR IT,|EVERY YEAR.",
+   "gap": 0.45
+  },
+  {
+   "text": "What did you spend forty-one dollars on this month?",
+   "caps": "WHAT DID YOU|SPEND FORTY-ONE|*DOLLARS* ON THIS|MONTH?",
    "gap": 0.15,
-   "picture": "a crumpled pizza receipt, gold glow"
+   "punch": true
   }
  ]
 }

@@ -29,7 +29,7 @@ def s2(t):
     livingroom(); k, a = Q.pop(t, 2, 'buggy'); person(250, F, 520, 'stand', look=ME, to='point', u=.7); buggy(740, F - 10, 460 * k, a, int(10 * seg(t, S(2) + .5, S(2) + 2.5)))
 def s3(t):
     street(); k, a = Q.pop(t, 3, 'car'); p = 160 + 20 * t; person(p, F, 540, 'walk', look=ME, to='carry', u=.8); basket(p + 200, F - 140, 200, 1)
-    text('NO CAR', 560, 590, 120, WHITE, a, outline=10); car2(800, F + 10, 300 * k, (.50, .55, .62)); cross(800, F - 130, 120 * eo(seg(t, S(3) + .4, S(3) + 1.2)), 1, RED, 1, 20)
+    text('NO CAR', 560, 590, 120, WHITE, a, outline=10); car2(800, F - 40, 300 * k, (.50, .55, .62)); cross(800, F - 150, 120 * eo(seg(t, S(3) + .4, S(3) + 1.2)), 1, RED, 1, 20)
 def s4(t):
     campus(); k, a = Q.pop(t, 4, 'university'); person(250, F, 520, 'stand', look=ME, to='point', u=.7); cheque(760, 700, 440 * k, a, '$150,000', -.06); building(800, F - 10, 340, 5, a, (.30, .22, .38))
 def s5(t):

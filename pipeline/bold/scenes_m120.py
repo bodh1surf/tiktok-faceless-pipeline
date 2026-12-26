@@ -44,7 +44,7 @@ def s6(t):
     office(); k, a = Q.pop(t, 6, 'eyes'); stage_glow(760, F - 300, 480, GOLD, .5 * a); person(230, F, 520, 'stand', 'you', to='carry', u=.7); hbox(760, F - 20, 280, 1)
     u = seg(t, S(6) + .4, S(6) + 1.6); coin(760, 860 + 380 * eo(u), 62, 1, GOLD, '£')
 def cover(F, T):
-    office(); stage_glow(CX, F - 500, 520, GOLD, .4); eyes(CX, F - 700, 560, 1); hbox(CX, F - 20, 320, 1); person(170, F, 560, 'stand', 'you', to='carry', u=.8)
+    office(); stage_glow(CX, F - 500, 520, GOLD, .4); eyes(CX + 80, F - 560, 400, 1); hbox(CX + 80, F - 20, 300, 1); person(170, F, 560, 'stand', 'you', to='carry', u=.8)
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

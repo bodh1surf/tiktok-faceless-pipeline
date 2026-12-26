@@ -186,5 +186,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 215 | m247 | In Italy, sitting down can double your bill | Fri 26 Mar 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/215-m247-price-of-a-chair/POST.md` |
 | 218 | m253 | At twenty-three, he was told he was too old | Sun 28 Mar 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/218-m253-too-old-at-23/POST.md` |
 | 216 | m249 | In Germany, people leave money next to the trash | Wed 31 Mar 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/216-m249-bottles-by-the-bin/POST.md` |
+| 156 | m120 | Photos of eyes made people pay nearly triple | Thu 21 Jan 2027 23:00 | Memory Reboot - VØJ & Narvent (-12 dB) | READY | `ready/156-m120-eyes-honesty-box/POST.md` |
+| 157 | m122 | She washed laundry for seventy-five years | Sun 31 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/157-m122-laundry-75-years/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

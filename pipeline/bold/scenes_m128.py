@@ -28,15 +28,15 @@ def s2(t):
     street(); k, a = Q.pop(t, 2, 'random'); person(230, F, 520, 'stand', 'you', to='point', u=.7); mailbox(780, F - 10, 300 * k, a)
     for i in range(4): oval(560 + i * 130, 760 + 15 * math.sin(t * 2 + i), 60, 40, (.95, .94, .90), a)
 def s3(t):
-    office(); k, a = Q.pop(t, 3, 'thirty'); person(230, F, 520, 'stand', 'you', to='point', u=.7); survey(500, 720, 240, 1, 0); bar(740, 1280, 150, 560, .36 * eo(seg(t, S(3) + .3, S(3) + 1.5)), (.55, .60, .70), 1, '36%')
+    office(); k, a = Q.pop(t, 3, 'thirty'); person(230, F, 520, 'stand', 'you', to='point', u=.7); survey(500, 720, 240, 1, 0); bar(740, 1280, 150, 560, .36 * eo(seg(t, S(3) + .3, S(3) + 1.5)), (.86, .90, .98), 1, '36%')
 def s4(t):
     office(); k, a = Q.pop(t, 4, 'forty'); person(230, F, 520, 'stand', 'you', to='point', u=.7); survey(500, 720, 240, 1, 1); bar(740, 1280, 150, 560, .48 * eo(seg(t, S(4) + .3, S(4) + 1.5)), (.35, .60, .90), 1, '48%')
 def s5(t):
     office(); k, a = Q.pop(t, 5, 'sticky'); person(230, F, 520, 'stand', 'you', to='point', u=.7); survey(500, 720, 240, 1, 2); bar(740, 1280, 150, 560, .76 * eo(seg(t, S(5) + .3, S(5) + 1.5)), GOLD, 1, '75%+')
 def s6(t):
-    office(); k, a = Q.pop(t, 6, 'square'); stage_glow(CX, 840, 520, GOLD, .4 * a); person(230, F, 520, 'stand', 'you', to='point', u=.7); frect(CX - 150 * k, 700, 300 * k, 300 * k, 6, YEL, a)
+    office(); k, a = Q.pop(t, 6, 'square'); stage_glow(CX, 840, 520, GOLD, .4 * a); person(230, F - 90, 480, 'stand', 'you', to='point', u=.7); frect(CX - 150 * k, 700, 300 * k, 300 * k, 6, YEL, a)
 def s7(t):
-    office(); k, a = Q.pop(t, 7, 'person'); stage_glow(CX, 840, 520, GOLD, .5 * a); person(230, F, 520, 'stand', 'you', to='carry', u=.7); pencil(760, 900, 360 * k, a, -.6)
+    office(); k, a = Q.pop(t, 7, 'person'); stage_glow(CX, 840, 520, GOLD, .5 * a); person(230, F - 90, 480, 'stand', 'you', to='carry', u=.7); pencil(760, 900, 360 * k, a, -.6)
 def cover(F, T):
     office(); stage_glow(CX, F - 500, 520, GOLD, .4); survey(CX, F - 560, 520, 1, 2); person(160, F, 560, 'stand', 'you', to='point', u=.8)
 def _w(f):

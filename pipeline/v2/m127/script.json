@@ -1,0 +1,73 @@
+{
+ "id": "m127",
+ "title": "He shipped himself home in a box",
+ "series": "It Really Happened",
+ "part": 11,
+ "series_tag": "IT REALLY HAPPENED 11",
+ "hooks": [
+  "He shipped himself home in a box.",
+  "A runner flew home in a crate.",
+  "Sixty-three hours in a wooden box.",
+  "He couldn't afford the plane ticket home.",
+  "The man who mailed himself to Australia.",
+  "He missed the Olympics, then missed his daughter's birthday.",
+  "Reg Spiers and the cargo flight.",
+  "He went home as freight.",
+  "A wooden crate, a cargo plane, a birthday.",
+  "He wanted to be home for his daughter's birthday."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "He shipped himself home in a box. Comment how far you'd go to make a birthday. #story #itreallyhappened #funny #family #fyp",
+ "facts": "Reg Spiers (Australian), 1964: went to England to try to qualify for the Australian Olympic team, failed, was penniless, and wanted to get home for his daughter's birthday; was air-freighted in a wooden box from London to Australia on a sixty-three-hour flight, nearly dehydrating on the runway in Mumbai; reached Perth. Source: https://en.wikipedia.org/wiki/Reg_Spiers . Researcher to confirm. Not American.",
+ "lines": [
+  {
+   "text": "He shipped himself home in a box.",
+   "caps": "HE SHIPPED HIMSELF|HOME IN A *BOX*.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant wooden crate on a cargo plane ramp, a man cyan YOU inside, a counter 63 HOURS, ? ring; pop 0.4 s crate, 1.2 s counter"
+  },
+  {
+   "text": "Reg Spiers was an Australian runner who went to England to chase an Olympic spot.",
+   "caps": "REG SPIERS WAS AN|AUSTRALIAN *RUNNER*|WHO WENT TO|ENGLAND TO CHASE|AN OLYMPIC SPOT.",
+   "gap": 0.3,
+   "picture": "a runner on a track, a plane on a map"
+  },
+  {
+   "text": "He missed out. By the end, he had no money left.",
+   "caps": "HE MISSED OUT.|BY THE END,|HE HAD NO *MONEY*|LEFT.",
+   "gap": 0.3,
+   "picture": "an empty wallet, a track in the background"
+  },
+  {
+   "text": "But his daughter's birthday was coming, and he wanted to be home.",
+   "caps": "BUT HIS DAUGHTER'S|*BIRTHDAY* WAS|COMING,|AND HE WANTED TO|BE HOME.",
+   "gap": 0.3,
+   "picture": "a calendar with a cake circled, a child's drawing"
+  },
+  {
+   "text": "A plane ticket cost too much. So he built a box.",
+   "caps": "A PLANE TICKET|COST TOO MUCH.|SO HE BUILT A *BOX*.",
+   "gap": 0.3,
+   "picture": "a man hammers a wooden crate, an air freight label"
+  },
+  {
+   "text": "He was air freighted to Australia. Sixty-three hours, in a crate.",
+   "caps": "HE WAS AIR|*FREIGHTED* TO|AUSTRALIA.|SIXTY-THREE HOURS,|IN A CRATE.",
+   "gap": 0.3,
+   "picture": "the crate rides on cargo through three airports"
+  },
+  {
+   "text": "He almost didn't make it. But he got home.",
+   "caps": "HE ALMOST DIDN'T|MAKE IT.|BUT HE GOT *HOME*.",
+   "gap": 0.15,
+   "picture": "the crate opens in Perth, a girl runs toward him",
+   "punch": true
+  }
+ ]
+}

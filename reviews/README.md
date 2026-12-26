@@ -275,3 +275,13 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m173 | 65501a0056f3 | APPROVED | 2 2 1 2 2 = 9 | stop D 2nd-3rd | Not verified: sound cues |
 | m175 | 91719e440be3 | APPROVED | 2 2 1 2 2 = 9 | stop C 1st-3rd | Not verified: sound cues |
 | m177 | 8718dec00130 | APPROVED | 2 2 1 2 2 = 9 | stop A 1st-2nd | Not verified: sound cues |
+| m159 | 0b54c5599d23 | APPROVED | 2 2 1 2 2 = 9 | stop E 2nd-3rd | Not verified: sound cues |
+| m167 | c68f0c5ce50b | APPROVED | 2 2 1 2 2 = 9 | stop D 2nd-3rd | Not verified: sound cues |
+| m179 | a9eedc885bb7 | APPROVED | 2 2 1 2 2 = 9 | stop F 2nd-3rd | Not verified: sound cues |
+| m183 | 3da42263def6 | APPROVED | 2 2 1 2 2 = 9 | stop C 2nd-3rd | Not verified: sound cues |
+| m185 | 38f6becb75d8 | APPROVED | 2 2 1 2 2 = 9 | stop D 2nd-3rd | Not verified: sound cues |
+| m187 | 6cc0e97a0ed9 | APPROVED | 2 2 1 2 2 = 9 | stop B 2nd-3rd | Not verified: sound cues |
+| m189 | 93f44526f2b3 | APPROVED | 2 2 1 2 2 = 9 | stop F 1st-3rd | Not verified: sound cues |
+| m191 | 3a51554d0016 | APPROVED | 2 2 1 2 2 = 9 | stop D 2nd-3rd | Not verified: sound cues |
+| m197 | 58f6cfa3c27c | APPROVED | 2 2 1 2 2 = 9 | stop E 2nd-3rd | Not verified: sound cues |
+| m193 | 5d96937bad75 | DENIED (audio M2 peak -0.7; fixed file 40a4fd53c5db not on release) | 2 2 1 2 2 = 9 | stop F 2nd-3rd | Not verified: sound cues |

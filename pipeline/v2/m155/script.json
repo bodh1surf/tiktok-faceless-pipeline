@@ -1,6 +1,6 @@
 {
  "id": "m155",
- "title": "Two melons sold for forty-five thousand dollars",
+ "title": "Forty-five thousand dollars for two melons",
  "series": "The Real Price",
  "part": 6,
  "series_tag": "THE REAL PRICE 6",
@@ -23,44 +23,48 @@
  "volume": "-12 dB",
  "sound": "Can You Hear The Music (Ludwig Göransson)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "Two melons sold for forty-five thousand dollars. Comment the most you've paid for fruit. #realprice #japan #food #story #fyp",
- "facts": "Pair of Yubari melons sold for a record ¥5 million (about $45,500) at the season's first auction at a Sapporo wholesale market; buyer Pokka Sapporo Food & Beverage Ltd., which bid to mark the 10th anniversary of its melon-flavored soda water; melons usually sell for ¥4,000-¥10,000 each and are often given as gifts in Japan; the previous year's first-auction record was ¥3.2 million. Source: https://japantimes.co.jp/news/2019/05/24/business/pair-hokkaido-melons-fetch-record-45500-seasons-first-auction ; second source (SBS / SCMP) for the Researcher to add. Do not say the year; say 'about'.",
+ "caption": "45 thousand dollars for two melons. What's the most you've paid for fruit? #realprice #japan #melon #truestory #fyp",
+ "facts": "Pair of Yubari melons, first auction of the season, Sapporo, 24 May 2019: 5 million yen, about 45,500 dollars; buyer Pokka Sapporo Food and Beverage, for the 10th anniversary of its melon soda; to be displayed at Sapporo Dome and New Chitose Airport; normal price 4,000 to 10,000 yen each, about 36 to 91 dollars (https://japantimes.co.jp/news/2019/05/24/business/pair-hokkaido-melons-fetch-record-45500-seasons-first-auction ; http://www.xinhuanet.com/english/2019-05/24/c_138086532.htm ). Not called a record: 5.8 million yen in May 2026 (https://www.nippon.com/en/news/yjj2026052200376/ ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Two melons sold for forty-five thousand dollars.",
-   "caps": "TWO *MELONS* SOLD|FOR FORTY-FIVE|THOUSAND DOLLARS.",
-   "gap": 0.3,
-   "picture": "frame 0: an auction hall in Sapporo, two giant orange melons on a pedestal, a paddle raised, giant 5,000,000 YEN, ? ring; pop 0.4 s melons, 1.2 s ring"
+   "text": "Somebody paid forty-five thousand dollars for two melons.",
+   "caps": "SOMEBODY PAID|FORTY-FIVE|*THOUSAND* DOLLARS|FOR TWO MELONS.",
+   "gap": 0.3
   },
   {
-   "text": "They were Yubari melons from Hokkaido, Japan. A normal one costs about thirty to ninety dollars.",
-   "caps": "THEY WERE *YUBARI*|MELONS FROM|HOKKAIDO, JAPAN.|A NORMAL ONE COSTS|ABOUT THIRTY TO|NINETY DOLLARS.",
-   "gap": 0.3,
-   "picture": "a melon with a gift ribbon in a shop"
+   "text": "They were Yubari melons, from one small town in Japan. A normal one costs about forty to ninety dollars.",
+   "caps": "THEY WERE YUBARI|MELONS,|FROM ONE SMALL|TOWN IN JAPAN.|A NORMAL ONE|COSTS ABOUT FORTY|TO *NINETY*|DOLLARS.",
+   "gap": 0.3
   },
   {
-   "text": "In Japan, they are given as gifts, so the best ones become status symbols.",
-   "caps": "IN JAPAN,|THEY ARE GIVEN AS|*GIFTS*,|SO THE BEST ONES|BECOME STATUS|SYMBOLS.",
-   "gap": 0.3,
-   "picture": "a melon in a gift box handed over with a bow"
+   "text": "Every year, the first two go to auction.",
+   "caps": "EVERY YEAR,|THE FIRST TWO GO|TO *AUCTION*.",
+   "gap": 0.3
   },
   {
-   "text": "At the first auction of the season, a bidder paid five million yen for just two.",
-   "caps": "AT THE FIRST|*AUCTION* OF THE|SEASON,|A BIDDER PAID FIVE|MILLION YEN FOR|JUST TWO.",
-   "gap": 0.3,
-   "picture": "a gavel, a paddle, a counter climbs to 5,000,000"
+   "text": "But the winner didn't buy them to eat.",
+   "caps": "BUT THE WINNER|DIDN'T BUY THEM|TO *EAT*.",
+   "gap": 0.3
   },
   {
-   "text": "Who bought them? A soda company, celebrating ten years of its melon soda.",
-   "caps": "WHO BOUGHT THEM?|A *SODA* COMPANY,|CELEBRATING TEN|YEARS OF ITS MELON|*SODA*.",
-   "gap": 0.3,
-   "picture": "a melon soda bottle, a banner 10 YEARS"
+   "text": "It planned to show them off, at a stadium and an airport.",
+   "caps": "IT PLANNED TO|SHOW THEM OFF,|AT A STADIUM AND|AN *AIRPORT*.",
+   "gap": 0.3
   },
   {
-   "text": "They bought two melons to sell more soda.",
-   "caps": "THEY BOUGHT TWO|MELONS TO SELL|MORE *SODA*.",
+   "text": "Because the winner was a soda company. And its melon soda had just turned ten.",
+   "caps": "BECAUSE THE|WINNER WAS A *SODA*|COMPANY.|AND ITS MELON|SODA HAD JUST|TURNED TEN.",
+   "gap": 0.3
+  },
+  {
+   "text": "That's not the price of fruit. That's the price of an advert.",
+   "caps": "THAT'S NOT THE|PRICE OF FRUIT.|THAT'S THE PRICE|OF AN *ADVERT*.",
+   "gap": 0.45
+  },
+  {
+   "text": "And here you are, hearing about it.",
+   "caps": "AND HERE YOU ARE,|*HEARING* ABOUT IT.",
    "gap": 0.15,
-   "picture": "a melon beside a soda can, a gold glow",
    "punch": true
   }
  ]

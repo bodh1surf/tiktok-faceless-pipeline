@@ -1,6 +1,6 @@
 {
  "id": "m149",
- "title": "He thought a marathon was twenty-six kilometers",
+ "title": "He showed up to marathon training in a suit",
  "series": "Started Late",
  "part": 6,
  "series_tag": "STARTED LATE 6",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "Time (Hans Zimmer)",
- "caption": "He thought a marathon was twenty-six kilometers. Comment what you'd start at eighty-four. #startedlate #running #story #neverlate #fyp",
- "facts": "Fauja Singh (Punjab-born British runner): returned to running in 1995 (about 84 by his claimed birth date); ran the London Marathon in 2000 at a claimed age of 89, having thought a marathon was about 26 km, not 26 miles; finished the 2011 Toronto Waterfront Marathon in 8:11:06 at a claimed age of 100; Guinness refused to include him because he had no birth certificate (not issued in Indian villages then); his British passport listed 1 April 1911; said 'I run while talking to God'. Source: https://en.wikipedia.org/wiki/Fauja_Singh ; second source (Britannica/BBC) for the Researcher to add. Say 'at a claimed age' or 'he said'.",
+ "caption": "He showed up to marathon training in a suit. He was 89. What would you start at 89? #startedlate #running #marathon #truestory #fyp",
+ "facts": "Fauja Singh, first London Marathon April 2000, 6 h 54 min, passport birth date 1 April 1911; about ten weeks of training with coach Harmander Singh; came to the first session in a three-piece suit; as a child could not walk (nickname danda = stick); Toronto Waterfront Marathon 2011 at 100 (over eight hours: sources give 8:11 and 8:25, so no time is said); Guinness asked for a birth document made in the year of birth, he had none (ESPN: https://africa.espn.com/espn/feature/story/_/page/Fauja-Singh/fauja-singh-runner ; https://thebetterindia.com/23273/story-of-fauja-singh-worlds-oldest-marathon-runner ; https://en.wikipedia.org/wiki/Fauja_Singh ). The '26 km' story had one weak source and is out. No death mentioned. Checked 26 Dec.",
  "lines": [
   {
-   "text": "He thought a marathon was twenty-six kilometers.",
-   "caps": "HE THOUGHT A|MARATHON WAS|TWENTY-SIX|*KILOMETERS*.",
-   "gap": 0.3,
-   "picture": "frame 0: a start line in London, a thin old man cyan YOU in a turban and running shoes, a giant sign 26 KM crossed out to 26 MILES, ? ring; pop 0.4 s sign, 1.2 s ring"
+   "text": "He showed up to marathon training in a suit.",
+   "caps": "HE SHOWED UP TO|MARATHON TRAINING|IN A *SUIT*.",
+   "gap": 0.3
   },
   {
-   "text": "Fauja Singh started running seriously at eighty-four.",
-   "caps": "FAUJA SINGH|STARTED RUNNING|SERIOUSLY AT|*EIGHTY-FOUR*.",
-   "gap": 0.3,
-   "picture": "an old man tying running shoes"
+   "text": "His passport said he was eighty-nine.",
+   "caps": "HIS PASSPORT SAID|HE WAS|*EIGHTY-NINE*.",
+   "gap": 0.3
   },
   {
-   "text": "Five years later, he entered the London Marathon. He thought a marathon was twenty-six kilometers, not miles.",
-   "caps": "FIVE YEARS LATER,|HE ENTERED THE|LONDON MARATHON.|HE THOUGHT A|MARATHON WAS|TWENTY-SIX|KILOMETERS,|NOT *MILES*.",
-   "gap": 0.3,
-   "picture": "a signpost 26 KM, a GIANT correction MILES stamped across it"
+   "text": "As a little boy, Fauja Singh had legs so weak he couldn't walk. The village kids called him the stick.",
+   "caps": "AS A LITTLE BOY,|FAUJA SINGH HAD|LEGS SO WEAK HE|COULDN'T *WALK*.|THE VILLAGE KIDS|CALLED HIM THE|STICK.",
+   "gap": 0.3
   },
   {
-   "text": "He ran it anyway. He said he ran while talking to God.",
-   "caps": "HE RAN IT ANYWAY.|HE SAID HE RAN|WHILE TALKING TO|*GOD*.",
-   "gap": 0.3,
-   "picture": "a runner on a London bridge, a gold light above"
+   "text": "Now he had ten weeks to get ready for the London Marathon.",
+   "caps": "NOW HE HAD TEN|WEEKS TO GET|READY FOR THE|*LONDON* MARATHON.",
+   "gap": 0.3
   },
   {
-   "text": "At one hundred, he finished the Toronto marathon in just over eight hours.",
-   "caps": "AT ONE *HUNDRED*,|HE FINISHED THE|TORONTO MARATHON|IN JUST OVER EIGHT|HOURS.",
-   "gap": 0.3,
-   "picture": "a finish tape, a clock reading 8:11:06"
+   "text": "He finished it in six hours and fifty-four minutes.",
+   "caps": "HE FINISHED IT IN|SIX HOURS AND|FIFTY-FOUR|*MINUTES*.",
+   "gap": 0.3
   },
   {
-   "text": "Guinness refused to count it. They wanted a birth certificate.",
-   "caps": "*GUINNESS* REFUSED|TO COUNT IT.|THEY WANTED A|BIRTH CERTIFICATE.",
-   "gap": 0.55,
-   "picture": "a record book stamped REFUSED, a form",
-   "punch": true
+   "text": "At a hundred, he finished another one.",
+   "caps": "AT A *HUNDRED*,|HE FINISHED|ANOTHER ONE.",
+   "gap": 0.3
   },
   {
-   "text": "His village in India never issued them.",
-   "caps": "HIS *VILLAGE* IN|INDIA NEVER ISSUED|THEM.",
+   "text": "Guinness wouldn't count it. They wanted a birth certificate. He never had one.",
+   "caps": "GUINNESS WOULDN'T|COUNT IT.|THEY WANTED A|BIRTH|*CERTIFICATE*.|HE NEVER HAD ONE.",
+   "gap": 0.45
+  },
+  {
+   "text": "He was older than the paperwork.",
+   "caps": "HE WAS OLDER THAN|THE *PAPERWORK*.",
    "gap": 0.15,
-   "picture": "a small village scene, an empty file cabinet"
+   "punch": true
   }
  ]
 }

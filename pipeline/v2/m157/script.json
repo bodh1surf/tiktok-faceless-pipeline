@@ -1,9 +1,9 @@
 {
  "id": "m157",
- "title": "He walked twenty miles to work daily",
- "series": "People You Know",
- "part": 12,
- "series_tag": "PEOPLE YOU KNOW 12",
+ "title": "His commute was twenty-one miles. He walked it.",
+ "series": "It Really Happened",
+ "part": 17,
+ "series_tag": "IT REALLY HAPPENED 17",
  "hooks": [
   "He walked twenty miles to work daily.",
   "A man walked twenty miles to work for ten years.",
@@ -23,50 +23,53 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "where am i supposed to go? (ridgeclub)",
- "caption": "He walked twenty miles to work daily. Comment what you'd do if your car broke down for ten years. #story #work #people #itreallyhappened #fyp",
- "facts": "James Robertson, Detroit: after his car broke down, walked more than 20 miles to and from work each weekday for about a decade; a Wayne State student set up a GoFundMe after a Detroit Free Press story (Feb 2015) and it raised more than $300,000; a local dealership gave him a new Ford Taurus; coworker Blake Pollack described him as always '100 percent positive'. Sources: https://www.npr.org/sections/thetwo-way/2015/02/06/384296392/donations-roll-in-for-detroit-man-who-walks-21-miles-to-work ; https://www.csmonitor.com/USA/USA-Update/2015/0207/No-more-walking-to-work-Detroit-man-given-a-Ford-Taurus-and-330-000 . Researcher to confirm. American. Do not say year.",
+ "caption": "His commute was 21 miles. He walked it. How long is yours? #work #commute #truestory #itreallyhappened #fyp",
+ "facts": "James Robertson, Detroit, 21 miles a day on foot, both ways together, plus a short bus ride each way; Honda Accord broke down in 2005; left home about 8 a.m., eight-hour shift ending 10 p.m. (so 2 p.m. start), home around 4 a.m.; Schain Mold and Engineering, Rochester Hills; perfect attendance; Todd Wilson: 'I set our attendance standard by this man' (https://entrepreneur.com/living/56-year-old-detroit-man-walks-21-miles-to-and-from-work-and/242481 ); more than 300,000 dollars raised by a Wayne State student's page and a new Ford Taurus from a dealer (https://www.npr.org/sections/thetwo-way/2015/02/06/384296392/donations-roll-in-for-detroit-man-who-walks-21-miles-to-work ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "He walked twenty miles to work daily.",
-   "caps": "HE WALKED *TWENTY*|MILES TO WORK|DAILY.",
-   "gap": 0.3,
-   "picture": "frame 0: a dark road at dawn, a man cyan YOU in a jacket with a lunchbox walking, a giant 20 MILES, ? ring; pop 0.4 s road sign, 1.2 s ring"
+   "text": "His commute was twenty-one miles. He walked it.",
+   "caps": "HIS COMMUTE WAS|*TWENTY-ONE* MILES.|HE WALKED IT.",
+   "gap": 0.3
   },
   {
-   "text": "James Robertson lived in Detroit and worked miles away. His car broke down.",
-   "caps": "JAMES ROBERTSON|LIVED IN *DETROIT*|AND WORKED MILES|AWAY.|HIS CAR BROKE|DOWN.",
-   "gap": 0.3,
-   "picture": "a city skyline, a broken-down car on blocks"
+   "text": "James Robertson lived in Detroit. His old car died, and the bus only went part of the way.",
+   "caps": "JAMES ROBERTSON|LIVED IN DETROIT.|HIS OLD CAR *DIED*,|AND THE BUS ONLY|WENT PART OF THE|WAY.",
+   "gap": 0.3
   },
   {
-   "text": "So he walked. More than twenty miles, there and back, every working day.",
-   "caps": "SO HE *WALKED*.|MORE THAN TWENTY|MILES,|THERE AND BACK,|EVERY WORKING DAY.",
-   "gap": 0.3,
-   "picture": "a long road, shoes, the sun rising and setting"
+   "text": "So he left home at eight in the morning, for a shift that started at two.",
+   "caps": "SO HE LEFT HOME|AT EIGHT IN THE|MORNING,|FOR A SHIFT THAT|STARTED AT *TWO*.",
+   "gap": 0.3
   },
   {
-   "text": "He did it for about ten years.",
-   "caps": "HE DID IT FOR|ABOUT TEN *YEARS*.",
-   "gap": 0.3,
-   "picture": "ten calendar pages flip, the same road"
+   "text": "He finished at ten at night, and got home around four.",
+   "caps": "HE FINISHED AT|TEN AT NIGHT,|AND GOT HOME|AROUND *FOUR*.",
+   "gap": 0.3
   },
   {
-   "text": "Then a college student heard about it and started an online fundraiser.",
-   "caps": "THEN A COLLEGE|*STUDENT* HEARD|ABOUT IT AND|STARTED AN ONLINE|FUNDRAISER.",
-   "gap": 0.3,
-   "picture": "a student at a laptop, a GoFundMe page"
+   "text": "He did that for ten years. And he never missed a day.",
+   "caps": "HE DID THAT FOR|*TEN* YEARS.|AND HE NEVER|MISSED A DAY.",
+   "gap": 0.3
   },
   {
-   "text": "It raised more than three hundred thousand dollars. A car dealer gave him a new car.",
-   "caps": "IT RAISED MORE|THAN THREE HUNDRED|THOUSAND DOLLARS.|A CAR *DEALER* GAVE|HIM A NEW CAR.",
-   "gap": 0.3,
-   "picture": "a GIANT car key handed over, coins pouring"
+   "text": "His boss said, I set our attendance standard by this man.",
+   "caps": "HIS BOSS SAID,|I SET OUR|ATTENDANCE|*STANDARD* BY THIS|MAN.",
+   "gap": 0.3
   },
   {
-   "text": "A coworker said he was always one hundred percent positive.",
-   "caps": "A COWORKER SAID HE|WAS ALWAYS ONE|HUNDRED PERCENT|*POSITIVE*.",
+   "text": "Then a college student started a fundraiser. Strangers sent more than three hundred thousand dollars.",
+   "caps": "THEN A COLLEGE|STUDENT STARTED A|FUNDRAISER.|STRANGERS SENT|MORE THAN *THREE*|HUNDRED THOUSAND|DOLLARS.",
+   "gap": 0.3
+  },
+  {
+   "text": "And a car dealer gave him a brand new car.",
+   "caps": "AND A CAR DEALER|GAVE HIM A BRAND|NEW *CAR*.",
+   "gap": 0.45
+  },
+  {
+   "text": "So what's your excuse for Monday?",
+   "caps": "SO WHAT'S YOUR|EXCUSE FOR|*MONDAY*?",
    "gap": 0.15,
-   "picture": "a smiling man with a thumbs up, a gold glow",
    "punch": true
   }
  ]

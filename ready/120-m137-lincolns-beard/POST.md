@@ -1,5 +1,5 @@
 # POST m137: A little girl gave Lincoln his beard  (NO. 120)
-Status: **IN REVIEW**  ·  Target slot: **Tue 26 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **IN REVIEW**  ·  Target slot: **Sun 31 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m137-lincolns-beard.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m137-lincolns-beard.mp4`) |

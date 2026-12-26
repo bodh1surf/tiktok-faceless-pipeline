@@ -1,6 +1,6 @@
 {
  "id": "m153",
- "title": "A twelve-year-old made vanilla possible",
+ "title": "Botanists couldn't do it. A twelve-year-old did.",
  "series": "The Real Price",
  "part": 5,
  "series_tag": "THE REAL PRICE 5",
@@ -23,50 +23,53 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
- "caption": "A twelve-year-old made vanilla possible. Comment the most expensive thing in your kitchen. #realprice #vanilla #history #story #fyp",
- "facts": "Edmond Albius (born c.1829, enslaved on Réunion, then a French colony): in 1841, aged 12, found that vanilla could be pollinated by hand, lifting the rostellum with a thin stick or blade of grass and pressing the anther against the stigma with his thumb; the natural pollinator does not live outside the orchid's range; nearly all vanilla is still pollinated by hand; after slavery was abolished in 1848 he left the plantation, was later convicted of stealing jewelry and sentenced to ten years (commuted after five); died in poverty in 1880. Source: https://en.wikipedia.org/wiki/Edmond_Albius ; second source (Smithsonian / Britannica) for the Researcher to add. France/Réunion, not American.",
+ "caption": "Botanists couldn't do it. A 12-year-old did. Did you know vanilla is still made by hand? #realprice #vanilla #history #truestory #fyp",
+ "facts": "Edmond Albius, born 1829, enslaved at Belle-vue, Sainte-Suzanne, Réunion (then Bourbon); 1841, aged 12, hand-pollinated the vanilla orchid; the vine had been there 22 years without fruit; two pods found; taken round the island to teach other enslaved workers; exports to France none in 1841, 200 tonnes in 1898; request for a stipend never answered (https://www.nationalgeographic.com/science/article/the-little-boy-who-shouldve-vanished-but-didnt ; https://www.linnean.org/news/2019/10/16/edmond-albius ; https://en.wikipedia.org/wiki/Edmond_Albius ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "A twelve-year-old made vanilla possible.",
-   "caps": "A *TWELVE-YEAR-OLD*|MADE VANILLA|POSSIBLE.",
-   "gap": 0.3,
-   "picture": "frame 0: a green vanilla vine on a tropical island, a boy cyan YOU holding a thin stick and a yellow orchid flower, giant 12, ? ring; pop 0.4 s flower, 1.2 s ring"
+   "text": "Botanists couldn't do it. A twelve-year-old did.",
+   "caps": "BOTANISTS|COULDN'T DO IT.|A *TWELVE-YEAR-OLD*|DID.",
+   "gap": 0.3
   },
   {
-   "text": "Vanilla comes from an orchid. In its home, a tiny insect pollinates it.",
-   "caps": "VANILLA COMES FROM|AN *ORCHID*.|IN ITS HOME,|A TINY INSECT|POLLINATES IT.",
-   "gap": 0.3,
-   "picture": "a vanilla orchid and a tiny insect on a map of Mexico"
+   "text": "This vanilla vine had grown on the island of Réunion for twenty-two years. It never made a single pod.",
+   "caps": "THIS VANILLA VINE|HAD GROWN ON THE|ISLAND OF RÉUNION|FOR *TWENTY-TWO*|YEARS.|IT NEVER MADE A|SINGLE POD.",
+   "gap": 0.3
   },
   {
-   "text": "On an island far away, that insect doesn't live. So the flowers never made pods.",
-   "caps": "ON AN *ISLAND* FAR|AWAY,|THAT INSECT|DOESN'T LIVE.|SO THE FLOWERS|NEVER MADE PODS.",
-   "gap": 0.3,
-   "picture": "a vine with flowers and no pods, an empty bee icon"
+   "text": "The bees that pollinate it live in Mexico.",
+   "caps": "THE BEES THAT|POLLINATE IT LIVE|IN *MEXICO*.",
+   "gap": 0.3
   },
   {
-   "text": "In eighteen forty-one, an enslaved twelve-year-old named Edmond Albius found a way.",
-   "caps": "IN EIGHTEEN|FORTY-ONE,|AN ENSLAVED|TWELVE-YEAR-OLD|NAMED EDMOND|*ALBIUS* FOUND A|WAY.",
-   "gap": 0.3,
-   "picture": "a boy at a vine, a lifted flap of the flower"
+   "text": "Edmond was twelve, and enslaved on the plantation. He lifted a tiny flap with a stick, and pressed with his thumb.",
+   "caps": "EDMOND WAS|TWELVE,|AND *ENSLAVED* ON|THE PLANTATION.|HE LIFTED A TINY|FLAP WITH A|STICK,|AND PRESSED WITH|HIS THUMB.",
+   "gap": 0.3
   },
   {
-   "text": "He lifted a tiny flap with a stick and pressed the flower with his thumb.",
-   "caps": "HE LIFTED A TINY|FLAP WITH A STICK|AND PRESSED THE|FLOWER WITH HIS|*THUMB*.",
-   "gap": 0.3,
-   "picture": "a GIANT thumb on a flower, the stick beside it"
+   "text": "Two pods grew.",
+   "caps": "TWO *PODS* GREW.",
+   "gap": 0.3
   },
   {
-   "text": "It worked. It's still how nearly all vanilla is made, flower by flower, by hand.",
-   "caps": "IT WORKED.|IT'S STILL HOW|NEARLY ALL VANILLA|IS MADE,|FLOWER BY FLOWER,|BY *HAND*.",
-   "gap": 0.3,
-   "picture": "rows of hands pollinating flowers"
+   "text": "So they sent him from farm to farm, to teach everyone else.",
+   "caps": "SO THEY SENT HIM|FROM FARM TO|FARM,|TO *TEACH* EVERYONE|ELSE.",
+   "gap": 0.3
   },
   {
-   "text": "That's why vanilla is expensive. He died poor.",
-   "caps": "THAT'S WHY VANILLA|IS EXPENSIVE.|HE DIED *POOR*.",
+   "text": "The island went from no vanilla to two hundred tons a year.",
+   "caps": "THE ISLAND WENT|FROM NO VANILLA|TO TWO HUNDRED|*TONS* A YEAR.",
+   "gap": 0.3
+  },
+  {
+   "text": "He asked for a small pension. Nobody answered.",
+   "caps": "HE ASKED FOR A|SMALL PENSION.|NOBODY *ANSWERED*.",
+   "gap": 0.45
+  },
+  {
+   "text": "Almost all vanilla is still made his way. One flower at a time, by hand.",
+   "caps": "ALMOST ALL|VANILLA IS STILL|MADE HIS WAY.|ONE FLOWER AT A|TIME,|BY *HAND*.",
    "gap": 0.15,
-   "picture": "a vanilla pod beside a price tag, a gold glow",
    "punch": true
   }
  ]

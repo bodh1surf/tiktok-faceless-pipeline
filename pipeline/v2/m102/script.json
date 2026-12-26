@@ -1,0 +1,85 @@
+{
+ "id": "m102",
+ "title": "One word added seven miles an hour",
+ "series": "What People Really Do",
+ "part": 9,
+ "series_tag": "WHAT PEOPLE REALLY DO 9",
+ "hooks": [
+  "One word added seven miles an hour.",
+  "Smashed versus hit: seven miles an hour apart.",
+  "A single verb changed their memory.",
+  "Students swore they saw broken glass. There was none.",
+  "One word rewrote what they remembered.",
+  "Smashed, forty-one. Hit, thirty-four.",
+  "How fast were the cars going when they smashed?",
+  "The word smashed made glass appear.",
+  "Ask the question differently, remember differently.",
+  "Mind your verbs."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "One word added seven miles an hour to what they remembered. Comment a memory you're not sure about. #psychology #memory #study #mindset #fyp",
+ "facts": "Loftus & Palmer (1974), 'Reconstruction of automobile destruction', Journal of Verbal Learning and Verbal Behavior 13: 585-589. Exp 1 (45 students): mean speed estimates smashed 40.8 mph, collided 39.3, bumped 38.1, hit 34.0, contacted 31.8. Exp 2 (150 students, 50 per group): broken glass reported smashed 32% (16/50), hit 14% (7/50), control 12%. Via simplypsychology.org/loftus-palmer.html (secondary). Researcher to confirm in the paper. Use only smashed vs hit.",
+ "lines": [
+  {
+   "text": "One word added seven miles an hour.",
+   "caps": "ONE *WORD* ADDED|SEVEN MILES AN|HOUR.",
+   "gap": 0.3,
+   "picture": "frame 0: two crashed cars, a speed counter 34 beside 41, a giant SMASHED vs HIT tag, ? ring; pop 0.4 s counter, 1.2 s ring"
+  },
+  {
+   "text": "Students watched films of car crashes. Then they were asked how fast the cars were going.",
+   "caps": "STUDENTS WATCHED|*FILMS* OF CAR|CRASHES.|THEN THEY WERE|ASKED HOW FAST THE|CARS WERE GOING.",
+   "gap": 0.3,
+   "picture": "a classroom screen with a car crash, a hand raised"
+  },
+  {
+   "text": "One group heard, when the cars hit each other. Another heard, when they smashed into each other.",
+   "caps": "ONE GROUP HEARD,|WHEN THE CARS HIT|EACH OTHER.|ANOTHER HEARD,|WHEN THEY *SMASHED*|INTO EACH OTHER.",
+   "gap": 0.3,
+   "picture": "two question cards: HIT and SMASHED"
+  },
+  {
+   "text": "The hit group guessed about thirty-four miles an hour.",
+   "caps": "THE *HIT* GROUP|GUESSED ABOUT|THIRTY-FOUR MILES|AN HOUR.",
+   "gap": 0.3,
+   "picture": "a speed gauge settles at 34"
+  },
+  {
+   "text": "The smashed group guessed about forty-one.",
+   "caps": "THE SMASHED GROUP|GUESSED ABOUT|*FORTY-ONE*.",
+   "gap": 0.3,
+   "picture": "the gauge jumps to 41, gold glow"
+  },
+  {
+   "text": "A week later, they were asked if they saw broken glass. There was none.",
+   "caps": "A WEEK LATER,|THEY WERE ASKED IF|THEY SAW BROKEN|*GLASS*.|THERE WAS NONE.",
+   "gap": 0.3,
+   "picture": "a GIANT window of shattered glass appears, the film frame has none"
+  },
+  {
+   "text": "Thirty-two percent of the smashed group said yes. Only fourteen percent of the hit group.",
+   "caps": "*THIRTY-TWO* PERCENT|OF THE SMASHED|GROUP SAID YES.|ONLY FOURTEEN|PERCENT OF THE HIT|GROUP.",
+   "gap": 0.3,
+   "picture": "bar 32% beside 14%"
+  },
+  {
+   "text": "One word rewrote their memory.",
+   "caps": "ONE WORD *REWROTE*|THEIR MEMORY.",
+   "gap": 0.55,
+   "picture": "a hand erases and rewrites a memory card",
+   "punch": true
+  },
+  {
+   "text": "Mind your verbs.",
+   "caps": "MIND YOUR *VERBS*.",
+   "gap": 0.15,
+   "picture": "a giant word SMASHED shrinks to HIT"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "m108",
+ "title": "She started painting at seventy-eight",
+ "series": "Started Late",
+ "part": 4,
+ "series_tag": "STARTED LATE 4",
+ "hooks": [
+  "She started painting at seventy-eight.",
+  "Arthritis ended her needle and began her brush.",
+  "Grandma Moses painted fifteen hundred canvases.",
+  "A farm wife became a famous painter at eighty.",
+  "She switched from embroidery because her hands hurt.",
+  "Seventy-eight and holding her first brush.",
+  "Her sister suggested it. She said it was easier than baking.",
+  "A first show at eighty.",
+  "Painting was easier than baking a cake.",
+  "Grandma Moses and the late brush."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "She started painting at seventy-eight. Comment what you'd start if your hands could still do it. #startedlate #art #story #grandmamoses #fyp",
+ "facts": "Anna Mary Robertson Moses ('Grandma Moses'), born 7 Sep 1860. Arthritis made embroidery painful (by age 76); her sister Celestia suggested painting; Wikipedia gives 78 as the age she began painting in earnest; first solo show 'What a Farm Wife Painted' Oct 1940, Galerie St. Etienne, New York, age about 80; more than 1,500 canvases over three decades; said painting was easier than baking a cake over a hot stove. Researcher to confirm start age (76 vs 78) and cite Britannica/Smithsonian. Do not say years.",
+ "lines": [
+  {
+   "text": "She started painting at seventy-eight.",
+   "caps": "SHE STARTED|PAINTING AT|*SEVENTY-EIGHT*.",
+   "gap": 0.3,
+   "picture": "frame 0: a farm kitchen, an old woman Anna Moses cyan YOU holding a small brush, giant 78, ? ring; pop 0.4 s brush, 1.2 s ring"
+  },
+  {
+   "text": "Anna Moses was a farm wife, and she embroidered for years.",
+   "caps": "ANNA MOSES WAS A|FARM WIFE,|AND SHE|*EMBROIDERED* FOR|YEARS.",
+   "gap": 0.3,
+   "picture": "an embroidery hoop, a farmhouse porch"
+  },
+  {
+   "text": "Then arthritis made the needle painful.",
+   "caps": "THEN *ARTHRITIS*|MADE THE NEEDLE|PAINFUL.",
+   "gap": 0.3,
+   "picture": "a hand around a needle, a pain mark"
+  },
+  {
+   "text": "Her sister said, try painting. Anna said it was easier than baking a cake over a hot stove.",
+   "caps": "HER SISTER SAID,|TRY *PAINTING*.|ANNA SAID IT WAS|EASIER THAN BAKING|A CAKE OVER A HOT|STOVE.",
+   "gap": 0.3,
+   "picture": "a brush replaces the needle, a cake on a stove crossed out"
+  },
+  {
+   "text": "So she picked up a brush at seventy-eight.",
+   "caps": "SO SHE PICKED UP A|*BRUSH* AT|SEVENTY-EIGHT.",
+   "gap": 0.3,
+   "picture": "a GIANT brush in her hand, first colours on a canvas"
+  },
+  {
+   "text": "At about eighty, she had her first solo show in New York.",
+   "caps": "AT ABOUT *EIGHTY*,|SHE HAD HER FIRST|SOLO SHOW IN NEW|YORK.",
+   "gap": 0.3,
+   "picture": "a gallery door, a sign WHAT A FARM WIFE PAINTED"
+  },
+  {
+   "text": "Over three decades, she painted more than fifteen hundred canvases.",
+   "caps": "OVER THREE|DECADES,|SHE PAINTED MORE|THAN FIFTEEN|HUNDRED *CANVASES*.",
+   "gap": 0.55,
+   "picture": "a wall of canvases fills the frame",
+   "punch": true
+  },
+  {
+   "text": "What is your needle? What could be your brush?",
+   "caps": "WHAT IS YOUR|NEEDLE?|WHAT COULD BE YOUR|*BRUSH*?",
+   "gap": 0.15,
+   "picture": "a hand swaps a needle for a brush, gold glow"
+  }
+ ]
+}

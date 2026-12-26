@@ -1,0 +1,79 @@
+{
+ "id": "m107",
+ "title": "A wrong number wished her happy birthday for eleven years",
+ "series": "People You Know",
+ "part": 11,
+ "series_tag": "PEOPLE YOU KNOW 11",
+ "hooks": [
+  "Eleven birthdays, one wrong number.",
+  "Every birthday, a stranger wrote back.",
+  "She texted her old friend. A stranger replied.",
+  "A wrong number wished her happy birthday.",
+  "Sam saved her number as Birthday.",
+  "The wrong number she never changed.",
+  "She called the wrong number on year eleven.",
+  "Eleven years of happy birthday from a stranger.",
+  "Mia's old number belonged to Sam now.",
+  "The stranger who always answered."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "Eleven birthdays, one wrong number. Comment who still answers your birthday text. #story #friendship #phone #life #fyp",
+ "facts": "Invented story, third person; nobody dies.",
+ "lines": [
+  {
+   "text": "Eleven birthdays, one wrong number.",
+   "caps": "ELEVEN BIRTHDAYS,|ONE *WRONG* NUMBER.",
+   "gap": 0.3,
+   "picture": "frame 0: a phone with an old contact MIA and a reply bubble from an unknown number, giant 11 YEARS, ? ring; pop 0.4 s phone, 1.2 s ring"
+  },
+  {
+   "text": "Every birthday, Ana texted her old friend Mia, who had moved away and changed her number.",
+   "caps": "EVERY BIRTHDAY,|ANA TEXTED HER OLD|FRIEND *MIA*,|WHO HAD MOVED AWAY|AND CHANGED HER|NUMBER.",
+   "gap": 0.3,
+   "picture": "a GIANT phone, Ana typing, a moving van in the window"
+  },
+  {
+   "text": "She never knew. The text went to a stranger named Sam.",
+   "caps": "SHE NEVER KNEW.|THE TEXT WENT TO A|*STRANGER* NAMED|SAM.",
+   "gap": 0.3,
+   "picture": "a message flies to a man in a kitchen with a phone"
+  },
+  {
+   "text": "Sam never said wrong number. He wrote back, thank you, happy birthday to you too.",
+   "caps": "SAM NEVER SAID|WRONG NUMBER.|HE *WROTE* BACK,|THANK YOU,|HAPPY BIRTHDAY TO|YOU TOO.",
+   "gap": 0.3,
+   "picture": "Sam smiles and types a reply"
+  },
+  {
+   "text": "Eleven years. Ana thought Mia was just a quiet friend.",
+   "caps": "*ELEVEN* YEARS.|ANA THOUGHT MIA|WAS JUST A QUIET|FRIEND.",
+   "gap": 0.3,
+   "picture": "a calendar of eleven birthdays, each with a cake"
+  },
+  {
+   "text": "On year eleven, she called. A man answered.",
+   "caps": "ON YEAR ELEVEN,|SHE *CALLED*.|A MAN ANSWERED.",
+   "gap": 0.3,
+   "picture": "the phone rings, Sam picks up"
+  },
+  {
+   "text": "Sam said, I kept answering because it seemed like you needed someone to.",
+   "caps": "SAM SAID,|I KEPT *ANSWERING*|BECAUSE IT SEEMED|LIKE YOU NEEDED|SOMEONE TO.",
+   "gap": 0.55,
+   "picture": "Ana sits with the phone, Sam's voice bubble",
+   "punch": true
+  },
+  {
+   "text": "They met for coffee that evening.",
+   "caps": "THEY MET FOR|*COFFEE* THAT|EVENING.",
+   "gap": 0.15,
+   "picture": "two cups on a table, the phone between them"
+  }
+ ]
+}

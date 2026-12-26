@@ -1,0 +1,73 @@
+{
+ "id": "m106",
+ "title": "Half of them never saw the gorilla",
+ "series": "What People Really Do",
+ "part": 11,
+ "series_tag": "WHAT PEOPLE REALLY DO 11",
+ "hooks": [
+  "Half of them never saw the gorilla.",
+  "A gorilla walked through. Half never saw it.",
+  "They were counting passes. They missed a gorilla.",
+  "What are you counting while the gorilla walks by?",
+  "About half missed a gorilla on the screen.",
+  "The gorilla thumped its chest. Half didn't see it.",
+  "They were told to count. That's all it took.",
+  "Looking hard made them miss the obvious.",
+  "The invisible gorilla.",
+  "You see what you're looking for."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "Half of the viewers never saw the gorilla. Comment what you've been staring at instead. #psychology #attention #study #mindset #fyp",
+ "facts": "Simons & Chabris (1999), 'Gorillas in our midst', Perception 28(9): 1059-1074. Viewers counted passes made by the white-shirted team; about half did not notice a person in a gorilla suit who walked through, stopped and thumped its chest. A later replication page (PMC3563049) reports 44% of unfamiliar viewers (18 of 41) missed it. Say 'about half'. Researcher to confirm the original count.",
+ "lines": [
+  {
+   "text": "Half of them never saw the gorilla.",
+   "caps": "HALF OF THEM NEVER|SAW THE *GORILLA*.",
+   "gap": 0.3,
+   "picture": "frame 0: a hallway with a ball game, a giant counter 50%, a gorilla silhouette in the corner, ? ring; pop 0.4 s gorilla, 1.2 s counter"
+  },
+  {
+   "text": "Viewers watched two teams pass a ball. Their job: count the passes by the team in white.",
+   "caps": "VIEWERS WATCHED|TWO TEAMS PASS A|BALL.|THEIR JOB: *COUNT*|THE PASSES BY THE|TEAM IN WHITE.",
+   "gap": 0.3,
+   "picture": "white and black team passing, a counter ticks up"
+  },
+  {
+   "text": "Halfway through, a person in a gorilla suit walked in, stopped, and thumped its chest.",
+   "caps": "HALFWAY THROUGH,|A PERSON IN A|*GORILLA* SUIT|WALKED IN,|STOPPED,|AND THUMPED ITS|CHEST.",
+   "gap": 0.3,
+   "picture": "a GIANT gorilla steps into the middle, chest thump"
+  },
+  {
+   "text": "About half of the viewers never saw it.",
+   "caps": "ABOUT *HALF* OF THE|VIEWERS NEVER SAW|IT.",
+   "gap": 0.3,
+   "picture": "half of the faces blank out, a pie slice"
+  },
+  {
+   "text": "Some were sure the video had been changed.",
+   "caps": "SOME WERE *SURE* THE|VIDEO HAD BEEN|CHANGED.",
+   "gap": 0.3,
+   "picture": "a viewer shakes their head at a rewound tape"
+  },
+  {
+   "text": "You see what you're looking for.",
+   "caps": "YOU SEE WHAT|YOU'RE *LOOKING*|FOR.",
+   "gap": 0.55,
+   "picture": "a spotlight narrows to the ball, gorilla beside it unlit",
+   "punch": true
+  },
+  {
+   "text": "What are you counting while the gorilla walks by?",
+   "caps": "WHAT ARE YOU|*COUNTING* WHILE THE|GORILLA WALKS BY?",
+   "gap": 0.15,
+   "picture": "YOU holds a counter, a gorilla walks past behind"
+  }
+ ]
+}

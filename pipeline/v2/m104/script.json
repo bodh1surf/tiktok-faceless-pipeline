@@ -1,0 +1,79 @@
+{
+ "id": "m104",
+ "title": "Any reason worked. Even a pointless one",
+ "series": "What People Really Do",
+ "part": 10,
+ "series_tag": "WHAT PEOPLE REALLY DO 10",
+ "hooks": [
+  "Any reason worked. Even a pointless one.",
+  "Because got ninety-three percent. Without a reason.",
+  "People said yes to a reason that wasn't one.",
+  "The word because did the work.",
+  "Ask without a reason: sixty percent.",
+  "Ask with because: ninety-three percent.",
+  "A pointless reason worked as well as a real one.",
+  "They let a stranger cut the copier line.",
+  "Say because. Even if it's obvious.",
+  "A photocopier proved the power of one word."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Any reason worked, even a pointless one. Comment what you'd ask for if you started with because. #psychology #study #persuasion #mindset #fyp",
+ "facts": "Langer, Blank & Chanowitz (1978), 'The mindlessness of ostensibly thoughtful action', Journal of Personality and Social Psychology 36(6): 635-642. Request to use a copier ahead of a queue (5 pages): no reason 60%; 'because I'm in a rush' 94%; 'because I have to make copies' 93%. Via jamesclear.com/copy-machine-study (secondary). Researcher to confirm in the paper.",
+ "lines": [
+  {
+   "text": "Any reason worked. Even a pointless one.",
+   "caps": "ANY *REASON* WORKED.|EVEN A POINTLESS|ONE.",
+   "gap": 0.3,
+   "picture": "frame 0: a copier with a queue, a person at the front, a speech bubble BECAUSE, a giant 93% beside 60%, ? ring; pop 0.4 s bubble, 1.2 s numbers"
+  },
+  {
+   "text": "A researcher walked up to people at a copy machine and asked to cut in line. Five pages only.",
+   "caps": "A RESEARCHER|WALKED UP TO|PEOPLE AT A COPY|MACHINE AND ASKED|TO *CUT* IN LINE.|FIVE PAGES ONLY.",
+   "gap": 0.3,
+   "picture": "a figure with five sheets approaches the copier line"
+  },
+  {
+   "text": "With no reason, sixty percent said yes.",
+   "caps": "WITH NO REASON,|*SIXTY* PERCENT SAID|YES.",
+   "gap": 0.3,
+   "picture": "bar fills to 60%"
+  },
+  {
+   "text": "With, because I'm in a rush, ninety-four percent said yes.",
+   "caps": "WITH,|BECAUSE I'M IN A|*RUSH*, NINETY-FOUR|PERCENT SAID YES.",
+   "gap": 0.3,
+   "picture": "bar jumps to 94%, a clock icon"
+  },
+  {
+   "text": "Then came the odd one. Because I have to make copies. Which is the whole point of the line.",
+   "caps": "THEN CAME THE ODD|ONE.|BECAUSE I HAVE TO|MAKE *COPIES*.|WHICH IS THE WHOLE|POINT OF THE LINE.",
+   "gap": 0.3,
+   "picture": "a bubble reading BECAUSE I HAVE TO MAKE COPIES, the copier stares back"
+  },
+  {
+   "text": "Ninety-three percent said yes.",
+   "caps": "*NINETY-THREE*|PERCENT SAID YES.",
+   "gap": 0.3,
+   "picture": "bar at 93%, gold glow"
+  },
+  {
+   "text": "The word because did the work.",
+   "caps": "THE WORD *BECAUSE*|DID THE WORK.",
+   "gap": 0.55,
+   "picture": "a giant BECAUSE glows above the copier",
+   "punch": true
+  },
+  {
+   "text": "Say because.",
+   "caps": "SAY *BECAUSE*.",
+   "gap": 0.15,
+   "picture": "a hand points at the word BECAUSE"
+  }
+ ]
+}

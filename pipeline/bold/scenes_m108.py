@@ -65,7 +65,7 @@ def s7(t):
     farm(); k, a = Q.pop(t, 7, 'needle'); u = eo(seg(t, S(7) + 1.6, S(7) + 2.8)); stage_glow(1050, F - 380, 520, GOLD, .5 * u)
     person(500, F, 540, 'stand', look='gran', to='point', u=.8); needle(1000, F - 300, 300 * (1 - u), 1 - u, -.6); brush(1000, F - 280, 340 * u, u, -.8)
 def cover(F, T):
-    kitchen(); stage_glow(540, F - 400, 420, GOLD, .4); canvas(540, F - 520, 520, 640, 1, 12); person(300, F, 640, 'stand', look='gran', to='point', u=.8); brush(420, F - 400, 280, 1, -1.0)
+    kitchen(); stage_glow(640, F - 260, 420, GOLD, .35); fpaint(700, F - 250, 560, 1, 1, 0); person(250, F, 540, 'stand', look='gran', to='point', u=.8); brush(330, F - 300, 230, 1, -1.0)
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

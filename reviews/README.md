@@ -249,3 +249,8 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m133 gatewood | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m133.md |
 | m135 caraboo | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m135.md |
 | m137 grace-bedell | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m137.md |
+| m88 five-dollars | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m88.md |
+| m92 asch | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m92.md |
+| m94 hotel-towels | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m94.md |
+| m96 weekly-meeting | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m96.md |
+| m98 mug | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m98.md |

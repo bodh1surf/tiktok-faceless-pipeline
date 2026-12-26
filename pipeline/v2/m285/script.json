@@ -33,26 +33,20 @@
    "picture": "frame 0: a wombat cyan YOU-sized with a neat pile of little brown cubes, giant ? ring; pop 0.4 s cubes, 1.2 s ring"
   },
   {
-   "text": "A wombat can make up to a hundred of them in a day.",
-   "caps": "A WOMBAT CAN MAKE|UP TO A *HUNDRED* OF|THEM IN A DAY.",
+   "text": "A wombat can make up to a hundred in a day.",
+   "caps": "A WOMBAT CAN MAKE|UP TO A *HUNDRED* IN|A DAY.",
    "gap": 0.3,
    "picture": "a wombat with a big pile of cubes, giant 100"
   },
   {
-   "text": "Each one is about two centimeters across.",
-   "caps": "EACH ONE IS ABOUT|TWO *CENTIMETERS*|ACROSS.",
-   "gap": 0.3,
-   "picture": "a cube next to a ruler"
-  },
-  {
-   "text": "The cubes do not roll away, so wombats leave them on rocks and logs to mark territory.",
-   "caps": "THE CUBES DO NOT|*ROLL* AWAY,|SO WOMBATS LEAVE|THEM ON ROCKS AND|LOGS TO MARK|TERRITORY.",
+   "text": "The cubes do not roll away, so they mark territory on logs.",
+   "caps": "THE CUBES DO NOT|*ROLL* AWAY,|SO THEY MARK|TERRITORY ON LOGS.",
    "gap": 0.3,
    "picture": "cubes on a log with a wombat nodding"
   },
   {
-   "text": "Scientists found the cause is the wombat's intestine itself.",
-   "caps": "SCIENTISTS FOUND|THE CAUSE IS THE|WOMBAT'S *INTESTINE*|ITSELF.",
+   "text": "Scientists found the cause is the wombat's intestine.",
+   "caps": "SCIENTISTS FOUND|THE CAUSE IS THE|WOMBAT'S|*INTESTINE*.",
    "gap": 0.3,
    "picture": "a cutaway wombat showing a long intestine"
   },

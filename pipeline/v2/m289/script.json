@@ -1,11 +1,11 @@
 {
  "id": "m289",
- "title": "A tiny island sells its web address",
+ "title": "A tiny island rents out its web address",
  "series": "The Real Price",
  "part": 22,
  "series_tag": "THE REAL PRICE 22",
  "hooks": [
-  "A tiny island sells its web address.",
+  "A tiny island rents out its web address.",
   "Two letters earn a country millions.",
   "Tuvalu earns money from the letters T V.",
   "A Pacific country that cashed in on its web address.",
@@ -23,12 +23,12 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "two faced (purc)",
- "caption": "A tiny island sells its web address. Comment what two letters you'd sell. #therealprice #tuvalu #money #internet #fyp",
- "facts": "Tuvalu .tv: Tuvalu's country code is .tv; the rights are leased to a company that sublicenses addresses such as twitch.tv; the deal with GoDaddy from 2021 could bring up to about $10 million a year (Wikipedia: yearly payments about $10 million; The World/PRI: up to about $10 million, an estimate; VeriSign deal was about $5 million a year); the first $1 million in the late 1990s paid Tuvalu's United Nations fees (The World only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/.tv ; https://theworld.org/stories/2022/01/24/tuvalu-cashes-coveted-internet-domain-twitch-tv . Say 'could bring in about ten million dollars'. Tuvalu.",
+ "caption": "A tiny island rents out its web address. Comment what two letters you'd sell. #therealprice #tuvalu #money #internet #fyp",
+ "facts": "Tuvalu .tv: Tuvalu's country code is .tv; the rights are leased to a company that sublicenses addresses such as twitch.tv; the deal with GoDaddy from 2021 could bring up to about $10 million a year (Wikipedia: yearly payments about $10 million; The World/PRI: up to about $10 million, an estimate; VeriSign deal was about $5 million a year); money from the domain paid for roads, electricity and Tuvalu's first United Nations membership fee (Marketplace; The World: first $1 million paid UN fees). Sources: https://en.wikipedia.org/wiki/.tv ; https://theworld.org/stories/2022/01/24/tuvalu-cashes-coveted-internet-domain-twitch-tv ; https://www.marketplace.org/episode/2023/12/12/tech-companies-want-marketable-web-addresses-these-island-nations-are-selling-them . Say 'could bring in about ten million dollars'. Tuvalu.",
  "lines": [
   {
-   "text": "A tiny island sells its web address.",
-   "caps": "A TINY *ISLAND*|SELLS ITS WEB|ADDRESS.",
+   "text": "A tiny island rents out its web address.",
+   "caps": "A TINY *ISLAND*|RENTS OUT ITS WEB|ADDRESS.",
    "gap": 0.3,
    "picture": "frame 0: a tiny island with a giant .tv sign, a seller cyan YOU holding a sold tag, giant ? ring; pop 0.4 s sign, 1.2 s ring"
   },
@@ -64,8 +64,8 @@
    "punch": true
   },
   {
-   "text": "The first million dollars of it paid the country's United Nations fees.",
-   "caps": "THE FIRST MILLION|DOLLARS OF IT PAID|THE COUNTRY'S|UNITED NATIONS|*FEES*.",
+   "text": "Some of that money paid for roads, electricity, and its first United Nations fee.",
+   "caps": "SOME OF THAT MONEY|PAID FOR ROADS,|*ELECTRICITY*,|AND ITS FIRST|UNITED NATIONS|FEE.",
    "gap": 0.3,
    "picture": "a UN flag and a stack of coins"
   },

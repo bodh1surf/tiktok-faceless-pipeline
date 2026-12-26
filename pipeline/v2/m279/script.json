@@ -1,20 +1,20 @@
 {
  "id": "m279",
- "title": "Groceries here are ordered months ahead",
+ "title": "The nearest city is a week by boat",
  "series": "It Really Happened",
  "part": 46,
  "series_tag": "IT REALLY HAPPENED 46",
  "hooks": [
-  "Groceries here are ordered months ahead.",
-  "An island where the only road in is a boat.",
+  "The nearest city is a week by boat.",
+  "An island where the only way in is a ship.",
   "There is no airport on the loneliest island.",
-  "Two hundred and fifty people live a week from a shop.",
-  "The island that knits love socks.",
+  "Two hundred and fifty people live a week from a city.",
+  "A volcano island with no airport.",
   "Tristan da Cunha is a week from anywhere.",
   "Life on the most remote island.",
-  "Where your groceries arrive on a fishing boat.",
+  "Their whole island was evacuated, and they went back.",
   "A volcano, a boat, and two hundred and fifty people.",
-  "A week by boat to the nearest shop."
+  "A week by boat to the nearest city."
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
@@ -23,14 +23,14 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "where am i supposed to go? (ridgeclub)",
- "caption": "Groceries here are ordered months ahead. Comment if you could live this far from a shop. #itreallyhappened #truestory #island #remote #fyp",
- "facts": "Tristan da Cunha (South Atlantic): about 250 residents (Wikipedia 250 in 2018; Live Science about 250; Slate 269 in 2014: say 'about'); no airport, reachable by boat only (Wikipedia: six days from Cape Town; Live Science: six days; Slate: seven days, so say 'about a week'); groceries ordered months ahead and brought by fishing vessels and 'love socks' with meaningful stripes (Slate only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/Tristan_da_Cunha ; https://www.slate.com/blogs/atlas_obscura/2014/09/23/tristan_da_cunha_the_world_s_most_remote_inhabited_island.html ; https://www.livescience.com/planet-earth/geology/tristan-da-cunha-the-most-remote-inhabited-island-on-earth-forged-from-a-supercontinent-breakup . UK overseas territory, South Atlantic.",
+ "caption": "The nearest city is a week by boat. Comment if you could live this far from anywhere. #itreallyhappened #truestory #island #remote #fyp",
+ "facts": "Tristan da Cunha (South Atlantic): about 250 residents (Wikipedia 250 in 2018; Live Science about 250; NatGeo 262 in 2014; Slate 269 in 2014: say 'about'); no airport, reachable by ship only (Wikipedia and Live Science: six days from Cape Town; NatGeo and Slate: seven days: say 'about a week'); Queen Mary's Peak is 2,062 m (Wikipedia, Live Science; NatGeo 6,760 ft): say 'more than two thousand meters'; a volcanic eruption in 1961 forced everyone off the island (Wikipedia, NatGeo, Slate) and most returned about two years later (Slate; NatGeo: evacuated two years). Sources: https://en.wikipedia.org/wiki/Tristan_da_Cunha ; https://www.livescience.com/planet-earth/geology/tristan-da-cunha-the-most-remote-inhabited-island-on-earth-forged-from-a-supercontinent-breakup ; https://www.nationalgeographic.com/travel/article/tristan-da-cunha ; https://www.slate.com/blogs/atlas_obscura/2014/09/23/tristan_da_cunha_the_world_s_most_remote_inhabited_island.html . Groceries-ordered-ahead and love socks left out (Slate only). UK overseas territory, South Atlantic.",
  "lines": [
   {
-   "text": "Groceries here are ordered months ahead.",
-   "caps": "GROCERIES HERE ARE|ORDERED *MONTHS*|AHEAD.",
+   "text": "The nearest city is a week by boat.",
+   "caps": "THE NEAREST CITY|IS A *WEEK* BY BOAT.",
    "gap": 0.3,
-   "picture": "frame 0: a tiny volcanic island in a huge ocean with a shopper cyan YOU holding a very long list, giant ? ring; pop 0.4 s list, 1.2 s ring"
+   "picture": "frame 0: a tiny volcanic island in a huge ocean with a traveler cyan YOU on the shore looking at a faraway ship, giant 7 days, ? ring; pop 0.4 s ship, 1.2 s ring"
   },
   {
    "text": "Tristan da Cunha is a volcanic island in the South Atlantic.",
@@ -45,35 +45,35 @@
    "picture": "a cluster of tiny houses, giant 250"
   },
   {
-   "text": "There is no airport, so the only way in is by boat.",
-   "caps": "THERE IS NO|*AIRPORT*,|SO THE ONLY WAY IN|IS BY BOAT.",
+   "text": "There is no airport, so a ship is the only way in.",
+   "caps": "THERE IS NO|*AIRPORT*,|SO A SHIP IS THE|ONLY WAY IN.",
    "gap": 0.3,
    "picture": "a crossed-out plane and a small ship"
   },
   {
-   "text": "The trip from South Africa takes about a week.",
-   "caps": "THE TRIP FROM|SOUTH AFRICA TAKES|ABOUT A *WEEK*.",
-   "gap": 0.3,
-   "picture": "a calendar of seven days and a ship at sea"
-  },
-  {
-   "text": "Groceries come on fishing boats, and are ordered months ahead.",
-   "caps": "GROCERIES COME ON|*FISHING* BOATS,|AND ARE ORDERED|MONTHS AHEAD.",
+   "text": "Its volcano, Queen Mary's Peak, rises more than two thousand meters.",
+   "caps": "ITS *VOLCANO*,|QUEEN MARY'S PEAK,|RISES MORE THAN|TWO THOUSAND|METERS.",
    "gap": 0.55,
-   "picture": "a fishing boat unloading crates",
+   "picture": "a tall volcano above the island, giant 2,000 m",
    "punch": true
   },
   {
-   "text": "Islanders even knit love socks, with stripes that tell how much they like you.",
-   "caps": "ISLANDERS EVEN|KNIT LOVE SOCKS,|WITH *STRIPES* THAT|TELL HOW MUCH THEY|LIKE YOU.",
+   "text": "Once, an eruption forced everyone off the island.",
+   "caps": "ONCE,|AN *ERUPTION* FORCED|EVERYONE OFF THE|ISLAND.",
    "gap": 0.3,
-   "picture": "a pair of striped socks with hearts"
+   "picture": "villagers boarding a ship with the volcano smoking"
   },
   {
-   "text": "Could you live a week from the nearest shop?",
-   "caps": "COULD YOU LIVE A|WEEK FROM THE|*NEAREST* SHOP?",
+   "text": "After two years away, most of them chose to go home.",
+   "caps": "AFTER TWO YEARS|AWAY,|MOST OF THEM CHOSE|TO GO *HOME*.",
+   "gap": 0.3,
+   "picture": "islanders returning to the green island with bags"
+  },
+  {
+   "text": "Would you go home to a volcano?",
+   "caps": "WOULD YOU GO HOME|TO A *VOLCANO*?",
    "gap": 0.15,
-   "picture": "a cyan YOU on a boat looking at a tiny island, gold glow"
+   "picture": "a cyan YOU on the shore looking up at the smoking peak, gold glow"
   }
  ]
 }

@@ -24,7 +24,7 @@
  "sound": "Time (Hans Zimmer)",
  "backup": "snowfall (Øneheart & reidenshi)",
  "caption": "The nearest humans are sometimes in orbit. Comment where you feel most alone. #itreallyhappened #truestory #ocean #space #fyp",
- "facts": "Point Nemo (South Pacific): about 2,688 km from the nearest land (Sky at Night, citing NOAA); about 2,700 km (Live Science); when the ISS passes overhead its crew are the closest humans (Sky at Night only; Researcher: second page); named after Captain Nemo, 'nemo' meaning no one in Latin (Sky at Night only); spacecraft graveyard where agencies deorbit defunct craft (both); almost 300 retired craft since the 1970s (Live Science only). Sources: https://www.skyatnightmagazine.com/earth-from-space/point-nemo ; https://www.livescience.com/planet-earth/rivers-oceans/what-is-point-nemo-the-remote-watery-satellite-graveyard-where-the-iss-will-go-to-die . Say 'about twenty-seven hundred kilometers'. Pacific Ocean.",
+ "facts": "Point Nemo (South Pacific): about 2,688 km from the nearest land (Sky at Night, citing NOAA); about 2,700 km (Live Science); when the ISS passes overhead its crew are the closest humans (Sky at Night; History.com); named after Captain Nemo, 'nemo' meaning no one in Latin (Sky at Night; History.com); spacecraft graveyard where agencies deorbit defunct craft (both); more than 260 objects since 1971 (History.com), almost 300 (Live Science): say 'more than two hundred and sixty'. Sources: https://www.skyatnightmagazine.com/earth-from-space/point-nemo ; https://www.history.com/articles/most-remote-place-on-earth-point-nemo ; https://www.livescience.com/planet-earth/rivers-oceans/what-is-point-nemo-the-remote-watery-satellite-graveyard-where-the-iss-will-go-to-die . Say 'about twenty-seven hundred kilometers'. Pacific Ocean.",
  "lines": [
   {
    "text": "The nearest humans are sometimes in orbit.",
@@ -64,8 +64,8 @@
    "punch": true
   },
   {
-   "text": "Almost three hundred have gone down.",
-   "caps": "ALMOST *THREE*|HUNDRED HAVE GONE|DOWN.",
+   "text": "More than two hundred and sixty have gone down.",
+   "caps": "MORE THAN TWO|HUNDRED AND *SIXTY*|HAVE GONE DOWN.",
    "gap": 0.3,
    "picture": "dozens of tiny spacecraft sinking below the waves"
   },

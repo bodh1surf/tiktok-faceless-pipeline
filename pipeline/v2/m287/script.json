@@ -1,20 +1,20 @@
 {
  "id": "m287",
- "title": "Plants here grow nowhere else on Earth",
+ "title": "Cut this tree and it bleeds",
  "series": "It Really Happened",
  "part": 50,
  "series_tag": "IT REALLY HAPPENED 50",
  "hooks": [
-  "Plants here grow nowhere else on Earth.",
+  "Cut this tree and it bleeds.",
   "An island where the trees bleed red.",
-  "Thirty-seven percent of its plants exist nowhere else.",
+  "Dragon's blood trees ooze red resin.",
   "The island with trees that bleed.",
-  "Dragon's blood trees grow here and nowhere else.",
+  "Locals use tree blood as nail varnish.",
   "A Yemeni island that looks like another planet.",
   "Socotra is the island of strange trees.",
-  "The island that broke away long ago.",
+  "Thirty-seven percent of its plants grow nowhere else.",
   "A place that looks nothing like Earth.",
-  "Where the trees ooze red sap."
+  "Where the trees ooze red resin."
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
@@ -23,43 +23,43 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "Plants here grow nowhere else on Earth. Comment if you would visit. #itreallyhappened #truestory #socotra #nature #fyp",
- "facts": "Socotra (Yemen, Indian Ocean): about 37% of its plant species are found nowhere else (Wikipedia: 37% of 835 species; UNESCO: 37% of 825 species, 307 endemic: say 'about thirty-seven percent'); dragon's blood tree has bright red sap (Wikipedia only; Researcher: second page); archipelago detached from Gondwana (Wikipedia only); UNESCO World Heritage Site since 2008 (both). Sources: https://en.wikipedia.org/wiki/Socotra ; https://whc.unesco.org/en/list/1263 . Yemen.",
+ "caption": "Cut this tree and it bleeds. Comment if you would visit. #itreallyhappened #truestory #socotra #nature #fyp",
+ "facts": "Socotra (Yemen, Indian Ocean): dragon's blood tree has bright red sap/resin that bleeds when the trunk is cut (Wikipedia: bright red sap used commercially; National Geographic: bleeds deep crimson resin); locals harvest the resin for medicine, painting pottery and even nail varnish and makeup (National Geographic; Wikipedia says only 'used commercially': Researcher, second page for the uses); about 37% of plant species are found nowhere else (Wikipedia 37% of 835; UNESCO 37% of 825, 307 endemic; National Geographic 37% of 825: say 'about thirty-seven percent'); World Heritage Site since 2008 (all three). Sources: https://en.wikipedia.org/wiki/Socotra ; https://whc.unesco.org/en/list/1263 ; https://www.nationalgeographic.com/environment/article/socotra-yemen-biodiversity-photography . Yemen.",
  "lines": [
   {
-   "text": "Plants here grow nowhere else on Earth.",
-   "caps": "PLANTS HERE GROW|*NOWHERE* ELSE ON|EARTH.",
+   "text": "Cut this tree and it bleeds.",
+   "caps": "CUT THIS TREE AND|IT *BLEEDS*.",
    "gap": 0.3,
-   "picture": "frame 0: a strange umbrella-shaped dragon's blood tree on a dry island, a traveler cyan YOU, giant ? ring; pop 0.4 s tree, 1.2 s ring"
+   "picture": "frame 0: a strange umbrella-shaped dragon's blood tree with red drops running from a cut, a traveler cyan YOU, giant ? ring; pop 0.4 s tree, 1.2 s ring"
   },
   {
-   "text": "Socotra is an island off Yemen in the Indian Ocean.",
-   "caps": "SOCOTRA IS AN|ISLAND OFF *YEMEN*|IN THE INDIAN|OCEAN.",
+   "text": "Dragon's blood trees grow on Socotra, an island off Yemen.",
+   "caps": "DRAGON'S BLOOD|TREES GROW ON|*SOCOTRA*,|AN ISLAND OFF|YEMEN.",
    "gap": 0.3,
-   "picture": "a map with a small island east of Africa"
+   "picture": "a map with a small island east of Africa and a tree"
   },
   {
-   "text": "It broke away from an ancient supercontinent long ago.",
-   "caps": "IT BROKE AWAY FROM|AN ANCIENT|*SUPERCONTINENT*|LONG AGO.",
+   "text": "Slice the trunk and it oozes bright red resin.",
+   "caps": "SLICE THE TRUNK|AND IT *OOZES*|BRIGHT RED RESIN.",
    "gap": 0.3,
-   "picture": "a giant continent splitting with a small island drifting away"
+   "picture": "a trunk with a cut and bright red resin dripping"
   },
   {
-   "text": "About thirty-seven percent of its plant species are found nowhere else.",
-   "caps": "ABOUT *THIRTY-SEVEN*|PERCENT OF ITS|PLANT SPECIES ARE|FOUND NOWHERE|ELSE.",
+   "text": "Locals harvest the resin for medicine, pottery paint, and even nail varnish.",
+   "caps": "LOCALS HARVEST THE|RESIN FOR|MEDICINE,|POTTERY PAINT,|AND EVEN NAIL|*VARNISH*.",
+   "gap": 0.3,
+   "picture": "a woman painting nails and pottery with red resin"
+  },
+  {
+   "text": "About thirty-seven percent of the island's plant species grow nowhere else.",
+   "caps": "ABOUT *THIRTY-SEVEN*|PERCENT OF THE|ISLAND'S PLANT|SPECIES GROW|NOWHERE ELSE.",
    "gap": 0.55,
    "picture": "a pie chart of plants with a highlighted slice, giant 37%",
    "punch": true
   },
   {
-   "text": "Its dragon's blood trees ooze a bright red sap.",
-   "caps": "ITS DRAGON'S BLOOD|TREES OOZE A|BRIGHT RED *SAP*.",
-   "gap": 0.3,
-   "picture": "a dragon's blood tree with red drops running down"
-  },
-  {
-   "text": "UNESCO named it a World Heritage Site.",
-   "caps": "*UNESCO* NAMED IT A|WORLD HERITAGE|SITE.",
+   "text": "UNESCO named the island a World Heritage Site.",
+   "caps": "*UNESCO* NAMED THE|ISLAND A WORLD|HERITAGE SITE.",
    "gap": 0.3,
    "picture": "a UNESCO-style badge over the island"
   },

@@ -209,3 +209,12 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m80 tv-27-weeks (re-made) | 1 | DENIED | 8 (2 1 1 2 2), picture 1 | motiv/m80-new-r1.md |
 
 | m80 tv-27-weeks (re-made) | 2 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m80-new-r2.md |
+
+| m81 started-late-1 wilder | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m81.md |
+| m85 started-late-2 julia | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m85.md |
+| m86 ten-percent-stopped | 1 | **APPROVED** | 9 (2 2 2 1 2) | motiv/m86.md |
+| m87 talk-to-stranger | 1 | **APPROVED** | 8 (2 2 1 1 2) | motiv/m87.md |
+| m89 waitress-table-six | 1 | DENIED | 9 (2 2 2 2 1), phone 1 | motiv/m89.md |
+| m91 shocked-selves | 1 | **APPROVED** | 9 (2 2 2 1 2) | motiv/m91.md |
+| m93 framed-c | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m93.md |
+| m95 driving-lot | 1 | **APPROVED** | 8 (1 2 1 2 2) | motiv/m95.md |

@@ -1,0 +1,79 @@
+{
+ "id": "m93",
+ "title": "She framed the only C she ever got",
+ "series": "People You Know",
+ "part": 6,
+ "series_tag": "PEOPLE YOU KNOW 6",
+ "hooks": [
+  "She framed the only C she ever got.",
+  "Dana framed her C and hung it above her desk.",
+  "The C is why every client trusts her.",
+  "Her professor wrote one line on the C.",
+  "She cried in the hallway over a C. Then she framed it.",
+  "Fifteen years later, her professor became a client.",
+  "Everyone asks about the frame on her wall.",
+  "The grade that built her business was a C.",
+  "Frame your failures.",
+  "The only C she ever got is on her wall."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "She framed the only C she ever got. Comment: what failure would you frame? #story #failure #growth #people #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "She framed the only C she ever got.",
+   "caps": "SHE *FRAMED* THE|ONLY C SHE EVER|GOT.",
+   "gap": 0.3,
+   "picture": "frame 0: an office wall, a GIANT framed C above a desk, Dana beside it, ? ring; pop 0.4 s frame, 1.2 s ring"
+  },
+  {
+   "text": "Dana got it in a statistics class at twenty. She cried in the hallway.",
+   "caps": "DANA GOT IT IN A|*STATISTICS* CLASS|AT TWENTY.|SHE CRIED IN THE|HALLWAY.",
+   "gap": 0.3,
+   "picture": "a GIANT red C on a paper, Dana in a hallway"
+  },
+  {
+   "text": "Her professor wrote one line at the top: you stopped checking your work.",
+   "caps": "HER PROFESSOR|WROTE ONE LINE AT|THE TOP: YOU|STOPPED *CHECKING*|YOUR WORK.",
+   "gap": 0.3,
+   "picture": "red handwriting across the paper"
+  },
+  {
+   "text": "She framed it that night and hung it above her desk.",
+   "caps": "SHE *FRAMED* IT THAT|NIGHT AND HUNG IT|ABOVE HER DESK.",
+   "gap": 0.3,
+   "picture": "Dana hangs the frame, a nail in her hand"
+  },
+  {
+   "text": "Fifteen years later, every client asks about the frame.",
+   "caps": "FIFTEEN YEARS|LATER,|EVERY CLIENT ASKS|ABOUT THE *FRAME*.",
+   "gap": 0.3,
+   "picture": "clients point at the giant framed C in the office"
+  },
+  {
+   "text": "She says, that C is why I check everything twice.",
+   "caps": "SHE SAYS,|THAT C IS WHY I|CHECK EVERYTHING|*TWICE*.",
+   "gap": 0.3,
+   "picture": "Dana smiles, two ticks beside her report"
+  },
+  {
+   "text": "Then her old professor walked in as a client. He looked at the frame and said, I remember that C.",
+   "caps": "THEN HER OLD|*PROFESSOR* WALKED|IN AS A CLIENT.|HE LOOKED AT THE|FRAME AND SAID,|I REMEMBER THAT C.",
+   "gap": 0.3,
+   "picture": "an older man in a doorway, the GIANT frame glows between them"
+  },
+  {
+   "text": "Frame your failures.",
+   "caps": "FRAME YOUR|*FAILURES*.",
+   "gap": 0.15,
+   "picture": "the giant frame gold glow, small figures beside it",
+   "punch": true
+  }
+ ]
+}

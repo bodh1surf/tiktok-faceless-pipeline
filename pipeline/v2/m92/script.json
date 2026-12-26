@@ -1,0 +1,79 @@
+{
+ "id": "m92",
+ "title": "Three in four agreed with a wrong answer",
+ "series": "What People Really Do",
+ "part": 5,
+ "series_tag": "WHAT PEOPLE REALLY DO 5",
+ "hooks": [
+  "Three in four agreed with a wrong answer.",
+  "Fifty students. One easy question. Wrong answers all around.",
+  "The answer was obvious. They still went along.",
+  "Only one in four never went along.",
+  "A room of actors made students doubt their eyes.",
+  "Asch's lines: obvious, and still they followed.",
+  "Three in four caved to the crowd at least once.",
+  "Trust your eyes.",
+  "The easiest question in psychology, and most failed it.",
+  "They gave a wrong answer to fit in."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Three in four agreed with the wrong answer. Comment: when did you go along with the crowd? #psychology #study #mindset #crowd #fyp",
+ "facts": "Asch (1951), Swarthmore College, 50 male students, 18 trials of which 12 critical: about 75% conformed at least once, about 32% of critical-trial answers conformed, about 5% on all 12, about 25% never did. Source: simplypsychology.org/asch-conformity.html (secondary); Researcher to confirm against the original. Say 'wrong answer', not 'knew it was wrong'.",
+ "lines": [
+  {
+   "text": "Three in four agreed with a wrong answer.",
+   "caps": "*THREE* IN FOUR|AGREED WITH A|WRONG ANSWER.",
+   "gap": 0.3,
+   "picture": "frame 0: a room, four seated actors and one student, a giant counter 75% ticking up, a line card on an easel, ? ring; pop 0.4 s card, 1.2 s counter"
+  },
+  {
+   "text": "Fifty students had to match one line to three others.",
+   "caps": "*FIFTY* STUDENTS HAD|TO MATCH ONE LINE|TO THREE OTHERS.",
+   "gap": 0.3,
+   "picture": "a card with a line, and three lines A B C beside it"
+  },
+  {
+   "text": "The answer was obvious. But the actors in the room all picked the wrong one first.",
+   "caps": "THE ANSWER WAS|OBVIOUS.|BUT THE *ACTORS* IN|THE ROOM ALL|PICKED THE WRONG|ONE FIRST.",
+   "gap": 0.3,
+   "picture": "four actors in a row each point at the wrong line"
+  },
+  {
+   "text": "Then it was the student's turn.",
+   "caps": "THEN IT WAS THE|STUDENT'S *TURN*.",
+   "gap": 0.3,
+   "picture": "a spotlight swings to the student, sweat drop"
+  },
+  {
+   "text": "About three in four went along with the group at least once.",
+   "caps": "ABOUT *THREE* IN|FOUR WENT ALONG|WITH THE GROUP AT|LEAST ONCE.",
+   "gap": 0.3,
+   "picture": "counter 75% glows, three of four figures nod"
+  },
+  {
+   "text": "About one in three of all answers followed the crowd.",
+   "caps": "ABOUT ONE IN *THREE*|OF ALL ANSWERS|FOLLOWED THE|CROWD.",
+   "gap": 0.3,
+   "picture": "a third of the answer cards turn red"
+  },
+  {
+   "text": "Only one in four never went along.",
+   "caps": "ONLY ONE IN *FOUR*|NEVER WENT ALONG.",
+   "gap": 0.55,
+   "picture": "one figure in four stands apart, gold glow",
+   "punch": true
+  },
+  {
+   "text": "Trust your eyes.",
+   "caps": "TRUST YOUR *EYES*.",
+   "gap": 0.15,
+   "picture": "a giant eye opens above the figure"
+  }
+ ]
+}

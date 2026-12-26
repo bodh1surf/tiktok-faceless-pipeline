@@ -36,6 +36,11 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (114, "m125-sold-the-eiffel-tower", "m125.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A CON MAN IN PARIS", ["FOR SALE."], "HE SOLD IT, THEN TRIED AGAIN"),
  (115, "m127-shipped-himself-home", "m127.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "TOO BROKE FOR A TICKET", ["IN A BOX."], "LONDON TO AUSTRALIA"),
  (96, "m84-commute-six-weeks", "m84.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "230 HOURS A YEAR", ["5.75 WEEKS."], "SPENT DRIVING TO WORK"),
+ (116, "m129-sailed-alone-at-fourteen", "m129.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A COURT SAID NO", ["AGE 14."], "SHE SAILED AROUND THE WORLD"),
+ (117, "m131-barrel-over-niagara", "m131.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE SENT THE CAT FIRST", ["NIAGARA."], "IN A BARREL, AT 63"),
+ (118, "m133-grandma-gatewood", "m133.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE SAID: JUST A WALK", ["2,000 MILES."], "IN SNEAKERS, AT 67"),
+ (119, "m135-princess-caraboo", "m135.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NOBODY KNEW HER LANGUAGE", ["MADE UP."], "THE PRINCESS WAS CALLED MARY"),
+ (120, "m137-lincolns-beard", "m137.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A LETTER FROM A GIRL OF 11", ["THE BEARD."], "LINCOLN WROTE BACK"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

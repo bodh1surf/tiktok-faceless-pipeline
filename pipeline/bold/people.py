@@ -22,6 +22,9 @@ POSES = {
  'kneel':  (10, 8, 40, 60, 20, 40, 88, 0, 6, -88),
  'huddle': (30, 30, 42, 74, 30, 70, 122, -8, 116, -14),
  'write':  (16, 26, 40, 82, 20, 66, 88, 2, 84, -4),
+ 'fly':    (58, -14, -30, -34, -40, -44, -26, -30, -34, -38),
+ 'tuck':   (62, -34, -34, -40, -44, -50, 74, -30, 66, -36),
+ 'dive':   (70, 6, 150, 160, 140, 150, 40, -10, 26, -20),
  'talk':   (3, 0, 48, 100, -8, 10, 6, 3, -6, -3),
 }
 __doc__ += ', '.join(POSES) + ". 'lie' = asleep on (x, y).  Places: bedroom, shop, classroom, office, street, kitchen, livingroom, diner."
@@ -58,6 +61,13 @@ LOOKS = {
  'major':  ((.44, .40, .52), (.28, .26, .32), (.74, .74, .76), 'sides'),
  'soldier':((.44, .50, .30), (.36, .40, .26), (.34, .38, .22), 'cap'),
  'police': ((.20, .32, .56), (.16, .22, .38), (.12, .18, .34), 'cap'),
+ 'skier':  ((.92, .44, .20), (.22, .34, .60), (.90, .80, .24), 'helmet'),
+ 'swim':   ((.95, .95, .93), (.16, .28, .56), (.88, .26, .26), 'swimcap'),
+ 'swim2':  ((.95, .95, .93), (.44, .18, .24), (.92, .78, .24), 'swimcap'),
+ 'officer':((.16, .22, .42), (.12, .15, .26), (.14, .19, .36), 'peak'),
+ 'guard':  ((.24, .30, .46), (.15, .17, .26), (.13, .13, .16), 'spike'),
+ 'dealer': ((.52, .40, .28), (.30, .26, .24), (.30, .22, .16), 'bowler'),
+ 'conman': ((.30, .26, .34), (.24, .22, .28), (.18, .16, .20), 'fedora'),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -116,10 +126,17 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
         elif lk[3] == 'hat': c.arc(0, -q * .12, q * 1.06, math.pi, 0); c.close_path(); c.fill(); rrect(-q * 1.25, -q * .26, q * 2.6, q * .20, q * .1); c.fill()
         elif lk[3] == 'toque': rrect(-q * .92, -q * 1.35, q * 1.84, q * 1.05, q * .12); rgba((.96, .96, .94), a); c.fill(); [(c.arc(q * xx, -q * 1.45, q * .55, 0, 7), c.fill()) for xx in (-.55, .05, .60)]
         elif lk[3] == 'grad': c.arc(0, -q * .10, q * 1.04, math.pi, 0); c.close_path(); c.fill(); c.move_to(-q * 1.5, -q * .92); c.line_to(0, -q * 1.35); c.line_to(q * 1.5, -q * .92); c.line_to(0, -q * .50); c.close_path(); rgba((.20, .30, .54), a); c.fill(); rgba(GOLD, a); c.set_line_width(q * .10); c.move_to(0, -q * .92); c.line_to(-q * 1.05, -q * .78); c.line_to(-q * (1.05 + .12 * math.sin(t * 5)), -q * .05); c.stroke()
+        elif lk[3] == 'helmet': c.arc(0, -q * .05, q * 1.12, math.radians(165), math.radians(352)); c.close_path(); c.fill(); rrect(q * .06, -q * .16, q * .98, q * .46, q * .2); rgba((.90, .36, .60), a); c.fill(); rrect(q * .15, -q * .08, q * .82, q * .30, q * .13); rgba((.80, .90, .96), a); c.fill()
+        elif lk[3] == 'swimcap': c.arc(0, -q * .10, q * 1.05, math.radians(172), math.radians(356)); c.close_path(); c.fill()
+        elif lk[3] == 'peak': c.move_to(-q * .98, -q * .25); c.line_to(-q * 1.16, -q * .98); c.curve_to(-q * .3, -q * 1.35, q * .6, -q * 1.3, q * 1.16, -q * .92); c.line_to(q * .98, -q * .25); c.close_path(); c.fill(); rrect(-q * 1.0, -q * .50, q * 2.0, q * .28, q * .06); rgba((.80, .22, .22), a); c.fill(); rrect(q * .55, -q * .28, q * .92, q * .18, q * .09); rgba((.06, .06, .09), a); c.fill(); c.arc(q * .5, -q * .74, q * .13, 0, 7); rgba(GOLD, a); c.fill()
+        elif lk[3] == 'spike': c.arc(0, -q * .16, q * 1.06, math.pi, 0); c.close_path(); c.fill(); rrect(-q * 1.2, -q * .28, q * 2.5, q * .18, q * .09); c.fill(); c.move_to(-q * .14, -q * 1.15); c.line_to(0, -q * 1.75); c.line_to(q * .14, -q * 1.15); c.close_path(); rgba(GOLD, a); c.fill(); c.arc(q * .42, -q * .66, q * .20, 0, 7); c.fill()
+        elif lk[3] == 'bowler': c.arc(0, -q * .32, q * .92, math.pi, 0); c.close_path(); c.fill(); rrect(-q * 1.3, -q * .40, q * 2.6, q * .20, q * .1); c.fill()
+        elif lk[3] == 'fedora': c.move_to(-q * .92, -q * .30); c.line_to(-q * .74, -q * 1.12); c.curve_to(-q * .3, -q * 1.30, 0, -q * .98, q * .3, -q * 1.22); c.line_to(q * .72, -q * 1.10); c.line_to(q * .95, -q * .30); c.close_path(); c.fill(); rrect(-q * 1.45, -q * .40, q * 2.95, q * .18, q * .09); c.fill(); rrect(-q * .90, -q * .60, q * 1.82, q * .20, 0); rgba((.72, .24, .24), a); c.fill()
         elif lk[3] == 'sides': c.arc(-q * .82, q * .02, q * .36, 0, 7); c.fill()
         else: c.arc(0, 0, q * 1.05, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill()
         m = mood if mood is not None else 1 if (to or pose) in ('cheer', 'talk') else -1 if (to or pose) in ('slump', 'think') else 0; sq = .12 if (t + x * .013) % 3.1 < .12 else 1      # eyes (they blink) and a mouth that fits the pose
         for ex in (.34, .72): c.save(); c.translate(q * ex, q * .10); c.scale(1, sq); c.new_path(); c.arc(0, 0, q * .085, 0, 7); rgba((.12, .11, .13), a); c.fill(); c.restore()
+        rgba((.12, .11, .13), a)
         c.new_path(); c.set_line_width(q * .075); c.set_line_cap(cairo.LINE_CAP_ROUND)
         if m > 0: c.arc(q * .54, q * .38, q * .20, .25, math.pi - .25)
         elif m < 0: c.arc(q * .54, q * .66, q * .20, math.pi + .45, -.45)
@@ -376,6 +393,67 @@ def whitehouse(a=1.0):
     frect(CX - 210, by - 290, 420, 290, 0, (.74, .76, .82), a); [frect(CX - 200 + i * 92, by - 280, 32, 280, 4, (.97, .97, .98), a) for i in range(5)]; frect(CX - 45, by - 130, 90, 130, 4, (.30, .26, .24), a); c.new_path(); c.move_to(CX - 235, by - 285); c.line_to(CX, by - 380); c.line_to(CX + 235, by - 285); c.close_path(); rgba((.95, .95, .97), a); c.fill()
     ln(CX, by - 380, CX, by - 480, (.8, .82, .86), a, 6); q = 6 * math.sin(P.t * 5); c.new_path(); c.move_to(CX, by - 478); c.curve_to(CX + 30, by - 490 + q, CX + 55, by - 466 - q, CX + 88, by - 478); c.line_to(CX + 88, by - 430); c.curve_to(CX + 55, by - 418 - q, CX + 30, by - 442 + q, CX, by - 430); c.close_path(); rgba((.80, .26, .26), a); c.fill(); frect(CX, by - 476, 36, 24, 0, (.22, .34, .62), a)
     frect(-40, by, W + 80, 80, 0, (.16, .30, .18), a); frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.10, .105, .12), a); [ln(x * 60, FLOOR - 74, x * 60, FLOOR, (.10, .11, .13), a, 6) for x in range(0, 33)]; ln(-40, FLOOR - 62, W + 40, FLOOR - 62, (.10, .11, .13), a, 7); return FLOOR
+@place
+def snowhill(a=1.0, jump=True):
+    """night ski-jump hill: mountains, floodlit slope falling to the right, the ramp tower on the left, snowfall. Returns f(u) = (x, y, angle) on the ramp, u 0 top to 1 lip."""
+    y0 = TOP - 40; c = P.c; r0 = (150, 330); r1 = (640, 560); r2 = (900, 575)
+    def path(u): q = 1 - u; x = q * q * r0[0] + 2 * u * q * r1[0] + u * u * r2[0]; y = q * q * r0[1] + 2 * u * q * r1[1] + u * u * r2[1]; dx = 2 * q * (r1[0] - r0[0]) + 2 * u * (r2[0] - r1[0]); dy = 2 * q * (r1[1] - r0[1]) + 2 * u * (r2[1] - r1[1]); return x, y, math.atan2(dy, dx)
+    if P.glow: return path
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .06, .09, .20); g.add_color_stop_rgb(1, .24, .34, .52); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for x, w, h, k in ((W * .72, 1000, 330, .8), (W * .30, 900, 260, .7), (W * .98, 700, 270, 1.0)): poly([(x - w / 2, FLOOR), (x - w * .1, FLOOR - h * .86), (x, FLOOR - h), (x + w * .16, FLOOR - h * .78), (x + w / 2, FLOOR)], (.20 * k, .26 * k, .40 * k), a, 0, (.20 * k, .26 * k, .40 * k)); poly([(x - w * .1, FLOOR - h * .86), (x, FLOOR - h), (x + w * .1, FLOOR - h * .86), (x + w * .03, FLOOR - h * .82), (x - w * .03, FLOOR - h * .87)], (.72, .78, .88), a, 0, (.72, .78, .88))
+    for i in range(12): r = random.Random(i + 40); x = W * (i + .5) / 12 + r.uniform(-40, 40); h = r.uniform(70, 120); [poly([(x - h * (.30 - .06 * k), FLOOR - h * .26 * k), (x, FLOOR - h * (.52 + .24 * k)), (x + h * (.30 - .06 * k), FLOOR - h * .26 * k)], (.10, .17, .22), a, 0, (.10, .17, .22)) for k in range(3)]
+    if jump:
+        for u in (.12, .36, .60, .84): x, y, _ = path(u); ln(x, y, x, FLOOR, (.34, .30, .32), a, 16); ln(x, y + 60, x + 96, FLOOR, (.26, .24, .27), a, 8)
+        c.new_path(); c.move_to(*r0); [c.line_to(*path(i / 24)[:2]) for i in range(1, 25)]; c.set_line_cap(cairo.LINE_CAP_ROUND); rgba((.38, .42, .52), a); c.set_line_width(44); c.stroke_preserve(); rgba((.93, .95, .99), a); c.set_line_width(22); c.stroke()
+    c.new_path(); c.move_to(-40, FLOOR - 8); c.curve_to(W * .4, FLOOR - 26, W * .7, FLOOR + 6, W + 40, FLOOR - 6); c.line_to(W + 40, H + 40); c.line_to(-40, H + 40); c.close_path(); g = cairo.LinearGradient(0, FLOOR - 20, 0, H); g.add_color_stop_rgb(0, .80, .86, .95); g.add_color_stop_rgb(1, .34, .42, .58); c.set_source(g); c.fill()
+    for i in range(60): r = random.Random(i); q = (P.t * (.10 + .08 * r.random()) + r.random()) % 1; circle(r.random() * W + 30 * math.sin(P.t + i), lerp(y0, H, q), 2.5 + 3 * r.random(), (.95, .97, 1), a * .75)
+    return path
+@place
+def pool(a=1.0, tiny=False):
+    """Olympic pool hall: stands, flags, blue water with lane ropes from FLOOR - 120 down. tiny = a small hotel pool with palms and loungers. Returns the water line y."""
+    y0 = TOP - 40; c = P.c; wy = FLOOR - 110
+    if P.glow: return wy
+    if tiny:
+        g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .10, .12, .26); g.add_color_stop_rgb(1, .72, .46, .40); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+        frect(80, FLOOR - 390, 560, 400, 6, (.36, .28, .32), a); [frect(120 + 130 * i, FLOOR - 350 + 120 * j, 84, 78, 6, (.98, .82, .50) if (i * 3 + j) % 4 == 0 else (.18, .17, .24), a) for i in range(4) for j in range(3)]
+        frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.50, .42, .38), a); return wy
+    frect(-40, y0, W + 80, FLOOR - y0, 0, (.09, .15, .23), a)
+    for row in range(4): frect(-40, y0 + 70 + 62 * row, W + 80, 8, 0, (.17, .25, .35), a); [circle((i + .5 * (row % 2)) * 66 + 10, y0 + 56 + 62 * row + 5 * math.sin(P.t * 6 + i * 1.7 + row), 17, ((.34, .40, .50), (.44, .36, .42), (.28, .42, .50), (.48, .46, .40))[(i * 5 + row * 3) % 4], a) for i in range(31)]
+    for i in range(16): x = i * 130 + 20; poly([(x, y0 + 4), (x + 74, y0 + 4), (x + 37, y0 + 48)], ((.80, .30, .30), (.92, .74, .30), (.30, .62, .50), (.36, .50, .84))[i % 4], a, 0, ((.80, .30, .30), (.92, .74, .30), (.30, .62, .50), (.36, .50, .84))[i % 4])
+    g = cairo.LinearGradient(0, wy, 0, H); g.add_color_stop_rgb(0, .22, .62, .82); g.add_color_stop_rgb(1, .05, .24, .44); c.rectangle(-40, wy, W + 80, H - wy + 40); c.set_source(g); c.fill(); frect(-40, wy - 16, W + 80, 18, 0, (.80, .84, .88), a)
+    for k, y in enumerate((wy + 46, wy + 178)): [frect(i * 62 - 40 + 6 * math.sin(P.t * 2 + k), y + 4 * math.sin(P.t * 3 + i * .6), 50, 14, 7, (.90, .30, .28) if i % 2 else (.94, .94, .94), a * .9) for i in range(34)]
+    for i in range(26): r = random.Random(i); yy = wy + 20 + r.random() * 260; x = r.random() * W + 40 * math.sin(P.t * 1.5 + i); ln(x - 40, yy, x + 40, yy, (.80, .94, 1), a * .35 * (.6 + .4 * math.sin(P.t * 3 + i)), 5)
+    return wy
+@place
+def paris(a=1.0):
+    """Paris rooftops at dusk with street lamps. Draw eiffel() yourself, on FLOOR."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .10, .10, .24); g.add_color_stop_rgb(1, .78, .44, .42); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i in range(12):
+        r = random.Random(i + 5); x = i * 168 - 30; h = 150 + r.random() * 90; col = (.24, .18, .27) if i % 2 else (.20, .16, .25); frect(x, FLOOR - h, 162, h, 0, col, a); poly([(x - 4, FLOOR - h), (x + 18, FLOOR - h - 52), (x + 144, FLOOR - h - 52), (x + 166, FLOOR - h)], (.14, .13, .20), a, 0, (.14, .13, .20)); frect(x + 100, FLOOR - h - 82, 20, 34, 2, (.30, .18, .20), a)
+        [frect(x + 18 + 46 * p, FLOOR - h + 22 + 62 * q, 28, 40, 3, (.98, .80, .46) if (i * 7 + p * 3 + q) % 3 == 0 else (.12, .11, .18), a) for p in range(3) for q in range(3) if 22 + 62 * q + 40 < h]
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.15, .13, .18), a)
+    for x in (70, 1850): ln(x, FLOOR, x, FLOOR - 270, (.10, .10, .13), a, 12); lampglow(x, FLOOR - 285, 170, a); circle(x, FLOOR - 285, 24, (1, .88, .58), a)
+    return FLOOR
+@place
+def oldtown(a=1.0, dx=None):
+    """cobbled square with gabled houses; dx = put the red-brick town hall there (clock tower, big door)."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return dx or 0
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .12, .16, .26); g.add_color_stop_rgb(1, .48, .46, .46); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i in range(9):
+        r = random.Random(i + 2); x = i * 222 - 30; h = 170 + r.random() * 60; col = ((.42, .30, .24), (.34, .34, .32), (.44, .38, .26), (.30, .28, .34))[i % 4]; frect(x, FLOOR - h, 210, h, 0, col, a); poly([(x - 8, FLOOR - h), (x + 105, FLOOR - h - 92), (x + 218, FLOOR - h)], (.28, .16, .14), a, 0, (.28, .16, .14))
+        for p in range(2):
+            for q in range(2): frect(x + 34 + 86 * p, FLOOR - h + 24 + 84 * q, 52, 56, 4, (.96, .80, .48) if (i + p + q) % 3 == 0 else (.14, .15, .20), a); ln(x + 60 + 86 * p, FLOOR - h + 24 + 84 * q, x + 60 + 86 * p, FLOOR - h + 80 + 84 * q, col, a, 5)
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.20, .19, .21), a); [oval_((i * 74 + 37 * (j % 2)) - 20, FLOOR + 26 + 40 * j, 30, 11, (.27, .26, .28), a) for i in range(28) for j in range(4)]
+    if dx:
+        b, d = (.55, .27, .22), (.40, .19, .17); frect(dx - 330, FLOOR - 330, 660, 332, 0, b, a); [ln(dx - 330, FLOOR - 40 * j, dx + 330, FLOOR - 40 * j, d, a * .6, 3) for j in range(1, 8)]; poly([(dx - 350, FLOOR - 330), (dx - 270, FLOOR - 400), (dx + 270, FLOOR - 400), (dx + 350, FLOOR - 330)], (.20, .22, .26), a, 0, (.20, .22, .26))
+        frect(dx - 95, FLOOR - 470, 190, 200, 0, b, a); poly([(dx - 110, FLOOR - 468), (dx, FLOOR - 540), (dx + 110, FLOOR - 468)], (.20, .22, .26), a, 0, (.20, .22, .26)); circle(dx, FLOOR - 405, 46, (.95, .92, .82), a); ln(dx, FLOOR - 405, dx, FLOOR - 436, INK_, a, 6); ln(dx, FLOOR - 405, dx + 22, FLOOR - 396, INK_, a, 6)
+        [frect(dx + q, FLOOR - 262, 74, 118, 30, (.98, .82, .50), a) for q in (-290, -190, 116, 216)]; [frect(dx + q, FLOOR - 118, 74, 70, 4, (.16, .16, .22), a) for q in (-290, -190, 116, 216)]; frect(dx - 74, FLOOR - 200, 148, 202, 60, (.78, .70, .58), a); frect(dx - 60, FLOOR - 184, 120, 186, 50, (.30, .19, .13), a); ln(dx, FLOOR - 180, dx, FLOOR, (.20, .12, .09), a, 5)
+    return dx or 0
+INK_ = (.10, .10, .13)
+def oval_(x, y, rx, ry, col, a=1.0): c = P.c; c.save(); c.translate(x, y); c.scale(rx, ry); c.new_path(); c.arc(0, 0, 1, 0, 7); c.restore(); rgba(col, a); c.fill()
 def swimmer(x, y, h, look='driver', t=0.0, a=1.0):
     """someone swimming towards the right, y = water surface: arms turn, only the top half shows."""
     c = P.c; c.save(); c.rectangle(x - h * 2, y - h * 3, h * 4, h * 3); c.clip(); th = t * 4.5
@@ -384,9 +462,9 @@ def swimmer(x, y, h, look='driver', t=0.0, a=1.0):
     c.restore(); q = h * .30; hx, hy = x + h * .30, y - h * .34 + 6 * math.sin(t * 4)
     circle(hx, hy, q, SKIN['white'][0], a)
     if P.glow: return
-    c.new_path(); c.arc(hx, hy, q * 1.04, math.radians(180), math.radians(330)); c.close_path(); rgba((.30, .22, .16), a); c.fill()
+    c.new_path(); c.arc(hx, hy, q * 1.04, math.radians(180), math.radians(330 if look != 'swim' else 356)); c.close_path(); rgba((.30, .22, .16) if look != 'swim' else (.88, .26, .26), a); c.fill()
     for ex in (.30, .68): c.new_path(); c.arc(hx + q * ex, hy + q * .1, q * .09, 0, 7); rgba((.12, .11, .13), a); c.fill()
-    c.new_path(); c.arc(hx + q * .5, hy + q * .36, q * .22, .2, math.pi - .2); c.set_line_width(q * .09); c.stroke()
+    rgba((.12, .11, .13), a); c.new_path(); c.arc(hx + q * .5, hy + q * .36, q * .22, .2, math.pi - .2); c.set_line_width(q * .09); c.stroke()
     for i in range(3): ln(x - h * (1.0 + .3 * i), y + 10 + 12 * i, x + h * (.3 - .2 * i), y + 10 + 12 * i, (.95, .96, .97), a * .8, 8)
 @place
 def jungle(a=1.0, dusk=.4):

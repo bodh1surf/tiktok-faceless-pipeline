@@ -645,3 +645,49 @@ def pickup(x, y, w, a=1.0, face=1, col=(.24, .44, .34), roll=0.0):
 def towel(x, y, w, a=1.0):
     """wet towel draped over a head whose middle is (x, y)."""
     with _u(x, y, w): shape([('M', -.52, .55), ('C', -.60, -.10, -.50, -.62, 0, -.62), ('C', .50, -.62, .60, -.10, .52, .10), ('L', .30, .04), ('C', .20, -.16, -.10, -.18, -.18, .0), ('L', -.22, .55)], (.92, .94, .97), a, (.68, .74, .82), .03); shape([('M', -.52, .40), ('L', -.23, .40)], None, a, (.44, .64, .84), .06, False)
+
+# ---- third set, 26 Dec 2026 (m119-m127) ----
+def eiffel(x, y, h, a=1.0, lights=0.0):
+    """the Eiffel Tower standing on y, h tall; lights 0-1 = sparkles."""
+    if a <= .01 or P.glow: return
+    c = P.c; col = (.62, .46, .32); dk = (.42, .30, .22); half = lambda u: h * (.018 + .20 * (1 - u) ** 2.6 + .035 * (1 - u))      # u 0 ground, 1 top
+    c.new_path(); c.move_to(x - half(0), y); [c.line_to(x - half(i / 30), y - h * .93 * i / 30) for i in range(1, 31)]; [c.line_to(x + half(i / 30), y - h * .93 * i / 30) for i in range(30, -1, -1)]
+    q = half(0) - h * .085; c.line_to(x + q, y); c.curve_to(x + q * .9, y - h * .20, x - q * .9, y - h * .20, x - q, y); c.close_path(); rgba(col, a); c.fill_preserve(); c.save(); c.clip()
+    for i in range(24): u = i / 24; v = (i + 1) / 24; ln(x - half(u), y - h * .93 * u, x + half(v), y - h * .93 * v, dk, a, h * .007); ln(x + half(u), y - h * .93 * u, x - half(v), y - h * .93 * v, dk, a, h * .007)
+    c.restore()
+    for u, k in ((.205, .035), (.40, .024), (.92, .014)): w = half(u / .93) + h * k; frect(x - w, y - h * u - h * .012, 2 * w, h * .030, 3, col, a); frect(x - w, y - h * u + h * .010, 2 * w, h * .008, 0, dk, a)
+    ln(x, y - h * .92, x, y - h, col, a, h * .010)
+    if lights > 0:
+        for i in range(40): r = random.Random(i); u = r.random() * .95; circle(x + half(u) * r.uniform(-1, 1), y - h * .93 * u, h * .006, (1, .94, .66), a * lights * max(0, math.sin(P.t * 7 + i * 2.1)))
+def crate(x, y, w, a=1.0, rot=0.0, h=.66, s='THIS WAY UP', cut=0.0, inside=None):
+    """wooden shipping crate standing on y (turns round its middle). cut 0-1 = front opens to show inside(cx, cy, w)."""
+    if a <= .01 or P.glow: return
+    H_ = w * h; c = P.c; shadow(x, y, w, a); c.save(); c.translate(x, y - H_ / 2); c.rotate(rot); wd, dk, lt = (.70, .52, .33), (.46, .32, .19), (.80, .62, .41)
+    frect(-w / 2, -H_ / 2, w, H_, 8, (.16, .11, .08), a)
+    if cut < 1:
+        n = 6
+        for i in range(n): frect(-w / 2 + 4, -H_ / 2 + i * H_ / n + 3, w - 8, H_ / n - 6, 4, wd if i % 2 else lt, a * (1 - cut)); 
+    if cut > 0 and inside: c.save(); c.rectangle(-w / 2 + 8, -H_ / 2 + 8, w - 16, H_ - 16); c.clip(); inside(0, 0, w); c.restore()
+    for q in (-1, 1): frect(q * (w / 2 - w * .035) - w * .035, -H_ / 2, w * .07, H_, 4, dk, a); frect(-w / 2, q * (H_ / 2 - w * .03) - w * .03, w, w * .06, 4, dk, a); [circle(q * (w / 2 - w * .035), v * (H_ / 2 - w * .03), w * .010, (.75, .76, .78), a) for v in (-1, 1)]
+    if s and cut < .5: text(s, 0, H_ * .16, fit(s, w * .74, w * .13), (.20, .12, .08), a * (1 - cut) , outline=0); [arrow(q * w * .20, H_ * .02, q * w * .20, -H_ * .30, 1, (.20, .12, .08), a * (1 - cut), w * .020, w * .06) for q in (-1, 1)]
+    c.restore()
+def skis(x, y, w, a=1.0, rot=0.0, col=(.30, .62, .90)):
+    """a pair of skis, centre x, y = under the boots, tips to the right."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot)
+    for dy, k in ((-w * .022, .7), (0, 1.0)): c.new_path(); c.move_to(-w * .5, dy); c.line_to(w * .40, dy); c.curve_to(w * .46, dy, w * .49, dy - w * .02, w * .51, dy - w * .06); rgba(shade(col, k), a); c.set_line_width(w * .026); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
+    c.restore()
+def skijumper(person, x, y, h, a=1.0, rot=0.0, look='skier', air=False, mood=1, face=1):
+    """skier crouched on a ramp (air False) or flying (air True), turned by rot about the skis."""
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); skis(0, 0, h * 1.25, a); person(0, 0, h, 'fly' if air else 'tuck', look=look, a=a, mood=mood); c.restore()
+def javelin(x, y, w, a=1.0, rot=-.35):
+    """a javelin, centre x, y, point to the right."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); ln(-w / 2, 0, w * .40, 0, (.90, .80, .36), a, w * .022); ln(-w * .06, 0, w * .10, 0, (.70, .24, .24), a, w * .034); poly([(w * .39, -w * .017), (w * .5, 0), (w * .39, w * .017)], (.84, .86, .90), a, 0, (.84, .86, .90)); c.restore()
+def scoreboard(x, y, w, rows, a=1.0, hi=-1, title=''):
+    """dark results board, centre x, y. rows = [(place, name, value), ...]; hi = the row that glows."""
+    if a <= .01: return
+    h = w * (.16 * len(rows) + .08 + (.15 if title else 0)); y0 = y - h / 2; frect(x - w / 2 - 10, y0 - 10, w + 20, h + 20, 18, (.42, .46, .54), a); frect(x - w / 2, y0, w, h, 12, (.06, .08, .12), a); yy = y0 + w * .04
+    if title: text(title, x, yy + w * .065, fit(title, w * .8, w * .10), (.70, .76, .86), a); yy += w * .15
+    for i, (p, n, v) in enumerate(rows):
+        on = i == hi; col = GOLD if on else (.80, .84, .90); frect(x - w * .47, yy + 4, w * .94, w * .145, 8, (.26, .20, .06) if on else (.11, .14, .20), a); text(str(p), x - w * .39, yy + w * .078, w * .105, col, a); text(n, x - w * .29, yy + w * .078, fit(n, w * .44, w * .105), col, a, 'l'); text(str(v), x + w * .33, yy + w * .078, fit(str(v), w * .24, w * .105), col, a); yy += w * .16

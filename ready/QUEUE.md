@@ -113,7 +113,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 120 | m137 | A little girl gave Lincoln his beard | Sun 31 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/120-m137-lincolns-beard/POST.md` |
 | 131 | m139 | This white wine fooled 54 wine students | Fri 22 Jan 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/131-m139-wine-dyed-red/POST.md` |
 | 132 | m141 | One man got help in five seconds | Sun 24 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/132-m141-subway-fall/POST.md` |
-| 134 | m145 | They remembered getting lost | Tue 26 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/134-m145-lost-in-the-mall/POST.md` |
+| 134 | m145 | They remembered getting lost | Tue 26 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/134-m145-lost-in-the-mall/POST.md` |
 | 133 | m143 | A rigged wheel got inside their heads | Thu 28 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/133-m143-rigged-wheel/POST.md` |
 | 135 | m147 | Smoke filled the room. Nobody moved. | Sat 30 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/135-m147-smoke-filled-room/POST.md` |
 | 121 | m88 | Five dollars did what twenty did | Wed 13 Jan 2027 23:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/121-m88-five-dollars-did-what-twenty-did/POST.md` |
@@ -122,10 +122,10 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 124 | m96 | One weekly meeting costs five work weeks | Fri 15 Jan 2027 20:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/124-m96-weekly-meeting-five-weeks/POST.md` |
 | 125 | m98 | Owning a mug doubled its price | Wed 13 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/125-m98-mug-doubled-price/POST.md` |
 | 126 | m100 | Passed over at Vogue, she started at forty | Sat 16 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/126-m100-vera-wang-at-forty/POST.md` |
-| 136 | m149 | He showed up to marathon training in a suit | Mon 1 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/136-m149-marathon-in-a-suit/POST.md` |
-| 140 | m157 | His commute was twenty-one miles. He walked it. | Tue 2 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/140-m157-21-mile-commute/POST.md` |
-| 138 | m153 | Botanists couldn't do it. A twelve-year-old did. | Wed 3 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/138-m153-vanilla-boy/POST.md` |
-| 137 | m151 | The Ironman ran out of age groups for this nun | Fri 5 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/137-m151-iron-nun/POST.md` |
-| 139 | m155 | Forty-five thousand dollars for two melons | Sun 7 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | IN REVIEW | `ready/139-m155-two-melons/POST.md` |
+| 136 | m149 | He showed up to marathon training in a suit | Mon 1 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/136-m149-marathon-in-a-suit/POST.md` |
+| 140 | m157 | His commute was twenty-one miles. He walked it. | Wed 3 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/140-m157-21-mile-commute/POST.md` |
+| 138 | m153 | Botanists couldn't do it. A twelve-year-old did. | Tue 2 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/138-m153-vanilla-boy/POST.md` |
+| 137 | m151 | The Ironman ran out of age groups for this nun | Fri 5 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/137-m151-iron-nun/POST.md` |
+| 139 | m155 | Forty-five thousand dollars for two melons | Sun 7 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/139-m155-two-melons/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

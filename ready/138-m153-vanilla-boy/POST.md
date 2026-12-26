@@ -1,5 +1,5 @@
 # POST m153: Botanists couldn't do it. A twelve-year-old did.  (NO. 138)
-Status: **IN REVIEW**  ·  Target slot: **Wed 3 Feb 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **IN REVIEW**  ·  Target slot: **Tue 2 Feb 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m153-vanilla-boy.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m153-vanilla-boy.mp4`) |

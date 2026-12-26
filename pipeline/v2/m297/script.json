@@ -1,0 +1,79 @@
+{
+ "id": "m297",
+ "title": "Walkers had twice as many creative ideas",
+ "series": "What People Really Do",
+ "part": 34,
+ "series_tag": "WHAT PEOPLE REALLY DO 34",
+ "hooks": [
+  "Walkers had twice as many creative ideas.",
+  "Walking doubled their creative answers.",
+  "Your best idea may need a walk.",
+  "Stanford asked people to walk and think.",
+  "People on a treadmill got more creative.",
+  "Sitting is the enemy of ideas.",
+  "Walkers beat sitters on creativity.",
+  "The simple trick that doubled ideas.",
+  "Walking made them more creative.",
+  "Take your question for a walk."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Walkers had twice as many creative ideas. Comment where you do your best thinking. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Oppezzo and Schwartz (Stanford, 2014): four experiments with 176 people (Stanford News; APA both agree); tests asked for alternate uses of everyday objects; sitting versus walking on a treadmill facing a blank wall or walking outdoors on a set path (both); in one experiment walkers produced about twice as many creative responses (Stanford News 'twice as many'; APA 'doubled'); walkers did slightly worse on single-answer problems (both). Sources: https://news.stanford.edu/stories/2014/04/walking-vs-sitting-042414 ; https://www.apa.org/news/press/releases/2014/04/creativity-walk . Say 'in one experiment'. US.",
+ "lines": [
+  {
+   "text": "Walkers had twice as many creative ideas.",
+   "caps": "WALKERS HAD *TWICE*|AS MANY CREATIVE|IDEAS.",
+   "gap": 0.3,
+   "picture": "frame 0: a walker with lightbulbs popping next to a sitter with one bulb, a thinker cyan YOU, giant 2x, ? ring; pop 0.4 s bulbs, 1.2 s ring"
+  },
+  {
+   "text": "Stanford researchers tested one hundred and seventy-six people.",
+   "caps": "*STANFORD*|RESEARCHERS TESTED|ONE HUNDRED AND|SEVENTY-SIX|PEOPLE.",
+   "gap": 0.3,
+   "picture": "researchers with clipboards and a group of volunteers, giant 176"
+  },
+  {
+   "text": "Participants had to come up with new uses for everyday objects.",
+   "caps": "PARTICIPANTS HAD|TO COME UP WITH|NEW USES FOR|EVERYDAY *OBJECTS*.",
+   "gap": 0.3,
+   "picture": "a button, a brick and a spoon with question marks"
+  },
+  {
+   "text": "Some sat, and some walked on a treadmill facing a blank wall.",
+   "caps": "SOME SAT,|AND SOME WALKED ON|A *TREADMILL* FACING|A BLANK WALL.",
+   "gap": 0.3,
+   "picture": "a person on a treadmill facing a plain wall"
+  },
+  {
+   "text": "Others walked outdoors on a set path.",
+   "caps": "OTHERS WALKED|*OUTDOORS* ON A SET|PATH.",
+   "gap": 0.3,
+   "picture": "a person walking a campus path"
+  },
+  {
+   "text": "In one experiment, walkers came up with about twice as many ideas.",
+   "caps": "IN ONE *EXPERIMENT*,|WALKERS CAME UP|WITH ABOUT TWICE|AS MANY IDEAS.",
+   "gap": 0.55,
+   "picture": "two bar charts, walkers double the sitters",
+   "punch": true
+  },
+  {
+   "text": "On puzzles with one right answer, walkers did slightly worse.",
+   "caps": "ON *PUZZLES* WITH|ONE RIGHT ANSWER,|WALKERS DID|SLIGHTLY WORSE.",
+   "gap": 0.3,
+   "picture": "a puzzle with a sitter solving slightly faster"
+  },
+  {
+   "text": "So take your next big question for a walk.",
+   "caps": "SO TAKE YOUR NEXT|BIG QUESTION FOR A|*WALK*.",
+   "gap": 0.15,
+   "picture": "a cyan YOU walking outdoors with a glowing bulb, gold glow"
+  }
+ ]
+}

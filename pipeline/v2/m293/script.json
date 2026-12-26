@@ -1,0 +1,79 @@
+{
+ "id": "m293",
+ "title": "A civil servant made up a rabbit story",
+ "series": "Started Late",
+ "part": 17,
+ "series_tag": "STARTED LATE 17",
+ "hooks": [
+  "A civil servant made up a rabbit story.",
+  "His first novel came out in his fifties.",
+  "Seven publishers said no to his rabbit story.",
+  "Watership Down began on a car journey.",
+  "A government worker wrote a classic about rabbits.",
+  "His daughters asked for a new story.",
+  "He told the story on long drives.",
+  "The book seven publishers rejected.",
+  "A bedtime story became a bestseller.",
+  "His first novel was a story for his daughters."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "A civil servant made up a rabbit story. Comment the best story you were ever told. #startedlate #watershipdown #writing #inspiration #fyp",
+ "facts": "Richard Adams (England): civil servant in the government housing and environment ministries (Wikipedia; Penguin); made up the story on car journeys for his two daughters, the eldest asking for a completely new story (both; Penguin); rejected by seven publishers and agents (Penguin: seven publishers; Wikipedia: four publishers and three agencies); published in 1972 when he was in his fifties (Penguin 'fifties'; Wikipedia: born 1920, so 51 or 52); sold millions of copies (Wikipedia over a million; Penguin 50 million in print). Sources: https://en.wikipedia.org/wiki/Richard_Adams_(author) ; https://www.penguin.co.uk/articles/2020/05/richard-adams-watership-down . England.",
+ "lines": [
+  {
+   "text": "A civil servant made up a rabbit story.",
+   "caps": "A CIVIL SERVANT|MADE UP A *RABBIT*|STORY.",
+   "gap": 0.3,
+   "picture": "frame 0: a man in a suit cyan YOU driving a car with two girls in the back and a rabbit in a thought bubble, giant ? ring; pop 0.4 s rabbit, 1.2 s ring"
+  },
+  {
+   "text": "Richard Adams worked in a government housing ministry.",
+   "caps": "RICHARD ADAMS|WORKED IN A|*GOVERNMENT* HOUSING|MINISTRY.",
+   "gap": 0.3,
+   "picture": "a man at a desk in a government office"
+  },
+  {
+   "text": "He made up the story on long car journeys for his two daughters.",
+   "caps": "HE MADE UP THE|STORY ON LONG CAR|*JOURNEYS* FOR HIS|TWO DAUGHTERS.",
+   "gap": 0.3,
+   "picture": "a car on a long road with children listening"
+  },
+  {
+   "text": "His eldest daughter asked for a completely new story.",
+   "caps": "HIS *ELDEST*|DAUGHTER ASKED FOR|A COMPLETELY NEW|STORY.",
+   "gap": 0.3,
+   "picture": "a girl asking for a new story"
+  },
+  {
+   "text": "He wrote it down, and seven publishers and agents turned it down.",
+   "caps": "HE WROTE IT DOWN,|AND *SEVEN*|PUBLISHERS AND|AGENTS TURNED IT|DOWN.",
+   "gap": 0.3,
+   "picture": "seven rejection letters on a desk, giant 7"
+  },
+  {
+   "text": "Watership Down finally came out when he was in his fifties.",
+   "caps": "WATERSHIP DOWN|FINALLY CAME OUT|WHEN HE WAS IN HIS|*FIFTIES*.",
+   "gap": 0.55,
+   "picture": "a book with a rabbit cover and a candle, giant 50s",
+   "punch": true
+  },
+  {
+   "text": "It has sold millions of copies.",
+   "caps": "IT HAS SOLD|*MILLIONS* OF|COPIES.",
+   "gap": 0.3,
+   "picture": "a tall stack of Watership Down books"
+  },
+  {
+   "text": "Your bedtime story might be a bestseller.",
+   "caps": "YOUR *BEDTIME* STORY|MIGHT BE A|BESTSELLER.",
+   "gap": 0.15,
+   "picture": "a cyan YOU telling a bedtime story to a child, gold glow"
+  }
+ ]
+}

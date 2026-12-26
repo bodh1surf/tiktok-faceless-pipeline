@@ -1,0 +1,73 @@
+{
+ "id": "m287",
+ "title": "Plants here grow nowhere else on Earth",
+ "series": "It Really Happened",
+ "part": 50,
+ "series_tag": "IT REALLY HAPPENED 50",
+ "hooks": [
+  "Plants here grow nowhere else on Earth.",
+  "An island where the trees bleed red.",
+  "Thirty-seven percent of its plants exist nowhere else.",
+  "The island with trees that bleed.",
+  "Dragon's blood trees grow here and nowhere else.",
+  "A Yemeni island that looks like another planet.",
+  "Socotra is the island of strange trees.",
+  "The island that broke away long ago.",
+  "A place that looks nothing like Earth.",
+  "Where the trees ooze red sap."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Plants here grow nowhere else on Earth. Comment if you would visit. #itreallyhappened #truestory #socotra #nature #fyp",
+ "facts": "Socotra (Yemen, Indian Ocean): about 37% of its plant species are found nowhere else (Wikipedia: 37% of 835 species; UNESCO: 37% of 825 species, 307 endemic: say 'about thirty-seven percent'); dragon's blood tree has bright red sap (Wikipedia only; Researcher: second page); archipelago detached from Gondwana (Wikipedia only); UNESCO World Heritage Site since 2008 (both). Sources: https://en.wikipedia.org/wiki/Socotra ; https://whc.unesco.org/en/list/1263 . Yemen.",
+ "lines": [
+  {
+   "text": "Plants here grow nowhere else on Earth.",
+   "caps": "PLANTS HERE GROW|*NOWHERE* ELSE ON|EARTH.",
+   "gap": 0.3,
+   "picture": "frame 0: a strange umbrella-shaped dragon's blood tree on a dry island, a traveler cyan YOU, giant ? ring; pop 0.4 s tree, 1.2 s ring"
+  },
+  {
+   "text": "Socotra is an island off Yemen in the Indian Ocean.",
+   "caps": "SOCOTRA IS AN|ISLAND OFF *YEMEN*|IN THE INDIAN|OCEAN.",
+   "gap": 0.3,
+   "picture": "a map with a small island east of Africa"
+  },
+  {
+   "text": "It broke away from an ancient supercontinent long ago.",
+   "caps": "IT BROKE AWAY FROM|AN ANCIENT|*SUPERCONTINENT*|LONG AGO.",
+   "gap": 0.3,
+   "picture": "a giant continent splitting with a small island drifting away"
+  },
+  {
+   "text": "About thirty-seven percent of its plant species are found nowhere else.",
+   "caps": "ABOUT *THIRTY-SEVEN*|PERCENT OF ITS|PLANT SPECIES ARE|FOUND NOWHERE|ELSE.",
+   "gap": 0.55,
+   "picture": "a pie chart of plants with a highlighted slice, giant 37%",
+   "punch": true
+  },
+  {
+   "text": "Its dragon's blood trees ooze a bright red sap.",
+   "caps": "ITS DRAGON'S BLOOD|TREES OOZE A|BRIGHT RED *SAP*.",
+   "gap": 0.3,
+   "picture": "a dragon's blood tree with red drops running down"
+  },
+  {
+   "text": "UNESCO named it a World Heritage Site.",
+   "caps": "*UNESCO* NAMED IT A|WORLD HERITAGE|SITE.",
+   "gap": 0.3,
+   "picture": "a UNESCO-style badge over the island"
+  },
+  {
+   "text": "Would you visit a place where the trees bleed?",
+   "caps": "WOULD YOU VISIT A|PLACE WHERE THE|TREES *BLEED*?",
+   "gap": 0.15,
+   "picture": "a cyan YOU looking up at a red-dripping tree, gold glow"
+  }
+ ]
+}

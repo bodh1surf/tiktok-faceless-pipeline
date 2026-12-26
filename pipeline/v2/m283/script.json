@@ -1,0 +1,79 @@
+{
+ "id": "m283",
+ "title": "Scientists left tiny animals outside in space",
+ "series": "It Really Happened",
+ "part": 48,
+ "series_tag": "IT REALLY HAPPENED 48",
+ "hooks": [
+  "Scientists left tiny animals outside in space.",
+  "Thousands of water bears went to space.",
+  "A tiny animal survived the vacuum of space.",
+  "Tardigrades take naps in space.",
+  "Animals that wait years without food or water.",
+  "The animal you cannot kill in space.",
+  "Tiny water bears faced open space.",
+  "Half a millimeter long, and space could not stop it.",
+  "Space could not hurt these tiny animals.",
+  "They dry out, and they come back."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "two faced (purc)",
+ "caption": "Scientists left tiny animals outside in space. Comment what would be on your survival list. #itreallyhappened #truestory #science #space #fyp",
+ "facts": "Tardigrades (water bears) on ESA's Foton-M3 mission: about 3,000 flew; animals sat outside the capsule in space (ESA page: 12 days; Wikipedia: 10 days exposure for the study group: say 'for days'); space vacuum 'not a problem' (ESA); vacuum alone had no significant effect and some revived (Wikipedia); usually about 0.5 mm long (Wikipedia only); dried 'tun' state suspends metabolism and they can wait several years without food or water (Wikipedia only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/Tardigrade ; https://www.esa.int/Our_Activities/Human_Spaceflight/Research/Tiny_animals_survive_exposure_to_space . Only survived vacuum, not full solar UV: do not say 'indestructible'. Sweden/Germany/ESA.",
+ "lines": [
+  {
+   "text": "Scientists left tiny animals outside in space.",
+   "caps": "SCIENTISTS LEFT|TINY *ANIMALS*|OUTSIDE IN SPACE.",
+   "gap": 0.3,
+   "picture": "frame 0: a microscopic eight-legged tardigrade floating in stars next to a satellite, a scientist cyan YOU, giant ? ring; pop 0.4 s tardigrade, 1.2 s ring"
+  },
+  {
+   "text": "Tardigrades, or water bears, are about half a millimeter long.",
+   "caps": "TARDIGRADES,|OR WATER BEARS,|ARE ABOUT HALF A|*MILLIMETER* LONG.",
+   "gap": 0.3,
+   "picture": "a tardigrade beside a ruler"
+  },
+  {
+   "text": "Researchers strapped thousands of them to a spacecraft.",
+   "caps": "RESEARCHERS|STRAPPED *THOUSANDS*|OF THEM TO A|SPACECRAFT.",
+   "gap": 0.3,
+   "picture": "a crowd of tardigrades on a spacecraft panel"
+  },
+  {
+   "text": "They sat in open space, facing a vacuum and radiation, for days.",
+   "caps": "THEY SAT IN OPEN|SPACE,|FACING A *VACUUM*|AND RADIATION,|FOR DAYS.",
+   "gap": 0.3,
+   "picture": "the panel in space with a radiation glow"
+  },
+  {
+   "text": "To survive, they dry out and pause their bodies.",
+   "caps": "TO SURVIVE,|THEY DRY OUT AND|*PAUSE* THEIR|BODIES.",
+   "gap": 0.3,
+   "picture": "a tardigrade curling into a dry ball with a pause icon"
+  },
+  {
+   "text": "Many came back to life afterward.",
+   "caps": "MANY CAME BACK TO|*LIFE* AFTERWARD.",
+   "gap": 0.55,
+   "picture": "a dry ball opening back into a moving tardigrade",
+   "punch": true
+  },
+  {
+   "text": "Dried out, they can wait years without food or water.",
+   "caps": "DRIED OUT,|THEY CAN WAIT|*YEARS* WITHOUT FOOD|OR WATER.",
+   "gap": 0.3,
+   "picture": "a tiny tun on a dusty shelf, calendar flipping"
+  },
+  {
+   "text": "And you thought you needed a nap.",
+   "caps": "AND YOU THOUGHT|YOU NEEDED A *NAP*.",
+   "gap": 0.15,
+   "picture": "a cyan YOU yawning next to a sleeping tardigrade, gold glow"
+  }
+ ]
+}

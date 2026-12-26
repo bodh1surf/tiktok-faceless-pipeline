@@ -1,0 +1,79 @@
+{
+ "id": "m295",
+ "title": "The pricier fake pill worked better",
+ "series": "What People Really Do",
+ "part": 33,
+ "series_tag": "WHAT PEOPLE REALLY DO 33",
+ "hooks": [
+  "The pricier fake pill worked better.",
+  "Same fake pill, different price, different pain.",
+  "Eighty-five percent felt relief from the pricey pill.",
+  "People felt less pain when they paid more.",
+  "A ten cent pill versus a two fifty pill.",
+  "The fake pill with a price tag.",
+  "A price tag changed how much pain they felt.",
+  "Expensive fake medicine worked better.",
+  "Your brain trusts a higher price.",
+  "The pill that was only sugar."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "The pricier fake pill worked better. Comment if you trust expensive brands more. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Waber, Shiv, Carmon, Ariely (JAMA letter, 2008): 82 people given mild electric shocks to the wrist, then identical placebo pills; half told the pill cost $2.50, half told it was marked down to 10 cents; 85% of the full-price group reported less pain versus 61% of the low-price group (Duke Today; NPR agree on 85% and 61%). Sources: https://today.duke.edu/2008/03/placeboprice.html ; https://www.npr.org/2008/03/06/87938032/study-sheds-more-light-on-placebo-effect . Small study: say 'in one small study'. US.",
+ "lines": [
+  {
+   "text": "The pricier fake pill worked better.",
+   "caps": "THE *PRICIER* FAKE|PILL WORKED|BETTER.",
+   "gap": 0.3,
+   "picture": "frame 0: two identical pills with a 2.50 and a 0.10 price tag, a patient cyan YOU holding a wrist, giant ? ring; pop 0.4 s pills, 1.2 s ring"
+  },
+  {
+   "text": "In one small study, researchers gave volunteers mild electric shocks to the wrist.",
+   "caps": "IN ONE SMALL|STUDY,|RESEARCHERS GAVE|VOLUNTEERS MILD|ELECTRIC *SHOCKS* TO|THE WRIST.",
+   "gap": 0.3,
+   "picture": "a volunteer with a wrist sensor and a researcher"
+  },
+  {
+   "text": "Then they gave them a fake painkiller.",
+   "caps": "THEN THEY GAVE|THEM A *FAKE*|PAINKILLER.",
+   "gap": 0.3,
+   "picture": "a pill labelled PAINKILLER with a tiny sugar crystal"
+  },
+  {
+   "text": "Half were told the pill cost two dollars and fifty cents.",
+   "caps": "HALF WERE TOLD THE|PILL COST TWO|DOLLARS AND *FIFTY*|CENTS.",
+   "gap": 0.3,
+   "picture": "a price tag reading 2.50"
+  },
+  {
+   "text": "The others were told it had been marked down to ten cents.",
+   "caps": "THE OTHERS WERE|TOLD IT HAD BEEN|*MARKED* DOWN TO TEN|CENTS.",
+   "gap": 0.3,
+   "picture": "a sale sticker reading 10 cents"
+  },
+  {
+   "text": "Eighty-five percent of the full-price group felt less pain.",
+   "caps": "*EIGHTY-FIVE*|PERCENT OF THE|FULL-PRICE GROUP|FELT LESS PAIN.",
+   "gap": 0.55,
+   "picture": "a bar chart with a tall bar, giant 85%",
+   "punch": true
+  },
+  {
+   "text": "Only sixty-one percent felt that way for the cheap pill.",
+   "caps": "ONLY *SIXTY-ONE*|PERCENT FELT THAT|WAY FOR THE CHEAP|PILL.",
+   "gap": 0.3,
+   "picture": "a shorter bar, giant 61%"
+  },
+  {
+   "text": "The pills were identical. Your brain believed the price tag.",
+   "caps": "THE PILLS WERE|*IDENTICAL*.|YOUR BRAIN|BELIEVED THE PRICE|TAG.",
+   "gap": 0.15,
+   "picture": "two identical pills and a brain with a price tag, gold glow"
+  }
+ ]
+}

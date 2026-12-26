@@ -1,0 +1,73 @@
+{
+ "id": "m291",
+ "title": "A hundred trillion dollars bought almost nothing",
+ "series": "The Real Price",
+ "part": 23,
+ "series_tag": "THE REAL PRICE 23",
+ "hooks": [
+  "A hundred trillion dollars bought almost nothing.",
+  "A hundred trillion dollars was worth thirty.",
+  "Prices doubled every day in Zimbabwe.",
+  "The note with fourteen zeros.",
+  "A bus fare cost more than a trillion.",
+  "A bank note worth thirty dollars had fourteen zeros.",
+  "Zimbabwe printed money that could not buy lunch.",
+  "The biggest bank note ever printed.",
+  "A hundred trillion in your pocket, and still broke.",
+  "A trillion could not pay for a bus."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "A hundred trillion dollars bought almost nothing. Comment what you'd buy with it. #therealprice #zimbabwe #money #economics #fyp",
+ "facts": "Zimbabwe (2008-09): prices were doubling every day (RNZ 2009 report); the central bank issued a Z$100 trillion note on 16 January 2009, worth about US$30 on its first day (Wikipedia, citing BBC) or about US$33 on the black market (RNZ); people queued for hours to withdraw barely enough to buy a loaf of bread (RNZ); in November 2008 a Z$100 trillion note could not pay a simple bus fare (Wikipedia Hyperinflation in Zimbabwe only; Researcher: second page, left out of script). Sources: https://en.wikipedia.org/wiki/Zimbabwean_one_hundred_trillion_dollar_note ; https://www.rnz.co.nz/news/world/5242/zimbabwe-set-to-issue-100-trillion-dollar-note . Say 'about thirty American dollars'. Zimbabwe.",
+ "lines": [
+  {
+   "text": "A hundred trillion dollars bought almost nothing.",
+   "caps": "A HUNDRED *TRILLION*|DOLLARS BOUGHT|ALMOST NOTHING.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant banknote with a 100 trillion and many zeros, a shopper cyan YOU holding it, giant ? ring; pop 0.4 s note, 1.2 s ring"
+  },
+  {
+   "text": "In Zimbabwe, prices were doubling every day.",
+   "caps": "IN ZIMBABWE,|PRICES WERE|*DOUBLING* EVERY|DAY.",
+   "gap": 0.3,
+   "picture": "a price tag doubling rapidly in a shop"
+  },
+  {
+   "text": "So the central bank kept printing bigger notes.",
+   "caps": "SO THE CENTRAL|BANK KEPT *PRINTING*|BIGGER NOTES.",
+   "gap": 0.3,
+   "picture": "a printing press spitting out notes with more zeros"
+  },
+  {
+   "text": "One note had a face value of one hundred trillion.",
+   "caps": "ONE NOTE HAD A|*FACE* VALUE OF ONE|HUNDRED TRILLION.",
+   "gap": 0.3,
+   "picture": "a banknote with the number 100,000,000,000,000"
+  },
+  {
+   "text": "On the day it came out, it was worth about thirty American dollars.",
+   "caps": "ON THE DAY IT CAME|OUT,|IT WAS WORTH ABOUT|*THIRTY* AMERICAN|DOLLARS.",
+   "gap": 0.55,
+   "picture": "a tiny thirty dollar bill beside the giant note",
+   "punch": true
+  },
+  {
+   "text": "People lined up for hours for barely enough to buy bread.",
+   "caps": "PEOPLE LINED UP|FOR HOURS FOR|BARELY ENOUGH TO|BUY *BREAD*.",
+   "gap": 0.3,
+   "picture": "a long queue outside a bank"
+  },
+  {
+   "text": "Your grocery bill does not look so bad now.",
+   "caps": "YOUR *GROCERY* BILL|DOES NOT LOOK SO|BAD NOW.",
+   "gap": 0.15,
+   "picture": "a cyan YOU smiling at a normal receipt, gold glow"
+  }
+ ]
+}

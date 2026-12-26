@@ -1,0 +1,79 @@
+{
+ "id": "m289",
+ "title": "A tiny island sells its web address",
+ "series": "The Real Price",
+ "part": 22,
+ "series_tag": "THE REAL PRICE 22",
+ "hooks": [
+  "A tiny island sells its web address.",
+  "Two letters earn a country millions.",
+  "Tuvalu earns money from the letters T V.",
+  "A Pacific country that cashed in on its web address.",
+  "Twitch pays for Tuvalu's two letters.",
+  "A web address worth ten million dollars a year.",
+  "Tuvalu got lucky with its internet letters.",
+  "The country that owns dot T V.",
+  "Two letters, ten million dollars.",
+  "An island's accidental fortune."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "two faced (purc)",
+ "caption": "A tiny island sells its web address. Comment what two letters you'd sell. #therealprice #tuvalu #money #internet #fyp",
+ "facts": "Tuvalu .tv: Tuvalu's country code is .tv; the rights are leased to a company that sublicenses addresses such as twitch.tv; the deal with GoDaddy from 2021 could bring up to about $10 million a year (Wikipedia: yearly payments about $10 million; The World/PRI: up to about $10 million, an estimate; VeriSign deal was about $5 million a year); the first $1 million in the late 1990s paid Tuvalu's United Nations fees (The World only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/.tv ; https://theworld.org/stories/2022/01/24/tuvalu-cashes-coveted-internet-domain-twitch-tv . Say 'could bring in about ten million dollars'. Tuvalu.",
+ "lines": [
+  {
+   "text": "A tiny island sells its web address.",
+   "caps": "A TINY *ISLAND*|SELLS ITS WEB|ADDRESS.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny island with a giant .tv sign, a seller cyan YOU holding a sold tag, giant ? ring; pop 0.4 s sign, 1.2 s ring"
+  },
+  {
+   "text": "Tuvalu is a small Pacific country, and its web code happens to be dot T V.",
+   "caps": "*TUVALU* IS A SMALL|PACIFIC COUNTRY,|AND ITS WEB CODE|HAPPENS TO BE DOT|T V.",
+   "gap": 0.3,
+   "picture": "a map of the Pacific with the island and .TV"
+  },
+  {
+   "text": "Streaming sites like Twitch wanted those two letters.",
+   "caps": "STREAMING SITES|LIKE *TWITCH* WANTED|THOSE TWO LETTERS.",
+   "gap": 0.3,
+   "picture": "a streaming website with a .tv address"
+  },
+  {
+   "text": "So Tuvalu leases the rights to other companies.",
+   "caps": "SO TUVALU *LEASES*|THE RIGHTS TO|OTHER COMPANIES.",
+   "gap": 0.3,
+   "picture": "a contract signed between an island and a company"
+  },
+  {
+   "text": "Those companies pay the country for it.",
+   "caps": "THOSE COMPANIES|*PAY* THE COUNTRY|FOR IT.",
+   "gap": 0.3,
+   "picture": "coins flowing into a small island's treasury"
+  },
+  {
+   "text": "Today the deal could bring in about ten million dollars a year.",
+   "caps": "TODAY THE DEAL|COULD BRING IN|ABOUT *TEN* MILLION|DOLLARS A YEAR.",
+   "gap": 0.55,
+   "picture": "a big check, giant 10M",
+   "punch": true
+  },
+  {
+   "text": "The first million dollars of it paid the country's United Nations fees.",
+   "caps": "THE FIRST MILLION|DOLLARS OF IT PAID|THE COUNTRY'S|UNITED NATIONS|*FEES*.",
+   "gap": 0.3,
+   "picture": "a UN flag and a stack of coins"
+  },
+  {
+   "text": "Two letters and ten million dollars. What is your name worth?",
+   "caps": "TWO LETTERS AND|TEN MILLION|DOLLARS.|WHAT IS YOUR NAME|*WORTH*?",
+   "gap": 0.15,
+   "picture": "a cyan YOU holding a sign with two letters, gold glow"
+  }
+ ]
+}

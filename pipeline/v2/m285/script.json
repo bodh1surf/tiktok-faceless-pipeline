@@ -1,0 +1,79 @@
+{
+ "id": "m285",
+ "title": "Wombats leave behind perfect little cubes",
+ "series": "It Really Happened",
+ "part": 49,
+ "series_tag": "IT REALLY HAPPENED 49",
+ "hooks": [
+  "Wombats leave behind perfect little cubes.",
+  "A wombat makes up to a hundred cubes a day.",
+  "Wombats poop in cubes.",
+  "Somebody won a prize for studying wombat poop.",
+  "The animal with cube-shaped droppings.",
+  "Why wombat poop is a cube.",
+  "Wombat droppings do not roll away.",
+  "Cubes of wombat poop mark territory.",
+  "An Ig Nobel Prize for cube poop.",
+  "The mystery of the wombat cubes."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "Wombats leave behind perfect little cubes. Comment your favorite weird animal fact. #itreallyhappened #truestory #wombat #science #fyp",
+ "facts": "Wombat cube droppings: up to about 100 cubes a day or night (Wikipedia 80-100 per night; Smithsonian up to 100 a day: say 'up to a hundred'); each about 2 cm across (both); cubes don't roll away and are left on rocks and logs, probably to mark territory (both); intestine walls with stiff and elastic parts contract at different speeds to shape the corners (Smithsonian; Wikipedia: two flexible and two stiff areas); Yang and Hu won the 2019 Ig Nobel Prize in Physics for it (Wikipedia only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/Wombat ; https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/ . Australia.",
+ "lines": [
+  {
+   "text": "Wombats leave behind perfect little cubes.",
+   "caps": "WOMBATS LEAVE|BEHIND PERFECT|LITTLE *CUBES*.",
+   "gap": 0.3,
+   "picture": "frame 0: a wombat cyan YOU-sized with a neat pile of little brown cubes, giant ? ring; pop 0.4 s cubes, 1.2 s ring"
+  },
+  {
+   "text": "A wombat can make up to a hundred of them in a day.",
+   "caps": "A WOMBAT CAN MAKE|UP TO A *HUNDRED* OF|THEM IN A DAY.",
+   "gap": 0.3,
+   "picture": "a wombat with a big pile of cubes, giant 100"
+  },
+  {
+   "text": "Each one is about two centimeters across.",
+   "caps": "EACH ONE IS ABOUT|TWO *CENTIMETERS*|ACROSS.",
+   "gap": 0.3,
+   "picture": "a cube next to a ruler"
+  },
+  {
+   "text": "The cubes do not roll away, so wombats leave them on rocks and logs to mark territory.",
+   "caps": "THE CUBES DO NOT|*ROLL* AWAY,|SO WOMBATS LEAVE|THEM ON ROCKS AND|LOGS TO MARK|TERRITORY.",
+   "gap": 0.3,
+   "picture": "cubes on a log with a wombat nodding"
+  },
+  {
+   "text": "Scientists found the cause is the wombat's intestine itself.",
+   "caps": "SCIENTISTS FOUND|THE CAUSE IS THE|WOMBAT'S *INTESTINE*|ITSELF.",
+   "gap": 0.3,
+   "picture": "a cutaway wombat showing a long intestine"
+  },
+  {
+   "text": "Its walls have stiff parts and stretchy parts that contract at different speeds.",
+   "caps": "ITS WALLS HAVE|*STIFF* PARTS AND|STRETCHY PARTS|THAT CONTRACT AT|DIFFERENT SPEEDS.",
+   "gap": 0.55,
+   "picture": "a cutaway intestine with stiff and stretchy sections shaping a cube",
+   "punch": true
+  },
+  {
+   "text": "The researchers even won an Ig Nobel Prize for it.",
+   "caps": "THE RESEARCHERS|EVEN WON AN IG|*NOBEL* PRIZE FOR|IT.",
+   "gap": 0.3,
+   "picture": "a trophy with a cube on top"
+  },
+  {
+   "text": "So yes, somebody's job was studying wombat poop.",
+   "caps": "SO YES,|SOMEBODY'S *JOB* WAS|STUDYING WOMBAT|POOP.",
+   "gap": 0.15,
+   "picture": "a scientist cyan YOU with a clipboard beside a wombat, gold glow"
+  }
+ ]
+}

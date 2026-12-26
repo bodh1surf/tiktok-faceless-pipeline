@@ -1,0 +1,79 @@
+{
+ "id": "m279",
+ "title": "Groceries here are ordered months ahead",
+ "series": "It Really Happened",
+ "part": 46,
+ "series_tag": "IT REALLY HAPPENED 46",
+ "hooks": [
+  "Groceries here are ordered months ahead.",
+  "An island where the only road in is a boat.",
+  "There is no airport on the loneliest island.",
+  "Two hundred and fifty people live a week from a shop.",
+  "The island that knits love socks.",
+  "Tristan da Cunha is a week from anywhere.",
+  "Life on the most remote island.",
+  "Where your groceries arrive on a fishing boat.",
+  "A volcano, a boat, and two hundred and fifty people.",
+  "A week by boat to the nearest shop."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "Groceries here are ordered months ahead. Comment if you could live this far from a shop. #itreallyhappened #truestory #island #remote #fyp",
+ "facts": "Tristan da Cunha (South Atlantic): about 250 residents (Wikipedia 250 in 2018; Live Science about 250; Slate 269 in 2014: say 'about'); no airport, reachable by boat only (Wikipedia: six days from Cape Town; Live Science: six days; Slate: seven days, so say 'about a week'); groceries ordered months ahead and brought by fishing vessels and 'love socks' with meaningful stripes (Slate only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/Tristan_da_Cunha ; https://www.slate.com/blogs/atlas_obscura/2014/09/23/tristan_da_cunha_the_world_s_most_remote_inhabited_island.html ; https://www.livescience.com/planet-earth/geology/tristan-da-cunha-the-most-remote-inhabited-island-on-earth-forged-from-a-supercontinent-breakup . UK overseas territory, South Atlantic.",
+ "lines": [
+  {
+   "text": "Groceries here are ordered months ahead.",
+   "caps": "GROCERIES HERE ARE|ORDERED *MONTHS*|AHEAD.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny volcanic island in a huge ocean with a shopper cyan YOU holding a very long list, giant ? ring; pop 0.4 s list, 1.2 s ring"
+  },
+  {
+   "text": "Tristan da Cunha is a volcanic island in the South Atlantic.",
+   "caps": "TRISTAN DA CUNHA|IS A *VOLCANIC*|ISLAND IN THE|SOUTH ATLANTIC.",
+   "gap": 0.3,
+   "picture": "a green volcanic island in blue ocean"
+  },
+  {
+   "text": "About two hundred and fifty people live there.",
+   "caps": "ABOUT TWO HUNDRED|AND *FIFTY* PEOPLE|LIVE THERE.",
+   "gap": 0.3,
+   "picture": "a cluster of tiny houses, giant 250"
+  },
+  {
+   "text": "There is no airport, so the only way in is by boat.",
+   "caps": "THERE IS NO|*AIRPORT*,|SO THE ONLY WAY IN|IS BY BOAT.",
+   "gap": 0.3,
+   "picture": "a crossed-out plane and a small ship"
+  },
+  {
+   "text": "The trip from South Africa takes about a week.",
+   "caps": "THE TRIP FROM|SOUTH AFRICA TAKES|ABOUT A *WEEK*.",
+   "gap": 0.3,
+   "picture": "a calendar of seven days and a ship at sea"
+  },
+  {
+   "text": "Groceries come on fishing boats, and are ordered months ahead.",
+   "caps": "GROCERIES COME ON|*FISHING* BOATS,|AND ARE ORDERED|MONTHS AHEAD.",
+   "gap": 0.55,
+   "picture": "a fishing boat unloading crates",
+   "punch": true
+  },
+  {
+   "text": "Islanders even knit love socks, with stripes that tell how much they like you.",
+   "caps": "ISLANDERS EVEN|KNIT LOVE SOCKS,|WITH *STRIPES* THAT|TELL HOW MUCH THEY|LIKE YOU.",
+   "gap": 0.3,
+   "picture": "a pair of striped socks with hearts"
+  },
+  {
+   "text": "Could you live a week from the nearest shop?",
+   "caps": "COULD YOU LIVE A|WEEK FROM THE|*NEAREST* SHOP?",
+   "gap": 0.15,
+   "picture": "a cyan YOU on a boat looking at a tiny island, gold glow"
+  }
+ ]
+}

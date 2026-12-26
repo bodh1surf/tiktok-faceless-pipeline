@@ -149,5 +149,6 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 168 | m193 | A one-cent stamp sold for nine million dollars | Sun 21 Feb 2027 17:00 | Memory Reboot - VØJ & Narvent (-12 dB) | IN REVIEW | `ready/168-m193-one-cent-stamp/POST.md` |
 | 169 | m195 | Four words sold the diamond ring | Thu 25 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | IN REVIEW | `ready/169-m195-four-words-diamond/POST.md` |
 | 170 | m197 | She made her first app in her eighties | Tue 23 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/170-m197-first-app-at-eighty/POST.md` |
+| 129 | m108 | She started painting at seventy-eight | Thu 21 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/129-m108-painting-at-78/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

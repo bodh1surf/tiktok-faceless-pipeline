@@ -72,8 +72,8 @@ LOOKS = {
  'annie':  ((.36, .24, .40), (.26, .18, .30), (.60, .58, .58), 'bonnet'),
  'hiker':  ((.62, .30, .34), (.32, .36, .48), (.88, .88, .90), 'bun'),
  'princess':((.30, .52, .58), (.66, .44, .22), (.76, .24, .32), 'turban'),
- 'lincoln':((.13, .13, .17), (.12, .12, .16), (.08, .08, .10), 'stovepipe'),
- 'lincolnb':((.13, .13, .17), (.12, .12, .16), (.08, .08, .10), 'stovepipe beard'),
+ 'lincoln':((.25, .27, .36), (.20, .21, .29), (.17, .17, .22), 'stovepipe'),
+ 'lincolnb':((.25, .27, .36), (.20, .21, .29), (.17, .17, .22), 'stovepipe beard'),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -140,7 +140,7 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
         elif lk[3] == 'fedora': c.move_to(-q * .92, -q * .30); c.line_to(-q * .74, -q * 1.12); c.curve_to(-q * .3, -q * 1.30, 0, -q * .98, q * .3, -q * 1.22); c.line_to(q * .72, -q * 1.10); c.line_to(q * .95, -q * .30); c.close_path(); c.fill(); rrect(-q * 1.45, -q * .40, q * 2.95, q * .18, q * .09); c.fill(); rrect(-q * .90, -q * .60, q * 1.82, q * .20, 0); rgba((.72, .24, .24), a); c.fill()
         elif lk[3][:9] == 'stovepipe':
             rrect(-q * .80, -q * 2.05, q * 1.60, q * 1.65, q * .06); c.fill(); rrect(-q * 1.32, -q * .52, q * 2.64, q * .20, q * .1); c.fill(); rrect(-q * .80, -q * .78, q * 1.60, q * .22, 0); rgba((.34, .34, .40), a); c.fill(); c.arc(-q * .62, q * .02, q * .34, 0, 7); rgba((.20, .15, .12), a); c.fill()
-            if 'beard' in lk[3]: c.new_path(); c.move_to(q * 1.0, q * .42); c.curve_to(q * 1.15, q * 1.0, q * .85, q * 1.62, q * .50, q * 1.66); c.curve_to(-q * .15, q * 1.55, -q * .95, q * .95, -q * .98, 0); c.curve_to(-q * .50, q * .05, -q * .15, q * .25, q * .10, q * .58); c.curve_to(q * .35, q * .84, q * .72, q * .84, q * 1.0, q * .42); c.close_path(); rgba((.20, .15, .12), a); c.fill()
+            if 'beard' in lk[3]: c.new_path(); c.move_to(q * 1.0, q * .42); c.curve_to(q * 1.15, q * 1.0, q * .85, q * 1.62, q * .50, q * 1.66); c.curve_to(-q * .15, q * 1.55, -q * .95, q * .95, -q * .98, 0); c.curve_to(-q * .60, -q * .12, -q * .28, q * .02, -q * .02, q * .44); c.curve_to(q * .12, q * .82, q * .80, q * .84, q * 1.0, q * .42); c.close_path(); rgba((.20, .15, .12), a); c.fill()
         elif lk[3] == 'turban': c.arc(0, -q * .22, q * 1.10, math.radians(172), math.radians(368)); c.close_path(); c.fill(); c.set_line_width(q * .10); rgba((.92, .74, .34), a); [(c.new_path(), c.arc(q * .1, q * (.45 - .32 * i), q * 1.15, math.radians(225), math.radians(315)), c.stroke()) for i in range(3)]; c.new_path(); c.arc(q * .55, -q * .55, q * .17, 0, 7); c.fill(); c.move_to(q * .45, -q * .65); c.curve_to(q * .30, -q * 1.5, -q * .1, -q * 1.9, -q * .5, -q * 1.9); c.curve_to(q * .1, -q * 1.6, q * .45, -q * 1.2, q * .62, -q * .65); c.close_path(); rgba((.94, .94, .90), a); c.fill()
         elif lk[3] == 'bonnet': c.arc(0, 0, q * 1.05, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill(); rrect(-q * 1.15, -q * .92, q * 2.3, q * .20, q * .1); rgba((.20, .15, .24), a); c.fill(); rrect(-q * .66, -q * 1.45, q * 1.32, q * .60, q * .16); c.fill(); c.arc(-q * .35, -q * 1.0, q * .20, 0, 7); rgba((.82, .34, .44), a); c.fill()
         elif lk[3] == 'sides': c.arc(-q * .82, q * .02, q * .36, 0, 7); c.fill()

@@ -21,12 +21,11 @@ def s4(t):      # she climbs in
     barrel(700 + 160 * seg(t, Q(4, 'in'), S(5)), ry - 90 + 5 * math.sin(t * 5), 230, 1, .05 * math.sin(t * 5), cut=1, inside=(lambda x, y, w: person(x - w * .04, y + w * .42, w * .86, 'sit', look='annie', mood=0)) if i_ > .5 else None)
     if i_ <= .5: person(420 + 200 * i_, ry + 10, 250, 'stand', look='annie', to='cheer', u=.4 + .2 * math.sin(t * 6), mood=1, a=1 - i_)
 def s5(t):      # alive, one plaster
-    lx, ry, py = falls(x0=.22); c_ = Q.u(t, 5, 'cut', .2, .1); al = Q.u(t, 5, 'alive', .25, .1); b = 12 * math.sin(t * 2.6); person(1060, py + 60 + b, 560, 'stand', look='annie', to='cheer', u=.35 + .4 * al + .08 * math.sin(t * 7), mood=1); frect(-40, py + 40, 1, 1, 0, WHITE, 0); barrel(1060, py + 70 + b, 440, 1, .03 * math.sin(t * 2.6)); waves_front(py + 150, t); k, a = Q.pop(t, 5, 'alive'); text('ALIVE', 1550, 330, 210 * k, ACC, a, outline=15)
+    lx, ry, py = falls(x0=.22); c_ = Q.u(t, 5, 'cut', .2, .1); al = Q.u(t, 5, 'alive', .25, .1); b = 12 * math.sin(t * 2.6); person(1060, py + 60 + b, 560, 'stand', look='annie', to='cheer', u=.35 + .4 * al + .08 * math.sin(t * 7), mood=1); barrel(1060, py + 70 + b, 440, 1, .03 * math.sin(t * 2.6)); waves_front(py + 150, t); k, a = Q.pop(t, 5, 'alive'); text('ALIVE', 1550, 330, 210 * k, ACC, a, outline=15)
     if c_ > 0: plaster(1108, py + 60 + b - 505, 60 * c_)
 def waves_front(y, t): c = P.c; c.new_path(); c.move_to(400, H + 40); [c.line_to(x, y + 12 * math.sin(x * .012 + t * 2)) for x in range(400, W + 90, 24)]; c.line_to(W + 80, H + 40); c.close_path(); rgba((.12, .34, .46), 1 if not P.glow else 0); c.fill()
 def plaster(x, y, w): c = P.c; c.save(); c.translate(x, y); c.rotate(-.5); frect(-w / 2, -w * .17, w, w * .34, w * .16, (.90, .66, .50), 1); frect(-w * .16, -w * .17, w * .32, w * .34, 0, (.80, .54, .40), 1); c.restore()
 def s6(t):      # the manager runs
     street(); r = seg(t, Q(6, 'manager') - .1, Q(6, 'barrel') + .9); g = Q.u(t, 6, 'manager', .2, .15); person(400, F, 580, 'stand', look='annie', to='refuse' if g > 0 else 'slump', u=.6 + .2 * math.sin(t * 7) if g > 0 else .4, mood=-1); x = lerp(860, 1500, r); barrel(x + 170, F - 330 + 14 * math.sin(t * 12), 250, 1, .35 + .06 * math.sin(t * 12)); person(x, F, 560, 'run' if g > 0 else 'stand', look='boss', to=None if g > 0 else 'carry', u=0 if g > 0 else .8, mood=1)
-    if g <= 0: k, a = Q.pop(t, 6, 'rich'); text('$0', 660, 330, 1, RED, 0)
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
 def cover(F, T): bareroom(); barrel(560, F - 270, 400, 1, 0, cut=1, inside=lambda x, y, w: person(x - w * .04, y + w * .42, w * .86, 'sit', look='annie', mood=1))

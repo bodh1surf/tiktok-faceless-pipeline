@@ -15,8 +15,8 @@ def s1(t):      # eleven children
     livingroom(); n = Q.u(t, 1, 'eleven', .3, .2); person(330, F, 580, 'stand', look='hiker', to='cheer', u=.25 + .1 * math.sin(t * 4), mood=1)
     L = ('kid', 'girl', 'friend', 'student', 'cook', 'student2', 'kid', 'mom', 'woman', 'dad', 'man')
     for i, l in enumerate(L):
-        a = eo(seg(t, Q(1, 'raised') + .09 * i, Q(1, 'raised') + .09 * i + .2))
-        if a > 0: person(580 + 118 * i, F, (230 + 21 * i) * (.6 + .4 * a), 'stand', look=l, face=-1, a=a, to='cheer', u=.3 + .3 * math.sin(t * 6 + i), mood=1)
+        a = eo(seg(t, S(1) + .3 + .19 * i, S(1) + .5 + .19 * i))
+        if a > 0: person(570 + 119 * i, F, (230 + 16 * i) * (.6 + .4 * a), 'stand', look=l, face=-1, a=a, to='cheer', u=.3 + .3 * math.sin(t * 6 + i), mood=1)
 def s2(t):      # just a walk
     street(); w = Q.u(t, 2, 'walk', .2, .1); hike(lerp(560, 1010, seg(t, S(2), S(3) + .3)), t); [person(x, F, 480, 'stand', look=l, to='cheer', u=.45 + .35 * math.sin(t * 8 + x), mood=1) for x, l in ((150, 'mom'), (340, 'man'))]; bubble('JUST A WALK', 1400, 330, 560, 170, max(.001, eo(seg(t, S(2) + .5, S(2) + .7))), tail=-1)
 def s3(t):      # what she packed

@@ -33,10 +33,10 @@ def s3(t):      # sword and arrow
     if p and b > 0: bow(p[0][0] + 20, p[0][1], 420, 1, .9 * (1 - fl_)); arrow(lerp(p[0][0] + 100, 1330, fl_), 470, lerp(p[0][0] + 330, 1500, fl_), 470, 1, (.92, .84, .60), 1, 12, 34) if fl_ > 0 else None
     [circle(1530, 470, r, c, max(b, 0)) for r, c in ((150, RED), (105, WHITE), (60, RED), (22, GOLD))] if b > 0 else [person(x, F, 540, 'stand', look=l, face=-1, to='cheer', u=.3 + .2 * math.sin(t * 6 + x), mood=1) for x, l in ((1300, 'boss'), (1560, 'gran'))]
 def s4(t):      # the picture gives her away
-    diner(name='INN') if False else oldtown(); r = Q.u(t, 4, 'landlady', .25, .2); u = eo(seg(t, S(4), S(4) + .4)); person(420, F, 580, 'stand', look='waitress', to='point' if r > 0 else 'think', u=.75, mood=0)
+    oldtown(); r = Q.u(t, 4, 'landlady', .25, .2); u = eo(seg(t, S(4), S(4) + .4)); person(420, F, 580, 'stand', look='waitress', to='point' if r > 0 else 'think', u=.75, mood=0)
     def m():
-        text('PRINCESS!', 0, -215, 120, INK2, 1); ln(-250, -140, 250, -140, INK2, 1, 6); c = P.c; frect(-150, -115, 300, 330, 6, (.70, .72, .74), 1); c.save(); c.rectangle(-150, -115, 300, 330); c.clip(); person(0, 520, 720, 'stand', look='princess', mood=1, bob=False); c.restore()
-    paper(1090, 480, 600, 580, u, .02 * math.sin(t * 2), m); bubble('MARY?!', 1590, 380, 400, 170, max(.001, r), tail=1) if False else None; k, a = Q.pop(t, 4, 'recognized'); text('MARY?!', 1620, 330, 170 * k, GOLD, a, outline=13)
+        text('PRINCESS!', 0, -215, 120, INK2, 1); ln(-250, -140, 250, -140, INK2, 1, 6); c = P.c; frect(-150, -115, 300, 330, 6, (.70, .72, .74), 1); c.save(); c.rectangle(-150, -115, 300, 330); c.clip(); person(0, 760, 860, 'stand', look='princess', mood=1, bob=False); c.restore()
+    paper(1010, 480, 600, 580, u, .02 * math.sin(t * 2), m); k, a = Q.pop(t, 4, 'recognized'); text('MARY?!', 1590, 330, 150 * k, GOLD, a, outline=13)
 def s5(t):      # the turban comes off
     oldtown(); o = t >= Q(5, 'mary') - .05; al = Q.u(t, 5, 'all', .2, .1); person(560, F, 580, 'stand', look='mom' if o else 'princess', to='refuse', u=.4 + .2 * al + .1 * math.sin(t * 5), mood=1); stage_glow(560, 440, 320, GOLD, .6 * (1 - seg(t, Q(5, 'mary'), Q(5, 'mary') + .7)) * o); k, a = Q.pop(t, 5, 'shoemaker'); shoes(1250, 420, 330 * max(.01, k), (.46, .28, .18), a * (1 - al)); [glyph(i, 980 + 170 * i, 420 + 260 * eio(seg(t, Q(5, 'all') + .1, Q(5, 'all') + .9)), 58, al * (1 - .5 * seg(t, Q(5, 'all') + .5, Q(5, 'all') + 1))) for i in range(5)]
 def s6(t):      # leeches

@@ -735,3 +735,14 @@ def leechjar(x, y, w, a=1.0, t=0.0, s='LEECHES'):
     h = w * 1.25; shadow(x, y, w, a); frect(x - w / 2, y - h, w, h, w * .12, (.50, .66, .66), a * .55); frect(x - w * .46, y - h * .80, w * .92, h * .77, w * .10, (.34, .56, .54), a * .8); frect(x - w * .42, y - h * 1.10, w * .84, h * .14, 8, (.78, .70, .54), a); c = P.c
     for i in range(6): r = random.Random(i + 4); cx = x + r.uniform(-.30, .30) * w; cy = y - h * r.uniform(.12, .72); q = t * 2.4 + i * 2; c.new_path(); c.move_to(cx - w * .10, cy + 12 * math.sin(q)); c.curve_to(cx - w * .03, cy - 26 * math.sin(q), cx + w * .03, cy + 26 * math.sin(q), cx + w * .10, cy - 12 * math.sin(q)); rgba((.10, .09, .08), a); c.set_line_width(w * .060); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
     frect(x - w * .44, y - h * .56, w * .88, h * .24, 6, CREAM, a); text(s, x, y - h * .44, fit(s, w * .78, w * .24), (.16, .14, .14), a); frect(x - w * .40, y - h * .90, w * .06, h * .78, 6, (1, 1, 1), a * .30)
+def steamer(x, y, w, a=1.0, t=0.0, roll=0.0):
+    """old steam engine on rails with a coach behind it (left), nose to the right, wheels on y; roll turns the wheels."""
+    if a <= .01 or P.glow: return
+    for i in range(9): q = (t * .5 + i / 9) % 1; circle(x + w * (.33 - .34 * q), y - w * (.40 + .16 * q), w * (.022 + .055 * q), (.80, .82, .86), a * .55 * (1 - q))
+    ln(-60, y + 4, W + 60, y + 4, (.42, .44, .50), a, 9)
+    with _u(x, y, w):
+        G, R_, K = (.18, .34, .30), (.66, .24, .20), (.13, .14, .17)
+        frect(-1.05, -.33, .84, .26, .02, (.46, .22, .18), a); frect(-1.07, -.355, .88, .035, .01, K, a); [frect(-1.0 + .155 * i, -.28, .11, .10, .01, (.98, .84, .52), a) for i in range(5)]; frect(-1.05, -.13, .84, .018, 0, GOLD, a)
+        frect(-.20, -.38, .22, .31, .012, G, a); frect(-.23, -.40, .28, .032, .01, K, a); frect(-.155, -.33, .13, .11, .008, (.98, .84, .52), a); frect(.0, -.27, .40, .17, .05, G, a); [frect(.07 + .11 * i, -.272, .016, .174, 0, GOLD, a) for i in range(3)]; frect(.375, -.28, .035, .19, .012, K, a)
+        shape([('M', .305, -.26), ('L', .295, -.37), ('L', .272, -.42), ('L', .388, -.42), ('L', .365, -.37), ('L', .355, -.26)], K, a); oval(.13, -.285, .04, .04, GOLD, a); oval(.415, -.225, .022, .028, (1, .92, .62), a); shape([('M', .38, -.09), ('L', .51, -.005), ('L', .36, -.005)], R_, a); frect(-.20, -.10, .60, .035, 0, R_, a)
+        for cx, r in ((-.95, .045), (-.83, .045), (-.42, .045), (-.30, .045), (-.12, .068), (.05, .068), (.21, .05), (.32, .05)): oval(cx, -r, r, r, K, a); oval(cx, -r, r * .72, r * .72, R_, a); [ln(cx, -r, cx + r * .7 * math.cos(roll + k * 1.257), -r + r * .7 * math.sin(roll + k * 1.257), K, a, .010) for k in range(5)]

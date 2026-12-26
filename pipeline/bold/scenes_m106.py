@@ -14,25 +14,25 @@ def gorilla(x, y, h, a=1.0, thump=0.0, col=(.16, .13, .12)):
     circle(x - h * .05, y - h * .80, h * .015, WHITE, a); circle(x + h * .05, y - h * .80, h * .015, WHITE, a)
     if thump > 0: ln(x - h * .26, y - h * .45, x - h * .04, y - h * .50 + h * .04 * math.sin(thump * 30), col, a, h * .07); circle(x - h * .04, y - h * .50, h * .05, col, a)
 def passers(t, y=F):
-    xs = (360, 700, 1060, 1420); ks = ('man', 'woman', 'kid', 'friend')
-    for i, (x, k) in enumerate(zip(xs, ks)): person(x, y, 380, 'stand', look=k, face=1 if i < 2 else -1, to='carry', u=.5)
+    xs = (360, 700, 1060, 1420); ks = ('doctor', 'rocker', 'actor', 'galton')
+    for i, (x, k) in enumerate(zip(xs, ks)): person(x, y, 310, 'stand', look=k, face=1 if i < 2 else -1, to='carry', u=.5)
     q = (t * .9) % 3; i = int(q); u = q - i; xa = xs[i]; xb = xs[i + 1]
-    circle(lerp(xa, xb, u), F - 300 - 130 * math.sin(u * math.pi), 28, BALL, 1)
+    circle(lerp(xa, xb, u), F - 170 - 90 * math.sin(u * math.pi), 26, BALL, 1)
 def s0(t):
     hallway(); k, a = pop(t, .3); passers(t); gorilla(1800, F, 380, .75, 0, (.05, .05, .06))
-    with at(960, 290, k): text('50%', 960, 290, 150, GOLD, a, outline=11)
+    with at(960, 405, k): text('50%', 960, 410, 120, GOLD, a, outline=11)
     ring(1800, F - 260, 140, t, 1.2, .7, GOLD)
 def s1(t):
     hallway(); passers(t); k, a = Q.pop(t, 1, 'count'); n = int(1 + 12 * seg(t, S(1) + .5, S(1) + 4.5))
-    with at(960, 290, k): text(f'PASSES: {n}', 960, 290, 120, WHITE, a, outline=9)
+    with at(960, 405, k): text(f'PASSES: {n}', 960, 400, 90, WHITE, a, outline=9)
 def s2(t):
     hallway(); k, a = Q.pop(t, 2, 'gorilla'); u = eo(seg(t, Q(2, 'gorilla') - .2, Q(2, 'gorilla') + .8)); xs = (230, 520, 1400, 1690)
     for x, lk in zip(xs, ('man', 'woman', 'kid', 'friend')): person(x, F, 340, 'stand', look=lk, face=1 if x < 900 else -1)
     gorilla(960, F, 560 * k, a, eo(seg(t, Q(2, 'chest') - .1, Q(2, 'chest') + 2)))
 def s3(t):
     hallway(); k, a = Q.pop(t, 3, 'half'); 
-    for i in range(6): person(260 + i * 280, F, 330, 'stand', look=('man', 'woman', 'kid', 'friend', 'boss', 'woman')[i], face=1, a=(1 if i < 3 else .22))
-    with at(960, 300, k): text('HALF NEVER SAW IT', 960, 300, 100, GOLD, a, outline=9)
+    for i in range(6): person(260 + i * 280, F, 270, 'stand', look=('man', 'woman', 'kid', 'friend', 'boss', 'woman')[i], face=1, a=(1 if i < 3 else .22))
+    with at(960, 405, k): text('HALF NEVER SAW IT', 960, 410, 90, GOLD, a, outline=9)
 def s4(t):
     hallway(); k, a = Q.pop(t, 4, 'sure'); person(480, F, 520, 'stand', 'you', to='think', u=.6 + .4 * math.sin(t * 5))
     box(1150, 520, 560, 330, WHITE, 1, 8, (.08, .09, .12), 14); arrow(1300, 520, 1000, 520, eo(seg(t, S(4) + .5, S(4) + 1.5)), WHITE, 1, 18); text('TAPE', 1150, 640, 70, GREY, 1, outline=6)

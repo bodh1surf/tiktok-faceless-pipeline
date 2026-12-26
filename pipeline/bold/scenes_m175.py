@@ -16,7 +16,7 @@ def scrap(x, y, w, r):
     if P.glow: return
     with on_(x, y, r): path(P.c, [(-w * .5, -w * .3), (w * .2, -w * .4), (w * .5, w * .1), (-w * .1, w * .4)], (.93, .91, .84), 1); [ln(-w * .3, -w * .12 + w * .16 * i, w * .25, -w * .12 + w * .16 * i, (.55, .55, .55), 1, 4) for i in range(2)]
 def s2(t):      # film scripts and building sites
-    office(); b = Q.u(t, 2, 'building', .3, .2); desk(700, F, 420); person(420, F, 580, 'stand', look='man', to='carry', u=.55 + .08 * math.sin(t * 8), mood=0); clapboard(730, 500, 260, 1, 'SCRIPT', t); tome(1400, F, 400 * max(.02, b), b, 'BRICKS') if b > 0 else None; cone(1700, F, 180, b)
+    office(); b = Q.u(t, 2, 'building', .3, .2); desk(700, F, 420); person(420, F, 580, 'stand', look='man', to='carry', u=.55 + .08 * math.sin(t * 8), mood=0); clapboard(740, 480, 340, 1, 'SCRIPT', t); tome(1400, F, 400 * max(.02, b), b, 'BRICKS') if b > 0 else None; cone(1700, F, 180, b)
 def s3(t):      # ninety-three
     livingroom(night=1); k, a = Q.pop(t, 3, 'ninety'); desk(1000, F, 520); typewriter(1000, F - 152, 330, 1, t, .25 + .5 * seg(t, S(3), S(4))); person(600, F, 590, 'stand', look='harry', to='carry', u=.6 + .1 * math.sin(t * 12), mood=1); text('93', 1530, 400, 350 * max(.01, k), GOLD, a, outline=20)
 def s4(t):      # one street, two sides

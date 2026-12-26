@@ -987,7 +987,7 @@ def flatpack(x, y, w, a=1.0, t=0.0, u=0.0):
     """box parts and screws lying on y; u 0-1 slides them together."""
     if a <= .01 or P.glow: return
     for i, (dx, dy, r, ww) in enumerate(((-.62, -.06, .3, .5), (.58, -.10, -.4, .5), (-.05, -.02, 0, .8), (.10, -.42, .7, .45))):
-        with on_(x + w * lerp(dx, 0, u), y + w * lerp(dy, -.1 * i, u), lerp(r, 0, u)): frect(-w * ww / 2, -w * .10, w * ww, w * .10, 4, ((.30, .33, .40), (.38, .41, .49))[i % 2], a)
+        with on_(x + w * lerp(dx, 0, u), y + w * lerp(dy, -.1 * i, u), lerp(r, 0, u)): frect(-w * ww / 2, -w * .10, w * ww, w * .10, 4, ((.46, .52, .64), (.58, .64, .76))[i % 2], a)
     [ln(x + w * (.8 + .08 * i), y - 4, x + w * (.8 + .08 * i), y - w * .07, (.78, .80, .84), a * (1 - u), 7) for i in range(3)]
 def crane(x, y, w, a=1.0, bad=0.0, col=(.90, .36, .34), t=0.0):
     """folded paper crane; bad 0-1 = the beginner's crumpled version."""

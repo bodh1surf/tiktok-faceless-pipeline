@@ -23,51 +23,44 @@
  "volume": "-12 dB",
  "sound": "Memory Reboot (VØJ & Narvent)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "A one-cent stamp sold for nine million dollars. Comment the oldest thing you own. #realprice #history #stamps #story #fyp",
- "facts": "British Guiana 1c magenta: printed in 1856 in Georgetown, British Guiana (now Guyana), when the regular stamps ran short and Postmaster Edward Dalton had local printers Baum and Dallas print an emergency issue; the only known copy; found in 1873 by 12-year-old Scottish schoolboy Louis Vernon Vaughan among his uncle's letters, sold for six shillings to collector Neil McKinnon; sold in 2014 at Sotheby's for $9.48 million (about $9.5 million). Sources: https://en.wikipedia.org/wiki/British_Guiana_1c_magenta ; https://www.sothebys.com/en/auctions/ecatalogue/2014/magenta-n09154/lot.1.html (page confirms 1856, unique, emergency issue; the 2014 result is in news pages such as NBC/CSMonitor 'record $9.5 million'). Do not say the year of the sale. Guyana/UK.",
+ "caption": "A one-cent stamp sold for $9.5 million. What did you throw out last year? #stamps #money #history #therealprice #fyp",
+ "facts": "British Guiana one-cent magenta, 1856: shipment short, postmaster had the local newspaper printer make some; the only known stamp of its kind; Vernon Vaughan, 12, found it in 1873 among his uncle's papers and sold it for six shillings, about 10 dollars today; 935,000 dollars in 1980; 9.5 million dollars in 2014 (https://www.smithsonianmag.com/smithsonian-institution/remarkable-story-worlds-rarest-stamp-180955412/ ; https://en.wikipedia.org/wiki/British_Guiana_1c_magenta ). Checked 26 Dec.",
  "lines": [
   {
    "text": "A one-cent stamp sold for nine million dollars.",
-   "caps": "A ONE-CENT *STAMP*|SOLD FOR NINE|MILLION DOLLARS.",
-   "gap": 0.3,
-   "picture": "frame 0: a tiny magenta octagon stamp under a spotlight on velvet, cyan YOU with tweezers, giant $9.5M ghost (not spoken), ? ring; pop 0.4 s stamp, 1.2 s ring"
+   "caps": "A ONE-CENT STAMP|SOLD FOR NINE|*MILLION* DOLLARS.",
+   "gap": 0.3
   },
   {
-   "text": "The postmaster in British Guiana ran out of stamps, so he asked local printers to make emergency ones.",
-   "caps": "THE *POSTMASTER* IN|BRITISH GUIANA RAN|OUT OF STAMPS,|SO HE ASKED LOCAL|PRINTERS TO MAKE|EMERGENCY ONES.",
-   "gap": 0.3,
-   "picture": "a postmaster at an empty drawer, a local print shop"
+   "text": "The post office in British Guiana ran low on stamps. So the local newspaper printed some.",
+   "caps": "THE POST OFFICE|IN BRITISH GUIANA|RAN LOW ON|STAMPS.|SO THE LOCAL|*NEWSPAPER* PRINTED|SOME.",
+   "gap": 0.3
   },
   {
-   "text": "Only one copy of that one cent stamp is known.",
-   "caps": "ONLY ONE *COPY* OF|THAT ONE CENT|STAMP IS KNOWN.",
-   "gap": 0.3,
-   "picture": "a single stamp, a crossed out pile of others"
+   "text": "Only one of this kind is known to exist.",
+   "caps": "ONLY *ONE* OF THIS|KIND IS KNOWN TO|EXIST.",
+   "gap": 0.3
   },
   {
-   "text": "A twelve-year-old boy found it among his uncle's letters.",
-   "caps": "A *TWELVE-YEAR-OLD*|BOY FOUND IT AMONG|HIS UNCLE'S|LETTERS.",
-   "gap": 0.3,
-   "picture": "a boy with a bundle of old letters"
+   "text": "A twelve-year-old boy found it in his uncle's papers.",
+   "caps": "A TWELVE-YEAR-OLD|BOY *FOUND* IT IN|HIS UNCLE'S|PAPERS.",
+   "gap": 0.3
   },
   {
-   "text": "He sold it for six shillings.",
-   "caps": "HE SOLD IT FOR SIX|*SHILLINGS*.",
-   "gap": 0.3,
-   "picture": "a boy handing a stamp to a collector for coins"
+   "text": "He sold it for six shillings. About ten dollars today.",
+   "caps": "HE SOLD IT FOR|SIX *SHILLINGS*.|ABOUT TEN DOLLARS|TODAY.",
+   "gap": 0.3
   },
   {
-   "text": "It later sold for nine and a half million dollars.",
-   "caps": "IT LATER SOLD FOR|NINE AND A HALF|*MILLION* DOLLARS.",
-   "gap": 0.55,
-   "picture": "a gavel and a counter spinning to $9.5M",
-   "punch": true
+   "text": "Years later it went for nearly a million. Then for nine and a half million.",
+   "caps": "YEARS LATER IT|WENT FOR NEARLY A|*MILLION*.|THEN FOR NINE AND|A HALF MILLION.",
+   "gap": 0.45
   },
   {
-   "text": "He never saw a cent of it.",
-   "caps": "HE NEVER SAW A|*CENT* OF IT.",
+   "text": "What did you throw out last year?",
+   "caps": "WHAT DID YOU|*THROW* OUT LAST|YEAR?",
    "gap": 0.15,
-   "picture": "an empty pocket, gold glow"
+   "punch": true
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "m189",
- "title": "Fewer jams meant ten times more sales",
+ "title": "Six jams sold better than twenty-four",
  "series": "What People Really Do",
  "part": 23,
  "series_tag": "WHAT PEOPLE REALLY DO 23",
@@ -23,51 +23,44 @@
  "volume": "-12 dB",
  "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "Fewer jams meant ten times more sales. Comment the last time too many choices stopped you. #whatpeoplereallydo #psychology #choice #study #fyp",
- "facts": "Iyengar & Lepper (2000), Draeger's supermarket, Menlo Park: a jam tasting table with 24 jams vs 6 jams; 60% of passers-by stopped at the 24-jam table vs 40% at the 6-jam table; about 3% of those at the 24-jam table bought a jam vs about 30% at the 6-jam table (4 of 145 vs 31 of 104). Sources: https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf ; second source needed (Chronicle page did not give the numbers). Caveat: later meta-analyses find a smaller average choice-overload effect, so say 'In one study'. US.",
+ "caption": "Six jams sold better than 24. How long do you scroll before you pick a movie? #choices #psychology #study #whatpeoplereallydo #fyp",
+ "facts": "Iyengar & Lepper 2000, Draeger's, California: 24 or 6 jams on a tasting table; 60 against 40 percent of shoppers stopped; about 3 against 30 percent of those bought (https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf ; https://pressbooks.online.ucf.edu/lumenpsychology/chapter/assignment-thinking-and-intelligence-the-paradox-of-choice/ ). Later studies found an average effect near zero (Scheibehenne 2010, https://abcwest.cogs.indiana.edu/pmwiki/pdf/scheibehenne.options.2010.pdf ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "A supermarket tested two jam tables.",
-   "caps": "A *SUPERMARKET*|TESTED TWO JAM|TABLES.",
-   "gap": 0.3,
-   "picture": "frame 0: two jam tables, one with a wall of jars and one with a few, cyan YOU with a spoon between them, giant 24 vs 6, ? ring; pop 0.4 s jars, 1.2 s ring"
+   "text": "Six jams sold better than twenty-four.",
+   "caps": "SIX JAMS SOLD|BETTER THAN|*TWENTY-FOUR*.",
+   "gap": 0.3
   },
   {
-   "text": "One table had twenty-four jams. The other had six.",
-   "caps": "ONE TABLE HAD|*TWENTY-FOUR* JAMS.|THE OTHER HAD SIX.",
-   "gap": 0.3,
-   "picture": "a big table of jars and a small table of jars"
+   "text": "A shop put out jam to taste. Sometimes twenty-four kinds. Sometimes six.",
+   "caps": "A SHOP PUT OUT|JAM TO TASTE.|SOMETIMES|TWENTY-FOUR|KINDS.|SOMETIMES *SIX*.",
+   "gap": 0.3
   },
   {
-   "text": "More people stopped at the big table, sixty percent versus forty.",
-   "caps": "MORE PEOPLE|*STOPPED* AT THE BIG|TABLE,|SIXTY PERCENT|VERSUS FORTY.",
-   "gap": 0.3,
-   "picture": "two crowds of shoppers, the big table crowd larger"
+   "text": "The big table pulled a bigger crowd.",
+   "caps": "THE BIG TABLE|PULLED A BIGGER|*CROWD*.",
+   "gap": 0.3
   },
   {
-   "text": "But only three percent of those shoppers bought a jam.",
-   "caps": "BUT ONLY *THREE*|PERCENT OF THOSE|SHOPPERS BOUGHT A|JAM.",
-   "gap": 0.3,
-   "picture": "a small tick bar at 3%"
+   "text": "But only three in a hundred of them bought any.",
+   "caps": "BUT ONLY THREE IN|A *HUNDRED* OF THEM|BOUGHT ANY.",
+   "gap": 0.3
   },
   {
-   "text": "At the small table, thirty percent bought one.",
-   "caps": "AT THE SMALL|TABLE,|*THIRTY* PERCENT|BOUGHT ONE.",
-   "gap": 0.3,
-   "picture": "a tall tick bar at 30%"
+   "text": "With six jams, it was thirty.",
+   "caps": "WITH SIX JAMS,|IT WAS *THIRTY*.",
+   "gap": 0.3
   },
   {
-   "text": "Fewer choices meant ten times more sales.",
-   "caps": "FEWER CHOICES|MEANT *TEN* TIMES|MORE SALES.",
-   "gap": 0.55,
-   "picture": "a bar chart, 3% vs 30%, an arrow x10",
-   "punch": true
+   "text": "Later studies found it doesn't always happen.",
+   "caps": "LATER STUDIES|FOUND IT DOESN'T|*ALWAYS* HAPPEN.",
+   "gap": 0.45
   },
   {
-   "text": "Too many choices can feel like homework.",
-   "caps": "TOO MANY CHOICES|CAN FEEL LIKE|*HOMEWORK*.",
+   "text": "But how long did you scroll last night, before you picked a movie?",
+   "caps": "BUT HOW LONG DID|YOU *SCROLL* LAST|NIGHT,|BEFORE YOU PICKED|A MOVIE?",
    "gap": 0.15,
-   "picture": "a shopper holding a jar and a notebook, gold glow"
+   "punch": true
   }
  ]
 }

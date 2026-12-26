@@ -1,6 +1,6 @@
 {
  "id": "m195",
- "title": "An ad slogan sold the diamond ring",
+ "title": "Four words sold the diamond ring",
  "series": "The Real Price",
  "part": 13,
  "series_tag": "THE REAL PRICE 13",
@@ -23,51 +23,44 @@
  "volume": "-12 dB",
  "sound": "Can You Hear The Music (Ludwig Göransson)",
  "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
- "caption": "An ad slogan sold the diamond ring. Comment what a ring should cost. #realprice #money #history #story #fyp",
- "facts": "A Diamond Is Forever: slogan created in 1947 by copywriter Frances Gerety at N. W. Ayer & Son for De Beers after diamond sales slumped; her male colleagues thought it meant little and she doubted it was among her best (Star Tribune); the campaign suggested a month's salary for a ring in the 1970s-80s, later two to three months (Sotheby's); Advertising Age named it the slogan of the century in 1999. Sources: https://www.sothebys.com/en/articles/how-de-beers-changed-the-diamond-market-with-one-simple-tagline ; https://www.startribune.com/how-an-ad-slogan-brought-diamonds-to-the-masses/244743061/ . Timing of the slump differs (WWII vs the 1930s): do not date. UK/US.",
+ "caption": "Four words sold the diamond ring. How much is too much for a ring? #diamond #ads #money #therealprice #fyp",
+ "facts": "Frances Gerety, N. W. Ayer & Son, for De Beers, 1947, slumping sales; at least one month's salary in the 1970s and 80s, later two to three (https://www.sothebys.com/en/articles/how-de-beers-changed-the-diamond-market-with-one-simple-tagline ); colleagues, all men, said it didn't mean anything; by 1951 eight of ten American brides got a diamond (https://www.startribune.com/how-an-ad-slogan-brought-diamonds-to-the-masses/244743061/ ); scribbled late one night (https://en.wikipedia.org/wiki/Mary_Frances_Gerety ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "An ad slogan sold the diamond ring.",
-   "caps": "AN AD *SLOGAN* SOLD|THE DIAMOND RING.",
-   "gap": 0.3,
-   "picture": "frame 0: a billboard with a giant diamond ring, cyan YOU holding a pen above a notepad, ? ring; pop 0.4 s billboard, 1.2 s ring"
+   "text": "Four words sold the diamond ring.",
+   "caps": "*FOUR* WORDS SOLD|THE DIAMOND RING.",
+   "gap": 0.3
   },
   {
-   "text": "After diamond sales slumped, De Beers hired an ad agency.",
-   "caps": "AFTER DIAMOND|SALES *SLUMPED*,|DE BEERS HIRED AN|AD AGENCY.",
-   "gap": 0.3,
-   "picture": "a falling sales graph beside a diamond"
+   "text": "Diamond sales were slumping, so a diamond company paid for ads.",
+   "caps": "DIAMOND SALES|WERE *SLUMPING*,|SO A DIAMOND|COMPANY PAID FOR|ADS.",
+   "gap": 0.3
   },
   {
-   "text": "A copywriter named Frances Gerety wrote four words: a diamond is forever.",
-   "caps": "A COPYWRITER NAMED|FRANCES *GERETY*|WROTE FOUR WORDS:|A DIAMOND IS|FOREVER.",
-   "gap": 0.3,
-   "picture": "a woman at a typewriter, four words on paper"
+   "text": "Late one night, a writer named Frances Gerety scribbled a line. A diamond is forever.",
+   "caps": "LATE ONE NIGHT,|A WRITER NAMED|FRANCES GERETY|*SCRIBBLED* A LINE.|A DIAMOND IS|FOREVER.",
+   "gap": 0.3
   },
   {
-   "text": "Her own colleagues thought it meant little.",
-   "caps": "HER OWN *COLLEAGUES*|THOUGHT IT MEANT|LITTLE.",
-   "gap": 0.3,
-   "picture": "colleagues shrugging at a paper"
+   "text": "The men in her office said it didn't really mean anything.",
+   "caps": "THE MEN IN HER|OFFICE SAID IT|DIDN'T REALLY|*MEAN* ANYTHING.",
+   "gap": 0.3
   },
   {
-   "text": "The ads suggested spending a month's salary on the ring.",
-   "caps": "THE ADS SUGGESTED|SPENDING A MONTH'S|*SALARY* ON THE|RING.",
-   "gap": 0.3,
-   "picture": "a pay envelope beside a ring box"
+   "text": "A few years later, eight in ten American brides had a diamond.",
+   "caps": "A FEW YEARS|LATER,|EIGHT IN TEN|AMERICAN *BRIDES*|HAD A DIAMOND.",
+   "gap": 0.3
   },
   {
-   "text": "Later, that became two or three months.",
-   "caps": "LATER,|THAT BECAME TWO OR|THREE *MONTHS*.",
-   "gap": 0.55,
-   "picture": "a calendar with three months crossed, a ring",
-   "punch": true
+   "text": "Then the ads told men how much to spend. One month's pay. Later, two or three.",
+   "caps": "THEN THE ADS TOLD|MEN HOW MUCH TO|*SPEND*.|ONE MONTH'S PAY.|LATER,|TWO OR THREE.",
+   "gap": 0.45
   },
   {
-   "text": "Four words did that, and she doubted them.",
-   "caps": "FOUR WORDS DID|THAT,|AND SHE *DOUBTED*|THEM.",
+   "text": "So who decided what a ring should cost?",
+   "caps": "SO WHO DECIDED|WHAT A RING|SHOULD *COST*?",
    "gap": 0.15,
-   "picture": "a ring with a shrugging pen, gold glow"
+   "punch": true
   }
  ]
 }

@@ -89,23 +89,23 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 100 | m99 | Grandpa fished forty years and caught nothing | Sat 9 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/100-m99-fished-forty-years/POST.md` |
 | 101 | m101 | She traded her dad's sandwich every day | Sun 10 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/101-m101-traded-dads-sandwich/POST.md` |
 | 102 | m103 | He drove his city bus to Florida | Sun 10 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/102-m103-city-bus-to-florida/POST.md` |
-| 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/103-m97-fine-doubled-lateness/POST.md` |
-| 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/104-m105-janitor-graduated/POST.md` |
+| 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/103-m97-fine-doubled-lateness/POST.md` |
+| 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/104-m105-janitor-graduated/POST.md` |
 | 105 | m107 | A wrong number wished her happy birthday for eleven years | Tue 12 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | SCHEDULED (AI off) | `ready/105-m107-eleven-birthdays/POST.md` |
 | 93 | m82 | The quiet kid now signs the checks | Thu 7 Jan 2027 23:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | SCHEDULED (AI off) | `ready/093-m82-quiet-kid-signs-checks/POST.md` |
 | 94 | m83 | Ray carried one photo | Wed 6 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/094-m83-ray-carried-one-photo/POST.md` |
 | 95 | m90 | Buffett made ninety-nine percent after fifty | Wed 6 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/095-m90-buffett-after-fifty/POST.md` |
-| 106 | m109 | He gave away eight billion dollars secretly | Tue 12 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/106-m109-secret-eight-billion/POST.md` |
-| 110 | m117 | A NASA engineer invented the Super Soaker | Wed 13 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/110-m117-nasa-super-soaker/POST.md` |
-| 108 | m113 | She waited sixty years to go to space | Fri 15 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/108-m113-sixty-years-to-space/POST.md` |
-| 109 | m115 | A ranger was struck by lightning seven times | Thu 14 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/109-m115-struck-seven-times/POST.md` |
+| 106 | m109 | He gave away eight billion dollars secretly | Tue 12 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/106-m109-secret-eight-billion/POST.md` |
+| 110 | m117 | A NASA engineer invented the Super Soaker | Wed 13 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | SCHEDULED (AI off) | `ready/110-m117-nasa-super-soaker/POST.md` |
+| 108 | m113 | She waited sixty years to go to space | Fri 15 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/108-m113-sixty-years-to-space/POST.md` |
+| 109 | m115 | A ranger was struck by lightning seven times | Thu 14 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/109-m115-struck-seven-times/POST.md` |
 | 107 | m111 | He fought a war for 29 years after it ended | Sat 16 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/107-m111-war-after-the-war/POST.md` |
 | 111 | m119 | Last place made him a hero | Sun 17 Jan 2027 17:00 | two faced - purc (-12 dB) | READY | `ready/111-m119-eddie-the-eagle/POST.md` |
 | 112 | m121 | The slowest Olympic swimmer won | Mon 18 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/112-m121-slowest-swimmer-won/POST.md` |
 | 113 | m123 | A fake captain arrested a mayor | Tue 19 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/113-m123-fake-captain/POST.md` |
 | 114 | m125 | A con man sold the Eiffel Tower | Wed 20 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/114-m125-sold-the-eiffel-tower/POST.md` |
 | 115 | m127 | He shipped himself home in a box | Thu 21 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/115-m127-shipped-himself-home/POST.md` |
-| 96 | m84 | Your commute costs six work weeks | Fri 8 Jan 2027 23:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/096-m84-commute-six-weeks/POST.md` |
+| 96 | m84 | Your commute costs six work weeks | Fri 8 Jan 2027 23:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/096-m84-commute-six-weeks/POST.md` |
 | 116 | m129 | At fourteen, she set off around the world | Sat 23 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/116-m129-sailed-alone-at-fourteen/POST.md` |
 | 117 | m131 | She rode a barrel over Niagara at 63 | Mon 25 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/117-m131-barrel-over-niagara/POST.md` |
 | 118 | m133 | A grandmother walked 2,000 miles | Wed 27 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/118-m133-grandma-gatewood/POST.md` |
@@ -127,5 +127,15 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 138 | m153 | Botanists couldn't do it. A twelve-year-old did. | Tue 2 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/138-m153-vanilla-boy/POST.md` |
 | 137 | m151 | The Ironman ran out of age groups for this nun | Fri 5 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/137-m151-iron-nun/POST.md` |
 | 139 | m155 | Forty-five thousand dollars for two melons | Sun 7 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/139-m155-two-melons/POST.md` |
+| 150 | m177 | A cash prize made people slower | Fri 12 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/150-m177-candle-problem/POST.md` |
+| 141 | m159 | He traded a paperclip for a house | Tue 9 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/141-m159-paperclip-to-house/POST.md` |
+| 142 | m161 | A doctor drank a cup of bacteria on purpose | Sat 6 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/142-m161-drank-the-bacteria/POST.md` |
+| 143 | m163 | One man planted a forest bigger than Central Park | Sat 13 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/143-m163-one-man-forest/POST.md` |
+| 144 | m165 | Forty-two balloons and a lawn chair | Thu 11 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | IN REVIEW | `ready/144-m165-lawn-chair-larry/POST.md` |
+| 145 | m167 | 800 strangers guessed the weight of an ox | Thu 4 Feb 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | IN REVIEW | `ready/145-m167-ox-and-the-crowd/POST.md` |
+| 146 | m169 | People paid more for a box they built | Mon 8 Feb 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | IN REVIEW | `ready/146-m169-box-you-built/POST.md` |
+| 147 | m171 | This fish cost three million dollars | Sun 14 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/147-m171-three-million-tuna/POST.md` |
+| 148 | m173 | A ninety dollar watermelon you can't eat | Wed 17 Feb 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | IN REVIEW | `ready/148-m173-square-watermelon/POST.md` |
+| 149 | m175 | He wrote forty books. Publishers said no. | Wed 10 Feb 2027 17:00 | Memory Reboot - VØJ & Narvent (-12 dB) | IN REVIEW | `ready/149-m175-book-forty-one/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

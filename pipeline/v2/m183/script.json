@@ -1,6 +1,6 @@
 {
  "id": "m183",
- "title": "One typo cost over two hundred million dollars",
+ "title": "One typo cost two hundred million dollars",
  "series": "It Really Happened",
  "part": 24,
  "series_tag": "IT REALLY HAPPENED 24",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "where am i supposed to go? (ridgeclub)",
- "caption": "One typo cost over two hundred million dollars. Comment your worst typo. #itreallyhappened #truestory #money #typo #fyp",
- "facts": "Mizuho Securities, Tokyo (December 2005): a dealer meant to sell one J-Com share at 610,000 yen and instead entered an order to sell 610,000 shares at 1 yen; the order was about 41 times J-Com's outstanding shares; loss at least 27 billion yen (about $224-225 million). Sources: https://www.aljazeera.com/news/2005/12/9/224m-typo-shakes-tokyo-exchange ; https://www.cbsnews.com/news/stock-trade-typo-costs-firm-225m . CBS only: exchange refused to cancel after three attempts (Researcher to confirm second page before voicing 'refused'). Do not give the year. Japan.",
+ "caption": "One typo cost over $200 million. What's your worst one? #typo #money #truestory #itreallyhappened #fyp",
+ "facts": "Mizuho Securities and J-Com, Tokyo, 8 Dec 2005: 610,000 shares at 1 yen instead of 1 share at 610,000 yen; the exchange's system failed to process the cancellation; about 40.7 billion yen lost in roughly 10 minutes; court ordered the exchange to pay about 10.7 billion yen, 26 percent (https://www.japantimes.co.jp/news/2009/12/15/national/tse-wont-appeal-mizuho-ruling/ ; upheld https://www.japantimes.co.jp/news/2013/07/24/business/tse-11-billion-fine-to-mizuho-upheld/ ); more than 41 times the outstanding stock, at least 27 billion yen or 224 million dollars (https://www.aljazeera.com/news/2005/12/9/224m-typo-shakes-tokyo-exchange ). Checked 26 Dec.",
  "lines": [
   {
    "text": "One typo cost over two hundred million dollars.",
-   "caps": "ONE *TYPO* COST OVER|TWO HUNDRED|MILLION DOLLARS.",
-   "gap": 0.3,
-   "picture": "frame 0: a Tokyo trading desk with giant screens, cyan YOU hovering a finger over a keyboard, giant ¥1, ? ring; pop 0.4 s keyboard, 1.2 s ring"
+   "caps": "ONE TYPO COST|OVER TWO HUNDRED|MILLION *DOLLARS*.",
+   "gap": 0.3
   },
   {
-   "text": "A Tokyo trader meant to sell one share at six hundred ten thousand yen.",
-   "caps": "A TOKYO TRADER|MEANT TO SELL ONE|*SHARE* AT SIX|HUNDRED TEN|THOUSAND YEN.",
-   "gap": 0.3,
-   "picture": "one share certificate with a ¥610,000 tag"
+   "text": "A Tokyo broker wanted to sell one share, for six hundred and ten thousand yen.",
+   "caps": "A TOKYO BROKER|WANTED TO SELL|*ONE* SHARE,|FOR SIX HUNDRED|AND TEN THOUSAND|YEN.",
+   "gap": 0.3
   },
   {
-   "text": "Instead, he typed it backward: six hundred ten thousand shares at one yen.",
-   "caps": "INSTEAD,|HE TYPED IT|*BACKWARD:* SIX|HUNDRED TEN|THOUSAND SHARES AT|ONE YEN.",
-   "gap": 0.3,
-   "picture": "a huge pile of shares tagged ¥1"
+   "text": "The order went in backwards. Six hundred and ten thousand shares, for one yen each.",
+   "caps": "THE ORDER WENT IN|*BACKWARDS*.|SIX HUNDRED AND|TEN THOUSAND|SHARES,|FOR ONE YEN EACH.",
+   "gap": 0.3
   },
   {
-   "text": "That was forty-one times more shares than the company even had.",
-   "caps": "THAT WAS *FORTY-ONE*|TIMES MORE SHARES|THAN THE COMPANY|EVEN HAD.",
-   "gap": 0.3,
-   "picture": "a tiny company building and a giant tower of paper"
+   "text": "That was forty-one times more shares than the company had.",
+   "caps": "THAT WAS|FORTY-ONE TIMES|MORE SHARES THAN|THE COMPANY *HAD*.",
+   "gap": 0.3
   },
   {
-   "text": "The exchange processed it anyway, and refused to cancel the order.",
-   "caps": "THE EXCHANGE|PROCESSED IT|ANYWAY,|AND *REFUSED* TO|CANCEL THE ORDER.",
-   "gap": 0.3,
-   "picture": "a stamp REFUSED on a cancel button"
+   "text": "They tried to cancel it. The exchange's computer didn't take it.",
+   "caps": "THEY TRIED TO|*CANCEL* IT.|THE EXCHANGE'S|COMPUTER DIDN'T|TAKE IT.",
+   "gap": 0.3
   },
   {
-   "text": "The loss was at least twenty-seven billion yen.",
-   "caps": "THE LOSS WAS AT|LEAST TWENTY-SEVEN|*BILLION* YEN.",
-   "gap": 0.55,
-   "picture": "a counter climbing past 27 BILLION ¥",
-   "punch": true
+   "text": "It took about ten minutes to lose the money.",
+   "caps": "IT TOOK ABOUT TEN|*MINUTES* TO LOSE|THE MONEY.",
+   "gap": 0.3
   },
   {
-   "text": "All because two numbers swapped places.",
-   "caps": "ALL BECAUSE TWO|NUMBERS *SWAPPED*|PLACES.",
+   "text": "A court made the exchange pay back about a quarter.",
+   "caps": "A COURT MADE THE|EXCHANGE PAY BACK|ABOUT A *QUARTER*.",
+   "gap": 0.45
+  },
+  {
+   "text": "What's your worst typo?",
+   "caps": "WHAT'S YOUR WORST|*TYPO*?",
    "gap": 0.15,
-   "picture": "two number tiles swapping, gold glow"
+   "punch": true
   }
  ]
 }

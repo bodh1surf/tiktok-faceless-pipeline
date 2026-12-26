@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "Can You Hear The Music (Ludwig Göransson)",
- "caption": "Twenty-eight thousand bath toys fell into the ocean. Comment where you'd send a duck. #itreallyhappened #truestory #ocean #funny #fyp",
- "facts": "Friendly Floatees spill: a shipping container carrying 28,800 bath toys (yellow ducks, red beavers, blue turtles, green frogs) fell into the North Pacific in a storm in January 1992; toys began washing up in Alaska later that year; oceanographers (Curtis Ebbesmeyer and James Ingraham) used the sightings to track ocean currents; some surfaced on distant shores years later (Wikipedia). Sources: https://en.wikipedia.org/wiki/Friendly_Floatees ; https://www.npr.org/2011/03/29/134923863/moby-duck-when-28800-bath-toys-are-lost-at-sea . NPR also says one passage '28,000'; the colors are Wikipedia only. Say 'about'. China/US/Pacific.",
+ "caption": "28,000 bath toys fell into the ocean. Where would yours wash up? #rubberduck #ocean #truestory #itreallyhappened #fyp",
+ "facts": "Friendly Floatees: container of 28,800 toys lost in the North Pacific 10 January 1992 in a storm; first found near Sitka, Alaska, 16 November 1992, about 2,000 miles away; oceanographers Ebbesmeyer and Ingraham tracked them and predicted they would be trapped in Arctic pack ice and reach the Atlantic; ducks and beavers faded to white, turtles and frogs kept their colours; The First Years Inc. offered a 100 dollar savings bond in 2003 (https://en.wikipedia.org/wiki/Friendly_Floatees ; https://www.npr.org/2011/03/29/134923863/moby-duck-when-28800-bath-toys-are-lost-at-sea ). Checked 26 Dec.",
  "lines": [
   {
    "text": "Twenty-eight thousand bath toys fell into the ocean.",
-   "caps": "TWENTY-EIGHT|THOUSAND BATH *TOYS*|FELL INTO THE|OCEAN.",
-   "gap": 0.3,
-   "picture": "frame 0: a stormy sea, a cargo container splitting open and yellow ducks spilling, cyan YOU in a raincoat holding one duck, giant 28,000, ? ring; pop 0.4 s duck, 1.2 s ring"
+   "caps": "TWENTY-EIGHT|THOUSAND BATH|*TOYS* FELL INTO|THE OCEAN.",
+   "gap": 0.3
   },
   {
-   "text": "A ship's container broke open in a storm in the North Pacific.",
-   "caps": "A SHIP'S *CONTAINER*|BROKE OPEN IN A|STORM IN THE NORTH|PACIFIC.",
-   "gap": 0.3,
-   "picture": "a ship with a broken container in waves"
+   "text": "A storm knocked a container off a ship. Ducks, turtles, beavers and frogs.",
+   "caps": "A STORM KNOCKED A|CONTAINER OFF A|SHIP.|DUCKS,|TURTLES,|BEAVERS AND|*FROGS*.",
+   "gap": 0.3
   },
   {
-   "text": "The toys were yellow ducks, red beavers, blue turtles, and green frogs.",
-   "caps": "THE TOYS WERE|YELLOW DUCKS,|RED *BEAVERS*,|BLUE TURTLES,|AND GREEN FROGS.",
-   "gap": 0.3,
-   "picture": "four colored bath toys floating"
+   "text": "Ten months later, they started landing in Alaska. Two thousand miles away.",
+   "caps": "TEN MONTHS LATER,|THEY STARTED|LANDING IN|*ALASKA*.|TWO THOUSAND|MILES AWAY.",
+   "gap": 0.3
   },
   {
-   "text": "Months later, they began washing up in Alaska.",
-   "caps": "MONTHS LATER,|THEY BEGAN WASHING|UP IN *ALASKA*.",
-   "gap": 0.3,
-   "picture": "a duck on an Alaskan beach with mountains"
+   "text": "Scientists tracked them, to learn how the ocean moves.",
+   "caps": "SCIENTISTS|*TRACKED* THEM,|TO LEARN HOW THE|OCEAN MOVES.",
+   "gap": 0.3
   },
   {
-   "text": "Scientists used the toys to track ocean currents.",
-   "caps": "SCIENTISTS USED|THE TOYS TO TRACK|OCEAN *CURRENTS*.",
-   "gap": 0.3,
-   "picture": "a map with arrows and duck pins"
+   "text": "They worked out that some would freeze into the Arctic ice, and drift over the top of the world.",
+   "caps": "THEY WORKED OUT|THAT SOME WOULD|FREEZE INTO THE|ARCTIC *ICE*,|AND DRIFT OVER|THE TOP OF THE|WORLD.",
+   "gap": 0.3
   },
   {
-   "text": "Some were still showing up on distant shores years later.",
-   "caps": "SOME WERE STILL|SHOWING UP ON|DISTANT SHORES|*YEARS* LATER.",
-   "gap": 0.55,
-   "picture": "a calendar and a duck on an icy shore",
-   "punch": true
+   "text": "The ducks faded to white. The turtles and frogs didn't.",
+   "caps": "THE DUCKS FADED|TO *WHITE*.|THE TURTLES AND|FROGS DIDN'T.",
+   "gap": 0.3
   },
   {
-   "text": "Nobody planned the experiment. The ducks just volunteered.",
-   "caps": "NOBODY PLANNED THE|EXPERIMENT.|THE DUCKS JUST|*VOLUNTEERED*.",
+   "text": "The toy company offered a hundred dollar reward for one.",
+   "caps": "THE TOY COMPANY|OFFERED A HUNDRED|DOLLAR *REWARD* FOR|ONE.",
+   "gap": 0.45
+  },
+  {
+   "text": "Where would yours wash up?",
+   "caps": "WHERE WOULD YOURS|WASH *UP*?",
    "gap": 0.15,
-   "picture": "a duck with a raised wing, gold glow"
+   "punch": true
   }
  ]
 }

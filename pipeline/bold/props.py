@@ -1441,8 +1441,8 @@ def syrupvat(x, y, w, a=1.0, t=0.0):
     c = P.c; frect(x - w / 2, y - w * .62, w, w * .62, 10, (.46, .30, .19), a); [frect(x - w * .52, y - w * k, w * 1.04, w * .06, 3, (.42, .44, .50), a) for k in (.50, .18)]; shape_e(x, y - w * .62, w / 2, w * .13, (.56, .38, .25), a); shape_e(x, y - w * .62, w * .44, w * .10, (.22, .11, .07), a); [shape_e(x + w * .26 * math.sin(t * .8 + i * 2.1), y - w * .62 + 6 * math.sin(i), w * .035, w * .014, (.50, .30, .20), a) for i in range(4)]
 def coalheap(x, y, w, a=1.0, k=1.0):
     if a <= .01 or P.glow: return
-    r = random.Random(6); c = P.c
-    for i in sorted(range(46), key=lambda i: -((i * 7919) % 46)):
+    r = random.Random(6); c = P.c; path(c, [(x - w * .5, y), (x - w * .30, y - w * .22 * k, x - w * .16, y - w * .40 * k, x, y - w * .41 * k), (x + w * .16, y - w * .40 * k, x + w * .30, y - w * .22 * k, x + w * .5, y)], (.11, .11, .15), a)
+    for i in range(46):
         u = r.uniform(-.5, .5); v = r.random(); top = w * .42 * k * (1 - (abs(u) * 2) ** 1.6); px, py, q = x + u * w, y - v * top - 8, r.uniform(.045, .075) * w; g = r.uniform(.10, .19); path(c, [(px + q * math.cos(j * 1.05 + i) * (1 if j % 2 else .8), py + q * .8 * math.sin(j * 1.05 + i)) for j in range(6)], (g, g, g * 1.25), a); path(c, [(px - q * .3, py - q * .4), (px + q * .3, py - q * .3)], (.42, .44, .52), a * .7, 4)
 def oldship(x, y, w, a=1.0, t=0.0, face=1, load=None):
     """wooden trading ship with two square sails, y = the water line. load = 'coal' puts a black heap on deck."""
@@ -1539,3 +1539,10 @@ def longnose(x, y, l, a=1.0, face=1):
     """a liar's growing nose, starting at the face (x, y)."""
     if a <= .01 or P.glow or l <= 2: return
     path(P.c, [(x, y), (x + l * face, y - l * .10)], (.93, .92, .89), a, 26); circle(x + l * face, y - l * .10, 17, (.94, .56, .50), a)
+def battery(x, y, w, a=1.0, charge=1.0, rot=0.0, t=0.0, open_=False):
+    """big cell lying on its side centred on (x, y); open_ shows the layers inside."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w) as c:
+        frectc(c, .47, -.10, .08, .20, .02, (.80, .84, .90), a); frectc(c, -.5, -.25, 1.0, .50, .06, (.26, .30, .38), a); frectc(c, -.45, -.20, .90, .40, .03, (.10, .13, .18), a)
+        if open_: [frectc(c, -.42 + .12 * i, -.17, .10, .34, .01, ((.30, .62, .94), (.90, .92, .94), (.94, .66, .28))[i % 3], a) for i in range(7)]
+        else: [frectc(c, -.42 + .215 * i, -.17, .19, .34, .02, (.30, .84, .50) if charge > .3 else (.92, .32, .28), a) for i in range(4) if charge > i / 4 + .02]

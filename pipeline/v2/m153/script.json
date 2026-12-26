@@ -1,0 +1,73 @@
+{
+ "id": "m153",
+ "title": "A twelve-year-old made vanilla possible",
+ "series": "The Real Price",
+ "part": 5,
+ "series_tag": "THE REAL PRICE 5",
+ "hooks": [
+  "A twelve-year-old made vanilla possible.",
+  "Vanilla is expensive because of a boy's thumb.",
+  "Every vanilla flower is pollinated by hand.",
+  "A boy found a trick that is still used.",
+  "Edmond Albius and the vanilla flower.",
+  "He was twelve. He changed the vanilla trade.",
+  "The stick and thumb trick behind vanilla.",
+  "Vanilla costs a lot because bees can't do it.",
+  "A boy on an island pollinated the world's vanilla.",
+  "Vanilla's price is a boy's thumb."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "A twelve-year-old made vanilla possible. Comment the most expensive thing in your kitchen. #realprice #vanilla #history #story #fyp",
+ "facts": "Edmond Albius (born c.1829, enslaved on Réunion, then a French colony): in 1841, aged 12, found that vanilla could be pollinated by hand, lifting the rostellum with a thin stick or blade of grass and pressing the anther against the stigma with his thumb; the natural pollinator does not live outside the orchid's range; nearly all vanilla is still pollinated by hand; after slavery was abolished in 1848 he left the plantation, was later convicted of stealing jewelry and sentenced to ten years (commuted after five); died in poverty in 1880. Source: https://en.wikipedia.org/wiki/Edmond_Albius ; second source (Smithsonian / Britannica) for the Researcher to add. France/Réunion, not American.",
+ "lines": [
+  {
+   "text": "A twelve-year-old made vanilla possible.",
+   "caps": "A *TWELVE-YEAR-OLD*|MADE VANILLA|POSSIBLE.",
+   "gap": 0.3,
+   "picture": "frame 0: a green vanilla vine on a tropical island, a boy cyan YOU holding a thin stick and a yellow orchid flower, giant 12, ? ring; pop 0.4 s flower, 1.2 s ring"
+  },
+  {
+   "text": "Vanilla comes from an orchid. In its home, a tiny insect pollinates it.",
+   "caps": "VANILLA COMES FROM|AN *ORCHID*.|IN ITS HOME,|A TINY INSECT|POLLINATES IT.",
+   "gap": 0.3,
+   "picture": "a vanilla orchid and a tiny insect on a map of Mexico"
+  },
+  {
+   "text": "On an island far away, that insect doesn't live. So the flowers never made pods.",
+   "caps": "ON AN *ISLAND* FAR|AWAY,|THAT INSECT|DOESN'T LIVE.|SO THE FLOWERS|NEVER MADE PODS.",
+   "gap": 0.3,
+   "picture": "a vine with flowers and no pods, an empty bee icon"
+  },
+  {
+   "text": "In eighteen forty-one, an enslaved twelve-year-old named Edmond Albius found a way.",
+   "caps": "IN EIGHTEEN|FORTY-ONE,|AN ENSLAVED|TWELVE-YEAR-OLD|NAMED EDMOND|*ALBIUS* FOUND A|WAY.",
+   "gap": 0.3,
+   "picture": "a boy at a vine, a lifted flap of the flower"
+  },
+  {
+   "text": "He lifted a tiny flap with a stick and pressed the flower with his thumb.",
+   "caps": "HE LIFTED A TINY|FLAP WITH A STICK|AND PRESSED THE|FLOWER WITH HIS|*THUMB*.",
+   "gap": 0.3,
+   "picture": "a GIANT thumb on a flower, the stick beside it"
+  },
+  {
+   "text": "It worked. It's still how nearly all vanilla is made, flower by flower, by hand.",
+   "caps": "IT WORKED.|IT'S STILL HOW|NEARLY ALL VANILLA|IS MADE,|FLOWER BY FLOWER,|BY *HAND*.",
+   "gap": 0.3,
+   "picture": "rows of hands pollinating flowers"
+  },
+  {
+   "text": "That's why vanilla is expensive. He died poor.",
+   "caps": "THAT'S WHY VANILLA|IS EXPENSIVE.|HE DIED *POOR*.",
+   "gap": 0.15,
+   "picture": "a vanilla pod beside a price tag, a gold glow",
+   "punch": true
+  }
+ ]
+}

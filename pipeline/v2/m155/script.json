@@ -1,0 +1,67 @@
+{
+ "id": "m155",
+ "title": "Two melons sold for forty-five thousand dollars",
+ "series": "The Real Price",
+ "part": 6,
+ "series_tag": "THE REAL PRICE 6",
+ "hooks": [
+  "Two melons sold for forty-five thousand dollars.",
+  "A pair of melons cost five million yen.",
+  "A soda company bought two melons.",
+  "Two Japanese melons, one auction record.",
+  "Five million yen for two melons.",
+  "The melons were bought to sell soda.",
+  "A melon that usually costs a hundred dollars.",
+  "Yubari melons are Japan's most famous gift.",
+  "A melon soda company paid a record for fruit.",
+  "Forty-five thousand dollars for dessert."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Two melons sold for forty-five thousand dollars. Comment the most you've paid for fruit. #realprice #japan #food #story #fyp",
+ "facts": "Pair of Yubari melons sold for a record ¥5 million (about $45,500) at the season's first auction at a Sapporo wholesale market; buyer Pokka Sapporo Food & Beverage Ltd., which bid to mark the 10th anniversary of its melon-flavored soda water; melons usually sell for ¥4,000-¥10,000 each and are often given as gifts in Japan; the previous year's first-auction record was ¥3.2 million. Source: https://japantimes.co.jp/news/2019/05/24/business/pair-hokkaido-melons-fetch-record-45500-seasons-first-auction ; second source (SBS / SCMP) for the Researcher to add. Do not say the year; say 'about'.",
+ "lines": [
+  {
+   "text": "Two melons sold for forty-five thousand dollars.",
+   "caps": "TWO *MELONS* SOLD|FOR FORTY-FIVE|THOUSAND DOLLARS.",
+   "gap": 0.3,
+   "picture": "frame 0: an auction hall in Sapporo, two giant orange melons on a pedestal, a paddle raised, giant 5,000,000 YEN, ? ring; pop 0.4 s melons, 1.2 s ring"
+  },
+  {
+   "text": "They were Yubari melons from Hokkaido, Japan. A normal one costs about thirty to ninety dollars.",
+   "caps": "THEY WERE *YUBARI*|MELONS FROM|HOKKAIDO, JAPAN.|A NORMAL ONE COSTS|ABOUT THIRTY TO|NINETY DOLLARS.",
+   "gap": 0.3,
+   "picture": "a melon with a gift ribbon in a shop"
+  },
+  {
+   "text": "In Japan, they are given as gifts, so the best ones become status symbols.",
+   "caps": "IN JAPAN,|THEY ARE GIVEN AS|*GIFTS*,|SO THE BEST ONES|BECOME STATUS|SYMBOLS.",
+   "gap": 0.3,
+   "picture": "a melon in a gift box handed over with a bow"
+  },
+  {
+   "text": "At the first auction of the season, a bidder paid five million yen for just two.",
+   "caps": "AT THE FIRST|*AUCTION* OF THE|SEASON,|A BIDDER PAID FIVE|MILLION YEN FOR|JUST TWO.",
+   "gap": 0.3,
+   "picture": "a gavel, a paddle, a counter climbs to 5,000,000"
+  },
+  {
+   "text": "Who bought them? A soda company, celebrating ten years of its melon soda.",
+   "caps": "WHO BOUGHT THEM?|A *SODA* COMPANY,|CELEBRATING TEN|YEARS OF ITS MELON|*SODA*.",
+   "gap": 0.3,
+   "picture": "a melon soda bottle, a banner 10 YEARS"
+  },
+  {
+   "text": "They bought two melons to sell more soda.",
+   "caps": "THEY BOUGHT TWO|MELONS TO SELL|MORE *SODA*.",
+   "gap": 0.15,
+   "picture": "a melon beside a soda can, a gold glow",
+   "punch": true
+  }
+ ]
+}

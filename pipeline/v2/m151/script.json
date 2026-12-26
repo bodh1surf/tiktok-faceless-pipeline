@@ -1,0 +1,73 @@
+{
+ "id": "m151",
+ "title": "A nun's first Ironman came at fifty-five",
+ "series": "Started Late",
+ "part": 7,
+ "series_tag": "STARTED LATE 7",
+ "hooks": [
+  "A nun's first Ironman came at fifty-five.",
+  "The Iron Nun finished an Ironman at eighty-two.",
+  "She started training at forty-eight.",
+  "A nun swam, biked and ran for sixteen hours.",
+  "The oldest person ever to finish an Ironman was a nun.",
+  "Madonna Buder: first triathlon at fifty-two.",
+  "A priest told her to train. She did.",
+  "The Iron Nun's oldest finish.",
+  "A nun, a bike, and sixteen hours.",
+  "The nun who kept entering Ironmans."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "A nun's first Ironman came at fifty-five. Comment what you'd enter at fifty-five. #startedlate #ironman #story #neverlate #fyp",
+ "facts": "Sister Madonna Buder ('Iron Nun'): began training at 48 at the urging of Father John ('mind, body and spirit'); first triathlon at 52; first Ironman at 55; completed Ironman Hawaii at 75 (oldest woman then); completed Ironman Canada in 2012 aged 82 in 16:32:00, oldest person to finish an Ironman; same year competed at Kona but did not finish. Source: https://en.wikipedia.org/wiki/Madonna_Buder ; second source (Ironman.com or news) for the Researcher to add.",
+ "lines": [
+  {
+   "text": "A nun's first Ironman came at fifty-five.",
+   "caps": "A NUN'S FIRST|*IRONMAN* CAME AT|FIFTY-FIVE.",
+   "gap": 0.3,
+   "picture": "frame 0: a triathlon swim start, a nun in a wetsuit with a veil cap cyan YOU, giant 55, ? ring; pop 0.4 s wetsuit, 1.2 s ring"
+  },
+  {
+   "text": "Sister Madonna Buder started training at forty-eight, when a priest suggested it would help her mind, body and spirit.",
+   "caps": "SISTER MADONNA|BUDER STARTED|TRAINING AT|FORTY-EIGHT,|WHEN A *PRIEST*|SUGGESTED IT WOULD|HELP HER MIND,|BODY AND SPIRIT.",
+   "gap": 0.3,
+   "picture": "a priest and a nun at a track, a stopwatch"
+  },
+  {
+   "text": "She did her first triathlon at fifty-two. Her first Ironman at fifty-five.",
+   "caps": "SHE DID HER FIRST|TRIATHLON AT|FIFTY-TWO.|HER FIRST IRONMAN|AT *FIFTY-FIVE*.",
+   "gap": 0.3,
+   "picture": "two race bibs, 52 and 55"
+  },
+  {
+   "text": "An Ironman means a long swim, a long bike ride, and a full marathon.",
+   "caps": "AN IRONMAN MEANS A|LONG SWIM,|A LONG BIKE RIDE,|AND A FULL|*MARATHON*.",
+   "gap": 0.3,
+   "picture": "swim, bike, run icons, a long bar"
+  },
+  {
+   "text": "At eighty-two, she finished one in just over sixteen hours.",
+   "caps": "AT EIGHTY-TWO,|SHE FINISHED ONE|IN JUST OVER|*SIXTEEN* HOURS.",
+   "gap": 0.3,
+   "picture": "a finish arch, a clock 16:32:00"
+  },
+  {
+   "text": "She was the oldest person ever to finish an Ironman.",
+   "caps": "SHE WAS THE *OLDEST*|PERSON EVER TO|FINISH AN IRONMAN.",
+   "gap": 0.55,
+   "picture": "a gold trophy beside a small nun in sneakers",
+   "punch": true
+  },
+  {
+   "text": "They call her the Iron Nun.",
+   "caps": "THEY CALL HER THE|*IRON* NUN.",
+   "gap": 0.15,
+   "picture": "a nun silhouette in iron armor colors, a gold glow"
+  }
+ ]
+}

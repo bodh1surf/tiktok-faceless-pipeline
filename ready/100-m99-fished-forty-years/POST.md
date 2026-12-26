@@ -1,5 +1,5 @@
 # POST m99: Grandpa fished forty years and caught nothing  (NO. 100)
-Status: **READY**  ·  Target slot: **Sat 9 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sat 9 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m99-fished-forty-years.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m99-fished-forty-years.mp4`) |

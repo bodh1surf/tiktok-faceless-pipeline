@@ -1,5 +1,5 @@
 # POST m95: He taught her to drive in one parking lot for a year  (NO. 99)
-Status: **READY**  ·  Target slot: **Sat 9 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sat 9 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m95-one-parking-lot.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m95-one-parking-lot.mp4`) |

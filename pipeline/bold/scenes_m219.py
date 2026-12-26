@@ -27,4 +27,4 @@ def s6(t):      # into the seventies
 def s7(t):      # you
     bedroom(bed_x=-900); g = Q.u(t, 7, 'you', .3, .1); person(430, F, 600, 'stand', kind='you', to='think', u=.5 + .2 * math.sin(t * 4)); [alarmclock(860 + 300 * i, 540, 105, seg(t, S(7) + .35 * i, S(7) + .35 * i + .15), t + i, 1) for i in range(3)]; text('?', 1740, 470, 330 * max(.4, g), GOLD, g, outline=18); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): terrace(1, 2); person(270, F, 560, 'stand', look='marysmith', to='carry', u=.95); peatube(322, F - 470, 330, 1, .06); pea(740, 436, 20)
+def cover(F, T): terrace(1, 2); person(270, F, 560, 'stand', look='marysmith', to='carry', u=.95); peatube(322, F - 470, 330, 1, .06); pea(740, F - 344, 20)

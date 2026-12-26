@@ -786,14 +786,14 @@ def snowstation(a=1.0, name='STATION'):
 
 def terrace(a=1.0, lit=None):
     """brick terrace street before dawn; lit = the window (0-5) that is on. Window i is at x = 250 + 300 * i, y = 440."""
-    y0 = TOP - 40; c = P.c
+    y0 = TOP - 40; c = P.c; o = FLOOR - 780
     if P.glow: return FLOOR
     g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .08, .10, .22); g.add_color_stop_rgb(1, .24, .26, .40); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
     for i in range(7):
-        x = 100 + 300 * i - 150; frect(x, 350, 300, FLOOR - 350, 0, ((.36, .22, .20), (.32, .20, .19))[i % 2], a); c.new_path(); c.move_to(x - 6, 352); c.line_to(x + 60, 310); c.line_to(x + 240, 310); c.line_to(x + 306, 352); c.close_path(); rgba((.18, .17, .22), a); c.fill(); frect(x + 206, 300, 44, 40, 2, (.28, .18, .17), a)
-        on = lit == i; frect(x + 100, 380, 100, 120, 3, (.70, .66, .60), a); frect(x + 108, 388, 84, 104, 2, (1, .86, .52) if on else (.12, .15, .24), a); ln(x + 150, 388, x + 150, 492, (.70, .66, .60), a, 6); ln(x + 108, 440, x + 192, 440, (.70, .66, .60), a, 6)
-        frect(x + 106, 600, 88, FLOOR - 600, 3, ((.20, .34, .34), (.34, .22, .18), (.22, .26, .40))[i % 3], a); circle(x + 180, 700, 6, (.86, .72, .36), a)
-        if on: lampglow(x + 150, 440, 190, .5 * a)
+        x = 100 + 300 * i - 150; frect(x, 350 + o, 300, 430, 0, ((.36, .22, .20), (.32, .20, .19))[i % 2], a); c.new_path(); c.move_to(x - 6, 352 + o); c.line_to(x + 60, 310 + o); c.line_to(x + 240, 310 + o); c.line_to(x + 306, 352 + o); c.close_path(); rgba((.18, .17, .22), a); c.fill(); frect(x + 206, 300 + o, 44, 40, 2, (.28, .18, .17), a)
+        on = lit == i; frect(x + 100, 380 + o, 100, 120, 3, (.70, .66, .60), a); frect(x + 108, 388 + o, 84, 104, 2, (1, .86, .52) if on else (.12, .15, .24), a); ln(x + 150, 388 + o, x + 150, 492 + o, (.70, .66, .60), a, 6); ln(x + 108, 440 + o, x + 192, 440 + o, (.70, .66, .60), a, 6)
+        frect(x + 106, 600 + o, 88, 180, 3, ((.20, .34, .34), (.34, .22, .18), (.22, .26, .40))[i % 3], a); circle(x + 180, 700 + o, 6, (.86, .72, .36), a)
+        if on: lampglow(x + 150, 440 + o, 190, .5 * a)
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.15, .16, .20), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.34, .35, .40), a, 7)
     return FLOOR
 def mine(a=1.0, dark=0.0):

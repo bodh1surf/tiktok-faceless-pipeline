@@ -1366,7 +1366,7 @@ def violin(x, y, l, a=1.0, rot=0.0, bow_=None):
         if bow_ is not None: path(c, [(-.19 + .03 * bow_, -.46 + .16 * bow_), (-.15 + .03 * bow_, .46 + .16 * bow_)], (.46, .26, .14), a, .018); path(c, [(-.17 + .03 * bow_, -.44 + .16 * bow_), (-.13 + .03 * bow_, .44 + .16 * bow_)], (.95, .94, .88), a, .010)
 def violincase(x, y, w, a=1.0, cash=1.0, t=0.0):
     if a <= .01 or P.glow: return
-    c = P.c; path(c, [(x - w * .5, y - w * .10), (x - w * .44, y - w * .52), (x + w * .40, y - w * .46), (x + w * .5, y - w * .10)], (.22, .18, .22), a); path(c, [(x - w * .44, y - w * .13), (x - w * .39, y - w * .46), (x + w * .36, y - w * .41), (x + w * .44, y - w * .13)], (.56, .16, .20), a); [note(x + w * (-.26 + .17 * i), y - w * .17 - 6 * (i % 2), w * .17, a * (1 if i / 4 < cash else 0), (-.2, .16, -.08, .22)[i], '1') for i in range(4)]; [circle(x + w * (-.32 + .13 * i), y - w * .13, w * .025, GOLD, a) for i in range(6)]; frect(x - w * .5, y - w * .13, w, w * .13, 8, (.27, .22, .26), a)
+    c = P.c; path(c, [(x - w * .5, y - w * .10), (x - w * .44, y - w * .52), (x + w * .40, y - w * .46), (x + w * .5, y - w * .10)], (.22, .18, .22), a); path(c, [(x - w * .44, y - w * .13), (x - w * .39, y - w * .46), (x + w * .36, y - w * .41), (x + w * .44, y - w * .13)], (.56, .16, .20), a); [note(x + w * (-.26 + .17 * i), y - w * .17 - 6 * (i % 2), w * .17, a * (1 if i / 4 < cash else 0), (-.2, .16, -.08, .22)[i], '') for i in range(4)]; [circle(x + w * (-.32 + .13 * i), y - w * .13, w * .025, GOLD, a) for i in range(6)]; frect(x - w * .5, y - w * .13, w, w * .13, 8, (.27, .22, .26), a)
 def plasticbag(x, y, w, a=1.0, t=0.0, rot=0.0, full=0.0, s='5p'):
     """thin supermarket bag hanging, (x, y) = bottom centre."""
     if a <= .01 or P.glow: return

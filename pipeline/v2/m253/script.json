@@ -1,20 +1,20 @@
 {
  "id": "m253",
- "title": "She sold her paintings for three dollars",
+ "title": "At twenty-three, he was told he was too old",
  "series": "Started Late",
  "part": 15,
  "series_tag": "STARTED LATE 15",
  "hooks": [
-  "Arthritis made her trade needles for paint.",
-  "Grandma Moses painted because stitching hurt.",
-  "She began painting in her late seventies.",
-  "Her hands hurt, so she picked up a brush.",
-  "Fifteen hundred paintings from a sore hand.",
-  "Grandma Moses started her art late.",
-  "She painted more than fifteen hundred pictures.",
-  "Arthritis ended her embroidery and began her art.",
-  "A farm wife who became a painter.",
-  "The painter whose art began with pain."
+  "At twenty-three, he was told he was too old.",
+  "Too old at twenty-three, Nobel winner at ninety-seven.",
+  "The oldest Nobel winner was once told to give up.",
+  "A professor said twenty-three was too late.",
+  "He built your phone battery at fifty-seven.",
+  "He never made a penny from your phone battery.",
+  "Told he was too late, he never stopped.",
+  "The man inside every phone.",
+  "Ninety-seven and still at work.",
+  "He ignored the worst advice in physics."
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
@@ -23,47 +23,47 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "Three dollars then, a million now. What would you start at seventy-eight? #startedlate #art #grandma #nevertoolate #truestory",
- "facts": "Grandma Moses (Anna Mary Robertson Moses, US): arthritis ended her embroidery and she turned to painting (Wikipedia; Smithsonian Magazine); began painting in earnest at 78 (Wikipedia) / 'in her late 70s' (Smithsonian): say 'late seventies'; more than 1,500 works/canvases (both; Wikipedia says in three decades). Sources: https://en.wikipedia.org/wiki/Grandma_Moses ; https://www.smithsonianmag.com/smithsonian-institution/in-her-70s-grandma-moses-began-painting-lovely-scenes-of-rural-life-then-she-became-an-icon-180987732/ . Wikipedia's sister story and sale prices left out. US. 3 to 5 dollars a painting, Sugaring Off sold for 1.36 million dollars in 2006 (Wikipedia); drugstore window and paintings among the preserves at the fair (Smithsonian). Checked 26 Dec.",
+ "caption": "His battery is probably in your hand right now. What did someone say you were too old for? #startedlate #nevertoolate #science #nobelprize #truestory",
+ "facts": "John B. Goodenough (US, 1922-2023). Arrived at the University of Chicago in 1946 aged 23 as an Army veteran; a professor warned him he was already too old to succeed in physics (Gulf News / New York Times op-ed); John Simpson: 'anyone who has ever done anything significant in physics had already done it by the time he was your age' (UChicago News). Aged 57 in 1980 he developed the lithium cobalt oxide cathode (Gulf News, Wikipedia: doubled capacity); battery 'now found in nearly all portable electronics', 'I didn't receive a penny', 'no plans to step down' (AARP); oldest Nobel laureate ever at 97 (Wikipedia, UChicago). Sources: https://news.uchicago.edu/story/how-john-goodenough-sparked-wireless-revolution ; https://gulfnews.com/opinion/op-eds/to-be-a-genius-think-like-a-94-year-old-1.2009184 ; https://www.aarp.org/personal-technology/nobel-prize-john-goodenough/ ; https://en.wikipedia.org/wiki/John_B._Goodenough . Never named as sole inventor of the battery. Checked 26 Dec.",
  "lines": [
   {
-   "text": "She sold her paintings for three dollars.",
-   "caps": "SHE SOLD HER|PAINTINGS FOR|THREE *DOLLARS*.",
+   "text": "At twenty-three, he was told he was too old.",
+   "caps": "AT TWENTY-THREE,|HE WAS TOLD HE|WAS TOO *OLD*.",
    "gap": 0.3
   },
   {
-   "text": "Grandma Moses was a farmer in her seventies.",
-   "caps": "GRANDMA MOSES WAS|A FARMER IN HER|*SEVENTIES*.",
+   "text": "John Goodenough wanted to study physics. A professor said the great ones were done by his age.",
+   "caps": "JOHN GOODENOUGH|WANTED TO STUDY|*PHYSICS*.|A PROFESSOR SAID|THE GREAT ONES|WERE DONE BY HIS|AGE.",
    "gap": 0.3
   },
   {
-   "text": "She loved embroidery, until her hands started to hurt.",
-   "caps": "SHE LOVED|EMBROIDERY,|UNTIL HER HANDS|STARTED TO *HURT*.",
+   "text": "He studied it anyway.",
+   "caps": "HE STUDIED IT|*ANYWAY*.",
    "gap": 0.3
   },
   {
-   "text": "So she picked up a brush instead.",
-   "caps": "SO SHE PICKED UP|A *BRUSH* INSTEAD.",
+   "text": "At fifty-seven, he built the key part of a new battery.",
+   "caps": "AT FIFTY-SEVEN,|HE BUILT THE KEY|PART OF A NEW|*BATTERY*.",
    "gap": 0.3
   },
   {
-   "text": "At the county fair, she hung her paintings next to her jam.",
-   "caps": "AT THE COUNTY|FAIR,|SHE HUNG HER|PAINTINGS NEXT TO|HER *JAM*.",
+   "text": "That kind of battery is now in almost every phone.",
+   "caps": "THAT KIND OF|BATTERY IS NOW IN|ALMOST EVERY|*PHONE*.",
    "gap": 0.3
   },
   {
-   "text": "Then a collector saw some in a drugstore window, and bought every single one.",
-   "caps": "THEN A COLLECTOR|SAW SOME IN A|DRUGSTORE WINDOW,|AND BOUGHT EVERY|SINGLE *ONE*.",
+   "text": "He never made a penny from it.",
+   "caps": "HE NEVER MADE A|*PENNY* FROM IT.",
    "gap": 0.3
   },
   {
-   "text": "She made more than fifteen hundred.",
-   "caps": "SHE MADE MORE|THAN FIFTEEN|*HUNDRED*.",
+   "text": "At ninety-seven, he won the Nobel Prize.",
+   "caps": "AT NINETY-SEVEN,|HE WON THE NOBEL|*PRIZE*.",
    "gap": 0.45
   },
   {
-   "text": "And one of them sold for over a million.",
-   "caps": "AND ONE OF THEM|SOLD FOR OVER A|*MILLION*.",
+   "text": "The oldest winner in history. And he still wouldn't retire.",
+   "caps": "THE OLDEST WINNER|IN HISTORY.|AND HE STILL|WOULDN'T *RETIRE*.",
    "gap": 0.15,
    "punch": true
   }

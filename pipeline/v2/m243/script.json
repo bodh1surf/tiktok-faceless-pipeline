@@ -1,6 +1,6 @@
 {
  "id": "m243",
- "title": "Every bad idea made this man richer",
+ "title": "Every bad idea made him richer, they say",
  "series": "It Really Happened",
  "part": 40,
  "series_tag": "IT REALLY HAPPENED 40",
@@ -24,36 +24,36 @@
  "sound": "Time (Hans Zimmer)",
  "backup": "two faced (purc)",
  "caption": "He failed upwards every single time. What's the luckiest mistake you've made? #history #truestory #luck #funny #business",
- "facts": "Timothy Dexter (Newburyport, Massachusetts merchant): advised to ship bed warmers to the West Indies; they were sold as molasses ladles and made a profit (Wikipedia; Public Domain Review says bed warmers proved vital to molasses refinement); shipped coal to Newcastle, arriving during a miners' strike (both); his book A Pickle for the Knowing Ones has no punctuation, and later editions add a page of punctuation marks to put in 'as they please' (both). Sources: https://en.wikipedia.org/wiki/Timothy_Dexter ; https://publicdomainreview.org/collection/dexter-pickle . 'Rivals hoped to ruin him' is Wikipedia only (says 'reportedly'): keep as 'some hoped'. Fake funeral and death left out. US. 'Thay may peper and solt as they please': Public Domain Review. Checked 26 Dec.",
+ "facts": "Timothy Dexter (Newburyport, Massachusetts merchant): advised to ship bed warmers to the West Indies; they were sold as molasses ladles and made a profit (Wikipedia; Public Domain Review says bed warmers proved vital to molasses refinement); shipped coal to Newcastle, arriving during a miners' strike (both); his book A Pickle for the Knowing Ones has no punctuation, and later editions add a page of punctuation marks to put in 'as they please' (both). Sources: https://en.wikipedia.org/wiki/Timothy_Dexter ; https://publicdomainreview.org/collection/dexter-pickle . 'Rivals hoped to ruin him' is Wikipedia only (says 'reportedly'): keep as 'some hoped'. Fake funeral and death left out. US. 'Thay may peper and solt as they please': Public Domain Review. The trade stories are partly legend, so the lines say 'they say'. The trade stories are partly legend, so the lines say 'they say'. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Every bad idea made this man richer.",
-   "caps": "EVERY BAD IDEA|MADE THIS MAN|*RICHER*.",
+   "text": "Every bad idea made this man richer. Or so the story goes.",
+   "caps": "EVERY BAD IDEA|MADE THIS MAN|RICHER.|OR SO THE STORY|*GOES*.",
    "gap": 0.3
   },
   {
-   "text": "Timothy Dexter shipped bed warmers to the tropics.",
-   "caps": "TIMOTHY DEXTER|SHIPPED BED|WARMERS TO THE|*TROPICS*.",
+   "text": "They say Timothy Dexter shipped bed warmers to the tropics.",
+   "caps": "THEY SAY TIMOTHY|DEXTER SHIPPED|BED WARMERS TO|THE *TROPICS*.",
    "gap": 0.3
   },
   {
-   "text": "People there used them as ladles for molasses. He made a profit.",
-   "caps": "PEOPLE THERE USED|THEM AS LADLES|FOR *MOLASSES*.|HE MADE A PROFIT.",
+   "text": "People there bought them, as ladles for molasses.",
+   "caps": "PEOPLE THERE|BOUGHT THEM,|AS LADLES FOR|*MOLASSES*.",
    "gap": 0.3
   },
   {
-   "text": "Then he sent coal to Newcastle, a city full of coal.",
-   "caps": "THEN HE SENT COAL|TO NEWCASTLE,|A CITY FULL OF|*COAL*.",
+   "text": "They say he even sent coal to Newcastle, a city full of coal.",
+   "caps": "THEY SAY HE EVEN|SENT COAL TO|NEWCASTLE,|A CITY FULL OF|*COAL*.",
    "gap": 0.3
   },
   {
-   "text": "The miners were on strike. It sold for extra.",
-   "caps": "THE MINERS WERE|ON *STRIKE*.|IT SOLD FOR|EXTRA.",
+   "text": "It landed just as the miners went on strike.",
+   "caps": "IT LANDED JUST AS|THE MINERS WENT|ON *STRIKE*.",
    "gap": 0.3
   },
   {
-   "text": "He even wrote a book with no punctuation at all.",
-   "caps": "HE EVEN WROTE A|BOOK WITH NO|PUNCTUATION AT|*ALL*.",
+   "text": "Then he wrote a book, with no punctuation at all.",
+   "caps": "THEN HE WROTE A|BOOK,|WITH NO|PUNCTUATION AT|*ALL*.",
    "gap": 0.3
   },
   {

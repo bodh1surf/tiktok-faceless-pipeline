@@ -1,6 +1,6 @@
 {
  "id": "m241",
- "title": "He gave his wife a country for her birthday",
+ "title": "He started a country on his wife's birthday",
  "series": "It Really Happened",
  "part": 39,
  "series_tag": "IT REALLY HAPPENED 39",
@@ -27,18 +27,18 @@
  "facts": "Sealand (off Suffolk, England): Roy Bates took an abandoned sea fort on 2 September 1967 and declared it the independent Principality of Sealand; he and wife Joan styled themselves prince and princess; constitution, flag, anthem, passports and a football team followed; no sovereign state recognises it; one permanent resident (Wikipedia; CBS News 60 Minutes agrees on founding, titles, one resident). Sources: https://en.wikipedia.org/wiki/Principality_of_Sealand ; https://www.cbsnews.com/news/micronation-sealand-bates-royal-family-60-minutes-transcript . Do not say distance, prices or the 1978 hostage story. England. Declared on wife Joan's birthday, size of roughly two tennis courts: CBS 60 Minutes. Checked 26 Dec.",
  "lines": [
   {
-   "text": "He gave his wife a country for her birthday.",
-   "caps": "HE GAVE HIS WIFE|A COUNTRY FOR HER|*BIRTHDAY*.",
+   "text": "He started a country on his wife's birthday.",
+   "caps": "HE STARTED A|COUNTRY ON HIS|WIFE'S *BIRTHDAY*.",
    "gap": 0.3
   },
   {
-   "text": "Roy Bates found an empty sea fort off the coast of England.",
-   "caps": "ROY BATES FOUND|AN EMPTY SEA FORT|OFF THE COAST OF|*ENGLAND*.",
+   "text": "Roy Bates took over an empty sea fort, off the coast of England.",
+   "caps": "ROY BATES TOOK|OVER AN EMPTY SEA|FORT,|OFF THE COAST OF|*ENGLAND*.",
    "gap": 0.3
   },
   {
-   "text": "He moved in, and said it was now its own country.",
-   "caps": "HE MOVED IN,|AND SAID IT WAS|NOW ITS OWN|*COUNTRY*.",
+   "text": "Then he raised a flag, and declared it independent.",
+   "caps": "THEN HE RAISED A|FLAG,|AND DECLARED IT|*INDEPENDENT*.",
    "gap": 0.3
   },
   {
@@ -52,8 +52,8 @@
    "gap": 0.3
   },
   {
-   "text": "It has a flag, an anthem, and a football team.",
-   "caps": "IT HAS A FLAG,|AN ANTHEM,|AND A FOOTBALL|*TEAM*.",
+   "text": "It has a constitution, an anthem, and a football team.",
+   "caps": "IT HAS A|CONSTITUTION,|AN ANTHEM,|AND A FOOTBALL|*TEAM*.",
    "gap": 0.3
   },
   {

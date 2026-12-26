@@ -21,16 +21,16 @@ def hbox(x, y, w, a=1.0):
 def stack(x, y, n, a=1.0, w=90):
     for i in range(n): oval(x, y - i * 14, w * .5, w * .15, GOLD if i % 2 == 0 else (.85, .68, .15), a)
 def s0(t):
-    office(); k, a = pop(t, .3); person(230, F, 520, 'stand', 'you', to='carry', u=.8); coin(430, F - 330, 62, 1)
-    eyes(760, 700, 360 * k, a, math.sin(t * 2)); hbox(760, F - 20, 260, 1)
+    office(); k, a = pop(t, .3); person(230, F, 520, 'stand', 'you', to='carry', u=.8); coin(430, F - 330, 62, 1, GOLD, '£')
+    eyes(760, 800, 360 * k, a, math.sin(t * 2)); hbox(760, F - 20, 260, 1)
     with at(CX, 600, k): pass
-    text('x2.76', 770, 1010, 150, GOLD, a, outline=11)
+    text('x2.76', 770, 1060, 150, GOLD, a, outline=11)
 def s1(t):
     office(); k, a = Q.pop(t, 1, 'honesty'); person(230, F, 520, 'stand', 'you', to='carry', u=.7); hbox(700, F - 20, 300 * k, a); kettle(960, F - 100, 160, a) if False else None
     mug(900, F - 120, 150, a); mug(830, F - 40, 140, a)
 def s2(t):
     office(); k, a = Q.pop(t, 2, 'switched'); person(230, F, 520, 'stand', 'you', to='point', u=.7); u = seg(t, S(2) + 1.5, S(2) + 2.0)
-    (flowers if u < .5 else eyes)(740, 700, 340, 1); hbox(740, F - 20, 240, 1)
+    (flowers if u < .5 else eyes)(740, 800, 340, 1); hbox(740, F - 20, 240, 1)
 def s3(t):
     office(); k, a = Q.pop(t, 3, 'times'); person(230, F, 520, 'stand', 'you', to='point', u=.7)
     stack(600, F - 40, 3, 1); stack(860, F - 40, int(3 + 6 * eo(seg(t, S(3) + .5, S(3) + 2.0))), 1); text('x3', 860, 640, 200, GOLD, a, outline=14)
@@ -39,10 +39,10 @@ def s4(t):
     office(); k, a = Q.pop(t, 4, 'same'); person(230, F, 520, 'stand', 'you', to='point', u=.7); mug(540, F - 120, 170, 1); mug(720, F - 120, 170, 1); mug(900, F - 120, 170, 1)
     text('SAME', 720, 640, 120, WHITE, a, outline=12)
 def s5(t):
-    office(); k, a = Q.pop(t, 5, 'watching'); person(230, F, 520, 'stand', 'you', to='point', u=.7); eyes(760, 700, 360, 1, -.8 + .4 * math.sin(t * 2)); hbox(760, F - 20, 260, 1)
+    office(); k, a = Q.pop(t, 5, 'watching'); person(230, F, 520, 'stand', 'you', to='point', u=.7); eyes(760, 800, 360, 1, -.8 + .4 * math.sin(t * 2)); hbox(760, F - 20, 260, 1)
 def s6(t):
     office(); k, a = Q.pop(t, 6, 'eyes'); stage_glow(760, F - 300, 480, GOLD, .5 * a); person(230, F, 520, 'stand', 'you', to='carry', u=.7); hbox(760, F - 20, 280, 1)
-    u = seg(t, S(6) + .4, S(6) + 1.6); coin(760, 760 + 480 * eo(u), 62, 1)
+    u = seg(t, S(6) + .4, S(6) + 1.6); coin(760, 860 + 380 * eo(u), 62, 1, GOLD, '£')
 def cover(F, T):
     office(); stage_glow(CX, F - 500, 520, GOLD, .4); eyes(CX, F - 700, 560, 1); hbox(CX, F - 20, 320, 1); person(170, F, 560, 'stand', 'you', to='carry', u=.8)
 def _w(f):

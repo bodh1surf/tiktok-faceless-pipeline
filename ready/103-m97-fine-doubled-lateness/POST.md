@@ -1,5 +1,5 @@
 # POST m97: A fine doubled the late parents  (NO. 103)
-Status: **READY**  ·  Target slot: **Mon 11 Jan 2027 17:00 UK**  ·  9:16, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Mon 11 Jan 2027 17:00 UK**  ·  9:16, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m97-fine-doubled-lateness.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m97-fine-doubled-lateness.mp4`) |

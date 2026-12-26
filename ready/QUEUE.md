@@ -89,13 +89,13 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 100 | m99 | Grandpa fished forty years and caught nothing | Sat 9 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/100-m99-fished-forty-years/POST.md` |
 | 101 | m101 | She traded her dad's sandwich every day | Sun 10 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/101-m101-traded-dads-sandwich/POST.md` |
 | 102 | m103 | He drove his city bus to Florida | Sun 10 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/102-m103-city-bus-to-florida/POST.md` |
-| 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/103-m97-fine-doubled-lateness/POST.md` |
-| 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/104-m105-janitor-graduated/POST.md` |
+| 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/103-m97-fine-doubled-lateness/POST.md` |
+| 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/104-m105-janitor-graduated/POST.md` |
 | 105 | m107 | A wrong number wished her happy birthday for eleven years | Tue 12 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | SCHEDULED (AI off) | `ready/105-m107-eleven-birthdays/POST.md` |
 | 93 | m82 | The quiet kid now signs the checks | Thu 7 Jan 2027 23:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | SCHEDULED (AI off) | `ready/093-m82-quiet-kid-signs-checks/POST.md` |
 | 94 | m83 | Ray carried one photo | Wed 6 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/094-m83-ray-carried-one-photo/POST.md` |
 | 95 | m90 | Buffett made ninety-nine percent after fifty | Wed 6 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/095-m90-buffett-after-fifty/POST.md` |
-| 106 | m109 | He gave away eight billion dollars secretly | Tue 12 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/106-m109-secret-eight-billion/POST.md` |
+| 106 | m109 | He gave away eight billion dollars secretly | Tue 12 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/106-m109-secret-eight-billion/POST.md` |
 | 110 | m117 | A NASA engineer invented the Super Soaker | Wed 13 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/110-m117-nasa-super-soaker/POST.md` |
 | 108 | m113 | She waited sixty years to go to space | Fri 15 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/108-m113-sixty-years-to-space/POST.md` |
 | 109 | m115 | A ranger was struck by lightning seven times | Thu 14 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/109-m115-struck-seven-times/POST.md` |
@@ -105,7 +105,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 113 | m123 | A fake captain arrested a mayor | Tue 19 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/113-m123-fake-captain/POST.md` |
 | 114 | m125 | A con man sold the Eiffel Tower | Wed 20 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/114-m125-sold-the-eiffel-tower/POST.md` |
 | 115 | m127 | He shipped himself home in a box | Thu 21 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/115-m127-shipped-himself-home/POST.md` |
-| 96 | m84 | Your commute costs six work weeks | Fri 8 Jan 2027 23:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/096-m84-commute-six-weeks/POST.md` |
+| 96 | m84 | Your commute costs six work weeks | Fri 8 Jan 2027 23:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/096-m84-commute-six-weeks/POST.md` |
 | 116 | m129 | At fourteen, she set off around the world | Sat 23 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/116-m129-sailed-alone-at-fourteen/POST.md` |
 | 117 | m131 | She rode a barrel over Niagara at 63 | Mon 25 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/117-m131-barrel-over-niagara/POST.md` |
 | 118 | m133 | A grandmother walked 2,000 miles | Wed 27 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/118-m133-grandma-gatewood/POST.md` |

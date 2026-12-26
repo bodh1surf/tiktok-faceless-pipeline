@@ -100,6 +100,12 @@ LOOKS = {
  'gerety': ((.34, .50, .46), (.24, .26, .32), (.40, .22, .14), 'bun'),
  'wakamiya':((.56, .40, .66), (.30, .30, .40), (.70, .70, .74), 'bun'),
  'kingsguard':((.13, .15, .24), (.17, .20, .34), (.09, .09, .12), 'bowler'),
+ 'chemist':((.90, .92, .94), (.30, .30, .36), (.28, .20, .16), 'short'),
+ 'ernestine':((.86, .30, .44), (.18, .18, .26), (.78, .78, .80), 'bun', (.56, .39, .28)),
+ 'sister': ((.34, .58, .70), (.18, .18, .26), (.44, .40, .40), 'bun', (.56, .39, .28)),
+ 'schoolgirl':((.18, .24, .42), (.18, .24, .42), (.12, .10, .12), 'long'),
+ 'bedman': ((.62, .74, .84), (.62, .74, .84), (.30, .22, .16), 'short'),
+ 'cabbie': ((.44, .36, .30), (.26, .28, .34), (.32, .28, .28), 'cap'),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -753,4 +759,16 @@ def icebay(a=1.0):
     frect(-40, FLOOR - 96, W + 80, 100, 0, (.24, .40, .50), a); [ln((i * 197 + 50 * math.sin(P.t * 1.2 + i)) % W, FLOOR - 84 + 13 * (i % 6), (i * 197 + 50 * math.sin(P.t * 1.2 + i)) % W + 90, FLOOR - 84 + 13 * (i % 6), (.74, .84, .88), a * .6, 4) for i in range(20)]
     frect(-40, FLOOR - 16, W + 80, H, 0, (.46, .46, .46), a)
     for i in range(70): r = random.Random(i); shape_ = r.uniform(12, 30); circle(r.uniform(0, W), FLOOR + r.uniform(10, 210), shape_, ((.54, .54, .54), (.38, .39, .42), (.60, .57, .52))[i % 3], a)
+    return FLOOR
+@place
+def snowstation(a=1.0, name='STATION'):
+    """tiny wooden halt in deep snow: hut, sign, track, falling snow, blue dusk."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .14, .20, .36); g.add_color_stop_rgb(1, .52, .60, .74); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i in range(13): r = random.Random(i * 3); x = i * 160 - 20; h = r.uniform(170, 270); [(c.new_path(), c.move_to(x - 70 + 16 * k, FLOOR - 60 - h * .26 * k), c.line_to(x, FLOOR - 60 - h * .26 * k - h * .42), c.line_to(x + 70 - 16 * k, FLOOR - 60 - h * .26 * k), c.close_path(), rgba(((.20, .30, .38), (.26, .36, .44))[i % 2], a), c.fill()) for k in range(3)]
+    frect(-40, FLOOR - 66, W + 80, H, 0, (.84, .89, .95), a); x = W * .84
+    frect(x - 190, FLOOR - 330, 380, 330, 0, (.48, .34, .24), a); [ln(x - 190 + 38 * i, FLOOR - 330, x - 190 + 38 * i, FLOOR, (.40, .28, .20), a, 4) for i in range(11)]; frect(x - 60, FLOOR - 230, 120, 230, 2, (.30, .20, .15), a); frect(x + 86, FLOOR - 220, 74, 74, 2, (1, .84, .48), a); c.new_path(); c.move_to(x - 240, FLOOR - 320); c.line_to(x, FLOOR - 440); c.line_to(x + 240, FLOOR - 320); c.close_path(); rgba((.93, .96, 1), a); c.fill(); circle(x + 123, FLOOR - 183, 130, (1, .80, .40), a * .12)
+    frect(-40, FLOOR + 20, W + 80, 14, 0, (.46, .50, .58), a); frect(-40, FLOOR + 74, W + 80, 16, 0, (.40, .44, .52), a); [frect(40 + 130 * i, FLOOR + 12, 40, 96, 3, (.44, .34, .28), a * .8) for i in range(15)]
+    for i in range(70): r = random.Random(i + 50); circle((r.random() * W + 40 * math.sin(P.t + i)) % W, y0 + (r.random() * (H - y0) + P.t * r.uniform(60, 130)) % (H - y0), r.uniform(3, 7), WHITE, a * .8)
     return FLOOR

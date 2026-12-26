@@ -1182,3 +1182,114 @@ def smartphone(x, y, h, a=1.0, rot=0.0, draw=None, col=(.95, .93, .88)):
         frect(-w / 2, -h / 2, w, h, h * .06, (.16, .18, .24), a); frect(-w * .44, -h * .455, w * .88, h * .91, h * .035, col, a)
         if draw: draw(w, h)
         frect(-w * .13, -h * .45, w * .26, h * .022, 6, (.10, .11, .15), a)
+
+# ---- ninth set: m199 to m217 ----
+def flask(x, y, h, a=1.0, rot=0.0, crack=0.0, film=0.0):
+    """round lab flask, centre x, y; crack 0-1 draws the cracks, film 0-1 lights the dried plastic."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, h) as c:
+        q = [(-.09, -.50), (-.09, -.20), (-.46, -.06, -.42, .46, 0, .46), (.42, .46, .46, -.06, .09, -.20), (.09, -.50)]; path(c, q, (.74, .88, .94), a * .62); path(c, q, (.92, .97, 1), a, .022); path(c, [(-.13, -.50), (.13, -.50)], (.92, .97, 1), a, .035); path(c, [(-.24, .02), (-.30, .16, -.24, .28, -.16, .34)], WHITE, a * .8, .03)
+        if film > 0: path(c, [(-.08, -.42), (-.08, -.18), (-.40, -.04, -.37, .42, 0, .42), (.37, .42, .40, -.04, .08, -.18), (.08, -.42)], (.98, .74, .26), a * film, .035)
+        for pts in ([(0, .10), (-.14, .02), (-.20, -.08), (-.32, .02)], [(0, .10), (.12, .02), (.16, -.12), (.07, -.24)], [(0, .10), (.16, .18), (.30, .14)], [(0, .10), (.05, .26), (-.03, .44)], [(0, .10), (-.16, .20), (-.30, .28)], [(.12, .02), (.32, .02)], [(-.14, .02), (-.08, -.16)], [(.05, .26), (.22, .36)]):
+            n = max(2, int(len(pts) * min(1, crack * 1.2) + .99)); path(c, pts[:n], (.16, .24, .32), a, .014) if crack > 0 else None
+def glasslayers(x, y, w, a=1.0, u=0.0):
+    """glass, plastic, glass; u 0 apart, 1 pressed together."""
+    if a <= .01 or P.glow: return
+    for i, (col, al) in enumerate((((.66, .84, .92), .85), ((.98, .74, .26), .95), ((.66, .84, .92), .85))):
+        yy = y + (i - 1) * lerp(w * .24, w * .085, u); path(P.c, [(x - w * .5, yy), (x - w * .30, yy - w * .12), (x + w * .5, yy - w * .12), (x + w * .30, yy)], col, a * al); path(P.c, [(x - w * .5, yy), (x + w * .30, yy), (x + w * .30, yy + w * .05), (x - w * .5, yy + w * .05)], shade(col, .82), a); path(P.c, [(x + w * .30, yy), (x + w * .5, yy - w * .12), (x + w * .5, yy - w * .07), (x + w * .30, yy + w * .05)], shade(col, .70), a)
+def windscreen(x, y, w, a=1.0, t=0.0):
+    """view from the driver's seat: road through the windshield, wheel, mirror; centre x, y."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, 0, w) as c:
+        q = [(-.50, .20), (-.40, -.24), (.40, -.24), (.50, .20)]; path(c, q, (.34, .52, .70), a); path(c, [(-.476, .10), (.476, .10), (.50, .20), (-.50, .20)], (.30, .38, .28), a); path(c, [(-.05, -.02), (.05, -.02), (.34, .20), (-.34, .20)], (.24, .25, .30), a)
+        for i in range(4): k = ((t * .9 + i / 4) % 1) ** 2; path(c, [(0, -.02 + .22 * k), (0, min(.20, -.02 + .22 * k + .012 + .05 * k))], (.95, .92, .80), a, .006 + .016 * k)
+        [path(c, [(s * (.10 + .4 * k), -.0 + .16 * k), (s * (.10 + .4 * k), -.02 - .16 * k)], (.18, .32, .22), a, .02 + .06 * k) for s in (-1, 1) for k in [((t * .5 + .5 * (s > 0) + j / 3) % 1) ** 2 * .8 for j in range(3)]]
+        path(c, q + [q[0]], (.14, .15, .20), a, .035); path(c, [(-.30, .16), (-.14, -.20)], WHITE, a * .22, .05); path(c, [(-.56, .20), (.56, .20), (.60, .40), (-.60, .40)], (.16, .17, .22), a); c.new_path(); c.arc(-.20, .30, .15, 0, 7); rgba((.06, .07, .09), a); c.set_line_width(.032); c.stroke(); path(c, [(-.34, .30), (-.06, .30)], (.10, .11, .14), a, .03); path(c, [(-.08, -.19), (.08, -.19), (.07, -.13), (-.07, -.13)], (.10, .11, .15), a)
+def roadmap(x, y, w, a=1.0, t=0.0, name='AGLOE', pin=0.0, rot=0.0, col=(.93, .89, .76)):
+    """folded road map with roads, a river and one named town."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot):
+        c = P.c; frect(-w * .5, -w * .32, w, w * .64, 4, col, a); [frect(-w * .5 + w * .25 * i, -w * .32, w * .125, w * .64, 0, shade(col, .94), a) for i in range(4)]; path(c, [(-w * .5, w * .10), (-w * .2, w * .22, 0, -w * .02, w * .5, w * .08)], (.50, .72, .84), a, w * .028); path(c, [(-w * .42, -w * .32), (-w * .2, -w * .05), (w * .06, w * .0), (w * .30, w * .32)], (.86, .40, .30), a, w * .014); path(c, [(w * .5, -w * .22), (w * .06, 0), (-w * .30, w * .32)], (.92, .66, .26), a, w * .012); [circle(dx * w, dy * w, w * .014, INK, a) for dx, dy in ((-.33, -.19), (.36, -.16), (.22, .22), (-.18, .24))]; circle(w * .06, 0, w * .022, RED, a)
+        if name: text(name, w * .06, -w * .11, fit(name, w * .55, w * .15), INK, a)
+        if pin > 0: yy = -w * .30 * (1 - pin); path(c, [(w * .06, yy), (w * .0, yy - w * .09), (w * .0, yy - w * .17, w * .12, yy - w * .17, w * .12, yy - w * .09)], RED, a)
+def pizza(x, y, r, a=1.0, t=0.0, slices=8):
+    """whole pizza seen from above."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, .15 * math.sin(t * 2), r) as c:
+        for i in range(slices):
+            c.new_path(); c.move_to(0, 0); c.arc(0, 0, 1, i * .785, (i + 1) * .785); c.close_path(); rgba((.80, .54, .26), a); c.fill(); c.new_path(); c.move_to(0, 0); c.arc(0, 0, .86, i * .785, (i + 1) * .785); c.close_path(); rgba((.98, .80, .36), a); c.fill()
+            g = i * .785 + .39; [shape_e(rr * math.cos(g + dg), rr * math.sin(g + dg), .105, .105, (.80, .24, .18), a) for rr, dg in ((.62, -.16), (.40, .18))]; shape_e(.72 * math.cos(g + .2), .72 * math.sin(g + .2), .05, .03, (.34, .54, .24), a)
+        [path(c, [(0, 0), (math.cos(i * .785), math.sin(i * .785))], (.72, .44, .20), a, .018) for i in range(slices)]
+def bitcoin(x, y, r, a=1.0, t=0.0):
+    if a <= .01 or P.glow: return
+    circle(x, y, r, (.80, .48, .10), a); circle(x, y, r * .86, (.97, .62, .16), a); text('B', x + r * .03, y, r * 1.25, WHITE, a); [ln(x + dx * r, y + s * r * .44, x + dx * r, y + s * r * .62, WHITE, a, r * .11) for dx in (-.16, .10) for s in (-1, 1)]
+def tiltbed(x, y, w, a=1.0, tilt=.10, who=None, t=0.0):
+    """hospital bed on y tipped head-down to the left; who(x, y, h) lies on it."""
+    if a <= .01: return
+    c = P.c; c.save(); c.translate(x, y - w * .36); c.rotate(-tilt); 
+    if not P.glow: frect(-w * .5, -w * .02, w, w * .05, 8, (.66, .72, .80), a); frect(-w * .49, -w * .10, w * .98, w * .09, w * .03, (.92, .95, .98), a); frect(-w * .54, -w * .20, w * .05, w * .28, 8, (.52, .60, .70), a); frect(w * .49, -w * .16, w * .05, w * .24, 8, (.52, .60, .70), a)
+    if who: who(0, -w * .10, w * .80)
+    if not P.glow: c.new_path(); c.move_to(-w * .16, -w * .10); c.curve_to(-w * .10, -w * .27, w * .30, -w * .22, w * .46, -w * .10); c.line_to(w * .46, -w * .04); c.line_to(-w * .16, -w * .04); c.close_path(); rgba((.36, .56, .72), a); c.fill()
+    c.restore()
+    if not P.glow: [ln(x + dx * w, y - w * (.33 + tilt * dx), x + dx * w, y - 14, (.50, .56, .66), a, 14) for dx in (-.40, .40)]; [circle(x + dx * w, y - 14, 16, (.24, .27, .34), a) for dx in (-.40, .40)]
+def spinner(x, y, w, a=1.0, t=0.0, who=None):
+    """human centrifuge seen from the side: hub and a swinging arm with a bed at each end."""
+    if a <= .01 or P.glow: return
+    k = math.cos(t * 5); frect(x - w * .07, y - w * .34, w * .14, w * .34, 8, (.40, .46, .56), a); shape_e(x, y, w * .20, w * .03, (.24, .28, .36), a); [shape_e(x, y - w * .36, w * .52, w * .07 + 8 * i, (.50, .80, .95), a * .05) for i in range(4)]; ln(x - w * .46 * k, y - w * .36, x + w * .46 * k, y - w * .36, (.66, .72, .82), a, w * .035); circle(x, y - w * .36, w * .06, (.86, .30, .28), a)
+    for s in (-1, 1): xx = x + s * w * .44 * k; ww = w * (.10 + .10 * abs(k)); frect(xx - ww, y - w * .35, ww * 2, w * .05, 8, (.92, .95, .98), a); circle(xx + s * k * ww * .62, y - w * .385, w * .035, (.97, .96, .94), a); frect(xx - ww * .7 - s * k * ww * .2, y - w * .40, ww * 1.1, w * .05, w * .02, (.36, .56, .72), a)
+def marshmallow(x, y, w, a=1.0, face=False, t=0.0):
+    """soft white marshmallow standing on y."""
+    if a <= .01 or P.glow: return
+    frect(x - w * .5, y - w * .80, w, w * .80, w * .22, (.97, .95, .94), a); shape_e(x, y - w * .74, w * .44, w * .11, WHITE, a); frect(x + w * .30, y - w * .62, w * .13, w * .48, w * .06, (.88, .84, .86), a)
+    if face: [shape_e(x + dx * w, y - w * .42, w * .045, w * .06, (.12, .1, .1), a) for dx in (-.15, .13)]; path(P.c, [(x - w * .09, y - w * .26), (x - w * .03, y - w * .19, x + w * .03, y - w * .19, x + w * .08, y - w * .26)], (.12, .1, .1), a, w * .03)
+def starsticker(x, y, r, a=1.0, rot=0.0, col=GOLD):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, r) as c: pts = lambda k: [((k if i % 2 == 0 else k * .48) * math.cos(i * .628 - 1.571), (k if i % 2 == 0 else k * .48) * math.sin(i * .628 - 1.571)) for i in range(10)]; path(c, pts(1.12), WHITE, a, .16); path(c, pts(1.12), WHITE, a); path(c, pts(.92), col, a)
+def cab(x, y, w, a=1.0, t=0.0, who=None, face=1):
+    """black London taxi on y."""
+    if a <= .01 or P.glow: return
+    shadow(x, y, w * .5, a); k = (.13, .14, .19)
+    with on_(x, y + 3 * math.sin(t * 9), 0, face * w, w) as c:
+        path(c, [(-.48, -.10), (-.49, -.26), (-.44, -.30), (-.36, -.47), (-.30, -.51), (.08, -.51), (.16, -.46), (.24, -.31), (.42, -.28), (.49, -.22), (.49, -.10)], (.20, .22, .30), a); path(c, [(-.33, -.31), (-.29, -.45), (-.13, -.45), (-.13, -.31)], (.62, .78, .88), a); path(c, [(-.09, -.31), (-.09, -.45), (.06, -.45), (.12, -.42), (.18, -.31)], (.62, .78, .88), a); path(c, [(-.48, -.14), (.49, -.14)], (.42, .46, .56), a, .012); shape_e(.46, -.21, .025, .035, (1, .92, .62), a)
+        path(c, [(-.14, -.51), (-.12, -.57), (.02, -.57), (.04, -.51)], GOLD, a)
+        [(shape_e(dx, -.085, .085, .085, (.07, .07, .09), a), shape_e(dx, -.085, .045, .045, (.70, .74, .80), a)) for dx in (-.30, .32)]
+    if who: who(x + face * w * .06, y - w * .30, w * .20)
+def moped(x, y, w, a=1.0, t=0.0, rider=None, col=(.86, .32, .28)):
+    """small moped riding right on y with a clipboard on the bars."""
+    if a <= .01 or P.glow: return
+    shadow(x, y, w * .5, a); y += 3 * math.sin(t * 14); [(circle(x + dx * w, y - w * .13, w * .13, (.09, .09, .12), a), circle(x + dx * w, y - w * .13, w * .07, (.70, .74, .80), a)) for dx in (-.34, .36)]
+    with on_(x, y, 0, w) as c: path(c, [(-.46, -.24), (-.40, -.40), (-.06, -.40), (-.02, -.20), (.16, -.18), (.22, -.52)], col, a, .075); path(c, [(-.44, -.44), (-.08, -.44)], (.16, .14, .16), a, .06); path(c, [(.36, -.13), (.22, -.62)], (.70, .74, .80), a, .035); path(c, [(.12, -.64), (.26, -.62)], (.12, .12, .15), a, .04); path(c, [(.20, -.68), (.38, -.72), (.40, -.90), (.22, -.86)], (.95, .93, .84), a); path(c, [(.25, -.81), (.36, -.835)], (.86, .40, .30), a, .014); path(c, [(.24, -.75), (.36, -.775)], (.30, .52, .70), a, .014)
+    if rider: rider(x - w * .22, y - w * .46)
+def brain(x, y, w, a=1.0, grow=0.0, t=0.0):
+    """side view of a brain; the small gold part at the back grows."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, 0, w) as c:
+        col = (.92, .62, .66); path(c, [(.06, .26), (.10, .44)], (.80, .50, .56), a, .11); path(c, [(-.50, .06), (-.54, -.30, -.20, -.44, .06, -.40), (.36, -.38, .54, -.16, .48, .08), (.44, .26, .24, .26, .12, .24), (-.10, .36, -.46, .30, -.50, .06)], col, a)
+        for q in ([(-.38, -.08), (-.30, -.24, -.18, -.10, -.10, -.22)], [(-.06, -.34), (.02, -.20, .12, -.32, .16, -.16)], [(.24, -.30), (.20, -.14, .36, -.16, .36, -.02)], [(-.42, .12), (-.30, .02, -.24, .16, -.12, .06)], [(.02, .0), (.12, -.08, .20, .06, .32, .02)], [(-.24, .24), (-.16, .16, -.06, .24, .02, .14)]): path(c, q, (.76, .42, .50), a, .022)
+        k = 1 + 1.1 * grow + .05 * math.sin(t * 6) * grow; shape_e(-.10, .10, .115 * k, .062 * k, (.70, .44, .10), a); shape_e(-.10, .10, .10 * k, .050 * k, GOLD, a)
+def sodacan(x, y, h, a=1.0, crush=0.0, rot=0.0, col=(.84, .24, .24)):
+    """aluminum drinks can standing on y; crush 0-1."""
+    if a <= .01 or P.glow: return
+    hh = h * (1 - .62 * crush); w = h * .52
+    with on_(x, y, rot):
+        z = w * .16 * crush; q = [(-w * .5, -hh * .06), (-w * .5 + z, -hh * .30), (-w * .5 - z, -hh * .52), (-w * .5 + z, -hh * .74), (-w * .5, -hh * .92), (w * .5, -hh * .92), (w * .5 - z, -hh * .74), (w * .5 + z, -hh * .52), (w * .5 - z, -hh * .30), (w * .5, -hh * .06)]
+        path(P.c, q, col, a); shape_e(0, -hh * .06, w * .5, h * .055, shade(col, .8), a); shape_e(0, -hh * .92, w * .5, h * .06, (.80, .84, .88), a); shape_e(0, -hh * .93, w * .40, h * .04, (.62, .67, .73), a); path(P.c, [(-w * .30, -hh * .20), (-w * .30 + z * .5, -hh * .80)], WHITE, a * .4, w * .09); [path(P.c, [(-w * .5, -hh * q_), (w * .0, -hh * (q_ - .10), w * .2, -hh * (q_ + .08), w * .5, -hh * q_)], WHITE, a * .9, h * .045 * (1 - .5 * crush)) for q_ in (.50,)]
+def obelisk(x, y, h, a=1.0, tip=0.0):
+    """Washington Monument on y; tip 0-1 lights the metal point."""
+    if a <= .01 or P.glow: return
+    w = h * .13; path(P.c, [(x - w * .5, y), (x - w * .36, y - h * .90), (x + w * .36, y - h * .90), (x + w * .5, y)], (.86, .85, .82), a); path(P.c, [(x + w * .05, y), (x + w * .05, y - h * .90), (x + w * .36, y - h * .90), (x + w * .5, y)], (.70, .70, .70), a); path(P.c, [(x - w * .36, y - h * .90), (x, y - h), (x + w * .36, y - h * .90)], (.92, .91, .88), a)
+    if tip > 0: circle(x, y - h * .985, h * .11 * tip, (1, .95, .7), a * .30); path(P.c, [(x - w * .15, y - h * .955), (x, y - h * 1.0), (x + w * .15, y - h * .955)], (.92, .97, 1), a); [ln(x + math.cos(g) * h * .05, y - h * .985 + math.sin(g) * h * .05, x + math.cos(g) * h * .09 * tip, y - h * .985 + math.sin(g) * h * .09 * tip, WHITE, a, 6) for g in [i * .785 for i in range(8)]]
+def alutip(x, y, h, a=1.0):
+    """the 100-ounce aluminum pyramid, standing on y."""
+    if a <= .01 or P.glow: return
+    path(P.c, [(x - h * .34, y), (x, y - h), (x + h * .06, y)], (.90, .94, .98), a); path(P.c, [(x + h * .06, y), (x, y - h), (x + h * .34, y - h * .06)], (.62, .68, .76), a); path(P.c, [(x - h * .20, y - h * .10), (x - h * .02, y - h * .80)], WHITE, a * .8, h * .02)
+def barbell(x, y, w, a=1.0, rot=0.0, col=(.30, .56, .84)):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w) as c: path(c, [(-.5, 0), (.5, 0)], (.78, .82, .88), a, .030); [(path(c, [(s * .34, -q * .5), (s * .34, q * .5)], shade(col, .85), a, .06) if q > .2 else None) for s in (-1, 1) for q in (.36,)]; [path(c, [(s * .42, -.12), (s * .42, .12)], col, a, .05) for s in (-1, 1)]
+def basket(x, y, w, a=1.0):
+    """picnic basket with a checked cloth, on y."""
+    if a <= .01 or P.glow: return
+    path(P.c, [(x - w * .40, y - w * .46), (x - w * .30, y - w * .95, x + w * .30, y - w * .95, x + w * .40, y - w * .46)], (.56, .38, .20), a, w * .05); path(P.c, [(x - w * .5, y - w * .48), (x + w * .5, y - w * .48), (x + w * .42, y), (x - w * .42, y)], (.74, .52, .28), a); [ln(x - w * .46, y - w * (.10 + .12 * i), x + w * .46, y - w * (.10 + .12 * i), (.60, .40, .20), a, 5) for i in range(3)]; [frect(x - w * .5 + w * .125 * i, y - w * .54, w * .125, w * .13, 0, ((.88, .28, .28), WHITE)[i % 2], a) for i in range(8)]
+def penny(x, y, r, a=1.0, sq=1.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, 0, r * max(.08, abs(sq)), r) as c: shape_e(0, 0, 1, 1, (.58, .32, .16), a); shape_e(0, 0, .88, .88, (.80, .48, .26), a); path(c, [(0, .50), (0, .20)], (.52, .28, .14), a, .06); path(c, [(0, .26), (-.50, .20, -.40, -.10, -.46, -.18), (-.24, -.14, -.22, -.16, -.20, -.30), (-.10, -.24, -.08, -.40, 0, -.56), (.08, -.40, .10, -.24, .20, -.30), (.22, -.16, .24, -.14, .46, -.18), (.40, -.10, .50, .20, 0, .26)], (.52, .28, .14), a)

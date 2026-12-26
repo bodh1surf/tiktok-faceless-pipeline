@@ -892,17 +892,18 @@ def ridge(a=1.0, cut=0.0, t=0.0):
     """dry Indian hills, a rocky ridge across the middle; cut 0-1 opens a road through it."""
     c = P.c; y0 = TOP - 40
     if P.glow: return FLOOR
-    c.save(); c.rectangle(-40, y0, W + 80, H); c.clip(); g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgba(0, .42, .30, .42, a); g.add_color_stop_rgba(1, .96, .68, .40, a); c.set_source(g); c.paint(); circle(1560, 470, 70, (1, .86, .56), a); c.restore()
-    c.new_path(); c.move_to(-40, FLOOR); [c.line_to(x, y) for x, y in ((-40, 640), (200, 600), (420, 660), (1500, 640), (1720, 590), (W + 40, 640), (W + 40, FLOOR))]; c.close_path(); rgba((.62, .42, .32), a); c.fill()
-    L = ((620, FLOOR), (680, 560), (740, 460), (830, 380), (960, 330)); R = ((960, 330), (1080, 360), (1180, 440), (1260, 520), (1340, FLOOR)); d = 105 * cut
+    c.save(); c.rectangle(-40, y0, W + 80, H); c.clip(); g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgba(0, .42, .30, .42, a); g.add_color_stop_rgba(1, .96, .68, .40, a); c.set_source(g); c.paint(); circle(1560, FLOOR - 310, 70, (1, .86, .56), a); c.restore()
+    c.new_path(); c.move_to(-40, FLOOR); [c.line_to(x, FLOOR - y) for x, y in ((-40, 140), (200, 180), (420, 120), (1500, 140), (1720, 190), (W + 40, 140), (W + 40, 0))]; c.close_path(); rgba((.62, .42, .32), a); c.fill()
+    L = ((620, FLOOR), (680, FLOOR - 220), (740, FLOOR - 320), (830, FLOOR - 400), (960, FLOOR - 450)); R = ((960, FLOOR - 450), (1080, FLOOR - 420), (1180, FLOOR - 340), (1260, FLOOR - 260), (1340, FLOOR)); d = 105 * cut
     for pts, s_, col in ((L, -1, (.52, .36, .28)), (R, 1, (.46, .31, .25))):
         c.new_path(); c.move_to(pts[0][0] + 0, pts[0][1]); [c.line_to(x + s_ * d * (1 if abs(x - 960) < 5 else 0), y) for x, y in pts]
         if s_ < 0: c.line_to(960 - d, FLOOR)
         else: c.line_to(960 + d, FLOOR)
         c.close_path(); rgba(col, a); c.fill()
     for x, y, r in ((760, 560, 46), (850, 470, 38), (720, 690, 52), (1130, 520, 44), (1210, 640, 54), (1120, 700, 40), (830, 640, 40)):
+        y += FLOOR - 780
         if abs(x - 960) > d + r: c.new_path(); [c.line_to(x + r * math.cos(k * 1.05 + x) * (1 if k % 2 else .75), y + r * .7 * math.sin(k * 1.05 + x)) for k in range(6)]; c.close_path(); rgba((.62, .45, .35), a); c.fill()
-    if cut > .02: c.new_path(); c.move_to(960 - d, FLOOR); c.line_to(960 - d * .5, 640); c.line_to(960 + d * .5, 640); c.line_to(960 + d, FLOOR); c.close_path(); rgba((.80, .62, .44), a); c.fill()
+    if cut > .02: c.new_path(); c.move_to(960 - d, FLOOR); c.line_to(960 - d * .5, FLOOR - 140); c.line_to(960 + d * .5, FLOOR - 140); c.line_to(960 + d, FLOOR); c.close_path(); rgba((.80, .62, .44), a); c.fill()
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.44, .30, .23), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.66, .47, .35), a, 7)
     return FLOOR
 def bigcave(a=1.0, t=0.0, trees=1.0):
@@ -922,7 +923,7 @@ def lava(a=1.0, t=0.0, fill=0.0):
     c = P.c; y0 = TOP - 40
     if P.glow: return FLOOR
     c.save(); c.rectangle(-40, y0, W + 80, H); c.clip(); g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgba(0, .20, .30, .44, a); g.add_color_stop_rgba(1, .66, .74, .82, a); c.set_source(g); c.paint(); c.restore()
-    c.new_path(); c.move_to(-40, FLOOR); [c.line_to(x, y) for x, y in ((-40, 600), (180, 540), (330, 480), (520, 590), (800, 640), (1240, 620), (1480, 530), (1620, 480), (1800, 570), (W + 40, 600), (W + 40, FLOOR))]; c.close_path(); rgba((.30, .36, .46), a); c.fill()
+    c.new_path(); c.move_to(-40, FLOOR); [c.line_to(x, FLOOR - y) for x, y in ((-40, 180), (180, 240), (330, 300), (520, 190), (800, 140), (1240, 160), (1480, 250), (1620, 300), (1800, 210), (W + 40, 180), (W + 40, 0))]; c.close_path(); rgba((.30, .36, .46), a); c.fill()
     c.new_path(); c.move_to(-40, H + 40); [c.line_to(x, FLOOR - 26 - 28 * abs(math.sin(x * .017)) - 16 * abs(math.sin(x * .043))) for x in range(-40, W + 41, 24)]; c.line_to(W + 40, H + 40); c.close_path(); rgba((.12, .12, .15), a); c.fill()
     if fill > 0: yy = FLOOR + 120 - 126 * fill; frect(-40, yy, W + 80, H - yy + 40, 0, (.52, .80, .90), a); ln(-40, yy, W + 40, yy, (.88, .97, 1), a, 8); [ln((i * 271 + 60 * t) % (W + 200) - 100, yy + 22 + 22 * (i % 4), (i * 271 + 60 * t) % (W + 200) + 20, yy + 22 + 22 * (i % 4), (.84, .96, 1), a * .8, 6) for i in range(12)]; [glowpuff((i * 237 + 40 * t) % (W + 100) - 50, yy - 20 - 24 * (i % 3), 60, a * .22 * fill) for i in range(9)]
     return FLOOR
@@ -932,7 +933,7 @@ def mexico(a=1.0):
     c = P.c; y0 = TOP - 40
     if P.glow: return FLOOR
     c.save(); c.rectangle(-40, y0, W + 80, H); c.clip(); g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgba(0, .22, .24, .44, a); g.add_color_stop_rgba(1, .96, .70, .50, a); c.set_source(g); c.paint(); c.restore()
-    for i in range(4): cx = (i * 560 + 70 * P.t) % (W + 400) - 200; [frect(cx + dx, 350 + 46 * (i % 3) + dy, ww, 34, 17, (.98, .84, .74), a * .55) for dx, dy, ww in ((0, 0, 210), (40, -22, 120), (70, 20, 170))]
-    c.new_path(); c.move_to(1180, FLOOR); c.line_to(1540, 430); c.line_to(1610, 430); c.line_to(W + 60, FLOOR); c.close_path(); rgba((.42, .34, .48), a); c.fill(); c.new_path(); c.move_to(1494, 480); c.line_to(1540, 430); c.line_to(1610, 430); c.line_to(1652, 478); c.line_to(1600, 466); c.line_to(1560, 490); c.close_path(); rgba((.95, .95, .98), a); c.fill()
+    for i in range(4): cx = (i * 560 + 70 * P.t) % (W + 400) - 200; [frect(cx + dx, FLOOR - 430 + 46 * (i % 3) + dy, ww, 34, 17, (.98, .84, .74), a * .55) for dx, dy, ww in ((0, 0, 210), (40, -22, 120), (70, 20, 170))]
+    c.new_path(); c.move_to(1180, FLOOR); c.line_to(1540, FLOOR - 350); c.line_to(1610, FLOOR - 350); c.line_to(W + 60, FLOOR); c.close_path(); rgba((.42, .34, .48), a); c.fill(); c.new_path(); c.move_to(1494, FLOOR - 300); c.line_to(1540, FLOOR - 350); c.line_to(1610, FLOOR - 350); c.line_to(1652, FLOOR - 302); c.line_to(1600, FLOOR - 314); c.line_to(1560, FLOOR - 290); c.close_path(); rgba((.95, .95, .98), a); c.fill()
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.40, .30, .20), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.60, .46, .30), a, 7)
     return FLOOR

@@ -1651,7 +1651,7 @@ def shed(x, y, w, a=1.0, lit_=True):
 def spotlight(x, y, r, a=1.0, sx=None):
     """theatre beam from above landing at (x, y) with radius r; paint before the figure."""
     if a <= .01 or P.glow: return
-    c = P.c; sx = x if sx is None else sx; c.new_path(); c.move_to(sx - 26, 300); c.line_to(sx + 26, 300); c.line_to(x + r, y); c.line_to(x - r, y); c.close_path(); rgba((1, .94, .70), a * .28); c.fill(); shape_e(x, y, r, r * .16, (1, .94, .70), a * .5); frect(sx - 46, 262, 92, 50, 12, (.24, .27, .34), a)
+    c = P.c; sx = x if sx is None else sx; c.new_path(); c.move_to(sx - 26, y - 480); c.line_to(sx + 26, y - 480); c.line_to(x + r, y); c.line_to(x - r, y); c.close_path(); rgba((1, .94, .70), a * .28); c.fill(); shape_e(x, y, r, r * .16, (1, .94, .70), a * .5); frect(sx - 46, y - 518, 92, 50, 12, (.24, .27, .34), a)
 def musicnote(x, y, w, a=1.0, col=GOLD, dbl=True):
     if a <= .01 or P.glow: return
     circle(x - w * .3, y + w * .5, w * .22, col, a); ln(x - w * .10, y + w * .5, x - w * .10, y - w * .5, col, a, w * .12)

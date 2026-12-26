@@ -13,6 +13,9 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (90, "m86-ten-percent-stopped", "m86.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WOULD YOU HAVE STOPPED?", ["ONLY", "10% DID."], "HE WAS COUGHING IN A DOORWAY"),
  (91, "m87-talk-to-the-stranger", "m87.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WE ALL GUESS IT WRONG", ["SAY HI."], "NINE EXPERIMENTS AGREE"),
  (92, "m89-waitress-table-six", "m89.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE KEPT HIS CUP CLEAN", ["TABLE 6."], "HE STOPPED COMING IN"),
+ (97, "m91-shocked-themselves", "m91.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ALONE FOR 15 MINUTES", ["12 OF 18."], "PRESSED THE SHOCK BUTTON"),
+ (98, "m93-framed-the-c", "m93.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HER WORST GRADE", ["FRAMED."], "THEN HER PROFESSOR SAW IT"),
+ (99, "m95-one-parking-lot", "m95.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "DAD NEVER RAISED HIS VOICE", ["AGAIN."], "52 SUNDAYS IN ONE LOT"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

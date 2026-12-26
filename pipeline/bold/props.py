@@ -409,3 +409,19 @@ def postcard(x, y, w, a=1.0, rot=0.0, s='HELLO!'):
         frect(x - w * .5, y - h * .5, w, h, 5, (.97, .96, .92), a); frect(x - w * .46, y - h * .45, w * .92, h * .90, 3, (.42, .72, .86), a); P.quiet += 1
         circle(x + w * .24, y - h * .16, h * .15, (.99, .84, .36), a); poly([(x - w * .46, y + h * .12), (x - w * .20, y - h * .22), (x + w * .06, y + h * .12)], (.36, .60, .40), a, 0, (.36, .60, .40)); poly([(x - w * .16, y + h * .12), (x + w * .10, y - h * .08), (x + w * .34, y + h * .12)], (.28, .50, .34), a, 0, (.28, .50, .34)); frect(x - w * .46, y + h * .10, w * .92, h * .35, 3, (.16, .42, .66), a); P.quiet -= 1
         text(s, x, y + h * .28, fit(s, w * .8, h * .30), WHITE, a)
+def wheel3(x, y, r, a=1.0, rot=0.0):
+    """steering wheel: thick rim, three spokes, hub."""
+    circle(x, y, r, (.52, .55, .62), a, r * .20)
+    for k in (0.0, math.pi, math.pi / 2): q = k + rot; ln(x, y, x + math.cos(q) * r * .92, y + math.sin(q) * r * .92, (.52, .55, .62), a, r * .18)
+    circle(x, y, r * .30, (.30, .32, .38), a); circle(x, y, r * .13, GOLD, a)
+def cabrio(x, y, w, people=(), a=1.0, face=1, roll=0.0, col=(.80, .28, .26), person=None, t=0.0, turn=0.0):
+    """open-top car standing on y, so you can see who is in it. people = [dict(look=..., to=..., u=..., mood=...), ...] back seat first; person = the person() function."""
+    shadow(x, y, w, a); h = w * .56
+    for d in (-.19, .05)[2 - len(people):] if people else (): frect(x + face * d * w - w * .085, y - w * .36, w * .10, w * .20, w * .03, (.26, .20, .18), a)
+    for d, p in zip((-.19, .05)[2 - len(people):], people): person(x + face * d * w, y - w * .085, h, 'sit', face=face, a=a, **p)
+    if people: wheel3(x + face * .205 * w, y - w * .285, w * .055, a, turn)
+    with _u(x, y, w):
+        P.c.scale(face, 1); shape([('M', .265, -.25), ('L', .215, -.44)], None, a, (.80, .84, .88), .016, False); shape([('M', .265, -.25), ('L', .22, -.43), ('L', .25, -.43), ('L', .31, -.25)], (.62, .80, .90), a * .45)
+        shape([('M', -.5, -.09), ('L', -.49, -.22), ('C', -.48, -.26, -.42, -.27, -.34, -.27), ('C', -.30, -.23, -.26, -.22, -.20, -.22), ('L', .16, -.22), ('C', .20, -.24, .22, -.26, .27, -.26), ('C', .40, -.255, .48, -.23, .49, -.17), ('L', .5, -.09)], col, a, INK, .006)
+        shape([('M', -.5, -.11), ('L', .5, -.11), ('L', .5, -.07), ('L', -.5, -.07)], shade(col, .55), a); shape([('M', -.03, -.215), ('L', -.03, -.11)], None, a, shade(col, .55), .007, False); oval(-.09, -.18, .028, .008, (.85, .86, .88), a); oval(.475, -.19, .02, .022, GOLD, a); oval(-.485, -.20, .012, .024, RED, a)
+        for wx in (-.29, .29): _wheel(wx, -.08, .082, a, roll)

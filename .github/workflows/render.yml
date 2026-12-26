@@ -41,7 +41,7 @@ jobs:
         run: python3 tools/layoutcheck.py "$ID"
       - name: Render
         run: |
-          python3 -c "import json;exit('sfx' not in json.load(open('pipeline/v2/$ID/script.json')))" && python3 tools/sfx.py mix "pipeline/v2/$ID" || true
+          python3 tools/sfx.py mix "pipeline/v2/$ID"      # no "sfx" key in script.json = automatic cues
           if [ -f "pipeline/bold/scenes_$ID.py" ]; then cd pipeline/bold; python3 engine.py "../v2/$ID" "scenes_$ID"; else cd pipeline/motiv; python3 engine.py "../v2/$ID" "$ID"; fi
       - name: Upload copy + checks
         run: |

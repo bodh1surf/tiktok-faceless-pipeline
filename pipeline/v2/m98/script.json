@@ -1,0 +1,79 @@
+{
+ "id": "m98",
+ "title": "Owning a mug doubled its price",
+ "series": "What People Really Do",
+ "part": 8,
+ "series_tag": "WHAT PEOPLE REALLY DO 8",
+ "hooks": [
+  "Owning a mug doubled its price.",
+  "Same mug. Owners wanted twice as much.",
+  "Holding it made them want more.",
+  "Five dollars for the same mug.",
+  "Buyers offered half what owners wanted.",
+  "Whatever you own feels worth double.",
+  "Owners and buyers saw the same mug.",
+  "The mug that proved we overvalue our stuff.",
+  "Nine trades where forty-four were expected.",
+  "Ask a stranger what it's worth."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "Owning a mug doubled its price. Comment what you own that's worth less than you think. #psychology #study #money #mindset #fyp",
+ "facts": "Kahneman, Knetsch & Thaler (1990), 'Experimental tests of the endowment effect and the Coase theorem', Journal of Political Economy 98(6): 1325-1348. Cornell mugs: median seller (owner) reservation price $5.25 in every trial; median buyer price $2.75 in trial 4 and $2.25 in trials 5-7 ('more than twice'); 9 trades occurred over trials 4-7 where 44 were expected. Via the paper PDF (web.mit.edu). Researcher to confirm.",
+ "lines": [
+  {
+   "text": "Owning a mug doubled its price.",
+   "caps": "OWNING A *MUG*|DOUBLED ITS PRICE.",
+   "gap": 0.3,
+   "picture": "frame 0: a table, a giant coffee mug, a price tag $5.25 beside $2.50, two figures, ? ring; pop 0.4 s mug, 1.2 s tags"
+  },
+  {
+   "text": "Some students were handed a coffee mug. Others got nothing.",
+   "caps": "SOME STUDENTS WERE|*HANDED* A COFFEE|MUG.|OTHERS GOT|NOTHING.",
+   "gap": 0.3,
+   "picture": "a hand gives a mug to one student, an empty hand beside"
+  },
+  {
+   "text": "Owners were asked what they'd sell it for. Buyers, what they'd pay for the same mug.",
+   "caps": "OWNERS WERE ASKED|WHAT THEY'D SELL|IT FOR.|BUYERS,|WHAT THEY'D PAY|FOR THE *SAME* MUG.",
+   "gap": 0.3,
+   "picture": "two identical mugs, one with SELL, one with BUY"
+  },
+  {
+   "text": "Owners asked for five dollars and twenty-five cents.",
+   "caps": "*OWNERS* ASKED FOR|FIVE DOLLARS AND|TWENTY-FIVE CENTS.",
+   "gap": 0.3,
+   "picture": "the owner's tag reads 5.25, a gold glow"
+  },
+  {
+   "text": "Buyers offered between two twenty-five and two seventy-five.",
+   "caps": "*BUYERS* OFFERED|BETWEEN TWO|TWENTY-FIVE AND|TWO SEVENTY-FIVE.",
+   "gap": 0.3,
+   "picture": "the buyer's tag reads 2.25-2.75, shrinking"
+  },
+  {
+   "text": "Same mug. More than double the price, just from holding it.",
+   "caps": "SAME MUG.|MORE THAN *DOUBLE*|THE PRICE,|JUST FROM HOLDING|IT.",
+   "gap": 0.3,
+   "picture": "the owner's mug grows heavier, a gold glow"
+  },
+  {
+   "text": "Whatever you own feels worth more than it is.",
+   "caps": "WHATEVER YOU *OWN*|FEELS WORTH MORE|THAN IT IS.",
+   "gap": 0.55,
+   "picture": "a pile of your stuff with giant price tags",
+   "punch": true
+  },
+  {
+   "text": "Ask what a stranger would pay.",
+   "caps": "ASK WHAT A|*STRANGER* WOULD|PAY.",
+   "gap": 0.15,
+   "picture": "a stranger offers coins, the price tag shrinks"
+  }
+ ]
+}

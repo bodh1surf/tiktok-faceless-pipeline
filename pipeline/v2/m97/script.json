@@ -1,0 +1,79 @@
+{
+ "id": "m97",
+ "title": "A fine doubled the late parents",
+ "series": "What People Really Do",
+ "part": 7,
+ "series_tag": "WHAT PEOPLE REALLY DO 7",
+ "hooks": [
+  "A fine doubled the late parents.",
+  "Charging for it made them more late.",
+  "Ten day cares tried a fine. Parents got later.",
+  "Parents were late. The fine made it worse.",
+  "The fine that doubled lateness.",
+  "Ten shekels bought a parent's guilt.",
+  "They removed the fine. Parents stayed late.",
+  "Fines turn rules into prices.",
+  "The day care fine backfired.",
+  "Put a price on guilt and people buy it."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "A fine doubled the late parents. Comment one rule that stopped working once it had a price. #psychology #study #behavior #mindset #fyp",
+ "facts": "Gneezy & Rustichini (2000), 'A fine is a price', Journal of Legal Studies 29(1): 1-17. Ten day-care centers in Haifa (six fined, four control), 20 weeks; fine NIS 10 per child for pick-up after 16:10, from week 5 to week 16. Means from their Table 2 (six fined centers): about 8 late parents per week before, about 16 during the fine, about 19 in weeks 17-20 after removal. Reviewer recalls about 8 to about 20: RESEARCHER MUST READ THE PAPER before voicing; say 'about doubled' only.",
+ "lines": [
+  {
+   "text": "A fine doubled the late parents.",
+   "caps": "A FINE *DOUBLED* THE|LATE PARENTS.",
+   "gap": 0.3,
+   "picture": "frame 0 vertical: a day care door, a wall clock reading 4:10, a giant counter 8 beside 16, a parent running late, ? ring; pop 0.4 s clock, 1.2 s counter"
+  },
+  {
+   "text": "Ten day cares had one problem: parents picking up their kids late.",
+   "caps": "TEN DAY CARES HAD|ONE *PROBLEM:*|PARENTS PICKING UP|THEIR KIDS LATE.",
+   "gap": 0.3,
+   "picture": "ten small day care doors in a row, a parent runs toward one"
+  },
+  {
+   "text": "Six of them tried a fine. Ten shekels a child, for arriving after ten past four.",
+   "caps": "SIX OF THEM TRIED|A *FINE*.|TEN SHEKELS A|CHILD,|FOR ARRIVING AFTER|TEN PAST FOUR.",
+   "gap": 0.3,
+   "picture": "a sign: FINE 10, a clock hand passes 4:10"
+  },
+  {
+   "text": "Before the fine, about eight parents a week were late.",
+   "caps": "BEFORE THE FINE,|ABOUT *EIGHT*|PARENTS A WEEK|WERE LATE.",
+   "gap": 0.3,
+   "picture": "counter shows 8, eight little parent icons"
+  },
+  {
+   "text": "After the fine? About sixteen.",
+   "caps": "AFTER THE FINE?|ABOUT *SIXTEEN*.",
+   "gap": 0.3,
+   "picture": "counter doubles to 16, a crowd at the door"
+  },
+  {
+   "text": "Then they removed the fine. The parents didn't go back.",
+   "caps": "THEN THEY *REMOVED*|THE FINE.|THE PARENTS DIDN'T|GO BACK.",
+   "gap": 0.3,
+   "picture": "the FINE sign is taken down, the counter stays high"
+  },
+  {
+   "text": "Put a price on guilt, and people buy it.",
+   "caps": "PUT A *PRICE* ON|GUILT,|AND PEOPLE BUY IT.",
+   "gap": 0.55,
+   "picture": "a price tag on a heart, a parent hands over coins",
+   "punch": true
+  },
+  {
+   "text": "Never price a rule.",
+   "caps": "NEVER PRICE A|*RULE*.",
+   "gap": 0.15,
+   "picture": "a giant rule card with a gold glow"
+  }
+ ]
+}

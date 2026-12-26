@@ -1,0 +1,79 @@
+{
+ "id": "m100",
+ "title": "Passed over at Vogue, she started at forty",
+ "series": "Started Late",
+ "part": 3,
+ "series_tag": "STARTED LATE 3",
+ "hooks": [
+  "Passed over at Vogue, she started at forty.",
+  "Vera Wang lost the Vogue job. She built her own.",
+  "Seventeen years at Vogue, and the top job went to someone else.",
+  "She couldn't find a wedding dress. So she made one.",
+  "Vera Wang thought it was too late. Her father didn't.",
+  "The job she lost made room for the one she built.",
+  "Seventeen years at Vogue. Then she started over.",
+  "A missing wedding dress started a business.",
+  "Forty isn't late. It's a restart.",
+  "She lost the editor job. Then she opened a salon."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Passed over at Vogue, she started at forty. Comment the job you lost that led somewhere better. #startedlate #verawang #career #story #fyp",
+ "facts": "Vera Wang (born 1949): about 17 years at Vogue, lost the editor-in-chief job to Anna Wintour, then Ralph Lauren (design director), then left; started her own company at about 40 after failing to find a wedding dress for her own wedding; father encouraged her; flagship salon at the Carlyle Hotel, New York. Sources: CNBC 18 May 2021 'Designer Vera Wang on starting her company at 40'; Wikipedia (Vogue 1971-1987, Lauren 2 years, salon 1990). Do not say years in the voice. Researcher to confirm 'passed over' wording.",
+ "lines": [
+  {
+   "text": "Passed over at Vogue, she started at forty.",
+   "caps": "PASSED OVER AT|VOGUE,|SHE STARTED AT|*FORTY*.",
+   "gap": 0.3,
+   "picture": "frame 0: a fashion office, Vera Wang cyan YOU holding a sketch, a giant 40, ? ring; pop 0.4 s number, 1.2 s ring"
+  },
+  {
+   "text": "Vera Wang spent seventeen years at Vogue.",
+   "caps": "VERA WANG SPENT|*SEVENTEEN* YEARS AT|VOGUE.",
+   "gap": 0.3,
+   "picture": "a stack of magazine covers growing, a counter to 17"
+  },
+  {
+   "text": "She wanted the top job. The editor-in-chief job went to Anna Wintour.",
+   "caps": "SHE WANTED THE TOP|JOB.|THE|EDITOR-IN-CHIEF|JOB WENT TO ANNA|*WINTOUR*.",
+   "gap": 0.3,
+   "picture": "a desk with a gold nameplate, another woman sits behind it"
+  },
+  {
+   "text": "She moved to Ralph Lauren. Then she started planning her own wedding.",
+   "caps": "SHE MOVED TO RALPH|LAUREN.|THEN SHE STARTED|PLANNING HER OWN|*WEDDING*.",
+   "gap": 0.3,
+   "picture": "a rack of clothes, a wedding planner book"
+  },
+  {
+   "text": "She couldn't find a dress she liked.",
+   "caps": "SHE COULDN'T FIND|A *DRESS* SHE LIKED.",
+   "gap": 0.3,
+   "picture": "a rack of dresses, every one crossed out"
+  },
+  {
+   "text": "Her father said, make your own. She thought, maybe it's too late for me.",
+   "caps": "HER FATHER SAID,|MAKE YOUR OWN.|SHE THOUGHT,|MAYBE IT'S TOO|*LATE* FOR ME.",
+   "gap": 0.3,
+   "picture": "a father hands her a sketchbook, a clock ticks"
+  },
+  {
+   "text": "She started her bridal company at forty.",
+   "caps": "SHE STARTED HER|*BRIDAL* COMPANY AT|FORTY.",
+   "gap": 0.55,
+   "picture": "a small salon door opens, a white dress glows",
+   "punch": true
+  },
+  {
+   "text": "The job she lost made room for the one she built.",
+   "caps": "THE JOB SHE LOST|MADE ROOM FOR THE|ONE SHE *BUILT*.",
+   "gap": 0.15,
+   "picture": "a giant white gown in a gold light"
+  }
+ ]
+}

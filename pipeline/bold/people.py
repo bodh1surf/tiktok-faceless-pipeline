@@ -51,6 +51,12 @@ LOOKS = {
  'janitor':((.33, .47, .55), (.33, .47, .55), (.72, .72, .74), 'sides'),
  'grad':   ((.17, .27, .50), (.17, .27, .50), (.10, .15, .30), 'grad'),
  'cleaner':((.33, .47, .55), (.33, .47, .55), (.40, .26, .14), 'short'),
+ 'ranger': ((.62, .56, .36), (.34, .38, .26), (.50, .38, .22), 'hat'),
+ 'pilot':  ((.24, .44, .78), (.24, .44, .78), (.72, .48, .22), 'bun'),
+ 'granny': ((.24, .44, .78), (.24, .44, .78), (.86, .86, .88), 'bun'),
+ 'engineer':((.90, .92, .95), (.26, .30, .42), (.10, .09, .10), 'short'),
+ 'major':  ((.44, .40, .52), (.28, .26, .32), (.74, .74, .76), 'sides'),
+ 'soldier':((.44, .50, .30), (.36, .40, .26), (.34, .38, .22), 'cap'),
  'police': ((.20, .32, .56), (.16, .22, .38), (.12, .18, .34), 'cap'),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
@@ -382,3 +388,59 @@ def swimmer(x, y, h, look='driver', t=0.0, a=1.0):
     for ex in (.30, .68): c.new_path(); c.arc(hx + q * ex, hy + q * .1, q * .09, 0, 7); rgba((.12, .11, .13), a); c.fill()
     c.new_path(); c.arc(hx + q * .5, hy + q * .36, q * .22, .2, math.pi - .2); c.set_line_width(q * .09); c.stroke()
     for i in range(3): ln(x - h * (1.0 + .3 * i), y + 10 + 12 * i, x + h * (.3 - .2 * i), y + 10 + 12 * i, (.95, .96, .97), a * .8, 8)
+@place
+def jungle(a=1.0, dusk=.4):
+    """thick jungle: far hills, trunks, vines, big leaves that sway at both sides."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .05, .11, .12); g.add_color_stop_rgb(1, .20, .34, .24); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); lampglow(W * .62, TOP + 90, 420, a * .8, (.86, .92, .60))
+    for i in range(12): r = random.Random(i + 5); x = W * (i + .5) / 12 + r.uniform(-40, 40); w = r.uniform(26, 58); frect(x, y0, w, FLOOR - y0, 0, (.10, .15, .12) if i % 2 else (.13, .19, .14), a)
+    for i in range(6): x = W * (i + .7) / 6.4; c.new_path(); c.move_to(x, y0); c.curve_to(x + 30, y0 + 90, x + 120, y0 + 130 + 12 * math.sin(P.t * 1.5 + i), x + 170, y0); rgba((.16, .32, .18), a); c.set_line_width(9); c.stroke()
+    def leaf(x, y, L, d, col):
+        q = math.radians(d + 3.5 * math.sin(P.t * 1.7 + x * .01)); ex, ey = x + math.cos(q) * L, y + math.sin(q) * L; nx, ny = -math.sin(q) * L * .20, math.cos(q) * L * .20; mx, my = (x + ex) / 2, (y + ey) / 2
+        c.new_path(); c.move_to(x, y); c.curve_to(mx + nx, my + ny, mx + nx, my + ny, ex, ey); c.curve_to(mx - nx, my - ny, mx - nx, my - ny, x, y); rgba(col, a); c.fill(); ln(x, y, ex, ey, shade_(col, 1.3), a, 4)
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.08, .12, .08), a)
+    for i in range(16): r = random.Random(i + 40); leaf(r.random() * W, FLOOR + 6, r.uniform(50, 110), -90 + r.uniform(-50, 50), (.14, .28, .16))
+    for i, d in enumerate((-80, -58, -36, -16, 6)): leaf(-30, FLOOR + 20, 330 - 20 * i, d, ((.18, .42, .22), (.14, .34, .20))[i % 2]); leaf(W + 30, FLOOR + 20, 330 - 20 * i, 180 - d, ((.18, .42, .22), (.14, .34, .20))[i % 2])
+    return FLOOR
+def shade_(col, k): return tuple(min(1, v * k) for v in col)
+@place
+def storm(a=1.0, flash=0.0):
+    """mountain forest under a black storm cloud, rain; flash 0-1 lights the sky."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .09 + .4 * flash, .10 + .4 * flash, .17 + .4 * flash); g.add_color_stop_rgb(1, .24 + .3 * flash, .28 + .3 * flash, .36 + .3 * flash); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for x, w, h, col in ((W * .20, 900, 300, (.15, .19, .26)), (W * .78, 1100, 340, (.13, .17, .24)), (W * .50, 800, 210, (.11, .15, .20))): poly([(x - w / 2, FLOOR), (x - w * .15, FLOOR - h * .8), (x, FLOOR - h), (x + w * .20, FLOOR - h * .7), (x + w / 2, FLOOR)], col, a, 0, col)
+    for i in range(15):
+        r = random.Random(i + 9); x = W * (i + .5) / 15 + r.uniform(-30, 30); h = r.uniform(90, 170)
+        for k in range(3): poly([(x - h * (.30 - .06 * k), FLOOR - h * .26 * k), (x, FLOOR - h * (.52 + .24 * k)), (x + h * (.30 - .06 * k), FLOOR - h * .26 * k)], (.08, .16, .13), a, 0, (.08, .16, .13))
+    for i in range(9): x = W * i / 8 + 26 * math.sin(P.t * .8 + i); circle(x, y0 + 14, 92 + 22 * (i % 3), (.13 + .3 * flash, .14 + .3 * flash, .18 + .3 * flash), a)
+    for i in range(46): r = random.Random(i); q = (P.t * 1.5 + r.random()) % 1; x = r.random() * (W + 80); yy = lerp(y0 + 60, FLOOR, q); ln(x, yy, x - 9, yy + 34, (.62, .70, .82), a * .45, 3)
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.10, .14, .11), a); return FLOOR
+@place
+def launchpad(a=1.0, sky=.5):
+    """desert launch site at dawn: mesas, a gantry tower, ground lights."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .07, .09, .22); g.add_color_stop_rgb(1, .30 + .5 * sky, .24 + .22 * sky, .30 + .06 * sky); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i in range(34): r = random.Random(i + 3); circle(r.random() * W, y0 + r.random() * 190, 2.4, (.95, .95, 1), a * (.4 + .5 * abs(math.sin(P.t * 2 + i))))
+    for x, w, h in ((W * .12, 420, 130), (W * .45, 520, 90), (W * .90, 480, 150)): poly([(x - w / 2, FLOOR), (x - w * .36, FLOOR - h), (x + w * .34, FLOOR - h), (x + w / 2, FLOOR)], (.26, .15, .16), a, 0, (.26, .15, .16))
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.17, .12, .12), a); [circle(W * (i + .5) / 9, FLOOR + 14, 7, GOLD, a * (.5 + .5 * math.sin(P.t * 4 + i))) for i in range(9)]; return FLOOR
+@place
+def space(a=1.0):
+    """deep space with drifting stars; the floor stays empty."""
+    y0 = TOP - 40
+    if P.glow: return FLOOR
+    frect(-40, y0, W + 80, H - y0 + 40, 0, (.03, .035, .08), a)
+    for i in range(90): r = random.Random(i); circle((r.random() * W - P.t * (8 + 20 * r.random())) % W, y0 + r.random() * (H - y0), 1.5 + 2.2 * r.random(), (.95, .95, 1), a * (.4 + .5 * abs(math.sin(P.t * 2 + i))))
+    return FLOOR
+@place
+def lab(a=1.0):
+    """workshop: shelves with parts, blueprint, bench lamps."""
+    _wall((.10, .14, .17), a); _panel(W * .20, TOP + 130, 360, 190, (.12, .28, .50), a, 4, (.60, .68, .76), 8)
+    if not P.glow:
+        [ln(W * .20 - 160, TOP + 60 + 34 * i, W * .20 + 160, TOP + 60 + 34 * i, (.34, .52, .74), a, 2) for i in range(5)]; circle(W * .17, TOP + 130, 46, (.12, .28, .50), a); ln(W * .17 - 46, TOP + 130, W * .17 + 150, TOP + 130, (.80, .88, .95), a, 5)
+        for j in (0, 1):
+            yy = TOP + 80 + 120 * j; frect(W * .60, yy, W * .36, 14, 0, (.46, .34, .22), a)
+            for i in range(7): r = random.Random(i + 9 * j); w = r.uniform(34, 70); h = r.uniform(30, 74); frect(W * .61 + i * W * .05, yy - h, w, h, 6, ((.76, .40, .30), (.36, .60, .56), (.80, .66, .34), (.44, .50, .62))[(i + j) % 4], a)
+    lampglow(W * .5, TOP - 20, 420, a); return FLOOR

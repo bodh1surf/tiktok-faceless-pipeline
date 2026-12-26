@@ -545,3 +545,93 @@ def inhand(p, w=42, a=1.0):
     """a phone in the raised hand: inhand(person(..., to='phone'))."""
     if not p or a <= .02: return
     x, y = p[0]; frect(x - w * .5, y - w * 1.25, w, w * 1.8, 7, (.80, .82, .86), a); frect(x - w * .38, y - w * 1.13, w * .76, w * 1.5, 4, (.22, .52, .66), a)
+def watch(x, y, w, a=1.0, s='10:58', col=(.13, .14, .17)):
+    """cheap digital wrist watch centred on (x, y), strap up and down, 1.5 w tall."""
+    frect(x - w * .28, y - w * .75, w * .56, w * 1.5, w * .06, shade(col, 1.5), a); [frect(x - w * .05, y + q * w, w * .10, w * .035, 3, (.05, .05, .06), a) for q in (.50, .60, -.55, -.65)]
+    box(x, y, w, w * .84, (.34, .36, .42), a, w * .03, col, w * .12); frect(x - w * .38, y - w * .20, w * .76, w * .42, w * .03, (.66, .74, .62), a); text(s, x, y + w * .02, fit(s, w * .70, w * .34), (.08, .11, .09), a)
+def cheque(x, y, w, a=1.0, amount='$73M', rot=0.0):
+    """bank cheque centred on (x, y), .46 w tall."""
+    h = w * .46
+    with at(x, y, 1, rot): box(x, y, w, h, (.34, .56, .50), a, 7, (.86, .95, .90), 8); [ln(x - w * .43, y - h * .26 + h * .22 * i, x - w * .43 + w * (.34 - .06 * i), y - h * .26 + h * .22 * i, (.44, .62, .56), a, 5) for i in range(3)]; text(amount, x + w * .13, y - h * .02, fit(amount, w * .62, h * .62), (.10, .34, .26), a)
+def flame(x, y, w, a=1.0, t=0.0):
+    """fire standing on y, 1.3 w tall, flickers."""
+    if a <= .01 or w < 6: return
+    k = .06 * math.sin(t * 17); q = .05 * math.sin(t * 11 + 1)
+    with _u(x, y, w):
+        shape([('M', -.42, 0), ('C', -.62, -.45, -.18 + k, -.55, -.26 + k, -.98), ('C', -.05, -.80, -.02, -.70, .02 + q, -1.32), ('C', .30, -.95, .22, -.72, .36 + q, -.78), ('C', .62, -.40, .50, -.10, .40, 0)], (.95, .42, .16), a)
+        shape([('M', -.24, 0), ('C', -.36, -.30, -.06 + k, -.44, -.02 + q, -.80), ('C', .20, -.50, .34, -.26, .24, 0)], (1.0, .80, .28), a)
+def bear(x, y, w, a=1.0, t=0.0, face=-1):
+    """brown bear on all fours standing on y, w long, .62 w tall; jaw and legs move."""
+    shadow(x, y, w, a); B = (.42, .28, .18); D = shade(B, .72); k = .03 * math.sin(t * 6)
+    with _u(x, y, w):
+        if face < 0: P.c.scale(-1, 1)
+        for lx, d, q in ((-.32, D, k), (.20, D, -k), (-.22, B, -k), (.30, B, k)): shape([('M', lx - .07, -.28), ('L', lx + .07, -.28), ('L', lx + .06 + q, -.01), ('L', lx - .08 + q, -.01)], d, a, d, .02)
+        shape([('M', -.44, -.24), ('C', -.52, -.52, -.20, -.60, .06, -.56), ('C', .34, -.56, .44, -.40, .38, -.20), ('C', .10, -.14, -.26, -.14, -.44, -.24)], B, a); oval(.44, -.48, .15, .135, B, a); oval(.36, -.61, .045, .045, B, a); oval(.48, -.62, .045, .045, B, a)
+        oval(.57, -.43, .085, .062, (.70, .54, .38), a); oval(.64, -.45, .022, .018, (.10, .08, .08), a); oval(.49, -.51, .014, .016, (.08, .06, .06), a); shape([('M', .52, -.375), ('L', .64, -.385), ('L', .60, -.335 + k)], (.60, .16, .16), a)
+def fish(x, y, w, a=1.0, rot=0.0, t=0.0):
+    """trout centred on (x, y), w long, the tail flicks."""
+    k = .05 * math.sin(t * 14)
+    with _u(x, y, w, rot):
+        shape([('M', -.30, 0), ('L', -.52, -.15 + k), ('L', -.46, 0), ('L', -.52, .15 + k)], (.44, .58, .60), a); shape([('M', -.34, 0), ('C', -.10, -.24, .30, -.20, .50, 0), ('C', .30, .18, -.10, .20, -.34, 0)], (.56, .70, .70), a); shape([('M', -.28, .02), ('C', -.05, .14, .25, .14, .46, .02)], (.94, .72, .62), a)
+        oval(.36, -.04, .025, .025, (.08, .08, .10), a); [oval(-.14 + .11 * i, -.06, .014, .014, (.24, .34, .36), a) for i in range(4)]; shape([('M', 0, -.15), ('L', .10, -.24), ('L', .18, -.14)], (.40, .54, .56), a)
+def lookout(x, y, h, a=1.0):
+    """wooden fire lookout tower standing on y. Returns the cabin floor y."""
+    w = h * .42; W1 = (.46, .33, .21); top = y - h * .62
+    for q in (-1, 1): ln(x + q * w * .55, y, x + q * w * .34, top, W1, a, h * .035)
+    for i in range(3): ya = lerp(y, top, i / 3); yb = lerp(y, top, (i + 1) / 3); qa = lerp(.55, .34, i / 3); qb = lerp(.55, .34, (i + 1) / 3); ln(x - w * qa, ya, x + w * qb, yb, shade(W1, .75), a, h * .018); ln(x + w * qa, ya, x - w * qb, yb, shade(W1, .75), a, h * .018)
+    frect(x - w * .62, top, w * 1.24, h * .04, 3, W1, a); frect(x - w * .44, top - h * .24, w * .88, h * .24, 4, shade(W1, .85), a); [frect(x - w * .38 + i * w * .27, top - h * .20, w * .21, h * .12, 3, (.98, .84, .50), a) for i in range(3)]; poly([(x - w * .62, top - h * .24), (x, top - h * .38), (x + w * .62, top - h * .24)], (.30, .20, .14), a, 0, (.30, .20, .14)); return top
+def jerry(x, y, w, a=1.0, s='WATER'):
+    """water can standing on y, 1.2 w tall."""
+    h = w * 1.2; shadow(x, y, w, a); frect(x - w * .5, y - h * .86, w, h * .86, w * .10, (.24, .50, .80), a); box(x - w * .10, y - h * .93, w * .44, h * .15, (.18, .40, .66), a, w * .06, (.07, .08, .10), 8); frect(x + w * .24, y - h * .98, w * .20, h * .14, 4, (.92, .92, .90), a); text(s, x, y - h * .42, fit(s, w * .86, w * .34), WHITE, a)
+def watergun(x, y, w, a=1.0, t=0.0, squirt=0.0, face=1, rot=0.0):
+    """big pump water gun centred on (x, y), w long; squirt 0-1 shoots a jet out of the front."""
+    if a <= .01 or w < 8: return
+    with _u(x, y, w, rot):
+        if face < 0: P.c.scale(-1, 1)
+        if squirt > 0:
+            for i in range(9): q = i / 9; oval(.56 + q * 1.1 * squirt, -.075 + .30 * q * q * squirt + .01 * math.sin(t * 30 + i), .050 - .012 * q, .026 + .02 * q, (.56, .82, .98), a * (1 - .35 * q))
+        shape([('M', -.50, -.02), ('L', -.36, -.13), ('L', .30, -.13), ('L', .30, .02), ('L', -.30, .05), ('L', -.46, .12)], (.98, .80, .16), a); shape([('M', -.20, .02), ('L', -.05, .02), ('L', -.09, .30), ('L', -.23, .30)], (.20, .66, .40), a); shape([('M', .30, -.11), ('L', .50, -.11), ('L', .50, -.04), ('L', .30, -.04)], (.90, .30, .24), a)
+        shape([('M', -.22, -.13), ('C', -.24, -.36, .20, -.36, .18, -.13)], (.30, .74, .92), a, (.92, .96, .98), .014); shape([('M', .02, .04), ('L', .30, .04), ('L', .28, .14), ('L', .04, .14)], (.20, .66, .40), a); shape([('M', -.05, .06), ('C', -.03, .14, .02, .14, .02, .06)], None, a, (.98, .80, .16), .03, False)
+def probe(x, y, w, a=1.0, rot=0.0):
+    """spacecraft with a big dish and arms, centred on (x, y)."""
+    with _u(x, y, w, rot):
+        shape([('M', -.50, .20), ('L', .52, .02)], None, a, (.62, .66, .74), .022, False); shape([('M', .10, .10), ('L', .44, .40)], None, a, (.62, .66, .74), .022, False); shape([('M', -.14, -.02), ('L', .16, -.02), ('L', .20, .26), ('L', -.18, .26)], (.86, .68, .30), a, (.60, .46, .18), .014)
+        shape([('M', -.34, -.36), ('C', -.24, -.04, .24, -.04, .34, -.36)], (.90, .92, .95), a, (.60, .64, .72), .016); shape([('M', 0, -.12), ('L', 0, -.42)], None, a, (.62, .66, .74), .020, False); oval(0, -.44, .035, .035, (.92, .34, .28), a); oval(.45, .41, .055, .055, (.44, .48, .56), a); oval(.53, .02, .045, .045, (.44, .48, .56), a)
+def jupiter(x, y, r, a=1.0, t=0.0):
+    """striped planet with the red spot."""
+    c = P.c
+    if P.glow: return
+    c.save(); c.new_path(); c.arc(x, y, r, 0, 7); c.clip(); frect(x - r, y - r, 2 * r, 2 * r, 0, (.86, .70, .52), a)
+    for q, h, col in ((-.80, .16, (.70, .50, .36)), (-.48, .20, (.62, .40, .28)), (-.12, .13, (.94, .84, .70)), (.14, .22, (.66, .43, .30)), (.52, .15, (.76, .58, .42)), (.80, .2, (.60, .42, .32))): frect(x - r, y + q * r, 2 * r, h * r, 0, col, a)
+    oval(x + r * (.30 + .10 * math.sin(t * .8)), y + r * .27, r * .22, r * .12, (.80, .32, .22), a); c.restore()
+def gavel(x, y, w, a=1.0, hit=0.0):
+    """judge's hammer over its block standing on y; hit 0 raised, 1 down."""
+    frect(x - w * .30, y - w * .13, w * .60, w * .13, 6, (.40, .25, .14), a)
+    with at(x + w * .45, y - w * .20, 1, .75 * (1 - hit)): ln(x + w * .55, y - w * .26, x - w * .02, y - w * .26, (.56, .36, .20), a, w * .07); frect(x - w * .17, y - w * .46, w * .28, w * .33, 8, (.48, .30, .17), a); [frect(x - w * .20, y - w * q, w * .34, w * .05, 4, GOLD, a) for q in (.46, .18)]
+def rocket(x, y, h, a=1.0, fire=0.0, t=0.0):
+    """stubby white rocket with a round capsule, standing on y (nozzle bottom)."""
+    if fire > 0: flame_down(x, y - h * .02, h * .16, a * fire, t)
+    with _u(x, y, h):
+        for q in (-1, 1): shape([('M', q * .10, -.16), ('L', q * .20, .0), ('L', q * .10, -.02)], (.30, .36, .48), a)
+        shape([('M', -.11, 0), ('L', -.11, -.72), ('L', .11, -.72), ('L', .11, 0)], (.92, .93, .95), a); shape([('M', -.11, -.72), ('C', -.11, -1.02, .11, -1.02, .11, -.72)], (.80, .84, .90), a); shape([('M', -.12, -.70), ('L', .12, -.70), ('L', .12, -.74), ('L', -.12, -.74)], (.24, .44, .78), a); oval(0, -.82, .045, .055, (.20, .34, .54), a, (.60, .64, .72), .012); shape([('M', -.11, -.14), ('L', .11, -.14), ('L', .11, -.20), ('L', -.11, -.20)], (.24, .44, .78), a)
+def flame_down(x, y, w, a, t):
+    k = .10 * math.sin(t * 19)
+    with _u(x, y, w): shape([('M', -.5, 0), ('C', -.6, .9, -.1 + k, 1.4, k, 2.3 + k), ('C', .1 + k, 1.4, .6, .9, .5, 0)], (.98, .54, .18), a); shape([('M', -.28, 0), ('C', -.3, .6, 0, .9, k * .5, 1.5), ('C', 0, .9, .3, .6, .28, 0)], (1.0, .88, .50), a)
+def tank(x, y, w, h, a=1.0, t=0.0):
+    """glass water tank standing on y; draw the person between tank() and tankfront()."""
+    frect(x - w / 2, y - h, w, h, 10, (.07, .16, .25), a)
+def tankfront(x, y, w, h, a=1.0, t=0.0):
+    if not P.glow: frect(x - w / 2, y - h * .86, w, h * .86, 8, (.26, .56, .76), a * .38)
+    for i in range(6): xx = x - w / 2 + w * (i + .5) / 6; ln(xx - w * .06, y - h * .86 + 5 * math.sin(t * 3 + i), xx + w * .06, y - h * .86 + 5 * math.sin(t * 3 + i + 1), (.80, .92, .98), a * .8, 6)
+    for i in range(7): q = (t * .35 + i * .37) % 1; circle(x - w * .4 + w * .8 * ((i * .61) % 1), y - h * .8 * q - 10, 5 + i % 3 * 2, (.80, .92, .98), a * .6)
+    for q in (-1, 1): ln(x + q * w / 2, y, x + q * w / 2, y - h, (.60, .68, .76), a, 12)
+    ln(x - w / 2, y, x + w / 2, y, (.60, .68, .76), a, 14)
+def stamp(s, x, y, w, k=1.0, rot=-.14, col=RED):
+    """rubber stamp hitting the paper: k from Q.pop / Q.u."""
+    if k <= .02: return
+    z = 1 + .8 * (1 - min(1, k)); h = w * .30
+    with at(x, y, z, rot): box(x, y, w, h, col, min(1, k), 12, None, 10); text(s, x, y, fit(s, w * .88, h * .78), col, min(1, k))
+def folder(x, y, w, a=1.0, s='', col=(.86, .70, .42)):
+    """paper folder centred on (x, y), .72 w tall."""
+    h = w * .72; frect(x - w * .5, y - h * .60, w * .36, h * .2, 10, shade(col, .86), a); frect(x - w * .5, y - h * .5, w, h, 10, col, a); text(s, x, y - h * .26, fit(s, w * .84, h * .26), INK, a) if s else None
+

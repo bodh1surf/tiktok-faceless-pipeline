@@ -29,7 +29,7 @@ def s7(t):      # silence: the bare hook in a gold ripple
     lake(day=1, mist=1); u = seg(t, S(7), S(8)); stage_glow(1290, F - 60, 420, GOLD, .7); ln(1290, 240, 1290, F - 330, (.90, .92, .95), 1, 6); hook(1290, F - 330, 300, 1, .10 * math.sin(t * 2.4), GOLD); [oval(1250, F + 40, 90 + 330 * q, 12 + 34 * q, None, 1 - q, GOLD, 7) for q in ((t * .5 + i / 3) % 1 for i in range(3))]; person(430, F, 580, 'stand', look='grandad', mood=1)
 def s8(t):      # the phone stays behind; he sits down next to him
     lake(day=.9); c = Q(8, 'sat') - .2; u = eo(seg(t, S(8) + .3, c)); grandpa(t)
-    phone_call(190, F, 90, 1, '', 0, True); x = lerp(200, 440, u)
+    x = lerp(200, 440, u)
     if u < .97: person(x, F, 440, 'walk', look='kid')
     else: frect(385, F - 92, 120, 92, 8, (.42, .30, .20), 1); person(445, F, 440, 'sit', look='kid', mood=1)
     stage_glow(1500, F - 200, 460, GOLD, .4 * seg(t, c, c + 1))

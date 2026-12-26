@@ -46,6 +46,10 @@ LOOKS = {
  'poor':   ((.36, .35, .30), (.30, .28, .25), (.34, .30, .26), 'short'),
  'nurse':  ((.38, .62, .80), (.38, .62, .80), (.20, .14, .12), 'bun'),
  'worker': ((.93, .55, .18), (.26, .32, .44), (.95, .80, .20), 'hat'),
+ 'driver': ((.48, .52, .36), (.30, .28, .26), (.20, .26, .20), 'cap'),
+ 'captain':((.14, .19, .34), (.14, .19, .34), (.12, .15, .26), 'cap'),
+ 'janitor':((.33, .47, .55), (.33, .47, .55), (.72, .72, .74), 'sides'),
+ 'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
 LOW = ('sit', 'write', 'kneel', 'huddle'); UPRIGHT = ('stand', 'walk', 'run')
@@ -308,3 +312,23 @@ def daycare(a=1.0, dx=None, name='DAY CARE'):
     frect(-40, TOP - 46, W + 80, 50, 0, (.30, .24, .18), a); _panel(dx, FLOOR - h / 2, w, h, (.30, .52, .72), a, 12, (.90, .84, .70), 14); _panel(dx, FLOOR - h * .68, w * .56, h * .30, (.98, .86, .54), a, 10, (.90, .84, .70), 8); circle(dx + w * .34, FLOOR - h * .42, 13, GOLD, a); lampglow(dx, FLOOR - h * .7, 330, a)
     if name: text(name, dx, FLOOR - h - 42, fit(name, 380, 84), (.98, .92, .78), a, outline=8)
     return dx
+@place
+def canteen(a=1.0):
+    """school lunch hall: big windows and a menu board."""
+    _wall((.17, .165, .13), a)
+    for i in range(3 if not VERT else 2): x = W * (.18 + .32 * i); _panel(x, TOP + 105, 330, 210, (.40, .52, .58), a, 6, (.60, .54, .42), 12); ln(x, TOP + 5, x, TOP + 205, (.60, .54, .42), a, 8); lampglow(x, TOP + 110, 330, a * .5, (.85, .92, 1.0))
+    frect(-40, FLOOR - 96, W + 80, 14, 0, (.44, .36, .24), a); return FLOOR
+@place
+def hallway(a=1.0):
+    """empty school corridor: tiled wall, ceiling lights, shiny floor. Put lockers() on it."""
+    _wall((.14, .155, .15), a)
+    for i in range(3 if not VERT else 2): x = W * (.2 + .3 * i); frect(x - 130, TOP - 34, 260, 20, 6, (.92, .95, .90), a); lampglow(x, TOP - 10, 340, a * .7, (.92, 1.0, .94))
+    for i in range(9): x = W * (i + .5) / 9; ln(x, FLOOR + 6, x + (x - CX) * .3, FLOOR + 150, (.17, .19, .19), a, 5)
+    return FLOOR
+@place
+def airport(a=1.0, plane=True):
+    """departure gate: tall windows with a parked plane outside."""
+    _wall((.10, .12, .16), a)
+    for i in range(5 if not VERT else 3): x = W * (i + .5) / (5 if not VERT else 3); _panel(x, TOP + 140, W / (5 if not VERT else 3) - 24, 330, (.16, .24, .38), a, 4, (.44, .48, .54), 10)
+    if plane: y = TOP + 215; x = W * .42; frect(x - 330, y - 44, 640, 82, 41, (.82, .85, .88), a); poly([(x - 320, y - 30), (x - 250, y - 30), (x - 300, y - 130), (x - 345, y - 130)], (.80, .30, .28), a, 0, (.80, .30, .28)); poly([(x - 60, y + 10), (x + 70, y + 10), (x - 120, y + 84)], (.62, .66, .72), a, 0, (.62, .66, .72)); [circle(x - 200 + 48 * i, y - 14, 10, (.20, .28, .40), a) for i in range(9)]
+    frect(-40, FLOOR - 60, W + 80, 10, 0, (.34, .38, .44), a); return FLOOR

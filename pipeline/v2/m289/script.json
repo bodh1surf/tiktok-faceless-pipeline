@@ -51,12 +51,6 @@
    "picture": "a contract signed between an island and a company"
   },
   {
-   "text": "Those companies pay the country for it.",
-   "caps": "THOSE COMPANIES|*PAY* THE COUNTRY|FOR IT.",
-   "gap": 0.3,
-   "picture": "coins flowing into a small island's treasury"
-  },
-  {
    "text": "Today the deal could bring in about ten million dollars a year.",
    "caps": "TODAY THE DEAL|COULD BRING IN|ABOUT *TEN* MILLION|DOLLARS A YEAR.",
    "gap": 0.55,

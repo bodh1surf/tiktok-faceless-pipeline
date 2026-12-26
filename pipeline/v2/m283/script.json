@@ -33,8 +33,8 @@
    "picture": "frame 0: a microscopic eight-legged tardigrade floating in stars next to a satellite, a scientist cyan YOU, giant ? ring; pop 0.4 s tardigrade, 1.2 s ring"
   },
   {
-   "text": "Tardigrades are tiny animals nicknamed water bears.",
-   "caps": "TARDIGRADES ARE|TINY ANIMALS|*NICKNAMED* WATER|BEARS.",
+   "text": "They are called tardigrades, or water bears.",
+   "caps": "THEY ARE CALLED|*TARDIGRADES*,|OR WATER BEARS.",
    "gap": 0.3,
    "picture": "a cute tardigrade with a name tag WATER BEAR"
   },

@@ -39,8 +39,8 @@
    "picture": "a luxury hotel, a few dealers with hats"
   },
   {
-   "text": "He told them he was a government official, and the tower was getting old and expensive. The government was selling it for scrap.",
-   "caps": "HE TOLD THEM HE|WAS A GOVERNMENT|*OFFICIAL*,|AND THE TOWER WAS|GETTING OLD AND|EXPENSIVE.|THE GOVERNMENT WAS|SELLING IT FOR|SCRAP.",
+   "text": "He told them he was a government official, and the government was selling the tower for scrap.",
+   "caps": "HE TOLD THEM HE|WAS A GOVERNMENT|*OFFICIAL*,|AND THE GOVERNMENT|WAS SELLING THE|TOWER FOR SCRAP.",
    "gap": 0.3,
    "picture": "a fake nameplate, the tower crossed with a price tag"
   },
@@ -51,8 +51,8 @@
    "picture": "an envelope and a bribe handed over"
   },
   {
-   "text": "Seventy thousand francs, for a tower that was never his.",
-   "caps": "SEVENTY *THOUSAND*|FRANCS,|FOR A TOWER THAT|WAS NEVER HIS.",
+   "text": "About seventy thousand francs, for a tower that was never his.",
+   "caps": "ABOUT SEVENTY|*THOUSAND* FRANCS,|FOR A TOWER THAT|WAS NEVER HIS.",
    "gap": 0.3,
    "picture": "a bag of francs, the tower still standing behind"
   },

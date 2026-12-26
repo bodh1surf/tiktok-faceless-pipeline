@@ -6,8 +6,8 @@ TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
 def s0(t):      # a paperclip and a house
-    farm(); u = eo(seg(t, 0, .5)); cottage(1330, F, 540); paperclip(470, 330, 420, 1, .10 * math.sin(t * 5) - .1); person(640, F, 560, 'stand', look='friend', to='cheer', u=.45 + .2 * math.sin(t * 7), mood=1)
-    arrow(740, 330, 740 + 220 * max(.3, u), 330, 1, GOLD, 1, 18, 48)
+    farm(); u = eo(seg(t, 0, .5)); cottage(1420, F, 540); person(330, F, 570, 'stand', look='friend', to='carry', u=.85 + .1 * math.sin(t * 7), mood=1); paperclip(690, 440, 360, 1, .10 * math.sin(t * 5) - .1)
+    arrow(920, 440, 920 + 190 * max(.3, u), 440, 1, GOLD, 1, 18, 48)
     sparkles(t, 18, GOLD, .7)
 def s1(t):      # the offer online
     bedroom(bed_x=-900); g = Q.u(t, 1, 'bigger', .3, .1); desk(640, F, 420, laptop=True); person(400, F, 570, 'stand', look='friend', to='carry', u=.6 + .22 * math.sin(t * 9), mood=1); paperclip(1010, 400, 260, 1, .12 * math.sin(t * 4)); arrow(1190, 400, 1330, 400, 1, GOLD, 1, 16, 44); gift(1560, F, lerp(180, 420, g)) if g > 0 else text('?', 1530, 420, 260, GOLD, 1, outline=16)

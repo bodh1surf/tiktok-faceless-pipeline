@@ -57,8 +57,8 @@
    "gap": 0.3
   },
   {
-   "text": "The toy company offered a hundred dollar reward for one.",
-   "caps": "THE TOY COMPANY|OFFERED A HUNDRED|DOLLAR *REWARD* FOR|ONE.",
+   "text": "The toy company offered a hundred dollar savings bond for one.",
+   "caps": "THE TOY COMPANY|OFFERED A HUNDRED|DOLLAR SAVINGS|*BOND* FOR ONE.",
    "gap": 0.45
   },
   {

@@ -18,7 +18,7 @@ def s3(t):      # Galton adds them up
 def s4(t):      # the average
     office(); u = eio(seg(t, S(4), Q(4, 'pounds'))); person(400, F, 590, 'stand', look='galton', to='point', u=.8 + .1 * math.sin(t * 5), mood=1); guesscard(1160, 460, 900, f'{int(lerp(980, 1197, u)):,}', 1, .01 * math.sin(t * 3))
 def s5(t):      # the ox
-    fair(); u = eio(seg(t, S(5), Q(5, 'pounds'))); stage_glow(660, 520, 420, GOLD, .6 * (u >= 1)); ox(640, F, 720, 1, t); text(f'{int(lerp(1040, 1197, u)):,}', 1440, 400, 330, GOLD, 1, outline=20); text('POUNDS', 1440, 640, 170, WHITE, 1, outline=13)
+    fair(); u = eio(seg(t, S(5), Q(5, 'pounds'))); stage_glow(560, 520, 420, GOLD, .6 * (u >= 1)); ox(540, F, 640, 1, t); text(f'{int(lerp(1040, 1197, u)):,}', 1440, 400, 290, GOLD, 1, outline=20); text('POUNDS', 1440, 640, 170, WHITE, 1, outline=13)
 def s6(t):      # wrong alone, right together
     fair(); g = Q.u(t, 6, 'right', .3, .15); [person(210 + 215 * i, F, 540, 'cheer' if g > 0 else 'stand', look=CROWD[i % 6] if i < 6 else ('student', 'nurse')[i - 6], mood=1 if g > 0 else -1) for i in range(8)]; [cross(210 + 215 * i, 250, 60, 1, RED, 1 - g, 20) for i in range(8)] if g < 1 else None
 def s7(t):      # who do you trust

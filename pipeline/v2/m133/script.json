@@ -1,0 +1,67 @@
+{
+ "id": "m133",
+ "title": "A grandmother walked two thousand miles in sneakers",
+ "series": "It Really Happened",
+ "part": 14,
+ "series_tag": "IT REALLY HAPPENED 14",
+ "hooks": [
+  "A grandmother walked two thousand miles in sneakers.",
+  "She told her kids she was going for a walk.",
+  "Grandma Gatewood slept on piles of leaves.",
+  "The first woman to walk the whole trail alone.",
+  "She carried a shower curtain and a denim bag.",
+  "Sixty-seven, in sneakers, with eleven kids at home.",
+  "The grandmother who went for a walk.",
+  "Her first try ended in forty-eight hours.",
+  "Emma Gatewood's 146-day walk.",
+  "She told her children she was going for a walk."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "A grandmother walked two thousand miles in sneakers. Comment the longest walk you've ever taken. #story #hiking #itreallyhappened #grandma #fyp",
+ "facts": "Emma 'Grandma' Gatewood: aged 67, started at Mount Oglethorpe, Georgia, 3 May 1955 and finished at Mount Katahdin on 25 September 1955, 146 days, 2,168 miles; carried no tent or sleeping bag, a plastic shower curtain, canvas sneakers, a homemade denim sack; slept on leaves; told her grown children she was going for a walk; first attempt aged 66 ended after a few days (lost, warden advised going home); first person to hike the trail three times; raised 11 children. Sources: https://en.wikipedia.org/wiki/Emma_Gatewood ; https://appalachiantrailhistory.org/exhibits/show/hikers/gatewood (Converse high tops; Wikipedia says Keds: say 'sneakers'). Researcher to confirm.",
+ "lines": [
+  {
+   "text": "A grandmother walked two thousand miles in sneakers.",
+   "caps": "A GRANDMOTHER|WALKED TWO|*THOUSAND* MILES IN|SNEAKERS.",
+   "gap": 0.3,
+   "picture": "frame 0: a mountain trail, an older woman cyan YOU with a denim bag and sneakers, a giant counter 2,168 MILES, ? ring; pop 0.4 s counter, 1.2 s ring"
+  },
+  {
+   "text": "Emma Gatewood was sixty-seven. She had raised eleven children.",
+   "caps": "EMMA GATEWOOD WAS|SIXTY-SEVEN.|SHE HAD RAISED|*ELEVEN* CHILDREN.",
+   "gap": 0.3,
+   "picture": "a kitchen, a long table of kids, an older woman"
+  },
+  {
+   "text": "She packed a plastic shower curtain, a change of clothes, and a homemade denim bag.",
+   "caps": "SHE PACKED A|PLASTIC *SHOWER*|CURTAIN,|A CHANGE OF|CLOTHES,|AND A HOMEMADE|DENIM BAG.",
+   "gap": 0.3,
+   "picture": "a GIANT denim bag, a folded shower curtain"
+  },
+  {
+   "text": "No tent. No sleeping bag. She slept on piles of leaves.",
+   "caps": "NO TENT.|NO SLEEPING BAG.|SHE SLEPT ON PILES|OF *LEAVES*.",
+   "gap": 0.3,
+   "picture": "a woman asleep on a pile of leaves, stars"
+  },
+  {
+   "text": "It took her one hundred forty-six days to walk the whole Appalachian Trail.",
+   "caps": "IT TOOK HER ONE|*HUNDRED* FORTY-SIX|DAYS TO WALK THE|WHOLE APPALACHIAN|TRAIL.",
+   "gap": 0.3,
+   "picture": "a counter reaches 146, a mountain peak ahead"
+  },
+  {
+   "text": "She told her grown kids she was going for a walk.",
+   "caps": "SHE TOLD HER GROWN|KIDS SHE WAS GOING|FOR A *WALK*.",
+   "gap": 0.15,
+   "picture": "Emma waves from the door, kids waving back, a long trail behind her",
+   "punch": true
+  }
+ ]
+}

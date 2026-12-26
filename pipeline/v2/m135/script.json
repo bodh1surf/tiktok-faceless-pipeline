@@ -1,0 +1,73 @@
+{
+ "id": "m135",
+ "title": "The princess was a cobbler's daughter",
+ "series": "It Really Happened",
+ "part": 15,
+ "series_tag": "IT REALLY HAPPENED 15",
+ "hooks": [
+  "The princess was a cobbler's daughter.",
+  "The princess spoke a language nobody knew.",
+  "Nobody could understand Princess Caraboo.",
+  "A made-up princess fooled a whole town.",
+  "Princess Caraboo made up her own language.",
+  "The Princess of Javasu was from Devon.",
+  "She ended up selling leeches to a hospital.",
+  "A cobbler's daughter fooled the gentry.",
+  "The language Princess Caraboo made up.",
+  "A servant recognized the princess."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "The princess was a cobbler's daughter. Comment the biggest lie you almost believed. #story #hoax #itreallyhappened #history #fyp",
+ "facts": "Princess Caraboo (Mary Willcocks/Baker, cobbler's daughter from Witheridge, Devon): appeared in Almondsbury, Gloucestershire on 3 April 1817 speaking an invented language of imaginary and Romani words; claimed to be Princess of Javasu from an island in the Indian Ocean, captured by pirates; a Portuguese sailor 'translated'; recognised by Mrs Neale, who had employed her as a servant and heard her invent a nonsense language for children; left for Philadelphia on 28 June 1817; later sold leeches to the Bristol Infirmary. Sources: https://en.wikipedia.org/wiki/Princess_Caraboo ; https://hoaxes.org/archive/permalink/princess_caraboo . Researcher to confirm. Not American.",
+ "lines": [
+  {
+   "text": "The princess was a cobbler's daughter.",
+   "caps": "THE *PRINCESS* WAS A|COBBLER'S|DAUGHTER.",
+   "gap": 0.3,
+   "picture": "frame 0: a grand English hall, a young woman in a turban cyan YOU on a chair, a giant crown with a shoe on it, ? ring; pop 0.4 s crown, 1.2 s ring"
+  },
+  {
+   "text": "A young woman turned up in an English village speaking no English.",
+   "caps": "A YOUNG WOMAN|TURNED UP IN AN|ENGLISH *VILLAGE*|SPEAKING NO|ENGLISH.",
+   "gap": 0.3,
+   "picture": "a village lane, a woman at a cottage door, speech bubbles of gibberish"
+  },
+  {
+   "text": "She said she was Princess Caraboo, from an island called Javasu.",
+   "caps": "SHE SAID SHE WAS|PRINCESS CARABOO,|FROM AN ISLAND|CALLED *JAVASU*.",
+   "gap": 0.3,
+   "picture": "a map with a made-up island, a turban"
+  },
+  {
+   "text": "A sailor said he understood her. Rich families invited her to stay.",
+   "caps": "A *SAILOR* SAID HE|UNDERSTOOD HER.|RICH FAMILIES|INVITED HER TO|STAY.",
+   "gap": 0.3,
+   "picture": "a sailor translating, a family bowing"
+  },
+  {
+   "text": "Then a woman who once employed her recognized the picture in the newspaper.",
+   "caps": "THEN A WOMAN WHO|ONCE EMPLOYED HER|*RECOGNIZED* THE|PICTURE IN THE|NEWSPAPER.",
+   "gap": 0.3,
+   "picture": "a newspaper drawing, a woman gasping"
+  },
+  {
+   "text": "She was Mary, a cobbler's daughter from Devon, who had invented the whole language.",
+   "caps": "SHE WAS MARY,|A COBBLER'S|DAUGHTER FROM|DEVON,|WHO HAD *INVENTED*|THE WHOLE|LANGUAGE.",
+   "gap": 0.55,
+   "picture": "the crown flips into a shoe, a gold glow",
+   "punch": true
+  },
+  {
+   "text": "Years later, she sold leeches to a hospital.",
+   "caps": "YEARS LATER,|SHE SOLD *LEECHES*|TO A HOSPITAL.",
+   "gap": 0.15,
+   "picture": "a jar of leeches on a hospital table"
+  }
+ ]
+}

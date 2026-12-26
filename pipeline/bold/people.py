@@ -85,6 +85,14 @@ LOOKS = {
  'planthand':((.72, .52, .36), (.40, .36, .30), (.10, .08, .08), 'short', (.50, .34, .25)),
  'planter':((.88, .84, .72), (.72, .66, .52), (.80, .72, .48), 'hat'),
  'james':  ((.30, .36, .44), (.22, .24, .32), (.12, .13, .18), 'beanie', (.54, .37, .27)),
+ 'rocker': ((.12, .11, .14), (.16, .15, .20), (.10, .09, .11), 'long'),
+ 'actor':  ((.86, .84, .80), (.22, .24, .34), (.36, .24, .16), 'short'),
+ 'doctor': ((.93, .95, .97), (.34, .42, .50), (.52, .34, .18), 'short'),
+ 'payeng': ((.92, .90, .84), (.40, .46, .40), (.12, .10, .10), 'short', (.60, .42, .30)),
+ 'forester':((.44, .48, .30), (.38, .36, .26), (.34, .38, .22), 'cap', (.64, .45, .33)),
+ 'galton': ((.22, .24, .32), (.22, .24, .32), (.70, .68, .64), 'sides'),
+ 'tunaking':((.94, .94, .92), (.22, .28, .44), (.94, .94, .92), 'toque'),
+ 'harry':  ((.46, .54, .44), (.36, .34, .32), (.86, .86, .86), 'sides'),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -518,6 +526,56 @@ def arena(a=1.0):
     y0 = TOP - 40; frect(-40, y0, W + 80, FLOOR - y0, 0, (.10, .13, .20), a); [ln(W * .5, y0 - 330, -100 + 212 * i, FLOOR - 330, (.26, .31, .40), a, 7) for i in range(11)]
     for r in range(6): [circle(20 + 47 * i + 22 * (r % 2), FLOOR - 320 + 42 * r + 4 * math.sin(P.t * 6 + i * 2 + r), 15, ((.80, .42, .36), (.40, .56, .76), (.88, .74, .42), (.56, .66, .56))[(i * 3 + r) % 4], a * .55) for i in range(42)]
     frect(-40, FLOOR - 76, W + 80, 76, 0, (.18, .24, .34), a); frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.16, .36, .22), a); return FLOOR
+@place
+def sandbar(a=1.0, grow=0.0):
+    """wide river and a bare sandbar; grow 0-1 fills it with bamboo and trees."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .24, .34, .46); g.add_color_stop_rgb(1, .86, .72, .52); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); circle(W * .78, y0 + 120, 54, (1, .90, .66), a)
+    frect(-40, FLOOR - 120, W + 80, 120, 0, (.34, .48, .56), a); [ln((i * 197 + 50 * math.sin(P.t * 1.2 + i)) % W, FLOOR - 108 + 13 * (i % 7), (i * 197 + 50 * math.sin(P.t * 1.2 + i)) % W + 80, FLOOR - 108 + 13 * (i % 7), (.76, .82, .82), a * .5, 4) for i in range(18)]
+    frect(-40, FLOOR - 34, W + 80, H - FLOOR + 74, 0, tuple(lerp(p, q, grow) for p, q in zip((.74, .62, .42), (.24, .30, .16))), a)
+    n = int(44 * grow + .5)
+    for i in range(n):
+        r = random.Random(i * 7 + 3); k = min(1, 44 * grow - i); x = r.uniform(-20, W + 20); h = r.uniform(230, 400) * k; sw = 5 * math.sin(P.t * 1.4 + i)
+        if i % 3 == 0: [ln(x + 13 * j, FLOOR - 20, x + 13 * j + sw * 2, FLOOR - 20 - h * (.8 + .1 * j), (.40, .54, .26), a, 9) for j in range(3)]; [ln(x + 13 * j + sw * q, FLOOR - 20 - h * q, x + 13 * j + 34 * (1 if j % 2 else -1) + sw, FLOOR - 34 - h * q, (.36, .56, .28), a, 8) for j in range(3) for q in (.45, .65, .8)]
+        else: ln(x, FLOOR - 20, x + sw * .5, FLOOR - h * .6, (.28, .20, .14), a, 16); [circle(x + dx * h + sw, FLOOR - h * dy, h * rr, ((.18, .38, .20), (.22, .44, .22), (.16, .34, .20))[i % 3], a) for dx, dy, rr in ((0, .82, .22), (-.16, .66, .17), (.16, .68, .18))]
+    return FLOOR
+@place
+def sky(a=1.0, alt=0.0):
+    """open sky; alt 0 = just over the roofs, 1 = above the clouds."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0 - 120, 0, H); [g.add_color_stop_rgb(o, *[lerp(p, q, alt) for p, q in zip(k1, k2)]) for o, k1, k2 in ((0, (.20, .36, .58), (.05, .11, .28)), (1, (.62, .74, .80), (.34, .52, .74)))]; c.rectangle(-40, y0, W + 80, H - y0 + 40); c.set_source(g); c.fill(); gy = lerp(FLOOR - 30, H + 700, alt)
+    for i in range(16): bw = 100 + 30 * (i % 3); frect(i * 130 - 40, gy, bw, 400, 4, ((.44, .42, .44), (.52, .46, .42), (.38, .40, .46))[i % 3], a); poly([(i * 130 - 54, gy), (i * 130 - 40 + bw / 2, gy - 60), (i * 130 - 26 + bw, gy)], (.46, .26, .22), a, 0, (.46, .26, .22))
+    for i in range(7): qx = (i * 410 + 40 * P.t) % (W + 600) - 300; qy = y0 + 90 + (i * 197 % 560) + 260 * alt * (1 if i % 2 else 0); [oval_(qx + dx, qy + dy, rw, rh, (.95, .96, .98), a * .55) for dx, dy, rw, rh in ((0, 0, 150, 34), (60, -26, 80, 32), (-70, -14, 76, 28))]
+    return FLOOR
+@place
+def fair(a=1.0):
+    """country fair: green field, striped tents, bunting."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .24, .40, .54); g.add_color_stop_rgb(1, .74, .74, .60); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); oval_(W * .3, FLOOR + 30, 900, 190, (.30, .42, .26), a); oval_(W * .85, FLOOR + 30, 800, 230, (.26, .38, .24), a)
+    for x, w, k in ((W * .10, 340, (.76, .28, .26)), (W * .90, 380, (.26, .42, .62))): [poly([(x - w / 2 + w * i / 8, FLOOR - 170), (x - w / 2 + w * (i + 1) / 8, FLOOR - 170), (x, FLOOR - 330)], k, a, 0, k if i % 2 else (.92, .90, .84)) for i in range(8)]; [frect(x - w * .46 + w * .92 * i / 8, FLOOR - 172, w * .92 / 8 + 1, 172, 0, tuple(v * .86 for v in (k if i % 2 else (.92, .90, .84))), a) for i in range(8)]; ln(x, FLOOR - 330, x, FLOOR - 390, (.5, .4, .3), a, 6)
+    for i in range(24): x = i * 84; y = y0 + 34 + 26 * math.sin(i * .55) + 5 * math.sin(P.t * 3 + i); poly([(x, y), (x + 56, y + 4), (x + 28, y + 54)], RED, a, 0, ((.86, .34, .30), (.94, .78, .34), (.34, .56, .72))[i % 3])
+    frect(-40, FLOOR - 8, W + 80, H - FLOOR + 48, 0, (.26, .38, .20), a); return FLOOR
+@place
+def fishmarket(a=1.0):
+    """wholesale fish hall: hanging lamps, rows of pale tuna on pallets, wet floor."""
+    if P.glow: return FLOOR
+    _wall((.09, .12, .15), a); [(ln(x, TOP - 40, x, TOP + 30, EDGE, a, 5), poly([(x - 46, TOP + 60), (x + 46, TOP + 60), (x + 20, TOP + 26), (x - 20, TOP + 26)], EDGE, a, 0, (.34, .40, .46)), lampglow(x, TOP + 90, 240, a * .8, (.80, .92, 1))) for x in range(160, W, 400)]
+    for r in range(2): [(oval_(120 + 270 * i + 130 * r, FLOOR - 190 + 56 * r, 104, 26, (.44, .52, .58), a), oval_(120 + 270 * i + 130 * r, FLOOR - 198 + 56 * r, 90, 12, (.62, .70, .74), a)) for i in range(8)]
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.10, .14, .17), a); [ln(90 + 230 * i, FLOOR + 50 + 26 * (i % 3), 210 + 230 * i, FLOOR + 50 + 26 * (i % 3), (.26, .34, .40), a, 6) for i in range(9)]; return FLOOR
+@place
+def millstreet(a=1.0, split=0.0):
+    """old English mill street, brick terraces both sides, chimney; split 0-1 lights the left row blue and the right row gold."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .16, .19, .26); g.add_color_stop_rgb(1, .46, .44, .44); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); frect(W * .5 - 34, FLOOR - 420, 68, 420, 4, (.30, .24, .24), a); [circle(W * .5 + 30 + 120 * q, FLOOR - 440 - 60 * q, 30 + 60 * q, (.44, .44, .46), a * .5 * (1 - q)) for q in ((P.t * .2 + i / 5) % 1 for i in range(5))]
+    for s, tint in ((-1, (.36, .54, .86)), (1, (.96, .74, .34))):
+        for i in range(4):
+            x = W * .5 + s * (250 + 215 * i) - 105; h = 250 + 26 * i; br = tuple(lerp(v, w_ * .55, .45 * split) for v, w_ in zip((.42, .24, .20), tint)); frect(x, FLOOR - h, 212, h, 0, br, a); poly([(x - 8, FLOOR - h), (x + 220, FLOOR - h), (x + 196, FLOOR - h - 58), (x + 16, FLOOR - h - 58)], br, a, 0, (.22, .22, .27)); frect(x + 150, FLOOR - h - 96, 34, 60, 2, (.36, .22, .19), a)
+            wc = tuple(lerp(v, w_, split) for v, w_ in zip((.80, .66, .40), tint)); [frect(x + dx, FLOOR - h + dy, 54, 58, 3, wc, a * (.95 if (i + dx) % 2 else .75)) for dx in (26, 126) for dy in (30,)]; frect(x + 126, FLOOR - 118, 54, 62, 3, wc, a); frect(x + 28, FLOOR - 128, 56, 128, 3, (.16, .18, .22), a)
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.17, .17, .19), a); return FLOOR
 @place
 def mall(a=1.0):
     """bright shopping mall: two floors of lit shops, an escalator, a fountain light, shiny floor."""

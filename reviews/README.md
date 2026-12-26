@@ -238,3 +238,7 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m115 ranger | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m115.md |
 | m117 super-soaker | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m117.md |
 | m84 commute-six-weeks | 2 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m84-r2.md |
+| m119 eddie-eagle | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m119.md |
+| m121 eric-eel | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m121.md |
+| m123 fake-captain | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m123.md |
+| m125 eiffel-sold | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m125.md |

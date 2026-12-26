@@ -15,6 +15,12 @@ def heads(x, y, w, face, you=True, wave=0.0, t=0.0, a=1.0):
     if wave:
         px = x - face * .17 * w; circle(px, dy, r * .95, (.92, .78, .62), a)
         ln(px, dy + r, px + face * .03 * w * math.sin(t * 8), y - .55 * w, (.92, .78, .62), a, w * .022)
+def ride(x, y, w, face, t, wave=1):
+    """open-top car: full viewer figure at the wheel and a passenger beside."""
+    P.c.save(); P.c.rectangle(0, 0, W, y - .22 * w); P.c.clip()
+    person(x + face * .10 * w, y + .0 * w, w * .78, 'sit', 'you', face=face)
+    if wave: person(x - face * .17 * w, y + .0 * w, w * .70, 'stand', look='friend', face=face, to='cheer', u=.5 + .5 * math.sin(t * 6))
+    P.c.restore()
 def jam(x, y, w, col, you=False, t=0.0, wave=0.0):
     car2(x, y, w, col); heads(x, y, w, 1, you, wave, t)
 CARS = [(.78, .34, .30), (.30, .52, .78), (.55, .60, .32), (.62, .44, .70)]
@@ -24,15 +30,15 @@ def s0(t):
     k, a = pop(t, .3)
     with at(960, 440, k): text('5.75 WEEKS', 960, 440, 190, GOLD, a, outline=14)
 def s1(t):
-    road(t); jam(560, F + 30, 700, CARS[1], True, t, 1); u = Q.u(t, 1, 'twenty', .6)
+    road(t); car2(560, F + 30, 700, CARS[1]); ride(560, F + 30, 700, 1, t); u = Q.u(t, 1, 'twenty', .6)
     clock(520, 330 + 0, 80, 6.28 * seg(t, S(1) + .3, S(1) + 4.0), 1, WHITE, 1.0) if False else None
     with at(1450, 430, 1): clock(1450, 430, 120, 6.28 * seg(t, S(1) + .3, S(1) + 4.0), 1, WHITE, 1.0)
     text('28 MIN', 1450, 680, 150, GOLD, u, outline=12)
 def s2(t):
     road(t, .6); p = seg(t, S(2) + .2, S(2) + 3.0); face = 1 if p < .5 else -1
     building(1620, F, 300, 6, 1, name='WORK'); x = lerp(500, 1300, eio(min(1, p * 2))) if p < .5 else lerp(1300, 500, eio((p - .5) * 2))
-    car2(x, F + 30, 660, face=face, roll=t * 9); heads(x, F + 30, 660, face, True, 0, t); k, a = Q.pop(t, 2, 'fifty')
-    with at(960, 400, k): text('55 MIN A DAY', 960, 400, 150, GOLD, a, outline=12)
+    car2(x, F + 30, 560, face=face, roll=t * 9); ride(x, F + 30, 560, face, t, 0); k, a = Q.pop(t, 2, 'fifty')
+    with at(800, 360, k): text('55 MIN A DAY', 800, 360, 120, GOLD, a, outline=12)
 def s3(t):
     road(t, .4); n = int(1 + 8 * seg(t, S(3) + .3, Q(3, 'thirty') + .3))
     for i in range(min(n, 8)):
@@ -45,14 +51,14 @@ def s4(t):
     k, a = Q.pop(t, 4, 'six'); text('230 H', 1300, 420, 150, WHITE, 1, outline=8); text('/ 40 = 5.75', 1300, 550, 130, GOLD, a, outline=10)
     person(480, F, 520, 'stand', 'you', to='point', u=eo(seg(t, S(4) + .3, S(4) + .9)))
 def s5(t):
-    road(t, .0); car2(640, F + 30, 720); heads(640, F + 30, 720, 1, True)
+    road(t, .0); car2(640, F + 30, 720); ride(640, F + 30, 720, 1, 0, 0)
     ln(1300, F, 1300, 400, WHITE, 1, 20); box(1300, 520, 200, 300, WHITE, 1, 10, (.80, .25, .22), 18); box(1300, 470, 130, 90, WHITE, 1, 6, (.12, .16, .20), 8)
     for i in range(6):
         q = (t * .7 + i / 6) % 1; x = lerp(1180, 760, q); y = 540 - 200 * math.sin(q * math.pi) * .6 + 200 * q; cal_page(x, y, 110, math.sin(q * math.pi), q * 5)
 def s6(t):
     road(t, .5); u = Q.u(t, 6, 'home', .8); building(1500, F, 280, 5, 1, name='WORK'); k, a = pop(t, Q(6, 'home') - .1)
     frect(480, F - 380, 360, 380, 8, (.78, .60, .44), a); poly([(440, F - 380), (660, F - 520), (880, F - 380)], WHITE, a, 8, (.62, .28, .24), True)
-    xx = 1000 + 200 * (1 - u); car2(xx, F + 30, 440, roll=t * 9); heads(xx, F + 30, 440, 1, True); text('1 DAY', 1000, 330, 100, GOLD, a, outline=9)
+    xx = 1000 + 200 * (1 - u); car2(xx, F + 30, 440, roll=t * 9); ride(xx, F + 30, 440, 1, t, 0); text('1 DAY', 1130, 330, 100, GOLD, a, outline=9)
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

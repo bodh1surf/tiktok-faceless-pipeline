@@ -49,7 +49,7 @@ def s6(t):
     k, a = Q.pop(t, 6, 'afternoon'); tick(960, 430, 200 * k, 1, ACC, a, 60)
 def s7(t):
     livingroom(night=.8); stage_glow(960, F - 300, 680, GOLD, .5); k, a = Q.pop(t, 7, 'kind')
-    with at(960, F - 300, k): pencil(960, F - 200, 640, a, -1.3)
+    with at(960, F - 300, k): pencil(960, F - 260, 600, a, -1.3)
     person(430, F, 430, 'stand', look='boss'); person(1490, F, 430, 'stand', look='woman', face=-1)
 def _w(f):
     def g(t):

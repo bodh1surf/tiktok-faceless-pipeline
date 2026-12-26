@@ -42,7 +42,7 @@ def check_glyphs(s):
         if not _GLYPH_OK[ch]: raise ValueError(f'no glyph for {ch!r} (U+{ord(ch):04X}) in the font: draw it as a shape')
 def fit(s, max_w, size, f='Anton'):
     """largest size <= size at which s fits max_w."""
-    w = tw(s, size, f); return size if w <= max_w else size * max_w / w
+    w = tw(s, size, f); return size if w <= max_w or w < 1 else size * max(max_w, 1) / w
 def boxed(s, x, y, w, h, size=90, col=WHITE, a=1.0, pad=30, **kw):
     """box with text that always fits inside it."""
     box(x, y, w, h, kw.pop('edge', WHITE), a, **kw); text(s, x, y, fit(s, w - 2 * pad, min(size, h * .72)), col, a)

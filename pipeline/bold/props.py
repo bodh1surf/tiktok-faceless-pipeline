@@ -541,3 +541,7 @@ def telegram(x, y, w, a=1.0, rot=0.0, lines=('SEND', '$50')):
     h = w * .80
     with at(x, y, 1, rot): frect(x - w * .5, y - h * .5, w, h, 4, (.96, .84, .50), a); frect(x - w * .5, y - h * .5, w, h * .20, 4, (.22, .24, .28), a); text('TELEGRAM', x, y - h * .40, fit('TELEGRAM', w * .8, h * .16), (.96, .84, .50), a); [text(q, x, y - h * .10 + h * .34 * i, fit(q, w * .84, h * .34), INK if i == 0 else RED, a) for i, q in enumerate(lines)]
 
+def inhand(p, w=42, a=1.0):
+    """a phone in the raised hand: inhand(person(..., to='phone'))."""
+    if not p or a <= .02: return
+    x, y = p[0]; frect(x - w * .5, y - w * 1.25, w, w * 1.8, 7, (.80, .82, .86), a); frect(x - w * .38, y - w * 1.13, w * .76, w * 1.5, 4, (.22, .52, .66), a)

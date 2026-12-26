@@ -16,6 +16,12 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (97, "m91-shocked-themselves", "m91.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ALONE FOR 15 MINUTES", ["12 OF 18."], "PRESSED THE SHOCK BUTTON"),
  (98, "m93-framed-the-c", "m93.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HER WORST GRADE", ["FRAMED."], "THEN HER PROFESSOR SAW IT"),
  (99, "m95-one-parking-lot", "m95.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "DAD NEVER RAISED HIS VOICE", ["AGAIN."], "52 SUNDAYS IN ONE LOT"),
+ (100, "m99-fished-forty-years", "m99.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CAUGHT NOTHING FOR", ["40 YEARS."], "THEN THEO CHECKED THE HOOK"),
+ (101, "m101-traded-dads-sandwich", "m101.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE NEVER ATE ONE", ["TRADED."], "DAD KNEW THE WHOLE TIME"),
+ (102, "m103-city-bus-to-florida", "m103.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE TURNED LEFT, NOT RIGHT", ["1,300 MILES."], "IN A NEW YORK CITY BUS"),
+ (103, "m97-fine-doubled-lateness", "m97.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THEY ADDED A FINE", ["TWICE AS LATE."], "THE FINE MADE IT WORSE"),
+ (104, "m105-janitor-graduated", "m105.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE MOPPED IT FOR 19 YEARS", ["GRADUATED."], "FROM THE SCHOOL HE CLEANED"),
+ (105, "m107-eleven-birthdays", "m107.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE TEXTED A STRANGER", ["11 YEARS."], "HE NEVER SAID WRONG NUMBER"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

@@ -34,6 +34,6 @@ def s5(t):      # his son sits down
 def s6(t):      # the same order, set down again
     diner(nx=1000); seat(470, 'man', mood=1); y = six(980, 800); p = Q.u(t, 6, 'eggs', .5, .3); person(1590, F, 590, 'stand', look='waitress', face=-1, to='carry', u=.95, mood=1); eggs(lerp(1400, 800, p), lerp(F - 290, y, p), 320, 1, t); k, a = Q.pop(t, 6, 'black'); stage_glow(1060, y - 60, 260, GOLD, .5 * a); mug(1080, y, 155 * k, a, (.86, .38, .36), t=t)
 def s7(t):      # a postcard from Walt on the table, both of them smile
-    diner(nx=950); w = abs(math.sin(t * 5)); seat(400, 'man', mood=1, to='cheer', u=.25 + .2 * w); person(1500, F, 590, 'stand', look='waitress', face=-1, mood=1, to='cheer', u=.2 + .3 * w); y = six(950, 760); stage_glow(900, y - 130, 380, GOLD, .6); eggs(740, y, 250, 1, t); postcard(985, y - 95, 270, 1, .03 * math.sin(t * 3), 'HI MARLA!')
+    diner(nx=950); w = abs(math.sin(t * 5)); seat(400, 'man', mood=1, to='cheer', u=.25 + .2 * w); person(1500, F, 590, 'stand', look='waitress', face=-1, mood=1, to='cheer', u=.2 + .3 * w); y = six(950, 760); stage_glow(900, y - 130, 380, GOLD, .6); eggs(700, y, 230, 1, t); postcard(1000, y - 122, 345, 1, .03 * math.sin(t * 3), 'HI MARLA!')
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): diner(nx=2500); y = table(560, F, 760, 190); stage_glow(440, y - 80, 320, GOLD, .5); cupdown(400, y, 270); box(800, y - 100, 150, 160, GOLD, 1, 8, (.10, .10, .12), 10); text('6', 800, y - 100, 140, GOLD, 1)

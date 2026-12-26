@@ -395,9 +395,10 @@ def jungle(a=1.0, dusk=.4):
     if P.glow: return FLOOR
     g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .05, .11, .12); g.add_color_stop_rgb(1, .20, .34, .24); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); lampglow(W * .62, TOP + 90, 420, a * .8, (.86, .92, .60))
     for i in range(12): r = random.Random(i + 5); x = W * (i + .5) / 12 + r.uniform(-40, 40); w = r.uniform(26, 58); frect(x, y0, w, FLOOR - y0, 0, (.10, .15, .12) if i % 2 else (.13, .19, .14), a)
-    for i in range(6): x = W * (i + .7) / 6.4; c.new_path(); c.move_to(x, y0); c.curve_to(x + 30, y0 + 90, x + 120, y0 + 130 + 12 * math.sin(P.t * 1.5 + i), x + 170, y0); rgba((.16, .32, .18), a); c.set_line_width(9); c.stroke()
+    for i in range(6): x = W * (i + .7) / 6.4; c.new_path(); c.move_to(x, y0); c.curve_to(x + 30, y0 + 90, x + 120, y0 + 130 + 34 * math.sin(P.t * 2.1 + i), x + 170, y0); rgba((.16, .32, .18), a); c.set_line_width(9); c.stroke()
+    for i in range(16): r = random.Random(i + 70); circle((r.random() * W + 60 * math.sin(P.t * 1.1 + i)) % W, y0 + 60 + r.random() * 380 + 26 * math.sin(P.t * 1.7 + i * 2), 5, (.96, .92, .50), a * (.35 + .6 * abs(math.sin(P.t * 2.6 + i))))
     def leaf(x, y, L, d, col):
-        q = math.radians(d + 3.5 * math.sin(P.t * 1.7 + x * .01)); ex, ey = x + math.cos(q) * L, y + math.sin(q) * L; nx, ny = -math.sin(q) * L * .20, math.cos(q) * L * .20; mx, my = (x + ex) / 2, (y + ey) / 2
+        q = math.radians(d + 8 * math.sin(P.t * 2.2 + x * .01)); ex, ey = x + math.cos(q) * L, y + math.sin(q) * L; nx, ny = -math.sin(q) * L * .20, math.cos(q) * L * .20; mx, my = (x + ex) / 2, (y + ey) / 2
         c.new_path(); c.move_to(x, y); c.curve_to(mx + nx, my + ny, mx + nx, my + ny, ex, ey); c.curve_to(mx - nx, my - ny, mx - nx, my - ny, x, y); rgba(col, a); c.fill(); ln(x, y, ex, ey, shade_(col, 1.3), a, 4)
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.08, .12, .08), a)
     for i in range(16): r = random.Random(i + 40); leaf(r.random() * W, FLOOR + 6, r.uniform(50, 110), -90 + r.uniform(-50, 50), (.14, .28, .16))
@@ -414,7 +415,9 @@ def storm(a=1.0, flash=0.0):
     for i in range(15):
         r = random.Random(i + 9); x = W * (i + .5) / 15 + r.uniform(-30, 30); h = r.uniform(90, 170)
         for k in range(3): poly([(x - h * (.30 - .06 * k), FLOOR - h * .26 * k), (x, FLOOR - h * (.52 + .24 * k)), (x + h * (.30 - .06 * k), FLOOR - h * .26 * k)], (.08, .16, .13), a, 0, (.08, .16, .13))
-    for i in range(9): x = W * i / 8 + 26 * math.sin(P.t * .8 + i); circle(x, y0 + 14, 92 + 22 * (i % 3), (.13 + .3 * flash, .14 + .3 * flash, .18 + .3 * flash), a)
+    for row, (dy, k) in enumerate(((66, .8), (10, 1.0))):
+        for i in range(16): x = W * i / 15 + 26 * math.sin(P.t * .8 + row * 2); circle(x, y0 + dy + 10 * (i * 7 % 3), 84 + 16 * (i * 5 % 3), tuple((v + .3 * flash) * k for v in (.15, .16, .21)), a)
+    frect(-40, y0 - 60, W + 80, 90, 0, tuple(v + .3 * flash for v in (.15, .16, .21)), a)
     for i in range(46): r = random.Random(i); q = (P.t * 1.5 + r.random()) % 1; x = r.random() * (W + 80); yy = lerp(y0 + 60, FLOOR, q); ln(x, yy, x - 9, yy + 34, (.62, .70, .82), a * .45, 3)
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.10, .14, .11), a); return FLOOR
 @place

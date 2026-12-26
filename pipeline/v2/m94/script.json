@@ -1,0 +1,79 @@
+{
+ "id": "m94",
+ "title": "One hotel sentence beat the environment",
+ "series": "What People Really Do",
+ "part": 6,
+ "series_tag": "WHAT PEOPLE REALLY DO 6",
+ "hooks": [
+  "One sentence got hotel guests to reuse towels.",
+  "The hotel card that changed forty-nine percent of guests.",
+  "Thirty-seven percent versus forty-nine.",
+  "People follow people like them.",
+  "Most guests in this room reused their towels.",
+  "The towel card that beat the environment.",
+  "What worked on hotel guests wasn't saving the planet.",
+  "One line moved twelve more guests in every hundred.",
+  "Show what everyone else does.",
+  "Rules didn't work. Other guests did."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "One hotel card changed what guests did. Comment the last sign that actually worked on you. #psychology #study #behavior #mindset #fyp",
+ "facts": "Goldstein, Cialdini & Griskevicius (2008), 'A room with a viewpoint', Journal of Consumer Research 35(3): 472-482. Experiment 2: standard environmental card 37.2% reused towels; card saying most guests in this room reused towels 49.3%. Via PMC4118982. Say 'hotel card'.",
+ "lines": [
+  {
+   "text": "One sentence got hotel guests to reuse towels.",
+   "caps": "ONE *SENTENCE* GOT|HOTEL GUESTS TO|REUSE TOWELS.",
+   "gap": 0.3,
+   "picture": "frame 0: a hotel bathroom, a card on a towel rack, giant 49% counter ticking up beside 37%, ? ring; pop 0.4 s card, 1.2 s counter"
+  },
+  {
+   "text": "Researchers left cards in hotel bathrooms. Two different messages.",
+   "caps": "RESEARCHERS LEFT|*CARDS* IN HOTEL|BATHROOMS.|TWO DIFFERENT|MESSAGES.",
+   "gap": 0.3,
+   "picture": "two cards slide onto the rack, A and B"
+  },
+  {
+   "text": "One asked guests to help save the environment. Thirty-seven percent reused their towels.",
+   "caps": "ONE ASKED GUESTS|TO HELP SAVE THE|ENVIRONMENT.|*THIRTY-SEVEN*|PERCENT REUSED|THEIR TOWELS.",
+   "gap": 0.3,
+   "picture": "card A, a leaf icon, bar fills to 37%"
+  },
+  {
+   "text": "The other said, most guests in this room reused their towels.",
+   "caps": "THE OTHER SAID,|MOST GUESTS IN|THIS *ROOM* REUSED|THEIR TOWELS.",
+   "gap": 0.3,
+   "picture": "card B, a hotel room door number, bar fills"
+  },
+  {
+   "text": "Forty-nine percent did.",
+   "caps": "*FORTY-NINE* PERCENT|DID.",
+   "gap": 0.3,
+   "picture": "the bar passes 37% and stops at 49%, gold glow"
+  },
+  {
+   "text": "Same towels, same hotel, same guests. Only the sentence changed.",
+   "caps": "SAME TOWELS,|SAME HOTEL,|SAME GUESTS.|ONLY THE *SENTENCE*|CHANGED.",
+   "gap": 0.3,
+   "picture": "two identical towel racks, one card swapped"
+  },
+  {
+   "text": "People don't follow rules. They follow people like them.",
+   "caps": "PEOPLE DON'T|*FOLLOW* RULES.|THEY *FOLLOW* PEOPLE|LIKE THEM.",
+   "gap": 0.55,
+   "picture": "a crowd of figures all hanging towels, one copies them",
+   "punch": true
+  },
+  {
+   "text": "Show what others do.",
+   "caps": "SHOW WHAT *OTHERS*|DO.",
+   "gap": 0.15,
+   "picture": "a giant towel hangs on the rack, a tick"
+  }
+ ]
+}

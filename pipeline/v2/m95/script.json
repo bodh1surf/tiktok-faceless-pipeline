@@ -1,0 +1,73 @@
+{
+ "id": "m95",
+ "title": "He taught her to drive in one parking lot for a year",
+ "series": "People You Know",
+ "part": 7,
+ "series_tag": "PEOPLE YOU KNOW 7",
+ "hooks": [
+  "He taught her to drive in one lot.",
+  "Fifty-two Sundays, one empty parking lot, one word: again.",
+  "He never raised his voice. He just said, again.",
+  "Her dad was the scared one on test day.",
+  "The year in the parking lot taught her more than driving.",
+  "A parking lot, a dad, and fifty-two Sundays.",
+  "Teaching someone is learning how to let go.",
+  "Every Sunday at six, same cones, same lines.",
+  "He gripped the door handle and said nothing.",
+  "She passed. He was the one shaking."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "He taught her to drive in one lot. Comment who taught you something patiently. #story #family #dad #patience #fyp",
+ "facts": "Invented story, third person; no statistics.",
+ "lines": [
+  {
+   "text": "He taught her to drive in one lot.",
+   "caps": "HE TAUGHT HER TO|DRIVE IN ONE *LOT*.",
+   "gap": 0.3,
+   "picture": "frame 0: an empty lot at dusk, a car, a GIANT orange cone, a father and daughter, giant 52 SUNDAYS, ? ring; pop 0.4 s cone, 1.2 s ring"
+  },
+  {
+   "text": "Every Sunday at six, Mia's dad drove her to an empty lot behind a closed store.",
+   "caps": "EVERY *SUNDAY* AT|SIX,|MIA'S DAD DROVE|HER TO AN EMPTY|LOT BEHIND A|CLOSED STORE.",
+   "gap": 0.3,
+   "picture": "a calendar of Sundays, the car pulls into the lot"
+  },
+  {
+   "text": "Fifty-two Sundays. Same cones, same painted lines.",
+   "caps": "*FIFTY-TWO* SUNDAYS.|SAME CONES,|SAME PAINTED|LINES.",
+   "gap": 0.3,
+   "picture": "counter ticks up to 52, the cones in a row"
+  },
+  {
+   "text": "He never raised his voice. When she hit a cone, he said, again.",
+   "caps": "HE NEVER RAISED|HIS VOICE.|WHEN SHE HIT A|CONE,|HE SAID, *AGAIN*.",
+   "gap": 0.3,
+   "picture": "a cone flies, a giant AGAIN in the dad's speech bubble"
+  },
+  {
+   "text": "Then came test day. She passed, and ran to the car with her license.",
+   "caps": "THEN CAME TEST|DAY.|SHE *PASSED*,|AND RAN TO THE CAR|WITH HER LICENSE.",
+   "gap": 0.3,
+   "picture": "Mia waves a GIANT license, the dad stands by the car"
+  },
+  {
+   "text": "He got into the passenger seat and gripped the handle. He was the scared one.",
+   "caps": "HE GOT INTO THE|PASSENGER SEAT AND|GRIPPED THE|HANDLE.|HE WAS THE *SCARED*|ONE.",
+   "gap": 0.3,
+   "picture": "the dad's knuckles white on the door handle, Mia grins at the wheel"
+  },
+  {
+   "text": "Teaching someone is learning how to let go.",
+   "caps": "TEACHING SOMEONE|IS LEARNING HOW TO|*LET* GO.",
+   "gap": 0.15,
+   "picture": "the dad's hand opens and the car pulls away, gold glow",
+   "punch": true
+  }
+ ]
+}

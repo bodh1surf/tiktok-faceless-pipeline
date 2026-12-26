@@ -1,0 +1,79 @@
+{
+ "id": "m96",
+ "title": "One weekly meeting costs five work weeks",
+ "series": "The Real Price",
+ "part": 4,
+ "series_tag": "THE REAL PRICE 4",
+ "hooks": [
+  "One weekly meeting costs five work weeks.",
+  "Eight people, thirty minutes, every week.",
+  "A status meeting costs two hundred eight hours.",
+  "Meetings are a salary you pay in silence.",
+  "The meeting nobody needs costs five weeks.",
+  "Every meeting spends a salary.",
+  "Two hundred eight hours of nothing decided.",
+  "Cancel one meeting this week.",
+  "Half an hour times eight people times fifty-two.",
+  "The meeting costs more than the project."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "One weekly meeting costs five work weeks. Comment how many meetings you'd cancel. #realprice #work #meetings #productivity #fyp",
+ "facts": "Computed, assumption stated in the voice: 8 people x 0.5 h x 52 weeks = 208 hours; 208 / 40 = 5.2 forty-hour work weeks. Illustrative.",
+ "lines": [
+  {
+   "text": "One weekly meeting costs five work weeks.",
+   "caps": "ONE WEEKLY MEETING|COSTS *FIVE* WORK|WEEKS.",
+   "gap": 0.3,
+   "picture": "frame 0: a meeting room table, eight figures, a giant counter 208 H ticking up, ? ring; pop 0.4 s counter, 1.2 s ring"
+  },
+  {
+   "text": "Say eight people sit in a room every Monday for thirty minutes.",
+   "caps": "SAY *EIGHT* PEOPLE|SIT IN A ROOM|EVERY MONDAY FOR|THIRTY MINUTES.",
+   "gap": 0.3,
+   "picture": "eight chairs fill one by one, a wall clock reads 30 min"
+  },
+  {
+   "text": "It's a status update. Nobody argues, and nothing is decided.",
+   "caps": "IT'S A STATUS|UPDATE.|NOBODY ARGUES,|AND *NOTHING* IS|DECIDED.",
+   "gap": 0.3,
+   "picture": "speech bubbles with empty content, a shrugging figure"
+  },
+  {
+   "text": "Eight people times half an hour is four hours of work.",
+   "caps": "EIGHT PEOPLE TIMES|HALF AN HOUR IS|*FOUR* HOURS OF|WORK.",
+   "gap": 0.3,
+   "picture": "8 x 0.5 = 4 H appears over the table"
+  },
+  {
+   "text": "Every week for fifty-two weeks, that adds up to two hundred eight hours.",
+   "caps": "EVERY WEEK FOR|*FIFTY-TWO* WEEKS,|THAT ADDS UP TO|TWO HUNDRED EIGHT|HOURS.",
+   "gap": 0.3,
+   "picture": "counter rolls from 4 H to 208 H, calendar pages flip"
+  },
+  {
+   "text": "A work week is forty hours, so that's five weeks of one person's year.",
+   "caps": "A WORK WEEK IS|FORTY HOURS,|SO THAT'S FIVE|*WEEKS* OF ONE|PERSON'S YEAR.",
+   "gap": 0.3,
+   "picture": "five calendar weeks pile on a single desk"
+  },
+  {
+   "text": "Every meeting spends a salary.",
+   "caps": "EVERY MEETING|SPENDS A *SALARY*.",
+   "gap": 0.55,
+   "picture": "coins pour out of the meeting table",
+   "punch": true
+  },
+  {
+   "text": "Cancel one this week.",
+   "caps": "*CANCEL* ONE THIS|WEEK.",
+   "gap": 0.15,
+   "picture": "a calendar invite gets a giant red cross"
+  }
+ ]
+}

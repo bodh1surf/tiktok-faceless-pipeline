@@ -93,6 +93,13 @@ LOOKS = {
  'galton': ((.22, .24, .32), (.22, .24, .32), (.70, .68, .64), 'sides'),
  'tunaking':((.94, .94, .92), (.22, .28, .44), (.94, .94, .92), 'toque'),
  'harry':  ((.46, .54, .44), (.36, .34, .32), (.86, .86, .86), 'sides'),
+ 'mestral':((.52, .46, .34), (.34, .32, .28), (.44, .34, .24), 'fedora'),
+ 'elsie':  ((.86, .88, .92), (.62, .66, .74), (.52, .32, .18), 'long'),
+ 'frances':((.94, .80, .82), (.74, .58, .62), (.72, .50, .26), 'bun'),
+ 'doyle':  ((.34, .30, .28), (.24, .22, .24), (.40, .34, .30), 'suit'),
+ 'gerety': ((.34, .50, .46), (.24, .26, .32), (.40, .22, .14), 'bun'),
+ 'wakamiya':((.56, .40, .66), (.30, .30, .40), (.70, .70, .74), 'bun'),
+ 'kingsguard':((.13, .15, .24), (.17, .20, .34), (.09, .09, .12), 'bowler'),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -713,3 +720,37 @@ def lab(a=1.0):
             yy = TOP + 80 + 120 * j; frect(W * .60, yy, W * .36, 14, 0, (.46, .34, .22), a)
             for i in range(7): r = random.Random(i + 9 * j); w = r.uniform(34, 70); h = r.uniform(30, 74); frect(W * .61 + i * W * .05, yy - h, w, h, 6, ((.76, .40, .30), (.36, .60, .56), (.80, .66, .34), (.44, .50, .62))[(i + j) % 4], a)
     lampglow(W * .5, TOP - 20, 420, a); return FLOOR
+@place
+def zoo(a=1.0):
+    """penguin yard: painted ice wall, pool, rail, trees behind, daylight."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .22, .34, .50); g.add_color_stop_rgb(1, .56, .70, .80); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i in range(12): r = random.Random(i * 5); circle(i * 175 + r.uniform(-30, 30) + 4 * math.sin(P.t + i), y0 + r.uniform(150, 200), r.uniform(100, 140), ((.18, .34, .28), (.14, .28, .24))[i % 2], a)
+    for i, (x, h) in enumerate(((-40, 210), (210, 270), (520, 200), (820, 250), (1180, 190), (1450, 260), (1750, 220))): c.new_path(); c.move_to(x - 60, FLOOR); c.line_to(x - 10, FLOOR - h); c.line_to(x + 180, FLOOR - h - 24); c.line_to(x + 330, FLOOR); c.close_path(); rgba(((.66, .74, .82), (.58, .68, .78))[i % 2], a); c.fill()
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.40, .46, .54), a); frect(-40, FLOOR + 90, W + 80, H, 0, (.12, .34, .48), a); [ln((i * 263 + 40 * math.sin(P.t + i)) % W, FLOOR + 130 + 34 * (i % 4), (i * 263 + 40 * math.sin(P.t + i)) % W + 110, FLOOR + 130 + 34 * (i % 4), (.50, .72, .82), a * .5, 6) for i in range(12)]
+    return FLOOR
+@place
+def glade(a=1.0, snow=0):
+    """sunny wood with a stream running through it, long grass, light beams."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .16, .28, .24); g.add_color_stop_rgb(1, .52, .62, .36); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i in range(11): r = random.Random(i * 11); x = i * 190 - 30 + r.uniform(-40, 40); w = r.uniform(26, 48); frect(x, y0, w, FLOOR - y0, 0, (.20, .22, .16), a); circle(x + 10 + 5 * math.sin(P.t + i), y0 + 76, r.uniform(90, 126), ((.16, .32, .20), (.20, .38, .22))[i % 2], a)
+    for i in range(3): x = 360 + 560 * i + 12 * math.sin(P.t * .6 + i); c.new_path(); c.move_to(x, y0); c.line_to(x + 90, y0); c.line_to(x - 60, FLOOR); c.line_to(x - 260, FLOOR); c.close_path(); rgba((1, .95, .70), a * .13); c.fill()
+    frect(-40, FLOOR - 26, W + 80, H, 0, (.24, .36, .18), a); frect(-40, FLOOR + 84, W + 80, 120, 0, (.30, .52, .58), a); [ln((i * 211 + 90 * P.t) % W, FLOOR + 104 + 22 * (i % 4), (i * 211 + 90 * P.t) % W + 90, FLOOR + 104 + 22 * (i % 4), (.70, .86, .88), a * .6, 5) for i in range(14)]
+    [ln(i * 41 + 6, FLOOR - 20, i * 41 + 6 + 8 * math.sin(P.t * 1.6 + i), FLOOR - 50 - 22 * (i % 3), (.32, .48, .22), a, 7) for i in range(48)]
+    return FLOOR
+@place
+def icebay(a=1.0):
+    """cold bay: snowy mountains, grey sea, pebble beach."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .30, .40, .54); g.add_color_stop_rgb(1, .78, .82, .84); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i, (x, h, w) in enumerate(((180, 300, 420), (680, 360, 520), (1220, 320, 460), (1720, 370, 500))):
+        c.new_path(); c.move_to(x - w, FLOOR - 90); c.line_to(x, FLOOR - 90 - h * .82); c.line_to(x + w, FLOOR - 90); c.close_path(); rgba(((.34, .42, .52), (.28, .36, .46))[i % 2], a); c.fill()
+        c.new_path(); c.move_to(x - w * .32, FLOOR - 90 - h * .56); c.line_to(x, FLOOR - 90 - h * .82); c.line_to(x + w * .32, FLOOR - 90 - h * .56); c.line_to(x + w * .14, FLOOR - 90 - h * .62); c.line_to(x, FLOOR - 90 - h * .52); c.line_to(x - w * .14, FLOOR - 90 - h * .62); c.close_path(); rgba((.92, .95, .97), a); c.fill()
+    frect(-40, FLOOR - 96, W + 80, 100, 0, (.24, .40, .50), a); [ln((i * 197 + 50 * math.sin(P.t * 1.2 + i)) % W, FLOOR - 84 + 13 * (i % 6), (i * 197 + 50 * math.sin(P.t * 1.2 + i)) % W + 90, FLOOR - 84 + 13 * (i % 6), (.74, .84, .88), a * .6, 4) for i in range(20)]
+    frect(-40, FLOOR - 16, W + 80, H, 0, (.46, .46, .46), a)
+    for i in range(70): r = random.Random(i); shape_ = r.uniform(12, 30); circle(r.uniform(0, W), FLOOR + r.uniform(10, 210), shape_, ((.54, .54, .54), (.38, .39, .42), (.60, .57, .52))[i % 3], a)
+    return FLOOR

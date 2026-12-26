@@ -27,11 +27,11 @@ def s1(t):
     k, a = Q.pop(t, 1, 'five'); papers(x + 150, F - 290, 140 * k, a, .1)
 def s2(t):
     office(); queue(3, 900); copier(1560, F, 360); person(420, F, 460, 'stand', 'you', to='point', u=.7); bubble('...', 640, 470, 220, 110, 1, tail=-1)
-    k, a = Q.pop(t, 2, 'sixty'); pbar(700, 280, 640, .60 * eo(seg(t, S(2) + .4, S(2) + 1.3)), GREY, 1, '60%')
+    k, a = Q.pop(t, 2, 'sixty'); pbar(700, 280, 640, .60 * eo(seg(t, S(2) + .4, S(2) + 1.3)), (.85, .85, .9), 1, '60%')
 def s3(t):
-    office(); queue(3, 1000); copier(1650, F, 330); person(420, F, 360, 'stand', 'you', to='point', u=.7)
+    office(); queue(3, 1250); person(200, F, 360, 'stand', 'you', to='point', u=.7)
     k, a = Q.pop(t, 3, 'because'); bubble("BECAUSE I'M IN A RUSH", 700, 305, 900, 130, a, tail=-1)
-    pbar(700, 250, 640, .94 * eo(seg(t, Q(3, 'ninety'), Q(3, 'ninety') + .6)), GOLD, 1, '94%'); clock(250, 330, 80, 6.28 * seg(t, S(3), S(3) + 3), 1, WHITE, 1.0)
+    pbar(340, 470, 560, .94 * eo(seg(t, Q(3, 'ninety'), Q(3, 'ninety') + .6)), GOLD, 1, '94%'); clock(1600, 330, 80, 6.28 * seg(t, S(3), S(3) + 3), 1, WHITE, 1.0)
 def s4(t):
     office(); k, a = Q.pop(t, 4, 'copies'); copier(1500, F, 460, 1, eo(seg(t, Q(4, 'point') - .3, Q(4, 'point') + .3))); person(420, F, 360, 'stand', 'you', to='point', u=.7)
     bubble('BECAUSE I HAVE TO MAKE COPIES', 820, 305, 1300, 130, a, tail=-1)

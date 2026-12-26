@@ -121,7 +121,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 123 | m94 | One hotel sentence beat the environment | Thu 14 Jan 2027 20:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/123-m94-hotel-sentence-towels/POST.md` |
 | 124 | m96 | One weekly meeting costs five work weeks | Fri 15 Jan 2027 20:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/124-m96-weekly-meeting-five-weeks/POST.md` |
 | 125 | m98 | Owning a mug doubled its price | Wed 13 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/125-m98-mug-doubled-price/POST.md` |
-| 126 | m100 | Passed over at Vogue, she started at forty | Sat 16 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/126-m100-vera-wang-at-forty/POST.md` |
+| 126 | m100 | Passed over at Vogue, she started at forty | Sat 16 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/126-m100-vera-wang-at-forty/POST.md` |
 | 136 | m149 | He showed up to marathon training in a suit | Mon 1 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/136-m149-marathon-in-a-suit/POST.md` |
 | 140 | m157 | His commute was twenty-one miles. He walked it. | Tue 2 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/140-m157-21-mile-commute/POST.md` |
 | 138 | m153 | Botanists couldn't do it. A twelve-year-old did. | Wed 3 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/138-m153-vanilla-boy/POST.md` |

@@ -26,7 +26,7 @@ def s1(t):      # ten of them
         q, a = pop(t, S(1) + .09 * i); x = 135 + (i % 5) * 202; y = F - (0 if i > 4 else 330)
         with at(x, y, q): frect(x - 82, y - 230, 164, 230, 6, (.34, .28, .21), a); poly([(x - 98, y - 228), (x + 98, y - 228), (x, y - 305)], ((.85, .34, .30), (.93, .72, .30), (.30, .62, .50), (.32, .52, .78), (.62, .44, .70))[i % 5], a, 0, ((.85, .34, .30), (.93, .72, .30), (.30, .62, .50), (.32, .52, .78), (.62, .44, .70))[i % 5]); frect(x - 32, y - 128, 64, 128, 5, (.98, .86, .54), a)
     u = Q.u(t, 1, 'parents', 1.4, .2)
-    if u > 0: person(lerp(80, 760, u), F + 60, 330, 'run', look='man')
+    if u > 0: person(lerp(80, 760, u), F + 35, 330, 'run', look='man')
 def s2(t):      # the fine goes up
     daycare(dx=790, name=''); f = Q.u(t, 2, 'fine', .35, .1); late(230, 735, 145, t, 6 * seg(t, S(2), S(3))); person(330, F, 480, 'stand', look='boss', to='point', u=.9); sign(760, 760, 470 * (.6 + .4 * f), 'FINE: 10', f, rot=.05 * math.sin(t * 3), sub='AFTER 4:10') if f > 0 else None
 def s3(t):      # eight a week

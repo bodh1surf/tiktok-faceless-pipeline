@@ -1,69 +1,72 @@
 {
  "id": "m105",
- "title": "Nobody knew the janitor's name",
- "series": "People You Know",
- "part": 11,
- "series_tag": "PEOPLE YOU KNOW 11",
+ "title": "The janitor graduated from the school he cleaned",
+ "series": "Started Late",
+ "part": 5,
+ "series_tag": "STARTED LATE 5",
  "hooks": [
-  "Nobody knew the janitor's name."
+  "The janitor graduated from the school he cleaned.",
+  "He cleaned Columbia. Then he graduated from it.",
+  "Free classes came with the mop.",
+  "Nineteen years to one diploma.",
+  "He came with no English and left with Latin.",
+  "He mopped the hall he graduated from.",
+  "His shift ended at ten thirty. Then he studied.",
+  "The cleaner with honors.",
+  "Fifty-two and top of the class.",
+  "The best perk was hidden in a cleaning job."
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
  "rate": "+14%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
- "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "Who did your school never thank? #story #school #kindness #people #fyp",
- "facts": "Invented story, third person; no statistics.",
+ "caption": "Gac Filipaj cleaned Columbia University for nineteen years. What would you study if it was free? #startedlate #college #story #learning #fyp",
+ "facts": "TRUE: Gac Filipaj. Columbia Magazine \"An Honorable Life\" (magazine.columbia.edu/article/honorable-life): arrived with no English; Columbia janitor job let him take classes free; worked there nineteen years while studying part-time, seven years of English then twelve of coursework; shift 2 pm to 10.30 pm; BA classics with honors, School of General Studies, 13 May 2012, age 52; plans to keep working at Columbia during a master's. CBS News/AP 13 May 2012 agrees (7 + 12 years, honors, 52).",
  "lines": [
   {
-   "text": "Nobody knew the janitor's name.",
-   "caps": "*NOBODY* KNEW THE|JANITOR'S NAME.",
+   "text": "The janitor graduated from the school he cleaned.",
+   "caps": "THE *JANITOR*|GRADUATED FROM THE|SCHOOL HE CLEANED.",
    "gap": 0.3,
-   "picture": "school hallway, janitor with a mop, students walk past"
+   "picture": "janitor with mop, cap on"
   },
   {
-   "text": "For twenty years, he fixed every locker in that hallway. Kids walked right past him.",
-   "caps": "FOR TWENTY YEARS,|HE FIXED EVERY|*LOCKER* IN THAT|HALLWAY.|KIDS WALKED RIGHT|PAST HIM.",
+   "text": "He came to New York speaking no English, and took a job cleaning at Columbia University.",
+   "caps": "HE CAME TO NEW YORK|SPEAKING *NO*|ENGLISH,|AND TOOK A JOB|CLEANING AT|COLUMBIA|UNIVERSITY.",
    "gap": 0.3,
-   "picture": "janitor with a wrench at a locker"
+   "picture": "suitcase, campus"
   },
   {
-   "text": "When one was stuck, he opened it. When one was empty, he left a snack inside.",
-   "caps": "WHEN ONE WAS STUCK,|HE OPENED IT.|WHEN ONE WAS EMPTY,|HE LEFT A *SNACK*|INSIDE.",
+   "text": "The job had one perk. Staff could take classes for free.",
+   "caps": "THE JOB HAD|ONE PERK.|STAFF COULD TAKE|CLASSES FOR *FREE*.",
    "gap": 0.3,
-   "picture": "open locker with an apple and a sandwich"
+   "picture": "bucket and book"
   },
   {
-   "text": "He never told anyone. But one girl saw him.",
-   "caps": "HE NEVER TOLD|ANYONE.|BUT ONE GIRL *SAW*|HIM.",
+   "text": "Learning English took him seven years. His degree took twelve more.",
+   "caps": "LEARNING ENGLISH|TOOK HIM *SEVEN*|YEARS.|HIS DEGREE TOOK|*TWELVE* MORE.",
    "gap": 0.3,
-   "picture": "girl peeks round the lockers"
+   "picture": "class, counter"
   },
   {
-   "text": "On his last day, the hallway was silent. Then every locker opened at once.",
-   "caps": "ON HIS LAST DAY,|THE HALLWAY WAS|SILENT.|THEN *EVERY* LOCKER|OPENED AT ONCE.",
+   "text": "His shift ended at ten thirty at night. Then he went home and studied.",
+   "caps": "HIS SHIFT ENDED AT|TEN THIRTY|AT NIGHT.|THEN HE WENT HOME|AND *STUDIED*.",
    "gap": 0.3,
-   "picture": "row of lockers swing open"
+   "picture": "clock, desk"
   },
   {
-   "text": "Four hundred notes. All of them started the same way.",
-   "caps": "*FOUR HUNDRED*|NOTES.|ALL OF THEM STARTED|THE SAME WAY.",
+   "text": "At fifty-two, he graduated with honors.",
+   "caps": "AT *FIFTY-TWO*,|HE GRADUATED|WITH HONORS.",
    "gap": 0.3,
-   "picture": "notes fly, counter 400"
+   "picture": "cap and diploma"
   },
   {
-   "text": "Thank you, Walter.",
-   "caps": "THANK YOU,|*WALTER*.",
-   "gap": 0.3,
-   "picture": "giant note, janitor smiles"
-  },
-  {
-   "text": "Learn one name today.",
-   "caps": "LEARN ONE *NAME*|TODAY.",
-   "gap": 0.3,
-   "picture": "you shake hands with someone",
+   "text": "And he planned to keep the cleaning job. The next degree was free too.",
+   "caps": "AND HE PLANNED TO|KEEP THE CLEANING|JOB.|THE NEXT DEGREE|WAS *FREE* TOO.",
+   "gap": 0.15,
+   "picture": "mop in gown",
    "punch": true
   }
  ]

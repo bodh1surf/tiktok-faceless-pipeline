@@ -1210,7 +1210,7 @@ def roadmap(x, y, w, a=1.0, t=0.0, name='AGLOE', pin=0.0, rot=0.0, col=(.93, .89
     if a <= .01 or P.glow: return
     with on_(x, y, rot):
         c = P.c; frect(-w * .5, -w * .32, w, w * .64, 4, col, a); [frect(-w * .5 + w * .25 * i, -w * .32, w * .125, w * .64, 0, shade(col, .94), a) for i in range(4)]; path(c, [(-w * .5, w * .10), (-w * .2, w * .22, 0, -w * .02, w * .5, w * .08)], (.50, .72, .84), a, w * .028); path(c, [(-w * .42, -w * .32), (-w * .2, -w * .05), (w * .06, w * .0), (w * .30, w * .32)], (.86, .40, .30), a, w * .014); path(c, [(w * .5, -w * .22), (w * .06, 0), (-w * .30, w * .32)], (.92, .66, .26), a, w * .012); [circle(dx * w, dy * w, w * .014, INK, a) for dx, dy in ((-.33, -.19), (.36, -.16), (.22, .22), (-.18, .24))]; circle(w * .06, 0, w * .022, RED, a)
-        if name: text(name, w * .06, -w * .11, fit(name, w * .55, w * .15), INK, a)
+        if name: text(name, w * .02, w * .19, fit(name, w * .55, w * .15), INK, a)
         if pin > 0: yy = -w * .30 * (1 - pin); path(c, [(w * .06, yy), (w * .0, yy - w * .09), (w * .0, yy - w * .17, w * .12, yy - w * .17, w * .12, yy - w * .09)], RED, a)
 def pizza(x, y, r, a=1.0, t=0.0, slices=8):
     """whole pizza seen from above."""

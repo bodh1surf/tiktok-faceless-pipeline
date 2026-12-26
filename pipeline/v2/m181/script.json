@@ -1,0 +1,73 @@
+{
+ "id": "m181",
+ "title": "A dog covered in burrs gave us Velcro",
+ "series": "It Really Happened",
+ "part": 23,
+ "series_tag": "IT REALLY HAPPENED 23",
+ "hooks": [
+  "A dog covered in burrs gave us Velcro.",
+  "Velcro came from a walk with a dog.",
+  "He picked burrs off his dog and invented Velcro.",
+  "Nature already had the patent for Velcro.",
+  "George de Mestral looked at a burr.",
+  "A burr under a microscope became Velcro.",
+  "A dog walk gave us a fastener.",
+  "The burr that became a fastener.",
+  "Velcro began as a nuisance.",
+  "His dog was covered in the future of shoes."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "A dog covered in burrs gave us Velcro. Comment what annoys you that could be an invention. #itreallyhappened #truestory #invention #velcro #fyp",
+ "facts": "George de Mestral (Swiss engineer): after a walk/hunting trip in the mountains (Wikipedia: Alps; WIPO: Jura) in 1941, found burdock burrs stuck to his trousers and his dog's fur; under a microscope saw tiny hooks catching on loops; spent years developing a fastener (WIPO: nearly eight years with a weaver; Wikipedia: about ten), cotton first then nylon; patent filed in Switzerland in 1951; name from French velours and crochet (Wikipedia). Sources: https://en.wikipedia.org/wiki/George_de_Mestral ; https://www.wipo.int/es/web/ip-advantage/w/stories/the-velcro-ip-story . Say 'years'; grant date differs (1954 vs 1955) so do not say it. Switzerland.",
+ "lines": [
+  {
+   "text": "A dog covered in burrs gave us Velcro.",
+   "caps": "A DOG COVERED IN|*BURRS* GAVE US|VELCRO.",
+   "gap": 0.3,
+   "picture": "frame 0: a golden dog covered in green burrs, cyan YOU holding one burr up to the lens, giant ? ring; pop 0.4 s burr, 1.2 s ring"
+  },
+  {
+   "text": "After a walk in the mountains, George de Mestral found burrs stuck to his trousers and his dog.",
+   "caps": "AFTER A WALK IN|THE MOUNTAINS,|GEORGE DE MESTRAL|FOUND BURRS STUCK|TO HIS *TROUSERS*|AND HIS DOG.",
+   "gap": 0.3,
+   "picture": "a man and a dog on a mountain path, burrs on both"
+  },
+  {
+   "text": "Most people would pick them off and move on.",
+   "caps": "MOST PEOPLE WOULD|*PICK* THEM OFF AND|MOVE ON.",
+   "gap": 0.3,
+   "picture": "a hand flicking off a burr"
+  },
+  {
+   "text": "He put one under a microscope and saw tiny hooks.",
+   "caps": "HE PUT ONE UNDER A|*MICROSCOPE* AND SAW|TINY HOOKS.",
+   "gap": 0.3,
+   "picture": "a burr under a microscope, hooks magnified"
+  },
+  {
+   "text": "He spent years turning that into a fastener, trying cotton before nylon.",
+   "caps": "HE SPENT YEARS|TURNING THAT INTO|A FASTENER,|TRYING COTTON|BEFORE *NYLON*.",
+   "gap": 0.3,
+   "picture": "a loom, a strip of hooks and loops"
+  },
+  {
+   "text": "Nature already had the patent.",
+   "caps": "NATURE ALREADY HAD|THE *PATENT*.",
+   "gap": 0.55,
+   "picture": "a burr stamped PATENT, a dog shrugging",
+   "punch": true
+  },
+  {
+   "text": "The name comes from the French for velvet and hook.",
+   "caps": "THE NAME COMES|FROM THE FRENCH|FOR *VELVET* AND|HOOK.",
+   "gap": 0.15,
+   "picture": "a velvet strip and a hook side by side, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "m189",
+ "title": "Fewer jams meant ten times more sales",
+ "series": "What People Really Do",
+ "part": 23,
+ "series_tag": "WHAT PEOPLE REALLY DO 23",
+ "hooks": [
+  "Fewer jams meant ten times more sales.",
+  "Twenty-four jams sold worse than six.",
+  "A supermarket jam table tested our choices.",
+  "More choices meant fewer purchases.",
+  "Six jams beat twenty-four jams.",
+  "Thirty percent bought from the small table.",
+  "A jam table tested too many choices.",
+  "Only three percent bought from the big table.",
+  "Too many choices stopped people buying.",
+  "The table with fewer jams sold more."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Fewer jams meant ten times more sales. Comment the last time too many choices stopped you. #whatpeoplereallydo #psychology #choice #study #fyp",
+ "facts": "Iyengar & Lepper (2000), Draeger's supermarket, Menlo Park: a jam tasting table with 24 jams vs 6 jams; 60% of passers-by stopped at the 24-jam table vs 40% at the 6-jam table; about 3% of those at the 24-jam table bought a jam vs about 30% at the 6-jam table (4 of 145 vs 31 of 104). Sources: https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf ; second source needed (Chronicle page did not give the numbers). Caveat: later meta-analyses find a smaller average choice-overload effect, so say 'In one study'. US.",
+ "lines": [
+  {
+   "text": "A supermarket tested two jam tables.",
+   "caps": "A *SUPERMARKET*|TESTED TWO JAM|TABLES.",
+   "gap": 0.3,
+   "picture": "frame 0: two jam tables, one with a wall of jars and one with a few, cyan YOU with a spoon between them, giant 24 vs 6, ? ring; pop 0.4 s jars, 1.2 s ring"
+  },
+  {
+   "text": "One table had twenty-four jams. The other had six.",
+   "caps": "ONE TABLE HAD|*TWENTY-FOUR* JAMS.|THE OTHER HAD SIX.",
+   "gap": 0.3,
+   "picture": "a big table of jars and a small table of jars"
+  },
+  {
+   "text": "More people stopped at the big table, sixty percent versus forty.",
+   "caps": "MORE PEOPLE|*STOPPED* AT THE BIG|TABLE,|SIXTY PERCENT|VERSUS FORTY.",
+   "gap": 0.3,
+   "picture": "two crowds of shoppers, the big table crowd larger"
+  },
+  {
+   "text": "But only three percent of those shoppers bought a jam.",
+   "caps": "BUT ONLY *THREE*|PERCENT OF THOSE|SHOPPERS BOUGHT A|JAM.",
+   "gap": 0.3,
+   "picture": "a small tick bar at 3%"
+  },
+  {
+   "text": "At the small table, thirty percent bought one.",
+   "caps": "AT THE SMALL|TABLE,|*THIRTY* PERCENT|BOUGHT ONE.",
+   "gap": 0.3,
+   "picture": "a tall tick bar at 30%"
+  },
+  {
+   "text": "Fewer choices meant ten times more sales.",
+   "caps": "FEWER CHOICES|MEANT *TEN* TIMES|MORE SALES.",
+   "gap": 0.55,
+   "picture": "a bar chart, 3% vs 30%, an arrow x10",
+   "punch": true
+  },
+  {
+   "text": "Too many choices can feel like homework.",
+   "caps": "TOO MANY CHOICES|CAN FEEL LIKE|*HOMEWORK*.",
+   "gap": 0.15,
+   "picture": "a shopper holding a jar and a notebook, gold glow"
+  }
+ ]
+}

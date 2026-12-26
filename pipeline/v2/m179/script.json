@@ -1,0 +1,79 @@
+{
+ "id": "m179",
+ "title": "Norway's army knighted a penguin in Scotland",
+ "series": "It Really Happened",
+ "part": 22,
+ "series_tag": "IT REALLY HAPPENED 22",
+ "hooks": [
+  "Norway's army knighted a penguin in Scotland.",
+  "A penguin was knighted by Norway.",
+  "Sir Nils Olav is a knighted penguin.",
+  "The highest-ranking penguin in the world.",
+  "A zoo penguin became a Norwegian knight.",
+  "A penguin outranks most visitors.",
+  "Edinburgh Zoo has a knighted penguin.",
+  "He started as a lance corporal and ended as a knight.",
+  "A penguin got a sword on each side of his head.",
+  "The penguin the king approved."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Norway's army knighted a penguin in Scotland. Comment what rank you'd give your pet. #itreallyhappened #truestory #penguin #funny #fyp",
+ "facts": "Sir Nils Olav (king penguin, Edinburgh Zoo): mascot of the Norwegian King's Guard since 1972, adopted as a lance corporal and promoted through the ranks; knighted 15 Aug 2008 with King Harald V's approval (Wikipedia); RNZ: ceremony with about 130 guardsmen, a sword touched each side of his head, he left a white puddle before it ended; Guinness: highest-ranking penguin. Sources: https://en.wikipedia.org/wiki/Nils_Olav ; https://www.rnz.co.nz/news/world/3348/military-penguin-becomes-a-'sir' . Do not give years or later promotions (several penguins have held the name). Norway/Scotland.",
+ "lines": [
+  {
+   "text": "Norway's army knighted a penguin in Scotland.",
+   "caps": "NORWAY'S ARMY|KNIGHTED A *PENGUIN*|IN SCOTLAND.",
+   "gap": 0.3,
+   "picture": "frame 0: a king penguin in a tiny guardsman's cap at Edinburgh Zoo, cyan YOU saluting, a sword raised over him, giant SIR, ? ring; pop 0.4 s sword, 1.2 s ring"
+  },
+  {
+   "text": "Sir Nils Olav lives at Edinburgh Zoo, and he's the royal guard's mascot.",
+   "caps": "SIR NILS OLAV|LIVES AT EDINBURGH|ZOO,|AND HE'S THE ROYAL|GUARD'S *MASCOT*.",
+   "gap": 0.3,
+   "picture": "a penguin beside a zoo gate and a guard's cap"
+  },
+  {
+   "text": "He started as a lance corporal, then got promoted again and again.",
+   "caps": "HE STARTED AS A|LANCE CORPORAL,|THEN GOT *PROMOTED*|AGAIN AND AGAIN.",
+   "gap": 0.3,
+   "picture": "a staircase of rank stripes under the penguin"
+  },
+  {
+   "text": "At the ceremony, about a hundred thirty guardsmen stood in lines.",
+   "caps": "AT THE CEREMONY,|ABOUT A HUNDRED|THIRTY *GUARDSMEN*|STOOD IN LINES.",
+   "gap": 0.3,
+   "picture": "rows of tall guards in uniform"
+  },
+  {
+   "text": "King Harald approved it, so he is officially a Sir.",
+   "caps": "KING HARALD|APPROVED IT,|SO HE IS|OFFICIALLY A *SIR*.",
+   "gap": 0.3,
+   "picture": "a royal scroll with a seal"
+  },
+  {
+   "text": "A sword touched each side of his head, where shoulders would be.",
+   "caps": "A *SWORD* TOUCHED|EACH SIDE OF HIS|HEAD,|WHERE SHOULDERS|WOULD BE.",
+   "gap": 0.3,
+   "picture": "a knighting sword over a penguin's head"
+  },
+  {
+   "text": "Before it ended, he left a white puddle on the ground.",
+   "caps": "BEFORE IT ENDED,|HE LEFT A WHITE|*PUDDLE* ON THE|GROUND.",
+   "gap": 0.55,
+   "picture": "a white puddle at the penguin's feet",
+   "punch": true
+  },
+  {
+   "text": "He is officially the highest-ranking penguin in the world.",
+   "caps": "HE IS OFFICIALLY|THE|*HIGHEST-RANKING*|PENGUIN IN THE|WORLD.",
+   "gap": 0.15,
+   "picture": "a gold medal on a penguin, gold glow"
+  }
+ ]
+}

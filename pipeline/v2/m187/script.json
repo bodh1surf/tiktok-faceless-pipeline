@@ -1,0 +1,73 @@
+{
+ "id": "m187",
+ "title": "Twenty-eight thousand bath toys fell into the ocean",
+ "series": "It Really Happened",
+ "part": 26,
+ "series_tag": "IT REALLY HAPPENED 26",
+ "hooks": [
+  "Twenty-eight thousand bath toys fell into the ocean.",
+  "Rubber ducks mapped the ocean's currents.",
+  "A spill of ducks taught us about the ocean.",
+  "Yellow ducks washed up in Alaska.",
+  "The ducks that crossed the ocean.",
+  "A storm lost twenty-eight thousand ducks.",
+  "Bath toys drifted for years.",
+  "Scientists tracked ducks across the sea.",
+  "A shipping accident became an ocean experiment.",
+  "The ducks volunteered for science."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "Twenty-eight thousand bath toys fell into the ocean. Comment where you'd send a duck. #itreallyhappened #truestory #ocean #funny #fyp",
+ "facts": "Friendly Floatees spill: a shipping container carrying 28,800 bath toys (yellow ducks, red beavers, blue turtles, green frogs) fell into the North Pacific in a storm in January 1992; toys began washing up in Alaska later that year; oceanographers (Curtis Ebbesmeyer and James Ingraham) used the sightings to track ocean currents; some surfaced on distant shores years later (Wikipedia). Sources: https://en.wikipedia.org/wiki/Friendly_Floatees ; https://www.npr.org/2011/03/29/134923863/moby-duck-when-28800-bath-toys-are-lost-at-sea . NPR also says one passage '28,000'; the colors are Wikipedia only. Say 'about'. China/US/Pacific.",
+ "lines": [
+  {
+   "text": "Twenty-eight thousand bath toys fell into the ocean.",
+   "caps": "TWENTY-EIGHT|THOUSAND BATH *TOYS*|FELL INTO THE|OCEAN.",
+   "gap": 0.3,
+   "picture": "frame 0: a stormy sea, a cargo container splitting open and yellow ducks spilling, cyan YOU in a raincoat holding one duck, giant 28,000, ? ring; pop 0.4 s duck, 1.2 s ring"
+  },
+  {
+   "text": "A ship's container broke open in a storm in the North Pacific.",
+   "caps": "A SHIP'S *CONTAINER*|BROKE OPEN IN A|STORM IN THE NORTH|PACIFIC.",
+   "gap": 0.3,
+   "picture": "a ship with a broken container in waves"
+  },
+  {
+   "text": "The toys were yellow ducks, red beavers, blue turtles, and green frogs.",
+   "caps": "THE TOYS WERE|YELLOW DUCKS,|RED *BEAVERS*,|BLUE TURTLES,|AND GREEN FROGS.",
+   "gap": 0.3,
+   "picture": "four colored bath toys floating"
+  },
+  {
+   "text": "Months later, they began washing up in Alaska.",
+   "caps": "MONTHS LATER,|THEY BEGAN WASHING|UP IN *ALASKA*.",
+   "gap": 0.3,
+   "picture": "a duck on an Alaskan beach with mountains"
+  },
+  {
+   "text": "Scientists used the toys to track ocean currents.",
+   "caps": "SCIENTISTS USED|THE TOYS TO TRACK|OCEAN *CURRENTS*.",
+   "gap": 0.3,
+   "picture": "a map with arrows and duck pins"
+  },
+  {
+   "text": "Some were still showing up on distant shores years later.",
+   "caps": "SOME WERE STILL|SHOWING UP ON|DISTANT SHORES|*YEARS* LATER.",
+   "gap": 0.55,
+   "picture": "a calendar and a duck on an icy shore",
+   "punch": true
+  },
+  {
+   "text": "Nobody planned the experiment. The ducks just volunteered.",
+   "caps": "NOBODY PLANNED THE|EXPERIMENT.|THE DUCKS JUST|*VOLUNTEERED*.",
+   "gap": 0.15,
+   "picture": "a duck with a raised wing, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "m193",
+ "title": "A one-cent stamp sold for nine million dollars",
+ "series": "The Real Price",
+ "part": 12,
+ "series_tag": "THE REAL PRICE 12",
+ "hooks": [
+  "A one-cent stamp sold for nine million dollars.",
+  "The world's most expensive stamp cost one cent.",
+  "Only one copy of this stamp exists.",
+  "A schoolboy found the world's rarest stamp.",
+  "He sold it for six shillings.",
+  "A stamp printed in a hurry sold for millions.",
+  "The stamp that exists only once.",
+  "A postmaster ran out of stamps.",
+  "A stamp's price came from one copy.",
+  "A schoolboy found a fortune in his uncle's letters."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "A one-cent stamp sold for nine million dollars. Comment the oldest thing you own. #realprice #history #stamps #story #fyp",
+ "facts": "British Guiana 1c magenta: printed in 1856 in Georgetown, British Guiana (now Guyana), when the regular stamps ran short and Postmaster Edward Dalton had local printers Baum and Dallas print an emergency issue; the only known copy; found in 1873 by 12-year-old Scottish schoolboy Louis Vernon Vaughan among his uncle's letters, sold for six shillings to collector Neil McKinnon; sold in 2014 at Sotheby's for $9.48 million (about $9.5 million). Sources: https://en.wikipedia.org/wiki/British_Guiana_1c_magenta ; https://www.sothebys.com/en/auctions/ecatalogue/2014/magenta-n09154/lot.1.html (page confirms 1856, unique, emergency issue; the 2014 result is in news pages such as NBC/CSMonitor 'record $9.5 million'). Do not say the year of the sale. Guyana/UK.",
+ "lines": [
+  {
+   "text": "A one-cent stamp sold for nine million dollars.",
+   "caps": "A ONE-CENT *STAMP*|SOLD FOR NINE|MILLION DOLLARS.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny magenta octagon stamp under a spotlight on velvet, cyan YOU with tweezers, giant $9.5M ghost (not spoken), ? ring; pop 0.4 s stamp, 1.2 s ring"
+  },
+  {
+   "text": "The postmaster in British Guiana ran out of stamps, so he asked local printers to make emergency ones.",
+   "caps": "THE *POSTMASTER* IN|BRITISH GUIANA RAN|OUT OF STAMPS,|SO HE ASKED LOCAL|PRINTERS TO MAKE|EMERGENCY ONES.",
+   "gap": 0.3,
+   "picture": "a postmaster at an empty drawer, a local print shop"
+  },
+  {
+   "text": "Only one copy of that one cent stamp is known.",
+   "caps": "ONLY ONE *COPY* OF|THAT ONE CENT|STAMP IS KNOWN.",
+   "gap": 0.3,
+   "picture": "a single stamp, a crossed out pile of others"
+  },
+  {
+   "text": "A twelve-year-old boy found it among his uncle's letters.",
+   "caps": "A *TWELVE-YEAR-OLD*|BOY FOUND IT AMONG|HIS UNCLE'S|LETTERS.",
+   "gap": 0.3,
+   "picture": "a boy with a bundle of old letters"
+  },
+  {
+   "text": "He sold it for six shillings.",
+   "caps": "HE SOLD IT FOR SIX|*SHILLINGS*.",
+   "gap": 0.3,
+   "picture": "a boy handing a stamp to a collector for coins"
+  },
+  {
+   "text": "It later sold for nine and a half million dollars.",
+   "caps": "IT LATER SOLD FOR|NINE AND A HALF|*MILLION* DOLLARS.",
+   "gap": 0.55,
+   "picture": "a gavel and a counter spinning to $9.5M",
+   "punch": true
+  },
+  {
+   "text": "He never saw a cent of it.",
+   "caps": "HE NEVER SAW A|*CENT* OF IT.",
+   "gap": 0.15,
+   "picture": "an empty pocket, gold glow"
+  }
+ ]
+}

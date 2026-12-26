@@ -1,0 +1,73 @@
+{
+ "id": "m185",
+ "title": "Two girls fooled the creator of Sherlock Holmes",
+ "series": "It Really Happened",
+ "part": 25,
+ "series_tag": "IT REALLY HAPPENED 25",
+ "hooks": [
+  "Two girls fooled the creator of Sherlock Holmes.",
+  "Two cousins faked fairy photos for decades.",
+  "Hatpins held up the fairies in the photos.",
+  "Conan Doyle believed in fairy photos.",
+  "The fairy photos fooled people for sixty years.",
+  "Two cousins took photos of fairies.",
+  "Sherlock Holmes's creator believed in fairies.",
+  "Paper fairies fooled a famous writer.",
+  "One cousin said one photo was real.",
+  "Five photos fooled a nation."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "Two girls fooled the creator of Sherlock Holmes. Comment the best prank you pulled. #itreallyhappened #truestory #fairies #funny #fyp",
+ "facts": "Cottingley Fairies (England): in 1917 cousins Elsie Wright and Frances Griffiths took photos of fairies; five photographs in all; the fairies were cutouts held up with hatpins; Arthur Conan Doyle wrote about them in The Strand Magazine (Dec 1920); in 1983 Elsie admitted all five were faked; Frances insisted one was genuine. Sources: https://en.wikipedia.org/wiki/Cottingley_Fairies ; https://www.history.com/articles/cottingley-fairies-altered-photos-hoax . Cutouts paper (History) vs cardboard (Wikipedia): say 'cutouts'. England.",
+ "lines": [
+  {
+   "text": "Two girls fooled the creator of Sherlock Holmes.",
+   "caps": "TWO GIRLS FOOLED|THE CREATOR OF|*SHERLOCK* HOLMES.",
+   "gap": 0.3,
+   "picture": "frame 0: a garden, two cousins cyan YOU and friend with a camera, paper fairies on hatpins in the grass, a magnifier, giant ? ring; pop 0.4 s fairy, 1.2 s ring"
+  },
+  {
+   "text": "In a garden, two cousins took photos of fairies dancing.",
+   "caps": "IN A GARDEN,|TWO *COUSINS* TOOK|PHOTOS OF FAIRIES|DANCING.",
+   "gap": 0.3,
+   "picture": "a vintage camera and tiny winged fairies"
+  },
+  {
+   "text": "The fairies were paper cutouts, held up with hatpins.",
+   "caps": "THE FAIRIES WERE|PAPER CUTOUTS,|HELD UP WITH|*HATPINS*.",
+   "gap": 0.3,
+   "picture": "a paper fairy on a pin in the grass"
+  },
+  {
+   "text": "Arthur Conan Doyle believed them, and put the photos in a magazine.",
+   "caps": "ARTHUR CONAN DOYLE|BELIEVED THEM,|AND PUT THE PHOTOS|IN A *MAGAZINE*.",
+   "gap": 0.3,
+   "picture": "a magazine cover with a fairy photo"
+  },
+  {
+   "text": "The story fooled people for more than sixty years.",
+   "caps": "THE STORY FOOLED|PEOPLE FOR MORE|THAN *SIXTY* YEARS.",
+   "gap": 0.3,
+   "picture": "a long calendar strip, a fairy photo"
+  },
+  {
+   "text": "In nineteen eighty-three, one cousin admitted all five photos were fake.",
+   "caps": "IN NINETEEN|EIGHTY-THREE,|ONE COUSIN|*ADMITTED* ALL FIVE|PHOTOS WERE FAKE.",
+   "gap": 0.55,
+   "picture": "five photos, each stamped FAKE",
+   "punch": true
+  },
+  {
+   "text": "The other cousin insisted one was real.",
+   "caps": "THE OTHER COUSIN|*INSISTED* ONE WAS|REAL.",
+   "gap": 0.15,
+   "picture": "a cousin pointing at one photo, gold glow"
+  }
+ ]
+}

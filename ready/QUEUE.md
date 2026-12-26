@@ -78,3 +78,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 85 | m78 | This mom kept one receipt | Wed 30 Dec 2026 20:00 | Solas - Jamie Duffy (-12 dB) | READY (re-made, APPROVED 9) | `ready/085-m78-mom-kept-the-receipt/POST.md` |
 | 86 | m79 | Your friend never pays | Thu 7 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY (re-made, APPROVED 9) | `ready/086-m79-friend-never-pays/POST.md` |
 | 87 | m80 | Your TV costs twenty-seven work weeks | Thu 31 Dec 2026 20:00 | Time - Hans Zimmer (-20 dB) | HOLD (re-made 25 Dec, with the Reviewer) | `ready/087-m80-tv-27-work-weeks/POST.md` |
+
+**Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

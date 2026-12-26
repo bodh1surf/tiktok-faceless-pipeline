@@ -1,0 +1,81 @@
+{
+ "id": "m128",
+ "title": "One handwritten note doubled survey replies",
+ "series": "What People Really Do",
+ "part": 22,
+ "series_tag": "WHAT PEOPLE REALLY DO 22",
+ "hooks": [
+  "One handwritten note doubled survey replies.",
+  "A yellow sticky note beat a cover letter.",
+  "A sticky note doubled the replies.",
+  "A professor tested a sticky note.",
+  "A small note gets a big response.",
+  "Thirty-six percent replied to a typed letter.",
+  "A sticky note got more than three quarters.",
+  "A handwritten note changed who replied.",
+  "Ask like a person, not a printer.",
+  "The yellow square that got the answers."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "One handwritten note doubled survey replies. Comment the last note you wrote by hand. #whatpeoplereallydo #psychology #nudge #study #fyp",
+ "facts": "Randy Garner (Sam Houston State University), Journal of Consumer Psychology: survey mailed to university staff; typed cover letter only 36% returned; handwritten note on the cover letter 48%; handwritten Post-it note about 77-78% (Decision Lab 77%, Inc. 78%: say 'more than three quarters'). Sources: https://thedecisionlab.com/intervention/how-a-personalized-post-it-note-increased-survey-responses-by-113 ; https://inc.com/alison-davis/the-cheapest-easiest-way-to-influence-people.html . US.",
+ "lines": [
+  {
+   "text": "A handwritten sticky note doubled survey replies.",
+   "caps": "A HANDWRITTEN|*STICKY* NOTE|DOUBLED SURVEY|REPLIES.",
+   "gap": 0.3,
+   "picture": "frame 0: a yellow sticky note on a survey with handwriting, cyan YOU holding a pen, giant x2, ? ring; pop 0.4 s note, 1.2 s ring"
+  },
+  {
+   "text": "A professor sent the same survey with different notes attached.",
+   "caps": "A *PROFESSOR* SENT|THE SAME SURVEY|WITH DIFFERENT|NOTES ATTACHED.",
+   "gap": 0.3,
+   "picture": "a stack of envelopes, a professor with a pen"
+  },
+  {
+   "text": "Each person got the same survey, and the staff were chosen at random.",
+   "caps": "EACH PERSON GOT|THE SAME SURVEY,|AND THE STAFF WERE|CHOSEN AT *RANDOM*.",
+   "gap": 0.3,
+   "picture": "a mailbox and a row of envelopes"
+  },
+  {
+   "text": "With only a typed letter, thirty-six percent replied.",
+   "caps": "WITH ONLY A TYPED|LETTER,|*THIRTY-SIX* PERCENT|REPLIED.",
+   "gap": 0.3,
+   "picture": "a typed letter, a bar 36%"
+  },
+  {
+   "text": "With a handwritten note on the letter, forty-eight percent replied.",
+   "caps": "WITH A HANDWRITTEN|NOTE ON THE|LETTER,|*FORTY-EIGHT*|PERCENT REPLIED.",
+   "gap": 0.3,
+   "picture": "a letter with scrawled note, a bar 48%"
+  },
+  {
+   "text": "With a sticky note, more than three quarters replied.",
+   "caps": "WITH A STICKY|NOTE,|MORE THAN THREE|*QUARTERS* REPLIED.",
+   "gap": 0.3,
+   "picture": "a sticky note, a bar over 75%"
+  },
+  {
+   "text": "Same survey. One yellow square.",
+   "caps": "SAME SURVEY.|ONE YELLOW *SQUARE*.",
+   "gap": 0.55,
+   "picture": "a yellow sticky note on a survey",
+   "punch": true
+  },
+  {
+   "text": "Ask like a person, not a printer.",
+   "caps": "ASK LIKE A PERSON,|NOT A *PRINTER*.",
+   "gap": 0.15,
+   "picture": "a pen replacing a printer, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

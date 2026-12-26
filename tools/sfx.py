@@ -2,7 +2,7 @@
   python3 tools/sfx.py list /tmp/sfx            writes every effect as a wav, to listen to
   python3 tools/sfx.py mix pipeline/v2/bt07     voice.wav + effects -> voice_sfx.wav (both engines use it automatically when it exists)
 Cues: script.json "sfx": [{"line": 0, "word": "sixties", "s": "thud"}, {"line": 3, "s": "whoosh"}, ...]  ("word" missing = start of the line; "db" optional).
-No "sfx" key = a soft whoosh on each picture change only. Keep it to one effect per 2-3 s: they mark what lands on screen, they are not decoration."""
+No "sfx" key = a soft whoosh on each picture change and a pop, thud or tick on each *starred* caption word: good enough for most videos. Keep it to one effect per 2-3 s: they mark what lands on screen, they are not decoration."""
 import json, os, re, sys, wave
 import numpy as np
 SR = 48000; rng = np.random.default_rng(7)
@@ -30,7 +30,12 @@ def load(p):
     return x
 def cues(d):
     c = json.load(open(f'{d}/script.json', encoding='utf-8')); W = json.load(open(f'{d}/words.json')); key = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
-    L = c.get('sfx'); L = [{'line': i, 's': 'whoosh', 'db': -24} for i in range(1, len(W))] if L is None else L; out = []
+    L = c.get('sfx'); out = []
+    if L is None:      # no cues written: a soft whoosh on each picture change, and a sound on each *starred* caption word
+        L = [{'line': i, 's': 'whoosh', 'db': -25} for i in range(1, len(W))]; n = 0
+        for i, l in enumerate(c['lines']):
+            hit = [key(k) for k in re.findall(r'\*([^*]+)\*', l.get('caps', ''))]; hit = [k for k in hit if any(key(x['w']).startswith(k) for x in W[i])]
+            if hit: L.append({'line': i, 's': 'ding' if l.get('punch') else ('pop', 'thud', 'pop', 'tick')[n % 4], 'word': hit[0]}); n += 1
     for q in L:
         w = W[q['line']]; at = w[0]['s'] - .12
         if q.get('word'):

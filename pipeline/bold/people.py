@@ -20,6 +20,8 @@ POSES = {
  'push':   (26, 4, 82, 88, 76, 84, 34, -4, -34, -44),
  'refuse': (-8, -4, 84, 170, 70, 160, 8, 2, -8, -4),
  'kneel':  (10, 8, 40, 60, 20, 40, 88, 0, 6, -88),
+ 'huddle': (30, 30, 42, 74, 30, 70, 122, -8, 116, -14),
+ 'write':  (16, 26, 40, 82, 20, 66, 88, 2, 84, -4),
  'talk':   (3, 0, 48, 100, -8, 10, 6, 3, -6, -3),
 }
 __doc__ += ', '.join(POSES) + ". 'lie' = asleep on (x, y).  Places: bedroom, shop, classroom, office, street, kitchen, livingroom, diner."
@@ -36,6 +38,14 @@ LOOKS = {
  'woman':  ((.90, .62, .22), (.30, .34, .46), (.16, .12, .12), 'long'),
  'man':    ((.72, .46, .26), (.28, .32, .42), (.40, .26, .14), 'short'),
  'boss':   ((.20, .24, .34), (.20, .24, .34), (.24, .20, .18), 'suit'),
+ 'chef':   ((.93, .93, .90), (.28, .32, .42), (.42, .27, .16), 'toque'),
+ 'cook':   ((.30, .50, .74), (.36, .33, .44), (.42, .27, .16), 'long'),
+ 'waitress':((.36, .68, .66), (.30, .34, .46), (.62, .26, .14), 'bun'),
+ 'student':((.34, .42, .70), (.40, .36, .32), (.20, .15, .12), 'short'),
+ 'student2':((.70, .30, .34), (.28, .32, .42), (.62, .44, .22), 'short'),
+ 'poor':   ((.36, .35, .30), (.30, .28, .25), (.34, .30, .26), 'short'),
+ 'nurse':  ((.38, .62, .80), (.38, .62, .80), (.20, .14, .12), 'bun'),
+ 'worker': ((.93, .55, .18), (.26, .32, .44), (.95, .80, .20), 'hat'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
 def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, bob=True, swing=0.0, look=None, mood=None):
@@ -86,6 +96,8 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
     if lk:
         q = SEG['head'] * h; c.save(); c.translate(*mv(head)); c.rotate(rn * face); c.scale(face, 1); rgba(lk[2], a); c.new_path()
         if lk[3] == 'cap': c.arc(0, -q * .12, q * 1.04, math.pi, 0); c.close_path(); c.fill(); rrect(q * .55, -q * .26, q * 1.0, q * .22, q * .1); c.fill()
+        elif lk[3] == 'hat': c.arc(0, -q * .12, q * 1.06, math.pi, 0); c.close_path(); c.fill(); rrect(-q * 1.25, -q * .26, q * 2.6, q * .20, q * .1); c.fill()
+        elif lk[3] == 'toque': rrect(-q * .92, -q * 1.35, q * 1.84, q * 1.05, q * .12); rgba((.96, .96, .94), a); c.fill(); [(c.arc(q * xx, -q * 1.45, q * .55, 0, 7), c.fill()) for xx in (-.55, .05, .60)]
         elif lk[3] == 'sides': c.arc(-q * .82, q * .02, q * .36, 0, 7); c.fill()
         else: c.arc(0, 0, q * 1.05, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill()
         m = mood if mood is not None else 1 if (to or pose) in ('cheer', 'talk') else -1 if (to or pose) in ('slump', 'think') else 0; sq = .12 if (t + x * .013) % 3.1 < .12 else 1      # eyes (they blink) and a mouth that fits the pose
@@ -175,6 +187,47 @@ def street(a=1.0):
         x += w
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.055, .06, .07), a); ln(-40, FLOOR, W + 40, FLOOR, EDGE, a, 8)
     for i in range(9): frect(((i * 260 - P.t * 0) % (W + 260)) - 130, FLOOR + (H - FLOOR) * .55, 130, 14, 4, (.45, .43, .33), a)
+@place
+def farm(a=1.0, night=0.0):
+    """open fields, a farmhouse and a fence, sunset or night."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgba(0, .05, .06, .12, a); g.add_color_stop_rgba(1, lerp(.42, .10, night), lerp(.22, .11, night), lerp(.14, .20, night), a); c.set_source(g); c.rectangle(-60, y0, W + 120, FLOOR - y0); c.fill()
+    lampglow(W * .72, FLOOR - 130, 420, a * (1 - night)); circle(W * .72, FLOOR - 130, 62, (.98, .72, .36), a * (1 - .9 * night))
+    for x, q, col in ((W * .25, 620, (.16, .20, .14)), (W * .85, 760, (.13, .17, .12))): c.new_path(); c.save(); c.translate(x, FLOOR + 40); c.scale(q, 170); c.arc(0, 0, 1, math.pi, 0); c.restore(); rgba(col, a); c.fill()
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.15, .13, .08), a); [ln(CX + (i - 4) * 60, FLOOR, CX + (i - 4) * 330, H + 40, (.21, .17, .10), a, 10) for i in range(9)]
+    for i in range(12): x = i * 175 - 20; ln(x, FLOOR - 78, x, FLOOR, (.34, .27, .19), a, 13)
+    for yy in (62, 30): ln(-40, FLOOR - yy, W + 40, FLOOR - yy, (.34, .27, .19), a, 9)
+    return FLOOR
+@place
+def campus(a=1.0, dx=None):
+    """stone college building with arches and a deep doorway at dx; returns the doorway middle."""
+    _wall((.115, .11, .10), a); dx = W * .68 if dx is None else dx; n = 7 if not VERT else 4
+    for i in range(n):
+        x = W * (i + .5) / n
+        if abs(x - dx) < 200: continue
+        _panel(x, TOP + 150, 120, 190, (.30, .24, .13) if i % 3 == 0 else (.07, .09, .12), a, 60, (.30, .28, .24), 10)
+    frect(-40, FLOOR - 118, W + 80, 12, 0, (.26, .24, .21), a)
+    for i in range(14): ln(i * 150 - 20, FLOOR - 105, i * 150 - 20, FLOOR - 5, (.19, .18, .16), a, 5)
+    _panel(dx, FLOOR - 205, 330, 420, (.035, .035, .04), a, 150, (.42, .38, .31), 22); frect(dx - 215, FLOOR - 16, 430, 26, 4, (.42, .38, .31), a); lampglow(dx, FLOOR - 330, 300, a * .7)
+    return dx
+@place
+def hall(a=1.0, seats=True):
+    """stage with a curtain, for talks, prizes and shows."""
+    _wall((.13, .055, .06), a)
+    for i in range(16 if not VERT else 9): frect(i * 122 - 20, TOP - 40, 74, FLOOR - TOP + 40, 26, (.36, .09, .10), a)
+    lampglow(CX, TOP + 60, 620, a); frect(-40, FLOOR, W + 80, 26, 0, (.40, .27, .16), a)
+    return FLOOR
+@place
+def hospital(a=1.0):
+    _wall((.10, .135, .145), a)
+    for i in range(3 if not VERT else 2): _panel(W * (.2 + .3 * i), TOP + 95, 250, 200, (.10, .16, .24), a, 8, (.45, .55, .58))
+    frect(-40, FLOOR - 150, W + 80, 12, 0, (.40, .52, .54), a); return FLOOR
+@place
+def park(a=1.0, night=0.0):
+    farm(a, night)
+    for x, k in ((W * .10, 1.0), (W * .90, 1.15)): ln(x, FLOOR - 190 * k, x, FLOOR, (.30, .20, .13), a, 34); [circle(x + q, FLOOR - yy * k, r * k, (.17, .33, .22), a) for q, yy, r in ((-70, 270, 90), (70, 280, 95), (0, 350, 105))]
+    return FLOOR
 @place
 def kitchen(a=1.0):
     _wall((.15, .125, .10), a)

@@ -1,7 +1,8 @@
 """Objects you can name at a glance. In a scenes file: from props import *   (after bkit and people)
 Every one takes (x, y, w): x = middle, y = the ground or shelf it stands on, w = width in pixels; a = opacity. See them all: python3 people_demo.py /tmp/demo.png
 Draw a new object here, not inside a scenes file, and add it to people_demo.py. If a stranger can't name it with the captions off, redraw it.
-shoe, shoes, wallet, van, car2, groceries, plates, sink, tin, receipt, photo, table, meal, tv, sofa, remote, cal_page, cal_stack, key, pencil, mug, tshirt, note, gift, phone_call, building, train"""
+shoe, shoes, wallet, van, car2, groceries, plates, sink, tin, receipt, photo, table, meal, tv, sofa, remote, cal_page, cal_stack, key, pencil, mug, tshirt, note, gift, phone_call, building, train,
+tome (book cover), books (stack), notebook (open, writes itself), mailbox, stove, pan, dish, chicken, eggs, cupdown, tipjar, trunk, signpost, papers, medal, ladder, plant, laptop2, newspaper, guitar, ball, dog"""
 from bkit import *
 
 class _u:
@@ -243,3 +244,119 @@ class Cue:
         return h[nth]
     def u(s, t, i, key, d=.5, lead=.1): return eo(seg(t, s(i, key) - lead, s(i, key) - lead + d))
     def pop(s, t, i, key, lead=.1): return pop(t, s(i, key) - lead)
+
+# ---- second set, 26 Dec 2026 ----
+def tome(x, y, w, a=1.0, title='', col=(.22, .42, .36), art=None, thick=.16):
+    """closed book standing on y, front cover towards us, 1.35 w tall. art: 'cabin', 'pot', 'heart' or None."""
+    h = w * 1.35; shadow(x, y, w * 1.15, a); frect(x - w * .5 + w * thick, y - h * .985, w, h * .97, 6, (.93, .90, .80), a)
+    for i in range(3): ln(x + w * (.52 + thick * .30 * i), y - h * .97, x + w * (.52 + thick * .30 * i), y - h * .03, (.76, .72, .62), a, 3)
+    frect(x - w * .5, y - h, w, h, 10, col, a); frect(x - w * .5, y - h, w * .09, h, 6, shade(col, .65), a)
+    if title: k = title.split('|'); [text(q, x + w * .04, y - h * (.86 - .15 * i), fit(q, w * .80, w * .20), CREAM, a) for i, q in enumerate(k)]
+    with _u(x + w * .04, y - h * .12, w):
+        if art == 'cabin':
+            shape([('M', -.27, 0), ('L', -.27, -.26), ('L', .27, -.26), ('L', .27, 0)], (.55, .36, .20), a); [shape([('M', -.27, -.065 * i), ('L', .27, -.065 * i)], None, a, (.38, .24, .13), .012, False) for i in range(1, 4)]
+            shape([('M', -.34, -.25), ('L', 0, -.48), ('L', .34, -.25)], (.74, .30, .24), a); shape([('M', -.05, 0), ('L', -.05, -.17), ('L', .07, -.17), ('L', .07, 0)], (.22, .14, .09), a); shape([('M', .14, -.10), ('L', .14, -.19), ('L', .22, -.19), ('L', .22, -.10)], GOLD, a)
+            for xx in (-.38, .40): shape([('M', xx - .09, 0), ('L', xx, -.40), ('L', xx + .09, 0)], (.13, .28, .20), a)
+        elif art == 'pot':
+            shape([('M', -.27, -.30), ('L', .27, -.30), ('L', .24, -.02), ('L', -.24, -.02)], (.82, .84, .87), a); shape([('M', -.33, -.24), ('L', .33, -.24)], None, a, (.55, .57, .62), .04, False); oval(0, -.31, .28, .05, (.60, .62, .67), a)
+            for i in range(3): shape([('M', -.14 + .14 * i, -.38), ('C', -.22 + .14 * i, -.46, -.06 + .14 * i, -.52, -.14 + .14 * i, -.60)], None, a, CREAM, .03, False)
+        elif art == 'heart': shape([('M', 0, -.02), ('C', -.42, -.26, -.22, -.52, 0, -.34), ('C', .22, -.52, .42, -.26, 0, -.02)], (.86, .30, .30), a)
+def books(x, y, w, n=4, a=1.0):
+    """n books lying in a pile."""
+    shadow(x, y, w, a); C = ((.74, .30, .26), (.24, .46, .56), (.88, .66, .26), (.30, .50, .34), (.48, .36, .60)); h = w * .17
+    for i in range(n): j = w * .05 * math.sin(i * 2.4); yy = y - h * (i + 1); frect(x - w * .5 + j, yy, w, h - 3, 8, C[i % 5], a); frect(x - w * .5 + j + w * .90, yy + h * .13, w * .12, h * .66, 3, CREAM, a); frect(x - w * .38 + j, yy + h * .25, w * .05, h * .45, 2, CREAM, a * .8); frect(x - w * .28 + j, yy + h * .40, w * .5, h * .14, 2, CREAM, a * .5)
+    return y - h * n
+def notebook(x, y, w, a=1.0, u=1.0, rot=0.0):
+    """open notebook centred on (x, y); u 0-1 = how much has been written."""
+    with _u(x, y, w, rot):
+        for s in (-1, 1): shape([('M', 0, -.30), ('C', s * .15, -.36, s * .35, -.35, s * .5, -.31), ('L', s * .5, .29), ('C', s * .35, .25, s * .15, .24, 0, .30)], CREAM, a, (.62, .56, .44), .010)
+        n = 12
+        for i in range(n):
+            q = cl(u * n - i); s = -1 if i < 6 else 1; yy = -.22 + .078 * (i % 6)
+            if q > 0: x0 = -.43 if s < 0 else .07; shape([('M', x0, yy)] + [('L', x0 + .36 * q * k / 9, yy + .012 * (-1) ** k) for k in range(1, 10)], None, a, (.20, .26, .44), .014, False)
+def mailbox(x, y, w, a=1.0, openp=1.0):
+    """country mailbox on a post; w = box length."""
+    ln(x, y - w * .95, x, y, (.40, .29, .19), a, w * .10); shadow(x, y, w * .5, a)
+    with _u(x, y - w * .92, w):
+        shape([('M', -.5, 0), ('L', -.5, -.26), ('C', -.5, -.52, -.14, -.52, -.14, -.26), ('L', -.14, 0)], (.08, .08, .10), a, (.66, .70, .76), .02)
+        shape([('M', -.14, 0), ('L', -.14, -.26), ('C', -.14, -.40, -.22, -.455, -.32, -.455), ('L', .32, -.455), ('C', .46, -.455, .5, -.36, .5, -.26), ('L', .5, 0)], (.56, .61, .68), a)
+        shape([('M', .20, -.20), ('L', .20, -.66), ('L', .36, -.66), ('L', .36, -.54), ('L', .24, -.54)], RED, a)
+        if openp > 0: shape([('M', -.5, 0), ('L', -.14, 0), ('L', -.20, .20 * openp), ('L', -.58, .20 * openp)], (.46, .50, .56), a)
+def stove(x, y, w, a=1.0, fire=1.0, t=0.0):
+    """cooker standing on y, .95 w tall; returns the hob y."""
+    h = w * .95; shadow(x, y, w, a); frect(x - w * .5, y - h, w, h, 10, (.82, .83, .85), a); frect(x - w * .5, y - h, w, h * .17, 8, (.55, .57, .61), a); [circle(x + w * q, y - h * .915, w * .038, (.18, .18, .20), a) for q in (-.34, -.18, .18, .34)]
+    box(x, y - h * .42, w * .74, h * .46, (.42, .44, .48), a, 8, (.12, .09, .08), 12); lampy = (.95, .50, .18); frect(x - w * .28, y - h * .30, w * .56, h * .07, 6, lampy, a * .55 * fire); ln(x - w * .33, y - h * .73, x + w * .33, y - h * .73, (.42, .44, .48), a, 12)
+    for i in range(5): q = .5 + .5 * math.sin(t * 13 + i * 2); poly([(x - w * .16 + w * .08 * i - 11, y - h), (x - w * .16 + w * .08 * i, y - h - (20 + 18 * q) * fire), (x - w * .16 + w * .08 * i + 11, y - h)], BLUE, a * fire, 0, (.35, .62, .98))
+    return y - h - 18
+def pan(x, y, w, a=1.0, burn=0.0, t=0.0, food=True, rot=0.0):
+    """frying pan resting on y, handle to the right; burn 0-1 = black food and thick smoke."""
+    with _u(x, y, w, rot):
+        shape([('M', .42, -.13), ('L', .98, -.24)], None, a, (.20, .20, .23), .07, False)
+        if food: shape([('M', -.30, -.16), ('C', -.24, -.34, .24, -.36, .32, -.16)], tuple(lerp(p, q, burn) for p, q in zip((.90, .62, .24), (.11, .09, .08))), a)
+        shape([('M', -.5, -.19), ('L', .5, -.19), ('C', .47, -.02, .38, 0, .32, 0), ('L', -.32, 0), ('C', -.38, 0, -.47, -.02, -.5, -.19)], (.27, .28, .32), a)
+    if burn > .05:
+        for i in range(9): q = (t * .55 + i / 9) % 1; circle(x + w * (.24 * math.sin(i * 2.1) + .10 * math.sin(t * 2 + i)), y - w * (.30 + .95 * q), w * (.10 + .17 * q), (.42, .42, .45), a * burn * .62 * math.sin(q * math.pi))
+def chicken(x, y, w, a=1.0, t=0.0):
+    """golden roast on a platter."""
+    shadow(x, y, w * 1.1, a); oval(x, y - w * .06, w * .60, w * .10, (.93, .93, .90), a)
+    with _u(x, y - w * .08, w):
+        shape([('M', -.42, 0), ('C', -.50, -.36, -.20, -.52, .06, -.46), ('C', .34, -.42, .48, -.22, .40, 0)], (.86, .53, .20), a); shape([('M', .10, -.02), ('C', .06, -.28, .34, -.30, .40, -.16), ('L', .60, -.26), ('C', .68, -.30, .70, -.20, .62, -.18), ('L', .44, -.04)], (.78, .44, .15), a, (.60, .32, .10), .012)
+        for xx in (-.46, -.36, .46): oval(xx, -.02, .09, .05, (.30, .56, .28), a)
+        for i in range(3): s = .04 * math.sin(t * 2 + i); shape([('M', -.20 + .17 * i, -.56), ('C', -.28 + .17 * i + s, -.66, -.12 + .17 * i - s, -.74, -.20 + .17 * i, -.84)], None, a * .7, WHITE, .025, False)
+def eggs(x, y, w, a=1.0, t=0.0):
+    """breakfast plate seen from the front-top: two fried eggs and a slice of toast."""
+    shadow(x, y, w * 1.05, a); oval(x, y - w * .13, w * .5, w * .15, (.96, .96, .94), a, (.72, .74, .78), 5); oval(x, y - w * .145, w * .38, w * .105, (.88, .89, .90), a)
+    with _u(x, y - w * .14, w):
+        for ex in (-.20, .03): shape([('M', ex - .14, 0), ('C', ex - .16, -.10, ex - .02, -.12, ex + .04, -.09), ('C', ex + .18, -.09, ex + .15, .05, ex + .02, .06), ('C', ex - .08, .08, ex - .14, .06, ex - .14, 0)], (1, 1, .98), a); oval(ex, -.035, .058, .045, (.98, .72, .16), a)
+        shape([('M', .13, .04), ('L', .13, -.21), ('C', .10, -.31, .20, -.33, .245, -.30), ('C', .29, -.33, .40, -.31, .37, -.21), ('L', .37, .04)], (.80, .55, .28), a, (.52, .32, .14), .018); shape([('M', .17, .0), ('L', .17, -.21), ('L', .33, -.21), ('L', .33, .0)], (.95, .80, .52), a)
+        for i in range(2): s = .04 * math.sin(t * 2.2 + i * 2); shape([('M', -.18 + .2 * i, -.20), ('C', -.26 + .2 * i + s, -.30, -.10 + .2 * i - s, -.38, -.18 + .2 * i, -.48)], None, a * .7, WHITE, .022, False)
+def cupdown(x, y, w, a=1.0, col=(.95, .95, .93)):
+    """clean cup turned upside down on its saucer."""
+    shadow(x, y, w * 1.2, a); oval(x, y - w * .06, w * .70, w * .10, (.86, .87, .89), a, (.64, .66, .70), 4)
+    with _u(x, y - w * .10, w): oval(.46, -.36, .15, .19, None, a, col, .07); shape([('M', -.44, 0), ('L', .44, 0), ('C', .42, -.40, .32, -.66, .20, -.70), ('L', -.20, -.70), ('C', -.32, -.66, -.42, -.40, -.44, 0)], col, a, (.70, .72, .76), .012); shape([('M', -.20, -.70), ('L', .20, -.70), ('L', .18, -.76), ('L', -.18, -.76)], shade(col, .86), a)
+def tipjar(x, y, w, a=1.0, fill=1.0, label='TIPS'):
+    """glass jar of coins and notes, 1.35 w tall."""
+    h = w * 1.3; shadow(x, y, w, a); n = int(26 * fill)
+    for i in range(int(3 * fill + .4)): note(x + w * (-.18 + .18 * i), y - h * (.98 + .05 * (i % 2)), w * .62, a, -1.2 + .5 * i)
+    frect(x - w * .5, y - h, w, h, w * .14, (.62, .76, .82), a * .28)
+    for i in range(n): circle(x - w * .36 + (i % 6) * w * .145, y - w * .10 - (i // 6) * w * .17, w * .088, GOLD, a); circle(x - w * .36 + (i % 6) * w * .145, y - w * .10 - (i // 6) * w * .17, w * .055, (.80, .58, .12), a)
+    P.quiet += 1; rrect(x - w * .5, y - h, w, h, w * .14); rgba((.85, .93, .97), a); P.c.set_line_width(7); P.c.stroke(); P.quiet -= 1
+    frect(x - w * .40, y - h * .66, w * .80, w * .36, 6, CREAM, a); text(label, x, y - h * .66 + w * .18, fit(label, w * .7, w * .28), INK, a)
+def trunk(x, y, w, a=1.0, openp=0.0):
+    """old travel chest standing on y; opens and glows."""
+    h = w * .46; shadow(x, y, w, a)
+    if openp > 0: stage_glow(x, y - h, w * .8, GOLD, .6 * openp * a); poly([(x - w * .5, y - h), (x + w * .5, y - h), (x + w * .46, y - h - w * .34 * openp), (x - w * .46, y - h - w * .34 * openp)], (.30, .19, .11), a, 8, (.42, .27, .15))
+    else: frect(x - w * .5, y - h * 1.42, w, h * .5, w * .08, (.50, .32, .18), a)
+    frect(x - w * .5, y - h, w, h, 8, (.50, .32, .18), a); [frect(x + w * q - w * .035, y - h, w * .07, h, 2, (.78, .60, .28), a) for q in (-.34, .34)]; frect(x - w * .06, y - h - 4, w * .12, w * .13, 4, GOLD, a)
+def signpost(x, y, w, s, a=1.0, face=1, col=(.52, .36, .22)):
+    """wooden arrow sign on a post."""
+    ln(x, y - w * .95, x, y, shade(col, .7), a, w * .07); shadow(x, y, w * .4, a); yy = y - w * .80; hh = w * .17
+    poly([(x - face * w * .5, yy - hh), (x + face * w * .40, yy - hh), (x + face * w * .58, yy), (x + face * w * .40, yy + hh), (x - face * w * .5, yy + hh)], shade(col, .6), a, 6, col); text(s, x, yy, fit(s, w * .82, w * .24), CREAM, a)
+def papers(x, y, w, a=1.0, rot=0.0):
+    """a few pages of notes, held or lying, centred on (x, y)."""
+    for i in (2, 1, 0):
+        with at(x, y, 1, rot + .10 * i): frect(x - w * .5, y - w * .65, w, w * 1.3, 4, shade(CREAM, 1 - .10 * i), a); [ln(x - w * .36, y - w * (.44 - .19 * k), x + w * (.36 - .15 * (k % 2)), y - w * (.44 - .19 * k), (.42, .42, .48), a * (i == 0), w * .05) for k in range(5)]
+def medal(x, y, w, a=1.0, s='1'):
+    poly([(x - w * .34, y - w * 1.25), (x - w * .06, y - w * 1.25), (x + w * .10, y - w * .45), (x - w * .10, y - w * .45)], RED, a, 0, (.80, .24, .24)); poly([(x + w * .34, y - w * 1.25), (x + w * .06, y - w * 1.25), (x - w * .10, y - w * .45), (x + w * .10, y - w * .45)], RED, a, 0, (.64, .16, .18)); circle(x, y - w * .10, w * .44, (.80, .58, .12), a); circle(x, y - w * .10, w * .36, GOLD, a); text(s, x, y - w * .10, w * .44, (.50, .32, .04), a)
+def plant(x, y, w, a=1.0, u=1.0):
+    """pot plant that grows with u."""
+    shadow(x, y, w * .7, a); g = (.24, .60, .34); h = w * 1.3 * u
+    if u > .05: ln(x, y - w * .45, x, y - w * .45 - h, g, a, w * .06)
+    for i in range(int(6 * u)): s = 1 if i % 2 else -1; q = y - w * .55 - h * (i + 1) / 7; shape_leaf(x, q, w * .42, s, a, g)
+    poly([(x - w * .32, y - w * .46), (x + w * .32, y - w * .46), (x + w * .24, y), (x - w * .24, y)], (.70, .36, .22), a, 0, (.76, .42, .26)); frect(x - w * .36, y - w * .54, w * .72, w * .13, 4, (.84, .48, .30), a)
+def shape_leaf(x, y, w, s, a, col):
+    with _u(x, y, w): shape([('M', 0, .10), ('C', s * .35, -.35, s * .8, -.32, s * 1.0, -.22), ('C', s * .8, .16, s * .35, .20, 0, .10)], col, a)
+def newspaper(x, y, w, a=1.0, head='NEWS', rot=0.0):
+    """front page centred on (x, y)."""
+    with at(x, y, 1, rot):
+        h = w * 1.2; frect(x - w * .5, y - h * .5, w, h, 3, (.90, .88, .80), a); text(head, x, y - h * .38, fit(head, w * .86, w * .22), INK, a); ln(x - w * .43, y - h * .27, x + w * .43, y - h * .27, INK, a, 4); frect(x - w * .43, y - h * .22, w * .42, h * .30, 2, (.46, .47, .48), a)
+        for i in range(6): ln(x + w * .05, y - h * (.20 - .055 * i), x + w * .43, y - h * (.20 - .055 * i), (.50, .49, .46), a, w * .022)
+        for i in range(5): ln(x - w * .43, y + h * (.16 + .06 * i), x + w * .43, y + h * (.16 + .06 * i), (.50, .49, .46), a, w * .022)
+def dog(x, y, w, a=1.0, t=0.0, face=1, col=(.72, .49, .27)):
+    """a sitting-standing dog, w long, tail wagging."""
+    shadow(x, y, w * .9, a)
+    with _u(x, y, w):
+        P.c.scale(face, 1); s = .10 * math.sin(t * 14)
+        for lx in (-.30, -.20, .16, .26): shape([('M', lx, -.30), ('L', lx, -.02)], None, a, shade(col, .8 if lx in (-.20, .26) else 1), .085, False)
+        shape([('M', -.36, -.42), ('C', -.48, -.52, -.52 + s, -.62, -.48 + s, -.72)], None, a, col, .06, False); shape([('M', -.38, -.26), ('C', -.42, -.52, -.20, -.54, .22, -.52), ('C', .40, -.50, .36, -.24, .22, -.24)], col, a)
+        shape([('M', .20, -.46), ('C', .16, -.76, .36, -.86, .46, -.76), ('L', .62, -.64), ('C', .66, -.56, .60, -.52, .50, -.54), ('L', .38, -.42)], col, a); shape([('M', .26, -.78), ('C', .14, -.80, .12, -.60, .20, -.54), ('C', .28, -.56, .32, -.68, .30, -.76)], shade(col, .62), a); oval(.62, -.62, .035, .028, INK, a); oval(.44, -.69, .022, .026, INK, a)

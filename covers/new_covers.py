@@ -65,6 +65,7 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (152, "m114-big-mac-index", "m114.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE BIG MAC INDEX", ["A JOKE."], "NOW IT'S IN TEXTBOOKS"),
  (153, "m116-cheese-bank", "m116.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "AN ITALIAN BANK TAKES", ["CHEESE."], "AS COLLATERAL FOR LOANS"),
  (154, "m118-fly-in-the-urinal", "m118.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE TINY FLY CUT SPILLS", ["80%."], "AT AMSTERDAM'S AIRPORT"),
+ (155, "m112-everest-at-73", "m112.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE CLIMBED EVEREST AT", ["73."], "A JAPANESE OFFICE WORKER"),
  (141, "m159-paperclip-to-house", "m159.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE RED PAPERCLIP", ["A HOUSE."], "FOURTEEN TRADES LATER"),
  (142, "m161-drank-the-bacteria", "m161.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A DOCTOR HAD A THEORY", ["HE DRANK IT."], "THEN HE WON A NOBEL PRIZE"),
  (143, "m163-one-man-forest", "m163.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE PLANTED IT HIMSELF", ["A FOREST."], "THEN TIGERS MOVED IN"),

@@ -36,7 +36,7 @@ def s6(t):
     office(); k, a = Q.pop(t, 6, 'view'); stage_glow(1100, F - 400, 520, GOLD, .4 * a); person(420, F, 540, 'stand', look='woman', to='point', u=.8)
     frect(900, 400, 760, 360, 12, (.10, .14, .22), 1); peaks(1280, 740, 740 * k, a); frect(1260, 400, 12, 360, 0, (.30, .32, .38), 1)
 def cover(F, T):
-    trail(); stage_glow(540, F - 400, 520, GOLD, .4); person(380, F, 700, 'stand', look='hiker', to='cheer', u=.8); flag(760, F - 20, 560, 1)
+    snowhill(a=1.0, jump=False); stage_glow(CX, F - 400, 520, GOLD, .4); person(380, F, 560, 'stand', look='hiker', to='point', u=.8); flag(760, F - 20, 480, 1)
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

@@ -4,7 +4,7 @@ from people import *
 from props import *
 TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
-ME = 'granny'
+ME = 'oseola'
 
 def sheets(y, a=1.0, t=0.0, n=4):
     ln(-20, y, W + 20, y, (.55, .50, .45), a, 6)
@@ -28,8 +28,8 @@ def s1(t):
 def s2(t):
     livingroom(); k, a = Q.pop(t, 2, 'buggy'); person(250, F, 520, 'stand', look=ME, to='point', u=.7); buggy(740, F - 10, 460 * k, a, int(10 * seg(t, S(2) + .5, S(2) + 2.5)))
 def s3(t):
-    street(); k, a = Q.pop(t, 3, 'walked'); p = 220 + 40 * t; person(p, F, 540, 'walk', look=ME, to='carry', u=.8); basket(p + 200, F - 140, 220, 1)
-    text('NO CAR', 760, 640, 130, WHITE, a, outline=11); cross(540, 640, 160 * eo(seg(t, S(3) + .4, S(3) + 1.2)), 1, RED, 1, 20)
+    street(); k, a = Q.pop(t, 3, 'car'); p = 220 + 40 * t; person(p, F, 540, 'walk', look=ME, to='carry', u=.8); basket(p + 200, F - 140, 220, 1)
+    text('NO CAR', 760, 640, 130, WHITE, a, outline=11); cross(760, 800, 150 * eo(seg(t, S(3) + .4, S(3) + 1.2)), 1, RED, 1, 20)
 def s4(t):
     campus(); k, a = Q.pop(t, 4, 'university'); person(250, F, 520, 'stand', look=ME, to='point', u=.7); cheque(760, 700, 440 * k, a, '$150,000', -.06); building(800, F - 10, 340, 5, a, (.30, .22, .38))
 def s5(t):
@@ -37,7 +37,7 @@ def s5(t):
     frect(640, F - 480, 240 * k, 24, 4, GOLD, a); poly([(680, F - 480), (840, F - 480), (760, F - 540)], GOLD, a, 0, GOLD); text('6th GRADE', CX, 700, 120, WHITE, a, outline=10)
 def s6(t):
     office(); k, a = Q.pop(t, 6, 'counts'); stage_glow(760, F - 300, 480, GOLD, .5 * a); person(250, F, 520, 'stand', look=ME, to='point', u=.7)
-    jar(760, F - 90, 240, 300, .1 + .7 * seg(t, S(6), S(6) + 2.5), 1, WHITE, GOLD); coin(760, 760 + 300 * eo(seg(t, S(6) + .3, S(6) + 1.3)), 56, 1)
+    jar(820, F - 150, 220, 280, .1 + .7 * seg(t, S(6), S(6) + 2.5), 1, WHITE, GOLD); coin(820, 760 + 280 * eo(seg(t, S(6) + .3, S(6) + 1.3)), 56, 1)
 def cover(F, T):
     farm(); stage_glow(CX, F - 500, 520, GOLD, .4); sheets(T - 60, 1, 0, 4); person(CX, F, 640, 'stand', look=ME, to='carry', u=.8)
 def _w(f):

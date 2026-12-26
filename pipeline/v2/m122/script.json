@@ -45,15 +45,15 @@
    "picture": "a doll buggy full of coins"
   },
   {
-   "text": "She had no car, so she walked everywhere.",
-   "caps": "SHE HAD NO CAR,|SO SHE *WALKED*|EVERYWHERE.",
-   "gap": 0.3,
-   "picture": "a woman walking with a laundry basket"
+   "text": "She had no car.",
+   "caps": "SHE HAD|NO *CAR.*",
+   "gap": 0.5,
+   "picture": "a woman with a laundry basket, a crossed-out car"
   },
   {
    "text": "Then she gave one hundred fifty thousand dollars to a university.",
    "caps": "THEN SHE GAVE ONE|*HUNDRED* FIFTY|THOUSAND DOLLARS|TO A UNIVERSITY.",
-   "gap": 0.3,
+   "gap": 0.6,
    "picture": "a big check $150,000 handed to a university"
   },
   {

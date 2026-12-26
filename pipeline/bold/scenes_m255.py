@@ -11,17 +11,17 @@ def s0(t):      # an F, held proudly
 def s1(t):      # the test
     classroom(''); [(desk(x, F, 330), person(x - 40, F, 520, 'write', look=l, mood=0)) for x, l in ((420, 'student'), (870, 'student2'), (1320, 'friend'))]; clock(1690, 420, 110, t, 1, WHITE, 1); sparkles(t, 18, GOLD, .7)
 def s2(t):      # how do you think you did
-    hallway(); g = Q.u(t, 2, 'think', .3, .1); person(420, F, 600, 'stand', look='woman', to='point', u=.45 + .2 * math.sin(t * 6), mood=0); person(1340, F, 600, 'stand', look='student', face=-1, to='think' , u=.45 + .25 * math.sin(t * 5), mood=1); bubble('HOW DID YOU DO?', 860, 350, 640, 190, max(.4, g), tail=-1) ; sparkles(t, 18, GOLD, .7)
+    campus(); g = Q.u(t, 2, 'think', .3, .1); person(420, F, 600, 'stand', look='woman', to='point', u=.45 + .2 * math.sin(t * 6), mood=0); person(1340, F, 600, 'stand', look='student', face=-1, to='think' , u=.45 + .25 * math.sin(t * 5), mood=1); bubble('HOW DID YOU DO?', 860, 350, 640, 190, max(.4, g), tail=-1) ; sparkles(t, 18, GOLD, .7)
 def rank(t, v, x=1000, a=1.0, col=RED):      # ten figures in a line, v beaten
     pass
 def bar(x, w, v, col, s, k, a=1.0):
     if P.glow or a <= .01: return
     h = 400 * v / 100 * k; frect(x - w / 2, F - h, w, h, 8, col, a); text(s, x, F - h - 70, 130, col, a, outline=12)
 def s3(t):      # really beat 12
-    classroom(''); k, a = Q.pop(t, 3, 'twelve'); person(400, F, 600, 'stand', look='student', to='slump' if a > 0 else 'stand', u=.4 + .2 * math.sin(t * 5), mood=-1 if a > 0 else 1); frect(880, F - 400, 170, 400, 8, (.20, .25, .34), 1) if not P.glow else None; bar(965, 170, 12, RED, '12%', max(.05, min(1, k)), a); label2('REAL', 965); person(1610, F, 590, 'stand', look='woman', face=-1, to='point', u=.5 + .25 * math.sin(t * 6), mood=0); sparkles(t, 18, GOLD, .7)
+    classroom(''); k, a = Q.pop(t, 3, 'twelve'); person(400, F, 600, 'stand', look='student', to='slump' if a > 0 else 'stand', u=.4 + .2 * math.sin(t * 5), mood=-1 if a > 0 else 1); frect(1005, F - 400, 170, 400, 8, (.20, .25, .34), 1) if not P.glow else None; bar(1090, 170, 12, RED, '12%', max(.05, min(1, k)), a); label2('REAL', 1090); person(1700, F, 590, 'stand', look='woman', face=-1, to='point', u=.5 + .25 * math.sin(t * 6), mood=0); sparkles(t, 18, GOLD, .7)
 def label2(s, x): text(s, x, F + 62, 74, WHITE, 1, outline=9)
 def s4(t):      # they guessed 62
-    classroom(''); k, a = Q.pop(t, 4, 'guessed'); [frect(x - 85, F - 400, 170, 400, 8, (.20, .25, .34), 1) if not P.glow else None for x in (965, 1300)]; bar(965, 170, 12, RED, '12%', 1); bar(1300, 170, 62, GOLD, '62%', eo(seg(t, S(4), S(4) + .7))); label2('REAL', 965); label2('GUESS', 1300); person(440, F, 610, 'stand', look='student', to='cheer', u=.6 + .3 * math.sin(t * 9), mood=1); sparkles(t, 18, GOLD, .7)
+    classroom(''); k, a = Q.pop(t, 4, 'guessed'); [frect(x - 85, F - 400, 170, 400, 8, (.20, .25, .34), 1) if not P.glow else None for x in (1090, 1430)]; bar(1090, 170, 12, RED, '12%', 1); bar(1430, 170, 62, GOLD, '62%', eo(seg(t, S(4), S(4) + .7))); label2('REAL', 1090); label2('GUESS', 1430); person(440, F, 610, 'stand', look='student', to='cheer', u=.6 + .3 * math.sin(t * 9), mood=1); sparkles(t, 18, GOLD, .7)
 def s5(t):      # the best guess too low
     classroom(''); g = Q.u(t, 5, 'low', .3, .15); person(560, F, 600, 'stand', look='student2', to='slump' if g > 0 else 'think', u=.45 + .2 * math.sin(t * 5), mood=-1); grade(1010, 450, 300, 1, 'A', .04 * math.sin(t * 5)); bubble('I FAILED', 1480, 380, 420, 180, max(.4, g), tail=-1) if g > 0 else None; sparkles(t, 18, GOLD, .7)
 def s6(t):      # you, worrying at night

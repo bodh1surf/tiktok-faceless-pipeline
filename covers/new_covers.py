@@ -102,6 +102,16 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
 (208, "m233-five-pence-bags", "m233.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE TINY PRICE", ["5 PENCE."], "SEVEN BILLION FEWER BAGS"),
 (209, "m235-seventy-seven-year-degree", "m235.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE STARTED AT 18", ["77 YEARS."], "TO FINISH HER DEGREE"),
 (210, "m237-two-neighbors-beach", "m237.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "IT TOOK TWO PEOPLE", ["4,000 TONS."], "THEN THE TURTLES HATCHED"),
+(211, "m239-great-stink", "m239.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE SMELL THAT FIXED A CITY", ["LONDON STANK."], "PARLIAMENT COULD SMELL IT"),
+(212, "m241-birthday-country", "m241.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ON HIS WIFE'S BIRTHDAY", ["HIS OWN COUNTRY"], "ONE PERSON LIVES THERE"),
+(213, "m243-luckiest-merchant", "m243.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "EVERY IDEA WAS BAD", ["HE GOT RICHER."], "OR SO THE STORY GOES"),
+(214, "m245-ten-minute-haircut", "m245.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NO SMALL TALK", ["10 MINUTES."], "400 SHOPS OPENED"),
+(215, "m247-price-of-a-chair", "m247.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SAME COFFEE. SIT DOWN.", ["PAY DOUBLE."], "WHY ITALIANS STAND"),
+(216, "m249-bottles-by-the-bin", "m249.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "MONEY BY THE TRASH", ["25 CENTS."], "WHY GERMANS LEAVE IT"),
+(217, "m251-ten-bestsellers", "m251.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "TEN BESTSELLERS", ["AFTER 70."], "AND A RED COFFIN"),
+(218, "m253-too-old-at-23", "m253.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "TOLD HE WAS TOO OLD", ["AT 23."], "NOBEL PRIZE AT 97"),
+(219, "m255-confident-students", "m255.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THEY FAILED THE TEST", ["FELT GREAT."], "THE BEST ONES DOUBTED"),
+(220, "m257-spotting-lies", "m257.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CAN YOU SPOT A LIAR?", ["54%."], "A COIN GETS 50"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

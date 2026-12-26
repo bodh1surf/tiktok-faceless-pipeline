@@ -21,7 +21,7 @@ def bigwin(x, y, w, t, g):
     if P.glow: return
     frect(x - w / 2, y - w * .44, w, w * .88, 6, (.74, .68, .58), 1); frect(x - w * .46, y - w * .40, w * .92, w * .80, 2, (.14, .20, .38), 1); circle(x + w * .28, y - w * .22, 40, (.96, .94, .82), 1); ln(x, y - w * .4, x, y + w * .4, (.74, .68, .58), 1, 16); ln(x - w * .46, y, x + w * .46, y, (.74, .68, .58), 1, 16); q = (t * 1.1) % 1; [ln(x + (40 + 60 * q) * math.cos(k), y + (40 + 60 * q) * math.sin(k), x + (80 + 110 * q) * math.cos(k), y + (80 + 110 * q) * math.sin(k), WHITE, (1 - q) * g, 10) for k in (.3, 1.35, 2.4, 3.4, 4.5, 5.5)]
 def s5(t):      # the rival
-    terrace(1, 4 if Q.u(t, 5, 'rod', .2, 0) > 0 else None); person(620, F, 590, 'stand', look='grandad', to='carry', u=.85 + .1 * math.sin(t * 8), mood=1); rod(690, 520, 640, -200, 90 + 20 * math.sin(t * 9), 1, t, .3); person(1760, F, 570, 'stand', look='marysmith', face=-1, to='refuse', u=.45 + .25 * math.sin(t * 6), mood=-1); sparkles(t, 18, GOLD, .7)
+    terrace(1, 4 if Q.u(t, 5, 'rod', .2, 0) > 0 else None); person(620, F, 590, 'stand', look='grandad', to='carry', u=.85 + .1 * math.sin(t * 8), mood=1); rod(690, 520, 700, -170, 70 + 24 * math.sin(t * 9), 1, t, 0); person(1760, F, 570, 'stand', look='marysmith', face=-1, to='refuse', u=.45 + .25 * math.sin(t * 6), mood=-1); sparkles(t, 18, GOLD, .7)
 def s6(t):      # into the seventies
     street(); k, a = Q.pop(t, 6, 'seventies'); car2(1330, F, 560, (.86, .56, .22)); shoot(430, t, 580, 900, 330, 1.1) if a <= 0 else person(430, F, 580, 'stand', look='marysmith', to='cheer', u=.45 + .3 * math.sin(t * 7), mood=1); text("1970s", 1000, 400, 300 * max(.4, k), GOLD, a, outline=18); sparkles(t, 18, GOLD, .7)
 def s7(t):      # you

@@ -7,7 +7,7 @@ Q = Cue(); init = Q.init; S = Q.S
 
 def no(x, t, to='cheer', m=1, h=590, face=1, look='nola'): person(x, F, h, 'stand', look=look, to=to, u=.45 + .22 * math.sin(t * 6), mood=m, face=face)
 def s0(t):      # count up to the diploma
-    hall(seats=False); n = int(lerp(1, 77, eo(seg(t, .1, 1.5)))); stage_glow(560, 480, 360, GOLD, .7); no(500, t); diploma(900, 520, 360, 1, .04 * math.sin(t * 4)); text(f'{n}', 1480, 460, 420, GOLD, 1, outline=22); sparkles(t, 18, GOLD, .7)
+    hall(seats=False); n = int(lerp(1, 77, eo(seg(t, .1, 1.5)))); stage_glow(560, 480, 360, GOLD, .7); no(500, t); diploma(900, 520, 360, 1, .04 * math.sin(t * 4), 'DIPLOMA', 'COLLEGE'); text(f'{n}', 1480, 460, 420, GOLD, 1, outline=22); sparkles(t, 18, GOLD, .7)
 def s1(t):      # by mail at eighteen
     farm(); k, a = Q.pop(t, 1, 'eighteen'); no(480, t, 'carry', 1, 580, 1, 'nolayoung'); mailbox(900, F, 230, 1, 1); letter(720, 440 + 8 * math.sin(t * 5), 230, 1, -.08, 'LESSON 1'); text('18', 1440, 470, 400 * max(.4, k), GOLD, a, outline=21); sparkles(t, 18, GOLD, .7)
 def s2(t):      # farm and sons
@@ -26,8 +26,8 @@ def gradp(x, look, t, h=570):
     if P.glow: return
     y = F - h * .985; path(P.c, [(x - 92, y - 6), (x, y - 40), (x + 92, y - 6), (x, y + 28)], (.12, .16, .32), 1); ln(x + 60, y - 4, x + 66, y + 54, GOLD, 1, 8)
 def s6(t):      # to a hundred
-    classroom(); k, a = Q.pop(t, 6, 'hundred'); g = Q.u(t, 6, "master's", .3, .1); no(460, t, 'cheer', 1); diploma(830, 480, 330, g, .04 * math.sin(t * 4), 'MASTER'); text('100', 1440, 470, 380 * max(.4, k), GOLD, a, outline=21); sparkles(t, 18, GOLD, .7)
+    classroom(); k, a = Q.pop(t, 6, 'hundred'); g = Q.u(t, 6, "master's", .3, .1); no(460, t, 'cheer', 1); diploma(830, 480, 330, g, .04 * math.sin(t * 4), 'MASTER', 'DEGREE'); text('100', 1440, 470, 380 * max(.4, k), GOLD, a, outline=21); sparkles(t, 18, GOLD, .7)
 def s7(t):      # you
     bedroom(bed_x=-900); g = Q.u(t, 7, 'finish', .3, .15); person(470, F, 600, 'stand', kind='you', to='think', u=.5 + .2 * math.sin(t * 4)); table(1060, F, 460); books(1000, F - 150, 230, 4); notebook(1180, F - 250, 170, 1, .4); text('?', 1580, 440, 370 * max(.4, g), GOLD, g, outline=20); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): hall(seats=False); stage_glow(330, F - 300, 330, GOLD, .7); gradp(330, 'nola', 1); diploma(740, F - 260, 380)
+def cover(F, T): hall(seats=False); stage_glow(330, F - 300, 330, GOLD, .7); gradp(330, 'nola', 1); diploma(740, F - 260, 380, 1, 0, 'DIPLOMA', 'COLLEGE')

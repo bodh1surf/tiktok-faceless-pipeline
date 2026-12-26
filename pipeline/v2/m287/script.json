@@ -24,7 +24,7 @@
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Solas (Jamie Duffy)",
  "caption": "Cut this tree and it bleeds. Comment if you would visit. #itreallyhappened #truestory #socotra #nature #fyp",
- "facts": "Socotra (Yemen, Indian Ocean): dragon's blood tree has bright red sap/resin that bleeds when the trunk is cut (Wikipedia: bright red sap used commercially; National Geographic: bleeds deep crimson resin); locals harvest the resin for medicine, painting pottery and even nail varnish and makeup (National Geographic; Wikipedia says only 'used commercially': Researcher, second page for the uses); about 37% of plant species are found nowhere else (Wikipedia 37% of 835; UNESCO 37% of 825, 307 endemic; National Geographic 37% of 825: say 'about thirty-seven percent'); World Heritage Site since 2008 (all three). Sources: https://en.wikipedia.org/wiki/Socotra ; https://whc.unesco.org/en/list/1263 ; https://www.nationalgeographic.com/environment/article/socotra-yemen-biodiversity-photography . Yemen.",
+ "facts": "Socotra (Yemen, Indian Ocean): dragon's blood tree has bright red sap/resin that bleeds when the trunk is cut (Wikipedia: bright red sap used commercially; National Geographic: bleeds deep crimson resin); the resin has been used for medicine, painting pottery and even nail polish (National Geographic; Biographic: merchants carried the resin abroad for those uses; Wikipedia: used commercially); about 37% of plant species are found nowhere else (Wikipedia 37% of 835; UNESCO 37% of 825, 307 endemic; National Geographic 37% of 825: say 'about thirty-seven percent'); World Heritage Site since 2008 (all three). Sources: https://en.wikipedia.org/wiki/Socotra ; https://whc.unesco.org/en/list/1263 ; https://www.nationalgeographic.com/environment/article/socotra-yemen-biodiversity-photography ; https://www.biographic.com/saving-the-dragons-blood/ . Yemen.",
  "lines": [
   {
    "text": "Cut this tree and it bleeds.",
@@ -45,8 +45,8 @@
    "picture": "a trunk with a cut and bright red resin dripping"
   },
   {
-   "text": "Locals harvest the resin for medicine, pottery paint, and even nail varnish.",
-   "caps": "LOCALS HARVEST THE|RESIN FOR|MEDICINE,|POTTERY PAINT,|AND EVEN NAIL|*VARNISH*.",
+   "text": "The resin has been used for medicine, pottery paint, and even nail polish.",
+   "caps": "THE RESIN HAS BEEN|USED FOR MEDICINE,|POTTERY PAINT,|AND EVEN NAIL|*POLISH*.",
    "gap": 0.3,
    "picture": "a woman painting nails and pottery with red resin"
   },

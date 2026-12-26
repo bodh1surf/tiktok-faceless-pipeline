@@ -12,7 +12,7 @@ def form(x, y, w, t):
     if P.glow: return
     with on_(x, y, .02 * math.sin(t * 3)): frect(-w / 2, -w * .58, w, w * 1.16, 6, (.96, .95, .90), 1); text('AGE 23', 0, -w * .42, w * .22, INK, 1); [frect(-w * .38, -w * .22 + w * .15 * i, w * (.76 if i % 2 else .60), w * .035, 0, (.72, .74, .78), 1) for i in range(5)]
 def s1(t):      # blackboard, professor points at young geniuses
-    classroom(''); g = Q.u(t, 1, 'great', .3, .1); atom(980, 440, 170, t); person(380, F, 600, 'stand', look='goodyoung', to='cheer' if g <= 0 else 'slump', u=.35 + .2 * math.sin(t * 6), mood=1 if g <= 0 else -1); prof(1560, t, u=.5 + .3 * math.sin(t * 7)); sparkles(t, 18, GOLD, .7)
+    classroom(''); g = Q.u(t, 1, 'great', .3, .1); atom(800, 440, 150, t); bubble('TOO LATE!', 1210, 420, 400, 170, max(.4, g), tail=1) if g > 0 else None; person(380, F, 600, 'stand', look='goodyoung', to='cheer' if g <= 0 else 'slump', u=.35 + .2 * math.sin(t * 6), mood=1 if g <= 0 else -1); prof(1560, t, u=.5 + .3 * math.sin(t * 7)); sparkles(t, 18, GOLD, .7)
 def atom(x, y, r, t, a=1.0):
     if P.glow: return
     c = P.c
@@ -25,10 +25,9 @@ def s3(t):      # fifty-seven, battery part
     lab(); k, a = Q.pop(t, 3, 'fifty-seven'); g = Q.u(t, 3, 'battery', .3, .2); person(380, F, 600, 'stand', look='good57', to='carry', u=.75 + .15 * math.sin(t * 7), mood=1); text('57', 780, 380, 260 * max(.4, k), GOLD, a, outline=18); battery(1270, 560, 640, 1, 1, .02 * math.sin(t * 4), t, True); puff(1270, 380, 40, (1, .9, .4), g * (.5 + .5 * math.sin(t * 9))) if False else None; [boltz(1130 + 140 * i, 330 + 10 * math.sin(t * 8 + i), 90, g) for i in range(3)]; sparkles(t, 18, GOLD, .7)
 def boltz(x, y, w, a): bolt(x, y, w, a) if a > 0 else None
 def s4(t):      # phones everywhere, charging
-    subway(); g = Q.u(t, 4, 'phone', .4, .2); [(person(x, F, 580, 'phone', look=l, face=f, mood=1)) for x, l, f in ((300, 'woman', 1), (620, 'student', 1), (1660, 'man', -1))]; smartphone(1130, 500, 480, 1, .03 * math.sin(t * 4), lambda *z: battphone(*z, t=t, g=g)); sparkles(t, 18, GOLD, .7)
-def battphone(*z, t=0, g=1): None
+    subway(); g = Q.u(t, 4, 'phone', .4, .2); [(person(x, F, 580, 'phone', look=l, face=f, mood=1)) for x, l, f in ((300, 'woman', 1), (620, 'student', 1), (1660, 'man', -1))]; smartphone(1130, 500, 480, 1, .03 * math.sin(t * 4), lambda w, h: battery(0, 0, h * .62, 1, max(.1, (t * .7) % 1.05), -math.pi / 2)); sparkles(t, 18, GOLD, .7)
 def s5(t):      # empty pocket
-    office(); g = Q.u(t, 5, 'penny', .3, .15); person(560, F, 600, 'stand', look='good57', to='refuse', u=.45 + .25 * math.sin(t * 6), mood=0); wallet(1060, 560, 420, 1, 0); penny(1060, 380, 100, 1 - .8 * g); cross(1060, 380, 110, g, RED, 1, 30) if g > 0 else None; [note(1480 + 60 * math.sin(i), F - 40 - 46 * i, 280, 1, .04 * math.sin(i * 3), '100') for i in range(6)]; sign(1480, 340, 330, 'THEM', 1, (.93, .90, .80), INK); sparkles(t, 18, GOLD, .7)
+    office(); g = Q.u(t, 5, 'penny', .3, .15); person(560, F, 600, 'stand', look='good57', to='refuse', u=.45 + .25 * math.sin(t * 6), mood=0); wallet(1060, 560, 420, 1, 0); penny(1060, 380, 100, 1 - .8 * g); cross(1060, 380, 110, g, RED, 1, 30) if g > 0 else None; [note(1480 + 60 * math.sin(i), F - 40 - 60 * i, 370, 1, .04 * math.sin(i * 3), '100') for i in range(4)]; sign(1480, 340, 330, 'THEM', 1, (.93, .90, .80), INK); sparkles(t, 18, GOLD, .7)
 def s6(t):      # the Nobel
     hall(); k, a = Q.pop(t, 6, 'ninety-seven'); g = Q.u(t, 6, 'nobel', .3, .15); stage_glow(700, 460, 340, GOLD, .7); person(700, F, 600, 'stand', look='good97', to='cheer', u=.4 + .25 * math.sin(t * 6), mood=1); nobel(1040, 480, 130 * max(.5, g), g, t) if g > 0 else None; text('97', 1430, 450, 330 * max(.4, k), GOLD, a, outline=18); sparkles(t, 18, GOLD, .7)
 def nobel(x, y, r, a, t):

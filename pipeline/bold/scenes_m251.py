@@ -7,7 +7,7 @@ Q = Cue(); init = Q.init; S = Q.S
 
 COLS = ((.24, .46, .56), (.62, .28, .34), (.36, .50, .30), (.72, .50, .22), (.40, .32, .56))
 def s0(t):      # ten novels
-    livingroom(); n = 1 + int(9.99 * eo(seg(t, 0, 1.5))); [novel(850 + 180 * (i % 5), 370 + 265 * (i // 5), 155, 1, .03 * math.sin(t * 4 + i), COLS[i % 5], 'NOVEL') for i in range(n)]; person(420, F, 600, 'stand', look='wesley', to='cheer', u=.4 + .25 * math.sin(t * 6), mood=1); sparkles(t, 18, GOLD, .7)
+    livingroom(); n = 1 + int(9.99 * eo(seg(t, 0, 1.5))); [novel(850 + 180 * (i % 5), 370 + 265 * (i // 5), 155, 1, .03 * math.sin(t * 4 + i), COLS[i % 5], '') for i in range(n)]; person(420, F, 600, 'stand', look='wesley', to='cheer', u=.4 + .25 * math.sin(t * 6), mood=1); sparkles(t, 18, GOLD, .7)
 def s1(t):      # throws pages in the bin
     livingroom(); g = Q.u(t, 1, 'threw', .3, .1); basketbin(1150, F, 260); person(560, F, 600, 'stand', look='wesley', to='carry', u=.6 + .25 * math.sin(t * 6), mood=-1); [ball(lerp(760, 1150, q), 520 - 230 * math.sin(math.pi * q) + 60 * q, 44) for q in ((t * .9 + i / 3) % 1 for i in range(3))]; [ball(1080 + 75 * i, F - 268 - 20 * (i % 2), 46) for i in range(3)]; papers(1560, F - 60, 300); sparkles(t, 18, GOLD, .7)
 def ball(x, y, r):
@@ -23,7 +23,7 @@ def s3(t):      # jewellery then knitting
 def s4(t):      # one novel
     office(); g = eb(Q.u(t, 4, 'novel', .35, .2)); stage_glow(1060, 480, 330, GOLD, .6); novel(1060, 500, 280 * max(.6, g), 1, .03 * math.sin(t * 4), COLS[0], 'NOVEL'); person(560, F, 600, 'stand', look='wesley', to='cheer', u=.3 + .4 * g + .12 * math.sin(t * 9), mood=1); person(1570, F, 600, 'stand', look='boss', face=-1, to='point', u=.5 + .25 * math.sin(t * 6), mood=1); sparkles(t, 18, GOLD, .7)
 def s5(t):      # three million copies
-    mall(); k, a = Q.pop(t, 5, 'three'); n = int(min(18, 3 + (t - S(5)) * 9)); [novel(900 + 150 * (i % 6), 700 - 150 * (i // 6), 120, 1, .05 * math.sin(i), COLS[i % 5], 'NOVEL') for i in range(n) if not (a > 0 and i >= 12)]; text('3 MILLION', 1270, 350, fit('3 MILLION', 880, 220) * max(.4, k), GOLD, a, outline=18); person(420, F, 600, 'stand', look='wesley', to='cheer', u=.45 + .3 * math.sin(t * 8), mood=1); sparkles(t, 18, GOLD, .7)
+    mall(); k, a = Q.pop(t, 5, 'three'); n = int(min(18, 3 + (t - S(5)) * 9)); [novel(900 + 150 * (i % 6), 700 - 150 * (i // 6), 120, 1, .05 * math.sin(i), COLS[i % 5], '') for i in range(n) if not (a > 0 and i >= 12)]; text('3 MILLION', 1270, 350, fit('3 MILLION', 880, 220) * max(.4, k), GOLD, a, outline=18); person(420, F, 600, 'stand', look='wesley', to='cheer', u=.45 + .3 * math.sin(t * 8), mood=1); sparkles(t, 18, GOLD, .7)
 def s6(t):      # red coffin
     livingroom(); g = Q.u(t, 6, 'red', .3, .1); stage_glow(1160, F - 150, 330, RED, .3 + .3 * g); redcoffin(1160, F, 860, 1); [starp(960 + 230 * i, F - 190, 40 * (.6 + .5 * math.sin(t * 7 + i * 2)), g) for i in range(3)]; person(430, F, 600, 'stand', look='wesley', to='point', u=.5 + .25 * math.sin(t * 6), mood=1); sparkles(t, 18, GOLD, .7)
 def starp(x, y, r, a):

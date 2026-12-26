@@ -5,13 +5,12 @@ from props import *
 TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
-def fort(t, x=1120, w=800, fl=1.0): sea(); seafort(x, F + 10, w, 1, t, fl); waves(F + 8, (.20, .46, .64), 1, 9, 1.4, 0) if not P.glow else None
+def fort(t, x=1120, w=800, fl=1.0): sea(); seafort(x, F + 110, w, 1, t, fl); waves(F + 8, (.20, .46, .64), 1, 9, 1.4, 0) if not P.glow else None
 def small(x, y, h, look, **k): person(x, y, h, 'stand', look=look, bob=True, **k)
 def s0(t):      # fort with a birthday cake and two people on deck
-    fort(t, 1120, 860, 1); g = eo(seg(t, .5, 1.0)); person(260, F + 40, 560, 'stand', look='bates', to='cheer', u=.45 + .3 * math.sin(t * 7), mood=1); person(520, F + 40, 540, 'stand', look='joan', to='cheer', u=.5 + .3 * math.sin(t * 7 + 1), mood=1); sparkles(t, 18, GOLD, .7)
+    fort(t, 1200, 640, 1); g = eo(seg(t, .5, 1.0)); person(260, F + 40, 560, 'stand', look='bates', to='cheer', u=.45 + .3 * math.sin(t * 7), mood=1); person(520, F + 40, 540, 'stand', look='joan', to='cheer', u=.5 + .3 * math.sin(t * 7 + 1), mood=1); sparkles(t, 18, GOLD, .7)
 def s1(t):      # he rows out to it
-    fort(t, 1330, 720, 0); u = eio(seg(t, S(1), Q(1, 'coast') + .4)); boat(lerp(360, 700, u), F + 30, 420, 1, t, lambda x, y, h: person(x, y, h * 1.0, 'stand', look='bates', to='point', u=.5 + .2 * math.sin(t * 5), mood=1)) if BOATOK else None; sparkles(t, 18, GOLD, .7)
-BOATOK = True
+    fort(t, 1330, 630, 0); u = eio(seg(t, S(1), Q(1, 'coast') + .4)); boat(lerp(360, 700, u), F + 30, 420, 1, t, lambda x, y: person(x, y, 520, 'stand', look='bates', to='point', u=.5 + .2 * math.sin(t * 5), mood=1)); sparkles(t, 18, GOLD, .7)
 def s2(t):      # flag goes up
     sea(); u = eo(Q.u(t, 2, 'flag', .8, .1)); deck(); ln(1230, F, 1230, 230, (.86, .86, .88), 1, 16); sealflag(1238, lerp(620, 250, u), 480, 1, t); person(860, F, 600, 'stand', look='bates', to='cheer', u=.5 + .25 * math.sin(t * 9), mood=1); g = Q.u(t, 2, 'independent', .3, .1); ln(980, 420, 1230, 400, (.80, .76, .66), .9, 6) if u < 1 else None; sparkles(t, 26, GOLD, .9) if g > 0 else None; sparkles(t, 18, GOLD, .7)
 def deck():
@@ -30,8 +29,8 @@ def note8(x, y, w, a):
     if P.glow: return
     circle(x - w * .3, y + w * .5, w * .24, GOLD, a); circle(x + w * .3, y + w * .4, w * .24, GOLD, a); ln(x - w * .10, y + w * .5, x - w * .10, y - w * .5, GOLD, a, 11); ln(x + w * .50, y + w * .4, x + w * .50, y - w * .6, GOLD, a, 11); ln(x - w * .10, y - w * .5, x + w * .50, y - w * .6, GOLD, a, 22)
 def s6(t):      # an official says no
-    office(); g = Q.u(t, 6, 'recognizes', .3, .1); passport(880, 500, 520, 1, None, .02 * math.sin(t * 4)); cross(880, 500, 190, g, RED, 1, 34) if g > 0 else None; person(1520, F, 600, 'stand', look='officer', face=-1, to='refuse', u=.5 + .3 * math.sin(t * 7), mood=-1); person(330, F, 580, 'stand', look='bates', to='refuse', u=.35 + .15 * math.sin(t * 5), mood=0); sparkles(t, 18, GOLD, .7)
+    office(); g = Q.u(t, 6, 'recognizes', .3, .1); passport(880, 500, 600, 1, None, .02 * math.sin(t * 4)); cross(880, 500, 190, g, RED, 1, 34) if g > 0 else None; person(1520, F, 600, 'stand', look='officer', face=-1, to='refuse', u=.5 + .3 * math.sin(t * 7), mood=-1); person(330, F, 580, 'stand', look='bates', to='refuse', u=.35 + .15 * math.sin(t * 5), mood=0); sparkles(t, 18, GOLD, .7)
 def s7(t):      # one person waving
-    fort(t, 1000, 1050, 1); g = Q.u(t, 7, 'one', .3, .1); person(700, F - 610, 210, 'stand', look='guard', to='cheer', u=.5 + .4 * math.sin(t * 9), mood=1) if False else None; person(480, F + 30, 1, 'stand') if False else None; person(330, F + 40, 570, 'stand', look='guard', to='cheer', u=.5 + .4 * math.sin(t * 9), mood=1); text('1', 1010, 660, 300 * max(.4, g), GOLD, g, outline=18); sparkles(t, 18, GOLD, .7)
+    fort(t, 1120, 640, 1); g = Q.u(t, 7, 'one', .3, .1); person(700, F - 610, 210, 'stand', look='guard', to='cheer', u=.5 + .4 * math.sin(t * 9), mood=1) if False else None; person(480, F + 30, 1, 'stand') if False else None; person(330, F + 40, 570, 'stand', look='guard', to='cheer', u=.5 + .4 * math.sin(t * 9), mood=1); text('1', 640, 560, 300 * max(.4, g), GOLD, g, outline=18); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): sea(); seafort(690, F + 10, 560, 1, 1, 1); waves(F + 8, (.20, .46, .64), 1, 9, 1.4, 0); _, _, hd = person(230, F + 40, 560, 'stand', look='joan', to='cheer', u=.5, mood=1); crown(hd[0], hd[1] - 74, 140)

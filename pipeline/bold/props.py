@@ -1489,7 +1489,7 @@ def bottle(x, y, h, a=1.0, rot=0.0, col=(.30, .62, .44), plastic=True):
 def bottlemachine(x, y, h, a=1.0, t=0.0, slip=0.0):
     """bottle return machine standing on y; slip 0-1 = the paper slip coming out."""
     if a <= .01 or P.glow: return
-    w = h * .56; frect(x - w / 2, y - h, w, h, 14, (.30, .50, .42), a); frect(x - w * .42, y - h * .95, w * .84, h * .13, 6, (.93, .95, .93), a); text('BOTTLES', x, y - h * .885, fit('BOTTLES', w * .74, h * .10), (.16, .36, .28), a); circle(x, y - h * .60, h * .15, (.76, .80, .82), a); circle(x, y - h * .60, h * .115, (.08, .10, .12), a); frect(x - w * .36, y - h * .36, w * .34, h * .09, 5, (.10, .16, .18), a); circle(x + w * .24, y - h * .315, h * .032, (.40, .94, .56), a * (.6 + .4 * math.sin(t * 6))); frect(x - w * .22, y - h * .20, w * .44, h * .025, 2, (.08, .10, .12), a)
+    w = h * .56; frect(x - w / 2, y - h, w, h, 14, (.30, .50, .42), a); frect(x - w * .42, y - h * .95, w * .84, h * .13, 6, (.93, .95, .93), a); text('BOTTLES', x, y - h * .885, fit('BOTTLES', w * .81, h * .12), (.16, .36, .28), a); circle(x, y - h * .60, h * .15, (.76, .80, .82), a); circle(x, y - h * .60, h * .115, (.08, .10, .12), a); frect(x - w * .36, y - h * .36, w * .34, h * .09, 5, (.10, .16, .18), a); circle(x + w * .24, y - h * .315, h * .032, (.40, .94, .56), a * (.6 + .4 * math.sin(t * 6))); frect(x - w * .22, y - h * .20, w * .44, h * .025, 2, (.08, .10, .12), a)
     if slip > 0: frect(x - w * .19, y - h * .19, w * .38, h * .16 * slip, 0, (.98, .98, .95), a)
 def streetbin(x, y, h, a=1.0):
     """public litter bin on a post, standing on y."""
@@ -1509,7 +1509,7 @@ def redcoffin(x, y, w, a=1.0, cup=0.0, t=0.0):
     if cup > 0: mug(x + w * .16, y - w * .245, w * .20, a * cup, (.94, .94, .92), t); books(x - w * .14, y - w * .27, w * .20, 2, a * cup)
 def novel(x, y, w, a=1.0, rot=0.0, col=(.24, .46, .56), s='A NOVEL'):
     if a <= .01 or P.glow: return
-    with on_(x, y, rot) as c: h = w * 1.44; frect(-w * .46, -h * .5 + 8, w * .98, h, 4, (.93, .90, .80), a); frect(-w * .5, -h * .5, w, h, 6, col, a); frect(-w * .5, -h * .5, w * .09, h, 5, shade(col, .7), a); text(s, w * .04, -h * .24, fit(s, w * .74, w * .26), WHITE, a); circle(w * .04, h * .12, w * .20, shade(col, 1.45), a); path(c, [(-w * .30, h * .36), (-w * .1, h * .20, w * .16, h * .22, w * .38, h * .36)], shade(col, .7), a)
+    with on_(x, y, rot) as c: h = w * 1.44; frect(-w * .46, -h * .5 + 8, w * .98, h, 4, (.93, .90, .80), a); frect(-w * .5, -h * .5, w, h, 6, col, a); frect(-w * .5, -h * .5, w * .09, h, 5, shade(col, .7), a); text(s, w * .04, -h * .24, fit(s, w * .74, w * .26), WHITE, a) if s else frectc(c, -w * .28, -h * .32, w * .64, h * .12, 3, (.96, .94, .86), a); circle(w * .04, h * .12, w * .20, shade(col, 1.45), a); path(c, [(-w * .30, h * .36), (-w * .1, h * .20, w * .16, h * .22, w * .38, h * .36)], shade(col, .7), a)
 def canvas(x, y, w, a=1.0, rot=0.0, u=1.0, tag=''):
     """framed folk painting of a snowy farm centred on (x, y); u 0-1 = how much is painted; tag = price tag."""
     if a <= .01 or P.glow: return

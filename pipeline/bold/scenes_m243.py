@@ -7,7 +7,7 @@ Q = Cue(); init = Q.init; S = Q.S
 
 def coins(x, t, n=5): [circle(x + 90 * math.sin(i * 2.4), F - 30 - ((t * 260 + i * 97) % 420), 34, GOLD, 1) if not P.glow else None for i in range(n)]
 def s0(t):      # he shrugs, money rains
-    oldtown(dx=None); q = [(300 + i * 173) % 1500 + 200 for i in range(9)]; [note(x, 260 + (t * 300 + i * 131) % 560, 170, .95, .3 * math.sin(t * 3 + i), '100') for i, x in enumerate(q) if abs(x - 960) > 190]; person(960, F, 610, 'stand', look='dexter', to='refuse', u=.5 + .3 * math.sin(t * 6), mood=1); stage_glow(960, 470, 320, GOLD, .5); sparkles(t, 18, GOLD, .7)
+    oldtown(dx=None); q = [(300 + i * 173) % 1500 + 200 for i in range(9)]; [(circle(x, 260 + (t * 300 + i * 131) % 520, 44, (.80, .58, .18), 1), circle(x, 260 + (t * 300 + i * 131) % 520, 36, (.98, .80, .34), 1)) if not P.glow else None for i, x in enumerate(q) if abs(x - 960) > 190]; person(960, F, 610, 'stand', look='dexter', to='refuse', u=.5 + .3 * math.sin(t * 6), mood=1); stage_glow(960, 470, 320, GOLD, .5); sparkles(t, 18, GOLD, .7)
 def s1(t):      # bed warmers on a ship to palm trees
     beach(); u = seg(t, S(1), S(2)); palm(1690, F, 520); oldship(lerp(1020, 1200, u), F - 60, 560, 1, t); person(330, F, 590, 'stand', look='dexter', to='point', u=.5 + .25 * math.sin(t * 6), mood=1); bedwarmer(560, 640, 400, 1, -.25 + .08 * math.sin(t * 4)); sparkles(t, 18, GOLD, .7)
 def s2(t):      # ladles for molasses
@@ -30,6 +30,6 @@ def s6(t):      # the added page of marks
     livingroom(); g = Q.u(t, 6, 'page', .3, .1); u = Q.u(t, 6, 'complained', .3, .1); person(320, F, 580, 'stand', look='woman', to='refuse', u=.5 + .3 * math.sin(t * 7) if g <= 0 else .2, mood=-1); person(1600, F, 600, 'stand', look='dexter', face=-1, to='carry', u=.7 + .12 * math.sin(t * 6), mood=1)
     page(960, 500, 620, (', , , , , , ,', '. . . . . . .', '! ! ! ! ! !', '? ? ? ? ? ?') if g > 0 else ('WHERE DOES', 'IT STOP AND', 'WHO KNOWS', 'NOT ME'), t); sparkles(t, 18, GOLD, .7)
 def s7(t):      # sprinkle like salt
-    livingroom(); page(1130, 590, 560, ('PUT THEM IN', 'WHERE YOU', 'LIKE', ''), t); saltshaker(1000, 330 + 14 * math.sin(t * 12), 210, 1, 2.35 + .15 * math.sin(t * 12), 1, t); person(520, F, 610, 'stand', look='dexter', to='point', u=.75 + .15 * math.sin(t * 12), mood=1); sparkles(t, 18, GOLD, .7)
+    livingroom(); page(1130, 610, 600, ('', '', 'ANYWHERE', 'YOU LIKE'), t); saltshaker(1040, 315 + 14 * math.sin(t * 12), 210, 1, 2.35 + .15 * math.sin(t * 12), 1, t); person(520, F, 610, 'stand', look='dexter', to='point', u=.75 + .15 * math.sin(t * 12), mood=1); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): beach(); syrupvat(690, F, 400, 1, 0); bedwarmer(690, F - 300, 480, 1, -.6, 1); person(240, F, 560, 'stand', look='dexter', to='cheer', u=.6, mood=1)

@@ -18,7 +18,7 @@
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+0%",
+ "rate": "-3%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
@@ -29,32 +29,32 @@
   {
    "text": "The worst students thought they did great.",
    "caps": "THE WORST|STUDENTS THOUGHT|THEY DID *GREAT*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "Researchers gave them a test, on logic and grammar.",
    "caps": "RESEARCHERS GAVE|THEM A TEST,|ON LOGIC AND|*GRAMMAR*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "Then they asked, how do you think you did?",
    "caps": "THEN THEY ASKED,|HOW DO YOU THINK|YOU *DID*?",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "The bottom group really beat about twelve percent of the class.",
    "caps": "THE BOTTOM GROUP|REALLY BEAT ABOUT|TWELVE PERCENT OF|THE *CLASS*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "They guessed sixty-two.",
    "caps": "THEY GUESSED|SIXTY-*TWO*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "And the best students? They guessed too low.",
    "caps": "AND THE BEST|STUDENTS?|THEY GUESSED TOO|*LOW*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "So if you keep worrying you're not good enough,",

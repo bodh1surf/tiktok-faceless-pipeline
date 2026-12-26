@@ -21,7 +21,7 @@ def s2(t):      # no good
 def s3(t):      # jewellery then knitting
     livingroom(); a_ = Q.u(t, 3, 'jewelry', .3, .1); b_ = Q.u(t, 3, 'knitted', .3, .1); person(380, F, 600, 'stand', look='wesley', to='carry', u=.65 + .2 * math.sin(t * 8), mood=0); necklace(860, 470, 360, 1, t); saletag(1060, 640, 260, '', 'SOLD', a_, .04) if a_ > 0 else None; knitting(1450, 520, 400, max(.25, b_), t); sparkles(t, 18, GOLD, .7)
 def s4(t):      # one novel
-    office(); g = eb(Q.u(t, 4, 'novel', .35, .2)); stage_glow(1060, 480, 330, GOLD, .6); novel(1060, 500, 280 * max(.6, g), 1, .03 * math.sin(t * 4), COLS[0], 'NOVEL'); person(560, F, 600, 'stand', look='wesley', to='cheer', u=.3 + .4 * g + .12 * math.sin(t * 9), mood=1); person(1570, F, 600, 'stand', look='boss', face=-1, to='point', u=.5 + .25 * math.sin(t * 6), mood=1); sparkles(t, 18, GOLD, .7)
+    office(); g = eb(Q.u(t, 4, 'novel', .35, .2)); stage_glow(1060, 480, 330, GOLD, .6); novel(1060, 500, 300 * max(.95, g), 1, .03 * math.sin(t * 4), COLS[0], 'NOVEL'); person(560, F, 600, 'stand', look='wesley', to='cheer', u=.3 + .4 * g + .12 * math.sin(t * 9), mood=1); person(1570, F, 600, 'stand', look='boss', face=-1, to='point', u=.5 + .25 * math.sin(t * 6), mood=1); sparkles(t, 18, GOLD, .7)
 def s5(t):      # three million copies
     mall(); k, a = Q.pop(t, 5, 'three'); n = int(min(18, 3 + (t - S(5)) * 9)); [novel(900 + 150 * (i % 6), 700 - 150 * (i // 6), 120, 1, .05 * math.sin(i), COLS[i % 5], '') for i in range(n) if not (a > 0 and i >= 12)]; text('3 MILLION', 1270, 350, fit('3 MILLION', 880, 220) * max(.4, k), GOLD, a, outline=18); person(420, F, 600, 'stand', look='wesley', to='cheer', u=.45 + .3 * math.sin(t * 8), mood=1); sparkles(t, 18, GOLD, .7)
 def s6(t):      # red coffin

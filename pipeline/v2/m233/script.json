@@ -18,7 +18,7 @@
  ],
  "engine": "edge",
  "voice": "en-US-AndrewMultilingualNeural",
- "rate": "+2%",
+ "rate": "-1%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
  "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
@@ -29,27 +29,27 @@
   {
    "text": "Five pence got rid of seven billion bags.",
    "caps": "FIVE PENCE GOT|RID OF SEVEN|BILLION *BAGS*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "In England, plastic bags used to be free.",
    "caps": "IN ENGLAND,|PLASTIC BAGS USED|TO BE *FREE*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "The average person took a hundred and forty a year.",
    "caps": "THE AVERAGE|PERSON TOOK A|HUNDRED AND FORTY|A *YEAR*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "Then the big stores had to charge five pence for each.",
    "caps": "THEN THE BIG|STORES HAD TO|CHARGE FIVE PENCE|FOR *EACH*.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "Nobody was banned. You could still buy one.",
    "caps": "NOBODY WAS|BANNED.|YOU COULD STILL|*BUY* ONE.",
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "text": "A hundred and forty bags became ten.",

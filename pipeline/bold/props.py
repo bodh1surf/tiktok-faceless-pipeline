@@ -1455,7 +1455,7 @@ def saltshaker(x, y, h, a=1.0, rot=0.0, pour=0.0, t=0.0):
     """glass salt shaker centred on (x, y); pour = punctuation marks falling out."""
     if a <= .01 or P.glow: return
     with on_(x, y, rot, h) as c: path(c, [(-.17, -.24), (.17, -.24), (.23, .42), (-.23, .42)], (.72, .82, .88), a * .8); path(c, [(-.18, .02), (.20, .02), (.23, .42), (-.23, .42)], (.97, .97, .96), a); path(c, [(-.20, -.24), (-.16, -.44, .16, -.44, .20, -.24)], (.66, .70, .76), a); [shape_e(dx, -.33, .018, .018, INK, a) for dx in (-.07, 0, .07)]
-    if pour > 0: [text(',.;!?:'[i % 6], x - h * .45 + h * .16 * (i % 4) - h * .1, y + h * .35 + ((t * 260 + i * 67) % (h * 1.1)), h * .34, WHITE, a * pour * max(0, 1 - ((t * 260 + i * 67) % (h * 1.1)) / (h * 1.1)), outline=5) for i in range(8)]
+    if pour > 0: [text(',!?.'[i], x + h * (.42 * i - .40), y + h * .45 + ((t * 260 + i * 97) % h), h * .42, WHITE, a * pour * min(1, 2.2 * (1 - ((t * 260 + i * 97) % h) / h)), outline=6) for i in range(4)]
 def barberchair(x, y, h, a=1.0, col=(.80, .26, .26)):
     if a <= .01 or P.glow: return
     with on_(x, y, 0, h) as c: shape_e(0, -.02, .26, .05, (.62, .66, .72), a); frectc(c, -.05, -.30, .10, .28, .01, (.70, .74, .80), a); frectc(c, -.27, -.42, .52, .13, .04, col, a); path(c, [(-.24, -.36), (-.32, -.98), (-.18, -1.0), (-.10, -.36)], col, a); path(c, [(-.22, -.56), (.20, -.56)], (.86, .88, .92), a, .05); path(c, [(.22, -.32), (.36, -.12)], (.70, .74, .80), a, .045); path(c, [(.28, -.10), (.46, -.10)], (.70, .74, .80), a, .045)

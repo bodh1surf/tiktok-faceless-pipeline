@@ -30,6 +30,6 @@ def s6(t):      # the added page of marks
     livingroom(); g = Q.u(t, 6, 'page', .3, .1); u = Q.u(t, 6, 'complained', .3, .1); person(320, F, 580, 'stand', look='woman', to='refuse', u=.5 + .3 * math.sin(t * 7) if g <= 0 else .2, mood=-1); person(1600, F, 600, 'stand', look='dexter', face=-1, to='carry', u=.7 + .12 * math.sin(t * 6), mood=1)
     page(960, 500, 620, (', , , , , , ,', '. . . . . . .', '! ! ! ! ! !', '? ? ? ? ? ?') if g > 0 else ('WHERE DOES', 'IT STOP AND', 'WHO KNOWS', 'NOT ME'), t); sparkles(t, 18, GOLD, .7)
 def s7(t):      # sprinkle like salt
-    livingroom(); page(1130, 610, 600, ('', '', 'ANYWHERE', 'YOU LIKE'), t); saltshaker(1040, 315 + 14 * math.sin(t * 12), 210, 1, 2.35 + .15 * math.sin(t * 12), 1, t); person(520, F, 610, 'stand', look='dexter', to='point', u=.75 + .15 * math.sin(t * 12), mood=1); sparkles(t, 18, GOLD, .7)
+    livingroom(); page(1130, 610, 600, ('', '', 'ANYWHERE', 'YOU LIKE'), t); saltshaker(1040, 315 + 14 * math.sin(t * 12), 210, 1, 2.35 + .15 * math.sin(t * 12), 1, t * .8); person(520, F, 610, 'stand', look='dexter', to='point', u=.75 + .15 * math.sin(t * 12), mood=1); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): beach(); syrupvat(690, F, 400, 1, 0); bedwarmer(690, F - 300, 480, 1, -.6, 1); person(240, F, 560, 'stand', look='dexter', to='cheer', u=.6, mood=1)

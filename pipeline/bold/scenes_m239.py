@@ -15,7 +15,7 @@ def river(t):
     london(); frect(-40, F - 40, W + 80, H, 0, (.34, .34, .18), 1) if not P.glow else None
     [ln((i * 211 + 120 * t) % (W + 200) - 100, F - 10 + 30 * (i % 5), (i * 211 + 120 * t) % (W + 200) + 10, F - 10 + 30 * (i % 5), (.50, .50, .26), 1, 7) for i in range(16)] if not P.glow else None
 def s2(t):      # years go by, a politician shrugs
-    parliament(); n = int(max(0, t - S(2)) * 5); person(520, F, 590, 'stand', look='mp', to='refuse', u=.45 + .25 * math.sin(t * 6), mood=0); cal_stack(1180, 530, 420, 4, 1, 'YEARS', str(1 + n)); sparkles(t, 18, GOLD, .7)
+    parliament(); n = int(max(0, t - S(2)) * 5); person(520, F, 590, 'stand', look='mp', to='refuse', u=.45 + .25 * math.sin(t * 6), mood=0); cal_stack(1180, 550, 380, 4, 1, 'YEARS', str(1 + n)); sparkles(t, 18, GOLD, .7)
 def s3(t):      # smell crawls in through the window
     parliament(); u = eo(Q.u(t, 3, 'reached', .6, .2)); [stink(lerp(520 + 0 * i, 700 + 250 * i, u), lerp(560, 600, u), 230 + 80 * u, .95, t + i, 3) for i in range(3)]; person(1560, F, 590, 'stand', look='mp2', face=-1, to='refuse', u=.35 + .4 * u + .1 * math.sin(t * 9), mood=-1); person(250, F, 580, 'stand', look='mp', to='refuse', u=.3 + .4 * u + .1 * math.sin(t * 8), mood=-1); sparkles(t, 18, GOLD, .7)
 def s4(t):      # soaked curtains, smell still there
@@ -28,7 +28,7 @@ def hankie(x, y, w, t):
 def limb_(x, y, w): path(P.c, [(x + w * .30, y + w * .9), (x + w * .02, y + w * .16)], (.95, .95, .92), 1, 30)
 def s6(t):      # money, then sewers
     sewer(); m = Q.u(t, 6, 'money', .3, .1); k, a = Q.pop(t, 6, 'miles'); person(330, F, 580, 'stand', look='baza', to='point', u=.5 + .25 * math.sin(t * 6), mood=1)
-    if a <= 0: [note(860 + 400 * (i % 2), 700 - 185 * (i // 2) + 8 * math.sin(t * 5 + i), 370, m, .05 * (i % 3 - 1), '100') for i in range(4)] if m > 0 else None
+    if a <= 0: [note(860 + 400 * (i % 2), 700 - 185 * (i // 2) + 8 * math.sin(t * 5 + i), 370, m, .05 * (i % 3 - 1), '') for i in range(4)] if m > 0 else None
     else: text('82 MILES', 1130, 500, fit('82 MILES', 900, 260) * max(.4, k), GOLD, a, outline=18)
     sparkles(t, 18, GOLD, .7)
 def s7(t):      # the boss has to smell it

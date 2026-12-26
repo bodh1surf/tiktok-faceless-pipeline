@@ -229,3 +229,12 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m90 buffett-99 (9:16) | 1 | **APPROVED** | 10 (2 2 2 2 2) | motiv/m90.md |
 | m107 wrong-number | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m107.md |
 | m89 diner-tip | 2 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m89-r2.md |
+
+| m97 daycare-fine (9:16) | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m97.md |
+| m105 janitor-diploma | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m105.md |
+| m109 feeney | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m109.md |
+| m111 onoda | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m111.md |
+| m113 funk | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m113.md |
+| m115 ranger | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m115.md |
+| m117 super-soaker | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m117.md |
+| m84 commute-six-weeks | 2 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m84-r2.md |

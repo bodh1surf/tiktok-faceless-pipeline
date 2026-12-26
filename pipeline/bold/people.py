@@ -138,6 +138,9 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
         rgba(lk[2], a); c.fill()
     limb((hip, (neck[0], neck[1])), .135, lk[0] if lk else col)
     if lk and lk[3] == 'suit': limb(((neck[0] + face * .035 * h, neck[1] - .01 * h), (neck[0] * .45 + face * .035 * h, neck[1] * .45)), .030, RED)
+    if look == 'fauja':      # three-piece suit: shirt, tie, waistcoat buttons, lapel, all to the front
+        nx, ny = neck; fr = lambda q, o: (nx * q + face * o * h, ny * q); limb((fr(.98, .030), fr(.42, .036)), .058, (.95, .95, .93)); limb((fr(.80, .036), fr(.34, .040)), .024, RED); limb((fr(.36, .034), fr(.14, .030)), .060, (.36, .40, .56))
+        for q in (.32, .22, .12): c.new_path(); c.arc(*mv(fr(q, .042)), .009 * h, 0, 7); rgba(GOLD, a); c.fill()
     c.new_path(); c.arc(*mv(head), SEG['head'] * h, 0, 7); rgba(col, a * (.7 if P.glow else 1)); c.fill()
     if lk:
         q = SEG['head'] * h; c.save(); c.translate(*mv(head)); c.rotate(rn * face); c.scale(face, 1); rgba(lk[2], a); c.new_path()

@@ -24,7 +24,7 @@ def s3(t):      # the chair is empty, the Tuesdays go
     diner(nx=800); chair(470); y = six(800); person(1330, F, 590, 'stand', look='waitress', face=-1, to='think', u=.8 * eo(seg(t, S(3), S(3) + .5)), mood=-1); eggs(720, y, 260, 1 - Q.u(t, 3, 'next', .5), 0)
     for i, (w, n) in enumerate((('tuesday', 0), ('next', 0))): k, a = Q.pop(t, 3, w, .25); xx = 1660; r = (-.06, .07)[i]; cal_page(xx, 400 + 215 * i, 220 * k, a, r, 'TUE', 'TUE'); cross(xx, 420 + 215 * i, 62 * k, 1, RED, a, 20)
 def s4(t):      # one clean cup, all year
-    diner(nx=1000); v = seg(t, S(4), S(5) - .2); w = math.sin(t * 8); person(420, F, 590, 'stand', look='waitress', to='carry', u=.7 + .15 * w); u = Q.u(t, 4, 'clean', .5, .2); y = six(980, 700); stage_glow(900, y - 60, 300, GOLD, .5 * u); cupdown(870, y, 210, u); n = 1 + int(51 * v); cal_stack(1640, F, 210, 2 + int(16 * v), 1, 'WEEK', str(n))
+    diner(nx=1000); v = seg(t, S(4), S(5) - 1.1); w = math.sin(t * 8); person(420, F, 590, 'stand', look='waitress', to='carry', u=.7 + .15 * w); u = Q.u(t, 4, 'clean', .5, .2); y = six(980, 700); stage_glow(900, y - 60, 300, GOLD, .5 * u); cupdown(870, y, 210, u); n = 1 + int(51 * v); cal_stack(1640, F, 210, 2 + int(16 * v), 1, 'WEEK', str(n))
 def s5(t):      # his son sits down
     diner(name=''); u = eo(seg(t, S(5), S(5) + .8)); x = lerp(120, 440, u)
     if u > .96: seat(440, 'man', to='talk', u=.7 * Q.u(t, 5, 'moved', .3))

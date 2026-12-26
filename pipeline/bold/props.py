@@ -251,7 +251,7 @@ def tome(x, y, w, a=1.0, title='', col=(.22, .42, .36), art=None, thick=.16):
     h = w * 1.35; shadow(x, y, w * 1.15, a); frect(x - w * .5 + w * thick, y - h * .985, w, h * .97, 6, (.93, .90, .80), a)
     for i in range(3): ln(x + w * (.52 + thick * .30 * i), y - h * .97, x + w * (.52 + thick * .30 * i), y - h * .03, (.76, .72, .62), a, 3)
     frect(x - w * .5, y - h, w, h, 10, col, a); frect(x - w * .5, y - h, w * .09, h, 6, shade(col, .65), a)
-    if title: k = title.split('|'); [text(q, x + w * .04, y - h * (.86 - .15 * i), fit(q, w * .80, w * .20), CREAM, a) for i, q in enumerate(k)]
+    if title: k = title.split('|'); [text(q, x + w * .04, y - h * (.86 - .185 * i), fit(q, w * .80, w * .27), CREAM, a) for i, q in enumerate(k)]
     with _u(x + w * .04, y - h * .12, w):
         if art == 'cabin':
             shape([('M', -.27, 0), ('L', -.27, -.26), ('L', .27, -.26), ('L', .27, 0)], (.55, .36, .20), a); [shape([('M', -.27, -.065 * i), ('L', .27, -.065 * i)], None, a, (.38, .24, .13), .012, False) for i in range(1, 4)]
@@ -288,14 +288,14 @@ def stove(x, y, w, a=1.0, fire=1.0, t=0.0):
     box(x, y - h * .42, w * .74, h * .46, (.42, .44, .48), a, 8, (.12, .09, .08), 12); lampy = (.95, .50, .18); frect(x - w * .28, y - h * .30, w * .56, h * .07, 6, lampy, a * .55 * fire); ln(x - w * .33, y - h * .73, x + w * .33, y - h * .73, (.42, .44, .48), a, 12)
     for i in range(5): q = .5 + .5 * math.sin(t * 13 + i * 2); poly([(x - w * .16 + w * .08 * i - 11, y - h), (x - w * .16 + w * .08 * i, y - h - (20 + 18 * q) * fire), (x - w * .16 + w * .08 * i + 11, y - h)], BLUE, a * fire, 0, (.35, .62, .98))
     return y - h - 18
-def pan(x, y, w, a=1.0, burn=0.0, t=0.0, food=True, rot=0.0):
+def pan(x, y, w, a=1.0, burn=0.0, t=0.0, food=True, rot=0.0, rise=.95, drift=0.0):
     """frying pan resting on y, handle to the right; burn 0-1 = black food and thick smoke."""
     with _u(x, y, w, rot):
         shape([('M', .42, -.13), ('L', .98, -.24)], None, a, (.20, .20, .23), .07, False)
         if food: shape([('M', -.30, -.16), ('C', -.24, -.34, .24, -.36, .32, -.16)], tuple(lerp(p, q, burn) for p, q in zip((.90, .62, .24), (.11, .09, .08))), a)
         shape([('M', -.5, -.19), ('L', .5, -.19), ('C', .47, -.02, .38, 0, .32, 0), ('L', -.32, 0), ('C', -.38, 0, -.47, -.02, -.5, -.19)], (.27, .28, .32), a)
     if burn > .05:
-        for i in range(9): q = (t * .55 + i / 9) % 1; circle(x + w * (.24 * math.sin(i * 2.1) + .10 * math.sin(t * 2 + i)), y - w * (.30 + .95 * q), w * (.10 + .17 * q), (.42, .42, .45), a * burn * .62 * math.sin(q * math.pi))
+        for i in range(9): q = (t * .55 + i / 9) % 1; circle(x + w * (.24 * math.sin(i * 2.1) + .10 * math.sin(t * 2 + i) + drift * q), y - w * (.30 + rise * q), w * (.10 + .17 * q), (.42, .42, .45), a * burn * .62 * math.sin(q * math.pi))
 def chicken(x, y, w, a=1.0, t=0.0):
     """golden roast on a platter."""
     shadow(x, y, w * 1.1, a); oval(x, y - w * .06, w * .60, w * .10, (.93, .93, .90), a)

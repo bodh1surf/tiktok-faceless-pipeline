@@ -48,6 +48,7 @@ LOOKS = {
  'worker': ((.93, .55, .18), (.26, .32, .44), (.95, .80, .20), 'hat'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
+LOW = ('sit', 'write', 'kneel', 'huddle'); UPRIGHT = ('stand', 'walk', 'run')
 def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, bob=True, swing=0.0, look=None, mood=None):
     """x = hips, y = ground under the feet. face 1 right, -1 left. to/u blends into a second pose.
     look = clothes and hair (LOOKS); 'you' is always plain cyan, so leave look out for the viewer's own figure.
@@ -64,7 +65,10 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
             b = math.sin(t * 2.6 + x * .01); v[0] += 1.6 * b; v[2] += 3 * b; v[4] -= 3 * b; v[1] += 2 * math.sin(t * 1.7 + x)
         return v
     A = ang(pose)
-    if to: B = ang(to); q = eio(u); A = [lerp(m, n, q) for m, n in zip(A, B)]
+    if to:
+        B = ang(to); q = eio(u)
+        if pose in LOW and to not in UPRIGHT: B[6:] = A[6:]      # someone sitting stays seated: only the arms and back change
+        A = [lerp(m, n, q) for m, n in zip(A, B)]
     def step(p, deg, L): r = math.radians(deg); return p[0] + face * math.sin(r) * L * h, p[1] + math.cos(r) * L * h
     # hips at origin first, then drop so the lowest foot touches y
     hip = (0.0, 0.0); k1 = step(hip, A[6], SEG['th']); f1 = step(k1, A[7], SEG['sh']); k2 = step(hip, A[8], SEG['th']); f2 = step(k2, A[9], SEG['sh'])

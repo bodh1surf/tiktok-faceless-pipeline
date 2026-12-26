@@ -2,8 +2,8 @@
  "id": "m107",
  "title": "A wrong number wished her happy birthday for eleven years",
  "series": "People You Know",
- "part": 11,
- "series_tag": "PEOPLE YOU KNOW 11",
+ "part": 12,
+ "series_tag": "PEOPLE YOU KNOW 12",
  "hooks": [
   "Eleven birthdays, one wrong number.",
   "Every birthday, a stranger wrote back.",
@@ -33,20 +33,20 @@
    "picture": "frame 0: a phone with an old contact MIA and a reply bubble from an unknown number, giant 11 YEARS, ? ring; pop 0.4 s phone, 1.2 s ring"
   },
   {
-   "text": "Every birthday, Ana texted her old friend Mia, who had moved away and changed her number.",
-   "caps": "EVERY BIRTHDAY,|ANA TEXTED HER OLD|FRIEND *MIA*,|WHO HAD MOVED AWAY|AND CHANGED HER|NUMBER.",
+   "text": "Ana and Mia shared a birthday. Every year, Ana texted her. Then Mia's number changed.",
+   "caps": "ANA AND MIA|SHARED A *BIRTHDAY*.|EVERY YEAR,|ANA TEXTED HER.|THEN MIA'S NUMBER|CHANGED.",
    "gap": 0.3,
    "picture": "a GIANT phone, Ana typing, a moving van in the window"
   },
   {
-   "text": "She never knew. The text went to a stranger named Sam.",
-   "caps": "SHE NEVER KNEW.|THE TEXT WENT TO A|*STRANGER* NAMED|SAM.",
+   "text": "Ana never knew. Her texts went to a stranger named Sam.",
+   "caps": "ANA NEVER KNEW.|HER TEXTS WENT TO|A *STRANGER* NAMED|SAM.",
    "gap": 0.3,
    "picture": "a message flies to a man in a kitchen with a phone"
   },
   {
-   "text": "Sam never said wrong number. He wrote back, thank you, happy birthday to you too.",
-   "caps": "SAM NEVER SAID|WRONG NUMBER.|HE *WROTE* BACK,|THANK YOU,|HAPPY BIRTHDAY TO|YOU TOO.",
+   "text": "Sam never said wrong number. He wrote back, happy birthday to you too.",
+   "caps": "SAM NEVER SAID|WRONG NUMBER.|HE *WROTE* BACK,|HAPPY BIRTHDAY|TO YOU TOO.",
    "gap": 0.3,
    "picture": "Sam smiles and types a reply"
   },

@@ -1,0 +1,73 @@
+{
+ "id": "m119",
+ "title": "Last place made him a hero",
+ "series": "It Really Happened",
+ "part": 7,
+ "series_tag": "IT REALLY HAPPENED 7",
+ "hooks": [
+  "Last place made him a hero.",
+  "A plasterer jumped at the Olympics. Finished last.",
+  "Eddie Edwards was the only British ski jumper.",
+  "The Olympic last-place finisher everyone loved.",
+  "He came last twice and made history.",
+  "Fifty-five meters, last place, a rule named after him.",
+  "The IOC changed a rule because of one man.",
+  "An Olympic tourist became a legend.",
+  "The plasterer from Cheltenham who jumped like an eagle.",
+  "Eddie the Eagle: last twice, adored everywhere."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Last place made him a hero. Comment the best thing you ever failed at. #story #olympics #itreallyhappened #funny #fyp",
+ "facts": "Eddie Edwards, British ski jumper, Calgary 1988: last place in both the 70 m (two jumps of 55.0 m) and 90 m (71 m and 67 m); a plasterer when he qualified; the only British ski jumper after 55th at the 1987 World Championships; the IOC afterwards required Olympic hopefuls to place in the top 30% or top 50 competitors, whichever is fewer ('Eddie the Eagle rule'); public warm to him, press called him 'Mr. Magoo'; Frank King: 'Some of you have even soared like an eagle.' Source: https://en.wikipedia.org/wiki/Eddie_Edwards_(ski_jumper) . Researcher to confirm. Not American.",
+ "lines": [
+  {
+   "text": "Last place made him a hero.",
+   "caps": "LAST PLACE MADE|HIM A *HERO*.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant ski jump ramp, a plasterer cyan YOU in goggles at the top, scoreboard LAST, ? ring; pop 0.4 s ramp, 1.2 s scoreboard"
+  },
+  {
+   "text": "Eddie Edwards was a plasterer from England who wanted to go to the Olympics.",
+   "caps": "EDDIE EDWARDS WAS|A *PLASTERER* FROM|ENGLAND WHO WANTED|TO GO TO THE|OLYMPICS.",
+   "gap": 0.3,
+   "picture": "a man with a plastering trowel, a small ski"
+  },
+  {
+   "text": "He failed as a downhill skier. So he switched to ski jumping.",
+   "caps": "HE FAILED AS A|DOWNHILL SKIER.|SO HE *SWITCHED* TO|SKI JUMPING.",
+   "gap": 0.3,
+   "picture": "a skier falls, a ramp appears"
+  },
+  {
+   "text": "He was the only British ski jumper in the whole country.",
+   "caps": "HE WAS THE *ONLY*|BRITISH SKI JUMPER|IN THE WHOLE|COUNTRY.",
+   "gap": 0.3,
+   "picture": "one figure on a huge empty hill"
+  },
+  {
+   "text": "At the Olympics, he finished last in both events. Fifty-five meters, then seventy-one.",
+   "caps": "AT THE OLYMPICS,|HE FINISHED *LAST*|IN BOTH EVENTS.|FIFTY-FIVE METERS,|THEN SEVENTY-ONE.",
+   "gap": 0.3,
+   "picture": "a scoreboard with his name at the bottom twice"
+  },
+  {
+   "text": "The crowd roared for him anyway.",
+   "caps": "THE *CROWD* ROARED|FOR HIM ANYWAY.",
+   "gap": 0.3,
+   "picture": "a stadium of cheering fans, a gold glow"
+  },
+  {
+   "text": "The Olympics even changed its rules afterward, because of him.",
+   "caps": "THE OLYMPICS EVEN|CHANGED ITS *RULES*|AFTERWARD,|BECAUSE OF HIM.",
+   "gap": 0.15,
+   "picture": "a rulebook page with a stamp, a tiny skier on it",
+   "punch": true
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 # POST m86: Ten percent stopped  (NO. 90)
-Status: **READY**  ·  Target slot: **Sat 2 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sat 2 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m86-ten-percent-stopped.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m86-ten-percent-stopped.mp4`) |

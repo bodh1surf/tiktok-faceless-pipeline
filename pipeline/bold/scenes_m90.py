@@ -5,7 +5,7 @@ from props import *
 TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 FB = F - 130
-BX, BW, BT = 830, 150, 880          # bar centre x, width, top y
+BX, BW, BT = 830, 150, 940          # bar centre x, width, top y
 PX, PH = 250, 800                   # the person: x and height
 def bar(frac, a=1.0, glow=0.0):
     bh = FB - BT
@@ -15,7 +15,7 @@ def bar(frac, a=1.0, glow=0.0):
     rrect(BX - BW / 2, FB - h, BW, h, 26); rgba(GOLD, a); P.c.fill()
     if glow: stage_glow(BX, FB - h, 260, GOLD, glow)
 def age(n, a=1.0, col=WHITE, k=1.0):
-    with at(BX, 700, k): text(str(int(n)), BX, 690, 210, col, a, outline=14); text('AGE', BX, 810, 90, GREY, a, outline=7)
+    with at(BX, 700, k): text(str(int(n)), BX, 670, 210, col, a, outline=14); text('AGE', BX, 855, 90, GREY, a, outline=7)
 def call(txt, a, k, size=150, col=GOLD):
     with at(580, 1010, k): text(txt, 580, 1010, size, col, a, outline=12)
 def man(dx=0, **kw): person(PX + dx, FB, PH, 'stand', look='man', face=1, **kw)

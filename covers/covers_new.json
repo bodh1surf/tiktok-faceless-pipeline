@@ -1226,13 +1226,8 @@
   "vig": 0.3
  },
  {
-<<<<<<< HEAD
   "id": "m109-secret-eight-billion",
   "frame": "covers/stills/m109.jpg",
-=======
-  "id": "m82-quiet-kid-signs-checks",
-  "frame": "covers/stills/m82.jpg",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
   "crop": {
    "fx": 0.5,
    "fy": 0.5,
@@ -1251,11 +1246,7 @@
   "fade_bottom": null,
   "items": [
    {
-<<<<<<< HEAD
     "text": "NO. 106",
-=======
-    "text": "NO. 93",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 52,
     "y": 290,
     "size": 42,
@@ -1263,11 +1254,7 @@
     "col": "green"
    },
    {
-<<<<<<< HEAD
-    "text": "HE GAVE IT ALL AWAY",
-=======
-    "text": "NOBODY LAUGHED LAST",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
+    "text": "HE GAVE IT AWAY IN SECRET",
     "x": 52,
     "y": 488,
     "size": 58,
@@ -1277,11 +1264,7 @@
     "weight": "xbold"
    },
    {
-<<<<<<< HEAD
     "text": "$8 BILLION.",
-=======
-    "text": "THE CHECKS.",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 40,
     "y": 676,
     "size": 150,
@@ -1299,11 +1282,7 @@
     "w": 8
    },
    {
-<<<<<<< HEAD
     "text": "HIS PARTNERS HAD NO IDEA",
-=======
-    "text": "THE QUIET KID NOW SIGNS THEM",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 52,
     "y": 812,
     "size": 48,
@@ -1317,13 +1296,8 @@
   "vig": 0.3
  },
  {
-<<<<<<< HEAD
   "id": "m111-war-after-the-war",
   "frame": "covers/stills/m111.jpg",
-=======
-  "id": "m83-ray-carried-one-photo",
-  "frame": "covers/stills/m83.jpg",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
   "crop": {
    "fx": 0.5,
    "fy": 0.5,
@@ -1342,11 +1316,7 @@
   "fade_bottom": null,
   "items": [
    {
-<<<<<<< HEAD
     "text": "NO. 107",
-=======
-    "text": "NO. 94",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 52,
     "y": 290,
     "size": 42,
@@ -1354,11 +1324,7 @@
     "col": "green"
    },
    {
-<<<<<<< HEAD
     "text": "THE WAR WAS OVER",
-=======
-    "text": "NOT OF HIS KIDS",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 52,
     "y": 488,
     "size": 58,
@@ -1368,7 +1334,6 @@
     "weight": "xbold"
    },
    {
-<<<<<<< HEAD
     "text": "29 YEARS.",
     "x": 40,
     "y": 700,
@@ -1510,9 +1475,6 @@
    },
    {
     "text": "7 TIMES.",
-=======
-    "text": "1 PHOTO.",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 40,
     "y": 717,
     "size": 206,
@@ -1530,11 +1492,7 @@
     "w": 8
    },
    {
-<<<<<<< HEAD
     "text": "THEN A BEAR TOOK HIS TROUT",
-=======
-    "text": "THE BACK SAID ONE WORD",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 52,
     "y": 853,
     "size": 48,
@@ -1548,13 +1506,8 @@
   "vig": 0.3
  },
  {
-<<<<<<< HEAD
   "id": "m117-nasa-super-soaker",
   "frame": "covers/stills/m117.jpg",
-=======
-  "id": "m90-buffett-after-fifty",
-  "frame": "covers/stills/m90.jpg",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
   "crop": {
    "fx": 0.5,
    "fy": 0.5,
@@ -1573,11 +1526,7 @@
   "fade_bottom": null,
   "items": [
    {
-<<<<<<< HEAD
     "text": "NO. 110",
-=======
-    "text": "NO. 95",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 52,
     "y": 290,
     "size": 42,
@@ -1585,11 +1534,7 @@
     "col": "green"
    },
    {
-<<<<<<< HEAD
     "text": "A NASA ENGINEER MADE THIS",
-=======
-    "text": "HE BOUGHT HIS FIRST AT 11",
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "x": 52,
     "y": 488,
     "size": 58,
@@ -1599,17 +1544,10 @@
     "weight": "xbold"
    },
    {
-<<<<<<< HEAD
     "text": "$200M TOY.",
     "x": 40,
     "y": 686,
     "size": 165,
-=======
-    "text": "99.6%.",
-    "x": 40,
-    "y": 767,
-    "size": 275,
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "weight": "xbold",
     "col": "white",
     "fit": 990
@@ -1618,25 +1556,225 @@
     "kind": "line",
     "x0": 52,
     "x1": 400,
-<<<<<<< HEAD
     "y": 746,
-=======
-    "y": 827,
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "col": "green",
     "a": 1,
     "w": 8
    },
    {
-<<<<<<< HEAD
     "text": "HE HAD TO SUE FOR HIS SHARE",
     "x": 52,
     "y": 822,
-=======
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m82-quiet-kid-signs-checks",
+  "frame": "covers/stills/m82.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 93",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "NOBODY LAUGHED LAST",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "THE CHECKS.",
+    "x": 40,
+    "y": 676,
+    "size": 150,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 736,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "THE QUIET KID NOW SIGNS THEM",
+    "x": 52,
+    "y": 812,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m83-ray-carried-one-photo",
+  "frame": "covers/stills/m83.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 94",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "NOT OF HIS KIDS",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "1 PHOTO.",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 777,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "THE BACK SAID ONE WORD",
+    "x": 52,
+    "y": 853,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m90-buffett-after-fifty",
+  "frame": "covers/stills/m90.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 95",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "HE BOUGHT HIS FIRST AT 11",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "99.6%.",
+    "x": 40,
+    "y": 767,
+    "size": 275,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 827,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
     "text": "OF IT CAME AFTER AGE 50",
     "x": 52,
     "y": 903,
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
     "size": 48,
     "track": 0,
     "col": "white",

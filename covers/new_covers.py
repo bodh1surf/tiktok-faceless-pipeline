@@ -22,17 +22,14 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (103, "m97-fine-doubled-lateness", "m97.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THEY ADDED A FINE", ["TWICE AS LATE."], "THE FINE MADE IT WORSE"),
  (104, "m105-janitor-graduated", "m105.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE MOPPED IT FOR 19 YEARS", ["GRADUATED."], "FROM THE SCHOOL HE CLEANED"),
  (105, "m107-eleven-birthdays", "m107.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE TEXTED A STRANGER", ["11 YEARS."], "HE NEVER SAID WRONG NUMBER"),
-<<<<<<< HEAD
  (106, "m109-secret-eight-billion", "m109.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE GAVE IT AWAY IN SECRET", ["$8 BILLION."], "HIS PARTNERS HAD NO IDEA"),
  (107, "m111-war-after-the-war", "m111.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE WAR WAS OVER", ["29 YEARS."], "HE THOUGHT IT WAS A TRICK"),
  (108, "m113-sixty-years-to-space", "m113.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE WAITED FOR SPACE", ["60 YEARS."], "THE FLIGHT TOOK TEN MINUTES"),
  (109, "m115-struck-seven-times", "m115.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "STRUCK BY LIGHTNING", ["7 TIMES."], "THEN A BEAR TOOK HIS TROUT"),
  (110, "m117-nasa-super-soaker", "m117.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A NASA ENGINEER MADE THIS", ["$200M TOY."], "HE HAD TO SUE FOR HIS SHARE"),
-=======
  (93, "m82-quiet-kid-signs-checks", "m82.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NOBODY LAUGHED LAST", ["THE CHECKS."], "THE QUIET KID NOW SIGNS THEM"),
  (94, "m83-ray-carried-one-photo", "m83.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NOT OF HIS KIDS", ["1 PHOTO."], "THE BACK SAID ONE WORD"),
  (95, "m90-buffett-after-fifty", "m90.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE BOUGHT HIS FIRST AT 11", ["99.6%."], "OF IT CAME AFTER AGE 50"),
->>>>>>> 587c739f257fbd0c4f6cf62a1c7a50bb2be3ea56
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

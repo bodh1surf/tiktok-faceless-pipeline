@@ -51,6 +51,12 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (138, "m153-vanilla-boy", "m153.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHO SOLVED VANILLA?", ["HE WAS TWELVE."], "BOTANISTS COULD NOT DO IT"),
  (139, "m155-two-melons", "m155.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SOLD AT AUCTION", ["TWO MELONS."], "FORTY-FIVE THOUSAND DOLLARS"),
  (140, "m157-21-mile-commute", "m157.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HIS COMMUTE", ["21 MILES."], "HE WALKED IT"),
+ (121, "m88-five-dollars-did-what-twenty-did", "m88.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "AN ENVELOPE: $5 OR $20", ["SAME JOY."], "ONLY THE SPENDING MATTERED"),
+ (122, "m92-three-in-four-agreed", "m92.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE ACTORS ALL LIED", ["3 IN 4."], "STILL WENT ALONG"),
+ (123, "m94-hotel-sentence-towels", "m94.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE SENTENCE ON A CARD", ["49%."], "REUSED THEIR TOWELS"),
+ (124, "m96-weekly-meeting-five-weeks", "m96.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE MONDAY MEETING", ["5 WEEKS."], "OF ONE PERSON'S YEAR"),
+ (125, "m98-mug-doubled-price", "m98.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE MUG, TWO PRICES", ["2X."], "JUST FOR HOLDING IT"),
+ (126, "m100-vera-wang-at-forty", "m100.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "PASSED OVER AT VOGUE", ["AT 40."], "SHE BUILT HER OWN"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

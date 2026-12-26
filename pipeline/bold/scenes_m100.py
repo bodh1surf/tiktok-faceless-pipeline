@@ -55,4 +55,4 @@ def _w(f):
         sparkles(t, 10, WHITE, .35)
     return g
 SCENES = [_w(f) for f in (s0, s1, s2, s3, s4, s5, s6, s7)]
-def cover(F, T): office(); stage_glow(540, F - 380, 520, GOLD, .6); dress(540, F, 820, 1)
+def cover(F, T): office(); stage_glow(540, F - 380, 520, GOLD, .6); dress(540, F, 680, 1)

@@ -116,5 +116,11 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 134 | m145 | They remembered getting lost | Tue 26 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/134-m145-lost-in-the-mall/POST.md` |
 | 133 | m143 | A rigged wheel got inside their heads | Thu 28 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/133-m143-rigged-wheel/POST.md` |
 | 135 | m147 | Smoke filled the room. Nobody moved. | Sat 30 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/135-m147-smoke-filled-room/POST.md` |
+| 121 | m88 | Five dollars did what twenty did | Wed 13 Jan 2027 23:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/121-m88-five-dollars-did-what-twenty-did/POST.md` |
+| 122 | m92 | Three in four agreed with a wrong answer | Fri 15 Jan 2027 23:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/122-m92-three-in-four-agreed/POST.md` |
+| 123 | m94 | One hotel sentence beat the environment | Thu 14 Jan 2027 20:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/123-m94-hotel-sentence-towels/POST.md` |
+| 124 | m96 | One weekly meeting costs five work weeks | Fri 15 Jan 2027 20:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/124-m96-weekly-meeting-five-weeks/POST.md` |
+| 125 | m98 | Owning a mug doubled its price | Wed 13 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/125-m98-mug-doubled-price/POST.md` |
+| 126 | m100 | Passed over at Vogue, she started at forty | Sat 16 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/126-m100-vera-wang-at-forty/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

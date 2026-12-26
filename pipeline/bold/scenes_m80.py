@@ -21,7 +21,7 @@ def s3(t):      # the days pile up around him and he doesn't move
     d = S(3); livingroom(night=1); couch_you(400, 600); v = eo(seg(t, d + .1, Q(3, 'ninety') + .4))
     for i in range(34):
         r = random.Random(i); t0 = d + .05 * i; q = seg(t, t0, t0 + .5)
-        x = 70 + r.random() * 760; x += (180 if x > 400 else -170) * (abs(x - 400) < 150 and i < 26)
+        x = 70 + r.random() * 760; x += (190 if x > 400 else -185) * (abs(x - 400) < 175)
         if q > 0: y1 = F - 30 - 26 * (i // 7) * (1 - abs(x - 430) / 700); cal_page(x, lerp(250, y1, q * q), 104, min(1, q * 4), (r.random() - .5) * (1.2 + 3 * (1 - q)))
     text(f'{int(1095 * v):,}', 1330, 390, 400, GOLD, 1, outline=16); text('HOURS A YEAR', 1330, 690, 140, WHITE, 1, outline=10)
 def s4(t):

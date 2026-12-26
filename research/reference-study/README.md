@@ -20,7 +20,7 @@ Method: 48 saved clips of 8 reference accounts (research/videos: top 4 + bottom 
 - **Story shape of the explainers (cryothum 52K, 65 s):** one-sentence thesis in the first 4 s ("The best age to start getting rich is the age you are right now"), then a two-person comparison (age 20 vs age 40) with a number running, then a closing line. ~150 wpm, one idea.
 - **Ending:** top hype clips end on a one-to-three word command ("get up", "start now"); cryothum on a reframed line. Almost all comment-bait is in the post text ("Comment NODE", "Tag the one who ...").
 - **Post text (the caption under the video):** the winners' captions are the hook itself, 3-12 words, statement or command, then 4-5 tags. Winners: "Failure is only expensive when you stop." (4.2M), "Nobody is coming to save you." (612K), "get up..." (1.1M). Losers within the same account use a vague or soft line: "Stop saving money", "tomorrow..", "Don't chase money". We use questions ("Who started late...?"): not seen on any winner.
-- **Engagement (likes/views):** cryothum 12% (the live 52K one 25%, saves 5%), anti_cheat 11-20%, noaudiences 22-24%, nodecash 20%, veriternal 28%. Our videos hold 213-265 views with ~0 likes, so the gap is the first second, not polish.
+- **Engagement (likes/views):** cryothum 12% (the live 52K one 25%, saves 5%), anti_cheat 11-20%, noaudiences 22-24%, nodecash 20%, veriternal 28%. Our 12 posts since 19 Dec got 633-761 views and about 1-6% likes (Analytics, 25 Dec; I had 213-265 from an older read), so the first second is a hypothesis, not proven.
 - **Same format, very different results inside one account** (cryothum top 4.2M vs bottom 23K, noaudiences 1.1M vs 1.2K): the winner is decided by the **topic/hook line**, not the animation. Hook lines that won: failure/cost ("Failure is only expensive when you stop"), school vs money contrast, circle/ceiling, "first 10k is the hardest", imperative to "get up", countdown "six weeks till 2027", "disappear for 6 months".
 
 ## Do differently (ordered by expected impact)
@@ -28,8 +28,8 @@ Method: 48 saved clips of 8 reference accounts (research/videos: top 4 + bottom 
 2. **Always a running number in frame 0** (net worth, days left, age, percent) that changes within the first second.
 3. **Make frame 0 to 3 s evolve every 0.75 s** (word added, figure grows, counter ticks), no static first second, no black frame.
 4. **One hero, one accent (gold), one line of words.** Hero 25-45% frame height, filled, with a floor reflection or light cone. Delete small labels under 4% height.
-5. **No hard cuts**; move camera/objects. If a cut is needed, cut on a beat of the voice, at most every 4-5 s.
-6. **Two lengths only:** 30 s hype (command ending) and 61-70 s explainer (thesis in the first 4 s, two-person comparison, one reframe line). Drop 40 s.
+5. **Hard cuts: observed on other accounts only, not tested by us.** Most winners move camera/objects instead of cutting; treat as a test, not a rule.
+6. **Lengths seen winning elsewhere:** 30 s hype (command ending) and 61-70 s explainer (thesis in the first 4 s, two-person comparison, one reframe line). Nobody in this set won at 17 s or 40 s, but our own 35-55 s videos are untested: do not drop them yet.
 7. **Test 9:16 vertical** for the money-counter format (richardknows22 1.4M/951K/450K all vertical): at least 4 of the next batch.
 8. **End on a 1-3 word command or a reframed line**, and put the comment-bait (tag/comment/"your age") in the post text.
 Facts check: all figures above are computed from research/videos/*.info.json and ffmpeg scene detection (threshold 0.25); cut counts undercount smooth morphs. The 25 Dec live read covers only one video; top-video recency of the saved clips is 19 Nov to 4 Dec.

@@ -9,10 +9,10 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (86, "m79-friend-never-pays", "m79.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "YOUR FRIEND OWES YOU", ["$300.", "SO WHAT?"], "HE PAID IN SOMETHING ELSE"),
  (87, "m80-tv-27-work-weeks", "m80.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "YOUR TV COSTS YOU", ["27", "WEEKS."], "OF FULL-TIME WORK. A YEAR."),
  (88, "m81-first-book-at-65", "m81.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HER FIRST BOOK CAME AT", ["65."], "WHO TOLD YOU IT'S TOO LATE?"),
- (89, "m85-cookbook-at-49", "m85.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE STARTED WHILE BAD", ["49.", "FIRST BOOK."], "SHE BURNED THINGS FIRST"),
+ (89, "m85-cookbook-at-49", "m85.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "FIRST COOKBOOK AT AGE", ["49."], "SHE BURNED THINGS FIRST"),
  (90, "m86-ten-percent-stopped", "m86.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WOULD YOU HAVE STOPPED?", ["ONLY", "10% DID."], "HE WAS COUGHING IN A DOORWAY"),
- (91, "m87-talk-to-the-stranger", "m87.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WE ALL GUESS IT WRONG", ["SAY", "HI."], "NINE EXPERIMENTS AGREE"),
- (92, "m89-waitress-table-six", "m89.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE KEPT HIS CUP CLEAN", ["TABLE", "SIX."], "HE STOPPED COMING IN"),
+ (91, "m87-talk-to-the-stranger", "m87.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WE ALL GUESS IT WRONG", ["SAY HI."], "NINE EXPERIMENTS AGREE"),
+ (92, "m89-waitress-table-six", "m89.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE KEPT HIS CUP CLEAN", ["TABLE 6."], "HE STOPPED COMING IN"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

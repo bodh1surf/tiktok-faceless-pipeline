@@ -335,7 +335,7 @@
     "col": "green"
    },
    {
-    "text": "SHE STARTED WHILE BAD",
+    "text": "FIRST COOKBOOK AT AGE",
     "x": 52,
     "y": 488,
     "size": 58,
@@ -347,17 +347,8 @@
    {
     "text": "49.",
     "x": 40,
-    "y": 676,
-    "size": 150,
-    "weight": "xbold",
-    "col": "white",
-    "fit": 990
-   },
-   {
-    "text": "FIRST BOOK.",
-    "x": 40,
-    "y": 822,
-    "size": 150,
+    "y": 887,
+    "size": 440,
     "weight": "xbold",
     "col": "white",
     "fit": 990
@@ -366,7 +357,7 @@
     "kind": "line",
     "x0": 52,
     "x1": 400,
-    "y": 882,
+    "y": 947,
     "col": "green",
     "a": 1,
     "w": 8
@@ -374,7 +365,7 @@
    {
     "text": "SHE BURNED THINGS FIRST",
     "x": 52,
-    "y": 958,
+    "y": 1023,
     "size": 48,
     "track": 0,
     "col": "white",
@@ -503,19 +494,10 @@
     "weight": "xbold"
    },
    {
-    "text": "SAY",
+    "text": "SAY HI.",
     "x": 40,
-    "y": 887,
-    "size": 440,
-    "weight": "xbold",
-    "col": "white",
-    "fit": 990
-   },
-   {
-    "text": "HI.",
-    "x": 40,
-    "y": 1318,
-    "size": 440,
+    "y": 738,
+    "size": 236,
     "weight": "xbold",
     "col": "white",
     "fit": 990
@@ -524,7 +506,7 @@
     "kind": "line",
     "x0": 52,
     "x1": 400,
-    "y": 1378,
+    "y": 798,
     "col": "green",
     "a": 1,
     "w": 8
@@ -532,7 +514,7 @@
    {
     "text": "NINE EXPERIMENTS AGREE",
     "x": 52,
-    "y": 1454,
+    "y": 874,
     "size": 48,
     "track": 0,
     "col": "white",
@@ -582,19 +564,10 @@
     "weight": "xbold"
    },
    {
-    "text": "TABLE",
+    "text": "TABLE 6.",
     "x": 40,
-    "y": 807,
-    "size": 330,
-    "weight": "xbold",
-    "col": "white",
-    "fit": 990
-   },
-   {
-    "text": "SIX.",
-    "x": 40,
-    "y": 1130,
-    "size": 330,
+    "y": 717,
+    "size": 206,
     "weight": "xbold",
     "col": "white",
     "fit": 990
@@ -603,7 +576,7 @@
     "kind": "line",
     "x0": 52,
     "x1": 400,
-    "y": 1190,
+    "y": 777,
     "col": "green",
     "a": 1,
     "w": 8
@@ -611,7 +584,7 @@
    {
     "text": "HE STOPPED COMING IN",
     "x": 52,
-    "y": 1266,
+    "y": 853,
     "size": 48,
     "track": 0,
     "col": "white",

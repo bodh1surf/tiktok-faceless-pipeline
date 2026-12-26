@@ -168,5 +168,8 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 204 | m225 | He hiccupped for sixty-eight years | Fri 12 Mar 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/204-m225-sixty-eight-years-hiccups/POST.md` |
 | 207 | m231 | The fuller the wallet, the more came back | Sat 13 Mar 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/207-m231-lost-wallets/POST.md` |
 | 210 | m237 | Two neighbors and four thousand tons of trash | Sun 14 Mar 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/210-m237-two-neighbors-beach/POST.md` |
+| 152 | m114 | The Big Mac index started as a joke | Tue 19 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/152-m114-big-mac-index/POST.md` |
+| 153 | m116 | An Italian bank lends money against cheese | Mon 25 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/153-m116-cheese-bank/POST.md` |
+| 154 | m118 | A fly cut airport spills by eighty percent | Wed 27 Jan 2027 20:00 | two faced - purc (-12 dB) | READY | `ready/154-m118-fly-in-the-urinal/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

@@ -310,3 +310,7 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m223 | 36a0d3e0f4f1 | APPROVED | 2 2 1 2 2 = 9 | stop D rank 2nd | Not verified: sound cues |
 | m227 | 2e615bb0d8e7 | APPROVED | 2 2 1 2 2 = 9 | stop B rank 2nd | Not verified: sound cues |
 | m229 | da764e93e946 | APPROVED | 2 2 1 2 2 = 9 | stop A rank 1st | Not verified: sound cues |
+| m114 | da5b492e0681 | APPROVED | 2 2 1 2 2 = 9 | stop F rank 2nd | Not verified: sound cues |
+| m116 | 93089b23f84c | APPROVED | 2 2 1 2 2 = 9 | stop A rank 1st | Not verified: sound cues |
+| m118 | 0f4473a0fc86 | APPROVED | 2 2 1 2 2 = 9 | stop D rank 1st | Not verified: sound cues |
+| m233 | a3287988923b | APPROVED | 2 2 1 2 2 = 9 | stop F rank 1st | Not verified: sound cues |

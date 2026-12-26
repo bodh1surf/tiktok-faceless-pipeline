@@ -137,5 +137,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 147 | m171 | This fish cost three million dollars | Sun 14 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/147-m171-three-million-tuna/POST.md` |
 | 148 | m173 | A ninety dollar watermelon you can't eat | Wed 17 Feb 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | IN REVIEW | `ready/148-m173-square-watermelon/POST.md` |
 | 149 | m175 | He wrote forty books. Publishers said no. | Wed 10 Feb 2027 17:00 | Memory Reboot - VØJ & Narvent (-12 dB) | IN REVIEW | `ready/149-m175-book-forty-one/POST.md` |
+| 127 | m102 | One word added seven miles an hour | Mon 18 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/127-m102-smashed-vs-hit/POST.md` |
+| 128 | m104 | Any reason worked. Even a pointless one | Wed 20 Jan 2027 20:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/128-m104-copier-because/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

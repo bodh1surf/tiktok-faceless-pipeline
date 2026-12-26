@@ -1,0 +1,79 @@
+{
+ "id": "m241",
+ "title": "A man seized a fort and became prince",
+ "series": "It Really Happened",
+ "part": 39,
+ "series_tag": "IT REALLY HAPPENED 39",
+ "hooks": [
+  "A man seized a fort and became prince.",
+  "Roy Bates declared his own country on a fort.",
+  "A family runs a country on a sea fort.",
+  "The country that is one fort in the sea.",
+  "Prince Roy and Princess Joan rule a fort.",
+  "A fort became a country with a football team.",
+  "He made himself a prince on an abandoned fort.",
+  "Sealand is a country with one resident.",
+  "This family has its own passports and anthem.",
+  "A stubborn family and an empty sea fort."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "A man seized a fort and became prince. Comment what you'd name your country. #itreallyhappened #truestory #sealand #micronation #fyp",
+ "facts": "Sealand (off Suffolk, England): Roy Bates took an abandoned sea fort on 2 September 1967 and declared it the independent Principality of Sealand; he and wife Joan styled themselves prince and princess; constitution, flag, anthem, passports and a football team followed; no sovereign state recognises it; one permanent resident (Wikipedia; CBS News 60 Minutes agrees on founding, titles, one resident). Sources: https://en.wikipedia.org/wiki/Principality_of_Sealand ; https://www.cbsnews.com/news/micronation-sealand-bates-royal-family-60-minutes-transcript . Do not say distance, prices or the 1978 hostage story. England.",
+ "lines": [
+  {
+   "text": "A man seized a fort and became prince.",
+   "caps": "A MAN SEIZED A|*FORT* AND BECAME|PRINCE.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny fort on stilts in the sea, a man cyan YOU with a crown, giant ? ring; pop 0.4 s fort, 1.2 s ring"
+  },
+  {
+   "text": "Roy Bates took an abandoned fort off the English coast.",
+   "caps": "ROY BATES TOOK AN|*ABANDONED* FORT OFF|THE ENGLISH COAST.",
+   "gap": 0.3,
+   "picture": "a lonely fort standing in grey sea"
+  },
+  {
+   "text": "He declared it the independent country of Sealand.",
+   "caps": "HE DECLARED IT THE|*INDEPENDENT*|COUNTRY OF|SEALAND.",
+   "gap": 0.3,
+   "picture": "a flag raised over the fort"
+  },
+  {
+   "text": "His wife became princess, and the fort got its own flag.",
+   "caps": "HIS WIFE BECAME|*PRINCESS*,|AND THE FORT GOT|ITS OWN FLAG.",
+   "gap": 0.3,
+   "picture": "a woman with a tiny crown beside a flag"
+  },
+  {
+   "text": "It printed passports, wrote an anthem, and even fielded a football team.",
+   "caps": "IT PRINTED|*PASSPORTS*,|WROTE AN ANTHEM,|AND EVEN FIELDED A|FOOTBALL TEAM.",
+   "gap": 0.3,
+   "picture": "a passport, sheet music and a ball"
+  },
+  {
+   "text": "No other country officially recognizes it.",
+   "caps": "NO OTHER COUNTRY|OFFICIALLY|*RECOGNIZES* IT.",
+   "gap": 0.55,
+   "picture": "a world map with one tiny dot, a question mark",
+   "punch": true
+  },
+  {
+   "text": "Today it has one permanent resident.",
+   "caps": "TODAY IT HAS ONE|PERMANENT|*RESIDENT*.",
+   "gap": 0.3,
+   "picture": "one man waving from the fort"
+  },
+  {
+   "text": "Proof you can build a country out of a stubborn idea.",
+   "caps": "PROOF YOU CAN|BUILD A COUNTRY|OUT OF A *STUBBORN*|IDEA.",
+   "gap": 0.15,
+   "picture": "the fort glowing at sunset, gold glow"
+  }
+ ]
+}

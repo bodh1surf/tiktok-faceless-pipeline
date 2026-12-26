@@ -1,0 +1,73 @@
+{
+ "id": "m251",
+ "title": "Her first adult novel came in her seventies",
+ "series": "Started Late",
+ "part": 14,
+ "series_tag": "STARTED LATE 14",
+ "hooks": [
+  "Her first adult novel came in her seventies.",
+  "She threw most of her writing away for years.",
+  "Mary Wesley became a bestseller in her seventies.",
+  "She sold her jewellery before she sold a novel.",
+  "A woman knitted for money, then wrote bestsellers.",
+  "A bestselling writer who started at seventy.",
+  "The Camomile Lawn author began late.",
+  "Her best pages were in a drawer.",
+  "She wrote for years and threw it away.",
+  "Mary Wesley started late and never stopped."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "Her first adult novel came in her seventies. Comment what you would start now. #startedlate #marywesley #writing #inspiration #fyp",
+ "facts": "Mary Wesley (England): first adult novel Jumping the Queue published 1983, aged 70 per Irish Times and 71 per Wikipedia, so say 'in her seventies'; she had written for years but threw most of it away (Irish Times); left without income she sold jewellery and knitted for customers (Irish Times; Wikipedia says she turned to writing to restore her finances); The Camomile Lawn was filmed for TV (Irish Times; Wikipedia lists it, 1984); novels regularly bestsellers (both). Sources: https://www.irishtimes.com/news/writer-who-found-her-voice-late-in-life-1.344360 ; https://en.wikipedia.org/wiki/Mary_Wesley . Husband's death left out. England.",
+ "lines": [
+  {
+   "text": "Her first adult novel came in her seventies.",
+   "caps": "HER FIRST ADULT|NOVEL CAME IN HER|*SEVENTIES*.",
+   "gap": 0.3,
+   "picture": "frame 0: an elderly woman cyan YOU at a typewriter with a giant 70s, ? ring; pop 0.4 s typewriter, 1.2 s ring"
+  },
+  {
+   "text": "Mary Wesley had written for years, but threw most of it away.",
+   "caps": "MARY WESLEY HAD|WRITTEN FOR YEARS,|BUT *THREW* MOST OF|IT AWAY.",
+   "gap": 0.3,
+   "picture": "a wastebasket full of crumpled pages"
+  },
+  {
+   "text": "Then money ran short, so she sold her jewellery and knitted for customers.",
+   "caps": "THEN MONEY RAN|SHORT,|SO SHE SOLD HER|*JEWELLERY* AND|KNITTED FOR|CUSTOMERS.",
+   "gap": 0.3,
+   "picture": "a woman knitting beside a jewellery box"
+  },
+  {
+   "text": "She kept writing, and her novel Jumping the Queue was finally published.",
+   "caps": "SHE KEPT WRITING,|AND HER NOVEL|JUMPING THE QUEUE|WAS FINALLY|*PUBLISHED*.",
+   "gap": 0.3,
+   "picture": "a book with her name on a shop table"
+  },
+  {
+   "text": "Her next book, The Camomile Lawn, became a television series.",
+   "caps": "HER NEXT BOOK,|THE *CAMOMILE* LAWN,|BECAME A|TELEVISION SERIES.",
+   "gap": 0.3,
+   "picture": "a TV showing a garden lawn"
+  },
+  {
+   "text": "Her novels kept appearing on the bestseller lists.",
+   "caps": "HER NOVELS KEPT|APPEARING ON THE|*BESTSELLER* LISTS.",
+   "gap": 0.55,
+   "picture": "a bestseller chart with her books on top",
+   "punch": true
+  },
+  {
+   "text": "Maybe your best pages are still in a drawer.",
+   "caps": "MAYBE YOUR BEST|PAGES ARE STILL IN|A *DRAWER*.",
+   "gap": 0.15,
+   "picture": "a drawer opening with a glowing page, gold glow"
+  }
+ ]
+}

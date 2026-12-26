@@ -1,0 +1,73 @@
+{
+ "id": "m253",
+ "title": "Arthritis made her trade needles for paint",
+ "series": "Started Late",
+ "part": 15,
+ "series_tag": "STARTED LATE 15",
+ "hooks": [
+  "Arthritis made her trade needles for paint.",
+  "Grandma Moses painted because stitching hurt.",
+  "She began painting in her late seventies.",
+  "Her hands hurt, so she picked up a brush.",
+  "Fifteen hundred paintings from a sore hand.",
+  "Grandma Moses started her art late.",
+  "She painted more than fifteen hundred pictures.",
+  "Arthritis ended her embroidery and began her art.",
+  "A farm wife who became a painter.",
+  "The painter whose art began with pain."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Arthritis made her trade needles for paint. Comment what changed your plans. #startedlate #grandmamoses #art #inspiration #fyp",
+ "facts": "Grandma Moses (Anna Mary Robertson Moses, US): arthritis ended her embroidery and she turned to painting (Wikipedia; Smithsonian Magazine); began painting in earnest at 78 (Wikipedia) / 'in her late 70s' (Smithsonian): say 'late seventies'; more than 1,500 works/canvases (both; Wikipedia says in three decades). Sources: https://en.wikipedia.org/wiki/Grandma_Moses ; https://www.smithsonianmag.com/smithsonian-institution/in-her-70s-grandma-moses-began-painting-lovely-scenes-of-rural-life-then-she-became-an-icon-180987732/ . Wikipedia's sister story and sale prices left out. US.",
+ "lines": [
+  {
+   "text": "Arthritis made her trade needles for paint.",
+   "caps": "*ARTHRITIS* MADE HER|TRADE NEEDLES FOR|PAINT.",
+   "gap": 0.3,
+   "picture": "frame 0: an elderly farm wife cyan YOU holding a needle in one hand and a brush in the other, giant ? ring; pop 0.4 s brush, 1.2 s ring"
+  },
+  {
+   "text": "Grandma Moses made embroidered pictures for years.",
+   "caps": "GRANDMA MOSES MADE|*EMBROIDERED*|PICTURES FOR|YEARS.",
+   "gap": 0.3,
+   "picture": "a woman stitching a farm scene"
+  },
+  {
+   "text": "Then her arthritis made stitching too painful.",
+   "caps": "THEN HER ARTHRITIS|MADE STITCHING TOO|*PAINFUL*.",
+   "gap": 0.3,
+   "picture": "a sore hand dropping a needle"
+  },
+  {
+   "text": "Painting turned out to be easier on her hands.",
+   "caps": "PAINTING TURNED|OUT TO BE *EASIER*|ON HER HANDS.",
+   "gap": 0.3,
+   "picture": "a hand holding a brush with ease"
+  },
+  {
+   "text": "She began painting in earnest in her late seventies.",
+   "caps": "SHE BEGAN PAINTING|IN EARNEST IN HER|*LATE* SEVENTIES.",
+   "gap": 0.3,
+   "picture": "a farm scene on a canvas, giant 70s"
+  },
+  {
+   "text": "She went on to make more than fifteen hundred paintings.",
+   "caps": "SHE WENT ON TO|MAKE MORE THAN|*FIFTEEN* HUNDRED|PAINTINGS.",
+   "gap": 0.55,
+   "picture": "a wall of paintings, giant 1500",
+   "punch": true
+  },
+  {
+   "text": "Sometimes the thing that stops you points somewhere new.",
+   "caps": "SOMETIMES THE|THING THAT STOPS|YOU *POINTS*|SOMEWHERE NEW.",
+   "gap": 0.15,
+   "picture": "a road sign pointing to a new path, gold glow"
+  }
+ ]
+}

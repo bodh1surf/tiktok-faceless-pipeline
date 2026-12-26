@@ -1,0 +1,73 @@
+{
+ "id": "m245",
+ "title": "A haircut that takes exactly ten minutes",
+ "series": "The Real Price",
+ "part": 17,
+ "series_tag": "THE REAL PRICE 17",
+ "hooks": [
+  "A haircut that takes exactly ten minutes.",
+  "In Japan a haircut costs one thousand yen.",
+  "No shampoo, no shave, no small talk.",
+  "The barber that skips everything but the cut.",
+  "Japan's ten minute haircut shop.",
+  "A haircut with an air washer instead of a sink.",
+  "One thousand yen and you are done.",
+  "Fast haircuts took over Japan.",
+  "Why a quick haircut is so cheap.",
+  "The price of skipping the extras."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "A haircut that takes exactly ten minutes. Comment what you'd skip to save money. #therealprice #japan #money #haircut #fyp",
+ "facts": "QB House (Japan): one thousand yen, ten-minute haircut, no shampoo, shave or small talk (Japan Times 2009: 'ten minutes... haircut only, with no shampoo, shave or small talk'); instead of washing, an 'air washer' sucks up loose hair (gov-online.go.jp, Highlighting Japan 2012); more than four hundred shops (401 in 2009; 435 in 2012). Sources: https://japantimes.co.jp/news/2009/09/23/business/annals-of-cheap-qb-house ; https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201202/201202_04.html . Founding year differs (1995 vs 1996): do not say it. Price may have changed: say 'charged'. Japan.",
+ "lines": [
+  {
+   "text": "A haircut that takes exactly ten minutes.",
+   "caps": "A HAIRCUT THAT|TAKES EXACTLY *TEN*|MINUTES.",
+   "gap": 0.3,
+   "picture": "frame 0: a barber chair with a giant 10 clock, a customer cyan YOU, ? ring; pop 0.4 s clock, 1.2 s ring"
+  },
+  {
+   "text": "In Japan, a shop called QB House charged one thousand yen.",
+   "caps": "IN JAPAN,|A SHOP CALLED QB|HOUSE CHARGED ONE|*THOUSAND* YEN.",
+   "gap": 0.3,
+   "picture": "a shop front and a thousand-yen note"
+  },
+  {
+   "text": "There was no shampoo, no shave, and no small talk.",
+   "caps": "THERE WAS NO|*SHAMPOO*,|NO SHAVE,|AND NO SMALL TALK.",
+   "gap": 0.3,
+   "picture": "a crossed-out sink, razor and speech bubble"
+  },
+  {
+   "text": "Instead, an air washer sucked up the loose hairs.",
+   "caps": "INSTEAD,|AN *AIR* WASHER|SUCKED UP THE|LOOSE HAIRS.",
+   "gap": 0.3,
+   "picture": "a vacuum tube above a customer's head"
+  },
+  {
+   "text": "Cutting out the extras kept the price low.",
+   "caps": "CUTTING OUT THE|*EXTRAS* KEPT THE|PRICE LOW.",
+   "gap": 0.3,
+   "picture": "a price tag shrinking beside a short list"
+  },
+  {
+   "text": "More than four hundred shops opened across Japan.",
+   "caps": "MORE THAN *FOUR*|HUNDRED SHOPS|OPENED ACROSS|JAPAN.",
+   "gap": 0.55,
+   "picture": "a map of Japan filling with shop dots",
+   "punch": true
+  },
+  {
+   "text": "You pay only for what you came for.",
+   "caps": "YOU *PAY* ONLY FOR|WHAT YOU CAME FOR.",
+   "gap": 0.15,
+   "picture": "a customer leaving with a neat haircut, gold glow"
+  }
+ ]
+}

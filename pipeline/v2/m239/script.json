@@ -1,0 +1,73 @@
+{
+ "id": "m239",
+ "title": "Parliament soaked its curtains to hide a smell",
+ "series": "It Really Happened",
+ "part": 38,
+ "series_tag": "IT REALLY HAPPENED 38",
+ "hooks": [
+  "Parliament soaked its curtains to hide a smell.",
+  "London's politicians hung chemical curtains against a smell.",
+  "The river smelled so bad Parliament covered its windows.",
+  "Politicians soaked curtains in chloride of lime.",
+  "A stink forced London to build its sewers.",
+  "The smell that fixed a city.",
+  "The Thames smelled so bad lawmakers fled.",
+  "Parliament lost to a smell.",
+  "Curtains were not enough for the Great Stink.",
+  "A smell finally made Parliament act."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Parliament soaked its curtains to hide a smell. Comment the worst smell you have survived. #itreallyhappened #truestory #history #london #fyp",
+ "facts": "Great Stink (London, 1858): Thames waste made the smell unbearable; river-side curtains at Parliament were soaked in lime chloride (chloride of lime), which did not work (Wikipedia Great Stink only; Researcher: find a second page for the curtains); Bazalgette then built about 82 miles (132 km) of main sewers fed by about 1,100 miles (1,800 km) of street sewers (both pages agree). Sources: https://en.wikipedia.org/wiki/Great_Stink ; https://en.wikipedia.org/wiki/Joseph_Bazalgette . Do not say temperatures or the bill's days (not agreed). England.",
+ "lines": [
+  {
+   "text": "Parliament soaked its curtains to hide a smell.",
+   "caps": "PARLIAMENT SOAKED|ITS *CURTAINS* TO|HIDE A SMELL.",
+   "gap": 0.3,
+   "picture": "frame 0: a grand window with dripping curtains, a politician cyan YOU holding his nose, giant ? ring; pop 0.4 s curtains, 1.2 s ring"
+  },
+  {
+   "text": "The river Thames outside had turned into an open sewer.",
+   "caps": "THE RIVER THAMES|OUTSIDE HAD TURNED|INTO AN OPEN|*SEWER*.",
+   "gap": 0.3,
+   "picture": "a brown river beside a grand building"
+  },
+  {
+   "text": "The smell was so bad that politicians could barely sit in the room.",
+   "caps": "THE SMELL WAS SO|BAD THAT|*POLITICIANS* COULD|BARELY SIT IN THE|ROOM.",
+   "gap": 0.3,
+   "picture": "men in top hats covering their noses"
+  },
+  {
+   "text": "They hung curtains soaked in chloride of lime over the windows.",
+   "caps": "THEY HUNG CURTAINS|SOAKED IN *CHLORIDE*|OF LIME OVER THE|WINDOWS.",
+   "gap": 0.3,
+   "picture": "a bucket of lime and a wet curtain"
+  },
+  {
+   "text": "It did not work, so they finally paid for sewers.",
+   "caps": "IT DID NOT WORK,|SO THEY FINALLY|PAID FOR *SEWERS*.",
+   "gap": 0.3,
+   "picture": "a cross over the curtain, a tunnel opening"
+  },
+  {
+   "text": "Engineer Joseph Bazalgette built eighty-two miles of main sewers under London.",
+   "caps": "ENGINEER JOSEPH|BAZALGETTE BUILT|*EIGHTY-TWO* MILES|OF MAIN SEWERS|UNDER LONDON.",
+   "gap": 0.55,
+   "picture": "a map of London with a tunnel line, giant 82",
+   "punch": true
+  },
+  {
+   "text": "It took a terrible smell to finally fix a city.",
+   "caps": "IT TOOK A TERRIBLE|*SMELL* TO FINALLY|FIX A CITY.",
+   "gap": 0.15,
+   "picture": "a clean river at sunrise, gold glow"
+  }
+ ]
+}

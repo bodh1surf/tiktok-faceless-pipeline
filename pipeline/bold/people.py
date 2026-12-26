@@ -106,6 +106,17 @@ LOOKS = {
  'schoolgirl':((.18, .24, .42), (.18, .24, .42), (.12, .10, .12), 'long'),
  'bedman': ((.62, .74, .84), (.62, .74, .84), (.30, .22, .16), 'short'),
  'cabbie': ((.44, .36, .30), (.26, .28, .34), (.32, .28, .28), 'cap'),
+ 'marysmith':((.40, .34, .42), (.30, .26, .30), (.34, .30, .34), 'bonnet'),
+ 'miner':  ((.86, .44, .20), (.30, .34, .46), (.92, .92, .92), 'hat', (.80, .60, .46)),
+ 'foreman':((.24, .46, .40), (.30, .34, .46), (.94, .78, .20), 'hat', (.80, .60, .46)),
+ 'printer':((.30, .26, .30), (.24, .22, .26), (.52, .40, .28), 'long'),
+ 'osborne':((.36, .48, .68), (.36, .48, .68), (.74, .62, .40), 'hat'),
+ 'corrigan':((.46, .32, .22), (.40, .36, .30), (.36, .24, .16), 'helmet'),
+ 'bell':   ((.22, .22, .28), (.20, .24, .36), (.20, .22, .30), 'cap'),
+ 'nola':   ((.42, .56, .80), (.32, .34, .44), (.90, .90, .92), 'bun'),
+ 'nolayoung':((.42, .56, .80), (.32, .34, .44), (.44, .30, .18), 'bun'),
+ 'shah':   ((.24, .48, .62), (.26, .30, .40), (.12, .10, .10), 'short', (.72, .52, .38)),
+ 'neighbor':((.90, .86, .76), (.62, .56, .44), (.90, .90, .90), 'sides', (.72, .52, .38)),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -771,4 +782,38 @@ def snowstation(a=1.0, name='STATION'):
     frect(x - 190, FLOOR - 330, 380, 330, 0, (.48, .34, .24), a); [ln(x - 190 + 38 * i, FLOOR - 330, x - 190 + 38 * i, FLOOR, (.40, .28, .20), a, 4) for i in range(11)]; frect(x - 60, FLOOR - 230, 120, 230, 2, (.30, .20, .15), a); frect(x + 86, FLOOR - 220, 74, 74, 2, (1, .84, .48), a); c.new_path(); c.move_to(x - 240, FLOOR - 320); c.line_to(x, FLOOR - 440); c.line_to(x + 240, FLOOR - 320); c.close_path(); rgba((.93, .96, 1), a); c.fill(); circle(x + 123, FLOOR - 183, 66, (1, .80, .40), a * .10)
     frect(-40, FLOOR + 20, W + 80, 14, 0, (.46, .50, .58), a); frect(-40, FLOOR + 74, W + 80, 16, 0, (.40, .44, .52), a); [frect(40 + 130 * i, FLOOR + 12, 40, 96, 3, (.44, .34, .28), a * .8) for i in range(15)]
     for i in range(70): r = random.Random(i + 50); circle((r.random() * W + 40 * math.sin(P.t + i)) % W, y0 + (r.random() * (H - y0) + P.t * r.uniform(60, 130)) % (H - y0), r.uniform(3, 7), WHITE, a * .8)
+    return FLOOR
+
+def terrace(a=1.0, lit=None):
+    """brick terrace street before dawn; lit = the window (0-5) that is on. Window i is at x = 250 + 300 * i, y = 440."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .08, .10, .22); g.add_color_stop_rgb(1, .24, .26, .40); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for i in range(7):
+        x = 100 + 300 * i - 150; frect(x, 350, 300, FLOOR - 350, 0, ((.36, .22, .20), (.32, .20, .19))[i % 2], a); c.new_path(); c.move_to(x - 6, 352); c.line_to(x + 60, 310); c.line_to(x + 240, 310); c.line_to(x + 306, 352); c.close_path(); rgba((.18, .17, .22), a); c.fill(); frect(x + 206, 300, 44, 40, 2, (.28, .18, .17), a)
+        on = lit == i; frect(x + 100, 380, 100, 120, 3, (.70, .66, .60), a); frect(x + 108, 388, 84, 104, 2, (1, .86, .52) if on else (.12, .15, .24), a); ln(x + 150, 388, x + 150, 492, (.70, .66, .60), a, 6); ln(x + 108, 440, x + 192, 440, (.70, .66, .60), a, 6)
+        frect(x + 106, 600, 88, FLOOR - 600, 3, ((.20, .34, .34), (.34, .22, .18), (.22, .26, .40))[i % 3], a); circle(x + 180, 700, 6, (.86, .72, .36), a)
+        if on: lampglow(x + 150, 440, 190, .5 * a)
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.15, .16, .20), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.34, .35, .40), a, 7)
+    return FLOOR
+def mine(a=1.0, dark=0.0):
+    """rough rock tunnel with timber props and lamps."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    frect(-40, y0, W + 80, H - y0 + 40, 0, (.20, .15, .13), a); r = random.Random(4)
+    for i in range(46): x, y = r.uniform(-20, W), r.uniform(y0, FLOOR); q = r.uniform(40, 120); c.new_path(); [c.line_to(x + q * math.cos(k * 1.26 + i), y + q * .6 * math.sin(k * 1.26 + i)) for k in range(5)]; c.close_path(); rgba(((.26, .19, .16), (.17, .13, .11), (.30, .22, .18))[i % 3], a * .8); c.fill()
+    c.new_path(); c.move_to(-40, y0); [c.line_to(-40 + 100 * i, y0 + 26 + 34 * (i % 2) + r.uniform(0, 26)) for i in range(21)]; c.line_to(W + 40, y0); c.close_path(); rgba((.10, .08, .07), a); c.fill()
+    for x in (130, 1790): frect(x - 24, y0 + 30, 48, FLOOR - y0 - 30, 4, (.42, .29, .18), a)
+    for x in (560, 1360): ln(x, y0, x, y0 + 60, (.10, .10, .10), a, 5); circle(x, y0 + 72, 16, (1, .88, .56), a); lampglow(x, y0 + 100, 340, a * (.55 + .06 * math.sin(P.t * 7 + x)))
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.13, .10, .09), a); [circle(i * 103 + 20, FLOOR + 14 + 20 * (i % 3), 9 + 5 * (i % 2), (.27, .21, .18), a) for i in range(19)]
+    return FLOOR
+def subway(a=1.0):
+    """tiled station hall: pillars, a train window band, an exit sign."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    frect(-40, y0, W + 80, FLOOR - y0, 0, (.22, .26, .30), a); [ln(-40, y0 + 48 * i, W + 40, y0 + 48 * i, (.17, .20, .24), a, 3) for i in range(11)]; [ln(80 * i, y0, 80 * i, FLOOR, (.17, .20, .24), a, 3) for i in range(25)]
+    frect(-40, y0 + 60, W + 80, 26, 0, (.70, .30, .24), a)
+    for x in (60, 660, 1260, 1860): frect(x - 40, y0, 80, FLOOR - y0, 0, (.42, .45, .48), a); frect(x - 40, y0, 18, FLOOR - y0, 0, (.52, .55, .58), a)
+    for x in (360, 960, 1560): frect(x - 130, y0 + 8, 260, 14, 5, (.94, .96, 1), a); lampglow(x, y0 + 30, 300, a * .5, (.86, .92, 1))
+    frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.20, .21, .24), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.86, .72, .26), a, 9)
     return FLOOR

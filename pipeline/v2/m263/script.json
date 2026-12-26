@@ -1,0 +1,79 @@
+{
+ "id": "m263",
+ "title": "Monks built a temple out of beer bottles",
+ "series": "It Really Happened",
+ "part": 43,
+ "series_tag": "IT REALLY HAPPENED 43",
+ "hooks": [
+  "Monks built a temple out of beer bottles.",
+  "A temple made of one and a half million bottles.",
+  "In Thailand, litter became a temple.",
+  "Thai monks asked locals for empty beer bottles.",
+  "The temple built from trash.",
+  "Heineken bottles became temple walls.",
+  "A million bottles, one temple.",
+  "The monks who built a temple from garbage.",
+  "Beer bottles and bottle caps made a temple.",
+  "Trash turned into a place of prayer."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Monks built a temple out of beer bottles. Comment what you would build from trash. #itreallyhappened #truestory #thailand #recycling #fyp",
+ "facts": "Wat Pa Maha Chedi Kaew (Sisaket, Thailand): monks began in 1984 (Wikipedia; Atlas Obscura) because of litter and to promote recycling (Atlas Obscura) using over 1.5 million Heineken and Chang bottles (both; Atlas also lists brown Leo), bottle caps used for mosaics (both); monks say they will keep building (Atlas Obscura). Sources: https://en.wikipedia.org/wiki/Wat_Pa_Maha_Chedi_Kaew ; https://atlasobscura.com/places/wat-pa-maha-chedi-kaew . Say 'over one and a half million'. Thailand.",
+ "lines": [
+  {
+   "text": "Monks built a temple out of beer bottles.",
+   "caps": "MONKS BUILT A|TEMPLE OUT OF BEER|*BOTTLES*.",
+   "gap": 0.3,
+   "picture": "frame 0: a glowing temple built from green and brown bottles, a monk cyan YOU holding a bottle, giant ? ring; pop 0.4 s bottle, 1.2 s ring"
+  },
+  {
+   "text": "In Thailand, monks were tired of litter around their temple.",
+   "caps": "IN THAILAND,|MONKS WERE TIRED|OF *LITTER* AROUND|THEIR TEMPLE.",
+   "gap": 0.3,
+   "picture": "a monk looking at scattered bottles"
+  },
+  {
+   "text": "So they asked locals to bring them empty beer bottles.",
+   "caps": "SO THEY *ASKED*|LOCALS TO BRING|THEM EMPTY BEER|BOTTLES.",
+   "gap": 0.3,
+   "picture": "villagers carrying crates of bottles"
+  },
+  {
+   "text": "Green Heineken and Chang bottles became whole buildings.",
+   "caps": "GREEN HEINEKEN AND|CHANG BOTTLES|BECAME WHOLE|*BUILDINGS*.",
+   "gap": 0.3,
+   "picture": "a bottle-glass building glowing in sun"
+  },
+  {
+   "text": "Bottle caps were pressed into mosaics inside.",
+   "caps": "BOTTLE CAPS WERE|PRESSED INTO|*MOSAICS* INSIDE.",
+   "gap": 0.3,
+   "picture": "a wall of bottle cap patterns"
+  },
+  {
+   "text": "The total passed one and a half million bottles.",
+   "caps": "THE TOTAL PASSED|ONE AND A HALF|*MILLION* BOTTLES.",
+   "gap": 0.55,
+   "picture": "a mountain of bottles, giant 1.5M",
+   "punch": true
+  },
+  {
+   "text": "The monks say they have no plans to stop building.",
+   "caps": "THE MONKS SAY THEY|HAVE NO PLANS TO|*STOP* BUILDING.",
+   "gap": 0.3,
+   "picture": "a monk adding another bottle to a wall"
+  },
+  {
+   "text": "One person's trash became a place to pray.",
+   "caps": "ONE PERSON'S *TRASH*|BECAME A PLACE TO|PRAY.",
+   "gap": 0.15,
+   "picture": "the temple glowing at sunset, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "m259",
+ "title": "One man cut a road through a mountain",
+ "series": "It Really Happened",
+ "part": 41,
+ "series_tag": "IT REALLY HAPPENED 41",
+ "hooks": [
+  "One man cut a road through a mountain.",
+  "He carved a path through a mountain with a hammer.",
+  "Dashrath Manjhi chipped at one mountain for twenty-two years.",
+  "A hammer, a chisel, and twenty-two years.",
+  "The Mountain Man of India.",
+  "He did not wait for permission to build a road.",
+  "His village was cut off by a ridge, so he cut through it.",
+  "One hammer against one mountain.",
+  "A hundred and ten meters by hand.",
+  "He just kept chipping."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "One man cut a road through a mountain. Comment what you would never give up on. #itreallyhappened #truestory #india #inspiration #fyp",
+ "facts": "Dashrath Manjhi (Gehlaur village near Gaya, Bihar, India): carved a path through a rocky ridge over 22 years, finishing in 1982; about 110 m (360 ft) long (Wikipedia; Slate/Atlas Obscura: 22 years, 360 ft); hammer and chisel (Wikipedia; Slate says only 'simple tools'); villagers had to go around the hills (Slate 'for miles'; Wikipedia: 55 km shortened to 15 km, Wikipedia only: not said). Sources: https://en.wikipedia.org/wiki/Dashrath_Manjhi ; https://www.slate.com/blogs/atlas_obscura/2015/07/27/india_s_dashrath_manjhi_spent_22_years_carving_a_road_right_through_a_mountain.html . Reason for starting (wife) left out. India.",
+ "lines": [
+  {
+   "text": "One man cut a road through a mountain.",
+   "caps": "ONE MAN CUT A ROAD|THROUGH A|*MOUNTAIN*.",
+   "gap": 0.3,
+   "picture": "frame 0: a rocky ridge with a tiny man cyan YOU swinging a hammer and chisel, giant 22, ? ring; pop 0.4 s hammer, 1.2 s ring"
+  },
+  {
+   "text": "Dashrath Manjhi's village in India was cut off by a rocky ridge.",
+   "caps": "DASHRATH MANJHI'S|VILLAGE IN INDIA|WAS CUT OFF BY A|ROCKY *RIDGE*.",
+   "gap": 0.3,
+   "picture": "a small village behind a wall of rock"
+  },
+  {
+   "text": "To reach the town, villagers had to walk for miles around it.",
+   "caps": "TO REACH THE TOWN,|VILLAGERS HAD TO|WALK FOR *MILES*|AROUND IT.",
+   "gap": 0.3,
+   "picture": "villagers walking a long winding path around the hills"
+  },
+  {
+   "text": "So he picked up a hammer and a chisel.",
+   "caps": "SO HE PICKED UP A|HAMMER AND A|*CHISEL*.",
+   "gap": 0.3,
+   "picture": "a hammer and chisel in a worn hand"
+  },
+  {
+   "text": "He chipped at that stone for twenty-two years.",
+   "caps": "HE CHIPPED AT THAT|STONE FOR|*TWENTY-TWO* YEARS.",
+   "gap": 0.3,
+   "picture": "a calendar flipping with a man still chipping"
+  },
+  {
+   "text": "The path he carved is about one hundred and ten meters long.",
+   "caps": "THE PATH HE *CARVED*|IS ABOUT ONE|HUNDRED AND TEN|METERS LONG.",
+   "gap": 0.55,
+   "picture": "a straight cut through the rock, giant 110 m",
+   "punch": true
+  },
+  {
+   "text": "It made the trip to town far shorter.",
+   "caps": "IT MADE THE TRIP|TO TOWN FAR|*SHORTER*.",
+   "gap": 0.3,
+   "picture": "villagers walking straight through the gap"
+  },
+  {
+   "text": "Patience beats a mountain, one swing at a time.",
+   "caps": "*PATIENCE* BEATS A|MOUNTAIN,|ONE SWING AT A|TIME.",
+   "gap": 0.15,
+   "picture": "a sunrise over the gap in the ridge, gold glow"
+  }
+ ]
+}

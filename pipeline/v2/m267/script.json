@@ -1,0 +1,73 @@
+{
+ "id": "m267",
+ "title": "A hill in Mexico hid a giant pyramid",
+ "series": "It Really Happened",
+ "part": 45,
+ "series_tag": "IT REALLY HAPPENED 45",
+ "hooks": [
+  "A hill in Mexico hid a giant pyramid.",
+  "A church sat on a hill that was a pyramid.",
+  "The biggest pyramid looked like a hill.",
+  "Mexico's biggest pyramid is hiding under grass.",
+  "A hill with a church on top hid a pyramid.",
+  "The Spanish built a church on a pyramid.",
+  "Bigger than Egypt's pyramid, and hidden.",
+  "The pyramid nobody noticed was a hill.",
+  "A hill that was built by hand.",
+  "Cholula's secret under the plants."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "A hill in Mexico hid a giant pyramid. Comment what is hiding near you. #itreallyhappened #truestory #mexico #history #fyp",
+ "facts": "Great Pyramid of Cholula (Puebla, Mexico): largest pyramid by volume, about 4.45 million cubic metres, bigger than Giza (Wikipedia; ScienceAlert); looked like a natural hill covered in plants (both); the Spanish built a church on top (both); tunnels dug to show it was man-made (Wikipedia: first tunnels 1931). Sources: https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula ; https://www.sciencealert.com/the-world-s-largest-pyramid-is-hidden-under-a-mountain-in-mexico . Base and height differ (Wikipedia 300 by 315 m, 25 m; ScienceAlert 450 m, 66 m): no sizes said. Mexico.",
+ "lines": [
+  {
+   "text": "A hill in Mexico hid a giant pyramid.",
+   "caps": "A HILL IN MEXICO|HID A GIANT|*PYRAMID*.",
+   "gap": 0.3,
+   "picture": "frame 0: a green hill with a church on top that cuts away to show stone steps inside, a visitor cyan YOU, giant ? ring; pop 0.4 s church, 1.2 s ring"
+  },
+  {
+   "text": "For centuries it looked like an ordinary hill covered in plants.",
+   "caps": "FOR CENTURIES IT|LOOKED LIKE AN|*ORDINARY* HILL|COVERED IN PLANTS.",
+   "gap": 0.3,
+   "picture": "a grassy hill under blue sky"
+  },
+  {
+   "text": "The Spanish even built a church on its summit.",
+   "caps": "THE SPANISH EVEN|BUILT A *CHURCH* ON|ITS SUMMIT.",
+   "gap": 0.3,
+   "picture": "a white church on top of the hill"
+  },
+  {
+   "text": "Underneath was a pyramid built in layers over many generations.",
+   "caps": "UNDERNEATH WAS A|PYRAMID BUILT IN|*LAYERS* OVER MANY|GENERATIONS.",
+   "gap": 0.3,
+   "picture": "cutaway showing stacked layers of adobe"
+  },
+  {
+   "text": "Archaeologists dug tunnels to prove it was man-made.",
+   "caps": "ARCHAEOLOGISTS DUG|*TUNNELS* TO PROVE|IT WAS MAN-MADE.",
+   "gap": 0.3,
+   "picture": "an archaeologist with a lamp inside a tunnel"
+  },
+  {
+   "text": "By volume, it is bigger than Egypt's Great Pyramid.",
+   "caps": "BY *VOLUME*,|IT IS BIGGER THAN|EGYPT'S GREAT|PYRAMID.",
+   "gap": 0.55,
+   "picture": "two pyramids side by side, the wide one larger",
+   "punch": true
+  },
+  {
+   "text": "Maybe check what your local hill is hiding.",
+   "caps": "MAYBE CHECK WHAT|YOUR LOCAL *HILL* IS|HIDING.",
+   "gap": 0.15,
+   "picture": "a cyan YOU looking up at a hill, gold glow"
+  }
+ ]
+}

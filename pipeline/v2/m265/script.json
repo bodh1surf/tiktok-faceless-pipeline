@@ -1,0 +1,79 @@
+{
+ "id": "m265",
+ "title": "Iceland's famous spa started as power plant runoff",
+ "series": "It Really Happened",
+ "part": 44,
+ "series_tag": "IT REALLY HAPPENED 44",
+ "hooks": [
+  "Iceland's famous spa started as power plant runoff.",
+  "A power plant's leftover water became a famous spa.",
+  "The Blue Lagoon was never natural.",
+  "The Blue Lagoon is made from power plant water.",
+  "Waste water turned milky blue.",
+  "People bathed in power plant runoff and loved it.",
+  "The spa made from leftovers.",
+  "A mistake in the lava became a lagoon.",
+  "The Blue Lagoon started as an accident of minerals.",
+  "Iceland's most famous pool began as waste."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "Iceland's famous spa started as power plant runoff. Comment where you would float. #itreallyhappened #truestory #iceland #travel #fyp",
+ "facts": "Blue Lagoon (Reykjanes, Iceland): leftover geothermal water from the Svartsengi power plant spilled onto lava fields and pooled because of its minerals (Blue Lagoon website; Wikipedia: man-made by-product); silica gives the milky blue colour (Wikipedia); locals bathed and those with psoriasis reported improvement (both); company founded 1992 (both). Sources: https://en.wikipedia.org/wiki/Blue_Lagoon_(geothermal_spa) ; https://bluelagoon.com/stories/formation-of-the-blue-lagoon . Years and visitor counts left out (Wikipedia only). Iceland.",
+ "lines": [
+  {
+   "text": "Iceland's famous spa started as power plant runoff.",
+   "caps": "ICELAND'S FAMOUS|SPA STARTED AS|POWER PLANT|*RUNOFF*.",
+   "gap": 0.3,
+   "picture": "frame 0: a power plant pipe pouring milky blue water onto black lava, a bather cyan YOU, giant ? ring; pop 0.4 s pipe, 1.2 s ring"
+  },
+  {
+   "text": "A geothermal power plant sent its leftover water onto black lava fields.",
+   "caps": "A *GEOTHERMAL* POWER|PLANT SENT ITS|LEFTOVER WATER|ONTO BLACK LAVA|FIELDS.",
+   "gap": 0.3,
+   "picture": "a plant with steam beside lava rock"
+  },
+  {
+   "text": "Because of the minerals, the water pooled instead of soaking in.",
+   "caps": "BECAUSE OF THE|*MINERALS*,|THE WATER POOLED|INSTEAD OF SOAKING|IN.",
+   "gap": 0.3,
+   "picture": "water pooling in a lava basin"
+  },
+  {
+   "text": "It turned a milky blue.",
+   "caps": "IT TURNED A *MILKY*|BLUE.",
+   "gap": 0.3,
+   "picture": "a bright blue pool in black rock"
+  },
+  {
+   "text": "Locals began bathing in it.",
+   "caps": "LOCALS BEGAN|*BATHING* IN IT.",
+   "gap": 0.3,
+   "picture": "locals floating in the warm water"
+  },
+  {
+   "text": "People with psoriasis said their skin improved.",
+   "caps": "PEOPLE WITH|*PSORIASIS* SAID|THEIR SKIN|IMPROVED.",
+   "gap": 0.55,
+   "picture": "a bather touching clearer skin",
+   "punch": true
+  },
+  {
+   "text": "Today visitors travel from all over the world to float in it.",
+   "caps": "TODAY *VISITORS*|TRAVEL FROM ALL|OVER THE WORLD TO|FLOAT IN IT.",
+   "gap": 0.3,
+   "picture": "a crowd floating with face masks"
+  },
+  {
+   "text": "Sometimes waste turns out to be somebody's treasure.",
+   "caps": "SOMETIMES WASTE|TURNS OUT TO BE|SOMEBODY'S|*TREASURE*.",
+   "gap": 0.15,
+   "picture": "a glowing pool at dusk, gold glow"
+  }
+ ]
+}

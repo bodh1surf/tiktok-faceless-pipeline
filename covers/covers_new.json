@@ -3676,6 +3676,146 @@
   "vig": 0.3
  },
  {
+  "id": "m102-smashed-vs-hit",
+  "frame": "covers/stills/m102.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 127",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "ONE WORD IN A QUESTION",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "+7 MPH.",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 798,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "SMASHED INSTEAD OF HIT",
+    "x": 52,
+    "y": 874,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m104-copier-because",
+  "frame": "covers/stills/m104.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 128",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "CUTTING IN LINE",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "BECAUSE.",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 777,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "ANY REASON WORKED",
+    "x": 52,
+    "y": 853,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
   "id": "m159-paperclip-to-house",
   "frame": "covers/stills/m159.jpg",
   "crop": {

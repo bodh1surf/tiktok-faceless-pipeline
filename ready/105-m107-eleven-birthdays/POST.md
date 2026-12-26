@@ -1,5 +1,5 @@
 # POST m107: A wrong number wished her happy birthday for eleven years  (NO. 105)
-Status: **READY**  ·  Target slot: **Tue 12 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Tue 12 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m107-eleven-birthdays.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m107-eleven-birthdays.mp4`) |

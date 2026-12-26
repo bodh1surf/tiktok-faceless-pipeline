@@ -48,4 +48,4 @@ def _w(f):
         sparkles(t, 10, WHITE, .35)
     return g
 SCENES = [_w(f) for f in (s0, s1, s2, s3, s4, s5, s6, s7)]
-def cover(F, T): classroom(''); stage_glow(540, F - 260, 480, GOLD, .5); mug(540, F, 700, 1); tag(540, F - 850, 460, '$5.25', 1, GOLD)
+def cover(F, T): classroom(''); stage_glow(540, F - 260, 480, GOLD, .5); mug(540, F, 520, 1)

@@ -1,0 +1,73 @@
+{
+ "id": "m177",
+ "title": "A prize made people solve it slower",
+ "series": "What People Really Do",
+ "part": 19,
+ "series_tag": "WHAT PEOPLE REALLY DO 19",
+ "hooks": [
+  "A prize made people solve it slower.",
+  "Money made people worse at one puzzle.",
+  "Offer a prize and people slow down.",
+  "Five or twenty dollars made them slower.",
+  "A candle, a box of tacks, and a prize.",
+  "The prize hid the answer.",
+  "The reward made them stare at the wrong thing.",
+  "One box held the answer. A prize hid it.",
+  "Why a reward can make you slower.",
+  "Prizes made people worse at this puzzle."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "A prize made people solve it slower. Comment the puzzle you can't solve. #whatpeoplereallydo #psychology #motivation #study #fyp",
+ "facts": "Glucksberg 1962 (Princeton): the candle problem, each person got a candle, a box of tacks and matches and had to fix the candle to the wall; told they could win $5 or $20 depending on speed (1962 dollars); money prizes made people slower and reduced solves in the harder version; the answer is to use the tack box as a shelf (functional fixedness). Sources: https://en.wikipedia.org/wiki/Candle_problem ; https://behavioralscientist.org/how-incentives-hinder-innovation-creativity/ . Both agree on prizes $5/$20 and slower; no exact minutes (do not say 3.5).",
+ "lines": [
+  {
+   "text": "A prize made people solve it slower.",
+   "caps": "A *PRIZE* MADE|PEOPLE SOLVE IT|SLOWER.",
+   "gap": 0.3,
+   "picture": "frame 0: a candle, a box of tacks, a matchbook on a table, cyan YOU staring at them, giant ? ring; pop 0.4 s candle, 1.2 s ring"
+  },
+  {
+   "text": "Each person got a candle, tacks and matches, and had to fix the candle to the wall.",
+   "caps": "EACH PERSON GOT A|*CANDLE*,|TACKS AND MATCHES,|AND HAD TO FIX THE|*CANDLE* TO THE|WALL.",
+   "gap": 0.3,
+   "picture": "a candle on a wall, wax dripping"
+  },
+  {
+   "text": "Some were told they could win five or twenty dollars for speed.",
+   "caps": "SOME WERE TOLD|THEY COULD WIN|FIVE OR *TWENTY*|DOLLARS FOR SPEED.",
+   "gap": 0.3,
+   "picture": "two banknotes and a stopwatch"
+  },
+  {
+   "text": "The prize made them slower.",
+   "caps": "THE PRIZE MADE|THEM *SLOWER*.",
+   "gap": 0.55,
+   "picture": "a snail on a stopwatch",
+   "punch": true
+  },
+  {
+   "text": "The trick was to pin the tack box to the wall as a shelf.",
+   "caps": "THE TRICK WAS TO|PIN THE TACK BOX|TO THE WALL AS A|*SHELF*.",
+   "gap": 0.3,
+   "picture": "the tack box pinned to the wall as a shelf holding the candle"
+  },
+  {
+   "text": "People saw the box as a container, not a shelf.",
+   "caps": "PEOPLE SAW THE BOX|AS A *CONTAINER*,|NOT A SHELF.",
+   "gap": 0.3,
+   "picture": "a box with a label CONTAINER, a stuck face"
+  },
+  {
+   "text": "The answer was the box everyone ignored.",
+   "caps": "THE ANSWER WAS THE|BOX EVERYONE|*IGNORED*.",
+   "gap": 0.15,
+   "picture": "the same box with a gold glow"
+  }
+ ]
+}

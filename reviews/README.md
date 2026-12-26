@@ -222,3 +222,8 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m99 grandpa-fished-forty-years | 1 | **APPROVED** | 9 (2 2 2 1 2) | motiv/m99.md |
 
 | m101 dads-sandwich | 1 | **APPROVED** | 9 (1 2 2 2 2) | motiv/m101.md |
+
+| m82 quiet-kid | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m82.md |
+| m83 ray-photo | 1 | **APPROVED** | 10 (2 2 2 2 2) | motiv/m83.md |
+| m84 commute-six-weeks | 1 | DENIED | 8 (2 1 1 2 2), picture 1 | motiv/m84.md |
+| m90 buffett-99 (9:16) | 1 | **APPROVED** | 10 (2 2 2 2 2) | motiv/m90.md |

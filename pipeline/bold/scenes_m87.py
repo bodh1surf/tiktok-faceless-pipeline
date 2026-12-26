@@ -25,13 +25,13 @@ def s2(t):      # one sits quietly, one has to talk
     if b > 0: ln(960, TOP - 10, 960, F, WHITE, b, 8); w = .5 + .5 * math.sin(t * 8); rider(1210, 'friend', a=b, to='talk', u=w, mood=1); rider(1640, 'woman', face=-1, a=b, to='talk', u=1 - w, mood=1); k, a = Q.pop(t, 2, 'stranger'); bubble('SO...', 1420, 320, 280 * k, 125 * k, a)
 def pairs(t, m1, m2):
     """left: two people talking; right: one sitting in silence; the faces above show how the ride feels."""
-    train(1, t); w = .5 + .5 * math.sin(t * 7); ln(1010, TOP - 10, 1010, F, WHITE, 1, 8); rider(300, 'friend', to='talk', u=w, mood=m1); rider(730, 'woman', face=-1, to='talk', u=1 - w, mood=m1); rider(1400, 'man', to='write' if m2 > 0 else 'slump', u=.8, mood=m2)
+    train(1, t); w = .5 + .5 * math.sin(t * 7); ln(1010, TOP - 10, 1010, F, WHITE, 1, 8); rider(300, 'friend', to='talk', u=w, mood=m1); rider(730, 'woman', face=-1, to='talk', u=1 - w, mood=m1); rider(1270, 'man', to='write' if m2 > 0 else 'slump', u=.8, mood=m2)
 def s3(t):      # the guess: talking feels bad, quiet feels good
-    pairs(t, -1, 1); k, a = pop(t, S(3) + .2); smiley(515, 350, 88 * k, -1, a); k, a = pop(t, S(3) + .6); smiley(1690, 470, 130 * k, 1, a); u = Q.u(t, 3, 'worse', .3)
+    pairs(t, -1, 1); k, a = pop(t, S(3) + .2); smiley(515, 350, 88 * k, -1, a); k, a = pop(t, S(3) + .6); smiley(1660, 460, 112 * k, 1, a); u = Q.u(t, 3, 'worse', .3)
     if u > 0: arrow_(515, 470, 600, u, RED)
 def arrow_(x, y0, y1, a, col): ln(x, y0, x, y1 - 30 * (1 if y1 > y0 else -1), col, a, 20); s = 1 if y1 > y0 else -1; poly([(x - 48, y1 - 44 * s), (x + 48, y1 - 44 * s), (x, y1 + 24 * s)], col, a, 0, col)
 def s4(t):      # the faces swap
-    f = Q.u(t, 4, 'wrong', .7, .1); m = 2 * f - 1; pairs(t, 1 if f > .5 else -1, -1 if f > .5 else 1); stage_glow(515, 480, 420, ACC, .45 * f); smiley(515, 350, 88 + 10 * math.sin(t * 5) * f, m); smiley(1690, 470, 130, -.7 * m); u = Q.u(t, 4, 'better', .3)
+    f = Q.u(t, 4, 'wrong', .7, .1); m = 2 * f - 1; pairs(t, 1 if f > .5 else -1, -1 if f > .5 else 1); stage_glow(515, 480, 420, ACC, .22 * f); smiley(515, 350, 88 + 10 * math.sin(t * 5) * f, m); smiley(1660, 460, 112, -.7 * m); u = Q.u(t, 4, 'better', .3)
     if u > 0: arrow_(515, 600, 490, u, ACC)
 def s5(t):      # he hesitates, she is glad
     train(1, t); d = Q.u(t, 5, "they", .4, .1) if t > Q(5, 'hear') else 0; rider(560, 'man', to='think' if not d else 'talk', u=.7 if not d else .6 + .4 * math.sin(t * 7)); rider(1230, 'woman', face=-1, to='talk' if d else 'sit', u=d * (.5 + .4 * math.sin(t * 6)), mood=1 if d else None)

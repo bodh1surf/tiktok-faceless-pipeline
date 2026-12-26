@@ -144,7 +144,7 @@ def arrow(x1, y1, x2, y2, p=1.0, col=WHITE, a=1.0, w=12, head=34):
 
 def ring(x, y, r0, t, t0, d=0.6, col=ACC):
     if not (t0 <= t <= t0 + d): return
-    u = (t - t0) / d; circle(x, y, r0 * (0.8 + 0.9 * eo(u)), col, (1 - u) ** 1.3, 7)
+    u = cl((t - t0) / d); circle(x, y, r0 * (0.8 + 0.9 * eo(u)), col, (1 - u) ** 1.3, 7)
 
 # ---- people ----
 def pawn(x, yf, h, kind='white', a=1.0, hdx=0.0, arm=0.0, arm_side=1, bob=True):

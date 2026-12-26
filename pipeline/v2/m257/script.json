@@ -1,0 +1,79 @@
+{
+ "id": "m257",
+ "title": "Humans spot lies like flipping coins",
+ "series": "What People Really Do",
+ "part": 30,
+ "series_tag": "WHAT PEOPLE REALLY DO 30",
+ "hooks": [
+  "Humans spot lies like flipping coins.",
+  "Humans catch lies fifty-four percent of the time.",
+  "Two hundred and six studies on spotting lies.",
+  "Your gut is a bad lie detector.",
+  "People catch under half of all lies.",
+  "Over twenty-four thousand people tried to spot lies.",
+  "Most people believe liars most of the time.",
+  "The numbers on how well you spot lies.",
+  "You are barely better than a coin.",
+  "Lie spotting is mostly a guess."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "two faced (purc)",
+ "caption": "Humans spot lies like flipping coins. Comment how often you catch a liar. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Bond and DePaulo 2006 meta-analysis (Personality and Social Psychology Review): 206 documents, 24,483 judges; average accuracy 54 percent; 47 percent of lies correctly identified, 61 percent of truths correctly identified (abstract, ACLU-hosted PDF). Sources: https://assets.aclu.org/live/uploads/document/foia/2006-Personality-and-Social-Psychology-Review-Accuracy-of-Deception-Judgements.pdf ; https://pubmed.ncbi.nlm.nih.gov/16859438/ (same paper's PubMed record; page body blocked, Researcher: confirm the numbers or find an independent page). Say 'papers' for documents. International.",
+ "lines": [
+  {
+   "text": "Humans spot lies like flipping coins.",
+   "caps": "HUMANS SPOT LIES|LIKE FLIPPING|*COINS*.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant coin flipping above a face, a detective cyan YOU with a magnifier, giant 54, ? ring; pop 0.4 s coin, 1.2 s ring"
+  },
+  {
+   "text": "Researchers combined two hundred and six papers on spotting lies.",
+   "caps": "RESEARCHERS|*COMBINED* TWO|HUNDRED AND SIX|PAPERS ON SPOTTING|LIES.",
+   "gap": 0.3,
+   "picture": "a tall stack of research papers"
+  },
+  {
+   "text": "Those papers covered more than twenty-four thousand people judging.",
+   "caps": "THOSE PAPERS|*COVERED* MORE THAN|TWENTY-FOUR|THOUSAND PEOPLE|JUDGING.",
+   "gap": 0.3,
+   "picture": "a crowd of people pointing at speakers"
+  },
+  {
+   "text": "Average accuracy was only fifty-four percent.",
+   "caps": "AVERAGE ACCURACY|WAS ONLY|*FIFTY-FOUR*|PERCENT.",
+   "gap": 0.3,
+   "picture": "a gauge stuck near the middle at 54"
+  },
+  {
+   "text": "That is barely above the fifty percent you get from guessing.",
+   "caps": "THAT IS BARELY|ABOVE THE FIFTY|PERCENT YOU GET|FROM *GUESSING*.",
+   "gap": 0.3,
+   "picture": "a coin hovering above a 50 line"
+  },
+  {
+   "text": "People caught only forty-seven percent of lies.",
+   "caps": "PEOPLE CAUGHT ONLY|*FORTY-SEVEN*|PERCENT OF LIES.",
+   "gap": 0.3,
+   "picture": "a liar with Pinocchio nose escaping, giant 47"
+  },
+  {
+   "text": "But they correctly trusted sixty-one percent of honest people.",
+   "caps": "BUT THEY CORRECTLY|*TRUSTED* SIXTY-ONE|PERCENT OF HONEST|PEOPLE.",
+   "gap": 0.55,
+   "picture": "an honest person getting a thumbs up, giant 61",
+   "punch": true
+  },
+  {
+   "text": "Your gut is a worse lie detector than you think.",
+   "caps": "YOUR *GUT* IS A|WORSE LIE DETECTOR|THAN YOU THINK.",
+   "gap": 0.15,
+   "picture": "a gut-feeling gauge pointing to a coin, gold glow"
+  }
+ ]
+}

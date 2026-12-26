@@ -237,3 +237,4 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m113 funk | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m113.md |
 | m115 ranger | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m115.md |
 | m117 super-soaker | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m117.md |
+| m84 commute-six-weeks | 2 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m84-r2.md |

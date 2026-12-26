@@ -17,7 +17,7 @@ def s2(t):      # her birthday
 def s3(t):      # five feet, six foot one
     bareroom(); k5, a5 = Q.pop(t, 3, 'five'); k6, a6 = Q.pop(t, 3, 'six'); hit = abs(math.sin(t * 9)); crate(920, F, 520, 1, 0, .60); p = person(480, F, 520, 'stand', look='friend', to='point', u=.5 + .35 * hit * (a5 <= 0), mood=1)
     if p: ln(p[0][0], p[0][1], p[0][0] + 26, p[0][1] - 100, (.58, .38, .22), 1, 18); frect(p[0][0] - 20, p[0][1] - 130, 100, 44, 8, (.62, .66, .72), 1)
-    text('5 FT', 920, 390, 160 * k5, GOLD, a5, outline=13); person(1370, F, 590, 'stand', look='man', face=-1, to='think', u=.6, mood=-1 if a6 > 0 else 0); text('6 FT 1', 1660, 440, 140 * k6, RED, a6, outline=12)
+    text('5 FT', 920, 390, 160 * k5, GOLD, a5, outline=13); person(1370, F, 590, 'stand', look='man', face=-1, to='think', u=.6, mood=-1 if a6 > 0 else 0); text('6 FT 1', 1630, 440, 130 * k6, RED, a6, outline=12)
 def s4(t):      # upside down in the sun
     launchpad(sky=1.0); d = Q.u(t, 4, 'upside', .5, .3); n = Q.u(t, 4, 'four', .3, .1); stage_glow(1500, 380, 300, GOLD, .6); circle(1500, 380, 110 + 6 * math.sin(t * 5), (1, .86, .42), 1); rays(1500, 380, t); crate(760, F, 680, 1, math.pi * d + .012 * math.sin(t * 20), .62, cut=1, inside=inbox(mood=-1)); k, a = Q.pop(t, 4, 'four'); text('4 HOURS', 1480, 620, 190 * k, GOLD, a, outline=14)
 def rays(x, y, t): [ln(x + 150 * math.cos(q), y + 150 * math.sin(q), x + 195 * math.cos(q), y + 195 * math.sin(q), (1, .86, .42), .9, 16) for q in (t * .5 + i * math.pi / 5 for i in range(10))]
@@ -28,4 +28,4 @@ def s6(t):      # home, and the bill
     if g <= 0: table(1300, F, 560); cake(1300, F - 150, 330, 1, t)
     else: c = P.c; c.save(); c.translate(1300, 480 + 420 * (1 - g)); c.rotate(-.03 + .02 * math.sin(t * 2)); frect(-310, -270, 620, 540, 8, (.96, .94, .88), 1); text('DELIVERY', 0, -185, 130, (.14, .15, .2), 1); [frect(-240, -80 + 60 * i, (480, 400, 440)[i], 18, 6, (.70, .70, .70), 1) for i in range(3)]; c.restore(); k, a = Q.pop(t, 6, 'delivery'); k2, a2 = Q.pop(t, 6, 'paid'); stamp('NEVER PAID', 1300, 610, 560, k2) if a2 > 0 else None
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
-def cover(F, T): airport(); crate(1080, F, 760, 1, 0, .62, cut=1, inside=inbox(mood=1))
+def cover(F, T): airport(plane=False); crate(520, F, 780, 1, 0, .60, cut=1, inside=inbox(mood=1, h=1.0))

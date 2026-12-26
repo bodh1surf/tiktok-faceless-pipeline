@@ -29,4 +29,4 @@ def s5(t):      # alone with the whole crowd
 def s6(t):      # slowest and first
     pool(); w = Q.u(t, 6, 'won', .25, .1); scoreboard(1240, 370, 960, [('1', 'ERIC', '1:52.72')], 1, 0 if w > 0 else -1, 'SLOWEST EVER'); person(340, F - 126, 500, 'stand', look='swim', to='cheer', u=.25 + (.6 + .15 * math.sin(t * 8)) * w, mood=1); k, a = Q.pop(t, 6, 'won'); text('1ST', 1240, 640, 190 * k, ACC, a, outline=14)
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
-def cover(F, T): pool(); swimmer(1000, F + 40, 400, 'swim', 1.2)
+def cover(F, T): pool(); swimmer(560, F + 60, 340, 'swim', 1.2)

@@ -1,6 +1,6 @@
 {
  "id": "m137",
- "title": "Grace was eleven. Lincoln grew a beard.",
+ "title": "A little girl gave Lincoln his beard",
  "series": "It Really Happened",
  "part": 16,
  "series_tag": "IT REALLY HAPPENED 16",
@@ -21,52 +21,45 @@
  "rate": "+14%",
  "pitch": "+0Hz",
  "volume": "-12 dB",
- "sound": "Cornfield Chase (Hans Zimmer)",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
  "backup": "Time (Hans Zimmer)",
- "caption": "Grace was eleven. Lincoln grew a beard. Comment who you'd send a letter to if you were eleven again. #story #history #itreallyhappened #lincoln #fyp",
- "facts": "Grace Bedell, aged 11, wrote from Westfield, New York on 15 October 1860 telling Abraham Lincoln he would look better with whiskers because his face was thin, and asked if he had little girls; Lincoln replied on 19 October 1860 (three sons, asked whether people would see a beard as a silly affectation); he grew a beard within about a month; at Westfield on his inaugural train trip he asked for her, kissed her and, she later recalled, said 'Gracie, look at my whiskers. I have been growing them for you.' Sources: https://en.wikipedia.org/wiki/Grace_Bedell (the Lincoln Presidential Library or Library of Congress page is the second source: Researcher to add). American.",
+ "caption": "A little girl gave Lincoln his beard. What's the best advice a kid ever gave you? #story #history #lincoln #itreallyhappened #fyp",
+ "facts": "Grace Bedell, 11, letter of 15 October 1860: face so thin, whiskers, votes; Lincoln's reply 19 October 1860: 'silly affectation'; full beard within a month; February 1861 he asked for her when the train stopped; 'Gracie, look at my whiskers. I have been growing them for you' (https://en.wikipedia.org/wiki/Grace_Bedell ; Library of Congress https://www.loc.gov/loc/lcib/0903/letter.html ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Grace was eleven. Lincoln grew a beard.",
-   "caps": "*GRACE* WAS ELEVEN.|LINCOLN GREW A|BEARD.",
-   "gap": 0.3,
-   "picture": "frame 0: a small girl cyan YOU at a desk writing a letter, a giant Lincoln portrait with a clean chin beside her, ? ring; pop 0.4 s letter, 1.2 s beard sketch"
+   "text": "A little girl gave Lincoln his beard.",
+   "caps": "A LITTLE GIRL|GAVE LINCOLN HIS|*BEARD*.",
+   "gap": 0.3
   },
   {
-   "text": "Grace Bedell wrote to a presidential candidate. She told him his face was too thin.",
-   "caps": "GRACE BEDELL WROTE|TO A PRESIDENTIAL|CANDIDATE.|SHE TOLD HIM HIS|FACE WAS TOO *THIN*.",
-   "gap": 0.3,
-   "picture": "a giant letter, the girl pointing at a thin face"
+   "text": "Grace Bedell was eleven. She wrote to him while he was running for president.",
+   "caps": "GRACE BEDELL WAS|ELEVEN.|SHE WROTE TO HIM|WHILE HE WAS|RUNNING FOR|*PRESIDENT*.",
+   "gap": 0.3
   },
   {
-   "text": "She said he would look better with whiskers, and women would tell their husbands to vote for him.",
-   "caps": "SHE SAID HE WOULD|LOOK BETTER WITH|*WHISKERS*,|AND WOMEN WOULD|TELL THEIR|HUSBANDS TO VOTE|FOR HIM.",
-   "gap": 0.3,
-   "picture": "a face drawing with a sketched beard, wives and husbands"
+   "text": "She said his face was too thin, and that whiskers would get him votes.",
+   "caps": "SHE SAID HIS FACE|WAS TOO *THIN*,|AND THAT WHISKERS|WOULD GET HIM|VOTES.",
+   "gap": 0.3
   },
   {
-   "text": "Lincoln wrote back. He asked if people would think a beard was silly.",
-   "caps": "LINCOLN WROTE|BACK.|HE ASKED IF PEOPLE|WOULD THINK A|BEARD WAS *SILLY*.",
-   "gap": 0.3,
-   "picture": "an envelope with a stamp, a man at a desk thinking"
+   "text": "Lincoln wrote back. He worried people would call it silly.",
+   "caps": "LINCOLN WROTE|BACK.|HE WORRIED PEOPLE|WOULD CALL IT|*SILLY*.",
+   "gap": 0.3
   },
   {
-   "text": "Within a month, he began growing one.",
-   "caps": "WITHIN A *MONTH*,|HE BEGAN GROWING|ONE.",
-   "gap": 0.3,
-   "picture": "a calendar page, stubble grows on a portrait"
+   "text": "But within a month, he had a beard.",
+   "caps": "BUT WITHIN A|MONTH,|HE HAD A *BEARD*.",
+   "gap": 0.3
   },
   {
-   "text": "On his train trip to Washington, he stopped in her town and asked for her.",
-   "caps": "ON HIS *TRAIN* TRIP|TO WASHINGTON,|HE STOPPED IN HER|TOWN AND ASKED FOR|HER.",
-   "gap": 0.3,
-   "picture": "a train, a crowd, a girl stepping forward"
+   "text": "On his way to the White House, his train stopped near her town, and he asked for her.",
+   "caps": "ON HIS WAY TO THE|WHITE HOUSE,|HIS TRAIN STOPPED|NEAR HER TOWN,|AND HE *ASKED* FOR|HER.",
+   "gap": 0.45
   },
   {
    "text": "He said, Gracie, look at my whiskers. I have been growing them for you.",
-   "caps": "HE SAID, GRACIE,|LOOK AT MY|*WHISKERS*.|I HAVE BEEN|GROWING THEM FOR|YOU.",
+   "caps": "HE SAID,|GRACIE,|LOOK AT MY|WHISKERS.|I HAVE BEEN|GROWING THEM FOR|*YOU*.",
    "gap": 0.15,
-   "picture": "a tall bearded man bends to a girl, a gold glow",
    "punch": true
   }
  ]

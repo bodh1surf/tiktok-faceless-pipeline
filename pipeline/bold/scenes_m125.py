@@ -23,4 +23,4 @@ def s5(t):      # too ashamed
 def s6(t):      # on sale again
     paris(); eiffel(980, F, 590, 1, 1); k, a = Q.pop(t, 6, 'sell'); person(380, F, 560, 'walk' if t < Q(6, 'back') else 'stand', look='conman', to=None if t < Q(6, 'back') else 'cheer', u=.35 + .15 * math.sin(t * 6), mood=1); sign(980, 610, 400 * max(.01, k), 'FOR SALE', max(a, .001), rot=.05 * math.sin(t * 5)); g = Q.u(t, 6, 'again', .3, .1); [person(x, F, 500, 'stand', look=l, face=-1, to='think', u=.5, mood=0) for x, l in ((1480, 'boss'), (1720, 'major'))]
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
-def cover(F, T): paris(); eiffel(1180, F, 590, 1, 1); person(520, F, 560, 'stand', look='conman', to='talk', u=.9, mood=1); sign(1180, 520, 430, 'FOR SALE', 1, rot=-.05)
+def cover(F, T): paris(); eiffel(760, F, 520, 1, 1); person(260, F, 460, 'stand', look='conman', to='talk', u=.9, mood=1); sign(760, F - 170, 330, 'FOR SALE', 1, rot=-.05)

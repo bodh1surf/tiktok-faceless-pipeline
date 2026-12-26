@@ -27,4 +27,4 @@ def s6(t):      # the new rule is about him
     office(); b = Q.u(t, 6, 'banned', .12, .06); person(420, F, 580, 'stand', look='skier', to='refuse', u=.5 + .14 * math.sin(t * 5), mood=1); u = eo(seg(t, S(6), S(6) + .4)); c = P.c; c.save(); c.translate(1230, 470 + 500 * (1 - u)); c.rotate(.03 * math.sin(t * 2)); frect(-330, -290, 660, 590, 10, (.95, .94, .89), 1); text('NEW RULES', 0, -205, 130, (.14, .15, .2), 1); [frect(-270, -90 + 62 * i, (540, 480, 520, 380, 500)[i], 18, 6, (.70, .70, .70), 1) for i in range(5)]; c.restore()
     if b > 0: stamp('BANNED', 1230, 520, 620, 1 + .5 * (1 - b))
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
-def cover(F, T): snowhill(); skijumper(person, 1000, 560, 430, 1, -.12, air=True)
+def cover(F, T): snowhill(jump=False); skijumper(person, 480, F - 130, 360, 1, -.12, air=True)

@@ -1,6 +1,6 @@
 {
  "id": "m133",
- "title": "A grandmother walked two thousand miles in sneakers",
+ "title": "A grandmother walked 2,000 miles",
  "series": "It Really Happened",
  "part": 14,
  "series_tag": "IT REALLY HAPPENED 14",
@@ -23,44 +23,43 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "A grandmother walked two thousand miles in sneakers. Comment the longest walk you've ever taken. #story #hiking #itreallyhappened #grandma #fyp",
- "facts": "Emma 'Grandma' Gatewood: aged 67, started at Mount Oglethorpe, Georgia, 3 May 1955 and finished at Mount Katahdin on 25 September 1955, 146 days, 2,168 miles; carried no tent or sleeping bag, a plastic shower curtain, canvas sneakers, a homemade denim sack; slept on leaves; told her grown children she was going for a walk; first attempt aged 66 ended after a few days (lost, warden advised going home); first person to hike the trail three times; raised 11 children. Sources: https://en.wikipedia.org/wiki/Emma_Gatewood ; https://appalachiantrailhistory.org/exhibits/show/hikers/gatewood (Converse high tops; Wikipedia says Keds: say 'sneakers'). Researcher to confirm.",
+ "caption": "A grandmother walked 2,000 miles in sneakers. How far could you walk? #story #hiking #grandma #itreallyhappened #fyp",
+ "facts": "Emma Gatewood: 67, 11 children; told her grown children she was going for a walk; shower curtain, homemade denim bag, no tent or sleeping bag, canvas sneakers; 3 May to 25 September 1955, 146 days, 2,168 miles, Georgia to Mount Katahdin, Maine; called it a nightmare; again in 1957 and 1964, first person to hike it three times (https://en.wikipedia.org/wiki/Emma_Gatewood ; https://appalachiantrailhistory.org/exhibits/show/hikers/gatewood ). Checked 26 Dec.",
  "lines": [
   {
    "text": "A grandmother walked two thousand miles in sneakers.",
-   "caps": "A GRANDMOTHER|WALKED TWO|*THOUSAND* MILES IN|SNEAKERS.",
-   "gap": 0.3,
-   "picture": "frame 0: a mountain trail, an older woman cyan YOU with a denim bag and sneakers, a giant counter 2,168 MILES, ? ring; pop 0.4 s counter, 1.2 s ring"
+   "caps": "A GRANDMOTHER|WALKED TWO|THOUSAND MILES IN|*SNEAKERS*.",
+   "gap": 0.3
   },
   {
-   "text": "Emma Gatewood was sixty-seven. She had raised eleven children.",
-   "caps": "EMMA GATEWOOD WAS|SIXTY-SEVEN.|SHE HAD RAISED|*ELEVEN* CHILDREN.",
-   "gap": 0.3,
-   "picture": "a kitchen, a long table of kids, an older woman"
+   "text": "Emma Gatewood was sixty-seven, and she had raised eleven children.",
+   "caps": "EMMA GATEWOOD WAS|SIXTY-SEVEN,|AND SHE HAD|RAISED *ELEVEN*|CHILDREN.",
+   "gap": 0.3
   },
   {
-   "text": "She packed a plastic shower curtain, a change of clothes, and a homemade denim bag.",
-   "caps": "SHE PACKED A|PLASTIC *SHOWER*|CURTAIN,|A CHANGE OF|CLOTHES,|AND A HOMEMADE|DENIM BAG.",
-   "gap": 0.3,
-   "picture": "a GIANT denim bag, a folded shower curtain"
+   "text": "She told them she was going for a walk.",
+   "caps": "SHE TOLD THEM SHE|WAS GOING FOR A|*WALK*.",
+   "gap": 0.3
   },
   {
-   "text": "No tent. No sleeping bag. She slept on piles of leaves.",
-   "caps": "NO TENT.|NO SLEEPING BAG.|SHE SLEPT ON PILES|OF *LEAVES*.",
-   "gap": 0.3,
-   "picture": "a woman asleep on a pile of leaves, stars"
+   "text": "She packed a shower curtain and a homemade bag. No tent. No sleeping bag.",
+   "caps": "SHE PACKED A|SHOWER CURTAIN|AND A HOMEMADE|BAG.|NO *TENT*.|NO SLEEPING BAG.",
+   "gap": 0.3
   },
   {
-   "text": "It took her one hundred forty-six days to walk the whole Appalachian Trail.",
-   "caps": "IT TOOK HER ONE|*HUNDRED* FORTY-SIX|DAYS TO WALK THE|WHOLE APPALACHIAN|TRAIL.",
-   "gap": 0.3,
-   "picture": "a counter reaches 146, a mountain peak ahead"
+   "text": "Then she walked the whole Appalachian Trail, from Georgia to Maine.",
+   "caps": "THEN SHE WALKED|THE WHOLE|APPALACHIAN|TRAIL,|FROM GEORGIA TO|*MAINE*.",
+   "gap": 0.3
   },
   {
-   "text": "She told her grown kids she was going for a walk.",
-   "caps": "SHE TOLD HER GROWN|KIDS SHE WAS GOING|FOR A *WALK*.",
+   "text": "It took a hundred and forty-six days. She called it a nightmare.",
+   "caps": "IT TOOK A HUNDRED|AND FORTY-SIX|DAYS.|SHE CALLED IT A|*NIGHTMARE*.",
+   "gap": 0.45
+  },
+  {
+   "text": "Then she did it again. Twice.",
+   "caps": "THEN SHE DID IT|AGAIN.|*TWICE*.",
    "gap": 0.15,
-   "picture": "Emma waves from the door, kids waving back, a long trail behind her",
    "punch": true
   }
  ]

@@ -1,6 +1,6 @@
 {
  "id": "m131",
- "title": "Sixty-three, she went over Niagara in a barrel",
+ "title": "She rode a barrel over Niagara at 63",
  "series": "It Really Happened",
  "part": 13,
  "series_tag": "IT REALLY HAPPENED 13",
@@ -23,44 +23,43 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "Sixty-three, she went over Niagara in a barrel. Comment the wildest thing you'd do for fame. #story #history #itreallyhappened #courage #fyp",
- "facts": "Annie Edson Taylor: on 24 October 1901 (her 63rd birthday) went over Horseshoe Falls in a custom oak-and-iron barrel padded with a mattress and a heart-shaped pillow; two days earlier a cat was sent over in the barrel as a test and survived; the trip took less than 20 minutes; she claimed to be in her 40s, records later showed 63; she said she would sooner face a cannon blast than go again; she never built much wealth; her manager ran off with the barrel. Sources: https://en.wikipedia.org/wiki/Annie_Edson_Taylor ; https://www.history.com/this-day-in-history/october-24/first-barrel-ride-down-niagara-falls (history.com doesn't mention the cat; Wikipedia does). Researcher to confirm the cat in another source.",
+ "caption": "At 63, she rode a barrel over Niagara Falls. What would you never do for money? #story #history #niagarafalls #itreallyhappened #fyp",
+ "facts": "Annie Edson Taylor: schoolteacher who needed money; oak and iron barrel, mattress, lucky heart-shaped pillow; a cat was sent over two days earlier and survived; went over on 24 October 1901, her 63rd birthday; small gash on the head; never built much wealth; manager Frank Russell ran off with the barrel (https://en.wikipedia.org/wiki/Annie_Edson_Taylor ; https://www.guinnessworldrecords.com/news/2026/4/miraculous-but-tragic-tale-of-the-first-person-to-survive-a-drop-over-niagara-falls ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Sixty-three, she went over Niagara in a barrel.",
-   "caps": "*SIXTY-THREE*,|SHE WENT OVER|NIAGARA IN A|BARREL.",
-   "gap": 0.3,
-   "picture": "frame 0: a giant waterfall, a wooden barrel at the edge, an older woman cyan YOU in a bonnet, giant 63, ? ring; pop 0.4 s barrel, 1.2 s ring"
+   "text": "At sixty-three, she rode a barrel over Niagara Falls.",
+   "caps": "AT SIXTY-THREE,|SHE RODE A *BARREL*|OVER NIAGARA|FALLS.",
+   "gap": 0.3
   },
   {
-   "text": "Annie Taylor was a schoolteacher who needed money and wanted fame.",
-   "caps": "ANNIE TAYLOR WAS A|SCHOOLTEACHER WHO|NEEDED *MONEY* AND|WANTED FAME.",
-   "gap": 0.3,
-   "picture": "an older woman with an empty purse, a stage curtain"
+   "text": "Annie Taylor was a schoolteacher, and she was running out of money.",
+   "caps": "ANNIE TAYLOR WAS|A SCHOOLTEACHER,|AND SHE WAS|RUNNING OUT OF|*MONEY*.",
+   "gap": 0.3
   },
   {
-   "text": "So she built a barrel out of oak and iron, padded with a mattress. And a heart-shaped pillow.",
-   "caps": "SO SHE BUILT A|BARREL OUT OF OAK|AND IRON,|PADDED WITH A|MATTRESS.|AND A HEART-SHAPED|*PILLOW*.",
-   "gap": 0.3,
-   "picture": "a GIANT barrel, a heart pillow tucked in"
+   "text": "So she had a barrel made, and put a mattress and a lucky pillow inside.",
+   "caps": "SO SHE HAD A|BARREL MADE,|AND PUT A|MATTRESS AND A|*LUCKY* PILLOW|INSIDE.",
+   "gap": 0.3
   },
   {
-   "text": "Two days before, she sent a cat over the Falls to test it. The cat survived.",
-   "caps": "TWO DAYS BEFORE,|SHE SENT A *CAT*|OVER THE FALLS TO|TEST IT.|THE *CAT* SURVIVED.",
-   "gap": 0.3,
-   "picture": "a cat in the barrel, the Falls roaring"
+   "text": "First, she sent a cat over the falls. The cat survived.",
+   "caps": "FIRST,|SHE SENT A CAT|OVER THE FALLS.|THE CAT *SURVIVED*.",
+   "gap": 0.3
   },
   {
-   "text": "On her birthday, she went. She told reporters she was in her forties. She was sixty-three.",
-   "caps": "ON HER *BIRTHDAY*,|SHE WENT.|SHE TOLD REPORTERS|SHE WAS IN HER|FORTIES.|SHE WAS|SIXTY-THREE.",
-   "gap": 0.3,
-   "picture": "a cake on a barrel lid, a calendar page 24, a birthday banner"
+   "text": "Then, on her birthday, she climbed in.",
+   "caps": "THEN,|ON HER BIRTHDAY,|SHE CLIMBED *IN*.",
+   "gap": 0.3
   },
   {
-   "text": "She came out alive. And said she would sooner face a cannon than do it again.",
-   "caps": "SHE CAME OUT|ALIVE.|AND SAID SHE WOULD|SOONER FACE A|*CANNON* THAN DO IT|AGAIN.",
+   "text": "She came out alive, with a small cut on her head.",
+   "caps": "SHE CAME OUT|*ALIVE*,|WITH A SMALL CUT|ON HER HEAD.",
+   "gap": 0.45
+  },
+  {
+   "text": "But she never got rich. Her manager ran away with the barrel.",
+   "caps": "BUT SHE NEVER GOT|RICH.|HER MANAGER RAN|AWAY WITH THE|*BARREL*.",
    "gap": 0.15,
-   "picture": "Annie steps out, shaking, a cannon pointing at her",
    "punch": true
   }
  ]

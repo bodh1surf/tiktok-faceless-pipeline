@@ -1,6 +1,6 @@
 {
  "id": "m129",
- "title": "At fourteen, she sailed away alone",
+ "title": "At fourteen, she set off around the world",
  "series": "It Really Happened",
  "part": 12,
  "series_tag": "IT REALLY HAPPENED 12",
@@ -23,50 +23,43 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "At fourteen, she sailed away alone. Comment what you'd have sailed away to at fourteen. #story #sailing #itreallyhappened #courage #fyp",
- "facts": "Laura Dekker (Dutch, b. 20 Sep 1995, born aboard a boat): Dutch child-welfare authorities and a family court stopped her first attempt; she won the court case in 2010; left Gibraltar 21 Aug 2010 aged 14 on Guppy, a 12.3 m (40 ft) ketch; finished 21 Jan 2012 at Sint Maarten aged 16 years 123 days after 518 days; sailed port to port; Guinness World Records said it would not verify the 'youngest' record so as not to encourage dangerous attempts. Sources: https://en.wikipedia.org/wiki/Laura_Dekker ; https://www.aljazeera.com/news/americas/2012/01/2012121202915337525.html . Researcher to confirm. Not American.",
+ "caption": "At fourteen, she set off around the world alone. Would you let her go? #story #sailing #truestory #itreallyhappened #fyp",
+ "facts": "Laura Dekker (Dutch): Optimist dinghy for her sixth birthday, sailed it solo; announced the plan August 2009 aged 13; court put her under shared custody and stopped it; on 27 July 2010 the court left it to her parents; left 21 August 2010 aged 14 on the 40 ft ketch Guppy; finished 21 January 2012, 518 days, aged 16 years 123 days (https://en.wikipedia.org/wiki/Laura_Dekker ). Guinness only considers such claims from people 16 or older (https://www.guinnessworldrecords.com/news/2012/1/guinness-world-records-statement-laura-dekker-325212 ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "At fourteen, she sailed away alone.",
-   "caps": "AT *FOURTEEN*,|SHE SAILED AWAY|ALONE.",
-   "gap": 0.3,
-   "picture": "frame 0: a harbor at dawn, a girl cyan YOU on a small sailboat, giant 14 and a counter 518 DAYS, ? ring; pop 0.4 s counter, 1.2 s ring"
+   "text": "At fourteen, she set off around the world alone.",
+   "caps": "AT FOURTEEN,|SHE SET OFF|AROUND THE *WORLD*|ALONE.",
+   "gap": 0.3
   },
   {
-   "text": "Laura Dekker was born on a boat, and she first sailed alone at six.",
-   "caps": "LAURA DEKKER WAS|BORN ON A *BOAT*,|AND SHE FIRST|SAILED ALONE AT|SIX.",
-   "gap": 0.3,
-   "picture": "a baby on a small boat, a child at the tiller"
+   "text": "Laura Dekker got her first boat when she was six, and sailed it by herself.",
+   "caps": "LAURA DEKKER GOT|HER FIRST BOAT|WHEN SHE WAS *SIX*,|AND SAILED IT BY|HERSELF.",
+   "gap": 0.3
   },
   {
-   "text": "At thirteen, she wanted to sail around the world. Her country said no.",
-   "caps": "AT THIRTEEN,|SHE WANTED TO SAIL|AROUND THE WORLD.|HER COUNTRY SAID|*NO*.",
-   "gap": 0.3,
-   "picture": "a government stamp NO on a form, a girl pleading"
+   "text": "At thirteen, she planned to sail around the world. A court stopped her.",
+   "caps": "AT THIRTEEN,|SHE PLANNED TO|SAIL AROUND THE|WORLD.|A COURT *STOPPED*|HER.",
+   "gap": 0.3
   },
   {
-   "text": "Child welfare officers argued a court should stop her. She spent a year fighting them.",
-   "caps": "CHILD WELFARE|OFFICERS ARGUED A|*COURT* SHOULD STOP|HER.|SHE SPENT A YEAR|FIGHTING THEM.",
-   "gap": 0.3,
-   "picture": "a courtroom, a gavel, a girl with a sea chart"
+   "text": "Her family fought it for almost a year. And they won.",
+   "caps": "HER FAMILY FOUGHT|IT FOR ALMOST A|YEAR.|AND THEY *WON*.",
+   "gap": 0.3
   },
   {
-   "text": "She won. At fourteen, she left Gibraltar on a forty foot boat.",
-   "caps": "SHE *WON*.|AT FOURTEEN,|SHE LEFT GIBRALTAR|ON A FORTY FOOT|BOAT.",
-   "gap": 0.3,
-   "picture": "a flag raised on the boat, a harbor behind"
+   "text": "So at fourteen, she left, on a forty foot boat.",
+   "caps": "SO AT FOURTEEN,|SHE LEFT,|ON A *FORTY* FOOT|BOAT.",
+   "gap": 0.3
   },
   {
-   "text": "Five hundred eighteen days later, she sailed into Sint Maarten, aged sixteen.",
-   "caps": "FIVE HUNDRED|*EIGHTEEN* DAYS|LATER,|SHE SAILED INTO|SINT MAARTEN,|AGED SIXTEEN.",
-   "gap": 0.3,
-   "picture": "a counter at 518, a crowd of boats welcoming"
+   "text": "Five hundred and eighteen days later, she had done it. She was sixteen.",
+   "caps": "FIVE HUNDRED AND|EIGHTEEN DAYS|LATER,|SHE HAD DONE IT.|SHE WAS *SIXTEEN*.",
+   "gap": 0.45
   },
   {
-   "text": "Guinness refused to count it as a record, so it wouldn't encourage others.",
-   "caps": "*GUINNESS* REFUSED|TO COUNT IT AS A|RECORD,|SO IT WOULDN'T|ENCOURAGE OTHERS.",
+   "text": "But Guinness wouldn't count it. She had started too young.",
+   "caps": "BUT GUINNESS|WOULDN'T COUNT|IT.|SHE HAD STARTED|TOO *YOUNG*.",
    "gap": 0.15,
-   "picture": "a record book slams shut, a girl smiling with a gold glow",
    "punch": true
   }
  ]

@@ -18,7 +18,7 @@ def s2(t):      # one night, one line
 def pad(x, y, w, t):
     if P.glow: return
     with on_(x, y, -.03): frect(-w * .5, -w * .46, w, w * .92, 8, (.97, .94, .82), 1); frect(-w * .5, -w * .46, w, w * .09, 8, (.70, .26, .26), 1); [text(q, 0, -w * .25 + w * .20 * i, w * .19, INK, k) for i, (q, cw) in enumerate(zip(WR, ('diamond', 'diamond', 'is', 'forever'))) for k in (Q.u(t, 2, cw, .15, .3 if i == 0 else .1),) if k > 0]
-    pencil(x + w * .36 + 26 * math.sin(t * 11), y + w * .30 + 12 * math.sin(t * 14), 230, 1, -.7)
+    pencil(x + w * .66 + 16 * math.sin(t * 11), y + w * .10 + 12 * math.sin(t * 14), 230, 1, -.7)
 def s3(t):      # the men in the office
     office(); g = Q.u(t, 3, 'mean', .3, .1); person(330, F, 590, 'stand', look='gerety', to='carry', u=.8, mood=0 if g <= 0 else -1); letter_(620, 470, 300, t); [person(x, F, 580, 'stand', look=l, face=-1, to='refuse', u=.45 + .25 * math.sin(t * 6 + x), mood=-1) for x, l in ((1080, 'boss'), (1350, 'major'), (1620, 'dad'))]
     sparkles(t, 18, GOLD, .7)

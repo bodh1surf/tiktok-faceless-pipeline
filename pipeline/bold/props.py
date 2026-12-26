@@ -1063,12 +1063,14 @@ def sword(x, y, l, a=1.0, rot=0.0):
     if a <= .01 or P.glow: return
     with on_(x, y, rot, l) as c: path(c, [(.10, -.035), (.92, -.022), (1.0, 0), (.92, .022), (.10, .035)], (.86, .90, .95), a); path(c, [(.12, 0), (.90, 0)], (.60, .66, .74), a, .010); path(c, [(.10, -.12), (.10, .12)], GOLD, a, .045); path(c, [(-.10, 0), (.09, 0)], (.36, .20, .14), a, .055); shape_e(-.13, 0, .035, .035, GOLD, a)
 def burr(x, y, r, a=1.0, rot=0.0, zoom=False):
-    """burdock burr: green ball of hooked spines."""
+    """burdock burr: brown seed ball packed with short stiff spines, each tipped with a small hook."""
     if a <= .01 or r < 2 or P.glow: return
     with on_(x, y, rot, r) as c:
-        n = 22 if zoom else 16
-        for i in range(n): g = 6.283 * i / n; k = 1.0; ca, sa = math.cos(g), math.sin(g); path(c, [(ca * .5, sa * .5), (ca * .92, sa * .92), (ca * 1.12 , sa * 1.12, ca * 1.10 - sa * .16, sa * 1.10 + ca * .16, ca * .94 - sa * .16, sa * .94 + ca * .16)], (.56, .66, .30), a, .055)
-        shape_e(0, 0, .62, .62, (.36, .50, .22), a); [shape_e(.36 * math.cos(i * 2.4) * (i / 9) ** .5, .36 * math.sin(i * 2.4) * (i / 9) ** .5, .07, .07, (.62, .46, .60) if i < 4 else (.50, .62, .30), a) for i in range(10)]
+        for ring_, (n, r0, r1, col) in enumerate(((34, .55, 1.0, (.46, .32, .18)), (30, .50, .90, (.62, .45, .26)), (20, .28, .62, (.74, .57, .34)), (10, .05, .32, (.82, .66, .42)))):
+            if ring_ == 2: shape_e(0, 0, .60, .60, (.42, .29, .17), a)
+            for i in range(n):
+                g = 6.283 * (i + .37 * ring_) / n; ca, sa = math.cos(g), math.sin(g); k = r1 * (1 + .05 * math.sin(i * 5.1)); h = .085 if zoom else .06
+                path(c, [(ca * r0 - sa * .035, sa * r0 + ca * .035), (ca * k, sa * k), (ca * r0 + sa * .035, sa * r0 - ca * .035)], col, a); path(c, [(ca * (k - .03), sa * (k - .03)), (ca * (k + h), sa * (k + h), ca * (k + h) - sa * h, sa * (k + h) + ca * h, ca * (k - .02) - sa * h * 1.1, sa * (k - .02) + ca * h * 1.1)], shade(col, 1.15), a, .022)
 def hooks(x, y, w, a=1.0, t=0.0, gap=1.0):
     """velcro in close-up: hook strip above, loop strip below; gap 1 apart, 0 joined."""
     if a <= .01 or P.glow: return

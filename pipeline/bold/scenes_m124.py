@@ -33,7 +33,7 @@ def s3(t):
 def s4(t):
     office(); k, a = Q.pop(t, 4, 'thousand'); person(380, F, 540, 'stand', look='man', to='point', u=.7); text('4,000', 1250, 420, 210, GOLD, a, outline=14); text('JOBS', 1250, 560, 110, WHITE, a, outline=10); tally(1000, 650, int(40 * seg(t, S(4) + .4, S(4) + 3.5)), a)
 def s5(t):
-    office(); k, a = Q.pop(t, 5, 'times'); n = int(270 * eo(seg(t, S(5) + .4, S(5) + 3.0))); person(380, F, 540, 'stand', look='man', to='carry', u=.7); person(900, F, 520, 'stand', look='woman', face=-1, to='point', u=.5)
+    office(); k, a = Q.pop(t, 5, 'times'); n = int(270 * eo(seg(t, S(5) + .3, S(5) + 1.4))); person(380, F, 540, 'stand', look='man', to='carry', u=.7); person(900, F, 520, 'stand', look='woman', face=-1, to='point', u=.5)
     text(str(n), 1500, 480, 260, GOLD, a, outline=16); text('TIMES', 1500, 650, 110, WHITE, a, outline=10)
 def s6(t):
     park(); k, a = Q.pop(t, 6, 'person'); stage_glow(960, F - 200, 520, GOLD, .5 * a); bench(960, F, 640, 1); person(840, F - 50, 440, 'sit', look='man', to='carry', u=.4); person(1100, F - 50, 440, 'sit', look='woman', face=-1, to='carry', u=.4)

@@ -78,9 +78,9 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 85 | m78 | This mom kept one receipt | Wed 30 Dec 2026 20:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off, re-made, APPROVED 9) | `ready/085-m78-mom-kept-the-receipt/POST.md` |
 | 86 | m79 | Your friend never pays | Thu 7 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | SCHEDULED (AI off, re-made, APPROVED 9) | `ready/086-m79-friend-never-pays/POST.md` |
 | 87 | m80 | Your TV costs twenty-seven work weeks | Thu 31 Dec 2026 20:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off, re-made, APPROVED 9) | `ready/087-m80-tv-27-work-weeks/POST.md` |
-| 88 | m81 | She published her first book at sixty-five | Fri 1 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/088-m81-first-book-at-65/POST.md` |
-| 90 | m86 | Ten percent stopped | Sat 2 Jan 2027 20:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/090-m86-ten-percent-stopped/POST.md` |
-| 91 | m87 | Talk to the stranger | Sun 3 Jan 2027 20:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/091-m87-talk-to-the-stranger/POST.md` |
+| 88 | m81 | She published her first book at sixty-five | Fri 1 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/088-m81-first-book-at-65/POST.md` |
+| 90 | m86 | Ten percent stopped | Sat 2 Jan 2027 20:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/090-m86-ten-percent-stopped/POST.md` |
+| 91 | m87 | Talk to the stranger | Sun 3 Jan 2027 20:00 | snowfall - Øneheart & reidenshi (-12 dB) | SCHEDULED (AI off) | `ready/091-m87-talk-to-the-stranger/POST.md` |
 | 89 | m85 | Her first cookbook came at forty-nine | Mon 4 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/089-m85-cookbook-at-49/POST.md` |
 | 92 | m89 | The waitress and table six | Tue 5 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/092-m89-waitress-table-six/POST.md` |
 | 97 | m91 | They shocked themselves rather than think | Fri 8 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/097-m91-shocked-themselves/POST.md` |

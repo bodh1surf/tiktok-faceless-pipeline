@@ -1,5 +1,5 @@
 # POST m87: Talk to the stranger  (NO. 91)
-Status: **READY**  ·  Target slot: **Sun 3 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sun 3 Jan 2027 20:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m87-talk-to-the-stranger.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m87-talk-to-the-stranger.mp4`) |

@@ -315,3 +315,13 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m118 | 0f4473a0fc86 | APPROVED | 2 2 1 2 2 = 9 | stop D rank 1st | Not verified: sound cues |
 | m233 | a3287988923b | APPROVED | 2 2 1 2 2 = 9 | stop F rank 1st | Not verified: sound cues |
 | m112 | dc4c3527137e | APPROVED | 2 2 1 2 2 = 9 | stop A rank 1st | Not verified: sound cues |
+| m239 | 5f78c777a5fd | APPROVED | 2 2 1 2 2 = 9 | stop A top 3 | Not verified: sound cues |
+| m241 | f22d8ec14ce8 | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
+| m243 | 0f0951f46e89 | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
+| m245 | 575f16d557d4 | APPROVED | 2 2 1 2 2 = 9 | stop A top 3 | Not verified: sound cues |
+| m247 | b4c55829b93e | APPROVED | 2 2 1 2 2 = 9 | stop D top 3 | Not verified: sound cues |
+| m249 | 03caccec736a | APPROVED | 2 2 1 2 2 = 9 | stop A top 3 | Not verified: sound cues |
+| m251 | a8b1828794fc | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
+| m253 | f9434f8e9696 | APPROVED | 2 2 1 2 2 = 9 | stop F top 3 | Not verified: sound cues |
+| m255 | 8c017a0e8ac8 | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
+| m257 | f3fa3fbd2ff6 | APPROVED | 2 2 1 2 2 = 9 | stop C top 3 | Not verified: sound cues |

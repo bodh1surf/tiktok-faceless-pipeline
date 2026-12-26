@@ -176,5 +176,15 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 208 | m233 | Five pence got rid of seven billion bags | Tue 16 Mar 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/208-m233-five-pence-bags/POST.md` |
 | 205 | m227 | He flew to the wrong country | Wed 17 Mar 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/205-m227-wrong-way-pilot/POST.md` |
 | 155 | m112 | She climbed Everest at seventy-three | Fri 29 Jan 2027 20:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/155-m112-everest-at-73/POST.md` |
+| 211 | m239 | London got sewers because politicians could smell it | Thu 18 Mar 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/211-m239-great-stink/POST.md` |
+| 219 | m255 | The worst students thought they did great | Fri 19 Mar 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/219-m255-confident-students/POST.md` |
+| 217 | m251 | Ten bestsellers, all after seventy | Sat 20 Mar 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/217-m251-ten-bestsellers/POST.md` |
+| 214 | m245 | This haircut takes exactly ten minutes | Sun 21 Mar 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/214-m245-ten-minute-haircut/POST.md` |
+| 212 | m241 | He started a country on his wife's birthday | Mon 22 Mar 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/212-m241-birthday-country/POST.md` |
+| 213 | m243 | Every bad idea made him richer, they say | Tue 23 Mar 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/213-m243-luckiest-merchant/POST.md` |
+| 220 | m257 | You spot lies about as well as a coin | Wed 24 Mar 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/220-m257-spotting-lies/POST.md` |
+| 215 | m247 | In Italy, sitting down can double your bill | Fri 26 Mar 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/215-m247-price-of-a-chair/POST.md` |
+| 218 | m253 | At twenty-three, he was told he was too old | Sun 28 Mar 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/218-m253-too-old-at-23/POST.md` |
+| 216 | m249 | In Germany, people leave money next to the trash | Wed 31 Mar 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/216-m249-bottles-by-the-bin/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

@@ -462,7 +462,7 @@ def swimmer(x, y, h, look='driver', t=0.0, a=1.0):
     c.restore(); q = h * .30; hx, hy = x + h * .30, y - h * .34 + 6 * math.sin(t * 4)
     circle(hx, hy, q, SKIN['white'][0], a)
     if P.glow: return
-    c.new_path(); c.arc(hx, hy, q * 1.04, math.radians(180), math.radians(330 if look != 'swim' else 356)); c.close_path(); rgba((.30, .22, .16) if look != 'swim' else (.88, .26, .26), a); c.fill()
+    c.new_path(); c.arc(hx, hy, q * 1.04, math.radians(180), math.radians(330 if look[:4] != 'swim' else 356)); c.close_path(); rgba({'swim': (.88, .26, .26), 'swim2': (.92, .78, .24)}.get(look, (.30, .22, .16)), a); c.fill()
     for ex in (.30, .68): c.new_path(); c.arc(hx + q * ex, hy + q * .1, q * .09, 0, 7); rgba((.12, .11, .13), a); c.fill()
     rgba((.12, .11, .13), a); c.new_path(); c.arc(hx + q * .5, hy + q * .36, q * .22, .2, math.pi - .2); c.set_line_width(q * .09); c.stroke()
     for i in range(3): ln(x - h * (1.0 + .3 * i), y + 10 + 12 * i, x + h * (.3 - .2 * i), y + 10 + 12 * i, (.95, .96, .97), a * .8, 8)

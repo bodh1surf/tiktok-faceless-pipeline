@@ -10,8 +10,8 @@ def road(t, spd=1.0):
     for i in range(10): frect(((i * 260 - t * 420 * spd) % (W + 260)) - 130, F + 90, 140, 14, 4, (.62, .60, .46), 1)
 def s0(t):
     road(t); car2(760, F + 30, 880, roll=t * 9); k, a = pop(t, .3)
-    with at(1480, 430, k): text('5.75', 1480, 400, 420, GOLD, a, outline=14); text('WEEKS', 1480, 650, 130, WHITE, a, outline=10)
-    ring(1480, 440, 260, t, 1.2, .7, GOLD)
+    with at(1400, 430, k): text('5.75', 1400, 400, 330, GOLD, a, outline=14); text('WEEKS', 1400, 640, 120, WHITE, a, outline=10)
+    ring(1400, 440, 260, t, 1.2, .7, GOLD)
 def s1(t):
     road(t); car2(560, F + 30, 700, roll=t * 9); u = Q.u(t, 1, 'twenty', .6)
     clock(1400, 520, 200, t * 0 + 6.28 * seg(t, S(1) + .3, S(1) + 4.0), 1, WHITE, 1.0) if 'clock' in globals() else None
@@ -24,9 +24,9 @@ def s2(t):
 def s3(t):
     road(t, .4); n = int(1 + 8 * seg(t, S(3) + .3, Q(3, 'thirty') + .3)); k = 1 + .08 * (1 - seg(t % .3, 0, .3))
     for i in range(min(n, 8)): 
-        for j in range(5): ln(260 + i * 190 + j * 28, 300, 260 + i * 190 + j * 28, 440, WHITE, 1, 10)
-        ln(250 + i * 190, 430, 360 + i * 190, 310, WHITE, 1, 10)
-    k2, a2 = Q.pop(t, 3, 'thirty'); text('230 H', 960, 640, 260 * k2, GOLD, a2, outline=14)
+        for j in range(5): ln(230 + i * 200 + j * 30, 330, 230 + i * 200 + j * 30, 520, WHITE, 1, 14)
+        ln(220 + i * 200, 510, 370 + i * 200, 340, WHITE, 1, 14)
+    car2(lerp(300, 1500, seg(t, S(3), S(4))), F + 30, 380, roll=t * 9); k2, a2 = Q.pop(t, 3, 'thirty'); text('230 H', 960, 680, 300 * k2, GOLD, a2, outline=14)
 def s4(t):
     road(t, .3); ln(1300, F, 1300, 330, GREY, 1, 18); box(1300, 480, 760, 340, WHITE, 1, 10, (.07, .22, .16), 20)
     k, a = Q.pop(t, 4, 'six'); text('230 H', 1300, 420, 150, WHITE, 1, outline=8); text('/ 40 = 5.75', 1300, 550, 130, GOLD, a, outline=10)

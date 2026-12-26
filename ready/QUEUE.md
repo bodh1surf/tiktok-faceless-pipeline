@@ -101,4 +101,4 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 109 | m115 | A ranger was struck by lightning seven times | Thu 14 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/109-m115-struck-seven-times/POST.md` |
 | 107 | m111 | He fought a war for 29 years after it ended | Thu 14 Jan 2027 20:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/107-m111-war-after-the-war/POST.md` |
 
-**Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.
+**Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

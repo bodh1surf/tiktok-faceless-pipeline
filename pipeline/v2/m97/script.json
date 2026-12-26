@@ -75,5 +75,7 @@
    "gap": 0.15,
    "picture": "a giant rule card with a gold glow"
   }
- ]
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
 }

@@ -244,3 +244,7 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m125 eiffel-sold | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m125.md |
 | m127 man-in-a-box | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m127.md |
 | m103 bus-to-florida | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m103.md |
+| m129 dekker | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m129.md |
+| m131 taylor-barrel | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m131.md |
+| m133 gatewood | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m133.md |
+| m135 caraboo | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m135.md |

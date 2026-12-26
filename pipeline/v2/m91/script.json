@@ -1,0 +1,79 @@
+{
+ "id": "m91",
+ "title": "They shocked themselves rather than think",
+ "series": "What People Really Do",
+ "part": 4,
+ "series_tag": "WHAT PEOPLE REALLY DO 4",
+ "hooks": [
+  "They shocked themselves rather than think.",
+  "They'd pay to avoid a shock. Then they gave themselves one.",
+  "Twelve of eighteen men chose the shock.",
+  "Fifteen minutes alone felt worse than pain.",
+  "The room had one button. Many pressed it.",
+  "Silence scared them more than a shock.",
+  "Alone with their thoughts, many chose pain.",
+  "They said they'd pay to avoid the shock. They pressed anyway.",
+  "Put the phone down. Sit for one minute.",
+  "People can't sit alone for fifteen minutes."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "They shocked themselves rather than sit alone. Comment how long you can sit without your phone. #psychology #study #focus #mindset #fyp",
+ "facts": "Wilson et al. (2014), 'Just think: the challenges of the disengaged mind', Science 345:75-77 (study 10, PMC4330241). Among participants who had said they would pay to avoid being shocked again, 12 of 18 men (67%) and 6 of 24 women (25%) gave themselves at least one shock during 15 minutes alone with their thoughts. Caption = hook statement + comment bait (reference study 25 Dec).",
+ "lines": [
+  {
+   "text": "They shocked themselves rather than think.",
+   "caps": "THEY *SHOCKED*|THEMSELVES RATHER|THAN THINK.",
+   "gap": 0.3,
+   "picture": "frame 0: a bare room, a chair, a giant counter 12 / 18 ticking up, a button on a table, ? ring; pop 0.4 s counter, 1.2 s button glows"
+  },
+  {
+   "text": "Researchers left people alone for fifteen minutes. No phone. Nothing to do.",
+   "caps": "RESEARCHERS LEFT|PEOPLE *ALONE* FOR|FIFTEEN MINUTES.|NO PHONE.|NOTHING TO DO.",
+   "gap": 0.3,
+   "picture": "a person sits in an empty room, a giant 15:00 timer counts down"
+  },
+  {
+   "text": "Beforehand, everyone said they'd pay to avoid an electric shock.",
+   "caps": "BEFOREHAND,|EVERYONE SAID|THEY'D *PAY* TO|AVOID AN ELECTRIC|SHOCK.",
+   "gap": 0.3,
+   "picture": "a hand pushes away a shock bolt, a price tag"
+  },
+  {
+   "text": "Then the room had a button. One press, one shock.",
+   "caps": "THEN THE ROOM HAD|A *BUTTON*.|ONE PRESS,|ONE SHOCK.",
+   "gap": 0.3,
+   "picture": "a GIANT red button on the table, bolt icon beside it"
+  },
+  {
+   "text": "Twelve of eighteen men pressed it at least once.",
+   "caps": "*TWELVE* OF EIGHTEEN|MEN PRESSED IT AT|LEAST ONCE.",
+   "gap": 0.3,
+   "picture": "counter 12 / 18 climbs, twelve figures press the button"
+  },
+  {
+   "text": "Six of twenty-four women did too.",
+   "caps": "*SIX* OF TWENTY-FOUR|WOMEN DID TOO.",
+   "gap": 0.3,
+   "picture": "counter 6 / 24 climbs beside it"
+  },
+  {
+   "text": "Silence scared them more than a shock.",
+   "caps": "*SILENCE* SCARED|THEM MORE THAN A|SHOCK.",
+   "gap": 0.55,
+   "picture": "the room goes dark, the button glows brighter",
+   "punch": true
+  },
+  {
+   "text": "Put the phone down. Sit for one minute.",
+   "caps": "PUT THE PHONE|DOWN.|SIT FOR ONE|*MINUTE*.",
+   "gap": 0.15,
+   "picture": "a phone drops into a drawer, a 1:00 timer starts"
+  }
+ ]
+}

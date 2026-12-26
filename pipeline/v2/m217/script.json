@@ -1,0 +1,73 @@
+{
+ "id": "m217",
+ "title": "A station closed the month she graduated",
+ "series": "People You Know",
+ "part": 13,
+ "series_tag": "PEOPLE YOU KNOW 13",
+ "hooks": [
+  "A station closed the month she graduated.",
+  "A schoolgirl rode this remote station for years.",
+  "One student and a remote train station.",
+  "Kana Harada rode the train to school.",
+  "Her last train ride was her graduation.",
+  "A remote station waited for one student.",
+  "Reports said the station waited for her.",
+  "Her station served the village for sixty-nine years.",
+  "The train station that closed when she graduated.",
+  "She rode the last train from her station."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "A station closed the month she graduated. Comment who made your commute worth it. #peopleyouknow #truestory #japan #school #fyp",
+ "facts": "Kyū-Shirataki Station, Hokkaido, Japan (opened 11 Feb 1947, last service 25 Mar 2016, 69 years): high school student Kana Harada rode the train to school; JR Hokkaido had planned to close the station and others for low ridership, and news reports (Inquirer) said closures were deferred until her graduation, while Wikipedia says there is no known link and that the closure matched the March timetable and end of the school year; she rode it for the last time on 1 March 2016 for graduation; media said she was the only passenger but Wikipedia says she was not the only one. Sources: https://en.wikipedia.org/wiki/Ky%C5%AB-Shirataki_Station ; https://newsinfo.inquirer.net/776481/remote-japanese-train-station-that-stayed-open-for-a-student-closes . Say 'reports said'. Do not give a number of years she rode. Japan.",
+ "lines": [
+  {
+   "text": "A station closed the month she graduated.",
+   "caps": "A STATION CLOSED|THE MONTH SHE|*GRADUATED*.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny rural train station in snow, a schoolgirl cyan YOU with a school bag on the platform, a single train arriving, giant ? ring; pop 0.4 s train, 1.2 s ring"
+  },
+  {
+   "text": "Kana Harada rode the train to high school in rural Hokkaido.",
+   "caps": "KANA HARADA RODE|THE TRAIN TO HIGH|SCHOOL IN RURAL|*HOKKAIDO*.",
+   "gap": 0.3,
+   "picture": "a girl on a small train through snowy fields"
+  },
+  {
+   "text": "Her station had so few riders that the railway planned to close it.",
+   "caps": "HER STATION HAD SO|FEW *RIDERS* THAT|THE RAILWAY|PLANNED TO CLOSE|IT.",
+   "gap": 0.3,
+   "picture": "an empty platform and a closing notice"
+  },
+  {
+   "text": "Reports said the railway waited until she finished school.",
+   "caps": "REPORTS SAID THE|RAILWAY *WAITED*|UNTIL SHE FINISHED|SCHOOL.",
+   "gap": 0.3,
+   "picture": "a calendar with school year end circled"
+  },
+  {
+   "text": "The station had served the village for sixty-nine years.",
+   "caps": "THE STATION HAD|SERVED THE VILLAGE|FOR *SIXTY-NINE*|YEARS.",
+   "gap": 0.3,
+   "picture": "a station sign with 69 years"
+  },
+  {
+   "text": "On her last day of school, she rode it one more time.",
+   "caps": "ON HER LAST DAY OF|SCHOOL,|SHE *RODE* IT ONE|MORE TIME.",
+   "gap": 0.55,
+   "picture": "a girl in graduation clothes boarding the train",
+   "punch": true
+  },
+  {
+   "text": "It closed at the end of March.",
+   "caps": "IT CLOSED AT THE|END OF *MARCH*.",
+   "gap": 0.15,
+   "picture": "a closed station gate, falling snow, gold glow"
+  }
+ ]
+}

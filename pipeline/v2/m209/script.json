@@ -1,0 +1,73 @@
+{
+ "id": "m209",
+ "title": "Learning London's streets changed taxi drivers' brains",
+ "series": "What People Really Do",
+ "part": 26,
+ "series_tag": "WHAT PEOPLE REALLY DO 26",
+ "hooks": [
+  "Learning London's streets changed taxi drivers' brains.",
+  "London taxi drivers grow part of their brain.",
+  "A cab license reshaped their brains.",
+  "Twenty-five thousand streets changed their brains.",
+  "Taxi drivers had a bigger memory area.",
+  "Your GPS has never grown anything.",
+  "Scientists scanned London's taxi drivers.",
+  "The Knowledge changes the brain.",
+  "London cabbies and the hippocampus.",
+  "Three years of streets changed the brain."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Learning London's streets changed taxi drivers' brains. Comment the longest route you know by heart. #whatpeoplereallydo #psychology #brain #study #fyp",
+ "facts": "Maguire et al. (UCL): licensed London taxi drivers must learn about 25,000 streets within a 10 km radius of Charing Cross, which takes three to four years; PNAS 2000: 16 male taxi drivers vs 50 male controls (MRI), drivers had more gray matter in the posterior hippocampus; Current Biology 2011 follow-up: successful trainees' hippocampi grew over time (Scientific American). Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC18253 ; https://www.scientificamerican.com/article/london-taxi-memory/ . Say 'about'; the later study also found drivers did worse on a visual memory test (not used). UK.",
+ "lines": [
+  {
+   "text": "Learning London's streets changed taxi drivers' brains.",
+   "caps": "LEARNING LONDON'S|*STREETS* CHANGED|TAXI DRIVERS'|BRAINS.",
+   "gap": 0.3,
+   "picture": "frame 0: a black London cab beside a glowing brain scan, cyan YOU as a driver pointing at a map, giant 25,000, ? ring; pop 0.4 s cab, 1.2 s ring"
+  },
+  {
+   "text": "To get a licence, drivers must memorize about twenty-five thousand streets.",
+   "caps": "TO GET A LICENCE,|DRIVERS MUST|MEMORIZE ABOUT|*TWENTY-FIVE*|THOUSAND STREETS.",
+   "gap": 0.3,
+   "picture": "a huge tangle of London streets on a map"
+  },
+  {
+   "text": "That takes three to four years of riding around on mopeds.",
+   "caps": "THAT TAKES THREE|TO FOUR YEARS OF|RIDING AROUND ON|*MOPEDS*.",
+   "gap": 0.3,
+   "picture": "a driver on a moped with a map clipboard"
+  },
+  {
+   "text": "Scientists scanned the brains of sixteen taxi drivers and fifty other men.",
+   "caps": "SCIENTISTS *SCANNED*|THE BRAINS OF|SIXTEEN TAXI|DRIVERS AND FIFTY|OTHER MEN.",
+   "gap": 0.3,
+   "picture": "an MRI scanner with a driver's head"
+  },
+  {
+   "text": "The drivers had more gray matter in the back of the hippocampus.",
+   "caps": "THE DRIVERS HAD|MORE GRAY MATTER|IN THE BACK OF THE|*HIPPOCAMPUS*.",
+   "gap": 0.3,
+   "picture": "a brain with the back region glowing"
+  },
+  {
+   "text": "Later, trainees who passed the test grew even more of it.",
+   "caps": "LATER,|*TRAINEES* WHO|PASSED THE TEST|GREW EVEN MORE OF|IT.",
+   "gap": 0.55,
+   "picture": "a brain region growing taller over time",
+   "punch": true
+  },
+  {
+   "text": "Your GPS has never grown anything.",
+   "caps": "YOUR *GPS* HAS NEVER|GROWN ANYTHING.",
+   "gap": 0.15,
+   "picture": "a phone map and a flat brain, gold glow"
+  }
+ ]
+}

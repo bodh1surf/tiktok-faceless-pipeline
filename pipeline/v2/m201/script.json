@@ -1,0 +1,73 @@
+{
+ "id": "m201",
+ "title": "A fake town on the map became real",
+ "series": "It Really Happened",
+ "part": 28,
+ "series_tag": "IT REALLY HAPPENED 28",
+ "hooks": [
+  "A fake town on the map became real.",
+  "Mapmakers invented a town to catch copycats.",
+  "Agloe was a town that never existed.",
+  "A trap on a map came true.",
+  "A made-up town was named after two mapmakers.",
+  "The town that only existed on paper.",
+  "A copyright trap became a real place.",
+  "Two mapmakers' initials became a town name.",
+  "A town appeared on a map by mistake on purpose.",
+  "The fake town people tried to visit."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "A fake town on the map became real. Comment the strangest place name you know. #itreallyhappened #truestory #maps #history #fyp",
+ "facts": "Agloe, New York: a fictional hamlet added by General Drafting Co. (Otto G. Lindberg and Ernest Alpers, name from their initials) as a copyright trap near Roscoe in the Catskills; it later appeared on a Rand McNally map, which said its designers found a business named Agloe at that spot (Wikipedia: county records; NPR: Agloe General Store taken from an Esso map); Wikipedia says longtime residents dispute that a general store existed. Sources: https://en.wikipedia.org/wiki/Agloe,_New_York ; https://www.npr.org/blogs/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story . Say 'a business named Agloe'. US.",
+ "lines": [
+  {
+   "text": "A town that didn't exist appeared on maps.",
+   "caps": "A TOWN THAT DIDN'T|EXIST APPEARED ON|*MAPS*.",
+   "gap": 0.3,
+   "picture": "frame 0: a paper road map with a tiny town label AGLOE on a crossroads, cyan YOU with a magnifier, giant ? ring; pop 0.4 s label, 1.2 s ring"
+  },
+  {
+   "text": "Mapmakers invented Agloe so they could catch anyone who copied them.",
+   "caps": "MAPMAKERS *INVENTED*|AGLOE SO THEY|COULD CATCH ANYONE|WHO COPIED THEM.",
+   "gap": 0.3,
+   "picture": "two mapmakers drawing a fake dot, a trap icon"
+  },
+  {
+   "text": "They built the name from their own initials.",
+   "caps": "THEY BUILT THE|NAME FROM THEIR|OWN *INITIALS*.",
+   "gap": 0.3,
+   "picture": "initials O G L and E A merging into AGLOE"
+  },
+  {
+   "text": "Years later, a rival company's map showed Agloe too.",
+   "caps": "YEARS LATER,|A *RIVAL* COMPANY'S|MAP SHOWED AGLOE|TOO.",
+   "gap": 0.3,
+   "picture": "a second map with the same fake town"
+  },
+  {
+   "text": "The rival said there was a business at that spot named Agloe.",
+   "caps": "THE RIVAL SAID|THERE WAS A|*BUSINESS* AT THAT|SPOT NAMED AGLOE.",
+   "gap": 0.3,
+   "picture": "a small roadside store sign reading AGLOE"
+  },
+  {
+   "text": "Someone had named a real place after the fake one.",
+   "caps": "SOMEONE HAD NAMED|A *REAL* PLACE AFTER|THE FAKE ONE.",
+   "gap": 0.55,
+   "picture": "the fake town label turning into a real sign",
+   "punch": true
+  },
+  {
+   "text": "Maps are wrong on purpose sometimes.",
+   "caps": "MAPS ARE WRONG ON|*PURPOSE* SOMETIMES.",
+   "gap": 0.15,
+   "picture": "a map with a sly wink, gold glow"
+  }
+ ]
+}

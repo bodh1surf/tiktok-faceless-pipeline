@@ -1,0 +1,73 @@
+{
+ "id": "m199",
+ "title": "A dropped flask gave us safety glass",
+ "series": "It Really Happened",
+ "part": 27,
+ "series_tag": "IT REALLY HAPPENED 27",
+ "hooks": [
+  "A dropped flask gave us safety glass.",
+  "He knocked over a flask and invented windshields.",
+  "A cracked flask that didn't fall apart.",
+  "Édouard Bénédictus dropped a flask by accident.",
+  "Safety glass started with a clumsy moment.",
+  "A flask that cracked but stayed whole.",
+  "The flask that wouldn't shatter.",
+  "One accident gave cars safe windshields.",
+  "He dropped a flask. It didn't shatter.",
+  "The accident behind your windshield."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "A dropped flask gave us safety glass. Comment your luckiest accident. #itreallyhappened #truestory #invention #accident #fyp",
+ "facts": "Édouard Bénédictus (French chemist): in 1903 knocked a glass flask off his desk; it broke but kept its shape because a dried film of cellulose nitrate inside held the pieces; later bonded a layer of celluloid between two sheets of glass and patented the process in 1909; slow and costly, car makers did not adopt it quickly (Wikipedia; Today I Found Out says sources conflict on what prompted the patent). Sources: https://en.wikipedia.org/wiki/Laminated_glass ; https://www.todayifoundout.com/index.php/2011/11/laminated-glass-was-invented-by-accident/ . Do not mention war uses. France.",
+ "lines": [
+  {
+   "text": "A dropped flask gave us safety glass.",
+   "caps": "A DROPPED *FLASK*|GAVE US SAFETY|GLASS.",
+   "gap": 0.3,
+   "picture": "frame 0: a cracked glass flask held together, a French chemist cyan YOU in a lab coat holding it up in amazement, giant ? ring; pop 0.4 s flask, 1.2 s ring"
+  },
+  {
+   "text": "In his lab, Édouard Bénédictus knocked a glass flask off his desk.",
+   "caps": "IN HIS LAB,|ÉDOUARD BÉNÉDICTUS|*KNOCKED* A GLASS|FLASK OFF HIS|DESK.",
+   "gap": 0.3,
+   "picture": "a flask tumbling off a lab desk"
+  },
+  {
+   "text": "It cracked, but the pieces stayed in one shape.",
+   "caps": "IT *CRACKED*,|BUT THE PIECES|STAYED IN ONE|SHAPE.",
+   "gap": 0.3,
+   "picture": "a spiderweb-cracked flask still whole"
+  },
+  {
+   "text": "Inside the flask was a dried film of cellulose nitrate holding the glass together.",
+   "caps": "INSIDE THE FLASK|WAS A DRIED *FILM*|OF CELLULOSE|NITRATE HOLDING|THE GLASS|TOGETHER.",
+   "gap": 0.3,
+   "picture": "a thin film inside a flask holding glass"
+  },
+  {
+   "text": "He later patented a sandwich: celluloid between two sheets of glass.",
+   "caps": "HE LATER PATENTED|A *SANDWICH:*|CELLULOID BETWEEN|TWO SHEETS OF|GLASS.",
+   "gap": 0.3,
+   "picture": "two glass sheets with a film in between"
+  },
+  {
+   "text": "Carmakers ignored it for years, because it was slow and costly.",
+   "caps": "*CARMAKERS* IGNORED|IT FOR YEARS,|BECAUSE IT WAS|SLOW AND COSTLY.",
+   "gap": 0.55,
+   "picture": "a car factory shaking its head at a sheet",
+   "punch": true
+  },
+  {
+   "text": "It's probably in front of your face right now.",
+   "caps": "IT'S PROBABLY IN|FRONT OF YOUR *FACE*|RIGHT NOW.",
+   "gap": 0.15,
+   "picture": "a windshield with a crack that holds, gold glow"
+  }
+ ]
+}

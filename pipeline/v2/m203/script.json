@@ -1,0 +1,73 @@
+{
+ "id": "m203",
+ "title": "He paid ten thousand bitcoin for two pizzas",
+ "series": "It Really Happened",
+ "part": 29,
+ "series_tag": "IT REALLY HAPPENED 29",
+ "hooks": [
+  "He paid ten thousand bitcoin for two pizzas.",
+  "Two pizzas cost ten thousand bitcoin.",
+  "The most expensive pizza in history.",
+  "A programmer bought pizza with bitcoin.",
+  "Two pizzas, ten thousand bitcoin.",
+  "He spent a fortune on pizza without knowing.",
+  "Bitcoin Pizza Day started with a hungry programmer.",
+  "Those pizzas became worth millions.",
+  "The pizza that cost millions later.",
+  "He just wanted dinner."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "He paid ten thousand bitcoin for two pizzas. Comment your most regretted purchase. #itreallyhappened #truestory #bitcoin #money #fyp",
+ "facts": "Laszlo Hanyecz (programmer, Jacksonville, Florida): 22 May 2010 paid 10,000 bitcoin for two Papa John's pizzas, ordered for him by a bitcoin enthusiast in California; the bitcoin was worth about $41 then (Wikipedia, Fortune); later worth many millions (value changes with price, do not quote one); date now called Bitcoin Pizza Day. Sources: https://en.wikipedia.org/wiki/Bitcoin_Pizza_Day ; https://fortune.com/article/pizza-bitcoin-day-story-laszlo-hanyecz-papa-johns-pizzas-value/ . US.",
+ "lines": [
+  {
+   "text": "He paid ten thousand bitcoin for two pizzas.",
+   "caps": "HE PAID TEN|THOUSAND *BITCOIN*|FOR TWO PIZZAS.",
+   "gap": 0.3,
+   "picture": "frame 0: two pizza boxes on a table, cyan YOU at a laptop with a BTC coin stack, giant 10,000, ? ring; pop 0.4 s pizzas, 1.2 s ring"
+  },
+  {
+   "text": "Laszlo Hanyecz was a programmer in Florida who mined bitcoin as a hobby.",
+   "caps": "LASZLO HANYECZ WAS|A *PROGRAMMER* IN|FLORIDA WHO MINED|BITCOIN AS A|HOBBY.",
+   "gap": 0.3,
+   "picture": "a man at a laptop with a mining rig"
+  },
+  {
+   "text": "He posted online, offering ten thousand bitcoin for pizza delivery.",
+   "caps": "HE *POSTED* ONLINE,|OFFERING TEN|THOUSAND BITCOIN|FOR PIZZA|DELIVERY.",
+   "gap": 0.3,
+   "picture": "a forum post with a pizza emoji (drawn pizza)"
+  },
+  {
+   "text": "Another bitcoin fan in California ordered him two Papa John's pizzas.",
+   "caps": "ANOTHER BITCOIN|FAN IN *CALIFORNIA*|ORDERED HIM TWO|PAPA JOHN'S|PIZZAS.",
+   "gap": 0.3,
+   "picture": "a man on a phone ordering two pizzas"
+  },
+  {
+   "text": "The bitcoin was worth about forty-one dollars then.",
+   "caps": "THE BITCOIN WAS|WORTH ABOUT|*FORTY-ONE* DOLLARS|THEN.",
+   "gap": 0.3,
+   "picture": "a small $41 tag on a coin pile"
+  },
+  {
+   "text": "Years later, those pizzas were worth many millions of dollars.",
+   "caps": "YEARS LATER,|THOSE PIZZAS WERE|WORTH MANY|*MILLIONS* OF|DOLLARS.",
+   "gap": 0.55,
+   "picture": "the same coins in a giant tower, a pizza on top",
+   "punch": true
+  },
+  {
+   "text": "Never throw away your receipts.",
+   "caps": "NEVER THROW AWAY|YOUR *RECEIPTS*.",
+   "gap": 0.15,
+   "picture": "a crumpled pizza receipt, gold glow"
+  }
+ ]
+}

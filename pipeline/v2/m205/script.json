@@ -1,0 +1,73 @@
+{
+ "id": "m205",
+ "title": "Sixty days in bed paid sixteen thousand euros",
+ "series": "It Really Happened",
+ "part": 30,
+ "series_tag": "IT REALLY HAPPENED 30",
+ "hooks": [
+  "Sixty days in bed paid sixteen thousand euros.",
+  "Space scientists paid people to stay in bed.",
+  "A job where you lie in bed for sixty days.",
+  "Germany's space center paid volunteers to lie down.",
+  "They paid him to lie in bed for two months.",
+  "The easiest job in space science.",
+  "Bed rest for science paid sixteen thousand euros.",
+  "Sixty days with one shoulder on the mattress.",
+  "Lying in bed, but for astronauts.",
+  "Two months in bed, tilted slightly."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Sixty days in bed paid sixteen thousand euros. Comment if you'd take it. #itreallyhappened #truestory #science #space #fyp",
+ "facts": "German Aerospace Center (DLR) :envihab, Cologne (with ESA/NASA): bed rest study of 60 days in beds tilted six degrees head-down to mimic weightlessness; at least one shoulder on the mattress at all times; volunteers paid 16,500 euros (about $19,000) per Euronews (Dec. NBC article syndicated); DLR page: 12 participants in the first phase, ESA: 60 days. Sources: https://www.dlr.de/en/blog/archive/2019/agbresa-strict-bed-rest-for-60-days ; https://www.euronews.com/2019/03/27/60-days-bed-pays-19-000-chance-protect-astronauts-ncna988126 . Pay is from Euronews only; Researcher to confirm. Germany.",
+ "lines": [
+  {
+   "text": "Sixty days in bed paid sixteen thousand euros.",
+   "caps": "*SIXTY* DAYS IN BED|PAID SIXTEEN|THOUSAND EUROS.",
+   "gap": 0.3,
+   "picture": "frame 0: a hospital bed tilted slightly, cyan YOU lying with a pillow and a laptop, giant 60 DAYS, ? ring; pop 0.4 s bed, 1.2 s ring"
+  },
+  {
+   "text": "A German space center wanted to learn what weightlessness does to bodies.",
+   "caps": "A GERMAN SPACE|CENTER WANTED TO|LEARN WHAT|*WEIGHTLESSNESS*|DOES TO BODIES.",
+   "gap": 0.3,
+   "picture": "an astronaut floating beside a bed"
+  },
+  {
+   "text": "So volunteers lay in beds tilted slightly, with their heads lower than their feet.",
+   "caps": "SO VOLUNTEERS LAY|IN BEDS *TILTED*|SLIGHTLY,|WITH THEIR HEADS|LOWER THAN THEIR|FEET.",
+   "gap": 0.3,
+   "picture": "a bed tilted six degrees with an angle mark"
+  },
+  {
+   "text": "At least one shoulder had to touch the mattress at all times.",
+   "caps": "AT LEAST ONE|*SHOULDER* HAD TO|TOUCH THE MATTRESS|AT ALL TIMES.",
+   "gap": 0.3,
+   "picture": "a shoulder pressed on a mattress"
+  },
+  {
+   "text": "They ate, washed, and took tests, all lying down.",
+   "caps": "THEY ATE, WASHED,|AND TOOK TESTS,|ALL *LYING* DOWN.",
+   "gap": 0.3,
+   "picture": "a tray of food and a tablet on a bed"
+  },
+  {
+   "text": "The pay was about sixteen thousand five hundred euros.",
+   "caps": "THE PAY WAS ABOUT|SIXTEEN THOUSAND|FIVE HUNDRED|*EUROS*.",
+   "gap": 0.55,
+   "picture": "a stack of euro bills on a pillow",
+   "punch": true
+  },
+  {
+   "text": "Yes, they really asked for volunteers.",
+   "caps": "YES,|THEY REALLY ASKED|FOR *VOLUNTEERS*.",
+   "gap": 0.15,
+   "picture": "a job ad poster WANTED: BED, gold glow"
+  }
+ ]
+}

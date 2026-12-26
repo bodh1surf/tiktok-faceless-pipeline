@@ -3674,5 +3674,705 @@
   ],
   "jpg": true,
   "vig": 0.3
+ },
+ {
+  "id": "m159-paperclip-to-house",
+  "frame": "covers/stills/m159.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 141",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "ONE RED PAPERCLIP",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "A HOUSE.",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 777,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "FOURTEEN TRADES LATER",
+    "x": 52,
+    "y": 853,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m161-drank-the-bacteria",
+  "frame": "covers/stills/m161.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 142",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "A DOCTOR HAD A THEORY",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "HE DRANK IT.",
+    "x": 40,
+    "y": 666,
+    "size": 138,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 726,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "THEN HE WON A NOBEL PRIZE",
+    "x": 52,
+    "y": 802,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m163-one-man-forest",
+  "frame": "covers/stills/m163.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 143",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "HE PLANTED IT HIMSELF",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "A FOREST.",
+    "x": 40,
+    "y": 700,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 760,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "THEN TIGERS MOVED IN",
+    "x": 52,
+    "y": 836,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m165-lawn-chair-larry",
+  "frame": "covers/stills/m165.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 144",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "42 BALLOONS, ONE CHAIR",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "16,000 FT.",
+    "x": 40,
+    "y": 686,
+    "size": 165,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 746,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "HE PLANNED THREE HUNDRED",
+    "x": 52,
+    "y": 822,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m167-ox-and-the-crowd",
+  "frame": "covers/stills/m167.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 145",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "800 STRANGERS GUESSED",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "1,197 LB.",
+    "x": 40,
+    "y": 700,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 760,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "IT WEIGHED 1,197",
+    "x": 52,
+    "y": 836,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m169-box-you-built",
+  "frame": "covers/stills/m169.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 146",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "YOU BUILT IT YOURSELF",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "+63%.",
+    "x": 40,
+    "y": 807,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 867,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "FOR THE SAME BOX",
+    "x": 52,
+    "y": 943,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m171-three-million-tuna",
+  "frame": "covers/stills/m171.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 147",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "ONE FISH",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "$3 MILLION.",
+    "x": 40,
+    "y": 676,
+    "size": 150,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 736,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "SIX HUNDRED POUNDS OF TUNA",
+    "x": 52,
+    "y": 812,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m173-square-watermelon",
+  "frame": "covers/stills/m173.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 148",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "NINETY DOLLARS",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "DON'T EAT IT.",
+    "x": 40,
+    "y": 659,
+    "size": 127,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 719,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "IT WAS PICKED TOO EARLY",
+    "x": 52,
+    "y": 795,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m175-book-forty-one",
+  "frame": "covers/stills/m175.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 149",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "FORTY BOOKS, ALL REFUSED",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "BOOK 41.",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 777,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "HE WAS NINETY-SIX",
+    "x": 52,
+    "y": 853,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m177-candle-problem",
+  "frame": "covers/stills/m177.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 150",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "THE PRIZE BACKFIRED",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "SLOWER.",
+    "x": 40,
+    "y": 738,
+    "size": 236,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 798,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "CAN YOU FIX IT TO A WALL?",
+    "x": 52,
+    "y": 874,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
  }
 ]

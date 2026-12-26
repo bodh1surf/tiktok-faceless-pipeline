@@ -57,6 +57,16 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (124, "m96-weekly-meeting-five-weeks", "m96.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE MONDAY MEETING", ["5 WEEKS."], "OF ONE PERSON'S YEAR"),
  (125, "m98-mug-doubled-price", "m98.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE MUG, TWO PRICES", ["2X."], "JUST FOR HOLDING IT"),
  (126, "m100-vera-wang-at-forty", "m100.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "PASSED OVER AT VOGUE", ["AT 40."], "SHE BUILT HER OWN"),
+ (141, "m159-paperclip-to-house", "m159.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE RED PAPERCLIP", ["A HOUSE."], "FOURTEEN TRADES LATER"),
+ (142, "m161-drank-the-bacteria", "m161.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A DOCTOR HAD A THEORY", ["HE DRANK IT."], "THEN HE WON A NOBEL PRIZE"),
+ (143, "m163-one-man-forest", "m163.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE PLANTED IT HIMSELF", ["A FOREST."], "THEN TIGERS MOVED IN"),
+ (144, "m165-lawn-chair-larry", "m165.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "42 BALLOONS, ONE CHAIR", ["16,000 FT."], "HE PLANNED THREE HUNDRED"),
+ (145, "m167-ox-and-the-crowd", "m167.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "800 STRANGERS GUESSED", ["1,197 LB."], "IT WEIGHED 1,197"),
+ (146, "m169-box-you-built", "m169.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "YOU BUILT IT YOURSELF", ["+63%."], "FOR THE SAME BOX"),
+ (147, "m171-three-million-tuna", "m171.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE FISH", ["$3 MILLION."], "SIX HUNDRED POUNDS OF TUNA"),
+ (148, "m173-square-watermelon", "m173.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NINETY DOLLARS", ["DON'T EAT IT."], "IT WAS PICKED TOO EARLY"),
+ (149, "m175-book-forty-one", "m175.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "FORTY BOOKS, ALL REFUSED", ["BOOK 41."], "HE WAS NINETY-SIX"),
+ (150, "m177-candle-problem", "m177.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE PRIZE BACKFIRED", ["SLOWER."], "CAN YOU FIX IT TO A WALL?"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

@@ -26,4 +26,4 @@ def s6(t):      # in every paper
 def s7(t):      # a little too much
     fishmarket(); g = Q.u(t, 7, 'little', .3, .1); person(700, F, 550, 'stand', look='tunaking', to='think', u=.6 + .08 * math.sin(t * 4), mood=1); wallet(1280, 560, 420, 1, 0); bubble('OOPS', 1010, 270, 330, 150, g, tail=-1) if g > 0 else None
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): fishmarket(); stage_glow(520, F - 300, 330, GOLD, .5); tuna(500, F - 290, 900, 1, 0)
+def cover(F, T): fishmarket(); stage_glow(520, F - 300, 330, GOLD, .5); tuna(500, F - 290, 780, 1, 0)

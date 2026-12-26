@@ -26,7 +26,7 @@ def s5(t):      # only his commander
     if c > 0: photo(1430, 770, 430 * c, c, 'major', .04 * math.sin(t * 3), person)
 def s6(t):      # a bookseller gives the order
     b = Q(6, 'flew') - .1; o = Q.u(t, 6, 'order', .4, .2)
-    if t < b: shop('BOOKS', 1, 1180); k = Q.u(t, 6, 'selling', .4, .2); person(1700 - 190 * (t - S(6)), F + 26, 540, 'walk', look='woman', face=-1); person(520, F, 590, 'stand', look='major', to='carry', u=.8 * k + .12 * math.sin(t * 7), mood=1); books(700, F - 285 + 22 * math.sin(t * 7), 260, 4, k); k2 = Q.u(t, 6, 'found', .3); text('!', 330, 330, 230 * k2, GOLD, k2 * (1 - k), outline=14)
+    if t < b: shop('BOOKS', 1, 1180); k = Q.u(t, 6, 'selling', .4, .2); person(1700 - 190 * (t - S(6)), F + 26, 400, 'walk', look='girl', face=-1); person(520, F, 590, 'stand', look='major', to='carry', u=.8 * k + .12 * math.sin(t * 7), mood=1); books(700, F - 285 + 22 * math.sin(t * 7), 260, 4, k); k2 = Q.u(t, 6, 'found', .3); text('!', 330, 330, 230 * k2, GOLD, k2 * (1 - k), outline=14)
     else: jungle(); x = lerp(1900, 1380, eo(seg(t, b, b + .8))); person(x, F, 590, 'walk' if x > 1400 else 'stand', look='major', face=-1, to='carry', u=.7 + .15 * math.sin(t * 5)); person(520, F, 590, 'stand', look='soldier', to='cheer' if t > Q(6, 'over') - .2 else 'slump', u=.3, mood=1 if t > Q(6, 'over') - .2 else 0); letter(950, 480, 480 * max(.05, o), o, .03 * math.sin(t * 3), 'ORDER:', 'STOP'); stage_glow(950, 480, 380, GOLD, .6 * o)
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
 def cover(F, T): jungle(); person(280, F, 540, 'stand', look='soldier', to='think', u=.6, mood=0); letter(640, F - 230, 380, 1, -.06, 'THE WAR', 'IS OVER')

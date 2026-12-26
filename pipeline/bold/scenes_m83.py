@@ -52,4 +52,4 @@ def _w(f, i):
         sparkles(t, 10, WHITE, .35)
     return g
 SCENES = [_w(f, i) for i, f in enumerate((s0, s1, s2, s3, s4, s5, s6, s7))]
-def cover(F, T): livingroom(night=.8); stage_glow(900, F - 260, 500, GOLD, .5); wallet(900, F, 900, 1, 0, True)
+def cover(F, T): livingroom(night=.8); stage_glow(540, F - 260, 480, GOLD, .55); wallet(540, F, 820, 1, 0, True)

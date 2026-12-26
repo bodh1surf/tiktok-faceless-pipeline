@@ -68,6 +68,12 @@ LOOKS = {
  'guard':  ((.24, .30, .46), (.15, .17, .26), (.13, .13, .16), 'spike'),
  'dealer': ((.52, .40, .28), (.30, .26, .24), (.30, .22, .16), 'bowler'),
  'conman': ((.30, .26, .34), (.24, .22, .28), (.18, .16, .20), 'fedora'),
+ 'sailor': ((.94, .74, .24), (.22, .30, .46), (.62, .40, .18), 'long'),
+ 'annie':  ((.36, .24, .40), (.26, .18, .30), (.60, .58, .58), 'bonnet'),
+ 'hiker':  ((.62, .30, .34), (.32, .36, .48), (.88, .88, .90), 'bun'),
+ 'princess':((.30, .52, .58), (.66, .44, .22), (.76, .24, .32), 'turban'),
+ 'lincoln':((.13, .13, .17), (.12, .12, .16), (.08, .08, .10), 'stovepipe'),
+ 'lincolnb':((.13, .13, .17), (.12, .12, .16), (.08, .08, .10), 'stovepipe beard'),
  'girl':   ((.80, .42, .58), (.34, .36, .54), (.30, .18, .12), 'bun'),
  'kid':    ((.95, .76, .22), (.30, .46, .62), (.46, .28, .14), 'short'),
 }
@@ -132,6 +138,11 @@ def person(x, y, h, pose='stand', kind='white', a=1.0, face=1, to=None, u=0.0, b
         elif lk[3] == 'spike': c.arc(0, -q * .16, q * 1.06, math.pi, 0); c.close_path(); c.fill(); rrect(-q * 1.2, -q * .28, q * 2.5, q * .18, q * .09); c.fill(); c.move_to(-q * .14, -q * 1.15); c.line_to(0, -q * 1.75); c.line_to(q * .14, -q * 1.15); c.close_path(); rgba(GOLD, a); c.fill(); c.arc(q * .42, -q * .66, q * .20, 0, 7); c.fill()
         elif lk[3] == 'bowler': c.arc(0, -q * .32, q * .92, math.pi, 0); c.close_path(); c.fill(); rrect(-q * 1.3, -q * .40, q * 2.6, q * .20, q * .1); c.fill()
         elif lk[3] == 'fedora': c.move_to(-q * .92, -q * .30); c.line_to(-q * .74, -q * 1.12); c.curve_to(-q * .3, -q * 1.30, 0, -q * .98, q * .3, -q * 1.22); c.line_to(q * .72, -q * 1.10); c.line_to(q * .95, -q * .30); c.close_path(); c.fill(); rrect(-q * 1.45, -q * .40, q * 2.95, q * .18, q * .09); c.fill(); rrect(-q * .90, -q * .60, q * 1.82, q * .20, 0); rgba((.72, .24, .24), a); c.fill()
+        elif lk[3][:9] == 'stovepipe':
+            rrect(-q * .80, -q * 2.05, q * 1.60, q * 1.65, q * .06); c.fill(); rrect(-q * 1.32, -q * .52, q * 2.64, q * .20, q * .1); c.fill(); rrect(-q * .80, -q * .78, q * 1.60, q * .22, 0); rgba((.34, .34, .40), a); c.fill(); c.arc(-q * .62, q * .02, q * .34, 0, 7); rgba((.20, .15, .12), a); c.fill()
+            if 'beard' in lk[3]: c.new_path(); c.move_to(q * 1.0, q * .42); c.curve_to(q * 1.15, q * 1.0, q * .85, q * 1.62, q * .50, q * 1.66); c.curve_to(-q * .15, q * 1.55, -q * .95, q * .95, -q * .98, 0); c.curve_to(-q * .50, q * .05, -q * .15, q * .25, q * .10, q * .58); c.curve_to(q * .35, q * .84, q * .72, q * .84, q * 1.0, q * .42); c.close_path(); rgba((.20, .15, .12), a); c.fill()
+        elif lk[3] == 'turban': c.arc(0, -q * .22, q * 1.10, math.radians(172), math.radians(368)); c.close_path(); c.fill(); c.set_line_width(q * .10); rgba((.92, .74, .34), a); [(c.new_path(), c.arc(q * .1, q * (.45 - .32 * i), q * 1.15, math.radians(225), math.radians(315)), c.stroke()) for i in range(3)]; c.new_path(); c.arc(q * .55, -q * .55, q * .17, 0, 7); c.fill(); c.move_to(q * .45, -q * .65); c.curve_to(q * .30, -q * 1.5, -q * .1, -q * 1.9, -q * .5, -q * 1.9); c.curve_to(q * .1, -q * 1.6, q * .45, -q * 1.2, q * .62, -q * .65); c.close_path(); rgba((.94, .94, .90), a); c.fill()
+        elif lk[3] == 'bonnet': c.arc(0, 0, q * 1.05, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill(); rrect(-q * 1.15, -q * .92, q * 2.3, q * .20, q * .1); rgba((.20, .15, .24), a); c.fill(); rrect(-q * .66, -q * 1.45, q * 1.32, q * .60, q * .16); c.fill(); c.arc(-q * .35, -q * 1.0, q * .20, 0, 7); rgba((.82, .34, .44), a); c.fill()
         elif lk[3] == 'sides': c.arc(-q * .82, q * .02, q * .36, 0, 7); c.fill()
         else: c.arc(0, 0, q * 1.05, math.radians(150), math.radians(322)); c.curve_to(q * .30, -q * .30, -q * .30, -q * .25, -q * .91, q * .52); c.close_path(); c.fill()
         m = mood if mood is not None else 1 if (to or pose) in ('cheer', 'talk') else -1 if (to or pose) in ('slump', 'think') else 0; sq = .12 if (t + x * .013) % 3.1 < .12 else 1      # eyes (they blink) and a mouth that fits the pose
@@ -408,6 +419,47 @@ def snowhill(a=1.0, jump=True):
     c.new_path(); c.move_to(-40, FLOOR - 8); c.curve_to(W * .4, FLOOR - 26, W * .7, FLOOR + 6, W + 40, FLOOR - 6); c.line_to(W + 40, H + 40); c.line_to(-40, H + 40); c.close_path(); g = cairo.LinearGradient(0, FLOOR - 20, 0, H); g.add_color_stop_rgb(0, .80, .86, .95); g.add_color_stop_rgb(1, .34, .42, .58); c.set_source(g); c.fill()
     for i in range(60): r = random.Random(i); q = (P.t * (.10 + .08 * r.random()) + r.random()) % 1; circle(r.random() * W + 30 * math.sin(P.t + i), lerp(y0, H, q), 2.5 + 3 * r.random(), (.95, .97, 1), a * .75)
     return path
+@place
+def sea(a=1.0, dark=0.0, land=0):
+    """open ocean with rolling waves; dark 0 golden evening, 1 storm. land 1 = palms and hills on the right. Returns the water line y; draw boats on it, then seafront()."""
+    y0 = TOP - 40; c = P.c; wy = FLOOR - 40
+    if P.glow: return wy
+    m = lambda p, q: tuple(lerp(u, v, dark) for u, v in zip(p, q)); g = cairo.LinearGradient(0, y0, 0, wy); g.add_color_stop_rgb(0, *m((.12, .18, .38), (.05, .07, .12))); g.add_color_stop_rgb(1, *m((.96, .62, .42), (.22, .28, .36))); c.rectangle(-40, y0, W + 80, wy - y0 + 70); c.set_source(g); c.fill()
+    if dark < .5: lampglow(W * .74, wy - 110, 420, a, (1.0, .74, .42)); circle(W * .74, wy - 90, 70, (1, .84, .52), a)
+    for i in range(5): x = (i * 460 + P.t * 14) % (W + 400) - 200; yy = y0 + 60 + 44 * (i * 3 % 4); [oval_(x + 70 * k, yy + 8 * (k % 2), 88, 26, m((.82, .62, .60), (.16, .19, .25)), a * .75) for k in range(3)]
+    if land: poly([(W * .62, wy), (W * .74, wy - 120), (W * .84, wy - 80), (W * .94, wy - 150), (W + 60, wy - 90), (W + 60, wy)], (.16, .30, .26), a, 0, (.16, .30, .26)); [palm(x, wy - 6, h, a) for x, h in ((W * .80, 210), (W * .90, 260))]
+    waves(wy + 6, m((.20, .46, .62), (.12, .20, .30)), a, 10 + 22 * dark, .8, 0); return wy
+def waves(y, col, a, amp, sp, ph):
+    c = P.c; c.new_path(); c.move_to(-60, H + 60); [c.line_to(x, y + amp * math.sin(x * .011 + P.t * sp * 2 + ph) + amp * .4 * math.sin(x * .027 - P.t * sp * 3 + ph)) for x in range(-60, W + 100, 24)]; c.line_to(W + 80, H + 60); c.close_path(); rgba(col, a); c.fill()
+@place
+def seafront(a=1.0, dark=0.0):
+    """the nearer waves, drawn after a boat so it sits in the water."""
+    if P.glow: return
+    m = lambda p, q: tuple(lerp(u, v, dark) for u, v in zip(p, q)); waves(FLOOR + 14, m((.14, .36, .54), (.09, .16, .25)), a, 12 + 20 * dark, 1.0, 1.4); waves(FLOOR + 96, m((.09, .27, .44), (.06, .12, .20)), a, 14 + 18 * dark, 1.3, 3.0)
+@place
+def falls(a=1.0, x0=.52):
+    """Niagara: river on a cliff from the left to x = W * x0, then a wall of falling water and mist. Returns (lip x, river y, pool y)."""
+    y0 = TOP - 40; c = P.c; lx = W * x0; ry = 430; py = FLOOR + 40
+    if P.glow: return lx, ry, py
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .12, .18, .32); g.add_color_stop_rgb(1, .50, .60, .70); c.rectangle(-40, y0, W + 80, H - y0); c.set_source(g); c.fill()
+    for i in range(16): r = random.Random(i + 60); x = i * 62 - 20; h = r.uniform(50, 100); poly([(x - h * .3, ry - 4), (x, ry - h), (x + h * .3, ry - 4)], (.10, .20, .18), a, 0, (.10, .20, .18))
+    frect(-40, ry + 40, lx + 60, H - ry, 0, (.23, .21, .22), a); [frect(-40, ry + 90 + 74 * i, lx + 50, 10, 0, (.17, .155, .17), a) for i in range(7)]
+    frect(-40, ry, lx + 40, 52, 0, (.26, .56, .70), a); [ln((i * 97 + P.t * 260) % (lx + 60) - 30, ry + 12 + 12 * (i % 3), (i * 97 + P.t * 260) % (lx + 60) + 24, ry + 12 + 12 * (i % 3), (.78, .92, .97), a * .7, 5) for i in range(12)]
+    w = 330; c.new_path(); c.move_to(lx - 30, ry); c.curve_to(lx + w * .7, ry + 4, lx + w, ry + 60, lx + w, py + 60); c.line_to(lx - 6, py + 60); c.close_path(); g = cairo.LinearGradient(lx, 0, lx + w, 0); g.add_color_stop_rgb(0, .30, .62, .76); g.add_color_stop_rgb(1, .72, .88, .94); c.set_source(g); c.fill_preserve(); c.save(); c.clip()
+    for i in range(46): r = random.Random(i); q = (P.t * (1.1 + .5 * r.random()) + r.random()) % 1; x = lx + r.random() * w; yy = lerp(ry - 40, py + 60, q * q); ln(x, yy, x + 2, yy + 70, (.95, .98, 1), a * .6, 5 + 5 * r.random())
+    c.restore(); g = cairo.LinearGradient(0, py - 30, 0, H); g.add_color_stop_rgb(0, .24, .50, .62); g.add_color_stop_rgb(1, .06, .20, .30); c.rectangle(lx - 6, py - 10, W, H - py + 60); c.set_source(g); c.fill()
+    for i in range(22): r = random.Random(i + 9); q = (P.t * .5 + r.random()) % 1; circle(lx + r.uniform(-20, w + 170), py + 10 - 170 * q, 40 + 60 * q, (.90, .95, .98), a * .20 * (1 - q))
+    return lx, ry, py
+@place
+def trail(a=1.0, u=0.0):
+    """autumn mountain trail: blue ridges, red and gold trees that slide past as u grows, a dirt path at FLOOR."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .16, .22, .40); g.add_color_stop_rgb(1, .92, .66, .48); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
+    for k, (h, col) in enumerate(((330, (.42, .44, .58)), (240, (.32, .36, .48)), (160, (.22, .29, .36)))): c.new_path(); c.move_to(-60, FLOOR); [c.line_to(x, FLOOR - h * (.72 + .28 * math.sin((x + u * 160 * (k + 1)) * (.0042 + .0011 * k) + k * 2))) for x in range(-60, W + 90, 30)]; c.line_to(W + 80, FLOOR); c.close_path(); rgba(col, a); c.fill()
+    for i in range(15):
+        r = random.Random(i); x = (i * 150 - u * 900 + r.uniform(-30, 30)) % (W + 330) - 150; h = r.uniform(150, 230); col = ((.80, .38, .20), (.88, .62, .24), (.62, .26, .20), (.36, .44, .24))[i % 4]; ln(x, FLOOR, x, FLOOR - h * .6, (.26, .18, .14), a, 14); [circle(x + dx * h, FLOOR - h * dy, h * .24, tuple(v * k for v in col), a) for dx, dy, k in ((-.16, .62, .82), (.17, .66, .9), (0, .84, 1.0))]
+    frect(-40, FLOOR - 6, W + 80, H - FLOOR + 46, 0, (.30, .22, .16), a); [oval_((i * 137 - u * 1500) % (W + 120) - 60, FLOOR + 24 + 44 * (i % 4), 26, 8, ((.70, .36, .20), (.80, .58, .26), (.42, .32, .24))[i % 3], a) for i in range(26)]; return FLOOR
 @place
 def pool(a=1.0, tiny=False):
     """Olympic pool hall: stands, flags, blue water with lane ropes from FLOOR - 120 down. tiny = a small hotel pool with palms and loungers. Returns the water line y."""

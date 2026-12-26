@@ -691,3 +691,47 @@ def scoreboard(x, y, w, rows, a=1.0, hi=-1, title=''):
     if title: text(title, x, yy + w * .065, fit(title, w * .8, w * .10), (.70, .76, .86), a); yy += w * .15
     for i, (p, n, v) in enumerate(rows):
         on = i == hi; col = GOLD if on else (.80, .84, .90); frect(x - w * .47, yy + 4, w * .94, w * .145, 8, (.26, .20, .06) if on else (.11, .14, .20), a); text(str(p), x - w * .39, yy + w * .078, w * .105, col, a); text(n, x - w * .29, yy + w * .078, fit(n, w * .44, w * .105), col, a, 'l'); text(str(v), x + w * .33, yy + w * .078, fit(str(v), w * .24, w * .105), col, a); yy += w * .16
+
+# ---- fourth set, 26 Dec 2026 (m129-m137) ----
+def sailboat(x, y, w, a=1.0, rot=0.0, t=0.0, crew=None, col=(.80, .26, .24)):
+    """two-masted sailing boat, x, y = waterline middle. crew(cx, cy, h) draws someone on deck."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); b = .03 * math.sin(t * 2.2)
+    for mx, mh in ((.08, 1.05), (-.24, .74)): ln(mx * w, -w * .08, mx * w, -w * mh, (.50, .36, .24), a, w * .018)
+    def sail(p, k): c.new_path(); c.move_to(*[v * w for v in p[0]]); c.curve_to(*[v * w for q in p[1:4] for v in q]); [c.line_to(*[v * w for v in q]) for q in p[4:]]; c.close_path(); rgba(tuple(v * k for v in (.96, .95, .90)), a); c.fill()
+    sail(((.06, -1.02), (-.02 - b, -.72), (-.14 - b, -.40), (-.20, -.22), (.06, -.22)), 1.0); sail(((.11, -.98), (.26 + b, -.66), (.38 + b, -.38), (.47, -.17), (.11, -.24)), .90); sail(((-.26, -.70), (-.33 - b, -.50), (-.40 - b, -.34), (-.45, -.22), (-.26, -.22)), .94)
+    if crew: crew(-.10 * w, -w * .09, w * .30)
+    c.new_path(); c.move_to(-.50 * w, -.13 * w); c.line_to(.54 * w, -.15 * w); c.curve_to(.44 * w, .02 * w, .34 * w, .10 * w, .20 * w, .11 * w); c.line_to(-.34 * w, .11 * w); c.curve_to(-.44 * w, .09 * w, -.48 * w, 0, -.50 * w, -.13 * w); c.close_path(); rgba(col, a); c.fill(); ln(-.49 * w, -.105 * w, .50 * w, -.122 * w, (.96, .94, .88), a, w * .018); [circle(q * w, -.045 * w, w * .020, (.96, .86, .58), a) for q in (-.24, -.12, .0, .12)]; c.restore()
+def barrel(x, y, w, a=1.0, rot=0.0, s='', cut=0.0, inside=None):
+    """oak barrel, centre x, y, w wide, 1.35 w tall. cut 1 = the front is open: inside(cx, cy, w)."""
+    if a <= .01 or P.glow: return
+    h = w * 1.35; c = P.c; c.save(); c.translate(x, y); c.rotate(rot)
+    def body(): c.new_path(); c.move_to(-w * .40, -h / 2); c.curve_to(-w * .54, -h * .2, -w * .54, h * .2, -w * .40, h / 2); c.line_to(w * .40, h / 2); c.curve_to(w * .54, h * .2, w * .54, -h * .2, w * .40, -h / 2); c.close_path()
+    body(); rgba((.62, .42, .25), a); c.fill_preserve(); c.save(); c.clip(); [ln(q * w, -h / 2, q * 1.15 * w, 0, (.44, .29, .17), a, 5) or ln(q * 1.15 * w, 0, q * w, h / 2, (.44, .29, .17), a, 5) for q in (-.30, -.15, 0, .15, .30)]; frect(-w * .6, -h * .5, w * .22, h, 0, (0, 0, 0), a * .16)
+    for q in (-.40, -.20, .20, .40): frect(-w * .6, h * q - h * .025, w * 1.2, h * .05, 0, (.34, .36, .42), a)
+    c.restore()
+    if cut > 0:
+        rrect(-w * .37, -h * .38, w * .74, h * .76, w * .10); rgba((.15, .10, .08), a * cut); c.fill()
+        if inside: rrect(-w * .37, -h * .38, w * .74, h * .76, w * .10); c.save(); c.clip(); inside(0, 0, w); c.restore()
+    if s: text(s, 0, 0, fit(s, w * .78, w * .24), CREAM, a, outline=8)
+    c.restore()
+def cat(x, y, w, a=1.0, t=0.0, face=1, col=(.36, .34, .38)):
+    """a sitting cat, base at y, w wide."""
+    if a <= .01 or P.glow: return
+    shadow(x, y, w, a); c = P.c; dk = shade(col, .75)
+    with _u(x, y, w):
+        P.c.scale(face, 1); k = .10 * math.sin(t * 3); shape([('M', -.20, -.06), ('C', -.60, -.02, -.66 , -.40 + k, -.44 + k, -.52)], None, a, col, .09, False)
+        shape([('M', -.28, 0), ('C', -.34, -.42, -.10, -.66, .10, -.66), ('C', .30, -.60, .26, -.20, .28, 0)], col, a); shape([('M', .04, 0), ('L', .06, -.30)], None, a, dk, .03, False); shape([('M', .18, 0), ('L', .18, -.30)], None, a, dk, .03, False)
+        for q in (-1, 1): shape([('M', .14 + q * .20, -.80), ('L', .14 + q * .20, -1.12), ('L', .14 + q * .02, -.96)], col, a)
+        oval(.14, -.78, .235, .205, col, a); [oval(.06 + q * .20, -.80, .042, .052 if t % 2.7 > .12 else .008, (.70, .86, .36), a) for q in (0, 1)]; [oval(.065 + q * .20, -.80, .014, .042 if t % 2.7 > .12 else .005, (.05, .05, .06), a) for q in (0, 1)]; oval(.17, -.715, .022, .015, (.86, .50, .52), a); [shape([('M', .17 + q * .07, -.70), ('L', .17 + q * .34, -.72 + d)], None, a, (.86, .86, .86), .008, False) for q in (-1, 1) for d in (-.03, .04)]
+def bow(x, y, h, a=1.0, pull=0.0, face=1):
+    """bow with an arrow, grip at x, y; pull 0-1."""
+    if a <= .01 or P.glow: return
+    c = P.c; b = h * (.16 + .10 * pull); c.new_path(); c.move_to(x - face * b, y - h / 2); c.curve_to(x + face * h * .10, y - h * .3, x + face * h * .10, y + h * .3, x - face * b, y + h / 2); rgba((.62, .40, .22), a); c.set_line_width(h * .035); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
+    n = x - face * (b + h * .30 * pull); ln(x - face * b, y - h / 2, n, y, (.88, .88, .84), a, 4); ln(n, y, x - face * b, y + h / 2, (.88, .88, .84), a, 4); arrow(n, y, n + face * h * .72, y, 1, (.92, .84, .60), a, 9, 28)
+def leechjar(x, y, w, a=1.0, t=0.0, s='LEECHES'):
+    """glass jar of leeches standing on y."""
+    if a <= .01 or P.glow: return
+    h = w * 1.25; shadow(x, y, w, a); frect(x - w / 2, y - h, w, h, w * .12, (.50, .66, .66), a * .55); frect(x - w * .46, y - h * .80, w * .92, h * .77, w * .10, (.34, .56, .54), a * .8); frect(x - w * .42, y - h * 1.10, w * .84, h * .14, 8, (.78, .70, .54), a); c = P.c
+    for i in range(6): r = random.Random(i + 4); cx = x + r.uniform(-.30, .30) * w; cy = y - h * r.uniform(.12, .72); q = t * 2.4 + i * 2; c.new_path(); c.move_to(cx - w * .10, cy + 12 * math.sin(q)); c.curve_to(cx - w * .03, cy - 26 * math.sin(q), cx + w * .03, cy + 26 * math.sin(q), cx + w * .10, cy - 12 * math.sin(q)); rgba((.10, .09, .08), a); c.set_line_width(w * .060); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
+    frect(x - w * .44, y - h * .56, w * .88, h * .24, 6, CREAM, a); text(s, x, y - h * .44, fit(s, w * .78, w * .24), (.16, .14, .14), a); frect(x - w * .40, y - h * .90, w * .06, h * .78, 6, (1, 1, 1), a * .30)

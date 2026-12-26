@@ -1,6 +1,6 @@
 {
  "id": "m235",
- "title": "Her college degree took seventy-seven years",
+ "title": "Her degree took seventy-seven years",
  "series": "Started Late",
  "part": 13,
  "series_tag": "STARTED LATE 13",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Can You Hear The Music (Ludwig Göransson)",
- "caption": "Her college degree took seventy-seven years. Comment what you've been putting off. #startedlate #college #truestory #neverlate #fyp",
- "facts": "Nola Ochs (Kansas): began a correspondence college course in 1930 (CBS: April 19, 1930, about 77 years before the article); finished a bachelor's at Fort Hays State University in May 2007 at 95, graduating the same day as her granddaughter Alexandra (Wikipedia, CBS); Guinness lists her as the oldest person to finish college; finished a master's in 2010 at 98 (Wikipedia only). Sources: https://en.wikipedia.org/wiki/Nola_Ochs ; https://www.cbsnews.com/news/meet-a-true-college-senior . Do not mention her husband's death. Say 'seventy-seven years' only if you keep 'by mail'. US.",
+ "caption": "She started at eighteen and finished at ninety-five. What did you never finish? #college #nevertoolate #startedlate #truestory #motivation",
+ "facts": "Nola Ochs (Kansas): began a correspondence college course in 1930 (CBS: April 19, 1930, about 77 years before the article); finished a bachelor's at Fort Hays State University in May 2007 at 95, graduating the same day as her granddaughter Alexandra (Wikipedia, CBS); Guinness lists her as the oldest person to finish college; finished a master's in 2010 at 98 (Wikipedia only). Sources: https://en.wikipedia.org/wiki/Nola_Ochs ; https://www.cbsnews.com/news/meet-a-true-college-senior . Do not mention her husband's death. Say 'seventy-seven years' only if you keep 'by mail'. US. Born November 1911, course from April 1930 = 18. Four sons, family farm, master's at 98, classes until 100: https://www.cbsnews.com/news/kansas-woman-nola-ochs-who-graduated-college-at-95-dead-age-105 . Checked 26 Dec.",
  "lines": [
   {
-   "text": "Her college degree took seventy-seven years.",
-   "caps": "HER COLLEGE DEGREE|TOOK *SEVENTY-SEVEN*|YEARS.",
-   "gap": 0.3,
-   "picture": "frame 0: a tiny elderly woman cyan YOU in a graduation cap and gown holding a diploma, giant 77, ? ring; pop 0.4 s diploma, 1.2 s ring"
+   "text": "Her degree took seventy-seven years.",
+   "caps": "HER DEGREE TOOK|SEVENTY-SEVEN|*YEARS*.",
+   "gap": 0.3
   },
   {
-   "text": "Nola Ochs started a college course by mail as a young woman.",
-   "caps": "NOLA OCHS STARTED|A COLLEGE COURSE|BY *MAIL* AS A YOUNG|WOMAN.",
-   "gap": 0.3,
-   "picture": "a mailbox with a course booklet"
+   "text": "Nola Ochs started it by mail when she was eighteen.",
+   "caps": "NOLA OCHS STARTED|IT BY MAIL WHEN|SHE WAS *EIGHTEEN*.",
+   "gap": 0.3
   },
   {
-   "text": "Then life took over, and the degree waited for decades.",
-   "caps": "THEN LIFE TOOK|OVER,|AND THE DEGREE|WAITED FOR|*DECADES*.",
-   "gap": 0.3,
-   "picture": "a calendar flipping, a booklet on a shelf"
+   "text": "Then came a farm, and four sons.",
+   "caps": "THEN CAME A FARM,|AND FOUR *SONS*.",
+   "gap": 0.3
   },
   {
-   "text": "Years later she went back to classes, and moved into a college dorm.",
-   "caps": "YEARS LATER SHE|WENT BACK TO|CLASSES,|AND MOVED INTO A|COLLEGE *DORM*.",
-   "gap": 0.3,
-   "picture": "a dorm room with an elderly student at a desk"
+   "text": "In her nineties, she moved into a college dorm.",
+   "caps": "IN HER NINETIES,|SHE MOVED INTO A|COLLEGE *DORM*.",
+   "gap": 0.3
   },
   {
-   "text": "She graduated at ninety-five, on the same day as her granddaughter.",
-   "caps": "SHE GRADUATED AT|NINETY-FIVE,|ON THE SAME DAY AS|HER *GRANDDAUGHTER*.",
-   "gap": 0.3,
-   "picture": "two graduates in caps, grandmother and granddaughter"
+   "text": "She even took a class with her granddaughter.",
+   "caps": "SHE EVEN TOOK A|CLASS WITH HER|*GRANDDAUGHTER*.",
+   "gap": 0.3
   },
   {
-   "text": "Guinness named her the oldest college graduate ever.",
-   "caps": "*GUINNESS* NAMED HER|THE OLDEST COLLEGE|GRADUATE EVER.",
-   "gap": 0.55,
-   "picture": "a gold record certificate on a graduation gown",
-   "punch": true
+   "text": "They graduated on the same day. Nola was ninety-five.",
+   "caps": "THEY GRADUATED ON|THE SAME DAY.|NOLA WAS|NINETY-*FIVE*.",
+   "gap": 0.3
   },
   {
-   "text": "Then she went on and finished a master's degree at ninety-eight.",
-   "caps": "THEN SHE WENT ON|AND FINISHED A|*MASTER'S* DEGREE AT|NINETY-EIGHT.",
+   "text": "Then she got her master's, and kept taking classes until she was a hundred.",
+   "caps": "THEN SHE GOT HER|MASTER'S,|AND KEPT TAKING|CLASSES UNTIL SHE|WAS A *HUNDRED*.",
+   "gap": 0.45
+  },
+  {
+   "text": "What did you never finish?",
+   "caps": "WHAT DID YOU|NEVER *FINISH*?",
    "gap": 0.15,
-   "picture": "a second diploma, gold glow"
+   "punch": true
   }
  ]
 }

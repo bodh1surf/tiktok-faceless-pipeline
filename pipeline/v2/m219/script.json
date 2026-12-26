@@ -1,9 +1,9 @@
 {
  "id": "m219",
- "title": "Her job was shooting peas at windows",
+ "title": "She shot peas at windows for a living",
  "series": "It Really Happened",
- "part": 31,
- "series_tag": "IT REALLY HAPPENED 31",
+ "part": 32,
+ "series_tag": "IT REALLY HAPPENED 32",
  "hooks": [
   "Her job was shooting peas at windows.",
   "A woman woke London by blowing peas at windows.",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "Her job was shooting peas at windows. Comment how you wake up. #itreallyhappened #truestory #history #funny #fyp",
- "facts": "Knocker-ups (England): workers paid to wake factory workers by tapping windows with sticks or long poles, or blowing dried peas through a tube; Mary Smith of East London was photographed using a pea shooter in 1931 (Wikipedia: East London; Atlas Obscura: East End, 1930s); the job faded as alarm clocks and electricity became cheap, lasting in places until the 1970s (both). Sources: https://en.wikipedia.org/wiki/Knocker-up ; https://atlasobscura.com/articles/what-did-people-use-before-alarm-clocks . Do not quote pay (sources differ). England.",
+ "caption": "The woman who shot peas at windows for a living. How many alarms do you set? #history #london #truestory #jobs #morning",
+ "facts": "Knocker-ups (England): workers paid to wake factory workers by tapping windows with sticks or long poles, or blowing dried peas through a tube; Mary Smith of East London was photographed using a pea shooter in 1931 (Wikipedia: East London; Atlas Obscura: East End, 1930s); the job faded as alarm clocks and electricity became cheap, lasting in places until the 1970s (both). Sources: https://en.wikipedia.org/wiki/Knocker-up ; https://atlasobscura.com/articles/what-did-people-use-before-alarm-clocks . Do not quote pay (sources differ). England. Rose at three, rival with a fishing rod: Atlas Obscura. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Her job was shooting peas at windows.",
-   "caps": "HER JOB WAS|SHOOTING *PEAS* AT|WINDOWS.",
-   "gap": 0.3,
-   "picture": "frame 0: a dark street at dawn, a woman cyan YOU with a long pea-shooter tube aiming at an upstairs window, giant ? ring; pop 0.4 s tube, 1.2 s ring"
+   "text": "She shot peas at windows for a living.",
+   "caps": "SHE SHOT *PEAS* AT|WINDOWS FOR A|LIVING.",
+   "gap": 0.3
   },
   {
-   "text": "Before alarm clocks were cheap, factory workers paid someone to wake them.",
-   "caps": "BEFORE *ALARM*|CLOCKS WERE CHEAP,|FACTORY WORKERS|PAID SOMEONE TO|WAKE THEM.",
-   "gap": 0.3,
-   "picture": "a pricey alarm clock beside a sleeping worker"
+   "text": "Back then, alarm clocks were a luxury.",
+   "caps": "BACK THEN,|ALARM CLOCKS WERE|A *LUXURY*.",
+   "gap": 0.3
   },
   {
-   "text": "Mary Smith walked the streets of East London with a long tube.",
-   "caps": "MARY SMITH WALKED|THE STREETS OF|EAST LONDON WITH A|LONG *TUBE*.",
-   "gap": 0.3,
-   "picture": "a woman walking cobbled streets with a long tube"
+   "text": "So workers in East London paid Mary Smith to wake them up.",
+   "caps": "SO WORKERS IN|EAST LONDON PAID|MARY SMITH TO|WAKE THEM *UP*.",
+   "gap": 0.3
   },
   {
-   "text": "She blew dried peas at upstairs windows until the sleeper woke.",
-   "caps": "SHE BLEW *DRIED*|PEAS AT UPSTAIRS|WINDOWS UNTIL THE|SLEEPER WOKE.",
-   "gap": 0.3,
-   "picture": "peas flying at a window, a yawning man"
+   "text": "She got up at three, with a long tube and some dried peas.",
+   "caps": "SHE GOT UP AT|THREE,|WITH A LONG TUBE|AND SOME DRIED|*PEAS*.",
+   "gap": 0.3
   },
   {
-   "text": "Some knocker-ups used long poles or even fishing rods.",
-   "caps": "SOME KNOCKER-UPS|USED LONG POLES OR|EVEN *FISHING* RODS.",
-   "gap": 0.3,
-   "picture": "a long pole tapping at a window"
+   "text": "One puff, and they hit your bedroom window.",
+   "caps": "ONE PUFF,|AND THEY HIT YOUR|BEDROOM *WINDOW*.",
+   "gap": 0.3
   },
   {
-   "text": "In some places, the job lasted into the nineteen seventies.",
-   "caps": "IN SOME PLACES,|THE JOB *LASTED*|INTO THE NINETEEN|SEVENTIES.",
-   "gap": 0.55,
-   "picture": "a street scene with a 1970s car and the tube",
-   "punch": true
+   "text": "Her rival used a fishing rod.",
+   "caps": "HER RIVAL USED A|FISHING *ROD*.",
+   "gap": 0.3
   },
   {
-   "text": "Today your phone does it, and it never uses peas.",
-   "caps": "TODAY YOUR *PHONE*|DOES IT,|AND IT NEVER USES|PEAS.",
+   "text": "In some towns, the job lasted into the nineteen seventies.",
+   "caps": "IN SOME TOWNS,|THE JOB LASTED|INTO THE NINETEEN|*SEVENTIES*.",
+   "gap": 0.45
+  },
+  {
+   "text": "How many alarms does it take to wake you?",
+   "caps": "HOW MANY ALARMS|DOES IT TAKE TO|WAKE *YOU*?",
    "gap": 0.15,
-   "picture": "a phone alarm ringing, gold glow"
+   "punch": true
   }
  ]
 }

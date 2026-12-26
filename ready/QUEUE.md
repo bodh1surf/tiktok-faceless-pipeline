@@ -105,5 +105,6 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 113 | m123 | A fake captain arrested a mayor | Tue 19 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/113-m123-fake-captain/POST.md` |
 | 114 | m125 | A con man sold the Eiffel Tower | Wed 20 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/114-m125-sold-the-eiffel-tower/POST.md` |
 | 115 | m127 | He shipped himself home in a box | Thu 21 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/115-m127-shipped-himself-home/POST.md` |
+| 96 | m84 | Your commute costs six work weeks | Fri 8 Jan 2027 23:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/096-m84-commute-six-weeks/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

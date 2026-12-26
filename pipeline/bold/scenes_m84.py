@@ -66,4 +66,4 @@ def _w(f):
         sparkles(t, 10, WHITE, .35)
     return g
 SCENES = [_w(f) for f in (s0, s1, s2, s3, s4, s5, s6)]
-def cover(F, T): street(); stage_glow(900, F - 200, 500, GOLD, .4); car2(700, F + 30, 900)
+def cover(F, T): street(); stage_glow(540, F - 240, 460, GOLD, .45); car2(540, F + 30, 940); ride(540, F + 30, 940, 1, 0, 1)

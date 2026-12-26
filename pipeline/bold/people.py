@@ -285,3 +285,25 @@ def lot(a=1.0, night=0.0, store=True):
 def bareroom(a=1.0, dark=0.0):
     """empty test room: one swinging bulb, nothing else."""
     _wall(tuple(v * (1 - .6 * dark) for v in (.15, .16, .17)), a); q = CX + 95 * math.sin(P.t * 1.9); ln(CX, TOP - 40, q, TOP + 40, (.36, .38, .42), a, 6); lampglow(q, TOP + 60, 640, a * (1 - dark)); circle(q, TOP + 56, 20, (.98, .92, .72), a * (1 - .8 * dark)); frect(-40, FLOOR - 26, W + 80, 26, 0, (.20, .21, .23), a); return FLOOR
+@place
+def lake(a=1.0, day=.5, dock=.56, mist=.5):
+    """quiet lake at dawn with a wooden dock on the left; people stand or sit on it at FLOOR, the water is beyond x = W * dock. day 0 night, 1 sunrise."""
+    y0 = TOP - 40; hy = FLOOR - 95; c = P.c
+    if P.glow: return W * dock
+    g = cairo.LinearGradient(0, y0, 0, hy); g.add_color_stop_rgb(0, .07, .09, .18); g.add_color_stop_rgb(1, *(lerp(p, q, day) for p, q in zip((.14, .16, .28), (.92, .55, .36)))); c.rectangle(-40, y0, W + 80, hy - y0); c.set_source(g); c.fill()
+    sx, sy = W * .80, hy - 40 - 60 * day; lampglow(sx, sy, 420, a * day, (1.0, .76, .46)); circle(sx, sy, 62, (.99, .82, .50), a * min(1, day * 1.6))
+    for x, w, h, col in ((W * .10, 760, 150, (.13, .17, .23)), (W * .55, 900, 105, (.11, .15, .20)), (W * .98, 640, 165, (.13, .17, .23))): poly([(x - w / 2, hy), (x - w * .22, hy - h * .8), (x, hy - h), (x + w * .24, hy - h * .7), (x + w / 2, hy)], col, a, 0, col)
+    g = cairo.LinearGradient(0, hy, 0, H); g.add_color_stop_rgb(0, *(lerp(p, q, day) for p, q in zip((.10, .15, .26), (.46, .38, .42)))); g.add_color_stop_rgb(.45, .09, .15, .24); g.add_color_stop_rgb(1, .03, .05, .09); c.rectangle(-40, hy, W + 80, H - hy + 40); c.set_source(g); c.fill()
+    for i in range(16): r = random.Random(i); yy = hy + 14 + r.random() ** 1.5 * 260; x = r.random() * W + 40 * math.sin(P.t * .9 + i); ln(x - 60, yy, x + 60, yy, (.72, .66, .66), a * .28 * (.6 + .4 * math.sin(P.t * 1.7 + i * 2)), 5)
+    for i in range(3): x = (i * W * .42 + P.t * 26) % (W * 1.3) - W * .15; g = cairo.RadialGradient(x, 0, 0, x, 0, 330); g.add_color_stop_rgba(0, .8, .82, .88, .16 * mist); g.add_color_stop_rgba(1, .8, .82, .88, 0); c.save(); c.translate(0, hy - 8); c.scale(1, .16); c.set_source(g); c.arc(x, 0, 330, 0, 7); c.fill(); c.restore()
+    dx = W * dock
+    for x in (dx * .25, dx * .62, dx - 40): ln(x, FLOOR + 20, x, FLOOR + 190, (.24, .17, .12), a, 26)
+    frect(-40, FLOOR, dx + 40, 30, 4, (.50, .36, .24), a); [ln(x * 74, FLOOR + 2, x * 74, FLOOR + 28, (.32, .22, .15), a, 4) for x in range(1, int(dx / 74) + 1)]; return dx
+@place
+def daycare(a=1.0, dx=None, name='DAY CARE'):
+    """bright front of a day care with a coloured door at dx."""
+    _wall((.20, .17, .13), a); dx = W * .70 if dx is None else dx; w = 250; h = 430
+    for i in range(int(W / 150) + 1): circle(i * 150 + 30, TOP + 4, 46, ((.85, .34, .30), (.93, .72, .30), (.30, .62, .50), (.32, .52, .78))[i % 4], a)
+    frect(-40, TOP - 46, W + 80, 50, 0, (.30, .24, .18), a); _panel(dx, FLOOR - h / 2, w, h, (.30, .52, .72), a, 12, (.90, .84, .70), 14); _panel(dx, FLOOR - h * .68, w * .56, h * .30, (.98, .86, .54), a, 10, (.90, .84, .70), 8); circle(dx + w * .34, FLOOR - h * .42, 13, GOLD, a); lampglow(dx, FLOOR - h * .7, 330, a)
+    if name: text(name, dx, FLOOR - h - 42, fit(name, 380, 84), (.98, .92, .78), a, outline=8)
+    return dx

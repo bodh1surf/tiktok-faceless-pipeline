@@ -41,5 +41,10 @@ def s6(t):
     livingroom(night=0) if False else None
     frect(560, F - 380, 360, 380, 8, (.78, .60, .44), a); poly([(520, F - 380), (740, F - 520), (960, F - 380)], WHITE, a, 8, (.62, .28, .24), True)
     car2(1000 + 200 * (1 - u), F + 30, 440, roll=t * 9); text('1 DAY', 960, 330, 110, GOLD, a, outline=9)
-SCENES = [s0, s1, s2, s3, s4, s5, s6]
+def _w(f):
+    def g(t):
+        P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()
+        sparkles(t, 10, WHITE, .35)
+    return g
+SCENES = [_w(f) for f in (s0, s1, s2, s3, s4, s5, s6)]
 def cover(F, T): street(); stage_glow(900, F - 200, 500, GOLD, .4); car2(700, F + 30, 900)

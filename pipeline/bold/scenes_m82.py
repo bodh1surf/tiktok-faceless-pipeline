@@ -32,7 +32,7 @@ def s3(t):
     for i in range(4):
         k, a = pop(t, S(3) + .3 + .25 * i)
         with at(1000 + i * 8, F - 90 - i * 26, k): receipt(1000 + i * 8, F - 90 - i * 26, 230, a, total='NO', rot=.05 * i)
-    k, a = Q.pop(t, 3, 'glass'); building(1560, F, 360, 8, a, (.34, .50, .62), name='')
+    k, a = Q.pop(t, 3, 'glass'); building(1560, F, 340, 6, a, (.34, .50, .62), name='')
 def s4(t):
     office(); o = eo(seg(t, S(4) + .2, S(4) + .9)); door(1500, F, 300, 520, 1, WHITE, o, True)
     person(500, F, 560, 'stand', look='woman', face=1, to='think', u=.5)
@@ -47,7 +47,12 @@ def s6(t):
     k, a = Q.pop(t, 6, 'afternoon'); tick(960, 430, 200 * k, 1, ACC, a, 60)
 def s7(t):
     livingroom(night=.8); stage_glow(960, F - 300, 680, GOLD, .5); k, a = Q.pop(t, 7, 'kind')
-    with at(960, F - 300, k): pencil(960, F - 260, 760, a, -1.3)
+    with at(960, F - 300, k): pencil(960, F - 170, 640, a, -1.3)
     person(430, F, 430, 'stand', look='boss'); person(1490, F, 430, 'stand', look='woman', face=-1)
-SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
+def _w(f):
+    def g(t):
+        P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()
+        sparkles(t, 10, WHITE, .35)
+    return g
+SCENES = [_w(f) for f in (s0, s1, s2, s3, s4, s5, s6, s7)]
 def cover(F, T): office(); stage_glow(900, F - 300, 500, GOLD, .5); pencil(900, F - 260, 900, 1, -.3)

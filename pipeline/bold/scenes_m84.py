@@ -8,39 +8,51 @@ Q = Cue(); init = Q.init; S = Q.S
 def road(t, spd=1.0):
     street()
     for i in range(10): frect(((i * 260 - t * 420 * spd) % (W + 260)) - 130, F + 90, 140, 14, 4, (.62, .60, .46), 1)
+def heads(x, y, w, face, you=True, wave=0.0, t=0.0, a=1.0):
+    """driver (and a waving passenger) seen through the windows."""
+    dx, dy, r = x + face * .10 * w, y - .325 * w, .052 * w
+    circle(dx, dy, r, CYAN_E if you else (.70, .62, .55), a); ln(dx + face * .02 * w, dy + r, dx + face * .09 * w, dy + r * 1.7, (.22, .22, .25), a, w * .02)
+    if wave:
+        px = x - face * .17 * w; circle(px, dy, r * .95, (.92, .78, .62), a)
+        ln(px, dy + r, px + face * .03 * w * math.sin(t * 8), y - .55 * w, (.92, .78, .62), a, w * .022)
+def jam(x, y, w, col, you=False, t=0.0, wave=0.0):
+    car2(x, y, w, col); heads(x, y, w, 1, you, wave, t)
+CARS = [(.78, .34, .30), (.30, .52, .78), (.55, .60, .32), (.62, .44, .70)]
 def s0(t):
-    road(t); car2(760, F + 30, 880, roll=t * 9); k, a = pop(t, .3)
-    with at(1400, 430, k): text('5.75', 1400, 400, 330, GOLD, a, outline=14); text('WEEKS', 1400, 640, 120, WHITE, a, outline=10)
-    ring(1400, 440, 260, t, 1.2, .7, GOLD)
+    road(t * .3, .3)
+    for i, xx in enumerate((330, 760, 1190, 1620)): jam(xx, F + 30, 400, CARS[i], i == 1, t)
+    k, a = pop(t, .3)
+    with at(960, 440, k): text('5.75 WEEKS', 960, 440, 190, GOLD, a, outline=14)
 def s1(t):
-    road(t); car2(560, F + 30, 700, roll=t * 9); u = Q.u(t, 1, 'twenty', .6)
-    clock(1400, 520, 200, t * 0 + 6.28 * seg(t, S(1) + .3, S(1) + 4.0), 1, WHITE, 1.0) if 'clock' in globals() else None
-    text('28', 1400, 520, 220, GOLD, u, outline=12); text('MIN', 1400, 700, 100, WHITE, u, outline=9)
+    road(t); jam(560, F + 30, 700, CARS[1], True, t, 1); u = Q.u(t, 1, 'twenty', .6)
+    clock(520, 330 + 0, 80, 6.28 * seg(t, S(1) + .3, S(1) + 4.0), 1, WHITE, 1.0) if False else None
+    with at(1450, 430, 1): clock(1450, 430, 120, 6.28 * seg(t, S(1) + .3, S(1) + 4.0), 1, WHITE, 1.0)
+    text('28 MIN', 1450, 680, 150, GOLD, u, outline=12)
 def s2(t):
     road(t, .6); p = seg(t, S(2) + .2, S(2) + 3.0); face = 1 if p < .5 else -1
     building(1620, F, 300, 6, 1, name='WORK'); x = lerp(500, 1300, eio(min(1, p * 2))) if p < .5 else lerp(1300, 500, eio((p - .5) * 2))
-    car2(x, F + 30, 660, face=face, roll=t * 9); k, a = Q.pop(t, 2, 'fifty')
-    with at(960, 400, k): text('55', 960, 420, 300, GOLD, a, outline=14); text('MIN A DAY', 960, 600, 100, WHITE, a, outline=9)
+    car2(x, F + 30, 660, face=face, roll=t * 9); heads(x, F + 30, 660, face, True, 0, t); k, a = Q.pop(t, 2, 'fifty')
+    with at(960, 400, k): text('55 MIN A DAY', 960, 400, 150, GOLD, a, outline=12)
 def s3(t):
-    road(t, .4); n = int(1 + 8 * seg(t, S(3) + .3, Q(3, 'thirty') + .3)); k = 1 + .08 * (1 - seg(t % .3, 0, .3))
-    for i in range(min(n, 8)): 
-        for j in range(5): ln(230 + i * 200 + j * 30, 330, 230 + i * 200 + j * 30, 520, WHITE, 1, 14)
-        ln(220 + i * 200, 510, 370 + i * 200, 340, WHITE, 1, 14)
-    car2(lerp(300, 1500, seg(t, S(3), S(4))), F + 30, 380, roll=t * 9); k2, a2 = Q.pop(t, 3, 'thirty'); text('230 H', 960, 680, 300 * k2, GOLD, a2, outline=14)
+    road(t, .4); n = int(1 + 8 * seg(t, S(3) + .3, Q(3, 'thirty') + .3))
+    for i in range(min(n, 8)):
+        for j in range(5): ln(230 + i * 200 + j * 30, 330, 230 + i * 200 + j * 30, 480, WHITE, 1, 14)
+        ln(220 + i * 200, 470, 370 + i * 200, 340, WHITE, 1, 14)
+    xx = lerp(300, 1500, seg(t, S(3), S(4))); car2(xx, F + 30, 260, roll=t * 9); heads(xx, F + 30, 260, 1, True)
+    k2, a2 = Q.pop(t, 3, 'thirty'); text('230 H', 960, 600, 200 * k2, GOLD, a2, outline=14)
 def s4(t):
     road(t, .3); ln(1300, F, 1300, 330, GREY, 1, 18); box(1300, 480, 760, 340, WHITE, 1, 10, (.07, .22, .16), 20)
     k, a = Q.pop(t, 4, 'six'); text('230 H', 1300, 420, 150, WHITE, 1, outline=8); text('/ 40 = 5.75', 1300, 550, 130, GOLD, a, outline=10)
-    receipt(480, F, 260, eo(seg(t, S(4) + .3, S(4) + .8)), total='$0')
+    person(480, F, 520, 'stand', 'you', to='point', u=eo(seg(t, S(4) + .3, S(4) + .9)))
 def s5(t):
-    road(t, .0); car2(640, F + 30, 720)
+    road(t, .0); car2(640, F + 30, 720); heads(640, F + 30, 720, 1, True)
     ln(1300, F, 1300, 400, WHITE, 1, 20); box(1300, 520, 200, 300, WHITE, 1, 10, (.80, .25, .22), 18); box(1300, 470, 130, 90, WHITE, 1, 6, (.12, .16, .20), 8)
     for i in range(6):
         q = (t * .7 + i / 6) % 1; x = lerp(1180, 760, q); y = 540 - 200 * math.sin(q * math.pi) * .6 + 200 * q; cal_page(x, y, 110, math.sin(q * math.pi), q * 5)
 def s6(t):
-    road(t, .5); u = Q.u(t, 6, 'home', .8); building(1400, F, 280, 5, 1, name='WORK'); x = lerp(1020, 660, u); k, a = pop(t, Q(6, 'home') - .1)
-    livingroom(night=0) if False else None
-    frect(560, F - 380, 360, 380, 8, (.78, .60, .44), a); poly([(520, F - 380), (740, F - 520), (960, F - 380)], WHITE, a, 8, (.62, .28, .24), True)
-    car2(1000 + 200 * (1 - u), F + 30, 440, roll=t * 9); text('1 DAY', 960, 330, 110, GOLD, a, outline=9)
+    road(t, .5); u = Q.u(t, 6, 'home', .8); building(1500, F, 280, 5, 1, name='WORK'); k, a = pop(t, Q(6, 'home') - .1)
+    frect(480, F - 380, 360, 380, 8, (.78, .60, .44), a); poly([(440, F - 380), (660, F - 520), (880, F - 380)], WHITE, a, 8, (.62, .28, .24), True)
+    xx = 1000 + 200 * (1 - u); car2(xx, F + 30, 440, roll=t * 9); heads(xx, F + 30, 440, 1, True); text('1 DAY', 1000, 330, 100, GOLD, a, outline=9)
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

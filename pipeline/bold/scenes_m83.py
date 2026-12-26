@@ -9,26 +9,30 @@ def s0(t):
     bedroom(night=True, bed_x=1500); u = eo(seg(t, 0, .5)); stage_glow(960, F - 220, 420, GOLD, .35 * u)
     person(460, F, 560, 'stand', 'you', to='carry', u=u); wallet(960, F, 480, 1, 0, True)
     k, a = pop(t, .3)
-    with at(1480, 430, k): text('1', 1480, 420, 420, GOLD, a, outline=14); text('PHOTO', 1500, 650, 130, WHITE, a, outline=10)
+    with at(1330, 330, k): text('1 PHOTO', 1330, 330, 150, GOLD, a, outline=14)
     ring(960, F - 220, 200, t, 1.2, .7, GOLD)
 def s1(t):
     livingroom(night=.6); k, a = Q.pop(t, 1, 'wallet'); wallet(960, F, 640 * k, 1, 3, True); person(330, F, 520, 'stand', look='friend', to='carry', u=.6)
     u = Q.u(t, 1, 'found', .8); photo(960 + 20 * u, F - 250 * u - 70, 240, 1, 'mom')
 def s2(t):
     livingroom(night=.6); k, a = pop(t, S(2) + .1); stage_glow(1000, F - 380, 520, GOLD, .3)
-    with at(1000, F, k): photo(1000, F, 430, a, 'mom')
+    with at(1000, F, k): photo(1000, F, 430, a, 'mom', person=person)
+    house(1560, F, .8, a, WHITE, 1)
     person(330, F, 360, 'stand', look='friend', to='point', u=.5)
 def s3(t):
     livingroom(night=.6); fl = eo(seg(t, S(3) + .1, S(3) + .7)); w = abs(math.cos(fl * math.pi)) 
-    with at(960, F - 380, 1): box(960, F - 290, 440 * max(.05, w), 560, (.55, .42, .25), 1, 8, (.94, .91, .80) if fl > .5 else (.62, .72, .74), 12)
+    with at(960, F - 380, 1): box(960, F - 290, 440 * max(.05, w), 560, (.55, .42, .25), 1, 8, (.90, .84, .68) if fl > .5 else (.62, .72, .74), 12)
     k, a = Q.pop(t, 3, 'mom')
-    if fl > .6: text('MOM', 960, F - 290, 150 * k, (.20, .18, .30), a * (fl > .6), outline=0)
+    if fl > .6:
+        for j in range(4): ln(780, F - 450 + j * 70, 1140 - 40 * (j % 2), F - 450 + j * 70, (.62, .58, .48), a, 4)
+        with at(960, F - 300, k, -.08): text('Mom', 960, F - 300, 190 * k, (.10, .13, .45), a, outline=0)
+        ln(820, F - 180, 1080, F - 195, (.10, .13, .45), a, 7)
     person(330, F, 400, 'stand', look='friend')
 def s4(t):
     street(); building(1300, F, 360, 2, 1, (.55, .42, .30), name=''); circle(1300, F - 160, 20 + 6 * math.sin(t * 4), GOLD, 1); stage_glow(1300, F - 160, 300, GOLD, .4)
     person(1560, F, 440, 'stand', look='gran', face=-1)
     for i in range(6):
-        q = (t * .4 + i / 6) % 1; cal_page(300 + q * 700, 440 + 60 * math.sin(q * 6 + i), 100, math.sin(q * math.pi), q * 4)
+        q = (t * .4 + i / 6) % 1; cal_page(620 + q * 450, 330 + 50 * math.sin(q * 6 + i), 90, math.sin(q * math.pi), q * 4)
     person(380, F, 520, 'stand', look='dad', to='slump', u=.6)
 def s5(t):
     kitchen(); y = table(960, F, 720, 170); meal(760, y, 220, .0); chair(560, F); chair(1360, F, 1, -1)

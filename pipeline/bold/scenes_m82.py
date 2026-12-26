@@ -14,14 +14,14 @@ def s0(t):
     person(1040, F, 540, 'sit', look='boss', face=-1, to='carry', u=.5); pencil(1250, F - 190, 260, 1, -.3)
     person(480, F, 560, 'stand', 'you', to='carry', u=u); resume(640, F - 250, 170, 1, .05)
     k, a = pop(t, .4)
-    with at(960, 400, k): tick(960, 430, 190, 1, ACC, a, 60)
+    with at(800, 500, k): tick(800, 520, 150, 1, ACC, a, 50)
     ring(1250, F - 190, 160, t, 1.2, .7, GOLD)
 def s1(t):
     classroom(''); xs = (420, 820)
     for x in xs: desk(x, w=300); person(x - 120, F, 400, 'sit', look='kid', to='talk', u=.5 + .5 * math.sin(t * 6))
     desk(1560, w=300); person(1440, F, 400, 'sit', look='friend', to='slump', u=.9)
     k, a = Q.pop(t, 1, 'nobody')
-    with at(1000, 520, k): text('HA HA', 1000, 540, 120, GREY, a * .8, outline=8)
+    with at(500, 360, k): bubble('HA HA', 500, 360, 330, 120, a, tail=-1)
 def s2(t):
     classroom(''); person(430, F, 560, 'stand', look='woman', to='carry', u=.6, face=1); person(1490, F, 560, 'stand', look='friend', to='carry', u=.6, face=-1)
     u = Q.u(t, 2, 'handed', .6); x = lerp(560, 1360, eo(seg(t, Q(2, 'handed'), Q(2, 'handed') + .8)))
@@ -31,7 +31,9 @@ def s3(t):
     office(); person(520, F, 560, 'sit', look='woman', to='slump', u=.8); chair(520, F, 1, 1)
     for i in range(4):
         k, a = pop(t, S(3) + .3 + .25 * i)
-        with at(1000 + i * 8, F - 90 - i * 26, k): receipt(1000 + i * 8, F - 90 - i * 26, 230, a, total='NO', rot=.05 * i)
+        with at(1000 + i * 8, F - 90 - i * 26, k): resume(1000 + i * 8, F - 60 - i * 40, 200, a, .05 * i)
+    k0, a0 = pop(t, S(3) + 1.2)
+    with at(1000, F - 300, k0): cross(1000, F - 300, 150, 1, RED, a0, 40)
     k, a = Q.pop(t, 3, 'glass'); building(1560, F, 340, 6, a, (.34, .50, .62), name='')
 def s4(t):
     office(); o = eo(seg(t, S(4) + .2, S(4) + .9)); door(1500, F, 300, 520, 1, WHITE, o, True)
@@ -47,7 +49,7 @@ def s6(t):
     k, a = Q.pop(t, 6, 'afternoon'); tick(960, 430, 200 * k, 1, ACC, a, 60)
 def s7(t):
     livingroom(night=.8); stage_glow(960, F - 300, 680, GOLD, .5); k, a = Q.pop(t, 7, 'kind')
-    with at(960, F - 300, k): pencil(960, F - 170, 640, a, -1.3)
+    with at(960, F - 300, k): pencil(960, F - 200, 640, a, -1.3)
     person(430, F, 430, 'stand', look='boss'); person(1490, F, 430, 'stand', look='woman', face=-1)
 def _w(f):
     def g(t):

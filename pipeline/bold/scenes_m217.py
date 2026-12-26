@@ -31,11 +31,11 @@ def board(x, y, w, t):
     if P.glow: return
     frect(x - w / 2, y - w * .38, w, w * .76, 10, (.12, .15, .22), 1); frect(x - w / 2, y - w * .38, w, w * .17, 10, (.30, .60, .44), 1); text('NEW TIMES', x, y - w * .295, fit('NEW TIMES', w * .84, w * .14), WHITE, 1); [(circle(x - w * .36, y - w * .08 + w * .16 * i, w * .045, (ACC, ACC, RED)[i], 1), frect(x - w * .26, y - w * .11 + w * .16 * i, w * (.34, .28, .38)[i], w * .06, 5, GOLD, 1), frect(x + w * .20, y - w * .11 + w * .16 * i, w * .20, w * .06, 5, WHITE, .8)) for i in range(3)]
 def s6(t):      # the added part
-    snowstation(); g = Q.u(t, 6, 'added', .3, .15); girl(560, t, 'refuse', 0); newspaper(1000, 490, 390, 1, 'ONE GIRL', .03 * math.sin(t * 4)); heart(1000, 560, 190 + 14 * math.sin(t * 6), 1); stamp('ADDED', 1000, 420, 440, g) if g > 0 else None
+    snowstation(); g = Q.u(t, 6, 'added', .3, .15); girl(560, t, 'refuse', 0); newspaper(1000, 495, 460, 1, 'ONE GIRL', .03 * math.sin(t * 4)); heart(1000, 610, 105 + 9 * math.sin(t * 6), 1); stamp('ADDED', 1000, 440, 440, g, -.08) if g > 0 else None
 def s7(t):      # you
     bedroom(bed_x=-900); g = Q.u(t, 7, 'checking', .3, .1); person(480, F, 600, 'stand', kind='you', to='phone', u=.85 + .05 * math.sin(t * 5)); smartphone(1060, 490, 500, 1, .04 * math.sin(t * 3), lambda w, h: (heart(0, -h * .08, w * .6, 1), frect(-w * .32, h * .26, w * .64, h * .10, 12, (.30, .56, .90), 1))); text('?', 1530, 430, 360 * max(.4, g), GOLD, g, outline=20); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): c = P.c; snowstation(); person(330, F, 540, 'stand', look='schoolgirl', mood=1); hut_(760)
+def cover(F, T): c = P.c; snowstation(); person(330, F, 540, 'stand', look='schoolgirl', mood=1); tr(790, 1, 560)
 def hut_(x):
     if P.glow: return
     frect(x - 170, F - 300, 340, 300, 0, (.48, .34, .24), 1); frect(x - 55, F - 210, 110, 210, 2, (.30, .20, .15), 1); frect(x + 76, F - 200, 66, 66, 2, (1, .84, .48), 1); path(P.c, [(x - 215, F - 290), (x, F - 400), (x + 215, F - 290)], (.93, .96, 1), 1)

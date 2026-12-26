@@ -124,7 +124,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 126 | m100 | Passed over at Vogue, she started at forty | Sat 16 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/126-m100-vera-wang-at-forty/POST.md` |
 | 136 | m149 | He showed up to marathon training in a suit | Mon 1 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/136-m149-marathon-in-a-suit/POST.md` |
 | 140 | m157 | His commute was twenty-one miles. He walked it. | Wed 3 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/140-m157-21-mile-commute/POST.md` |
-| 138 | m153 | Botanists couldn't do it. A twelve-year-old did. | Tue 2 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/138-m153-vanilla-boy/POST.md` |
+| 138 | m153 | Botanists couldn't do it. A twelve-year-old did. | Tue 2 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/138-m153-vanilla-boy/POST.md` |
 | 137 | m151 | The Ironman ran out of age groups for this nun | Fri 5 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/137-m151-iron-nun/POST.md` |
 | 139 | m155 | Forty-five thousand dollars for two melons | Sun 7 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/139-m155-two-melons/POST.md` |
 | 150 | m177 | A cash prize made people slower | Fri 12 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/150-m177-candle-problem/POST.md` |

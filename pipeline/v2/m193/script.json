@@ -24,7 +24,7 @@
  "sound": "Memory Reboot (VØJ & Narvent)",
  "backup": "Cornfield Chase (Hans Zimmer)",
  "caption": "A one-cent stamp sold for $9.5 million. What did you throw out last year? #stamps #money #history #therealprice #fyp",
- "facts": "British Guiana one-cent magenta, 1856: shipment short, postmaster had the local newspaper printer make some; the only known stamp of its kind; Vernon Vaughan, 12, found it in 1873 among his uncle's papers and sold it for six shillings, about 10 dollars today; 935,000 dollars in 1980; 9.5 million dollars in 2014 (https://www.smithsonianmag.com/smithsonian-institution/remarkable-story-worlds-rarest-stamp-180955412/ ; https://en.wikipedia.org/wiki/British_Guiana_1c_magenta ). Checked 26 Dec.",
+ "facts": "British Guiana one-cent magenta, 1856: shipment short, postmaster had the local newspaper printer make some; the only known stamp of its kind; Vernon Vaughan, 12, found it in 1873 among his uncle's papers and sold it for six shillings; 935,000 dollars in 1980; 9.5 million dollars in 2014 (https://www.smithsonianmag.com/smithsonian-institution/remarkable-story-worlds-rarest-stamp-180955412/ ; https://en.wikipedia.org/wiki/British_Guiana_1c_magenta ). Checked 26 Dec.",
  "lines": [
   {
    "text": "A one-cent stamp sold for nine million dollars.",
@@ -47,8 +47,8 @@
    "gap": 0.3
   },
   {
-   "text": "He sold it for six shillings. About ten dollars today.",
-   "caps": "HE SOLD IT FOR|SIX *SHILLINGS*.|ABOUT TEN DOLLARS|TODAY.",
+   "text": "He sold it for six shillings.",
+   "caps": "HE SOLD IT FOR|SIX *SHILLINGS*.",
    "gap": 0.3
   },
   {

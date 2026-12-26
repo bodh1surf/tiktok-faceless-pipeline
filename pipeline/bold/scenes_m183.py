@@ -6,7 +6,7 @@ TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
 def s0(t):      # one key, one very red screen
-    office(); n = int(lerp(120, 224, eo(seg(t, .1, 1.6)))); desk(560, F, 420); person(330, F, 590, 'stand', look='boss', to='cheer', u=.45 + .3 * math.sin(t * 9), mood=-1); monitor(1250, F, 860, 1, f'-${n}M', '', RED, t, True); keyb(570, F - 158, t)
+    office(); n = int(lerp(210, 338, eo(seg(t, .1, 1.6)))); desk(560, F, 420); person(330, F, 590, 'stand', look='boss', to='cheer', u=.45 + .3 * math.sin(t * 9), mood=-1); monitor(1250, F, 860, 1, f'-${n}M', '', RED, t, True); keyb(570, F - 158, t)
 def keyb(x, y, t):
     if P.glow: return
     frect(x - 120, y - 34, 240, 36, 6, (.80, .83, .88), 1); [frect(x - 110 + 32 * i, y - 28 + 13 * r, 26, 9, 3, RED if (i, r) == (4, 0) and t % .6 < .4 else (.40, .44, .52), 1) for i in range(7) for r in range(2)]

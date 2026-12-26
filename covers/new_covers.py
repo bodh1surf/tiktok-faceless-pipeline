@@ -30,6 +30,11 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (93, "m82-quiet-kid-signs-checks", "m82.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NOBODY LAUGHED LAST", ["THE CHECKS."], "THE QUIET KID NOW SIGNS THEM"),
  (94, "m83-ray-carried-one-photo", "m83.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NOT OF HIS KIDS", ["1 PHOTO."], "THE BACK SAID ONE WORD"),
  (95, "m90-buffett-after-fifty", "m90.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE BOUGHT HIS FIRST AT 11", ["99.6%."], "OF IT CAME AFTER AGE 50"),
+ (111, "m119-eddie-the-eagle", "m119.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE FINISHED LAST TWICE", ["LAST."], "THEN THEY CHANGED THE RULES"),
+ (112, "m121-slowest-swimmer-won", "m121.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SLOWEST IN OLYMPIC HISTORY", ["HE WON."], "HE SWAM THE RACE ALONE"),
+ (113, "m123-fake-captain", "m123.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE UNIFORM WAS SECONDHAND", ["FAKE."], "HE ARRESTED A REAL MAYOR"),
+ (114, "m125-sold-the-eiffel-tower", "m125.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A CON MAN IN PARIS", ["FOR SALE."], "HE SOLD IT, THEN TRIED AGAIN"),
+ (115, "m127-shipped-himself-home", "m127.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "TOO BROKE FOR A TICKET", ["IN A BOX."], "LONDON TO AUSTRALIA"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

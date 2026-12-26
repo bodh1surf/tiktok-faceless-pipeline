@@ -89,16 +89,21 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 100 | m99 | Grandpa fished forty years and caught nothing | Sat 9 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/100-m99-fished-forty-years/POST.md` |
 | 101 | m101 | She traded her dad's sandwich every day | Sun 10 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/101-m101-traded-dads-sandwich/POST.md` |
 | 102 | m103 | He drove his city bus to Florida | Sun 10 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | IN REVIEW | `ready/102-m103-city-bus-to-florida/POST.md` |
-| 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/103-m97-fine-doubled-lateness/POST.md` |
-| 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/104-m105-janitor-graduated/POST.md` |
+| 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/103-m97-fine-doubled-lateness/POST.md` |
+| 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/104-m105-janitor-graduated/POST.md` |
 | 105 | m107 | A wrong number wished her happy birthday for eleven years | Tue 12 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/105-m107-eleven-birthdays/POST.md` |
 | 93 | m82 | The quiet kid now signs the checks | Thu 7 Jan 2027 23:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/093-m82-quiet-kid-signs-checks/POST.md` |
 | 94 | m83 | Ray carried one photo | Wed 6 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/094-m83-ray-carried-one-photo/POST.md` |
 | 95 | m90 | Buffett made ninety-nine percent after fifty | Wed 6 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/095-m90-buffett-after-fifty/POST.md` |
-| 106 | m109 | He gave away eight billion dollars secretly | Tue 12 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/106-m109-secret-eight-billion/POST.md` |
-| 110 | m117 | A NASA engineer invented the Super Soaker | Wed 13 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | IN REVIEW | `ready/110-m117-nasa-super-soaker/POST.md` |
-| 108 | m113 | She waited sixty years to go to space | Wed 13 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/108-m113-sixty-years-to-space/POST.md` |
-| 109 | m115 | A ranger was struck by lightning seven times | Thu 14 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/109-m115-struck-seven-times/POST.md` |
-| 107 | m111 | He fought a war for 29 years after it ended | Thu 14 Jan 2027 20:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/107-m111-war-after-the-war/POST.md` |
+| 106 | m109 | He gave away eight billion dollars secretly | Tue 12 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/106-m109-secret-eight-billion/POST.md` |
+| 110 | m117 | A NASA engineer invented the Super Soaker | Wed 13 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/110-m117-nasa-super-soaker/POST.md` |
+| 108 | m113 | She waited sixty years to go to space | Fri 15 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/108-m113-sixty-years-to-space/POST.md` |
+| 109 | m115 | A ranger was struck by lightning seven times | Thu 14 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/109-m115-struck-seven-times/POST.md` |
+| 107 | m111 | He fought a war for 29 years after it ended | Sat 16 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/107-m111-war-after-the-war/POST.md` |
+| 111 | m119 | Last place made him a hero | Sun 17 Jan 2027 17:00 | two faced - purc (-12 dB) | IN REVIEW | `ready/111-m119-eddie-the-eagle/POST.md` |
+| 112 | m121 | The slowest Olympic swimmer won | Mon 18 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | IN REVIEW | `ready/112-m121-slowest-swimmer-won/POST.md` |
+| 113 | m123 | A fake captain arrested a mayor | Tue 19 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/113-m123-fake-captain/POST.md` |
+| 114 | m125 | A con man sold the Eiffel Tower | Wed 20 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/114-m125-sold-the-eiffel-tower/POST.md` |
+| 115 | m127 | He shipped himself home in a box | Thu 21 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/115-m127-shipped-himself-home/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

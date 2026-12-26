@@ -1,5 +1,5 @@
 # POST m78: This mom kept one receipt  (NO. 85)
-Status: **READY** (re-made 25 Dec, APPROVED 9) (re-made 25 Dec, do not upload the older file)  ·  Target slot: **Wed 30 Dec 2026 20:00 UK**  ·  NEW LOOK (bold + people), 16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)** (re-made 25 Dec, APPROVED 9) (re-made 25 Dec, do not upload the older file)  ·  Target slot: **Wed 30 Dec 2026 20:00 UK**  ·  NEW LOOK (bold + people), 16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m78-mom-kept-the-receipt.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m78-mom-kept-the-receipt.mp4`) |

@@ -75,8 +75,8 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 84 | bt04 | Twelve said no | Tue 29 Dec 2026 20:00 UK | Les (Instrumental Slowed) - aurelia & dopuu | SCHEDULED (AI off) | `ready/084-bt04-twelve-said-no/POST.md` |
 
 **Bolder test (rows 79-84), Studio notes 24 Dec:** all six scheduled 20:00 UK, AI off, Everyone. bt03 (26 Dec) and bt06 (28 Dec) are two days apart; bt05 and bt06 are the only vertical ones. bt01 (24 Dec) shared 20:00 with an older post, so it was deleted and redone at 23:00 UK (content check passed, last 35 s played with voice and music) (Studio cannot edit scheduled posts). Content check showed "Something went wrong. Try again later. Retry" on bt01 and bt03 after the editor save; bt05 showed "No issues found".
-| 85 | m78 | This mom kept one receipt | Wed 30 Dec 2026 20:00 | Solas - Jamie Duffy (-12 dB) | READY (re-made, APPROVED 9) | `ready/085-m78-mom-kept-the-receipt/POST.md` |
-| 86 | m79 | Your friend never pays | Thu 7 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY (re-made, APPROVED 9) | `ready/086-m79-friend-never-pays/POST.md` |
-| 87 | m80 | Your TV costs twenty-seven work weeks | Thu 31 Dec 2026 20:00 | Time - Hans Zimmer (-12 dB) | READY (re-made, APPROVED 9) | `ready/087-m80-tv-27-work-weeks/POST.md` |
+| 85 | m78 | This mom kept one receipt | Wed 30 Dec 2026 20:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off, re-made, APPROVED 9) | `ready/085-m78-mom-kept-the-receipt/POST.md` |
+| 86 | m79 | Your friend never pays | Thu 7 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | SCHEDULED (AI off, re-made, APPROVED 9) | `ready/086-m79-friend-never-pays/POST.md` |
+| 87 | m80 | Your TV costs twenty-seven work weeks | Thu 31 Dec 2026 20:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off, re-made, APPROVED 9) | `ready/087-m80-tv-27-work-weeks/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

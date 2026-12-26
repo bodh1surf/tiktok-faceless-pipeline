@@ -36,7 +36,7 @@ def s6(t):
     bareroom(); k, a = Q.pop(t, 6, 'bug'); stage_glow(CX, 760, 560, GOLD, .5 * a); person(220, F, 520, 'stand', 'you', to='point', u=.7)
     frect(CX - 230, 560, 460 * k, 340 * k, 14, (.93, .90, .80), a); fly(CX + 10, 730, 150 * k, a)
 def cover(F, T):
-    bareroom(); stage_glow(CX, F - 500, 520, GOLD, .4); urinal(CX, F - 160, 560, 1); person(220, F, 600, 'stand', 'you', to='point', u=.8)
+    bareroom(); stage_glow(CX, F - 500, 520, GOLD, .4); urinal(CX + 40, F - 100, 300, 1); person(220, F, 600, 'stand', 'you', to='point', u=.8)
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

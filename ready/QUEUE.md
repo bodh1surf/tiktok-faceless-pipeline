@@ -128,26 +128,26 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 137 | m151 | The Ironman ran out of age groups for this nun | Fri 5 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/137-m151-iron-nun/POST.md` |
 | 139 | m155 | Forty-five thousand dollars for two melons | Sun 7 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/139-m155-two-melons/POST.md` |
 | 150 | m177 | A cash prize made people slower | Fri 12 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/150-m177-candle-problem/POST.md` |
-| 141 | m159 | He traded a paperclip for a house | Tue 9 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/141-m159-paperclip-to-house/POST.md` |
+| 141 | m159 | He traded a paperclip for a house | Tue 9 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/141-m159-paperclip-to-house/POST.md` |
 | 142 | m161 | A doctor drank a cup of bacteria on purpose | Sat 6 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/142-m161-drank-the-bacteria/POST.md` |
 | 143 | m163 | One man planted a forest bigger than Central Park | Sat 13 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/143-m163-one-man-forest/POST.md` |
 | 144 | m165 | Forty-two balloons and a lawn chair | Thu 11 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/144-m165-lawn-chair-larry/POST.md` |
-| 145 | m167 | 800 strangers guessed the weight of an ox | Thu 4 Feb 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | IN REVIEW | `ready/145-m167-ox-and-the-crowd/POST.md` |
+| 145 | m167 | 800 strangers guessed the weight of an ox | Thu 4 Feb 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/145-m167-ox-and-the-crowd/POST.md` |
 | 146 | m169 | People paid more for a box they built | Mon 8 Feb 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/146-m169-box-you-built/POST.md` |
 | 147 | m171 | This fish cost three million dollars | Sun 14 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/147-m171-three-million-tuna/POST.md` |
 | 148 | m173 | A ninety dollar watermelon you can't eat | Wed 17 Feb 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/148-m173-square-watermelon/POST.md` |
 | 149 | m175 | He wrote forty books. Publishers said no. | Wed 10 Feb 2027 17:00 | Memory Reboot - VØJ & Narvent (-12 dB) | READY | `ready/149-m175-book-forty-one/POST.md` |
 | 127 | m102 | One word added seven miles an hour | Mon 18 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/127-m102-smashed-vs-hit/POST.md` |
 | 128 | m104 | Any reason worked. Even a pointless one | Wed 20 Jan 2027 20:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/128-m104-copier-because/POST.md` |
-| 161 | m179 | Norway knighted a penguin | Tue 16 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/161-m179-penguin-knight/POST.md` |
+| 161 | m179 | Norway knighted a penguin | Tue 16 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/161-m179-penguin-knight/POST.md` |
 | 162 | m181 | A dog walk gave us Velcro | Thu 18 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/162-m181-dog-walk-velcro/POST.md` |
-| 163 | m183 | One typo cost three hundred million dollars | Sat 20 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/163-m183-one-typo/POST.md` |
-| 164 | m185 | Two girls fooled the man who wrote Sherlock Holmes | Mon 22 Feb 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | IN REVIEW | `ready/164-m185-fairy-photos/POST.md` |
-| 165 | m187 | Twenty-eight thousand bath toys fell into the ocean | Wed 24 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/165-m187-bath-toys-at-sea/POST.md` |
-| 166 | m189 | Six jams sold better than twenty-four | Mon 15 Feb 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | IN REVIEW | `ready/166-m189-six-jams/POST.md` |
-| 167 | m191 | Most people lied within ten minutes | Fri 19 Feb 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | IN REVIEW | `ready/167-m191-lied-in-ten-minutes/POST.md` |
+| 163 | m183 | One typo cost three hundred million dollars | Sat 20 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/163-m183-one-typo/POST.md` |
+| 164 | m185 | Two girls fooled the man who wrote Sherlock Holmes | Mon 22 Feb 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/164-m185-fairy-photos/POST.md` |
+| 165 | m187 | Twenty-eight thousand bath toys fell into the ocean | Wed 24 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/165-m187-bath-toys-at-sea/POST.md` |
+| 166 | m189 | Six jams sold better than twenty-four | Mon 15 Feb 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/166-m189-six-jams/POST.md` |
+| 167 | m191 | Most people lied within ten minutes | Fri 19 Feb 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/167-m191-lied-in-ten-minutes/POST.md` |
 | 168 | m193 | A one-cent stamp sold for nine million dollars | Sun 21 Feb 2027 17:00 | Memory Reboot - VØJ & Narvent (-12 dB) | IN REVIEW | `ready/168-m193-one-cent-stamp/POST.md` |
 | 169 | m195 | Four words sold the diamond ring | Thu 25 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | IN REVIEW | `ready/169-m195-four-words-diamond/POST.md` |
-| 170 | m197 | She made her first app in her eighties | Tue 23 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | IN REVIEW | `ready/170-m197-first-app-at-eighty/POST.md` |
+| 170 | m197 | She made her first app in her eighties | Tue 23 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/170-m197-first-app-at-eighty/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

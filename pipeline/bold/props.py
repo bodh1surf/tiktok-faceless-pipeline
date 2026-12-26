@@ -800,14 +800,17 @@ def bagbottle(x, y, h, a=1.0, rot=0.0):
     """a bottle in a brown paper bag, base at x, y."""
     if a <= .01 or P.glow: return
     c = P.c; c.save(); c.translate(x, y); c.rotate(rot); frect(-h * .055, -h, h * .11, h * .36, 6, (.24, .44, .30), a); frect(-h * .07, -h * 1.01, h * .14, h * .06, 4, (.86, .72, .34), a); w = h * .19; c.new_path(); c.move_to(-w, 0); c.line_to(-w * 1.05, -h * .66); [c.line_to(-w * 1.05 + 2.1 * w * i / 6, -h * (.66 + (.05 if i % 2 else 0))) for i in range(1, 7)]; c.line_to(w, 0); c.close_path(); rgba((.70, .54, .36), a); c.fill(); [ln(-w * .5 + w * .5 * i, -h * .55, -w * .4 + w * .45 * i, -h * .1, (.56, .42, .27), a, h * .012) for i in range(3)]; c.restore()
+def puff(x, y, r, col=(.78, .80, .82), a=1.0):
+    """soft round cloud, no hard edge."""
+    c = P.c; g = cairo.RadialGradient(x, y, 0, x, y, r); g.add_color_stop_rgba(0, *col, a); g.add_color_stop_rgba(.5, *col, a * .6); g.add_color_stop_rgba(1, *col, 0); c.set_source(g); c.new_path(); c.arc(x, y, r, 0, 7); c.fill()
 def smoke(x, y, t, k=1.0, dx=-520, dy=160, n=26, s=1.0):
     """smoke pouring from x, y and spreading by dx, dy; k 0-1 = how much."""
     if k <= .01 or P.glow: return
-    for i in range(n): r = random.Random(i); q = (t * .16 + r.random()) % 1; circle(x + dx * q + 70 * math.sin(t + i) * q, y + dy * q * r.uniform(-.6, 1.2) + 16 * math.sin(t * 2 + i), s * (34 + 150 * q), (.74, .76, .78), k * .20 * math.sin(math.pi * min(1, q * 1.15 + .12)))
+    for i in range(n): r = random.Random(i); q = (t * .16 + r.random()) % 1; puff(x + dx * q + 70 * math.sin(t + i) * q, y + dy * q * r.uniform(-.6, 1.2) + 16 * math.sin(t * 2 + i), s * (50 + 200 * q), (.78, .80, .82), k * .42 * math.sin(math.pi * min(1, q * 1.15 + .12)))
 def haze(t, k):
     """the whole room full of smoke, k 0-1."""
     if k <= .01 or P.glow: return
-    for i in range(20): r = random.Random(i + 50); circle((r.random() * (W + 500) + t * (20 + 30 * r.random())) % (W + 500) - 250, lerp(TOP + 40, FLOOR - 40, r.random()) + 20 * math.sin(t + i), 190 + 90 * r.random(), (.74, .76, .78), k * .13)
+    for i in range(20): r = random.Random(i + 50); puff((r.random() * (W + 500) + t * (20 + 30 * r.random())) % (W + 500) - 250, lerp(TOP + 40, FLOOR - 40, r.random()) + 20 * math.sin(t + i), 260 + 160 * r.random(), (.74, .77, .78), k * .30)
 def kettle(x, y, w, a=1.0, t=0.0):
     """whistling kettle standing on y."""
     if a <= .01 or P.glow: return

@@ -1,0 +1,79 @@
+{
+ "id": "m221",
+ "title": "Thirty-three miners vanished underground for seventeen days",
+ "series": "It Really Happened",
+ "part": 32,
+ "series_tag": "IT REALLY HAPPENED 32",
+ "hooks": [
+  "Thirty-three miners vanished underground for seventeen days.",
+  "A note on a drill bit said they were alive.",
+  "Thirty-three miners were trapped for sixty-nine days.",
+  "The note taped to a drill bit.",
+  "The foreman was the last one out.",
+  "Seventeen days passed before anyone knew.",
+  "A capsule called Phoenix pulled them up.",
+  "All thirty-three miners came out alive.",
+  "They were trapped more than two thousand feet down.",
+  "A drill came back with a note."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Thirty-three miners vanished underground for seventeen days. Comment what you'd write in the note. #itreallyhappened #truestory #chile #rescue #fyp",
+ "facts": "Copiapó mining accident, Chile (2010): 33 miners trapped by a collapse about 700 m (more than 2,000 ft) down; 17 days before contact was made via a note taped to a drill bit reading 'Estamos bien en el refugio los 33' (Wikipedia); rescued through a narrow shaft in the Phoenix capsule (Fénix 2); trapped 69 days; all 33 came out alive; shift foreman Luis Urzúa was last out (NPR). Sources: https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident ; https://www.npr.org/2010/10/13/130525146/rescuers-pull-last-trapped-chilean-miner-to-surface . Say 'more than two thousand feet'. Chile.",
+ "lines": [
+  {
+   "text": "Thirty-three miners vanished underground for seventeen days.",
+   "caps": "THIRTY-THREE|MINERS VANISHED|*UNDERGROUND* FOR|SEVENTEEN DAYS.",
+   "gap": 0.3,
+   "picture": "frame 0: a dark mine tunnel with thirty-three tiny helmets and cyan YOU holding a lamp, giant 17, ? ring; pop 0.4 s helmets, 1.2 s ring"
+  },
+  {
+   "text": "A collapse had trapped them more than two thousand feet down.",
+   "caps": "A *COLLAPSE* HAD|TRAPPED THEM MORE|THAN TWO THOUSAND|FEET DOWN.",
+   "gap": 0.3,
+   "picture": "a collapsed tunnel with a depth gauge"
+  },
+  {
+   "text": "Nobody above knew whether anyone had survived.",
+   "caps": "NOBODY ABOVE KNEW|WHETHER ANYONE HAD|*SURVIVED*.",
+   "gap": 0.3,
+   "picture": "rescuers on the surface looking at a drill rig"
+  },
+  {
+   "text": "Then a drill came back up with a note taped to it.",
+   "caps": "THEN A DRILL CAME|BACK UP WITH A|*NOTE* TAPED TO IT.",
+   "gap": 0.3,
+   "picture": "a drill bit with a paper note taped on"
+  },
+  {
+   "text": "The note said they were all alive, all thirty-three.",
+   "caps": "THE NOTE SAID THEY|WERE ALL *ALIVE*,|ALL THIRTY-THREE.",
+   "gap": 0.3,
+   "picture": "the note reading ESTAMOS BIEN, 33 tally marks"
+  },
+  {
+   "text": "A narrow capsule called Phoenix pulled them up one at a time.",
+   "caps": "A NARROW CAPSULE|CALLED *PHOENIX*|PULLED THEM UP ONE|AT A TIME.",
+   "gap": 0.3,
+   "picture": "a thin capsule rising in a shaft"
+  },
+  {
+   "text": "All thirty-three came out alive after sixty-nine days.",
+   "caps": "ALL THIRTY-THREE|CAME OUT ALIVE|AFTER *SIXTY-NINE*|DAYS.",
+   "gap": 0.55,
+   "picture": "thirty-three miners standing in the sun",
+   "punch": true
+  },
+  {
+   "text": "The foreman stayed to the end, and came up last.",
+   "caps": "THE *FOREMAN* STAYED|TO THE END,|AND CAME UP LAST.",
+   "gap": 0.15,
+   "picture": "a foreman in a hard hat stepping out, gold glow"
+  }
+ ]
+}

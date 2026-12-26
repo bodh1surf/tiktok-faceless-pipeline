@@ -1,0 +1,79 @@
+{
+ "id": "m229",
+ "title": "A famous violinist earned thirty-two dollars",
+ "series": "What People Really Do",
+ "part": 27,
+ "series_tag": "WHAT PEOPLE REALLY DO 27",
+ "hooks": [
+  "A famous violinist earned thirty-two dollars.",
+  "Only seven people stopped for a Stradivarius.",
+  "A violin star played in a subway station.",
+  "Joshua Bell played to a thousand people who walked past.",
+  "Only one person recognized him.",
+  "He played six pieces for forty-three minutes.",
+  "A Stradivarius at rush hour earned pocket change.",
+  "Seven stopped. A thousand walked past.",
+  "A reporter tested whether anyone would notice.",
+  "The violinist nobody noticed."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "A famous violinist earned thirty-two dollars. Comment if you'd have stopped. #whatpeoplereallydo #psychology #music #study #fyp",
+ "facts": "Washington Post Magazine experiment (Gene Weingarten, 'Pearls Before Breakfast', Pulitzer for feature writing): violinist Joshua Bell played a 1713 Stradivarius in a Washington Metro station at morning rush hour; played 43 minutes (six pieces, Classic FM); 1,097 people walked past (Classic FM only); seven stopped to listen; about $32 in change from passersby ($32.17; Classic FM total $52.17 includes a $20 note from the one person who recognized him); exactly one person recognized him (NPR). Sources: https://www.npr.org/transcripts/89443778 ; https://www.classicfm.com/artists/joshua-bell/violin-busking-washington-subway/ . Say 'more than a thousand'. US.",
+ "lines": [
+  {
+   "text": "A famous violinist earned thirty-two dollars.",
+   "caps": "A FAMOUS *VIOLINIST*|EARNED THIRTY-TWO|DOLLARS.",
+   "gap": 0.3,
+   "picture": "frame 0: a subway platform at rush hour, a violinist cyan YOU playing with an open violin case with a few coins, a crowd rushing past, giant $32, ? ring; pop 0.4 s case, 1.2 s ring"
+  },
+  {
+   "text": "Joshua Bell played a Stradivarius in a Washington subway station.",
+   "caps": "JOSHUA BELL PLAYED|A *STRADIVARIUS* IN|A WASHINGTON|SUBWAY STATION.",
+   "gap": 0.3,
+   "picture": "an old violin glowing in a subway station"
+  },
+  {
+   "text": "He played six classical pieces for forty-three minutes.",
+   "caps": "HE PLAYED SIX|CLASSICAL PIECES|FOR *FORTY-THREE*|MINUTES.",
+   "gap": 0.3,
+   "picture": "a clock reading 43 MIN, sheet music"
+  },
+  {
+   "text": "More than a thousand people walked past.",
+   "caps": "MORE THAN A|*THOUSAND* PEOPLE|WALKED PAST.",
+   "gap": 0.3,
+   "picture": "a crowd of silhouettes streaming past"
+  },
+  {
+   "text": "Only seven stopped to listen.",
+   "caps": "ONLY *SEVEN* STOPPED|TO LISTEN.",
+   "gap": 0.3,
+   "picture": "seven figures stopping in a crowd of walkers"
+  },
+  {
+   "text": "Exactly one person recognized him, at the very end.",
+   "caps": "EXACTLY ONE PERSON|*RECOGNIZED* HIM,|AT THE VERY END.",
+   "gap": 0.55,
+   "picture": "a lone woman pointing at the violinist",
+   "punch": true
+  },
+  {
+   "text": "A reporter set it up to see who would notice.",
+   "caps": "A *REPORTER* SET IT|UP TO SEE WHO|WOULD NOTICE.",
+   "gap": 0.3,
+   "picture": "a reporter hiding with a notebook"
+  },
+  {
+   "text": "At rush hour, a Stradivarius is just noise.",
+   "caps": "AT RUSH HOUR,|A STRADIVARIUS IS|JUST *NOISE*.",
+   "gap": 0.15,
+   "picture": "a violin with a tiny coin in the case, gold glow"
+  }
+ ]
+}

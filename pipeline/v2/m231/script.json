@@ -1,0 +1,73 @@
+{
+ "id": "m231",
+ "title": "Wallets with more money were returned more often",
+ "series": "What People Really Do",
+ "part": 28,
+ "series_tag": "WHAT PEOPLE REALLY DO 28",
+ "hooks": [
+  "Wallets with more money were returned more often.",
+  "Seventeen thousand lost wallets tested honesty.",
+  "Wallets with money came back more often.",
+  "The more money inside, the more came back.",
+  "People were more honest with more to steal.",
+  "A wallet with ninety-four dollars was returned most.",
+  "Forty countries tested lost wallets.",
+  "Honesty went up when the stakes went up.",
+  "Empty wallets came back less.",
+  "The wallet test that surprised researchers."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Wallets with more money were returned more often. Comment if you'd hand it in. #whatpeoplereallydo #psychology #honesty #study #fyp",
+ "facts": "Cohn, Maréchal, Tannenbaum & Zünd (Science, 2019): 17,303 lost wallets handed in at institutions (banks, hotels, post offices, police stations) in 355 cities across 40 countries; return rates: 40% with no money, 51% with about $13.45, 72% with about $94.15 (in local currency equivalent); more money was returned more often in 38 of 40 countries (ScienceDaily). Sources: https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet ; https://www.sciencedaily.com/releases/2019/06/190620153447.htm . Say 'about'. International.",
+ "lines": [
+  {
+   "text": "Wallets with more money were returned more often.",
+   "caps": "*WALLETS* WITH MORE|MONEY WERE|RETURNED MORE|OFTEN.",
+   "gap": 0.3,
+   "picture": "frame 0: a lost wallet on a hotel reception desk, a receptionist cyan YOU holding it with a puzzled face, giant 72% vs 40%, ? row ring; pop 0.4 s wallet, 1.2 s ring"
+  },
+  {
+   "text": "Researchers handed in seventeen thousand lost wallets to workers in forty countries.",
+   "caps": "RESEARCHERS HANDED|IN *SEVENTEEN*|THOUSAND LOST|WALLETS TO WORKERS|IN FORTY|COUNTRIES.",
+   "gap": 0.3,
+   "picture": "a researcher handing a wallet over a counter, a world map"
+  },
+  {
+   "text": "Some wallets held no money, and some held about thirteen dollars.",
+   "caps": "SOME WALLETS HELD|NO MONEY,|AND SOME HELD|ABOUT *THIRTEEN*|DOLLARS.",
+   "gap": 0.3,
+   "picture": "an empty wallet and a wallet with a few bills"
+  },
+  {
+   "text": "Wallets with no money were returned forty percent of the time.",
+   "caps": "WALLETS WITH NO|MONEY WERE|RETURNED *FORTY*|PERCENT OF THE|TIME.",
+   "gap": 0.3,
+   "picture": "a bar at 40%"
+  },
+  {
+   "text": "With thirteen dollars, fifty-one percent came back.",
+   "caps": "WITH THIRTEEN|DOLLARS,|*FIFTY-ONE* PERCENT|CAME BACK.",
+   "gap": 0.3,
+   "picture": "a bar at 51%"
+  },
+  {
+   "text": "With ninety-four dollars, seventy-two percent came back.",
+   "caps": "WITH NINETY-FOUR|DOLLARS,|*SEVENTY-TWO*|PERCENT CAME BACK.",
+   "gap": 0.55,
+   "picture": "a taller bar at 72%",
+   "punch": true
+  },
+  {
+   "text": "People were more honest when there was more to steal.",
+   "caps": "PEOPLE WERE MORE|*HONEST* WHEN THERE|WAS MORE TO STEAL.",
+   "gap": 0.15,
+   "picture": "a person handing back a thick wallet, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "m227",
+ "title": "He flew the wrong way across the Atlantic",
+ "series": "It Really Happened",
+ "part": 35,
+ "series_tag": "IT REALLY HAPPENED 35",
+ "hooks": [
+  "He flew the wrong way across the Atlantic.",
+  "Where am I? he asked in Dublin.",
+  "He filed a flight plan to California and landed in Ireland.",
+  "Wrong Way Corrigan landed in Dublin.",
+  "He said he got mixed up in the clouds.",
+  "A pilot flew across the ocean by mistake.",
+  "Twenty-eight hours later, he was in Ireland.",
+  "He meant to fly to California.",
+  "Just got in from New York. Where am I?",
+  "The pilot who got lost on purpose."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "He flew the wrong way across the Atlantic. Comment where you've gotten lost. #itreallyhappened #truestory #aviation #funny #fyp",
+ "facts": "Douglas 'Wrong Way' Corrigan: July 1938 filed a flight plan from Floyd Bennett Field, New York, to California; took off, headed east, and about 28 hours later (28 h 13 min, Wikipedia) landed at Dublin, Ireland; said he got mixed up in the clouds / misread his compass; NPS quotes him: 'Just got in from New York. Where am I?'; plane a 1929 Curtiss Robin; pilot's license suspended (14 days per Wikipedia, 5 days per NPS: do not say); ticker-tape parade in New York (NPS). Sources: https://en.wikipedia.org/wiki/Douglas_Corrigan ; https://www.nps.gov/gate/learn/historyculture/douglas-corrigan.htm . Say 'about'. US/Ireland.",
+ "lines": [
+  {
+   "text": "He flew the wrong way across the Atlantic.",
+   "caps": "HE FLEW THE *WRONG*|WAY ACROSS THE|ATLANTIC.",
+   "gap": 0.3,
+   "picture": "frame 0: a small 1929 airplane with a compass in cockpit pointing the wrong way, pilot cyan YOU scratching head, giant ? ring; pop 0.4 s compass, 1.2 s ring"
+  },
+  {
+   "text": "Douglas Corrigan filed a flight plan from New York to California.",
+   "caps": "DOUGLAS CORRIGAN|FILED A FLIGHT|PLAN FROM NEW YORK|TO *CALIFORNIA*.",
+   "gap": 0.3,
+   "picture": "a flight plan paper with an arrow west"
+  },
+  {
+   "text": "He took off, turned east, and flew into the clouds.",
+   "caps": "HE TOOK OFF,|TURNED EAST,|AND FLEW INTO THE|*CLOUDS*.",
+   "gap": 0.3,
+   "picture": "a small plane flying east into clouds"
+  },
+  {
+   "text": "About twenty-eight hours later, he landed in Dublin, Ireland.",
+   "caps": "ABOUT TWENTY-EIGHT|HOURS LATER,|HE LANDED IN|*DUBLIN*, IRELAND.",
+   "gap": 0.3,
+   "picture": "an airfield in Ireland with green fields"
+  },
+  {
+   "text": "He climbed out and asked, where am I?",
+   "caps": "HE CLIMBED OUT AND|ASKED,|*WHERE* AM I?",
+   "gap": 0.3,
+   "picture": "a pilot with a question bubble WHERE AM I"
+  },
+  {
+   "text": "He said he'd gotten mixed up in the clouds.",
+   "caps": "HE SAID HE'D|GOTTEN *MIXED* UP IN|THE CLOUDS.",
+   "gap": 0.55,
+   "picture": "a tangle of clouds and a compass spinning",
+   "punch": true
+  },
+  {
+   "text": "New York gave him a parade anyway.",
+   "caps": "NEW YORK GAVE HIM|A *PARADE* ANYWAY.",
+   "gap": 0.15,
+   "picture": "a ticker tape parade with confetti, gold glow"
+  }
+ ]
+}

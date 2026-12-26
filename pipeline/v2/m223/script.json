@@ -1,0 +1,79 @@
+{
+ "id": "m223",
+ "title": "One missing word turned a commandment around",
+ "series": "It Really Happened",
+ "part": 33,
+ "series_tag": "IT REALLY HAPPENED 33",
+ "hooks": [
+  "One missing word turned a commandment around.",
+  "The Bible that said thou shalt commit adultery.",
+  "A printer left out one word, not.",
+  "The Wicked Bible had one tiny mistake.",
+  "One word changed a commandment.",
+  "A single missing not got a printer fined.",
+  "The most famous typo in a Bible.",
+  "A printer skipped three letters.",
+  "Proofread everything. A Bible taught us.",
+  "The Bible with a missing not."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "One missing word turned a commandment around. Comment your worst proofreading miss. #itreallyhappened #truestory #history #funny #fyp",
+ "facts": "The Wicked Bible (1631, London): the printed text omitted 'not' from Exodus 20:14, so it read 'Thou shalt commit adultery'; printed by Robert Barker (and assigns); Barker was fined; most copies were corrected or destroyed; a few survive in museums (Museum of the Bible holds one). Sources: https://en.wikipedia.org/wiki/Wicked_Bible ; https://collections.museumofthebible.org/artifacts/6196-the-wicked-bible . Fine amount (£300) and copy count (25) are Wikipedia only; do not say them. England.",
+ "lines": [
+  {
+   "text": "One missing word turned a commandment around.",
+   "caps": "ONE MISSING *WORD*|TURNED A|COMMANDMENT|AROUND.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant printed Bible page with the word NOT crossed out and fading, a printer cyan YOU in a leather apron with a tiny pen, ? ring; pop 0.4 s page, 1.2 s ring"
+  },
+  {
+   "text": "A London printer produced a new Bible edition.",
+   "caps": "A LONDON *PRINTER*|PRODUCED A NEW|BIBLE EDITION.",
+   "gap": 0.3,
+   "picture": "an old printing press and a stack of Bibles"
+  },
+  {
+   "text": "In one commandment, he left out a single word: not.",
+   "caps": "IN ONE|COMMANDMENT,|HE LEFT OUT A|SINGLE WORD: *NOT*.",
+   "gap": 0.3,
+   "picture": "a typeset line with a gap where NOT should be"
+  },
+  {
+   "text": "So it said, thou shalt commit adultery.",
+   "caps": "SO IT SAID,|THOU SHALT *COMMIT*|ADULTERY.",
+   "gap": 0.3,
+   "picture": "the line with an X over it"
+  },
+  {
+   "text": "The printer was Robert Barker, and his name is on it.",
+   "caps": "THE PRINTER WAS|ROBERT *BARKER*,|AND HIS NAME IS ON|IT.",
+   "gap": 0.3,
+   "picture": "a title page with a printer's mark"
+  },
+  {
+   "text": "Most copies were destroyed, and the printer was fined.",
+   "caps": "MOST COPIES WERE|DESTROYED,|AND THE PRINTER|WAS *FINED*.",
+   "gap": 0.55,
+   "picture": "copies in a bonfire, a stamp FINED",
+   "punch": true
+  },
+  {
+   "text": "A few survived in museums.",
+   "caps": "A FEW SURVIVED IN|*MUSEUMS*.",
+   "gap": 0.3,
+   "picture": "a Bible under glass in a museum"
+  },
+  {
+   "text": "That's why you proofread.",
+   "caps": "THAT'S WHY YOU|*PROOFREAD*.",
+   "gap": 0.15,
+   "picture": "a red pen circling a typo, gold glow"
+  }
+ ]
+}

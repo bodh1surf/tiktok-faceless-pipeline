@@ -26,7 +26,7 @@ def s4(t):      # into the ice
 def s5(t):      # fading to white
     icebay(); u = eio(seg(t, S(5) + .2, Q(5, 'white') + .3)); [bathtoy(x, F - 10 + 8 * math.sin(t * 3 + i), 330, k, 1, t + i, white=u if k == 'duck' else 0) for i, (x, k) in enumerate(((760, 'duck'), (1160, 'turtle'), (1560, 'frog')))]; person(330, F, 580, 'stand', look='hiker', to='think', u=.4 + .2 * math.sin(t * 5), mood=0); sparkles(t, 18, WHITE, .7)
 def s6(t):      # the reward
-    icebay(); g = Q.u(t, 6, 'hundred', .3, .1); person(420, F, 580, 'stand', look='friend', to='carry', u=.85 + .1 * math.sin(t * 6), mood=1); bathtoy(660, 500 + 10 * math.sin(t * 4), 220, 'duck', 1, t, white=.9); text('$100', 1240, 460, 380 * max(.01, g), ACC, g, outline=20); [note(1000 + 220 * i, 680 + 12 * math.sin(t * 4 + i), 190, g, .15 * math.sin(t * 3 + i), '$') for i in range(3)]
+    icebay(); g = Q.u(t, 6, 'hundred', .3, .1); person(420, F, 580, 'stand', look='friend', to='carry', u=.85 + .1 * math.sin(t * 6), mood=1); bathtoy(660, 500 + 10 * math.sin(t * 4), 220, 'duck', 1, t, white=.9); text('$100', 1240, 460, 380 * max(.01, g), ACC, g, outline=20); sparkles(t, 18, GOLD, .7)
 def s7(t):      # yours
     beach(); g = Q.u(t, 7, 'up', .3, .15); person(560, F, 600, 'stand', kind='you', to='point', u=.4 + .15 * math.sin(t * 4)); [bathtoy(lerp(2100, x, eo(seg(t, S(7) - .2 + .15 * i, S(7) + 1.0 + .15 * i))), F - 6 + 8 * math.sin(t * 3 + i), 250, k, 1, t + i, -1) for i, (x, k) in enumerate(((960, 'duck'), (1290, 'frog'), (1620, 'beaver')))]
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]

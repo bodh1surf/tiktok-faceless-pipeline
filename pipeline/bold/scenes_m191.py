@@ -15,10 +15,10 @@ def s0(t):      # chat, and noses growing
 def s1(t):      # hidden camera
     office(); g = Q.u(t, 1, 'camera', .4, .2); pair(t); plant(1640, F, 330, 1, 1); plant(250, F, 300, 1, 1); cctv(1610, 440, 260 * max(.02, g), g, t, -1); [path(P.c, [(1480, 440), (420, 330), (420, 700)], RED, .10 * g)] if not P.glow else None
 def s2(t):      # marking lies
-    office(); g = Q.u(t, 2, 'lie', .3, .1); tv(1180, F, 820, 1, 0); shot(1180, F - 340, t); person(420, F, 590, 'stand', look='student', to='point', u=.5 + .2 * math.sin(t * 6), mood=0); [flag(960 + 150 * i, 300, max(0, Q.u(t, 2, w, .2, .1)), t + i) for i, w in enumerate(('marked', 'every', 'lie'))]
+    office(); g = Q.u(t, 2, 'lie', .3, .1); tv(1050, F, 680, 1, 0); shot(1050, F - 335, t); person(420, F, 590, 'stand', look='student', to='point', u=.5 + .2 * math.sin(t * 6), mood=0); [flag(1440 + 130 * i, 430, max(0, Q.u(t, 2, w, .2, .1)), t + i) for i, w in enumerate(('marked', 'every', 'lie'))]
 def shot(x, y, t):
     if P.glow: return
-    frect(x - 330, y - 160, 660, 340, 8, (.16, .20, .28), 1); [person(x + dx, y + 178, 290, 'stand', look=l, face=f, to='talk', u=.4 + .3 * math.sin(t * 6 + dx), mood=1) for dx, l, f in ((-150, 'student', 1), (150, 'cook', -1))]
+    frect(x - 268, y - 140, 536, 282, 8, (.16, .20, .28), 1); [person(x + dx, y + 140, 235, 'stand', look=l, face=f, to='talk', u=.4 + .3 * math.sin(t * 6 + dx), mood=1) for dx, l, f in ((-150, 'student', 1), (150, 'cook', -1))]
 def flag(x, y, k, t):
     if P.glow or k <= 0: return
     ln(x, y + 90, x, y - 60, (.86, .88, .92), 1, 8); path(P.c, [(x, y - 60), (x + 100 * k, y - 34 + 6 * math.sin(t * 6)), (x, y - 6)], RED, 1)

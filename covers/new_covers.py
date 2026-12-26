@@ -69,6 +69,16 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (148, "m173-square-watermelon", "m173.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NINETY DOLLARS", ["DON'T EAT IT."], "IT WAS PICKED TOO EARLY"),
  (149, "m175-book-forty-one", "m175.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "FORTY BOOKS, ALL REFUSED", ["BOOK 41."], "HE WAS NINETY-SIX"),
  (150, "m177-candle-problem", "m177.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE PRIZE BACKFIRED", ["SLOWER."], "CAN YOU FIX IT TO A WALL?"),
+ (161, "m179-penguin-knight", "m179.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "NORWAY KNIGHTED HIM", ["SIR PENGUIN."], "HE IS A MAJOR GENERAL NOW"),
+ (162, "m181-dog-walk-velcro", "m181.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A DOG, A WALK, SOME BURRS", ["VELCRO."], "HE LOOKED CLOSER"),
+ (163, "m183-one-typo", "m183.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE TYPO IN TOKYO", ["$338 MILLION."], "GONE IN TEN MINUTES"),
+ (164, "m185-fairy-photos", "m185.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE GIRLS WERE 16 AND 9", ["ALL PAPER."], "CONAN DOYLE BELIEVED IT"),
+ (165, "m187-bath-toys-at-sea", "m187.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "LOST IN THE OCEAN", ["28,800."], "THEY WASHED UP IN ALASKA"),
+ (166, "m189-six-jams", "m189.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "24 JAMS LOST TO", ["6 JAMS."], "ONE SHOP, TWO TABLES"),
+ (167, "m191-lied-in-ten-minutes", "m191.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A TEN MINUTE CHAT", ["60% LIED."], "THE CAMERA WAS HIDDEN"),
+ (168, "m193-one-cent-stamp", "m193.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THIS STAMP COST 1 CENT", ["$9.5 MILLION."], "A BOY SOLD IT FOR SHILLINGS"),
+ (169, "m195-four-words-diamond", "m195.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE WROTE THEM AT NIGHT", ["4 WORDS."], "THEY SOLD THE DIAMOND RING"),
+ (170, "m197-first-app-at-eighty", "m197.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HER VERY FIRST APP", ["AT 80+."], "SO SENIORS COULD WIN"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

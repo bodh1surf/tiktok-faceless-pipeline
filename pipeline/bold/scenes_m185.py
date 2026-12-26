@@ -21,7 +21,7 @@ def mag(x, y, w, t):
 def s5(t):      # too embarrassed
     livingroom(); g = Q.u(t, 5, 'embarrassed', .3, .1); person(620, F, 570, 'stand', look='elsie', to='slump', u=.3 + .25 * math.sin(t * 5), mood=-1); person(930, F, 460, 'stand', look='frances', face=-1, to='slump', u=.3 + .25 * math.sin(t * 5 + 1), mood=-1); newspaper(1430, 480, 400, 1, 'FAIRIES!', .05 * math.sin(t * 3)); sparkles(t, 18, GOLD, .7)
 def s6(t):      # sixty years
-    livingroom(); u = eio(seg(t, S(6) + .1, Q(6, 'years') + .1)); old = u > .5; person(430, F, 560, 'stand', look='gran' if old else 'elsie', to='refuse', u=.4 + .2 * math.sin(t * 5), mood=0); person(720, F, 540 if old else 440, 'stand', look='granny' if old else 'frances', face=-1, to='refuse', u=.4 + .2 * math.sin(t * 5 + 1), mood=0); cal_stack(1330, 480, 400, 6, 1, 'YEARS', f'{int(lerp(44, 63, u))}')
+    livingroom(); u = eio(seg(t, S(6) + .1, Q(6, 'years') + .1)); old = u > .5; person(430, F, 560, 'stand', look='gran' if old else 'elsie', to='refuse', u=.4 + .2 * math.sin(t * 5), mood=0); person(720, F, 540 if old else 440, 'stand', look='granny' if old else 'frances', face=-1, to='refuse', u=.4 + .2 * math.sin(t * 5 + 1), mood=0); cal_stack(1330, 520, 300, 6, 1, 'YEARS', f'{int(lerp(44, 60, u))}')
 def s7(t):      # the last one was real
     glade(); g = Q.u(t, 7, 'real', .3, .15); person(480, F, 560, 'stand', look='granny', to='cheer' if g > 0 else 'point', u=.5 + .2 * math.sin(t * 6), mood=1); fairyphoto(1010, 480, 440, 1, .03 * math.sin(t * 3), t); stage_glow(1500, 480, 260, GOLD, .8 * g); fairy(1500, 620 - 50 * math.sin(t * 2.2), 300, max(.001, g), t)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]

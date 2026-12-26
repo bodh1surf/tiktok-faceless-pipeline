@@ -8,12 +8,16 @@ Q = Cue(); init = Q.init; S = Q.S
 def guards(xs, t, to='stand', h=560): [person(x, F, h, 'stand', look='kingsguard', face=1 if x < 960 else -1, to=None if to == 'stand' else to, u=.45 + .15 * math.sin(t * 6), mood=0) for x in xs]
 def s0(t):      # a sword over a penguin
     zoo(); d = .35 * abs(math.sin(t * 2.6)); stage_glow(1040, 520, 340, GOLD, .5); person(560, F, 600, 'stand', look='kingsguard', to='carry', u=.9, mood=0); sword(735, 400 - 60 * d, 400, 1, .02 + .3 * (.35 - d)); penguin(1090, F, 330, 1, t, sash=True); guards((1500, 1690), t)
+    sparkles(t, 18, GOLD, .7)
 def s1(t):      # mascot, lance corporal
     zoo(); g = Q.u(t, 1, 'mascot', .3, .1); c_ = Q.u(t, 1, 'lance', .3, .1); penguin(960, F, 400, 1, t, flap=.4 * abs(math.sin(t * 5)) * g); guards((380, 560), t, 'cheer' if g > 0 else 'stand'); chevrons(1480, 480, 280 * max(.02, c_), 1, c_)
+    sparkles(t, 18, GOLD, .7)
 def s2(t):      # promoted again
     zoo(); g = Q.u(t, 2, 'promoted', .3, .1); penguin(1000, F, 420, 1, t, flap=.6 * abs(math.sin(t * 6)) * g); person(480, F, 590, 'stand', look='kingsguard', to='point', u=.6 + .2 * math.sin(t * 6), mood=1); chevrons(1480, 470, 280, 1 if g < .5 else 2); ring(1480, 470, 200, t, Q(2, 'promoted'), .8, GOLD)
+    sparkles(t, 18, GOLD, .7)
 def s3(t):      # corporal, sergeant, colonel
-    zoo(); [(chevrons(x, 400, 230 * max(.02, k), n, k, c_), penguin(x, F, h, max(.001, k), t + i, sash=c_)) for i, (x, w, n, h, c_) in enumerate(((420, 'corporal', 2, 180, False), (960, 'sergeant', 3, 200, False), (1500, 'colonel', 0, 220, True))) for k in (Q.u(t, 3, w, .25, .1),)]
+    zoo(); [(chevrons(x, 350, 190 * max(.02, k), n, k, c_), penguin(x, F, h, max(.001, k), t + i, sash=c_)) for i, (x, w, n, h, c_) in enumerate(((420, 'corporal', 2, 270, False), (960, 'sergeant', 3, 290, False), (1500, 'colonel', 0, 310, True))) for k in (Q.u(t, 3, w, .25, .1),)]
+    sparkles(t, 18, GOLD, .7)
 def s4(t):      # guards in line
     zoo(); g = Q.u(t, 4, 'king', .3, .1); guards([170 + 130 * i for i in range(6)], t, 'stand', 540); guards([1230 + 130 * i for i in range(5)], t, 'stand', 540); stage_glow(1035, 560, 260, GOLD, .8 * g); penguin(1035, F, 300, 1, t); crown_(1035, 330 + 8 * math.sin(t * 4), 190 * max(.02, eb(g))) if g > 0 else None
 def crown_(x, y, w):

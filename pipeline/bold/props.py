@@ -1064,7 +1064,7 @@ def sword(x, y, l, a=1.0, rot=0.0):
     with on_(x, y, rot, l) as c: path(c, [(.10, -.035), (.92, -.022), (1.0, 0), (.92, .022), (.10, .035)], (.86, .90, .95), a); path(c, [(.12, 0), (.90, 0)], (.60, .66, .74), a, .010); path(c, [(.10, -.12), (.10, .12)], GOLD, a, .045); path(c, [(-.10, 0), (.09, 0)], (.36, .20, .14), a, .055); shape_e(-.13, 0, .035, .035, GOLD, a)
 def burr(x, y, r, a=1.0, rot=0.0, zoom=False):
     """burdock burr: green ball of hooked spines."""
-    if a <= .01 or P.glow: return
+    if a <= .01 or r < 2 or P.glow: return
     with on_(x, y, rot, r) as c:
         n = 22 if zoom else 16
         for i in range(n): g = 6.283 * i / n; k = 1.0; ca, sa = math.cos(g), math.sin(g); path(c, [(ca * .5, sa * .5), (ca * .92, sa * .92), (ca * 1.12 , sa * 1.12, ca * 1.10 - sa * .16, sa * 1.10 + ca * .16, ca * .94 - sa * .16, sa * .94 + ca * .16)], (.56, .66, .30), a, .055)
@@ -1086,7 +1086,7 @@ def monitor(x, y, w, a=1.0, s='', sub='', col=(.40, .94, .64), t=0.0, down=False
     if sub: text(sub, x, yy + h * .78, fit(sub, w * .8, h * .26), WHITE, a, outline=8)
 def share(x, y, w, a=1.0, rot=0.0, s='1 SHARE'):
     if a <= .01 or P.glow: return
-    with on_(x, y, rot): frect(-w / 2, -w * .33, w, w * .66, 8, (.94, .92, .82), a); box(0, 0, w * .90, w * .54, (.30, .52, .44), a, max(4, w * .02), None, 6); text(s, 0, -w * .03, fit(s, w * .74, w * .24), (.16, .30, .26), a); circle(w * .30, w * .16, w * .06, (.80, .26, .24), a); [ln(-w * .34, w * (.13 + .06 * i), w * .12, w * (.13 + .06 * i), (.60, .64, .56), a, 4) for i in range(2)]
+    with on_(x, y, rot): frect(-w / 2, -w * .33, w, w * .66, 8, (.94, .92, .82), a); box(0, 0, w * .90, w * .54, (.30, .52, .44), a, max(4, w * .02), None, 6); (text(s, 0, -w * .03, fit(s, w * .74, w * .24), (.16, .30, .26), a) if s else frect(-w * .34, -w * .12, w * .68, w * .12, 3, (.30, .52, .44), a)); circle(w * .30, w * .16, w * .06, (.80, .26, .24), a); [ln(-w * .34, w * (.13 + .06 * i), w * .12, w * (.13 + .06 * i), (.60, .64, .56), a, 4) for i in range(2)]
 def fairy(x, y, h, a=1.0, t=0.0, pin=False, rot=0.0, col=(.96, .82, .92), back=False):
     """paper fairy, feet at y; pin shows the hatpin behind it."""
     if a <= .01 or P.glow: return
@@ -1144,8 +1144,9 @@ def magenta(x, y, w, a=1.0, rot=0.0):
     if a <= .01 or P.glow: return
     with on_(x, y, rot, w) as c:
         q = [(-.32, -.40), (.32, -.40), (.50, -.24), (.50, .24), (.32, .40), (-.32, .40), (-.50, .24), (-.50, -.24)]; path(c, q, (.66, .22, .36), a); path(c, [(u * .86, v * .86) for u, v in q] + [(q[0][0] * .86, q[0][1] * .86)], (.26, .06, .14), a, .014)
-        path(c, [(-.22, .08), (.22, .08), (.15, .18), (-.15, .18)], (.24, .05, .12), a); [path(c, [(dx, .06), (dx, -.18), (dx + .13, .03)], (.24, .05, .12), a) for dx in (-.16, .0)]
-        c.save(); c.scale(1 / w, 1 / w); text('1 CENT', 0, w * .255, w * .13, (.22, .04, .10), a); c.restore()
+        path(c, [(-.22, -.06), (.22, -.06), (.15, .03), (-.15, .03)], (.24, .05, .12), a); [path(c, [(dx, -.08), (dx, -.30), (dx + .13, -.10)], (.24, .05, .12), a) for dx in (-.16, .0)]
+        if w < 300: return
+        c.save(); c.scale(1 / w, 1 / w); text('1c', 0, w * .19, w * .30, (.22, .04, .10), a); c.restore()
 def diamondring(x, y, w, a=1.0, t=0.0, rot=0.0):
     """gold ring, stone on top, centre of the band at x, y."""
     if a <= .01 or P.glow: return

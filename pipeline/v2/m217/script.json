@@ -47,8 +47,8 @@
    "gap": 0.3
   },
   {
-   "text": "She wasn't the only passenger. And three other stations closed the same day.",
-   "caps": "SHE WASN'T THE|ONLY PASSENGER.|AND THREE OTHER|STATIONS CLOSED|THE SAME *DAY*.",
+   "text": "She wasn't the only passenger. And other stations closed the same day.",
+   "caps": "SHE WASN'T THE|ONLY PASSENGER.|AND OTHER|STATIONS CLOSED|THE SAME *DAY*.",
    "gap": 0.3
   },
   {

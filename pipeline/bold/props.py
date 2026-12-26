@@ -425,3 +425,28 @@ def cabrio(x, y, w, people=(), a=1.0, face=1, roll=0.0, col=(.80, .28, .26), per
         shape([('M', -.5, -.09), ('L', -.49, -.22), ('C', -.48, -.26, -.42, -.27, -.34, -.27), ('C', -.30, -.23, -.26, -.22, -.20, -.22), ('L', .16, -.22), ('C', .20, -.24, .22, -.26, .27, -.26), ('C', .40, -.255, .48, -.23, .49, -.17), ('L', .5, -.09)], col, a, INK, .006)
         shape([('M', -.5, -.11), ('L', .5, -.11), ('L', .5, -.07), ('L', -.5, -.07)], shade(col, .55), a); shape([('M', -.03, -.215), ('L', -.03, -.11)], None, a, shade(col, .55), .007, False); oval(-.09, -.18, .028, .008, (.85, .86, .88), a); oval(.475, -.19, .02, .022, GOLD, a); oval(-.485, -.20, .012, .024, RED, a)
         for wx in (-.29, .29): _wheel(wx, -.08, .082, a, roll)
+def rod(x, y, dx, dy, line, a=1.0, t=0.0, bend=0.0):
+    """fishing rod from a hand at (x, y) to a tip dx, dy away, with a line hanging down to y = line. Returns the end of the line."""
+    tx, ty = x + dx, y + dy + 5 * math.sin(t * 2); shape([('M', x - dx * .12, y - dy * .12), ('C', x + dx * .4, y + dy * .5, x + dx * .8, ty - 14 + 30 * bend, tx, ty)], None, a, (.60, .42, .24), 13, False); circle(x + dx * .06, y + dy * .06 + 14, 17, (.62, .64, .70), a)
+    ex = tx + 12 * math.sin(t * 1.6); shape([('M', tx, ty), ('C', tx + 6, lerp(ty, line, .4), ex, lerp(ty, line, .7), ex, line)], None, a, (.90, .92, .95), 4, False); return ex, line
+def hook(x, y, w, a=1.0, rot=0.0, col=(.80, .84, .90)):
+    """fish hook, eye at (x, y), w tall."""
+    with _u(x, y, w, rot):
+        oval(0, .05, .05, .05, None, a, col, .035); shape([('M', 0, .10), ('L', 0, .66), ('C', 0, 1.02, -.42, 1.02, -.42, .68), ('L', -.42, .54)], None, a, col, .07, False); shape([('M', -.50, .62), ('L', -.42, .46), ('L', -.30, .64)], col, a, col, .03)
+def bucket(x, y, w, a=1.0, col=(.56, .64, .70), rot=0.0):
+    """metal bucket standing on y, open top so you can see it is empty."""
+    shadow(x, y, w * .8, a * (rot == 0))
+    with _u(x, y, w, rot):
+        shape([('M', -.46, -.80), ('C', -.44, -1.36, .44, -1.36, .46, -.80)], None, a, (.72, .74, .78), .035, False); shape([('M', -.5, -.80), ('L', .5, -.80), ('L', .36, 0), ('L', -.36, 0)], col, a); oval(0, -.80, .5, .13, (.15, .18, .21), a, shade(col, 1.25), .035); shape([('M', -.455, -.52), ('L', .455, -.52)], None, a, shade(col, .75), .04, False)
+def baittin(x, y, w, a=1.0):
+    """shut, rusty bait tin with a worm on the label."""
+    shadow(x, y, w, a); frect(x - w * .5, y - w * .48, w, w * .48, w * .05, (.58, .36, .22), a); frect(x - w * .54, y - w * .60, w * 1.08, w * .15, w * .04, (.46, .28, .18), a); frect(x - w * .36, y - w * .40, w * .72, w * .32, w * .03, (.86, .78, .58), a); text('BAIT', x, y - w * .24, w * .26, (.36, .20, .12), a)
+def sign(x, y, w, s, a=1.0, col=(.93, .90, .80), ink=RED, rot=0.0, sub=''):
+    """notice hung from a nail, centred on (x, y)."""
+    h = w * (.62 if sub else .42)
+    with at(x, y - h * .5, 1, rot):
+        ln(x, y - h * .5 - w * .16, x - w * .32, y - h * .5, (.6, .6, .6), a, 6); ln(x, y - h * .5 - w * .16, x + w * .32, y - h * .5, (.6, .6, .6), a, 6); circle(x, y - h * .5 - w * .16, 9, GREY, a); box(x, y, w, h, (.50, .36, .24), a, w * .025, col, w * .03)
+        text(s, x, y - (h * .18 if sub else 0), fit(s, w * .84, h * (.46 if sub else .70)), ink, a); text(sub, x, y + h * .25, fit(sub, w * .84, h * .32), INK, a) if sub else None
+def heart(x, y, w, a=1.0, col=(.90, .28, .30)):
+    """solid heart centred on (x, y), w = half width."""
+    shape([('M', x, y + w * .85), ('C', x - w * 1.35, y - w * .05, x - w * .85, y - w * 1.05, x, y - w * .42), ('C', x + w * .85, y - w * 1.05, x + w * 1.35, y - w * .05, x, y + w * .85)], col, a)

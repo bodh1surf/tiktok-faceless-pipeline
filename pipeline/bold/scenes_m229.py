@@ -24,7 +24,7 @@ def s4(t):      # seven
 def s5(t):      # one
     subway(); g = Q.u(t, 5, 'knew', .3, .1); play(520, t, 590, 1); stage_glow(1260, 480, 320, GOLD, .7 * g); person(1260, F, 580, 'stand', look='mom', face=-1, to='cheer', u=.45 + .35 * math.sin(t * 9), mood=1); text('!', 1620, 440, 340 * max(.4, g), GOLD, g, outline=18); sparkles(t, 18, GOLD, .7)
 def s6(t):      # billboard
-    street(); g = Q.u(t, 6, 'joshua', .3, .15); billboard(1130, F, 740, 1, 'JOSHUA BELL'); violin(1150, 365, 460, 1, -.08 + .04 * math.sin(t * 3), 0); play(400, t, 590, 1); sparkles(t, 18, GOLD, .7)
+    street(); g = Q.u(t, 6, 'joshua', .3, .15); billboard(1130, F, 740, 1, 'JOSHUA BELL'); violin(1150, 365, 460, 1, -.08 + .04 * math.sin(t * 3), None); play(400, t, 590, 1); sparkles(t, 18, GOLD, .7)
 def s7(t):      # you
     subway(); g = Q.u(t, 7, 'today', .3, .15); person(1150, F, 600, 'stand', kind='you', to='phone', u=.85 + .05 * math.sin(t * 5)); play(480, t, 560, 0); text('?', 1580, 440, 370 * max(.4, g), GOLD, g, outline=20); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]

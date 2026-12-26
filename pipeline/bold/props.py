@@ -427,8 +427,8 @@ def cabrio(x, y, w, people=(), a=1.0, face=1, roll=0.0, col=(.80, .28, .26), per
         for wx in (-.29, .29): _wheel(wx, -.08, .082, a, roll)
 def rod(x, y, dx, dy, line, a=1.0, t=0.0, bend=0.0):
     """fishing rod from a hand at (x, y) to a tip dx, dy away, with a line hanging down to y = line. Returns the end of the line."""
-    tx, ty = x + dx, y + dy + 5 * math.sin(t * 2); shape([('M', x - dx * .12, y - dy * .12), ('C', x + dx * .4, y + dy * .5, x + dx * .8, ty - 14 + 30 * bend, tx, ty)], None, a, (.60, .42, .24), 13, False); circle(x + dx * .06, y + dy * .06 + 14, 17, (.62, .64, .70), a)
-    ex = tx + 12 * math.sin(t * 1.6); shape([('M', tx, ty), ('C', tx + 6, lerp(ty, line, .4), ex, lerp(ty, line, .7), ex, line)], None, a, (.90, .92, .95), 4, False); return ex, line
+    tx, ty = x + dx, y + dy + 16 * math.sin(t * 2.2); shape([('M', x - dx * .12, y - dy * .12), ('C', x + dx * .4, y + dy * .5, x + dx * .8, ty - 14 + 30 * bend, tx, ty)], None, a, (.60, .42, .24), 13, False); circle(x + dx * .06, y + dy * .06 + 14, 17, (.62, .64, .70), a)
+    ex = tx + 22 * math.sin(t * 1.8); shape([('M', tx, ty), ('C', tx + 6, lerp(ty, line, .4), ex, lerp(ty, line, .7), ex, line)], None, a, (.90, .92, .95), 4, False); return ex, line
 def hook(x, y, w, a=1.0, rot=0.0, col=(.80, .84, .90)):
     """fish hook, eye at (x, y), w tall."""
     with _u(x, y, w, rot):

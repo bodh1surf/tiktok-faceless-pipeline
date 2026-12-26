@@ -294,8 +294,9 @@ def lake(a=1.0, day=.5, dock=.56, mist=.5):
     sx, sy = W * .80, hy - 40 - 60 * day; lampglow(sx, sy, 420, a * day, (1.0, .76, .46)); circle(sx, sy, 62, (.99, .82, .50), a * min(1, day * 1.6))
     for x, w, h, col in ((W * .10, 760, 150, (.13, .17, .23)), (W * .55, 900, 105, (.11, .15, .20)), (W * .98, 640, 165, (.13, .17, .23))): poly([(x - w / 2, hy), (x - w * .22, hy - h * .8), (x, hy - h), (x + w * .24, hy - h * .7), (x + w / 2, hy)], col, a, 0, col)
     g = cairo.LinearGradient(0, hy, 0, H); g.add_color_stop_rgb(0, *(lerp(p, q, day) for p, q in zip((.10, .15, .26), (.46, .38, .42)))); g.add_color_stop_rgb(.45, .09, .15, .24); g.add_color_stop_rgb(1, .03, .05, .09); c.rectangle(-40, hy, W + 80, H - hy + 40); c.set_source(g); c.fill()
-    for i in range(16): r = random.Random(i); yy = hy + 14 + r.random() ** 1.5 * 260; x = r.random() * W + 40 * math.sin(P.t * .9 + i); ln(x - 60, yy, x + 60, yy, (.72, .66, .66), a * .28 * (.6 + .4 * math.sin(P.t * 1.7 + i * 2)), 5)
+    for i in range(16): r = random.Random(i); yy = hy + 14 + r.random() ** 1.5 * 260; x = r.random() * W + 40 * math.sin(P.t * .9 + i); ln(x - 60, yy, x + 60, yy, (.72, .66, .66), a * .5 * (.6 + .4 * math.sin(P.t * 2.4 + i * 2)), 6)
     for i in range(3): x = (i * W * .42 + P.t * 26) % (W * 1.3) - W * .15; g = cairo.RadialGradient(x, 0, 0, x, 0, 330); g.add_color_stop_rgba(0, .8, .82, .88, .16 * mist); g.add_color_stop_rgba(1, .8, .82, .88, 0); c.save(); c.translate(0, hy - 8); c.scale(1, .16); c.set_source(g); c.arc(x, 0, 330, 0, 7); c.fill(); c.restore()
+    for i in range(3): bx = (i * 260 + P.t * 70) % (W + 300) - 150; by = TOP + 30 + 46 * i + 12 * math.sin(P.t * 2 + i); q = 15 * math.sin(P.t * 9 + i * 2); [ln(bx, by, bx + s * 28, by - 9 - q, (.10, .11, .16), a, 7) for s in (-1, 1)]
     dx = W * dock
     for x in (dx * .25, dx * .62, dx - 40): ln(x, FLOOR + 20, x, FLOOR + 190, (.24, .17, .12), a, 26)
     frect(-40, FLOOR, dx + 40, 30, 4, (.50, .36, .24), a); [ln(x * 74, FLOOR + 2, x * 74, FLOOR + 28, (.32, .22, .15), a, 4) for x in range(1, int(dx / 74) + 1)]; return dx

@@ -140,14 +140,14 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 127 | m102 | One word added seven miles an hour | Mon 18 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/127-m102-smashed-vs-hit/POST.md` |
 | 128 | m104 | Any reason worked. Even a pointless one | Wed 20 Jan 2027 20:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/128-m104-copier-because/POST.md` |
 | 161 | m179 | Norway knighted a penguin | Tue 16 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/161-m179-penguin-knight/POST.md` |
-| 162 | m181 | A dog walk gave us Velcro | Thu 18 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | IN REVIEW | `ready/162-m181-dog-walk-velcro/POST.md` |
+| 162 | m181 | A dog walk gave us Velcro | Thu 18 Feb 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/162-m181-dog-walk-velcro/POST.md` |
 | 163 | m183 | One typo cost three hundred million dollars | Sat 20 Feb 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/163-m183-one-typo/POST.md` |
 | 164 | m185 | Two girls fooled the man who wrote Sherlock Holmes | Mon 22 Feb 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/164-m185-fairy-photos/POST.md` |
 | 165 | m187 | Twenty-eight thousand bath toys fell into the ocean | Wed 24 Feb 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/165-m187-bath-toys-at-sea/POST.md` |
 | 166 | m189 | Six jams sold better than twenty-four | Mon 15 Feb 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/166-m189-six-jams/POST.md` |
 | 167 | m191 | Most people lied within ten minutes | Fri 19 Feb 2027 17:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/167-m191-lied-in-ten-minutes/POST.md` |
 | 168 | m193 | A one-cent stamp sold for nine million dollars | Sun 21 Feb 2027 17:00 | Memory Reboot - VØJ & Narvent (-12 dB) | IN REVIEW | `ready/168-m193-one-cent-stamp/POST.md` |
-| 169 | m195 | Four words sold the diamond ring | Thu 25 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | IN REVIEW | `ready/169-m195-four-words-diamond/POST.md` |
+| 169 | m195 | Four words sold the diamond ring | Thu 25 Feb 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/169-m195-four-words-diamond/POST.md` |
 | 170 | m197 | She made her first app in her eighties | Tue 23 Feb 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/170-m197-first-app-at-eighty/POST.md` |
 | 129 | m108 | She started painting at seventy-eight | Thu 21 Jan 2027 20:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/129-m108-painting-at-78/POST.md` |
 

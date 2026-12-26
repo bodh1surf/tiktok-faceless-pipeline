@@ -826,7 +826,7 @@ def africa(x, y, r, a=1.0, hot=0.0):
 def saletag(x, y, w, old='$65', new='$45', a=1.0, rot=0.0):
     """shop price tag with the old price crossed out, centre x, y."""
     if a <= .01 or P.glow: return
-    c = P.c; h = w * .62; c.save(); c.translate(x, y); c.rotate(rot); poly([(-w * .5, 0), (-w * .32, -h / 2), (w * .5, -h / 2), (w * .5, h / 2), (-w * .32, h / 2)], (.90, .26, .24), a, 14, (.90, .26, .24)); circle(-w * .36, 0, w * .035, (.10, .10, .12), a); text(old, w * .08, -h * .29, w * .19, (1, .84, .82), a); ln(-w * .12, -h * .29, w * .28, -h * .29, WHITE, a, w * .022); text(new, w * .08, h * .20, w * .30, WHITE, a); c.restore()
+    c = P.c; h = w * .62; c.save(); c.translate(x, y); c.rotate(rot); poly([(-w * .5, 0), (-w * .32, -h / 2), (w * .5, -h / 2), (w * .5, h / 2), (-w * .32, h / 2)], (.90, .26, .24), a, 14, (.90, .26, .24)); circle(-w * .36, 0, w * .035, (.10, .10, .12), a); (text(old, w * .08, -h * .29, w * .19, (1, .84, .82), a), ln(-w * .12, -h * .29, w * .28, -h * .29, WHITE, a, w * .022)) if old else None; text(new, w * .08, h * (.20 if old else .02), w * (.30 if old else (.44 if len(new) < 3 else .30)), WHITE, a); c.restore()
 
 # ---- sixth set, 26 Dec 2026 (m149-m157) ----
 def leaf(x, y, l, rot, col=(.26, .54, .28), a=1.0): c = P.c; c.save(); c.translate(x, y); c.rotate(rot); c.new_path(); c.move_to(0, 0); c.curve_to(l * .3, -l * .28, l * .8, -l * .20, l, 0); c.curve_to(l * .8, l * .20, l * .3, l * .28, 0, 0); c.restore(); rgba(col, a); c.fill()
@@ -1455,7 +1455,7 @@ def saltshaker(x, y, h, a=1.0, rot=0.0, pour=0.0, t=0.0):
     """glass salt shaker centred on (x, y); pour = punctuation marks falling out."""
     if a <= .01 or P.glow: return
     with on_(x, y, rot, h) as c: path(c, [(-.17, -.24), (.17, -.24), (.23, .42), (-.23, .42)], (.72, .82, .88), a * .8); path(c, [(-.18, .02), (.20, .02), (.23, .42), (-.23, .42)], (.97, .97, .96), a); path(c, [(-.20, -.24), (-.16, -.44, .16, -.44, .20, -.24)], (.66, .70, .76), a); [shape_e(dx, -.33, .018, .018, INK, a) for dx in (-.07, 0, .07)]
-    if pour > 0: [text(',!?.'[i], x + h * (.42 * i - .40), y + h * .45 + ((t * 260 + i * 97) % h), h * .42, WHITE, a * pour * min(1, 2.2 * (1 - ((t * 260 + i * 97) % h) / h)), outline=6) for i in range(4)]
+    if pour > 0: [text(',!?.'[i], x + h * (.42 * i - .40), y + h * .45 + ((t * 260 + i * 97) % h), h * .42, RED, a * pour * min(1, 2.2 * (1 - ((t * 260 + i * 97) % h) / h)), outline=6) for i in range(4)]
 def barberchair(x, y, h, a=1.0, col=(.80, .26, .26)):
     if a <= .01 or P.glow: return
     with on_(x, y, 0, h) as c: shape_e(0, -.02, .26, .05, (.62, .66, .72), a); frectc(c, -.05, -.30, .10, .28, .01, (.70, .74, .80), a); frectc(c, -.27, -.42, .52, .13, .04, col, a); path(c, [(-.24, -.36), (-.32, -.98), (-.18, -1.0), (-.10, -.36)], col, a); path(c, [(-.22, -.56), (.20, -.56)], (.86, .88, .92), a, .05); path(c, [(.22, -.32), (.36, -.12)], (.70, .74, .80), a, .045); path(c, [(.28, -.10), (.46, -.10)], (.70, .74, .80), a, .045)

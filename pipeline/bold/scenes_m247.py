@@ -7,7 +7,7 @@ Q = Cue(); init = Q.init; S = Q.S
 
 def stool(x, y=None): chair(x, y or F, 1)
 def s0(t):      # sitting = two bills
-    coffeebar(); g = eb(seg(t, .9, 1.25)); table(1010, F, 420, 230); espresso(1010, F - 230, 190, 1, t); person(640, F, 580, 'sit', look='woman', mood=-1 if g > .5 else 1, to='cheer', u=.25 * g + .12 * math.sin(t * 7)); chair(620, F) if False else None; saletag(1490, 470, 400, '1', '2', max(.01, g), .05 * math.sin(t * 5)); sparkles(t, 18, GOLD, .7)
+    coffeebar(); g = eb(seg(t, .9, 1.25)); table(1010, F, 420, 230); espresso(1010, F - 230, 190, 1, t); person(640, F, 580, 'sit', look='woman', mood=-1 if g > .5 else 1, to='cheer', u=.25 * g + .12 * math.sin(t * 7)); chair(620, F) if False else None; saletag(1490, 470, 420, '€1', '€2', max(.01, g), .05 * math.sin(t * 5)); sparkles(t, 18, GOLD, .7)
 def s1(t):      # standing, one euro
     coffeebar(); k, a = Q.pop(t, 1, 'one'); counter(960, F, 760); espresso(860, F - 256, 200, 1, t); person(400, F, 600, 'stand', look='man', to='carry', u=.7 + .15 * math.sin(t * 6), mood=1); person(1530, F, 600, 'stand', look='barista', face=-1, to='carry', u=.4 + .15 * math.sin(t * 5), mood=1); euro(1160, 390, 130 * max(.4, k), a, math.cos(t * 2) if False else 1); sparkles(t, 18, GOLD, .7)
 def s2(t):      # to the table, twice

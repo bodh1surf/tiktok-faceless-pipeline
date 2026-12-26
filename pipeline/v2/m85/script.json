@@ -57,8 +57,8 @@
    "picture": "a tall stack of recipe cards, a GIANT thick book"
   },
   {
-   "text": "Millions of copies sold.",
-   "caps": "*MILLIONS* OF COPIES|SOLD.",
+   "text": "Over a million copies sold.",
+   "caps": "OVER A *MILLION*|COPIES SOLD.",
    "gap": 0.3,
    "picture": "a TV glows with a woman cooking, families watching"
   },

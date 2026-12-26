@@ -57,8 +57,8 @@
    "picture": "a GIANT upside-down cup on the empty table"
   },
   {
-   "text": "Then a young man sat down there and said, Dad said you'd remember.",
-   "caps": "THEN A YOUNG MAN|SAT DOWN THERE AND|SAID,|DAD SAID YOU'D|*REMEMBER*.",
+   "text": "Then a young man sat down there and said, Dad moved away. He said you'd remember.",
+   "caps": "THEN A YOUNG MAN|SAT DOWN THERE AND|SAID,|DAD MOVED AWAY.|HE SAID YOU'D|*REMEMBER*.",
    "gap": 0.3,
    "picture": "a young man in Walt's seat, Marla's hand stops"
   },

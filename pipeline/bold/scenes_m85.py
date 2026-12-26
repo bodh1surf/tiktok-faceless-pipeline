@@ -42,7 +42,7 @@ def s5(t):
     for i in range(16):
         q = seg(t, S(5) + .04 * i, S(5) + .04 * i + .3); x = 190 + (i % 8) * 220
         if q > 0: tome(x, lerp(430, F - (160 if i > 7 else 0), q * q), 112, 1, '', (.76, .24, .22), 'pot', .3)
-    text('MILLIONS', 960, 372 + 6 * math.sin(t * 5), 190 * (.8 + .2 * v), GOLD, 1, outline=22)
+    text('1,000,000+', 960, 372 + 6 * math.sin(t * 5), 190 * (.8 + .2 * v), GOLD, 1, outline=22)
 def s6(t):      # the golden roast came from the burnt pan
     kitchen(); g = Q.u(t, 6, 'started', .4, .1); y = table(1200, F, 1180, 190); stage_glow(1530, 540, 330, GOLD, .5); person(380, F, 580, 'stand', look='cook', to='cheer', u=.6 + .2 * math.sin(t * 6), mood=1); k, a = pop(t, S(6) + .05); chicken(1530, y, 340 * k, a, t)
     if g > 0: pan(840, y, 320 * g, 1, 1, t, rise=.15, drift=.5); text('DAY 1', 700, 400, 130 * g, RED, g, outline=11); arrow_(1120, 1290, y - 95, g)

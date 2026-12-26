@@ -1,0 +1,73 @@
+{
+ "id": "m149",
+ "title": "He thought a marathon was twenty-six kilometers",
+ "series": "Started Late",
+ "part": 6,
+ "series_tag": "STARTED LATE 6",
+ "hooks": [
+  "He thought a marathon was twenty-six kilometers.",
+  "Fauja Singh ran his first marathon at eighty-nine.",
+  "He finished a marathon at one hundred.",
+  "Guinness wanted a birth certificate he never had.",
+  "A hundred-year-old ran a marathon in eight hours.",
+  "He started running at eighty-four.",
+  "He ran London at eighty-nine, thinking it was shorter.",
+  "The marathon was longer than he thought.",
+  "Fauja Singh ran while talking to God.",
+  "His village never issued birth certificates."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "He thought a marathon was twenty-six kilometers. Comment what you'd start at eighty-four. #startedlate #running #story #neverlate #fyp",
+ "facts": "Fauja Singh (Punjab-born British runner): returned to running in 1995 (about 84 by his claimed birth date); ran the London Marathon in 2000 at a claimed age of 89, having thought a marathon was about 26 km, not 26 miles; finished the 2011 Toronto Waterfront Marathon in 8:11:06 at a claimed age of 100; Guinness refused to include him because he had no birth certificate (not issued in Indian villages then); his British passport listed 1 April 1911; said 'I run while talking to God'. Source: https://en.wikipedia.org/wiki/Fauja_Singh ; second source (Britannica/BBC) for the Researcher to add. Say 'at a claimed age' or 'he said'.",
+ "lines": [
+  {
+   "text": "He thought a marathon was twenty-six kilometers.",
+   "caps": "HE THOUGHT A|MARATHON WAS|TWENTY-SIX|*KILOMETERS*.",
+   "gap": 0.3,
+   "picture": "frame 0: a start line in London, a thin old man cyan YOU in a turban and running shoes, a giant sign 26 KM crossed out to 26 MILES, ? ring; pop 0.4 s sign, 1.2 s ring"
+  },
+  {
+   "text": "Fauja Singh started running seriously at eighty-four.",
+   "caps": "FAUJA SINGH|STARTED RUNNING|SERIOUSLY AT|*EIGHTY-FOUR*.",
+   "gap": 0.3,
+   "picture": "an old man tying running shoes"
+  },
+  {
+   "text": "Five years later, he entered the London Marathon. He thought a marathon was twenty-six kilometers, not miles.",
+   "caps": "FIVE YEARS LATER,|HE ENTERED THE|LONDON MARATHON.|HE THOUGHT A|MARATHON WAS|TWENTY-SIX|KILOMETERS,|NOT *MILES*.",
+   "gap": 0.3,
+   "picture": "a signpost 26 KM, a GIANT correction MILES stamped across it"
+  },
+  {
+   "text": "He ran it anyway. He said he ran while talking to God.",
+   "caps": "HE RAN IT ANYWAY.|HE SAID HE RAN|WHILE TALKING TO|*GOD*.",
+   "gap": 0.3,
+   "picture": "a runner on a London bridge, a gold light above"
+  },
+  {
+   "text": "At one hundred, he finished the Toronto marathon in just over eight hours.",
+   "caps": "AT ONE *HUNDRED*,|HE FINISHED THE|TORONTO MARATHON|IN JUST OVER EIGHT|HOURS.",
+   "gap": 0.3,
+   "picture": "a finish tape, a clock reading 8:11:06"
+  },
+  {
+   "text": "Guinness refused to count it. They wanted a birth certificate.",
+   "caps": "*GUINNESS* REFUSED|TO COUNT IT.|THEY WANTED A|BIRTH CERTIFICATE.",
+   "gap": 0.55,
+   "picture": "a record book stamped REFUSED, a form",
+   "punch": true
+  },
+  {
+   "text": "His village in India never issued them.",
+   "caps": "HIS *VILLAGE* IN|INDIA NEVER ISSUED|THEM.",
+   "gap": 0.15,
+   "picture": "a small village scene, an empty file cabinet"
+  }
+ ]
+}

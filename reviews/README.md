@@ -207,3 +207,5 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m78 mom-receipt (re-made) | 2 | **APPROVED** | 9 (2 2 2 1 2) | motiv/m78-new-r2.md |
 | m79 friend-never-pays (re-made) | 2 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m79-new-r2.md |
 | m80 tv-27-weeks (re-made) | 1 | DENIED | 8 (2 1 1 2 2), picture 1 | motiv/m80-new-r1.md |
+
+| m80 tv-27-weeks (re-made) | 2 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m80-new-r2.md |

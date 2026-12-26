@@ -7734,5 +7734,705 @@
   ],
   "jpg": true,
   "vig": 0.3
+ },
+ {
+  "id": "m259-the-mountain-road",
+  "frame": "covers/stills/m259.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 231",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "A HAMMER AND A CHISEL",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "22 YEARS.",
+    "x": 40,
+    "y": 700,
+    "size": 183,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 760,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "THEN HE BROKE THROUGH",
+    "x": 52,
+    "y": 836,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m261-the-lost-cave",
+  "frame": "covers/stills/m261.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 232",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "THE BIGGEST CAVE ON EARTH",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "HE LOST IT.",
+    "x": 40,
+    "y": 676,
+    "size": 150,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 736,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "FOR SEVENTEEN YEARS",
+    "x": 52,
+    "y": 812,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m263-beer-bottle-temple",
+  "frame": "covers/stills/m263.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 233",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "BUILT BY MONKS",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "BEER BOTTLES.",
+    "x": 40,
+    "y": 659,
+    "size": 127,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 719,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "ONE AND A HALF MILLION",
+    "x": 52,
+    "y": 795,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m265-the-leftovers-spa",
+  "frame": "covers/stills/m265.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 234",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "ICELAND'S FAMOUS SPA",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "LEFTOVERS.",
+    "x": 40,
+    "y": 686,
+    "size": 165,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 746,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "FROM A POWER PLANT",
+    "x": 52,
+    "y": 822,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m267-the-hidden-pyramid",
+  "frame": "covers/stills/m267.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 235",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "THE BIGGEST PYRAMID",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "NOT IN EGYPT.",
+    "x": 40,
+    "y": 659,
+    "size": 127,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 719,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "IT LOOKS LIKE A HILL",
+    "x": 52,
+    "y": 795,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m269-nine-thousand-year-lease",
+  "frame": "covers/stills/m269.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 236",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "HE SIGNED A LEASE FOR",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "9,000 YEARS.",
+    "x": 40,
+    "y": 666,
+    "size": 138,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 726,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "45 POUNDS A YEAR",
+    "x": 52,
+    "y": 802,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m271-one-price",
+  "frame": "covers/stills/m271.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 237",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "HE HATED PRICE TAGS",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "ONE PRICE.",
+    "x": 40,
+    "y": 686,
+    "size": 165,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 746,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "FOR EVERYTHING",
+    "x": 52,
+    "y": 822,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m273-the-noodle-inventor",
+  "frame": "covers/stills/m273.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 238",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "WENT BROKE AT 47",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "NOODLES AT 48",
+    "x": 40,
+    "y": 659,
+    "size": 127,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 719,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "STARTED LATE",
+    "x": 52,
+    "y": 795,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m275-the-embarrassing-shirt",
+  "frame": "covers/stills/m275.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 239",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "DID ANYONE NOTICE?",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "YOUR SHIRT.",
+    "x": 40,
+    "y": 676,
+    "size": 150,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 736,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "FEWER THAN YOU THINK",
+    "x": 52,
+    "y": 812,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m277-tap-a-song",
+  "frame": "covers/stills/m277.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 240",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "CAN YOU GUESS THE SONG?",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "TAP TAP TAP.",
+    "x": 40,
+    "y": 666,
+    "size": 138,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 726,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "THREE IN A HUNDRED DID",
+    "x": 52,
+    "y": 802,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
  }
 ]

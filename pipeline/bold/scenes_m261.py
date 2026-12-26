@@ -12,10 +12,10 @@ def s1(t):      # storm in the jungle
     jungle(1, .7); rain(t); g = Q.u(t, 1, 'storm', .25, .1); bolt(1450, 400, 230, .5 + .5 * abs(math.sin(t * 11))) if g > 0 else None; person(lerp(500, 900, seg(t, S(1), S(2))), F, 580, 'run', look='hokhanh', mood=-1); sparkles(t, 18, GOLD, .7)
 def rain(t): [ln((i * 137 + 260 * t) % W, 310 + (i * 91 + 1100 * t) % 460, (i * 137 + 260 * t) % W - 22, 370 + (i * 91 + 1100 * t) % 460, (.70, .82, .94), .7, 5) for i in range(34)] if not P.glow else None
 def s2(t):      # wind roaring out
-    jungle(1, .5); cavemouth(1230, F, 760, 1, t); person(420, F, 580, 'stand', look='hokhanh', to='refuse', u=.45 + .3 * math.sin(t * 9), mood=-1); [leafy(1000 - ((t * 420 + i * 170) % 760), 470 + 60 * i, t + i) for i in range(4)]; sparkles(t, 18, GOLD, .7)
+    jungle(1, .5); cavemouth(1230, F, 590, 1, t); person(420, F, 580, 'stand', look='hokhanh', to='refuse', u=.45 + .3 * math.sin(t * 9), mood=-1); [leafy(1000 - ((t * 420 + i * 170) % 760), 470 + 60 * i, t + i) for i in range(4)]; sparkles(t, 18, GOLD, .7)
 def leafy(x, y, t): leaf(x, y, 54, math.sin(t * 6) * .8, (.44, .66, .32), 1) if not P.glow else None
 def s3(t):      # goes home
-    jungle(1, .5); u = seg(t, S(3), S(4)); cavemouth(1420, F, 660, 1, t, .7); person(lerp(960, 560, u), F, 580, 'walk', look='hokhanh', face=-1, mood=-1); sparkles(t, 18, GOLD, .7)
+    jungle(1, .5); u = seg(t, S(3), S(4)); cavemouth(1420, F, 560, 1, t, .7); person(lerp(960, 560, u), F, 580, 'walk', look='hokhanh', face=-1, mood=-1); sparkles(t, 18, GOLD, .7)
 def s4(t):      # seventeen years
     jungle(1, .3); k, a = Q.pop(t, 4, 'seventeen'); ho(420, t, 580, 1, 'think', None, -1); text('?', 760, 460, 230, WHITE, 1 - a, outline=14) if a < 1 else None; text('17 YEARS', 1190, 450, fit('17 YEARS', 860, 260) * max(.4, k), GOLD, a, outline=18); sparkles(t, 18, GOLD, .7)
 def s5(t):      # jungle inside
@@ -23,6 +23,6 @@ def s5(t):      # jungle inside
 def s6(t):      # a jumbo jet through it
     bigcave(1, t); u = seg(t, S(6), S(7)); jumbo(lerp(620, 1420, u), 440 + 14 * math.sin(t * 2), 620, 1, .02 * math.sin(t * 3)); ho(280, t, 540, 1, 'cheer', .5 + .35 * math.sin(t * 9), 1); sparkles(t, 18, GOLD, .7)
 def s7(t):      # you at the dark mouth
-    jungle(1, .4); g = Q.u(t, 7, 'scary', .3, .1); cavemouth(1230, F, 760, 1, t); [circle(1220 + dx, 540, 17 * (.3 + .7 * (abs(math.sin(t * 1.3)) > .12)), GOLD, g) if not P.glow and g > 0 else None for dx in (-44, 44)]; person(480, F, 610, 'stand', kind='you', to='think', u=.5 + .2 * math.sin(t * 4)); sparkles(t, 18, GOLD, .7)
+    jungle(1, .4); g = Q.u(t, 7, 'scary', .3, .1); cavemouth(1230, F, 590, 1, t); [circle(1236 + dx, 600, 17 * (.3 + .7 * (abs(math.sin(t * 1.3)) > .12)), GOLD, g) if not P.glow and g > 0 else None for dx in (-44, 44)]; person(480, F, 610, 'stand', kind='you', to='think', u=.5 + .2 * math.sin(t * 4)); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): jungle(1, .4); cavemouth(660, F, 620, 1, .4); person(210, F, 540, 'stand', look='hokhanh', to='refuse', u=.6, mood=-1)

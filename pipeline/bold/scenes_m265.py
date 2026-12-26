@@ -24,10 +24,9 @@ def s4(t):      # milky blue lake
 def s5(t):      # they climb in
     lava(1, t, 1); g = eio(Q.u(t, 5, 'climbed', .7, .1)); dip(520, F + 6, 'man', t, 560); dip(lerp(860, 860, g), F + 6 , 'nonna', t, lerp(1, 560, 1)) if g > .5 else person(lerp(1160, 900, g * 2), F - 10, 560, 'walk', look='nonna', face=-1, mood=1); person(1520, F - 6, 570, 'stand', look='woman', face=-1, to='think', u=.45 + .25 * math.sin(t * 5), mood=1); sparkles(t, 18, GOLD, .7)
 def s6(t):      # skin got better
-    lava(1, t, 1); g = Q.u(t, 6, 'better', .4, .1); arm(1060, 500, t, g); dip(480, F + 6, 'man', t, 580, 'cheer', 1); tick(1590, 480, 120, g, ACC, 1, 34) if g > 0 else None; sparkles(t, 18, GOLD, .7)
-def arm(x, y, t, g):
-    if P.glow: return
-    path(P.c, [(x - 330, y + 70), (x + 180, y + 10)], (.95, .80, .68), 1, 150); path(P.c, [(x + 180, y + 10), (x + 300, y - 10)], (.95, .80, .68), 1, 120); [path(P.c, [(x + 330, y - 40 + 26 * i), (x + 410, y - 58 + 30 * i)], (.95, .80, .68), 1, 30) for i in range(4)]; [circle(x - 280 + 82 * i, y + 62 - 11 * i + 34 * math.sin(i * 2.2), 26 - 5 * (i % 3), (.88, .40, .36), 1 - g) for i in range(7)]
+    lava(1, t, 1); g = Q.u(t, 6, 'better', .4, .1); arm(1100, 480, t, g); dip(480, F + 6, 'man', t, 580, 'cheer', 1); tick(1590, 480, 120, g, ACC, 1, 34) if g > 0 else None; sparkles(t, 18, GOLD, .7)
+def arm(x, y, t, g):      # a face whose red patches fade
+    bighead(x, y, 170, 1, None, -1, (.93, .92, .89), 1 if g > .5 else -1); [circle(x - 60 + 62 * (i % 4), y - 90 + 74 * (i // 4) + 14 * math.sin(i * 2.2), 21 - 4 * (i % 3), (.88, .40, .36), 1 - g) if not P.glow and not (i in (4, 5)) else None for i in range(9)]
 def s7(t):      # tourists fly in
     lava(1, t, 1); u = seg(t, S(7), S(7) + 2.2); jumbo(lerp(260, 1250, u), lerp(330, 400, u), 460, 1, .05); [dip(x, F + 6, l, t, 550, 'cheer', 1, f) for x, l, f in ((360, 'friend', 1), (690, 'woman', 1), (1020, 'student', -1), (1350, 'nonna', -1), (1660, 'man', -1))]; sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]

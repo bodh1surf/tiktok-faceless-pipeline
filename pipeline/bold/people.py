@@ -130,6 +130,7 @@ LOOKS = {
  'masako': ((.52, .62, .44), (.32, .30, .36), (.14, .13, .15), 'bun'),
  'guinness':((.30, .22, .18), (.20, .18, .22), (.90, .88, .84), 'long'),
  'spaniard':((.60, .20, .18), (.30, .24, .20), (.62, .66, .72), 'bowler'),
+ 'fan':    ((.95, .80, .30), (.36, .34, .32), (.34, .22, .15), 'short'),
  'marysmith':((.40, .34, .42), (.30, .26, .30), (.34, .30, .34), 'bonnet'),
  'miner':  ((.86, .44, .20), (.30, .34, .46), (.92, .92, .92), 'hat', (.80, .60, .46)),
  'foreman':((.24, .46, .40), (.30, .34, .46), (.94, .78, .20), 'hat', (.80, .60, .46)),
@@ -930,6 +931,7 @@ def mexico(a=1.0):
     c = P.c; y0 = TOP - 40
     if P.glow: return FLOOR
     c.save(); c.rectangle(-40, y0, W + 80, H); c.clip(); g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgba(0, .22, .24, .44, a); g.add_color_stop_rgba(1, .96, .70, .50, a); c.set_source(g); c.paint(); c.restore()
+    for i in range(4): cx = (i * 560 + 70 * P.t) % (W + 400) - 200; [frect(cx + dx, 350 + 46 * (i % 3) + dy, ww, 34, 17, (.98, .84, .74), a * .55) for dx, dy, ww in ((0, 0, 210), (40, -22, 120), (70, 20, 170))]
     c.new_path(); c.move_to(1180, FLOOR); c.line_to(1540, 430); c.line_to(1610, 430); c.line_to(W + 60, FLOOR); c.close_path(); rgba((.42, .34, .48), a); c.fill(); c.new_path(); c.move_to(1494, 480); c.line_to(1540, 430); c.line_to(1610, 430); c.line_to(1652, 478); c.line_to(1600, 466); c.line_to(1560, 490); c.close_path(); rgba((.95, .95, .98), a); c.fill()
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.40, .30, .20), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.60, .46, .30), a, 7)
     return FLOOR

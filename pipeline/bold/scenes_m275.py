@@ -5,7 +5,7 @@ from props import *
 TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
-def tee(x, t, h=590, face=1, to='slump', m=-1, u=None, look='student'):      # someone wearing the face shirt
+def tee(x, t, h=590, face=1, to='slump', m=-1, u=None, look='fan'):      # someone wearing the face shirt
     _, _, hd = person(x, F, h, 'stand', look=look, face=face, to=to, u=.3 + .15 * math.sin(t * 6) if u is None else u, mood=m); badge(hd[0] - face * h * .012, hd[1] + h * .235, h * .062, t); return hd
 def badge(x, y, r, t):
     if P.glow: return
@@ -24,7 +24,7 @@ def s4(t):      # really a quarter
 def s5(t):      # spotlight
     hall(); spotlight(960, F, 260, 1, 960 + 40 * math.sin(t * 2)); tee(960, t, 610, 1, 'refuse', -1, .4 + .3 * math.sin(t * 7)); sparkles(t, 18, GOLD, .7)
 def s6(t):      # everyone worries about themselves
-    campus(); g = Q.u(t, 6, 'busy', .3, .1); L = ((340, 'woman', 'MY HAIR'), (960, 'worker', 'MY HAT'), (1580, 'friend', 'MY SHOES')); [(person(x, F, 560, 'stand', look=l, to='think', u=.45 + .25 * math.sin(t * 5 + x), mood=-1), bubble(s, x + 190 if x < 1500 else x - 240, 360, 330, 140, max(.4, g), tail=-1 if x < 1500 else 1) if g > 0 else None) for x, l, s in L]; sparkles(t, 18, GOLD, .7)
+    campus(); g = Q.u(t, 6, 'busy', .3, .1); L = ((190, 'woman', 'MY HAIR'), (750, 'worker', 'MY HAT'), (1310, 'friend', 'MY SHOES')); [(person(x, F, 560, 'stand', look=l, to='think', u=.45 + .25 * math.sin(t * 5 + x), mood=-1), bubble(s, x + 270, 390, 310, 130, max(.4, g), tail=-1) if g > 0 else None) for x, l, s in L]; sparkles(t, 18, GOLD, .7)
 def s7(t):      # you, still cringing at night
     livingroom(night=1.0); g = Q.u(t, 7, 'embarrassed', .3, .1); person(560, F, 610, 'stand', kind='you', to='think', u=.55 + .2 * math.sin(t * 5)); facetee(1130, 760, 420, .9); text('?', 1560, 470, 320 * max(.4, g), GOLD, g, outline=18); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]

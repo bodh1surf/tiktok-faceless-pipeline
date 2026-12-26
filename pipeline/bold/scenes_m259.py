@@ -6,15 +6,15 @@ TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
 def swing(x, t, h=590, face=1, m=0, look='manjhi'):      # Manjhi hammering the chisel into the rock in front of him
-    q = abs(math.sin(t * 5)); h1, h2, hd = person(x, F, h, 'stand', look=look, face=face, to='cheer', u=.42 + .38 * q, mood=m); hammer(h1[0], h1[1] + 30, 190, 1, face * (.9 - .9 * q)); return hd
+    q = abs(math.sin(t * 5)); h1, h2, hd = person(x, F, h, 'stand', look=look, face=face, to='cheer', u=.24 + .26 * q, mood=m); hammer(h1[0], h1[1] + 40, 170, 1, face * (.9 - .9 * q)); return hd
 def s0(t):      # one man, one hammer, a whole ridge
-    ridge(1, 0, t); swing(420, t, 600); chisel(690, 560, 170, 1, .1); rockbits(790, 560, 190, 1, t); stage_glow(420, 480, 260, GOLD, .4); sparkles(t, 18, GOLD, .7)
+    ridge(1, 0, t); swing(420, t, 570); chisel(690, 560, 170, 1, .1); rockbits(790, 560, 190, 1, t); stage_glow(420, 480, 260, GOLD, .4); sparkles(t, 18, GOLD, .7)
 def s1(t):      # the village behind the hill
     ridge(1, 0, t); g = Q.u(t, 1, 'stuck', .3, .1); [cottage(x, F, 260) for x in (230, 480)]; person(720 - 60, F, 520, 'stand', look='manjhi', to='think', u=.45 + .25 * math.sin(t * 5), mood=-1); building(1600, F, 260, 4, 1, (.34, .40, .52), 'TOWN'); cross(960, 560, 130, g, RED, 1, 32) if g > 0 else None; sparkles(t, 18, GOLD, .7)
 def s2(t):      # the long way round
-    ridge(1, 0, t); u = (t * .28) % 1; pts = [(200 + 1500 * k / 24, F + 40 + 120 * math.sin(math.pi * k / 24)) for k in range(25)]; [circle(x, y, 9, WHITE, 1) if not P.glow else None for x, y in pts[::1]]; person(330 , F, 560, 'walk', look='villager', mood=-1); person(540, F, 540, 'walk', look='gran', mood=-1); building(1640, F, 250, 4, 1, (.34, .40, .52), 'TOWN'); k = int(u * 24); circle(*pts[k], 24, GOLD, 1) if not P.glow else None; sparkles(t, 18, GOLD, .7)
+    ridge(1, 0, t); u = (t * .28) % 1; pts = [(700 + 1000 * k / 24, F + 14 + 44 * math.sin(math.pi * k / 24)) for k in range(25)]; [circle(x, y, 9, WHITE, 1) if not P.glow else None for x, y in pts[::1]]; person(330 , F, 560, 'walk', look='villager', mood=-1); person(540, F, 540, 'walk', look='gran', mood=-1); building(1640, F, 250, 4, 1, (.34, .40, .52), 'TOWN'); k = int(u * 24); circle(*pts[k], 24, GOLD, 1) if not P.glow else None; sparkles(t, 18, GOLD, .7)
 def s3(t):      # neighbours laugh
-    ridge(1, 0, t); g = Q.u(t, 3, 'laughed', .3, .1); swing(560, t, 590); chisel(720, 580, 150, 1, .1); rockbits(790, 570, 150, 1, t); [person(x, F, 560, 'stand', look=l, face=-1, to='cheer', u=.3 + .35 * g * abs(math.sin(t * 9 + x)), mood=1) for x, l in ((1450, 'villager'), (1690, 'worker'))]; bubble('HA HA!', 1450, 330, 380, 170, max(.4, g), tail=1) if g > 0 else None; sparkles(t, 18, GOLD, .7)
+    ridge(1, 0, t); g = Q.u(t, 3, 'laughed', .3, .1); swing(560, t, 590); chisel(720, 580, 150, 1, .1); rockbits(790, 570, 150, 1, t); [person(x, F, 560, 'stand', look=l, face=-1, to='cheer', u=.3 + .35 * g * abs(math.sin(t * 9 + x)), mood=1) for x, l in ((1510, 'villager'), (1730, 'worker'))]; bubble('HA HA!', 1200, 360, 380, 160, max(.4, g), tail=1) if g > 0 else None; sparkles(t, 18, GOLD, .7)
 def s4(t):      # twenty-two years
     k, a = Q.pop(t, 4, 'twenty-two'); ridge(1, .35 * seg(t, S(4), S(5)), t); swing(420, t, 590); rockbits(740, 580, 150, 1, t); text('22 YEARS', 1290, 400, fit('22 YEARS', 780, 230) * max(.4, k), GOLD, a, outline=18); sparkles(t, 18, GOLD, .7)
 def s5(t):      # they bring food and tools

@@ -88,7 +88,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 99 | m95 | He taught her to drive in one parking lot for a year | Sat 9 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | SCHEDULED (AI off) | `ready/099-m95-one-parking-lot/POST.md` |
 | 100 | m99 | Grandpa fished forty years and caught nothing | Sat 9 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/100-m99-fished-forty-years/POST.md` |
 | 101 | m101 | She traded her dad's sandwich every day | Sun 10 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/101-m101-traded-dads-sandwich/POST.md` |
-| 102 | m103 | He drove his city bus to Florida | Sun 10 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | IN REVIEW | `ready/102-m103-city-bus-to-florida/POST.md` |
+| 102 | m103 | He drove his city bus to Florida | Sun 10 Jan 2027 20:00 | where am i supposed to go? - ridgeclub (-12 dB) | READY | `ready/102-m103-city-bus-to-florida/POST.md` |
 | 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/103-m97-fine-doubled-lateness/POST.md` |
 | 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/104-m105-janitor-graduated/POST.md` |
 | 105 | m107 | A wrong number wished her happy birthday for eleven years | Tue 12 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/105-m107-eleven-birthdays/POST.md` |

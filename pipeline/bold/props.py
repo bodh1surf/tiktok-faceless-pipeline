@@ -1663,5 +1663,5 @@ def knocks(x, y, w, a=1.0, t=0.0, n=3):
 def facetee(x, y, w, a=1.0, col=(.95, .80, .30)):
     """T-shirt printed with a big smiling singer, centred on (x, y)."""
     if a <= .01 or P.glow: return
-    tshirt(x, y, w, a, col); r = w * .19; yy = y - w * .33; circle(x, yy, r, (.95, .80, .66), a); P.c.new_path(); P.c.arc(x, yy - r * .10, r * 1.16, math.pi * .92, math.pi * 2.08); P.c.curve_to(x + r * .6, yy - r * .62, x - r * .4, yy - r * .7, x - r * 1.12, yy + r * .16); P.c.close_path(); rgba((.80, .56, .24), a); P.c.fill(); [circle(x + s_ * r * .36, yy + r * .05, r * .11, INK, a) for s_ in (-1, 1)]; path(P.c, [(x - r * .42, yy + r * .42), (x - r * .2, yy + r * .72, x + r * .2, yy + r * .72, x + r * .42, yy + r * .42)], WHITE, a); 
+    tshirt(x, y, w, a, col); r = w * .19; yy = y - w * .40; circle(x, yy, r, (.95, .80, .66), a); P.c.new_path(); P.c.arc(x, yy - r * .10, r * 1.16, math.pi * .92, math.pi * 2.08); P.c.curve_to(x + r * .6, yy - r * .62, x - r * .4, yy - r * .7, x - r * 1.12, yy + r * .16); P.c.close_path(); rgba((.80, .56, .24), a); P.c.fill(); [circle(x + s_ * r * .36, yy + r * .05, r * .11, INK, a) for s_ in (-1, 1)]; path(P.c, [(x - r * .42, yy + r * .42), (x - r * .2, yy + r * .72, x + r * .2, yy + r * .72, x + r * .42, yy + r * .42)], WHITE, a); 
 

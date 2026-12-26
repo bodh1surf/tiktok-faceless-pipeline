@@ -1,0 +1,79 @@
+{
+ "id": "m225",
+ "title": "He hiccupped for sixty-eight years straight",
+ "series": "It Really Happened",
+ "part": 34,
+ "series_tag": "IT REALLY HAPPENED 34",
+ "hooks": [
+  "He hiccupped for sixty-eight years straight.",
+  "A hog started a sixty-eight year hiccup.",
+  "Charles Osborne hiccupped more than four hundred million times.",
+  "He hiccupped for decades and still farmed.",
+  "One fall started a lifetime of hiccups.",
+  "The longest hiccups in history.",
+  "He hiccupped for sixty-eight years.",
+  "A farmer's hiccups wouldn't stop.",
+  "Then one morning, they stopped.",
+  "He broke a record by accident."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "He hiccupped for sixty-eight years straight. Comment your best hiccup cure. #itreallyhappened #truestory #record #funny #fyp",
+ "facts": "Charles Osborne (Nebraska farmer): hiccups began in 1922 when he fell while preparing to butcher a 350-pound hog (Guinness: fell hanging the hog; Wikipedia: hog collapsed on him); lasted about 68 years and stopped in 1990; estimated more than 430 million hiccups (Wikipedia 430 million; Guinness 420-430 million); married twice with eight children (Guinness); Guinness lists him for the longest attack of hiccups. Sources: https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877 ; https://en.wikipedia.org/wiki/Charles_Osborne_(farmer) . Say 'more than four hundred million'. Do not mention his death. US.",
+ "lines": [
+  {
+   "text": "He hiccupped for sixty-eight years straight.",
+   "caps": "HE HICCUPPED FOR|*SIXTY-EIGHT* YEARS|STRAIGHT.",
+   "gap": 0.3,
+   "picture": "frame 0: a farmer cyan YOU clutching his chest with HIC bubbles, giant 68 YEARS, ? ring; pop 0.4 s bubbles, 1.2 s ring"
+  },
+  {
+   "text": "Charles Osborne was preparing to butcher a hog when he fell.",
+   "caps": "CHARLES OSBORNE|WAS PREPARING TO|BUTCHER A HOG WHEN|HE *FELL*.",
+   "gap": 0.3,
+   "picture": "a farmer slipping beside a hanging hog"
+  },
+  {
+   "text": "Right after the fall, he started hiccupping.",
+   "caps": "RIGHT AFTER THE|FALL,|HE STARTED|*HICCUPPING*.",
+   "gap": 0.3,
+   "picture": "HIC speech bubbles over a farmer"
+  },
+  {
+   "text": "They didn't stop for more than sixty-eight years.",
+   "caps": "THEY DIDN'T *STOP*|FOR MORE THAN|SIXTY-EIGHT YEARS.",
+   "gap": 0.3,
+   "picture": "a calendar flipping through decades with HIC marks"
+  },
+  {
+   "text": "He hiccupped more than four hundred million times.",
+   "caps": "HE HICCUPPED MORE|THAN FOUR HUNDRED|*MILLION* TIMES.",
+   "gap": 0.3,
+   "picture": "a counter climbing past 400,000,000"
+  },
+  {
+   "text": "He still married, farmed, and raised a family.",
+   "caps": "HE STILL MARRIED,|*FARMED*,|AND RAISED A|FAMILY.",
+   "gap": 0.3,
+   "picture": "a farm, a wedding ring, kids"
+  },
+  {
+   "text": "Then, one morning, they just stopped.",
+   "caps": "THEN,|ONE MORNING,|THEY JUST *STOPPED*.",
+   "gap": 0.55,
+   "picture": "a quiet farmhouse morning with sunrise",
+   "punch": true
+  },
+  {
+   "text": "Guinness still lists it as the longest attack of hiccups.",
+   "caps": "*GUINNESS* STILL|LISTS IT AS THE|LONGEST ATTACK OF|HICCUPS.",
+   "gap": 0.15,
+   "picture": "a gold record certificate, gold glow"
+  }
+ ]
+}

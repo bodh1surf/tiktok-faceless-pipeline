@@ -1,0 +1,73 @@
+{
+ "id": "m233",
+ "title": "Five pence cut plastic bags by ninety percent",
+ "series": "The Real Price",
+ "part": 16,
+ "series_tag": "THE REAL PRICE 16",
+ "hooks": [
+  "Five pence cut plastic bags by ninety percent.",
+  "A five pence charge changed shopping.",
+  "England charged five pence for a bag.",
+  "Bag use fell from one hundred forty to under ten.",
+  "A tiny price tag changed England.",
+  "The five pence bag worked.",
+  "Nobody was banned. They just paid five pence.",
+  "A small charge beat a ban.",
+  "Five pence and a billion fewer bags.",
+  "The price that changed how England shops."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "Five pence cut plastic bags by ninety percent. Comment what small price would change your habits. #realprice #money #england #story #fyp",
+ "facts": "England 5p single-use carrier bag charge (introduced 2015): main supermarkets' bag sales fell by more than 95% (gov.uk) / about 90% (NPR: from 7.6 billion in 2014 to 549 million); average person bought about 140 bags a year in 2014, fewer than ten in the latest year (NPR: about 10; gov.uk: about 4); retailers donated proceeds to charities (gov.uk £178 million; NPR about £169 million). Sources: https://www.gov.uk/government/news/plastic-carrier-bag-sales-slashed-by-more-than-95-since-5p-charge-introduced ; https://www.npr.org/2019/08/01/747238169/plastic-bag-sales-fell-by-90-at-englands-large-retailers-in-past-4-years . Say 'more than ninety percent' and 'under ten'; no year. England.",
+ "lines": [
+  {
+   "text": "Five pence cut plastic bags by ninety percent.",
+   "caps": "FIVE *PENCE* CUT|PLASTIC BAGS BY|NINETY PERCENT.",
+   "gap": 0.3,
+   "picture": "frame 0: a supermarket till, a plastic bag with a 5p tag, cyan YOU holding it up, giant -90%, ? ring; pop 0.4 s bag, 1.2 s ring"
+  },
+  {
+   "text": "England made supermarkets charge five pence for a plastic bag.",
+   "caps": "ENGLAND MADE|SUPERMARKETS|*CHARGE* FIVE PENCE|FOR A PLASTIC BAG.",
+   "gap": 0.3,
+   "picture": "a till with a 5p sign over a bag"
+  },
+  {
+   "text": "Nobody was banned from using one.",
+   "caps": "NOBODY WAS *BANNED*|FROM USING ONE.",
+   "gap": 0.3,
+   "picture": "a bag hanging at a till, no ban sign"
+  },
+  {
+   "text": "It was just a tiny price tag.",
+   "caps": "IT WAS JUST A TINY|PRICE *TAG*.",
+   "gap": 0.3,
+   "picture": "a bag with a tiny price tag"
+  },
+  {
+   "text": "Within a few years, bag use at big supermarkets dropped by more than ninety percent.",
+   "caps": "WITHIN A FEW|YEARS,|BAG USE AT BIG|SUPERMARKETS|DROPPED BY MORE|THAN *NINETY*|PERCENT.",
+   "gap": 0.3,
+   "picture": "a falling bar chart past 90%"
+  },
+  {
+   "text": "The average person went from about a hundred forty bags a year to under ten.",
+   "caps": "THE AVERAGE PERSON|WENT FROM ABOUT A|*HUNDRED* FORTY BAGS|A YEAR TO UNDER|TEN.",
+   "gap": 0.55,
+   "picture": "a pile of 140 bags shrinking to a few",
+   "punch": true
+  },
+  {
+   "text": "The money went to charity, too.",
+   "caps": "THE MONEY WENT TO|*CHARITY*, TOO.",
+   "gap": 0.15,
+   "picture": "coins into a charity box, gold glow"
+  }
+ ]
+}

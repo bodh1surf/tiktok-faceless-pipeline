@@ -1,0 +1,73 @@
+{
+ "id": "m219",
+ "title": "Her job was shooting peas at windows",
+ "series": "It Really Happened",
+ "part": 31,
+ "series_tag": "IT REALLY HAPPENED 31",
+ "hooks": [
+  "Her job was shooting peas at windows.",
+  "A woman woke London by blowing peas at windows.",
+  "Before alarm clocks, someone shot peas at your window.",
+  "A job that no longer exists: human alarm clock.",
+  "The knocker-up woke workers with a pea shooter.",
+  "Mary Smith woke factory workers with dried peas.",
+  "She was paid to wake you up.",
+  "Her alarm clock was a tube and some peas.",
+  "Human alarm clocks lasted into the nineteen seventies.",
+  "The job that your phone replaced."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Her job was shooting peas at windows. Comment how you wake up. #itreallyhappened #truestory #history #funny #fyp",
+ "facts": "Knocker-ups (England): workers paid to wake factory workers by tapping windows with sticks or long poles, or blowing dried peas through a tube; Mary Smith of East London was photographed using a pea shooter in 1931 (Wikipedia: East London; Atlas Obscura: East End, 1930s); the job faded as alarm clocks and electricity became cheap, lasting in places until the 1970s (both). Sources: https://en.wikipedia.org/wiki/Knocker-up ; https://atlasobscura.com/articles/what-did-people-use-before-alarm-clocks . Do not quote pay (sources differ). England.",
+ "lines": [
+  {
+   "text": "Her job was shooting peas at windows.",
+   "caps": "HER JOB WAS|SHOOTING *PEAS* AT|WINDOWS.",
+   "gap": 0.3,
+   "picture": "frame 0: a dark street at dawn, a woman cyan YOU with a long pea-shooter tube aiming at an upstairs window, giant ? ring; pop 0.4 s tube, 1.2 s ring"
+  },
+  {
+   "text": "Before alarm clocks were cheap, factory workers paid someone to wake them.",
+   "caps": "BEFORE *ALARM*|CLOCKS WERE CHEAP,|FACTORY WORKERS|PAID SOMEONE TO|WAKE THEM.",
+   "gap": 0.3,
+   "picture": "a pricey alarm clock beside a sleeping worker"
+  },
+  {
+   "text": "Mary Smith walked the streets of East London with a long tube.",
+   "caps": "MARY SMITH WALKED|THE STREETS OF|EAST LONDON WITH A|LONG *TUBE*.",
+   "gap": 0.3,
+   "picture": "a woman walking cobbled streets with a long tube"
+  },
+  {
+   "text": "She blew dried peas at upstairs windows until the sleeper woke.",
+   "caps": "SHE BLEW *DRIED*|PEAS AT UPSTAIRS|WINDOWS UNTIL THE|SLEEPER WOKE.",
+   "gap": 0.3,
+   "picture": "peas flying at a window, a yawning man"
+  },
+  {
+   "text": "Some knocker-ups used long poles or even fishing rods.",
+   "caps": "SOME KNOCKER-UPS|USED LONG POLES OR|EVEN *FISHING* RODS.",
+   "gap": 0.3,
+   "picture": "a long pole tapping at a window"
+  },
+  {
+   "text": "In some places, the job lasted into the nineteen seventies.",
+   "caps": "IN SOME PLACES,|THE JOB *LASTED*|INTO THE NINETEEN|SEVENTIES.",
+   "gap": 0.55,
+   "picture": "a street scene with a 1970s car and the tube",
+   "punch": true
+  },
+  {
+   "text": "Today your phone does it, and it never uses peas.",
+   "caps": "TODAY YOUR *PHONE*|DOES IT,|AND IT NEVER USES|PEAS.",
+   "gap": 0.15,
+   "picture": "a phone alarm ringing, gold glow"
+  }
+ ]
+}

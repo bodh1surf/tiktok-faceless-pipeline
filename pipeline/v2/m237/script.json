@@ -1,0 +1,73 @@
+{
+ "id": "m237",
+ "title": "A lawyer and his neighbor cleaned a beach",
+ "series": "People You Know",
+ "part": 14,
+ "series_tag": "PEOPLE YOU KNOW 14",
+ "hooks": [
+  "A lawyer and his neighbor cleaned a beach.",
+  "He cleaned a beach with his eighty-four-year-old neighbor.",
+  "A lawyer removed four thousand tons of trash.",
+  "Afroz Shah started with a neighbor and a beach.",
+  "A lawyer and a neighbor beat a mountain of plastic.",
+  "One lawyer cleaned Mumbai's beach.",
+  "They cleaned two kilometers of plastic.",
+  "A beach buried in plastic.",
+  "The UN honored a lawyer with a trash picker.",
+  "He started picking up plastic with a neighbor."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "A lawyer and his neighbor cleaned a beach. Comment where you'd start cleaning. #peopleyouknow #truestory #india #environment #fyp",
+ "facts": "Afroz Shah (Mumbai lawyer): from October 2015 began clearing Versova Beach (about 2.5 km) of plastic piled high, starting with his 84-year-old neighbor; volunteers joined and local authorities later supplied trucks and excavators; more than 4,000 tons removed (UNEP: 4,000 tons; Global Voices: 5 million kg / 5,000 metric tons by March 2017); UN Environment Programme Champion of the Earth award (2016). Sources: https://www.unep.org/en/news-and-stories/story/organizer-worlds-largest-beach-clean-wins-top-un-environmental-award ; https://globalvoices.org/2017/06/28/mumbai-locals-transform-the-versova-shore-with-their-worlds-largest-beach-clean-up/ . Say 'more than four thousand tons'. Do not mention the neighbor's death. India.",
+ "lines": [
+  {
+   "text": "A lawyer and his neighbor cleaned a beach.",
+   "caps": "A LAWYER AND HIS|NEIGHBOR CLEANED A|*BEACH*.",
+   "gap": 0.3,
+   "picture": "frame 0: a beach buried in plastic bottles, a lawyer cyan YOU in a suit jacket with a trash bag beside an old man, giant ? ring; pop 0.4 s bag, 1.2 s ring"
+  },
+  {
+   "text": "Afroz Shah, a Mumbai lawyer, saw plastic piled high on Versova beach.",
+   "caps": "AFROZ SHAH,|A MUMBAI LAWYER,|SAW *PLASTIC* PILED|HIGH ON VERSOVA|BEACH.",
+   "gap": 0.3,
+   "picture": "a tall pile of plastic on a beach"
+  },
+  {
+   "text": "So he started picking it up with his neighbor, who was eighty-four.",
+   "caps": "SO HE STARTED|PICKING IT UP WITH|HIS *NEIGHBOR*,|WHO WAS|EIGHTY-FOUR.",
+   "gap": 0.3,
+   "picture": "two men with gloves picking up trash"
+  },
+  {
+   "text": "The beach was more than two kilometers long.",
+   "caps": "THE BEACH WAS MORE|THAN TWO|*KILOMETERS* LONG.",
+   "gap": 0.3,
+   "picture": "a long shoreline with a 2.5 km ruler"
+  },
+  {
+   "text": "Locals joined, then more locals, then trucks and excavators.",
+   "caps": "LOCALS JOINED,|THEN MORE LOCALS,|THEN *TRUCKS* AND|EXCAVATORS.",
+   "gap": 0.3,
+   "picture": "a crowd of volunteers and an excavator"
+  },
+  {
+   "text": "In the end, they removed more than four thousand tons of trash.",
+   "caps": "IN THE END,|THEY REMOVED MORE|THAN FOUR THOUSAND|*TONS* OF TRASH.",
+   "gap": 0.55,
+   "picture": "a mountain of bags on a scale reading 4,000 TONS",
+   "punch": true
+  },
+  {
+   "text": "The United Nations gave the lawyer a top environmental award.",
+   "caps": "THE UNITED NATIONS|GAVE THE LAWYER A|TOP ENVIRONMENTAL|*AWARD*.",
+   "gap": 0.15,
+   "picture": "a UN medal on a lawyer's jacket, gold glow"
+  }
+ ]
+}

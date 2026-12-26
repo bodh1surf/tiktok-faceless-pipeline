@@ -57,4 +57,4 @@ def _w(f):
         sparkles(t, 10, WHITE, .35)
     return g
 SCENES = [_w(f) for f in (s0, s1, s2, s3, s4, s5, s6, s7)]
-def cover(F, T): office(); stage_glow(900, F - 300, 500, GOLD, .5); pencil(900, F - 260, 900, 1, -.3)
+def cover(F, T): office(); stage_glow(540, F - 260, 460, GOLD, .5); person(260, F, 560, 'stand', look='kid', to='carry', u=.6); pencil(700, F - 300, 760, 1, -.25)

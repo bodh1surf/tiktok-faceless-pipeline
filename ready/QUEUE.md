@@ -92,5 +92,8 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 103 | m97 | A fine doubled the late parents | Mon 11 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | IN REVIEW | `ready/103-m97-fine-doubled-lateness/POST.md` |
 | 104 | m105 | The janitor graduated from the school he cleaned | Mon 11 Jan 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | IN REVIEW | `ready/104-m105-janitor-graduated/POST.md` |
 | 105 | m107 | A wrong number wished her happy birthday for eleven years | Tue 12 Jan 2027 20:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | IN REVIEW | `ready/105-m107-eleven-birthdays/POST.md` |
+| 93 | m82 | The quiet kid now signs the checks | Thu 7 Jan 2027 23:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/093-m82-quiet-kid-signs-checks/POST.md` |
+| 94 | m83 | Ray carried one photo | Wed 6 Jan 2027 20:00 | Solas - Jamie Duffy (-12 dB) | READY | `ready/094-m83-ray-carried-one-photo/POST.md` |
+| 95 | m90 | Buffett made ninety-nine percent after fifty | Wed 6 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/095-m90-buffett-after-fifty/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

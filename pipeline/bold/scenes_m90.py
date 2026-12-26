@@ -52,3 +52,6 @@ def _w(f):
         sparkles(t, 10, WHITE, .35)
     return g
 SCENES = [_w(f) for f in (s0, s1, s2, s3, s4, s5, s6, s7)]
+def cover(F, T):
+    person(300, F, 640, 'stand', look='man', to='cheer', u=1); stage_glow(780, T + 300, 380, GOLD, .6)
+    rrect(690, T + 80, 190, F - T - 80, 28); rgba(GOLD, 1); P.c.fill()

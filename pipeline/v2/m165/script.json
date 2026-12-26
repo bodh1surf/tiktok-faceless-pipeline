@@ -1,6 +1,6 @@
 {
  "id": "m165",
- "title": "He tied forty-two balloons to a chair",
+ "title": "Forty-two balloons and a lawn chair",
  "series": "It Really Happened",
  "part": 21,
  "series_tag": "IT REALLY HAPPENED 21",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "Can You Hear The Music (Ludwig Göransson)",
  "backup": "Memory Reboot (VØJ & Narvent)",
- "caption": "He tied forty-two balloons to a chair. Comment what you'd bring. #itreallyhappened #truestory #funny #fyp",
- "facts": "Larry Walters, 1982 (July 12), Los Angeles area, California: 42 helium weather balloons tied to a lawn chair; carried a sandwich, a beer, a BB/pellet gun to pop balloons; the tether snapped and he rose to about 16,000 ft; shot some balloons to descend but dropped the gun; caught power lines in Long Beach (Wikipedia: 20-minute blackout); fined $1,500 (first $4,000, reduced on appeal); told a reporter 'A man can't just sit around.' Sources: https://en.wikipedia.org/wiki/Lawnchair_Larry_flight ; https://guinnessworldrecords.com/news/2025/5/lawnchair-larry-the-man-who-ascended-16000-ft-in-a-chair-tied-to-helium-balloons . Both agree: 42 balloons, 16,000 ft, power lines, $1,500 fine. Do not give duration (45 min vs 90 min). US.",
+ "caption": "He tied 42 balloons to a lawn chair. How high would you go? #lawnchairlarry #balloons #truestory #itreallyhappened #fyp",
+ "facts": "Larry Walters, 2 July 1982, San Pedro to Long Beach, California: 42 helium weather balloons on a lawn chair; planned about 300 ft on a tether; the tether snapped; about 16,000 ft; sandwich, beer, BB gun; pilots reported a chair with balloons; dropped the gun; caught in power lines; arrested, police could not find a law he had broken, released; later fined 1,500 dollars; 'A man can't just sit around' (https://guinnessworldrecords.com/news/2025/5/lawnchair-larry-the-man-who-ascended-16000-ft-in-a-chair-tied-to-helium-balloons ; https://en.wikipedia.org/wiki/Lawnchair_Larry_flight ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "He tied forty-two balloons to a chair.",
-   "caps": "HE TIED *FORTY-TWO*|BALLOONS TO A|CHAIR.",
-   "gap": 0.3,
-   "picture": "frame 0: a cheap lawn chair rising on a bundle of balloons, cyan YOU sitting in it with a sandwich, giant 42, ? ring; pop 0.4 s chair, 1.2 s ring"
+   "text": "He tied forty-two balloons to a lawn chair.",
+   "caps": "HE TIED FORTY-TWO|*BALLOONS* TO A|LAWN CHAIR.",
+   "gap": 0.3
   },
   {
-   "text": "Larry Walters packed a sandwich, a beer, and a gun to pop balloons.",
-   "caps": "LARRY WALTERS|PACKED A *SANDWICH*,|A BEER,|AND A GUN TO POP|BALLOONS.",
-   "gap": 0.3,
-   "picture": "a sandwich, a beer, a pellet gun on a lap"
+   "text": "Larry Walters wanted to float about three hundred feet up. He packed a sandwich and a beer.",
+   "caps": "LARRY WALTERS|WANTED TO FLOAT|ABOUT THREE|*HUNDRED* FEET UP.|HE PACKED A|SANDWICH AND A|BEER.",
+   "gap": 0.3
   },
   {
-   "text": "Then the rope snapped, and the chair shot up into the sky.",
-   "caps": "THEN THE ROPE|*SNAPPED*,|AND THE CHAIR SHOT|UP INTO THE SKY.",
-   "gap": 0.3,
-   "picture": "a snapped rope, the chair rising, a tiny house below"
+   "text": "Then the rope snapped.",
+   "caps": "THEN THE ROPE|*SNAPPED*.",
+   "gap": 0.3
   },
   {
-   "text": "He rose to sixteen thousand feet.",
-   "caps": "HE ROSE TO *SIXTEEN*|THOUSAND FEET.",
-   "gap": 0.3,
-   "picture": "an altitude gauge reading 16,000 FT"
+   "text": "He went up to sixteen thousand feet.",
+   "caps": "HE WENT UP TO|SIXTEEN *THOUSAND*|FEET.",
+   "gap": 0.3
   },
   {
-   "text": "He shot some balloons to come down, then dropped the gun.",
-   "caps": "HE SHOT SOME|BALLOONS TO COME|DOWN,|THEN *DROPPED* THE|GUN.",
-   "gap": 0.3,
-   "picture": "a falling gun, balloons popping"
+   "text": "Pilots reported a flying chair.",
+   "caps": "*PILOTS* REPORTED A|FLYING CHAIR.",
+   "gap": 0.3
   },
   {
-   "text": "He drifted into power lines in Long Beach and knocked out the power.",
-   "caps": "HE DRIFTED INTO|POWER *LINES* IN|LONG BEACH AND|KNOCKED OUT THE|POWER.",
-   "gap": 0.3,
-   "picture": "power lines, a sparking transformer, dark windows"
+   "text": "He had a pellet gun to pop the balloons. He popped a few. Then he dropped it.",
+   "caps": "HE HAD A PELLET|GUN TO POP THE|BALLOONS.|HE POPPED A FEW.|THEN HE *DROPPED*|IT.",
+   "gap": 0.3
   },
   {
-   "text": "The fine was fifteen hundred dollars.",
-   "caps": "THE FINE WAS|*FIFTEEN* HUNDRED|DOLLARS.",
-   "gap": 0.55,
-   "picture": "a ticket stamped $1500 with no sign, a coin stack",
-   "punch": true
+   "text": "He came down in some power lines. The police arrested him. They just couldn't work out what for.",
+   "caps": "HE CAME DOWN IN|SOME POWER LINES.|THE POLICE|ARRESTED HIM.|THEY JUST|COULDN'T WORK OUT|WHAT *FOR*.",
+   "gap": 0.45
   },
   {
-   "text": "He told a reporter, a man can't just sit around.",
-   "caps": "HE TOLD A|REPORTER,|A MAN CAN'T JUST|*SIT* AROUND.",
+   "text": "He said, a man can't just sit around.",
+   "caps": "HE SAID,|A MAN CAN'T JUST|*SIT* AROUND.",
    "gap": 0.15,
-   "picture": "a lawn chair on the ground with a thumbs up, gold glow"
+   "punch": true
   }
  ]
 }

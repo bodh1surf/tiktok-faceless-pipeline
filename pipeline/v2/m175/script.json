@@ -1,6 +1,6 @@
 {
  "id": "m175",
- "title": "He published his first book at ninety-six",
+ "title": "He wrote forty books. Publishers said no.",
  "series": "Started Late",
  "part": 8,
  "series_tag": "STARTED LATE 8",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Memory Reboot (VØJ & Narvent)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "He published his first book at ninety-six. Comment what you'd start at ninety-three. #startedlate #author #truestory #neverlate #fyp",
- "facts": "Harry Bernstein (born 1910, Stockport, England): worked as a script reader and a trade-magazine editor, wanted to be an author; publishers rejected his work and he destroyed most manuscripts (Inquirer obituary); began The Invisible Wall at 93, a memoir of his childhood in a mill town with a Jewish side and a Christian side of one street; published at 96; later books The Dream and The Golden Willow; foreign editions in several countries (Inquirer). Sources: https://en.wikipedia.org/wiki/Harry_Bernstein ; https://www.inquirer.com/philly/obituaries/20110606_Harry_Bernstein__101__author_at_age_96.html . Do not mention deaths. England/US.",
+ "caption": "He wrote 40 books. Publishers said no. When would you have quit? #startedlate #books #writer #truestory #fyp",
+ "facts": "Harry Bernstein, born 1910, Stockport, England: wrote 40 other books and destroyed most of the manuscripts after publishers rejected them; MGM script reader and editor of a construction trade magazine; began The Invisible Wall at 93, published at 96; then The Dream, The Golden Willow and What Happened to Rose (https://www.inquirer.com/philly/obituaries/20110606_Harry_Bernstein__101__author_at_age_96.html ; https://en.wikipedia.org/wiki/Harry_Bernstein ). No deaths mentioned. Checked 26 Dec.",
  "lines": [
   {
-   "text": "He published his first book at ninety-six.",
-   "caps": "HE PUBLISHED HIS|FIRST BOOK AT|*NINETY-SIX*.",
-   "gap": 0.3,
-   "picture": "frame 0: a tiny old man cyan YOU holding a thick book with a giant 96 on the cover, ? ring; pop 0.4 s book, 1.2 s ring"
+   "text": "He wrote forty books. Publishers said no.",
+   "caps": "HE WROTE *FORTY*|BOOKS.|PUBLISHERS SAID|NO.",
+   "gap": 0.3
   },
   {
-   "text": "Harry Bernstein worked on magazines and film scripts, and wanted to be an author.",
-   "caps": "HARRY BERNSTEIN|WORKED ON|*MAGAZINES* AND FILM|SCRIPTS,|AND WANTED TO BE|AN AUTHOR.",
-   "gap": 0.3,
-   "picture": "a stack of scripts and a magazine"
+   "text": "So Harry Bernstein destroyed most of them.",
+   "caps": "SO HARRY|BERNSTEIN|*DESTROYED* MOST OF|THEM.",
+   "gap": 0.3
   },
   {
-   "text": "Publishers kept rejecting his books, so he tore up most of them.",
-   "caps": "PUBLISHERS KEPT|*REJECTING* HIS|BOOKS,|SO HE TORE UP MOST|OF THEM.",
-   "gap": 0.3,
-   "picture": "torn pages falling, rejection stamps"
+   "text": "He read movie scripts for a living, and edited a magazine about building sites.",
+   "caps": "HE READ MOVIE|SCRIPTS FOR A|LIVING,|AND EDITED A|MAGAZINE ABOUT|*BUILDING* SITES.",
+   "gap": 0.3
   },
   {
-   "text": "At ninety-three, he sat down and wrote about his childhood in an English mill town.",
-   "caps": "AT NINETY-THREE,|HE SAT DOWN AND|WROTE ABOUT HIS|*CHILDHOOD* IN AN|ENGLISH MILL TOWN.",
-   "gap": 0.3,
-   "picture": "a typewriter, a row of small brick houses"
+   "text": "Then, at ninety-three, he started again.",
+   "caps": "THEN,|AT *NINETY-THREE*,|HE STARTED AGAIN.",
+   "gap": 0.3
   },
   {
-   "text": "The book was about a street split between Jewish and Christian families.",
-   "caps": "THE BOOK WAS ABOUT|A *STREET* SPLIT|BETWEEN JEWISH AND|CHRISTIAN|FAMILIES.",
-   "gap": 0.3,
-   "picture": "a street with a line drawn down the middle"
+   "text": "He wrote about the street he grew up on. Jewish families on one side. Christian families on the other.",
+   "caps": "HE WROTE ABOUT|THE STREET HE|GREW UP ON.|JEWISH FAMILIES|ON ONE SIDE.|CHRISTIAN|FAMILIES ON THE|*OTHER*.",
+   "gap": 0.3
   },
   {
-   "text": "It came out when he was ninety-six, and he went on to write more.",
-   "caps": "IT CAME OUT WHEN|HE WAS *NINETY-SIX*,|AND HE WENT ON TO|WRITE MORE.",
-   "gap": 0.55,
-   "picture": "a book on a shelf with a gold ribbon",
-   "punch": true
+   "text": "It was published when he was ninety-six.",
+   "caps": "IT WAS PUBLISHED|WHEN HE WAS|*NINETY-SIX*.",
+   "gap": 0.3
   },
   {
-   "text": "Not bad for a man the publishers had given up on.",
-   "caps": "NOT BAD FOR A MAN|THE *PUBLISHERS* HAD|GIVEN UP ON.",
+   "text": "He wrote three more after that.",
+   "caps": "HE WROTE THREE|*MORE* AFTER THAT.",
+   "gap": 0.45
+  },
+  {
+   "text": "Book forty-one was the one.",
+   "caps": "BOOK FORTY-ONE|WAS THE *ONE*.",
    "gap": 0.15,
-   "picture": "a shrugging publisher beside a bestseller sign, gold glow"
+   "punch": true
   }
  ]
 }

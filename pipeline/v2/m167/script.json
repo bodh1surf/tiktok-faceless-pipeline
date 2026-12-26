@@ -1,6 +1,6 @@
 {
  "id": "m167",
- "title": "Eight hundred strangers guessed an ox's weight",
+ "title": "800 strangers guessed the weight of an ox",
  "series": "What People Really Do",
  "part": 17,
  "series_tag": "WHAT PEOPLE REALLY DO 17",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "where am i supposed to go? (ridgeclub)",
  "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
- "caption": "Eight hundred strangers guessed an ox's weight. Comment what you'd guess. #whatpeoplereallydo #psychology #crowd #study #fyp",
- "facts": "Galton (1907, Nature 'Vox populi'): at the West of England Fat Stock and Poultry Exhibition, Plymouth (1906), visitors paid sixpence for a numbered card to guess the dressed weight of an ox; 800 cards issued, 787 usable (Galton) ; median guess 1,207 lb; actual dressed weight 1,198 lb; the median was 9 lb (about 0.8%) too high. Sources: https://en.wikipedia.org/wiki/Wisdom_of_the_crowd ; https://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1907-vox-populi_1.htm . Say 'about eight hundred'. UK.",
+ "caption": "800 strangers guessed the weight of an ox. Who do you trust, one expert or everyone? #psychology #crowd #study #whatpeoplereallydo #fyp",
+ "facts": "Francis Galton 1907, Vox Populi, Nature: weight-judging competition, Plymouth 1906, 800 cards, 787 usable. Kenneth Wallis 2014, Revisiting Francis Galton's Forecasting Competition, Statistical Science 29(3), from the original worksheets: mean guess 1,197 lb, corrected dressed weight 1,197 lb, so the mean has zero error (https://arxiv.org/pdf/1410.3989 ; https://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1907-vox-populi_1.htm ). Galton's own printed figures were 1,207 (median) and 1,198. Checked 26 Dec.",
  "lines": [
   {
-   "text": "Eight hundred strangers guessed an ox's weight.",
-   "caps": "EIGHT HUNDRED|STRANGERS GUESSED|AN *OX'S* WEIGHT.",
-   "gap": 0.3,
-   "picture": "frame 0: a huge ox at a county fair with a number card on a pole, cyan YOU holding a ticket, giant 800, ? ring; pop 0.4 s ox, 1.2 s ring"
+   "text": "Eight hundred strangers guessed the weight of an ox.",
+   "caps": "EIGHT HUNDRED|STRANGERS GUESSED|THE WEIGHT OF AN|*OX*.",
+   "gap": 0.3
   },
   {
-   "text": "Each person wrote a number on a card, and a scientist named Francis Galton collected them.",
-   "caps": "EACH PERSON WROTE|A NUMBER ON A|CARD,|AND A SCIENTIST|NAMED FRANCIS|*GALTON* COLLECTED|THEM.",
-   "gap": 0.3,
-   "picture": "a pile of paper cards and a man with a pencil"
+   "text": "They wrote it on cards, at a country fair, to win a prize.",
+   "caps": "THEY WROTE IT ON|*CARDS*,|AT A COUNTRY|FAIR,|TO WIN A PRIZE.",
+   "gap": 0.3
   },
   {
-   "text": "Then he took the middle guess. It was twelve hundred seven pounds.",
-   "caps": "THEN HE TOOK THE|*MIDDLE* GUESS.|IT WAS TWELVE|HUNDRED SEVEN|POUNDS.",
-   "gap": 0.3,
-   "picture": "a scale and a number 1207 LB"
+   "text": "Some guesses were far too low. Some were far too high.",
+   "caps": "SOME GUESSES WERE|FAR TOO LOW.|SOME WERE FAR TOO|*HIGH*.",
+   "gap": 0.3
   },
   {
-   "text": "The ox really weighed eleven hundred ninety-eight pounds.",
-   "caps": "THE OX REALLY|WEIGHED ELEVEN|HUNDRED|*NINETY-EIGHT*|POUNDS.",
-   "gap": 0.3,
-   "picture": "the ox on a scale reading 1198 LB"
+   "text": "Then a scientist called Francis Galton borrowed the cards, and added them up.",
+   "caps": "THEN A SCIENTIST|CALLED FRANCIS|GALTON BORROWED|THE CARDS,|AND ADDED THEM|*UP*.",
+   "gap": 0.3
   },
   {
-   "text": "The crowd missed by nine pounds.",
-   "caps": "THE CROWD MISSED|BY *NINE* POUNDS.",
-   "gap": 0.55,
-   "picture": "a tiny gap between 1207 and 1198, a tick mark",
-   "punch": true
+   "text": "The average guess was eleven hundred and ninety-seven pounds.",
+   "caps": "THE AVERAGE GUESS|WAS ELEVEN|HUNDRED AND|*NINETY-SEVEN*|POUNDS.",
+   "gap": 0.3
   },
   {
-   "text": "He later published it in a journal called Nature.",
-   "caps": "HE LATER PUBLISHED|IT IN A JOURNAL|CALLED *NATURE*.",
-   "gap": 0.3,
-   "picture": "a journal cover"
+   "text": "The ox weighed eleven hundred and ninety-seven pounds.",
+   "caps": "THE OX WEIGHED|ELEVEN HUNDRED|AND *NINETY-SEVEN*|POUNDS.",
+   "gap": 0.3
   },
   {
-   "text": "Alone, they were guessing. Together, they were basically a scale.",
-   "caps": "ALONE,|THEY WERE|GUESSING.|TOGETHER,|THEY WERE|BASICALLY A *SCALE*.",
+   "text": "Most of them got it wrong. Together, they got it right.",
+   "caps": "MOST OF THEM GOT|IT WRONG.|TOGETHER,|THEY GOT IT|*RIGHT*.",
+   "gap": 0.45
+  },
+  {
+   "text": "So who do you trust, one expert or everyone?",
+   "caps": "SO WHO DO YOU|TRUST,|ONE EXPERT OR|*EVERYONE*?",
    "gap": 0.15,
-   "picture": "a crowd silhouette stepping onto a scale, gold glow"
+   "punch": true
   }
  ]
 }

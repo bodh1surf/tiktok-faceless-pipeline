@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Cornfield Chase (Hans Zimmer)",
  "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
- "caption": "He traded a paperclip for a house. Comment what you'd start with. #itreallyhappened #truestory #paperclip #bartering #fyp",
- "facts": "Kyle MacDonald, then 26, of Montreal: July 2005 offered one red paperclip online (Craigslist) for something bigger; 14 trades in all; the first was a fish-shaped pen; the 14th, about a year and a day after he started (July 2006), was a two-story house in Kipling, Saskatchewan, offered by the town in exchange for a movie role (Wikipedia list of trades: fish pen, doorknob, camp stove, generator, party, snowmobile, trip, box truck, recording contract, a year's rent, an afternoon with Alice Cooper, a snow globe, a movie role, the house). Sources: https://en.wikipedia.org/wiki/One_red_paperclip ; https://abcnews.com/Technology/story?id=2192233 (ABC confirms 26, Montreal, 14 trades, a year and a day, fish pen, Kipling house; the middle items are Wikipedia only). Canada.",
+ "caption": "He traded a paperclip for a house. What would you start with? #redpaperclip #truestory #trading #itreallyhappened #fyp",
+ "facts": "Kyle MacDonald, Montreal, 12 July 2005 to 12 July 2006, 14 trades: fish pen, doorknob, camp stove, generator, instant party, snowmobile, trip, box truck, recording contract, a year's rent, an afternoon with Alice Cooper, a Kiss snow globe, a movie role (Corbin Bernsen), a house in Kipling, Saskatchewan (https://en.wikipedia.org/wiki/One_red_paperclip ; https://abcnews.com/Technology/story?id=2192233 ); blog readers were upset by the snow globe, Bernsen has over 6,000 snow globes (https://guideposts.org/articles/?p=22301 ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "He traded one red paperclip for a house.",
-   "caps": "HE TRADED ONE RED|PAPERCLIP FOR A|*HOUSE*.",
-   "gap": 0.3,
-   "picture": "frame 0: a tiny red paperclip glowing in a palm of cyan YOU, giant HOUSE ghost behind it, ? ring; pop 0.4 s clip, 1.2 s house"
+   "text": "He traded a paperclip for a house.",
+   "caps": "HE TRADED A|*PAPERCLIP* FOR A|HOUSE.",
+   "gap": 0.3
   },
   {
-   "text": "Kyle MacDonald put a red paperclip online and asked for something bigger.",
-   "caps": "KYLE MACDONALD PUT|A RED *PAPERCLIP*|ONLINE AND ASKED|FOR SOMETHING|BIGGER.",
-   "gap": 0.3,
-   "picture": "a laptop screen with a red paperclip listing"
+   "text": "Kyle MacDonald put one red paperclip online, and asked for something bigger.",
+   "caps": "KYLE MACDONALD|PUT ONE RED|PAPERCLIP ONLINE,|AND ASKED FOR|SOMETHING *BIGGER*.",
+   "gap": 0.3
   },
   {
-   "text": "First trade, a pen shaped like a fish. Then a doorknob, then a camp stove.",
-   "caps": "FIRST TRADE,|A PEN SHAPED LIKE|A *FISH*.|THEN A DOORKNOB,|THEN A CAMP STOVE.",
-   "gap": 0.3,
-   "picture": "a fish-shaped pen, a doorknob, a camp stove in a row"
+   "text": "He got a pen shaped like a fish.",
+   "caps": "HE GOT A PEN|SHAPED LIKE A|*FISH*.",
+   "gap": 0.3
   },
   {
-   "text": "Each swap went a little higher. Every person thought they got the better deal.",
-   "caps": "EACH *SWAP* WENT A|LITTLE HIGHER.|EVERY PERSON|THOUGHT THEY GOT|THE BETTER DEAL.",
-   "gap": 0.3,
-   "picture": "two hands swapping objects, a staircase of items rising"
+   "text": "Then a doorknob. A camp stove. A snowmobile. A truck.",
+   "caps": "THEN A DOORKNOB.|A CAMP STOVE.|A *SNOWMOBILE*.|A TRUCK.",
+   "gap": 0.3
   },
   {
-   "text": "The fourteenth trade was a movie role, and a small town in Canada gave him a house for it.",
-   "caps": "THE FOURTEENTH|TRADE WAS A MOVIE|*ROLE*,|AND A SMALL TOWN|IN CANADA GAVE HIM|A HOUSE FOR IT.",
-   "gap": 0.3,
-   "picture": "a movie clapperboard and a house key"
+   "text": "Then he swapped an afternoon with a rock star for a snow globe. His fans were furious.",
+   "caps": "THEN HE SWAPPED|AN AFTERNOON WITH|A ROCK STAR FOR A|*SNOW* GLOBE.|HIS FANS WERE|FURIOUS.",
+   "gap": 0.3
   },
   {
-   "text": "Fourteen trades. One year and one day. One house.",
-   "caps": "*FOURTEEN* TRADES.|ONE YEAR AND ONE|DAY.|ONE HOUSE.",
-   "gap": 0.55,
-   "picture": "a calendar page and a small two story house",
-   "punch": true
+   "text": "But one actor collected snow globes. He had over six thousand.",
+   "caps": "BUT ONE ACTOR|COLLECTED SNOW|GLOBES.|HE HAD OVER SIX|*THOUSAND*.",
+   "gap": 0.3
   },
   {
-   "text": "Go check your desk drawer.",
-   "caps": "GO CHECK YOUR DESK|*DRAWER*.",
+   "text": "He gave Kyle a movie role for it. And a small town in Canada gave him a house for the role.",
+   "caps": "HE GAVE KYLE A|MOVIE ROLE FOR|IT.|AND A SMALL TOWN|IN CANADA GAVE|HIM A *HOUSE* FOR|THE ROLE.",
+   "gap": 0.45
+  },
+  {
+   "text": "Fourteen trades. One year. What's in your desk drawer?",
+   "caps": "FOURTEEN TRADES.|ONE YEAR.|WHAT'S IN YOUR|*DESK* DRAWER?",
    "gap": 0.15,
-   "picture": "an open desk drawer with a single red paperclip, gold glow"
+   "punch": true
   }
  ]
 }

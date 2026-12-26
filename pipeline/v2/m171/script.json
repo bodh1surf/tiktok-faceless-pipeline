@@ -1,6 +1,6 @@
 {
  "id": "m171",
- "title": "Tokyo paid three million dollars for one fish",
+ "title": "This fish cost three million dollars",
  "series": "The Real Price",
  "part": 7,
  "series_tag": "THE REAL PRICE 7",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "Tokyo paid three million dollars for one fish. Comment the most you'd pay for dinner. #realprice #japan #sushi #story #fyp",
- "facts": "Tokyo (Toyosu market), first tuna auction of 2019: a 278 kg (612 lb) bluefin sold for ¥333.6 million (about $3.1M); buyer Kiyoshi Kimura of the Sushi Zanmai chain, who has often won the annual auction; usual prices up to about $40/lb (PBS). About $5,000 a pound is my own division (3.1M / 612 lb). Sources: https://www.pbs.org/newshour/world/bluefin-goes-for-3-million-at-1st-2019-sale-at-tokyo-market ; https://www.cbsnews.com/amp/news/bluefin-tuna-kiyoshi-kimura-toyosu-market-record-price-today-2019-01-05 . Say 'about'; no year. Researcher to confirm the reason (publicity) from a second page before voicing.",
+ "caption": "This fish cost 3 million dollars. Would you taste the difference? #realprice #tuna #japan #truestory #fyp",
+ "facts": "Kiyoshi Kimura, Sushi Zanmai, first tuna auction of 2019, Toyosu, Tokyo: 278 kg (612 lb) bluefin, 333.6 million yen, about 3.1 million dollars, over 5,000 a pound; usual price up to 40 a pound; highest bidder in eight of nine years; 'I think I did (pay) a little too much' (https://www.npr.org/2019/01/05/682526465/threatened-bluefin-tuna-sells-for-5-000-per-pound-in-tokyo-market ; https://www.pbs.org/newshour/world/bluefin-goes-for-3-million-at-1st-2019-sale-at-tokyo-market ; https://en.wikipedia.org/wiki/Kiyoshi_Kimura ); served in his restaurant that day at regular prices (https://soranews24.com/2019/01/06/tuna-sells-for-record-333-6-million-yen-at-toyosu-fish-market-auction-in-tokyo/ ); bids are about media attention (https://www.seafoodsource.com/news/supply-trade/first-2020-bluefin-sold-at-toyosu-market-snags-second-highest-price-ever-but-what-it-really-worth ). Not called a record: beaten in January 2026. Checked 26 Dec.",
  "lines": [
   {
-   "text": "One tuna sold for three million dollars.",
-   "caps": "ONE *TUNA* SOLD FOR|THREE MILLION|DOLLARS.",
-   "gap": 0.3,
-   "picture": "frame 0: an auction hall in Tokyo, a giant frozen tuna on a pallet, a paddle raised by cyan YOU, giant $3M ghost (draw, not spoken), ? ring; pop 0.4 s tuna, 1.2 s ring"
+   "text": "This fish cost three million dollars.",
+   "caps": "THIS FISH COST|THREE *MILLION*|DOLLARS.",
+   "gap": 0.3
   },
   {
-   "text": "It weighed about six hundred pounds.",
-   "caps": "IT WEIGHED ABOUT|SIX HUNDRED|*POUNDS*.",
-   "gap": 0.3,
-   "picture": "a tuna on a scale reading 612 LB"
+   "text": "It's a bluefin tuna. Six hundred pounds of it.",
+   "caps": "IT'S A BLUEFIN|*TUNA*.|SIX HUNDRED|POUNDS OF IT.",
+   "gap": 0.3
   },
   {
-   "text": "At the first auction of the year, tuna usually goes for up to forty dollars a pound.",
-   "caps": "AT THE FIRST|AUCTION OF THE|YEAR,|TUNA USUALLY GOES|FOR UP TO *FORTY*|DOLLARS A POUND.",
-   "gap": 0.3,
-   "picture": "a price tag $40/LB beside a tuna slice"
+   "text": "Tuna like that usually sells for up to forty dollars a pound. This one was five thousand.",
+   "caps": "TUNA LIKE THAT|USUALLY SELLS FOR|UP TO FORTY|DOLLARS A POUND.|THIS ONE WAS FIVE|*THOUSAND*.",
+   "gap": 0.3
   },
   {
-   "text": "This one cost about five thousand dollars a pound.",
-   "caps": "THIS ONE COST|ABOUT *FIVE*|THOUSAND DOLLARS A|POUND.",
-   "gap": 0.55,
-   "picture": "a tag $5000/LB over the tuna, a counter spinning",
-   "punch": true
+   "text": "The buyer runs a chain of sushi restaurants.",
+   "caps": "THE BUYER RUNS A|CHAIN OF *SUSHI*|RESTAURANTS.",
+   "gap": 0.3
   },
   {
-   "text": "A sushi chain owner named Kiyoshi Kimura won it. He has won this auction many times.",
-   "caps": "A SUSHI CHAIN|OWNER NAMED|KIYOSHI *KIMURA* WON|IT.|HE HAS WON THIS|AUCTION MANY|TIMES.",
-   "gap": 0.3,
-   "picture": "a chef holding a trophy tuna, a paddle"
+   "text": "He wins the first auction of the year almost every year.",
+   "caps": "HE WINS THE FIRST|AUCTION OF THE|YEAR ALMOST *EVERY*|YEAR.",
+   "gap": 0.3
   },
   {
-   "text": "He said the quality was the best.",
-   "caps": "HE SAID THE|*QUALITY* WAS THE|BEST.",
-   "gap": 0.3,
-   "picture": "a thumbs up, a sushi plate"
+   "text": "Then he slices it up, and sells it at the normal price.",
+   "caps": "THEN HE SLICES IT|UP,|AND SELLS IT AT|THE *NORMAL* PRICE.",
+   "gap": 0.3
   },
   {
-   "text": "Every slice has a lot to prove.",
-   "caps": "EVERY *SLICE* HAS A|LOT TO PROVE.",
+   "text": "So he loses a fortune on the fish. And the whole world prints his name.",
+   "caps": "SO HE LOSES A|FORTUNE ON THE|FISH.|AND THE WHOLE|WORLD PRINTS HIS|*NAME*.",
+   "gap": 0.45
+  },
+  {
+   "text": "Afterwards he said, I think I paid a little too much.",
+   "caps": "AFTERWARDS HE|SAID,|I THINK I PAID A|LITTLE TOO *MUCH*.",
    "gap": 0.15,
-   "picture": "one slice of tuna on rice, gold glow"
+   "punch": true
   }
  ]
 }

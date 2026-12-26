@@ -1,6 +1,6 @@
 {
  "id": "m163",
- "title": "He planted a forest by himself",
+ "title": "One man planted a forest bigger than Central Park",
  "series": "It Really Happened",
  "part": 20,
  "series_tag": "IT REALLY HAPPENED 20",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "Time (Hans Zimmer)",
- "caption": "He planted a forest by himself. Comment what you'd do for forty years. #itreallyhappened #truestory #india #forest #fyp",
- "facts": "Jadav Payeng (born 1959, Assam, India): from 1979 planted bamboo on a bare Brahmaputra sandbar and kept planting for nearly four decades; the forest now covers about 1,300 acres (Wikipedia 1,360 acres / 550 ha); Bengal tigers, deer, monkeys, elephants, many birds; nicknamed Forest Man of India; Padma Shri 2015. Sources: https://en.wikipedia.org/wiki/Jadav_Payeng ; https://www.npr.org/sections/parallels/2017/12/26/572421590/hed-take-his-own-life-before-killing-a-tree-meet-india-s-forest-man (NPR: ~1,300 acres, nearly four decades, bamboo first, tigers/deer/monkeys/elephants). Both agree on bamboo, 1979, ~1,300 acres, nearly 40 years. India.",
+ "caption": "One man planted a forest bigger than Central Park. What could you do in 40 years? #forest #india #truestory #itreallyhappened #fyp",
+ "facts": "Jadav Payeng, Assam, India: began in 1979 after seeing dead snakes piled on hot sand with no shade; bamboo first, then other trees; nearly four decades; about 1,300 acres; tigers, deer, monkeys, about 115 elephants visit; forest department staff were shocked to find it; crosses the river by boat before dawn, then cycles about 2 miles (https://www.npr.org/sections/parallels/2017/12/26/572421590/hed-take-his-own-life-before-killing-a-tree-meet-india-s-forest-man ; https://en.wikipedia.org/wiki/Jadav_Payeng ). Central Park is 843 acres (https://en.wikipedia.org/wiki/Central_Park ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "He planted a forest by himself.",
-   "caps": "HE PLANTED A|*FOREST* BY HIMSELF.",
-   "gap": 0.3,
-   "picture": "frame 0: a bare sandbar, cyan YOU holding one tiny bamboo seedling, giant 1,300 ACRES ghost forest behind, ? ring; pop 0.4 s seedling, 1.2 s ring"
+   "text": "One man planted a forest bigger than Central Park.",
+   "caps": "ONE MAN PLANTED A|FOREST BIGGER|THAN *CENTRAL*|PARK.",
+   "gap": 0.3
   },
   {
-   "text": "Jadav Payeng started with bamboo on a bare sandbar in India.",
-   "caps": "JADAV PAYENG|STARTED WITH|*BAMBOO* ON A BARE|SANDBAR IN INDIA.",
-   "gap": 0.3,
-   "picture": "a sandbar, bamboo shoots in a row"
+   "text": "In India, Jadav Payeng found dead snakes on a bare sandbar. There was no shade anywhere.",
+   "caps": "IN INDIA,|JADAV PAYENG|FOUND DEAD *SNAKES*|ON A BARE|SANDBAR.|THERE WAS NO|SHADE ANYWHERE.",
+   "gap": 0.3
   },
   {
-   "text": "He kept planting for nearly forty years.",
-   "caps": "HE KEPT PLANTING|FOR NEARLY *FORTY*|YEARS.",
-   "gap": 0.3,
-   "picture": "a calendar flipping, a hand with a shovel"
+   "text": "So he planted bamboo.",
+   "caps": "SO HE PLANTED|*BAMBOO*.",
+   "gap": 0.3
   },
   {
-   "text": "Today the forest covers more than thirteen hundred acres.",
-   "caps": "TODAY THE FOREST|COVERS MORE THAN|*THIRTEEN* HUNDRED|ACRES.",
-   "gap": 0.3,
-   "picture": "a green forest map beside a city park outline"
+   "text": "He kept going back, for nearly forty years.",
+   "caps": "HE KEPT GOING|BACK,|FOR NEARLY *FORTY*|YEARS.",
+   "gap": 0.3
   },
   {
-   "text": "Tigers live there. So do deer, monkeys and elephants.",
-   "caps": "*TIGERS* LIVE THERE.|SO DO DEER,|MONKEYS AND|ELEPHANTS.",
-   "gap": 0.3,
-   "picture": "a tiger between trees, elephant silhouette"
+   "text": "The forest grew to thirteen hundred acres.",
+   "caps": "THE FOREST GREW|TO THIRTEEN|HUNDRED *ACRES*.",
+   "gap": 0.3
   },
   {
-   "text": "People call him the Forest Man of India.",
-   "caps": "PEOPLE CALL HIM|THE *FOREST* MAN OF|INDIA.",
-   "gap": 0.55,
-   "picture": "a name banner and a gold medal",
-   "punch": true
+   "text": "When the forest department found it, they were shocked.",
+   "caps": "WHEN THE FOREST|DEPARTMENT FOUND|IT,|THEY WERE|*SHOCKED*.",
+   "gap": 0.3
   },
   {
-   "text": "The tigers moved in without sending a letter.",
-   "caps": "THE TIGERS MOVED|IN WITHOUT SENDING|A *LETTER*.",
+   "text": "By then the elephants had moved in. So had the tigers.",
+   "caps": "BY THEN THE|*ELEPHANTS* HAD|MOVED IN.|SO HAD THE|TIGERS.",
+   "gap": 0.45
+  },
+  {
+   "text": "He still goes every morning. By boat, and then by bike.",
+   "caps": "HE STILL GOES|EVERY MORNING.|BY BOAT,|AND THEN BY *BIKE*.",
    "gap": 0.15,
-   "picture": "a tiger holding no letter, a mailbox crossed out, gold glow"
+   "punch": true
   }
  ]
 }

@@ -450,3 +450,65 @@ def sign(x, y, w, s, a=1.0, col=(.93, .90, .80), ink=RED, rot=0.0, sub=''):
 def heart(x, y, w, a=1.0, col=(.90, .28, .30)):
     """solid heart centred on (x, y), w = half width."""
     shape([('M', x, y + w * .85), ('C', x - w * 1.35, y - w * .05, x - w * .85, y - w * 1.05, x, y - w * .42), ('C', x + w * .85, y - w * 1.05, x + w * 1.35, y - w * .05, x, y + w * .85)], col, a)
+
+# ---- fourth set, 26 Dec 2026: school, bus, plane ----
+def sandwich(x, y, w, a=1.0, rot=0.0):
+    """towering sandwich standing on y, .72 w tall: bread, lettuce, cheese, tomato, ham, bread."""
+    shadow(x, y, w, a * (rot == 0))
+    with _u(x, y, w, rot):
+        B, C = (.86, .64, .36), (.96, .86, .64)
+        shape([('M', -.5, 0), ('L', .5, 0), ('L', .5, -.15), ('L', -.5, -.15)], C, a, B, .022); shape([('M', -.53, -.15), ('L', .53, -.15), ('L', .50, -.22), ('L', -.50, -.22)], (.90, .52, .50), a)
+        shape([('M', -.54, -.22), ('L', .54, -.22), ('L', .30, -.28), ('L', .14, -.22), ('L', -.06, -.29), ('L', -.54, -.28)], (.98, .78, .24), a); shape([('M', -.50, -.27), ('L', .50, -.27), ('L', .50, -.34), ('L', -.50, -.34)], (.86, .26, .22), a)
+        shape([('M', -.56, -.34)] + [('C', -.56 + .14 * i + .03, -.44, -.56 + .14 * i + .11, -.44, -.56 + .14 * (i + 1), -.34) for i in range(8)] + [('L', .56, -.31), ('L', -.56, -.31)], (.38, .68, .30), a)
+        shape([('M', -.5, -.40), ('C', -.54, -.68, -.28, -.72, 0, -.72), ('C', .28, -.72, .54, -.68, .5, -.40)], B, a, shade(B, .8), .018); [shape([('M', q, -.62 + .10 * abs(q)), ('L', q + .05, -.60 + .10 * abs(q))], None, a, C, .02, False) for q in (-.28, -.10, .08, .24)]
+def lunchbox(x, y, w, a=1.0, openp=1.0, col=(.80, .42, .58)):
+    """tin lunchbox standing on y; openp lifts the lid to show it is empty."""
+    h = w * .52; shadow(x, y, w, a)
+    if openp > 0: frect(x - w * .5, y - h - h * .92 * openp, w, h * .92 * openp, w * .05, shade(col, .75), a); frect(x - w * .44, y - h - h * .84 * openp, w * .88, h * .76 * openp, w * .04, shade(col, .5), a); oval(x, y - h, w * .47, h * .10, (.10, .09, .10), a)
+    frect(x - w * .5, y - h, w, h, w * .06, col, a); frect(x - w * .06, y - h * .92, w * .12, h * .20, 4, (.84, .86, .90), a)
+    if openp <= 0: shape([('M', x - w * .16, y - h), ('C', x - w * .16, y - h - w * .16, x + w * .16, y - h - w * .16, x + w * .16, y - h)], None, a, (.84, .86, .90), w * .045, False)
+def chips(x, y, w, a=1.0, rot=0.0):
+    """bag of chips standing on y."""
+    with _u(x, y, w, rot): shape([('M', -.42, 0), ('L', .42, 0), ('C', .50, -.4, .50, -.9, .42, -1.3), ('L', -.42, -1.3), ('C', -.50, -.9, -.50, -.4, -.42, 0)], (.93, .70, .20), a); shape([('M', -.42, -1.18), ('L', .42, -1.18)], None, a, (.72, .50, .10), .03, False); oval(0, -.62, .33, .26, (.86, .28, .22), a)
+    with at(x, y, 1, rot): text('CHIPS', x, y - w * .62, w * .26, WHITE, a)
+def cookie(x, y, w, a=1.0):
+    circle(x, y - w * .5, w * .5, (.80, .56, .30), a); [circle(x + w * dx, y - w * .5 + w * dy, w * .07, (.30, .17, .10), a) for dx, dy in ((-.22, -.18), (.12, -.26), (.26, .06), (-.06, .04), (-.26, .20), (.10, .28))]
+def bus(x, y, w, a=1.0, openp=1.0, roll=0.0, face=1, sign='SCHOOL', col=(.95, .72, .18), lit_=True):
+    """yellow school bus standing on y, front towards face, door open near the front. Returns the door middle x."""
+    h = w * .40; shadow(x, y, w, a); f = face; frect(x - w * .5, y - h, w * .90 + (0 if f > 0 else 0), h * .86, w * .03, col, a) if f > 0 else frect(x - w * .40, y - h, w * .90, h * .86, w * .03, col, a)
+    nx = x + f * w * .45; frect(min(nx - f * w * .08, nx + f * w * .06), y - h * .56, w * .14, h * .42, w * .02, shade(col, .92), a); circle(x + f * w * .50, y - h * .32, w * .014, (.99, .95, .75), a)
+    for i in range(5): wx = x - f * w * (.42 - .135 * i); frect(wx - w * .052, y - h * .87, w * .104, h * .28, 6, (.98, .88, .58) if lit_ else (.30, .42, .52), a)
+    for q in (.44, .22): frect(x - w * .48 if f > 0 else x - w * .38, y - h * q, w * .86, h * .035, 0, (.14, .13, .12), a)
+    dx = x + f * w * .30; frect(dx - w * .055, y - h * .88, w * .11, h * .78, 4, (.10, .10, .12), a)
+    if openp < 1: frect(dx - w * .055, y - h * .88, w * .11 * (1 - openp), h * .78, 4, (.62, .76, .84), a)
+    else: frect(dx - w * .075, y - h * .88, w * .02, h * .78, 2, (.62, .76, .84), a); frect(dx - w * .06, y - h * .12, w * .12, h * .05, 2, (.55, .57, .60), a)
+    text(sign, x - f * w * .15, y - h * .33 + 2, h * .20, (.14, .13, .12), a)
+    for q in (-.28, .40): _wheel(x + f * w * q, y - w * .055, w * .055, a, roll)
+    return dx
+def jet(x, y, w, a=1.0, openp=1.0):
+    """front part of an airliner with its door open, nose to the right, belly at y. Returns (door middle x, door sill y)."""
+    h = w * .40; frect(x - w * .75, y - h, w * 1.02, h, 0, (.88, .90, .93), a); shape([('M', x + w * .24, y - h), ('C', x + w * .42, y - h, x + w * .52, y - h * .52, x + w * .52, y - h * .40), ('C', x + w * .52, y - h * .12, x + w * .36, y, x + w * .24, y)], (.88, .90, .93), a)
+    frect(x - w * .75, y - h * .30, w * 1.20, h * .10, 0, (.20, .36, .62), a); shape([('M', x + w * .30, y - h * .86), ('L', x + w * .385, y - h * .82), ('L', x + w * .43, y - h * .62), ('L', x + w * .30, y - h * .62)], (.16, .24, .36), a)
+    for i in range(6): oval(x - w * .60 + w * .09 * i, y - h * .60, w * .020, h * .075, (.20, .30, .44), a)
+    dx = x + w * .12; frect(dx - w * .075, y - h * .90, w * .15, h * .72, 14, (.99, .86, .54) if openp > 0 else (.80, .83, .87), a); P.quiet += 1; rrect(dx - w * .075, y - h * .90, w * .15, h * .72, 14); rgba((.55, .60, .68), a); P.c.set_line_width(7); None if P.glow else P.c.stroke(); P.quiet -= 1; return dx, y - h * .18
+def suitcase(x, y, w, a=1.0, col=(.70, .32, .28), rot=0.0):
+    with _u(x, y, w, rot): shape([('M', -.14, -.78), ('L', -.14, -1.10), ('L', .14, -1.10), ('L', .14, -.78)], None, a, (.70, .72, .76), .045, False); shape([('M', -.40, -.06), ('L', .40, -.06), ('L', .40, -.80), ('L', -.40, -.80)], col, a, shade(col, .7), .03); [shape([('M', q, -.10), ('L', q, -.76)], None, a, shade(col, .75), .03, False) for q in (-.2, .2)]; [oval(q, -.03, .05, .05, (.12, .12, .14), a) for q in (-.28, .28)]
+def lockers(n, x0, y, w, h, a=1.0, openp=0.0, inside=None, col=(.34, .50, .62)):
+    """n lockers side by side from x0, standing on y. openp = one number, or a list with one per locker. inside(i, x, y, w) draws what is in an open one (y = its shelf)."""
+    O = openp if isinstance(openp, (list, tuple)) else [openp] * n; P.quiet += 1
+    for i in range(n): x = x0 + w * i; frect(x + 3, y - h, w - 6, h, 4, col if O[i] < .05 else (.09, .11, .13), a); ln(x + 8, y - h * .60, x + w - 8, y - h * .60, shade(col, .55), a * (O[i] >= .05), 5)
+    P.quiet -= 1
+    for i in range(n):
+        x = x0 + w * i; o = O[i]
+        if o >= .05 and inside: inside(i, x + w * .5, y - h * .60, w)
+        dw = (w - 6) * (1 - .80 * o); P.quiet += 1; frect(x + 3, y - h, dw, h, 4, shade(col, 1 + .18 * (o < .05) - .25 * o), a); [ln(x + 3 + dw * .28, y - h * (.90 - .035 * k), x + 3 + dw * .72, y - h * (.90 - .035 * k), shade(col, .6), a, 4) for k in range(3)]; circle(x + 3 + dw * .84, y - h * .48, max(4, w * .045), (.84, .86, .88), a); P.quiet -= 1
+def mop(x, y, h, a=1.0, rot=0.0):
+    with _u(x, y, h, rot): shape([('M', 0, -.10), ('L', 0, -1.0)], None, a, (.72, .54, .32), .030, False); shape([('M', -.05, -.14), ('L', .05, -.14), ('L', .13, 0), ('L', -.13, 0)], (.90, .90, .86), a); [shape([('M', q * .4, -.12), ('L', q, 0)], None, a, (.70, .70, .68), .010, False) for q in (-.08, -.03, .03, .08)]
+def wrench(x, y, w, a=1.0, rot=0.0):
+    with _u(x, y, w, rot): shape([('M', -.30, 0), ('L', .30, 0)], None, a, (.72, .75, .80), .11, False); oval(-.38, 0, .13, .13, None, a, (.72, .75, .80), .08); shape([('M', .28, -.05), ('L', .42, -.17), ('M', .28, .05), ('L', .42, .17)], None, a, (.72, .75, .80), .09, False)
+def apple(x, y, w, a=1.0):
+    circle(x - w * .17, y - w * .42, w * .33, (.86, .22, .20), a); circle(x + w * .17, y - w * .42, w * .33, (.86, .22, .20), a); ln(x, y - w * .66, x + w * .06, y - w * .94, (.40, .26, .14), a, w * .07); oval(x + w * .20, y - w * .86, w * .14, w * .07, (.36, .66, .30), a)
+def letter(x, y, w, a=1.0, rot=0.0, s='THANK YOU', name=''):
+    """handwritten note centred on (x, y), .72 w tall."""
+    h = w * .72
+    with at(x, y, 1, rot): frect(x - w * .5, y - h * .5, w, h, 4, (.99, .95, .78), a); text(s, x, y - (h * .18 if name else 0), fit(s, w * .84, h * .34), INK, a); text(name, x, y + h * .22, fit(name, w * .84, h * .40), RED, a) if name else None

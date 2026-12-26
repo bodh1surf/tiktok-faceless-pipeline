@@ -26,14 +26,14 @@ def s1(t):      # ten of them
         q, a = pop(t, S(1) + .09 * i); x = 135 + (i % 5) * 202; y = F - (0 if i > 4 else 330)
         with at(x, y, q): frect(x - 82, y - 230, 164, 230, 6, (.34, .28, .21), a); poly([(x - 98, y - 228), (x + 98, y - 228), (x, y - 305)], ((.85, .34, .30), (.93, .72, .30), (.30, .62, .50), (.32, .52, .78), (.62, .44, .70))[i % 5], a, 0, ((.85, .34, .30), (.93, .72, .30), (.30, .62, .50), (.32, .52, .78), (.62, .44, .70))[i % 5]); frect(x - 32, y - 128, 64, 128, 5, (.98, .86, .54), a)
     u = Q.u(t, 1, 'parents', 1.4, .2)
-    if u > 0: person(lerp(80, 900, u), F + 60, 330, 'run', look='man')
+    if u > 0: person(lerp(80, 760, u), F + 60, 330, 'run', look='man')
 def s2(t):      # the fine goes up
     daycare(dx=790, name=''); f = Q.u(t, 2, 'fine', .35, .1); late(230, 735, 145, t, 6 * seg(t, S(2), S(3))); person(330, F, 480, 'stand', look='boss', to='point', u=.9); sign(760, 760, 470 * (.6 + .4 * f), 'FINE: 10', f, rot=.05 * math.sin(t * 3), sub='AFTER 4:10') if f > 0 else None
 def s3(t):      # eight a week
-    daycare(dx=2000, name=''); crowd(8, t, S(3) + .1); n = min(8, max(1, int((t - S(3) - .1) / .07))); text(str(n), 540, 760, 400, WHITE, 1, outline=16); text('LATE A WEEK', 540, 1010, 125, GOLD, 1, outline=10)
+    daycare(dx=2000, name=''); crowd(8, t, S(3) + .1); n = min(8, max(1, int((t - S(3) - .1) / .07))); text(str(n), 540, 810, 370, WHITE, 1, outline=16); text('LATE A WEEK', 540, 1050, 120, GOLD, 1, outline=10)
 def s4(t):      # sixteen
-    daycare(dx=2000, name=''); c = Q(4, 'sixteen') - .25; crowd(8 if t < c else 16, t, S(4) - 3 if t < c else c - .56); u = eo(seg(t, c, c + .6)); n = 8 + int(8 * u); text(str(n), 540, 740 - 45 * u, 370 - 60 * u, RED if t > c else WHITE, 1, outline=16)
-    if t < c: text('LATE A WEEK', 540, 1010, 125, GOLD, 1, outline=10)
+    daycare(dx=2000, name=''); c = Q(4, 'sixteen') - .25; crowd(8 if t < c else 16, t, S(4) - 3 if t < c else c - .56); u = eo(seg(t, c, c + .6)); n = 8 + int(8 * u); text(str(n), 540, 790 - 45 * u, 370 - 110 * u, RED if t > c else WHITE, 1, outline=16)
+    if t < c: text('LATE A WEEK', 540, 1050, 120, GOLD, 1, outline=10)
 def s5(t):      # sign comes down, they stay late
     daycare(dx=790, name=''); r = Q.u(t, 5, 'removed', .8, .2); sign(790, lerp(740, 1240, r * r), 420, 'FINE: 10', 1 - seg(r, .9, 1), rot=.9 * r, sub='AFTER 4:10'); late(230, 735, 145, t, 14 * seg(t, S(5), S(6))); person(250, F, 480, 'stand', look='boss', to='refuse', u=.6 * r); b = Q.u(t, 5, "didn't", .4, .2)
     if b > 0: [person(lerp(1200, 520 + 160 * i, eo(seg(t, Q(5, "didn't") - .2 + .15 * i, Q(5, "didn't") + .6 + .15 * i))), F + 40, 440, 'walk', look=l, face=-1, mood=1) for i, l in enumerate(('mom', 'man', 'woman'))]
@@ -42,6 +42,6 @@ def s6(t):      # guilt has a price now
     b = 1 + .05 * math.sin(t * 6); heart(540, 750, 190 * b, 1, RED); k, a = Q.pop(t, 6, 'price'); boxed('10', 700, 880, 210 * k, 130 * k, 110, INK, a, 20, edge=GOLD, fill=GOLD)
 def s7(t):      # you tear the tag off
     livingroom(night=.8, window=False); u = Q.u(t, 7, 'price', .4, .1); person(270, F, 620, 'stand', 'you', to='refuse', u=.9 * u); k, a = pop(t, S(7)); stage_glow(690, 880, 380, GOLD, .5); sign(700, 860, 560 * k, 'RULE', a, ink=INK, rot=.03 * math.sin(t * 3)); cx = lerp(870, 900, u); cy = lerp(1010, 1290, u * u)
-    boxed('$', cx, cy, 190, 150, 130, INK, 1 - .4 * u, 20, edge=GOLD, fill=GOLD); cross(cx, cy, 80, seg(u, .3, 1), RED, u, 26) if u > .3 else None
+    coin(cx - 30, cy, 62, 1 - .3 * u); coin(cx + 45, cy + 30, 62, 1 - .3 * u)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
 def cover(F, T): daycare(dx=800); late(330, F - 330, 130, 0); person(330, F, 330, 'run', look='mom')

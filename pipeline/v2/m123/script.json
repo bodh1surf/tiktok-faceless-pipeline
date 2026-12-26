@@ -1,0 +1,73 @@
+{
+ "id": "m123",
+ "title": "An ex-convict took over a town hall",
+ "series": "It Really Happened",
+ "part": 9,
+ "series_tag": "IT REALLY HAPPENED 9",
+ "hooks": [
+  "An ex-convict took over a town hall.",
+  "He bought a captain's uniform in pieces.",
+  "Ten soldiers followed a man in a secondhand uniform.",
+  "A fake captain arrested a mayor.",
+  "The captain who wasn't.",
+  "Four thousand marks and a forged receipt.",
+  "The Kaiser pardoned the fake captain.",
+  "He took a town with a secondhand coat.",
+  "The uniform that took over Köpenick.",
+  "Germany fell for a man in a bought uniform."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "An ex-convict took over a town hall with a secondhand uniform. Comment the boldest bluff you've seen. #story #history #itreallyhappened #funny #fyp",
+ "facts": "Wilhelm Voigt, the 'Captain of Köpenick', 16 Oct 1906: bought pieces of used Prussian Guards captain uniforms, stopped four grenadiers and a sergeant, commandeered six more soldiers (10 men), occupied the Köpenick town hall, arrested the treasurer and the mayor Georg Langerhans on corruption charges, confiscated 4,002 marks 37 pfennigs, left a receipt signed with his former prison warden's name; arrested 26 Oct 1906 after a tip-off; sentenced 1 Dec 1906 to four years (served about 20 months); pardoned by Kaiser Wilhelm II 16 Aug 1908; much of the public admired him. Source: https://en.wikipedia.org/wiki/Wilhelm_Voigt . Researcher to confirm. Not American. Do not say years in the voice.",
+ "lines": [
+  {
+   "text": "An ex-convict took over a town hall.",
+   "caps": "AN EX-CONVICT TOOK|OVER A *TOWN* HALL.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant town hall, a man in a too-big captain's uniform cyan YOU at the door, ten soldiers behind, ? ring; pop 0.4 s uniform, 1.2 s ring"
+  },
+  {
+   "text": "Wilhelm Voigt had just left prison. He had no job, no papers, and no money.",
+   "caps": "WILHELM VOIGT HAD|JUST LEFT *PRISON*.|HE HAD NO JOB,|NO PAPERS,|AND NO MONEY.",
+   "gap": 0.3,
+   "picture": "a man leaving prison gates with a bag"
+  },
+  {
+   "text": "So he bought pieces of old army captain uniforms, one shop at a time.",
+   "caps": "SO HE BOUGHT|PIECES OF OLD ARMY|CAPTAIN *UNIFORMS*,|ONE SHOP AT A|TIME.",
+   "gap": 0.3,
+   "picture": "a tailor's shelf, a patchwork uniform built from parts"
+  },
+  {
+   "text": "He stopped some soldiers on the street and said, follow me.",
+   "caps": "HE STOPPED SOME|SOLDIERS ON THE|STREET AND SAID,|*FOLLOW* ME.",
+   "gap": 0.3,
+   "picture": "a captain points, soldiers fall into line"
+  },
+  {
+   "text": "They followed. He took over the town hall, arrested the mayor, and took four thousand marks.",
+   "caps": "THEY FOLLOWED.|HE TOOK OVER THE|TOWN HALL,|ARRESTED THE|*MAYOR*,|AND TOOK FOUR|THOUSAND MARKS.",
+   "gap": 0.3,
+   "picture": "the mayor in handcuffs, a bag labelled 4,002 MARKS"
+  },
+  {
+   "text": "He left a receipt, and walked off with the cash.",
+   "caps": "HE LEFT A *RECEIPT*,|AND WALKED OFF|WITH THE CASH.",
+   "gap": 0.3,
+   "picture": "a giant receipt stamped and signed, a man walking away"
+  },
+  {
+   "text": "He was caught weeks later. The Kaiser pardoned him.",
+   "caps": "HE WAS CAUGHT|WEEKS LATER.|THE *KAISER*|PARDONED HIM.",
+   "gap": 0.15,
+   "picture": "a throne, a paper stamped PARDON",
+   "punch": true
+  }
+ ]
+}

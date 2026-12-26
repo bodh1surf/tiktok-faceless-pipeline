@@ -1,0 +1,73 @@
+{
+ "id": "m121",
+ "title": "Eric swam the Olympics after eight months",
+ "series": "It Really Happened",
+ "part": 8,
+ "series_tag": "IT REALLY HAPPENED 8",
+ "hooks": [
+  "Eric swam the Olympics after eight months.",
+  "Eight months of swimming. One Olympic race.",
+  "He had never seen an Olympic pool.",
+  "Eric the Eel won a race against nobody.",
+  "The slowest swimmer in Olympic history won his heat.",
+  "He trained in a hotel pool, one hour a day.",
+  "Eric Moussambani and the slowest hundred meters.",
+  "Both rivals false-started. He swam alone.",
+  "The crowd stood for the slowest swimmer.",
+  "A twelve-meter pool took him to Sydney."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Eric swam the Olympics after eight months. Comment what you'd do with eight months of training. #story #olympics #itreallyhappened #courage #fyp",
+ "facts": "Eric Moussambani (Equatorial Guinea), Sydney 2000 men's 100 m freestyle heat: 1:52.72, slowest in Olympic history by a wide margin; he won his heat only because both other swimmers were disqualified for false starts; he took up swimming 8 months before the Games, trained in a lake then a 12 m hotel pool in Malabo available 5-6 a.m., and had never seen a 50 m pool; nickname 'Eric the Eel'; later cut his national record to 57 seconds. Source: https://en.wikipedia.org/wiki/Eric_Moussambani . Researcher to confirm. Not American.",
+ "lines": [
+  {
+   "text": "Eric swam the Olympics after eight months.",
+   "caps": "ERIC SWAM THE|OLYMPICS AFTER|*EIGHT* MONTHS.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant Olympic pool, a thin swimmer cyan YOU on the block, counter 8 MONTHS, ? ring; pop 0.4 s counter, 1.2 s ring"
+  },
+  {
+   "text": "Eric Moussambani came from Equatorial Guinea. He had only started swimming that year.",
+   "caps": "ERIC MOUSSAMBANI|CAME FROM|*EQUATORIAL* GUINEA.|HE HAD ONLY|STARTED SWIMMING|THAT YEAR.",
+   "gap": 0.3,
+   "picture": "a small African country on a globe, a lake and a swimmer"
+  },
+  {
+   "text": "He trained in a tiny hotel pool, one hour a day, before breakfast.",
+   "caps": "HE TRAINED IN A|TINY *HOTEL* POOL,|ONE HOUR A DAY,|BEFORE BREAKFAST.",
+   "gap": 0.3,
+   "picture": "a twelve-meter pool, a clock reading 5 AM"
+  },
+  {
+   "text": "He'd never even seen an Olympic pool until he got to Sydney.",
+   "caps": "HE'D NEVER EVEN|SEEN AN OLYMPIC|POOL UNTIL HE GOT|TO *SYDNEY*.",
+   "gap": 0.3,
+   "picture": "a GIANT fifty-meter pool, Eric small at the edge"
+  },
+  {
+   "text": "At the start, his two rivals jumped too early and were disqualified. He swam alone.",
+   "caps": "AT THE START,|HIS TWO RIVALS|JUMPED TOO EARLY|AND WERE|DISQUALIFIED.|HE SWAM *ALONE*.",
+   "gap": 0.3,
+   "picture": "two lanes empty, one swimmer in the middle lane"
+  },
+  {
+   "text": "It took him over a minute and fifty seconds, the slowest in Olympic history.",
+   "caps": "IT TOOK HIM OVER A|MINUTE AND FIFTY|SECONDS,|THE *SLOWEST* IN|OLYMPIC HISTORY.",
+   "gap": 0.3,
+   "picture": "a clock passes 1:52, a giant gold SLOWEST"
+  },
+  {
+   "text": "The whole arena stood and cheered him on.",
+   "caps": "THE WHOLE ARENA|STOOD AND *CHEERED*|HIM ON.",
+   "gap": 0.15,
+   "picture": "a crowd of cheering silhouettes, a gold glow",
+   "punch": true
+  }
+ ]
+}

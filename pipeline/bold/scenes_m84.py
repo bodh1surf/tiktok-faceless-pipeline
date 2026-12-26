@@ -42,10 +42,11 @@ def s2(t):
 def s3(t):
     road(t, .4); n = int(1 + 8 * seg(t, S(3) + .3, Q(3, 'thirty') + .3))
     for i in range(min(n, 8)):
-        for j in range(5): ln(230 + i * 200 + j * 30, 330, 230 + i * 200 + j * 30, 480, WHITE, 1, 14)
-        ln(220 + i * 200, 470, 370 + i * 200, 340, WHITE, 1, 14)
-    xx = lerp(300, 1500, seg(t, S(3), S(4))); car2(xx, F + 30, 260, roll=t * 9); heads(xx, F + 30, 260, 1, True)
-    k2, a2 = Q.pop(t, 3, 'thirty'); text('230 H', 960, 600, 200 * k2, GOLD, a2, outline=14)
+        for j in range(5): ln(230 + i * 200 + j * 30, 320, 230 + i * 200 + j * 30, 420, WHITE, 1, 14)
+        ln(220 + i * 200, 410, 370 + i * 200, 330, WHITE, 1, 14)
+    xx = lerp(420, 620, seg(t, S(3), S(4))); car2(xx, F + 30, 480, roll=t * 9); ride(xx, F + 30, 480, 1, t, 1)
+    clock(1060, 640, 95, 6.28 * seg(t, S(3), S(4)) * 3, 1, WHITE, 1.0)
+    k2, a2 = Q.pop(t, 3, 'thirty'); text('230 H', 1450, 640, 210 * k2, GOLD, a2, outline=14)
 def s4(t):
     road(t, .3); ln(1300, F, 1300, 330, GREY, 1, 18); box(1300, 480, 760, 340, WHITE, 1, 10, (.07, .22, .16), 20)
     k, a = Q.pop(t, 4, 'six'); text('230 H', 1300, 420, 150, WHITE, 1, outline=8); text('/ 40 = 5.75', 1300, 550, 130, GOLD, a, outline=10)

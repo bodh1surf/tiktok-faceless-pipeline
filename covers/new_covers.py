@@ -79,6 +79,16 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (168, "m193-one-cent-stamp", "m193.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THIS STAMP COST 1 CENT", ["$9.5 MILLION."], "A BOY SOLD IT FOR SHILLINGS"),
  (169, "m195-four-words-diamond", "m195.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE WROTE THEM AT NIGHT", ["4 WORDS."], "THEY SOLD THE DIAMOND RING"),
  (170, "m197-first-app-at-eighty", "m197.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HER VERY FIRST APP", ["AT 80+."], "SO SENIORS COULD WIN"),
+(181, "m199-flask-that-stayed-together", "m199.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "DROPPED FROM HIS DESK", ["IT HELD."], "NOW IT IS IN YOUR CAR"),
+(182, "m201-fake-town-agloe", "m201.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A TRAP FOR COPYCATS", ["FAKE TOWN."], "THEN IT GOT A REAL STORE"),
+(183, "m203-billion-dollar-pizzas", "m203.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "TWO PIZZAS IN BITCOIN", ["$1.1 BILLION."], "THEY COST HIM $41 THEN"),
+(184, "m205-sixty-days-in-bed", "m205.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "PAID TO LIE DOWN", ["60 DAYS."], "NO STANDING, NOT ONCE"),
+(185, "m207-broken-promise-marshmallow", "m207.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE BROKEN PROMISE", ["3 VS 12."], "MINUTES THEY COULD WAIT"),
+(186, "m209-taxi-driver-brain", "m209.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "LONDON TAXI DRIVERS", ["IT GREW."], "25,000 STREETS BY HEART"),
+(187, "m211-can-worth-more-than-silver", "m211.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ALUMINUM, ONCE", ["OVER SILVER."], "NOW YOU CRUSH IT"),
+(188, "m213-penny-cost-too-much", "m213.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CANADA'S PENNY", ["1.6 CENTS."], "TO MAKE ONE CENT"),
+(189, "m215-oldest-bodybuilder", "m215.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE STARTED AT 56", ["AT 74."], "OLDEST IN THE WORLD"),
+(190, "m217-station-for-one-girl", "m217.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE STATION, ONE GIRL", ["NOT QUITE."], "THE SWEET PART WAS ADDED"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

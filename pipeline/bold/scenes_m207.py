@@ -8,7 +8,7 @@ Q = Cue(); init = Q.init; S = Q.S
 def two(t, a=1, b=1, ma=0, mb=0, ta=None, tb=None): person(420, F, 430, 'stand', look='kid', a=a, to=ta, u=.45 + .2 * math.sin(t * 6), mood=ma); person(1310, F, 430, 'stand', look='girl', a=b, to=tb, u=.45 + .2 * math.sin(t * 6 + 1), mood=mb)
 def tab(x, n=1, e=False): table(x, F, 300); [marshmallow(x + 100 * (i - (n - 1) / 2), F - 150, 90, 1, True) for i in range(n)]
 def s0(t):      # three against twelve
-    classroom(); two(t, 1, 1, -1, 1, 'push', 'think'); tab(700); tab(1590); u = eo(seg(t, .1, 1.5)); text('3 MIN', 700, 330, 170, RED, 1, outline=17); text(f'{int(lerp(3, 12, u))} MIN', 1540, 330, 170, ACC, 1, outline=17); sparkles(t, 18, GOLD, .7)
+    classroom(); two(t, 1, 1, -1, 1, 'push', 'think'); tab(700); tab(1590); u = eo(seg(t, .1, 1.5)); text('3 MIN', 770, 320, 145, RED, 1, outline=17); text(f'{int(lerp(3, 12, u))} MIN', 1610, 320, 145, ACC, 1, outline=17); sparkles(t, 18, GOLD, .7)
 def s1(t):      # one now or two later
     classroom(); g = Q.u(t, 1, 'two', .3, .1); person(420, F, 450, 'stand', look='kid', to='cheer', u=.35 + .3 * math.sin(t * 8), mood=1); tab(900); [marshmallow(1390 + 190 * i, F - 0 - 40 * abs(math.sin(t * 5 + i)), 160 * max(.02, g), g, True) for i in range(2)]; arrow(1090, 520, 1240, 520, 1, GOLD, g, 18, 46); sparkles(t, 18, GOLD, .7)
 def s2(t):      # empty hands

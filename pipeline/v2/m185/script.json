@@ -1,6 +1,6 @@
 {
  "id": "m185",
- "title": "Two girls fooled the creator of Sherlock Holmes",
+ "title": "Two girls fooled the man who wrote Sherlock Holmes",
  "series": "It Really Happened",
  "part": 25,
  "series_tag": "IT REALLY HAPPENED 25",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Memory Reboot (VØJ & Narvent)",
- "caption": "Two girls fooled the creator of Sherlock Holmes. Comment the best prank you pulled. #itreallyhappened #truestory #fairies #funny #fyp",
- "facts": "Cottingley Fairies (England): in 1917 cousins Elsie Wright and Frances Griffiths took photos of fairies; five photographs in all; the fairies were cutouts held up with hatpins; Arthur Conan Doyle wrote about them in The Strand Magazine (Dec 1920); in 1983 Elsie admitted all five were faked; Frances insisted one was genuine. Sources: https://en.wikipedia.org/wiki/Cottingley_Fairies ; https://www.history.com/articles/cottingley-fairies-altered-photos-hoax . Cutouts paper (History) vs cardboard (Wikipedia): say 'cutouts'. England.",
+ "caption": "Two girls fooled the man who wrote Sherlock Holmes. What's the longest you kept a prank going? #fairies #prank #truestory #itreallyhappened #fyp",
+ "facts": "Cottingley Fairies, England: 1917, Elsie Wright 16, Frances Griffiths 9; borrowed Elsie's father's camera to prove they saw fairies; Conan Doyle used the photos in The Strand, 1920; 'too embarrassed to admit the truth after fooling' Doyle; admitted in 1983; Frances insisted the fifth was genuine (https://en.wikipedia.org/wiki/Cottingley_Fairies ; paper cutouts, hatpins https://www.history.com/articles/cottingley-fairies-altered-photos-hoax ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Two girls fooled the creator of Sherlock Holmes.",
-   "caps": "TWO GIRLS FOOLED|THE CREATOR OF|*SHERLOCK* HOLMES.",
-   "gap": 0.3,
-   "picture": "frame 0: a garden, two cousins cyan YOU and friend with a camera, paper fairies on hatpins in the grass, a magnifier, giant ? ring; pop 0.4 s fairy, 1.2 s ring"
+   "text": "Two girls fooled the man who wrote Sherlock Holmes.",
+   "caps": "TWO GIRLS FOOLED|THE MAN WHO WROTE|*SHERLOCK* HOLMES.",
+   "gap": 0.3
   },
   {
-   "text": "In a garden, two cousins took photos of fairies dancing.",
-   "caps": "IN A GARDEN,|TWO *COUSINS* TOOK|PHOTOS OF FAIRIES|DANCING.",
-   "gap": 0.3,
-   "picture": "a vintage camera and tiny winged fairies"
+   "text": "Elsie was sixteen. Frances was nine. They said there were fairies by the stream.",
+   "caps": "ELSIE WAS|SIXTEEN.|FRANCES WAS *NINE*.|THEY SAID THERE|WERE FAIRIES BY|THE STREAM.",
+   "gap": 0.3
   },
   {
-   "text": "The fairies were paper cutouts, held up with hatpins.",
-   "caps": "THE FAIRIES WERE|PAPER CUTOUTS,|HELD UP WITH|*HATPINS*.",
-   "gap": 0.3,
-   "picture": "a paper fairy on a pin in the grass"
+   "text": "So they borrowed a camera, and came back with photos.",
+   "caps": "SO THEY BORROWED|A CAMERA,|AND CAME BACK|WITH *PHOTOS*.",
+   "gap": 0.3
   },
   {
-   "text": "Arthur Conan Doyle believed them, and put the photos in a magazine.",
-   "caps": "ARTHUR CONAN DOYLE|BELIEVED THEM,|AND PUT THE PHOTOS|IN A *MAGAZINE*.",
-   "gap": 0.3,
-   "picture": "a magazine cover with a fairy photo"
+   "text": "The fairies were paper. Held up with hatpins.",
+   "caps": "THE FAIRIES WERE|*PAPER*.|HELD UP WITH|HATPINS.",
+   "gap": 0.3
   },
   {
-   "text": "The story fooled people for more than sixty years.",
-   "caps": "THE STORY FOOLED|PEOPLE FOR MORE|THAN *SIXTY* YEARS.",
-   "gap": 0.3,
-   "picture": "a long calendar strip, a fairy photo"
+   "text": "But Arthur Conan Doyle believed them. He put the photos in a magazine.",
+   "caps": "BUT ARTHUR CONAN|DOYLE *BELIEVED*|THEM.|HE PUT THE PHOTOS|IN A MAGAZINE.",
+   "gap": 0.3
   },
   {
-   "text": "In nineteen eighty-three, one cousin admitted all five photos were fake.",
-   "caps": "IN NINETEEN|EIGHTY-THREE,|ONE COUSIN|*ADMITTED* ALL FIVE|PHOTOS WERE FAKE.",
-   "gap": 0.55,
-   "picture": "five photos, each stamped FAKE",
-   "punch": true
+   "text": "After that, they were too embarrassed to tell anyone.",
+   "caps": "AFTER THAT,|THEY WERE TOO|*EMBARRASSED* TO|TELL ANYONE.",
+   "gap": 0.3
   },
   {
-   "text": "The other cousin insisted one was real.",
-   "caps": "THE OTHER COUSIN|*INSISTED* ONE WAS|REAL.",
+   "text": "They kept it going for more than sixty years.",
+   "caps": "THEY KEPT IT|GOING FOR MORE|THAN *SIXTY* YEARS.",
+   "gap": 0.45
+  },
+  {
+   "text": "And Frances still said the last one was real.",
+   "caps": "AND FRANCES STILL|SAID THE LAST ONE|WAS *REAL*.",
    "gap": 0.15,
-   "picture": "a cousin pointing at one photo, gold glow"
+   "punch": true
   }
  ]
 }

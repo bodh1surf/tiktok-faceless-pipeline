@@ -1,6 +1,6 @@
 {
  "id": "m179",
- "title": "Norway's army knighted a penguin in Scotland",
+ "title": "Norway knighted a penguin",
  "series": "It Really Happened",
  "part": 22,
  "series_tag": "IT REALLY HAPPENED 22",
@@ -23,57 +23,49 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "Time (Hans Zimmer)",
- "caption": "Norway's army knighted a penguin in Scotland. Comment what rank you'd give your pet. #itreallyhappened #truestory #penguin #funny #fyp",
- "facts": "Sir Nils Olav (king penguin, Edinburgh Zoo): mascot of the Norwegian King's Guard since 1972, adopted as a lance corporal and promoted through the ranks; knighted 15 Aug 2008 with King Harald V's approval (Wikipedia); RNZ: ceremony with about 130 guardsmen, a sword touched each side of his head, he left a white puddle before it ended; Guinness: highest-ranking penguin. Sources: https://en.wikipedia.org/wiki/Nils_Olav ; https://www.rnz.co.nz/news/world/3348/military-penguin-becomes-a-'sir' . Do not give years or later promotions (several penguins have held the name). Norway/Scotland.",
+ "caption": "Norway knighted a penguin. What rank would your pet get? #penguin #norway #truestory #itreallyhappened #fyp",
+ "facts": "Nils Olav, king penguin, Edinburgh Zoo, mascot of the Norwegian King's Guard since 1972: lance corporal, corporal 1982, sergeant 1987, regimental sergeant major 1993, colonel-in-chief 2005, knighted 15 Aug 2008 with King Harald V's approval in front of 130 guardsmen, brigadier 2016, major general 2023; name and rank passed through three penguins (https://en.wikipedia.org/wiki/Nils_Olav ; https://www.edinburghzoo.org.uk/news/major-general-sir-nils-olav-baron-bouvet-islands ); sword on each side, white puddle (https://www.rnz.co.nz/news/world/3348/military-penguin-becomes-a-'sir' ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Norway's army knighted a penguin in Scotland.",
-   "caps": "NORWAY'S ARMY|KNIGHTED A *PENGUIN*|IN SCOTLAND.",
-   "gap": 0.3,
-   "picture": "frame 0: a king penguin in a tiny guardsman's cap at Edinburgh Zoo, cyan YOU saluting, a sword raised over him, giant SIR, ? ring; pop 0.4 s sword, 1.2 s ring"
+   "text": "Norway knighted a penguin.",
+   "caps": "NORWAY *KNIGHTED* A|PENGUIN.",
+   "gap": 0.3
   },
   {
-   "text": "Sir Nils Olav lives at Edinburgh Zoo, and he's the royal guard's mascot.",
-   "caps": "SIR NILS OLAV|LIVES AT EDINBURGH|ZOO,|AND HE'S THE ROYAL|GUARD'S *MASCOT*.",
-   "gap": 0.3,
-   "picture": "a penguin beside a zoo gate and a guard's cap"
+   "text": "He lives at a zoo in Scotland. The Norwegian King's Guard made him their mascot, as a lance corporal.",
+   "caps": "HE LIVES AT A ZOO|IN SCOTLAND.|THE NORWEGIAN|KING'S GUARD MADE|HIM THEIR *MASCOT*,|AS A LANCE|CORPORAL.",
+   "gap": 0.3
   },
   {
-   "text": "He started as a lance corporal, then got promoted again and again.",
-   "caps": "HE STARTED AS A|LANCE CORPORAL,|THEN GOT *PROMOTED*|AGAIN AND AGAIN.",
-   "gap": 0.3,
-   "picture": "a staircase of rank stripes under the penguin"
+   "text": "Every few years, they came back and promoted him.",
+   "caps": "EVERY FEW YEARS,|THEY CAME BACK|AND *PROMOTED* HIM.",
+   "gap": 0.3
   },
   {
-   "text": "At the ceremony, about a hundred thirty guardsmen stood in lines.",
-   "caps": "AT THE CEREMONY,|ABOUT A HUNDRED|THIRTY *GUARDSMEN*|STOOD IN LINES.",
-   "gap": 0.3,
-   "picture": "rows of tall guards in uniform"
+   "text": "Corporal. Sergeant. Colonel.",
+   "caps": "CORPORAL.|SERGEANT.|*COLONEL*.",
+   "gap": 0.3
   },
   {
-   "text": "King Harald approved it, so he is officially a Sir.",
-   "caps": "KING HARALD|APPROVED IT,|SO HE IS|OFFICIALLY A *SIR*.",
-   "gap": 0.3,
-   "picture": "a royal scroll with a seal"
+   "text": "Then a hundred and thirty guards lined up. The king had approved a knighthood.",
+   "caps": "THEN A HUNDRED|AND THIRTY GUARDS|LINED UP.|THE *KING* HAD|APPROVED A|KNIGHTHOOD.",
+   "gap": 0.3
   },
   {
-   "text": "A sword touched each side of his head, where shoulders would be.",
-   "caps": "A *SWORD* TOUCHED|EACH SIDE OF HIS|HEAD,|WHERE SHOULDERS|WOULD BE.",
-   "gap": 0.3,
-   "picture": "a knighting sword over a penguin's head"
+   "text": "A sword touched him on each side. And he left a white puddle on the ground.",
+   "caps": "A SWORD TOUCHED|HIM ON EACH SIDE.|AND HE LEFT A|WHITE *PUDDLE* ON|THE GROUND.",
+   "gap": 0.3
   },
   {
-   "text": "Before it ended, he left a white puddle on the ground.",
-   "caps": "BEFORE IT ENDED,|HE LEFT A WHITE|*PUDDLE* ON THE|GROUND.",
-   "gap": 0.55,
-   "picture": "a white puddle at the penguin's feet",
-   "punch": true
+   "text": "He's a major general now.",
+   "caps": "HE'S A MAJOR|*GENERAL* NOW.",
+   "gap": 0.45
   },
   {
-   "text": "He is officially the highest-ranking penguin in the world.",
-   "caps": "HE IS OFFICIALLY|THE|*HIGHEST-RANKING*|PENGUIN IN THE|WORLD.",
+   "text": "Three penguins have had the name so far. The rank gets passed on.",
+   "caps": "THREE PENGUINS|HAVE HAD THE NAME|SO FAR.|THE *RANK* GETS|PASSED ON.",
    "gap": 0.15,
-   "picture": "a gold medal on a penguin, gold glow"
+   "punch": true
   }
  ]
 }

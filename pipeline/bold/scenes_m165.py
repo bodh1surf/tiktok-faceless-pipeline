@@ -8,9 +8,9 @@ Q = Cue(); init = Q.init; S = Q.S
 def larry(to=None, u=.5, m=1): return lambda x, y: person(x - 6, y, 330, 'sit', look='driver', to=to, u=u, mood=m, bob=False)
 def fly(x, y, t, **k): flychair(x, y, 172, 1, t, **k)
 def s0(t):      # chair, balloons, up
-    sky(1, .12 + .10 * t); fly(960, 700 - 30 * t + 10 * math.sin(t * 3), t, rider=larry('cheer', .5 + .2 * math.sin(t * 7)), rope=.7); [person(x, F + 60, 420, 'cheer', look=l, face=f, mood=1) for x, l, f in ((300, 'friend', 1), (1620, 'woman', -1))]
+    sky(1, .12 + .10 * t); fly(960, 730 - 16 * t + 10 * math.sin(t * 3), t, rider=larry('cheer', .5 + .2 * math.sin(t * 7)), rope=.7); [person(x, F + 60, 420, 'cheer', look=l, face=f, mood=1) for x, l, f in ((300, 'friend', 1), (1620, 'woman', -1))]
 def s1(t):      # the plan
-    street(); g = Q.u(t, 1, 'three', .3, .1); s_, b = Q.u(t, 1, 'sandwich', .3, .1), Q.u(t, 1, 'beer', .3, .1); person(560, F, 590, 'stand', look='driver', to='carry', u=.6 + .1 * math.sin(t * 6), mood=1); lawnchair(900, F, 260); sandwich(1300, 640, 260 * max(.01, s_), s_, .05 * math.sin(t * 5)); bottle(1610, F, 330 * max(.01, b), b); text('300 FEET', 1340, 370, 230 * max(.01, g), GOLD, g, outline=16)
+    street(); g = Q.u(t, 1, 'three', .3, .1); s_, b = Q.u(t, 1, 'sandwich', .3, .1), Q.u(t, 1, 'beer', .3, .1); person(560, F, 590, 'stand', look='driver', to='carry', u=.6 + .1 * math.sin(t * 6), mood=1); lawnchair(900, F, 260); sandwich(1300, 670, 240 * max(.01, s_), s_, .05 * math.sin(t * 5)); bottle(1610, F, 330 * max(.01, b), b); text('300 FEET', 1330, 320, 200 * max(.01, g), GOLD, g, outline=16)
 def lawnchair(x, y, s):
     if P.glow: return
     [ln(x + p * s * .4, y, x - p * s * .35, y - s * .5, (.86, .88, .90), 1, 13) for p in (-1, 1)]; ln(x - s * .42, y - s * .5, x + s * .42, y - s * .5, (.86, .88, .90), 1, 12); [ln(x - s * .34 + s * .17 * i, y - s * .53, x - s * .26 + s * .17 * i, y - s * .53, ((.30, .62, .46), WHITE)[i % 2], 1, 20) for i in range(5)]; ln(x - s * .42, y - s * .5, x - s * .62, y - s * 1.15, (.30, .62, .46), 1, 26)
@@ -20,7 +20,7 @@ def bottle(x, y, h, a):
 def s2(t):      # snap
     g = t > Q(2, 'snapped') - .05; d = t - Q(2, 'snapped'); u = seg(d, 0, .9); sky(1, .10 + .35 * u); fly(1000, 730 - (150 * u if g else 0) + 6 * math.sin(t * 9), t, rider=larry('cheer' if g else None, .8, -1 if g else 1), rope=.8 if g else 1.6); bolt(1350, 560, 260, max(0, 1 - 2 * abs(d - .3))) if g else None; person(420, F + 60 + 800 * u, 460, 'stand', look='friend', to='cheer', u=.6 + .3 * math.sin(t * 9), mood=-1)
 def s3(t):      # sixteen thousand feet
-    u = eio(seg(t, S(3), Q(3, 'feet') + .1)); sky(1, .45 + .55 * u); fly(620, 720 + 10 * math.sin(t * 3), t, rider=larry('huddle', .3, -1), rope=.8); text(f'{int(lerp(300, 16000, u)):,}', 1390, 400, 270, GOLD, 1, outline=18); text('FEET', 1390, 600, 170, WHITE, 1, outline=13)
+    u = eio(seg(t, S(3), Q(3, 'feet') + .1)); sky(1, .45 + .55 * u); fly(620, 720 + 10 * math.sin(t * 3), t, rider=larry('huddle', .3, -1), rope=.8); text(f'{int(lerp(300, 16000, u)):,}', 1390, 400, 270, GOLD, 1, outline=18); text('FEET', 1390, 640, 170, WHITE, 1, outline=13)
 def s4(t):      # a chair at the window
     sky(1, 1); plane(lerp(1900, 1420, eo(seg(t, S(4) - .2, S(4) + 1.2))), 560, 760, t); fly(480, 720 + 10 * math.sin(t * 3), t, rider=larry('cheer', .45 + .2 * math.sin(t * 7), 1), rope=.7); g = Q.u(t, 4, 'chair', .3, .3); bubble('A CHAIR?', 1420, 330, 430, 150, g, tail=1) if g > 0 else None
 def plane(x, y, w, t):

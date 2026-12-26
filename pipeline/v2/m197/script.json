@@ -1,6 +1,6 @@
 {
  "id": "m197",
- "title": "She built her first app past age eighty",
+ "title": "She made her first app in her eighties",
  "series": "Started Late",
  "part": 11,
  "series_tag": "STARTED LATE 11",
@@ -23,51 +23,49 @@
  "volume": "-12 dB",
  "sound": "Solas (Jamie Duffy)",
  "backup": "snowfall (Øneheart & reidenshi)",
- "caption": "She built her first app past age eighty. Comment what you'd learn after retiring. #startedlate #japan #truestory #neverlate #fyp",
- "facts": "Masako Wakamiya (Japan, born 1935): retired from a bank and bought her first personal computer soon after (Japan govt: at 60; Tokyo Metropolitan: at 58); in February 2017 her game app Hinadan (a quiz about the Hinamatsuri tiered doll stand) was approved on Apple's App Store when she was over 80; Apple's Tim Cook invited her to Silicon Valley / WWDC. Sources: https://www.japan.go.jp/tomodachi/2018/spring-summer2018/game_app_developer.html ; https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-618/ . Do not state her age when she bought a computer (58 vs 60) or the app's release age; say 'past eighty'. Japan.",
+ "caption": "She made her first app in her eighties. What would you start at sixty? #startedlate #app #japan #truestory #fyp",
+ "facts": "Masako Wakamiya, Japan: retired from a bank at 60 and bought a computer; Hinadan, place dolls correctly on a four-level stand; 'At the age of 60 my world expanded, I got wings!'; Tim Cook hugged her at WWDC, June 2017 (https://www.japan.go.jp/tomodachi/2018/spring-summer2018/game_app_developer.html ); asked developer Koizumi Katsushiro for a game seniors could win, he suggested she make it herself (https://csmonitor.com/World/Making-a-difference/2022/0309/At-82-she-coded-an-app.-She-just-wanted-a-game-she-could-win ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "She built her first app past age eighty.",
-   "caps": "SHE BUILT HER|FIRST *APP* PAST AGE|EIGHTY.",
-   "gap": 0.3,
-   "picture": "frame 0: an elderly woman cyan YOU in a cardigan at a laptop, a phone with a tiered doll game on screen, giant 80+, ? ring; pop 0.4 s phone, 1.2 s ring"
+   "text": "She made her first app in her eighties.",
+   "caps": "SHE MADE HER|FIRST APP IN HER|*EIGHTIES*.",
+   "gap": 0.3
   },
   {
-   "text": "Masako Wakamiya worked at a bank, and bought her first computer after she retired.",
-   "caps": "MASAKO WAKAMIYA|WORKED AT A BANK,|AND BOUGHT HER|FIRST *COMPUTER*|AFTER SHE RETIRED.",
-   "gap": 0.3,
-   "picture": "a retired banker beside a beige PC"
+   "text": "Masako Wakamiya worked at a bank until she was sixty.",
+   "caps": "MASAKO WAKAMIYA|WORKED AT A BANK|UNTIL SHE WAS|*SIXTY*.",
+   "gap": 0.3
   },
   {
-   "text": "She kept learning, and in her eighties she made a game.",
-   "caps": "SHE KEPT LEARNING,|AND IN HER|EIGHTIES SHE MADE|A *GAME*.",
-   "gap": 0.3,
-   "picture": "a laptop with code and a game icon"
+   "text": "Then she bought a computer.",
+   "caps": "THEN SHE BOUGHT A|*COMPUTER*.",
+   "gap": 0.3
   },
   {
-   "text": "It was about the tiered dolls of a Japanese festival called Hinamatsuri.",
-   "caps": "IT WAS ABOUT THE|TIERED *DOLLS* OF A|JAPANESE FESTIVAL|CALLED|HINAMATSURI.",
-   "gap": 0.3,
-   "picture": "a stack of tiered festival dolls"
+   "text": "She wanted a phone game where old people could beat young people.",
+   "caps": "SHE WANTED A|PHONE GAME WHERE|OLD PEOPLE COULD|*BEAT* YOUNG|PEOPLE.",
+   "gap": 0.3
   },
   {
-   "text": "Apple approved it, and it went on the App Store.",
-   "caps": "APPLE *APPROVED* IT,|AND IT WENT ON THE|APP STORE.",
-   "gap": 0.3,
-   "picture": "an App Store icon with a check shape (drawn, not text)"
+   "text": "She asked a developer to make one. He told her to make it herself.",
+   "caps": "SHE ASKED A|DEVELOPER TO MAKE|ONE.|HE TOLD HER TO|MAKE IT *HERSELF*.",
+   "gap": 0.3
   },
   {
-   "text": "Apple's boss, Tim Cook, invited her to California.",
-   "caps": "APPLE'S BOSS,|TIM COOK,|*INVITED* HER TO|CALIFORNIA.",
-   "gap": 0.55,
-   "picture": "a plane ticket and a man shaking her hand",
-   "punch": true
+   "text": "So she did. You put the festival dolls in the right place.",
+   "caps": "SO SHE DID.|YOU PUT THE|FESTIVAL *DOLLS* IN|THE RIGHT PLACE.",
+   "gap": 0.3
   },
   {
-   "text": "Retirement was just a software update.",
-   "caps": "RETIREMENT WAS|JUST A SOFTWARE|*UPDATE*.",
+   "text": "Apple invited her to its big event. The boss gave her a hug.",
+   "caps": "APPLE INVITED HER|TO ITS BIG EVENT.|THE BOSS GAVE HER|A *HUG*.",
+   "gap": 0.45
+  },
+  {
+   "text": "She says, at sixty, I got wings.",
+   "caps": "SHE SAYS,|AT SIXTY,|I GOT *WINGS*.",
    "gap": 0.15,
-   "picture": "a progress bar loading to 100%, gold glow"
+   "punch": true
   }
  ]
 }

@@ -1,32 +1,41 @@
-"""m103 The bus driver always waited for him - 16:9, People You Know 10."""
+"""m103 He drove his city bus to Florida - 16:9, What People Really Do 12. True: William Cimillo, 1947."""
 from bkit import *
 from people import *
 from props import *
 TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 
-def s0(t):
-    street(); dx = bus(1130, F, 1150, 1, 1); stage_glow(dx, F - 220, 260, GOLD, .5); person(dx, F - 50, 380, 'stand', look='driver', face=-1, to='point', u=.7, mood=1); x = lerp(130, 560, seg(t, 0, 2.2)); person(x, F + 10, 430, 'run', look='kid')
-def s1(t):      # the clock says go, his arm says wait
-    street(); dx = bus(1260, F, 1000, 1, 1); u = Q.u(t, 1, 'held', .4, .2); person(dx, F - 46, 350, 'stand', look='driver', face=-1, to='refuse', u=.8 * u); circle(230, 470, 150, (.10, .11, .13), 1); clock(230, 470, 150, 7.5 + t * .3, 1, RED if u <= 0 else ACC, 6); x = lerp(-60, 560, eo(seg(t, S(1) + .2, S(2)))); person(max(120, x), F + 14, 400, 'run', look='kid')
-    if Q.u(t, 1, 'minute', .3) > 0: text('+1', 740, 330, 170 * Q.u(t, 1, 'minute', .3), ACC, 1, outline=14)
-def s2(t):      # just go
-    street(); w = math.sin(t * 8); person(960, F, 580, 'stand', look='driver', to='refuse', u=.75, mood=None); person(360, F, 570, 'stand', look='boss', to='point', u=.7 + .2 * w, mood=-1); person(1560, F, 570, 'stand', look='man', face=-1, to='point', u=.7 - .2 * w, mood=-1); k, a = pop(t, S(2) + .3); bubble('GO!', 640, 320, 260 * k, 140 * k, a); k, a = pop(t, S(2) + .8); bubble('JUST GO!', 1270, 320, 320 * k, 140 * k, a, tail=1)
-def s3(t):      # that kid is going somewhere
-    street(); dx = bus(1330, F, 1080, 1, 1); u = Q.u(t, 3, 'somewhere', .5, .2); person(dx, F - 48, 370, 'stand', look='driver', face=-1, to='point', u=.8, mood=1); person(520, F, 400, 'cheer' if u > 0 else 'stand', look='kid', mood=1, to='stand', u=.4 + .3 * math.sin(t * 6)); stage_glow(520, F - 190, 340, GOLD, .7 * u)
-    if u > 0: P.quiet += 1; [sparkles_(520, F - 460, t, u)]; P.quiet -= 1; paperplane(620 + 60 * math.sin(t * 2), 330 - 30 * u, 200 * u, u, -.15)
-def sparkles_(x, y, t, a): [circle(x + 150 * math.cos(i * 1.3 + t), y + 60 * math.sin(i * 2.1 + t), 6, GOLD, a) for i in range(6)]
-def paperplane(x, y, w, a, rot):
-    with at(x, y, 1, rot): poly([(x - w * .5, y - w * .18), (x + w * .5, y), (x - w * .28, y + w * .06)], WHITE, a, 0, (.95, .95, .92)); poly([(x - w * .28, y + w * .06), (x + w * .5, y), (x - w * .20, y + w * .24)], WHITE, a, 0, (.72, .75, .80))
-def s4(t):      # an old man runs for his gate
-    airport(); u = seg(t, S(4), S(5)); x = lerp(260, 740, u); g = Q.u(t, 4, 'closing', .4, .1); door(1560, F, 280, 430, 1, WHITE, 1 - .7 * seg(t, Q(4, 'gate'), S(5)), True); text('GATE 7', 1560, 285, 100, GOLD, 1, outline=9); person(x, F, 580, 'run', look='grandad', mood=-1); suitcase(x - 170, F, 170, 1, rot=-.25)
-    if g > 0: text('CLOSING', 1130, 420, 130 * g, RED, g, outline=10)
-def s5(t):      # the plane is still there, the captain at the door
-    street(); dx, sy = jet(1080, F - 60, 1300); c = Q.u(t, 5, 'captain', .5, .3); stage_glow(dx, sy - 150, 330, GOLD, .7 * c); person(dx, sy, 330, 'stand', look='captain', face=-1, to='cheer', u=.3 * c + .2 * abs(math.sin(t * 6)), a=max(.02, c), mood=1); [frect(dx - 100 - 62 * i, sy + (F - sy) * i / 5, 72, (F - sy) * (1 - i / 5) + 4, 0, (.52, .56, .62), 1) for i in range(5)]; person(lerp(80, 520, seg(t, S(5), S(6))), F, 470, 'run', look='grandad')
-def s6(t):      # take your time, Ray
-    airport(plane=False); b = Q.u(t, 6, 'take', .3); person(1310, F, 590, 'stand', look='captain', face=-1, to='carry', u=.8, mood=1); person(480, F, 580, 'stand', look='grandad', to='cheer' if b > 0 else 'slump', u=.3 + .1 * math.sin(t * 6) if b > 0 else .4, mood=1 if b > 0 else None); suitcase(250, F, 180); door(1650, F, 260, 500, 1, WHITE, 1, True); stage_glow(900, F - 250, 420, GOLD, .5 * b)
-    if b > 0: bubble('TAKE YOUR TIME, RAY', 890, 300, 610 * (.8 + .2 * b), 140, b, tail=1)
-def s7(t):      # you hold a door
-    livingroom(night=.6, window=False); door(1180, F, 320, 520, 1, WHITE, 1, True); stage_glow(1180, F - 260, 380, GOLD, .6); person(1440, F, 580, 'stand', 'you', face=-1, to='point', u=.8); person(lerp(120, 860, eo(seg(t, S(7) + .2, S(7) + 2.6))), F, 560, 'run', look='woman', mood=1)
+GREEN = (.30, .58, .46)
+def nyc(x, y, w, face=1, openp=1.0, roll=0.0): return bus(x, y, w, 1, openp, roll, face, 'NEW YORK', GREEN)
+def s0(t):      # a New York bus rolls onto the sand
+    beach(sea=.80); palm(1500, F + 10, 600); u = eo(seg(t, -.4, 1.0)); x = lerp(420, 760, u); dx = nyc(x, F + 10, 1080, roll=-9 * u); person(dx, F - 36, 370, 'stand', look='driver', to='cheer', u=.35 + .2 * abs(math.sin(t * 6)), mood=1); k, a = Q.pop(t, 0, 'florida', .3); signpost(1640, F + 60, 420, 'FLORIDA', 1)
+def s1(t):      # the same road for 17 years, then left
+    street(); l = Q.u(t, 1, 'turned', .5, .2); o = Q.u(t, 1, 'one', .3, .2)
+    if o <= 0: x = -500 + ((t - S(1)) * 900 + 900) % 2900; nyc(x, F + 10, 900, 1, 0, t * 9); n = 1 + int(16 * eo(seg(t, S(1), S(1) + 1.3))); text(str(n), 1000, 290, 250, GOLD, 1, outline=16); text('YEARS', 1330, 300, 150, WHITE, 1, outline=11)
+    else: signpost(1640, F + 30, 440, 'BRONX', 1, 1); signpost(290, F + 30, 440, 'SOUTH', 1, -1, (.62, .30, .22)); x = lerp(1040, 960, l) - 220 * eio(seg(t, Q(1, 'turned') + .3, S(2) + .2)); nyc(x, F + 10, 820, -1 if l > .5 else 1, 0, t * 9); stage_glow(290, F - 300, 300, GOLD, .7 * l)
+def s2(t):      # eggs in New Jersey, then the President's front lawn
+    p = Q.u(t, 2, 'parked', .3, .5)
+    if p <= 0: diner(nx=1300); chair(560); person(560, F, 590, 'sit', look='driver', to='carry', u=.4 + .15 * math.sin(t * 6), mood=1); y = table(900, F, 640, 200); eggs(830, y, 330, 1, t); mug(1110, y, 140, 1, t=t); signpost(1580, F, 430, 'NEW JERSEY', 1, 1)
+    else: whitehouse(); x = lerp(560, 700, eo(seg(t, Q(2, 'parked') - .5, Q(2, 'parked') + .5))); dx = nyc(x, F + 30, 900, roll=3); person(dx, F - 10, 310, 'stand', look='driver', to='cheer', u=.3, mood=1); person(1420, F + 30, 560, 'stand', look='police', face=-1, to='refuse', u=.6 + .2 * math.sin(t * 6)); k, a = Q.pop(t, 2, 'house', .3); text('?', 1650, 400, 260 * k, RED, a, outline=15)
+def s3(t):      # day three: the sea
+    beach(sea=.42); palm(170, F, 560); nyc(420, F - 30, 560, 1, 1); u = seg(t, S(3), S(4)); swimmer(lerp(1000, 1350, u), F - 10, 300, t=t); m = Q.u(t, 3, 'thirteen', .3); d = 1 + int(2.99 * seg(t, S(3), S(3) + .7)); cal_page(880, 380, 250, 1 - m, .03 * math.sin(t * 4), 'DAY', str(d))
+    if m > 0: text('1,300', 1280, 340, 260, GOLD, m, outline=16); text('MILES', 1710, 350, 140, WHITE, m, outline=11)
+def s4(t):      # the boss reads it
+    office(); person(420, F, 590, 'stand', look='boss', to='refuse' if t > Q(4, 'fifty') else 'think', u=.8, mood=-1); u = eo(seg(t, S(4) + .1, S(4) + .6)); f = Q.u(t, 4, 'fifty', .3); telegram(lerp(1900, 1160, u), 500, 620, 1, .04 * math.sin(t * 3) + .3 * (1 - u), ('SEND', '$50') if f > 0 else ('SEND', '...')); [note(1600, 640 - 70 * i, 200, f, .1 * math.sin(t * 4 + i), '20') for i in range(0)]
+def s5(t):      # two detectives, and a cheering crowd
+    street(); c = Q.u(t, 5, 'hundreds', .4, .2); ch = t > Q(5, 'cheering') - .3; x = lerp(500, 960, eo(seg(t, S(5), S(5) + 2.2)))
+    for i, (xx, l) in enumerate(((120, 'mom'), (300, 'worker'), (1600, 'woman'), (1790, 'student'), (1420, 'cook'), (480, 'friend'))): person(xx, F, 500, 'stand', look=l, face=1 if xx < 960 else -1, to='cheer' if ch else 'talk', u=.3 + .5 * abs(math.sin(t * 6 + i)), a=max(.02, c), mood=1)
+    walk = 'walk' if x < 950 else 'stand'; person(x - 200, F + 20, 590, walk, look='boss'); person(x + 200, F + 20, 590, walk, look='boss'); person(x, F + 20, 590, walk, look='driver', to='cheer' if ch else 'slump', u=.5, mood=1 if ch else -1); stage_glow(960, F - 300, 420, GOLD, .6 * ch)
+def s6(t):      # charges torn up, the key back in his hand
+    office(); j = Q.u(t, 6, 'job', .4, .5); person(420, F, 590, 'stand', look='driver', to='cheer' if j > 0 else 'slump', u=.4 + .1 * math.sin(t * 6), mood=1 if j > 0 else -1); person(1540, F, 590, 'stand', look='boss', face=-1, to='carry', u=.8, mood=1 if j > 0 else None)
+    if j <= 0:
+        def ch(): newspaper(960, 500, 430, 1, 'STOLEN BUS')
+        torn(960, 500, 430, Q.u(t, 6, 'dropped', .6), ch)
+    else: u = eio(j); stage_glow(960, 480, 330, GOLD, .7); key(lerp(1300, 960, u), 480 + 10 * math.sin(t * 5), 420, 1, .1 * math.sin(t * 4))
+def s7(t):      # 350 people, 44 seats
+    street(); dx = nyc(1330, F + 6, 1060, -1); person(dx, F - 40, 360, 'stand', look='driver', face=-1, to='cheer', u=.4 + .2 * abs(math.sin(t * 6)), mood=1); n = int(350 * eo(seg(t, Q(7, 'three') - .2, Q(7, 'fifty') + .2))); f = Q.u(t, 7, 'forty', .3, .1)
+    for i, l in enumerate(('girl', 'student', 'mom', 'student2', 'woman', 'friend')): person(lerp(-300 - 130 * i, 760 - 135 * i, eo(seg(t, S(7), S(7) + 1.6))), F + 20, 440, 'run' if t < S(7) + 1.3 else 'push', look=l, mood=1, a=1 if t > S(7) + .5 else .02) if -300 - 130 * i + 1 else None
+    if f <= 0: text(str(max(1, n)), 420, 260, 240, GOLD, 1, outline=16)
+    else: text('44 SEATS', 470, 260, 210 * f, RED, f, outline=15)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): street(); dx = bus(620, F, 860, 1, 1); stage_glow(dx, F - 180, 240, GOLD, .6); person(dx, F - 40, 290, 'stand', look='driver', face=-1, to='point', u=.7, mood=1); person(190, F + 14, 340, 'run', look='kid')
+def cover(F, T): beach(sea=.42); palm(170, F, 520); dx = nyc(520, F + 10, 820); person(dx, F - 30, 290, 'stand', look='driver', to='cheer', u=.4, mood=1)

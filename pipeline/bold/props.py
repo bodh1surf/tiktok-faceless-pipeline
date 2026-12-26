@@ -514,3 +514,30 @@ def letter(x, y, w, a=1.0, rot=0.0, s='THANK YOU', name=''):
     """handwritten note centred on (x, y), .72 w tall."""
     h = w * .72
     with at(x, y, 1, rot): frect(x - w * .5, y - h * .5, w, h, 4, (.99, .95, .78), a); heart(x, y, w * .20, a) if not s else text(s, x, y - (h * .18 if name else 0), fit(s, w * .84, h * .34), INK, a); text(name, x, y + h * .22, fit(name, w * .84, h * .40), RED, a) if name else None
+def cake(x, y, w, a=1.0, t=0.0, candles=3):
+    """birthday cake standing on y, .85 w tall with lit candles."""
+    if a <= .01 or w < 8: return
+    shadow(x, y, w, a)
+    with _u(x, y, w):
+        oval(0, -.03, .54, .045, (.86, .88, .92), a); shape([('M', -.44, -.05), ('L', .44, -.05), ('L', .44, -.44), ('L', -.44, -.44)], (.72, .44, .28), a); shape([('M', -.44, -.20), ('L', .44, -.20), ('L', .44, -.27), ('L', -.44, -.27)], (.98, .90, .84), a)
+        shape([('M', -.46, -.36)] + [('C', -.46 + .115 * i, -.26 - .05 * (i % 2), -.46 + .115 * (i + 1), -.26 - .05 * (i % 2), -.46 + .115 * (i + 1), -.38) for i in range(8)] + [('L', .46, -.50), ('L', -.46, -.50)], (.96, .62, .72), a)
+        for i in range(candles):
+            cx = (i - (candles - 1) / 2) * .22; shape([('M', cx - .025, -.50), ('L', cx + .025, -.50), ('L', cx + .025, -.68), ('L', cx - .025, -.68)], (.40, .72, .90), a); k = .015 * math.sin(t * 13 + i * 2)
+            shape([('M', cx, -.86), ('C', cx + .07 + k, -.76, cx + .035, -.69, cx, -.69), ('C', cx - .035, -.69, cx - .07 + k, -.76, cx, -.86)], (1.0, .78, .26), a)
+def chat(x, y, w, msgs=(), a=1.0, name='MIA', gone=0.0):
+    """big phone standing on y (1.35 w tall) in a chat with name; msgs = (side -1 theirs / 1 ours, text, 0-1). gone 0-1 crosses the name out."""
+    h = w * 1.35; box(x, y - h / 2, w, h, (.72, .73, .76), a, 10, (.07, .09, .13), w * .09); frect(x - w * .46, y - h * .965, w * .92, h * .20, w * .05, (.16, .20, .28), a); circle(x - w * .32, y - h * .865, w * .075, (.86, .48, .52), a); text(name, x + w * .06, y - h * .865, fit(name, w * .55, w * .19), WHITE, a)
+    if gone > 0: cross(x + w * .06, y - h * .865, w * .10 * gone, 1, RED, a, 16)
+    yy = y - h * .72
+    for side, s, u in msgs:
+        if u > 0: bw = w * .84; frect(x - w * .43 + (w * .02 if side > 0 else 0), yy, bw, h * .22, w * .06, (.20, .62, .46) if side > 0 else (.88, .89, .92), a * u); text(s, x, yy + h * .11, fit(s, bw * .90, w * .20), WHITE if side > 0 else INK, a * u)
+        yy += h * .27
+def diploma(x, y, w, a=1.0, rot=0.0, s='DIPLOMA', sub='WITH HONORS'):
+    """framed diploma centred on (x, y), .72 w tall, gold seal."""
+    h = w * .72
+    with at(x, y, 1, rot): box(x, y, w, h, (.62, .44, .22), a, max(6, w * .035), (.97, .94, .84), 6); text(s, x, y - h * .20, fit(s, w * .80, h * .30), INK, a); text(sub, x, y + h * .10, fit(sub, w * .80, h * .22), (.62, .20, .20), a) if sub else None; circle(x, y + h * .34, w * .055, GOLD, a)
+def telegram(x, y, w, a=1.0, rot=0.0, lines=('SEND', '$50')):
+    """yellow telegram form centred on (x, y), .80 w tall."""
+    h = w * .80
+    with at(x, y, 1, rot): frect(x - w * .5, y - h * .5, w, h, 4, (.96, .84, .50), a); frect(x - w * .5, y - h * .5, w, h * .20, 4, (.22, .24, .28), a); text('TELEGRAM', x, y - h * .40, fit('TELEGRAM', w * .8, h * .16), (.96, .84, .50), a); [text(q, x, y - h * .10 + h * .34 * i, fit(q, w * .84, h * .34), INK if i == 0 else RED, a) for i, q in enumerate(lines)]
+

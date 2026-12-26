@@ -21,7 +21,7 @@ def step3(x, y, w, i, a, g):
     if P.glow or g <= 0: return
     h = w * .40; col = ((.84, .66, .42), (.70, .50, .33), (.94, .80, .50))[i]; n = 4; lift = 40 * (1 - g); [frect(x - w / 2 * (1 - j / n * .72), y - h * (j + 1) / n - lift, w * (1 - j / n * .72), h / n - 5, 0, col, g) for j in range(n)]
 def s6(t):      # church is still there
-    mexico(); hidden(1080, F, 1000, 1, .85, t, False); g = Q.u(t, 6, 'church', .3, .2); stage_glow(1080, F - 470, 200, GOLD, .7); church(1080, F - 396, 158); bellr(1080, 230, t) if False else None; [person(x, F, 560, 'stand', look=l, to='cheer', u=.4 + .4 * math.sin(t * 9 + x), mood=1) for x, l in ((210, 'woman'), (430, 'hiker'))]; sparkles(t, 34, GOLD, .9)
+    mexico(); hidden(1080, F, 1000, 1, .85, t, False); g = Q.u(t, 6, 'church', .3, .2); stage_glow(1080, F - 470, 200, GOLD, .7); church(1080, F - 396, 158); bellr(1080, 230, t) if False else None; [person(x, F, 560, 'stand', look=l, to='cheer', u=.4 + .4 * math.sin(t * 9 + x), mood=1) for x, l in ((180, 'woman'), (490, 'hiker'))]; sparkles(t, 34, GOLD, .9)
 def s7(t):      # you on a little hill
     park(); g = Q.u(t, 7, 'knowing', .3, .1); mound(1140, t, g); person(1140, F - 130, 470, 'stand', kind='you', to='think', u=.5 + .2 * math.sin(t * 4)); text('?', 1560, 480, 300 * max(.4, g), GOLD, g, outline=18); sparkles(t, 34, GOLD, .9)
 def mound(x, t, g):

@@ -1,0 +1,73 @@
+{
+ "id": "m269",
+ "title": "He rented a brewery for nine thousand years",
+ "series": "The Real Price",
+ "part": 20,
+ "series_tag": "THE REAL PRICE 20",
+ "hooks": [
+  "He rented a brewery for nine thousand years.",
+  "Guinness rent was forty-five pounds a year.",
+  "A nine thousand year lease for one brewery.",
+  "Four hundred thousand pounds for a brewery.",
+  "The longest lease in beer.",
+  "One brewery, nine thousand years, forty-five pounds.",
+  "Arthur Guinness locked in his rent.",
+  "The cheapest brewery lease ever signed.",
+  "A nine thousand year deal in Dublin.",
+  "Compare this lease to your rent."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "He rented a brewery for nine thousand years. Comment your rent. #therealprice #guinness #money #ireland #fyp",
+ "facts": "Guinness lease (Dublin): Arthur Guinness signed in 1759 a 9,000-year lease for the disused St James's Gate brewery at £45 a year (Wikipedia; Irish Times: '9,000-year lease at an annual rent of £45'); 9,000 x 45 = £405,000 (our sum); a £100 down payment is Wikipedia only (not said). Sources: https://en.wikipedia.org/wiki/Arthur_Guinness ; https://www.irishtimes.com/business/st-james-s-gate-a-brief-history-1.1308346 . Do not say the lease is still valid. Ireland.",
+ "lines": [
+  {
+   "text": "He rented a brewery for nine thousand years.",
+   "caps": "HE RENTED A|BREWERY FOR NINE|*THOUSAND* YEARS.",
+   "gap": 0.3,
+   "picture": "frame 0: a huge old brewery gate with a giant 9000 and a tenant cyan YOU holding a key, ? ring; pop 0.4 s key, 1.2 s ring"
+  },
+  {
+   "text": "In Dublin, Arthur Guinness found a disused brewery at St James's Gate.",
+   "caps": "IN DUBLIN,|ARTHUR GUINNESS|FOUND A *DISUSED*|BREWERY AT ST|JAMES'S GATE.",
+   "gap": 0.3,
+   "picture": "an empty old brewery with dust"
+  },
+  {
+   "text": "He signed a lease that would last nine thousand years.",
+   "caps": "HE SIGNED A *LEASE*|THAT WOULD LAST|NINE THOUSAND|YEARS.",
+   "gap": 0.3,
+   "picture": "a long scroll unrolling to the horizon"
+  },
+  {
+   "text": "The rent was forty-five pounds a year.",
+   "caps": "THE RENT WAS|*FORTY-FIVE* POUNDS|A YEAR.",
+   "gap": 0.3,
+   "picture": "a hand paying coins, giant 45"
+  },
+  {
+   "text": "That adds up to four hundred and five thousand pounds for the whole lease.",
+   "caps": "THAT *ADDS* UP TO|FOUR HUNDRED AND|FIVE THOUSAND|POUNDS FOR THE|WHOLE LEASE.",
+   "gap": 0.55,
+   "picture": "a calculator showing 405,000",
+   "punch": true
+  },
+  {
+   "text": "For a whole brewery, in the middle of a city.",
+   "caps": "FOR A WHOLE|*BREWERY*,|IN THE MIDDLE OF A|CITY.",
+   "gap": 0.3,
+   "picture": "the brewery in a busy street scene"
+  },
+  {
+   "text": "Think about that next time you pay rent.",
+   "caps": "THINK ABOUT THAT|NEXT TIME YOU PAY|*RENT*.",
+   "gap": 0.15,
+   "picture": "a cyan YOU paying rent at a door, gold glow"
+  }
+ ]
+}

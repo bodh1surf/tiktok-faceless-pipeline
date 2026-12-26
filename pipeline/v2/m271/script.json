@@ -1,0 +1,73 @@
+{
+ "id": "m271",
+ "title": "Everything in his shop cost the same price",
+ "series": "The Real Price",
+ "part": 21,
+ "series_tag": "THE REAL PRICE 21",
+ "hooks": [
+  "Everything in his shop cost the same price.",
+  "One hundred yen for everything.",
+  "A truck seller priced everything the same.",
+  "He set one price because tagging took too long.",
+  "The lazy shortcut that built a store empire.",
+  "Why every Daiso item costs one price.",
+  "He sold from a truck, then changed the rules.",
+  "One price, thousands of stores.",
+  "The one hundred yen idea.",
+  "Too lazy to price tags, he got rich."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Everything in his shop cost the same price. Comment the best thing you've bought for cheap. #therealprice #japan #money #business #fyp",
+ "facts": "Daiso (Japan): Hirotake Yano began selling goods from the back of a truck at a wooden stand (Wikipedia; Tokyo Weekender); in 1977 he set a single price of 100 yen because tagging many prices took too long for him and his wife (both); he called the 100 yen coin the minimum an economy can be maintained at (Tokyo Weekender only); thousands of stores (about 2,000 in 2001 per Tokyo Weekender; about 3,620 in Japan per Wikipedia Daiso page, https://en.wikipedia.org/wiki/Daiso). Sources: https://en.wikipedia.org/wiki/Hirotake_Yano ; https://www.tokyoweekender.com/2001/09/daiso-the-story-behind-the-%C2%A5100-phenomenon/ . Years left out. Japan.",
+ "lines": [
+  {
+   "text": "Everything in his shop cost the same price.",
+   "caps": "EVERYTHING IN HIS|SHOP COST THE SAME|*PRICE*.",
+   "gap": 0.3,
+   "picture": "frame 0: a shelf of random goods each with a 100 tag, a shopper cyan YOU, giant 100, ? ring; pop 0.4 s tags, 1.2 s ring"
+  },
+  {
+   "text": "Hirotake Yano started by selling goods from the back of a truck.",
+   "caps": "HIROTAKE YANO|STARTED BY SELLING|GOODS FROM THE|BACK OF A *TRUCK*.",
+   "gap": 0.3,
+   "picture": "a man at a truck with a wooden stand"
+  },
+  {
+   "text": "Pricing every item took far too much time.",
+   "caps": "*PRICING* EVERY ITEM|TOOK FAR TOO MUCH|TIME.",
+   "gap": 0.3,
+   "picture": "a pile of tiny price tags and a tired couple"
+  },
+  {
+   "text": "So he set one price for everything: one hundred yen.",
+   "caps": "SO HE SET ONE|PRICE FOR|EVERYTHING: ONE|*HUNDRED* YEN.",
+   "gap": 0.3,
+   "picture": "a single 100 yen coin over all the goods"
+  },
+  {
+   "text": "He called that coin the lowest price a business can survive on.",
+   "caps": "HE CALLED THAT|COIN THE LOWEST|PRICE A BUSINESS|CAN *SURVIVE* ON.",
+   "gap": 0.3,
+   "picture": "a coin balancing on a scale"
+  },
+  {
+   "text": "That shortcut grew into thousands of stores.",
+   "caps": "THAT SHORTCUT GREW|INTO *THOUSANDS* OF|STORES.",
+   "gap": 0.55,
+   "picture": "a map of Japan covered in shop dots",
+   "punch": true
+  },
+  {
+   "text": "Sometimes the lazy shortcut turns out to be the whole idea.",
+   "caps": "SOMETIMES THE *LAZY*|SHORTCUT TURNS OUT|TO BE THE WHOLE|IDEA.",
+   "gap": 0.15,
+   "picture": "a shortcut sign over a path to a big store, gold glow"
+  }
+ ]
+}

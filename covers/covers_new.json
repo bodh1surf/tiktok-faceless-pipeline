@@ -235,5 +235,391 @@
   ],
   "jpg": true,
   "vig": 0.3
+ },
+ {
+  "id": "m81-first-book-at-65",
+  "frame": "covers/stills/m81.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 88",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "HER FIRST BOOK CAME AT",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "65.",
+    "x": 40,
+    "y": 887,
+    "size": 440,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 947,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "WHO TOLD YOU IT'S TOO LATE?",
+    "x": 52,
+    "y": 1023,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m85-cookbook-at-49",
+  "frame": "covers/stills/m85.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 89",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "SHE STARTED WHILE BAD",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "49.",
+    "x": 40,
+    "y": 676,
+    "size": 150,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "FIRST BOOK.",
+    "x": 40,
+    "y": 822,
+    "size": 150,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 882,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "SHE BURNED THINGS FIRST",
+    "x": 52,
+    "y": 958,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m86-ten-percent-stopped",
+  "frame": "covers/stills/m86.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 90",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "WOULD YOU HAVE STOPPED?",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "ONLY",
+    "x": 40,
+    "y": 717,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "10% DID.",
+    "x": 40,
+    "y": 919,
+    "size": 206,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 979,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "HE WAS COUGHING IN A DOORWAY",
+    "x": 52,
+    "y": 1055,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m87-talk-to-the-stranger",
+  "frame": "covers/stills/m87.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 91",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "WE ALL GUESS IT WRONG",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "SAY",
+    "x": 40,
+    "y": 887,
+    "size": 440,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "HI.",
+    "x": 40,
+    "y": 1318,
+    "size": 440,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 1378,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "NINE EXPERIMENTS AGREE",
+    "x": 52,
+    "y": 1454,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
+ },
+ {
+  "id": "m89-waitress-table-six",
+  "frame": "covers/stills/m89.jpg",
+  "crop": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "px": 0.5,
+   "py": 0.5,
+   "h": 1.0,
+   "grey": false,
+   "dim": 0.12
+  },
+  "accent": [
+   43,
+   217,
+   124
+  ],
+  "fade_top": 200,
+  "fade_bottom": null,
+  "items": [
+   {
+    "text": "NO. 92",
+    "x": 52,
+    "y": 290,
+    "size": 42,
+    "track": 4,
+    "col": "green"
+   },
+   {
+    "text": "SHE KEPT HIS CUP CLEAN",
+    "x": 52,
+    "y": 488,
+    "size": 58,
+    "track": 1,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   },
+   {
+    "text": "TABLE",
+    "x": 40,
+    "y": 807,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "text": "SIX.",
+    "x": 40,
+    "y": 1130,
+    "size": 330,
+    "weight": "xbold",
+    "col": "white",
+    "fit": 990
+   },
+   {
+    "kind": "line",
+    "x0": 52,
+    "x1": 400,
+    "y": 1190,
+    "col": "green",
+    "a": 1,
+    "w": 8
+   },
+   {
+    "text": "HE STOPPED COMING IN",
+    "x": 52,
+    "y": 1266,
+    "size": 48,
+    "track": 0,
+    "col": "white",
+    "fit": 980,
+    "weight": "xbold"
+   }
+  ],
+  "jpg": true,
+  "vig": 0.3
  }
 ]

@@ -254,3 +254,7 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m94 hotel-towels | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m94.md |
 | m96 weekly-meeting | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m96.md |
 | m98 mug | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m98.md |
+| m139 | 33ec0446c274 | APPROVED | 2 2 1 2 2 = 9 | stop D 1st-3rd | Not verified: sound cues |
+| m141 | 497cd915be21 | APPROVED | 2 2 1 2 2 = 9 | stop B 1st-2nd | Not verified: sound cues |
+| m143 | 9c3a1ab5bc9b | APPROVED | 2 2 1 2 2 = 9 | stop B 1st-3rd | Not verified: sound cues |
+| m147 | 4db43e75df92 | APPROVED | 2 2 1 2 2 = 9 | stop C 2nd-3rd | Not verified: sound cues |

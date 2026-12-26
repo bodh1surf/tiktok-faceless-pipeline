@@ -116,6 +116,16 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
 (218, "m253-too-old-at-23", "m253.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "TOLD HE WAS TOO OLD", ["AT 23."], "NOBEL PRIZE AT 97"),
 (219, "m255-confident-students", "m255.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THEY FAILED THE TEST", ["FELT GREAT."], "THE BEST ONES DOUBTED"),
 (220, "m257-spotting-lies", "m257.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CAN YOU SPOT A LIAR?", ["54%."], "A COIN GETS 50"),
+(231, "m259-the-mountain-road", "m259.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A HAMMER AND A CHISEL", ["22 YEARS."], "THEN HE BROKE THROUGH"),
+(232, "m261-the-lost-cave", "m261.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE BIGGEST CAVE ON EARTH", ["HE LOST IT."], "FOR SEVENTEEN YEARS"),
+(233, "m263-beer-bottle-temple", "m263.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "BUILT BY MONKS", ["BEER BOTTLES."], "ONE AND A HALF MILLION"),
+(234, "m265-the-leftovers-spa", "m265.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ICELAND'S FAMOUS SPA", ["LEFTOVERS."], "FROM A POWER PLANT"),
+(235, "m267-the-hidden-pyramid", "m267.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "THE BIGGEST PYRAMID", ["NOT IN EGYPT."], "IT LOOKS LIKE A HILL"),
+(236, "m269-nine-thousand-year-lease", "m269.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE SIGNED A LEASE FOR", ["9,000 YEARS."], "45 POUNDS A YEAR"),
+(237, "m271-one-price", "m271.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE HATED PRICE TAGS", ["ONE PRICE."], "FOR EVERYTHING"),
+(238, "m273-the-noodle-inventor", "m273.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WENT BROKE AT 47", ["NOODLES AT 48"], "STARTED LATE"),
+(239, "m275-the-embarrassing-shirt", "m275.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "DID ANYONE NOTICE?", ["YOUR SHIRT."], "FEWER THAN YOU THINK"),
+(240, "m277-tap-a-song", "m277.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CAN YOU GUESS THE SONG?", ["TAP TAP TAP."], "THREE IN A HUNDRED DID"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

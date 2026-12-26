@@ -1,0 +1,73 @@
+{
+ "id": "m109",
+ "title": "He gave away eight billion dollars secretly",
+ "series": "It Really Happened",
+ "part": 1,
+ "series_tag": "IT REALLY HAPPENED 1",
+ "hooks": [
+  "He gave away eight billion dollars secretly.",
+  "His partners didn't know he'd given it all away.",
+  "He kept two million dollars and a ten dollar watch.",
+  "The billionaire who flew coach.",
+  "He secretly gave away his own company.",
+  "Chuck Feeney's secret gift.",
+  "He gave away more than he kept, by four thousand times.",
+  "He only admitted it when a lawsuit would have exposed him.",
+  "Eight billion dollars, no name on any of it.",
+  "The richest man who owned no house."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "He gave away eight billion dollars in secret. Comment what you'd do with a billion. #story #giving #money #itreallyhappened #fyp",
+ "facts": "Chuck Feeney (1931-2023), co-founder of Duty Free Shoppers. Atlantic Philanthropies created 1982; in 1984 he secretly transferred his 38.75% DFS stake (then about $500 million) to it; his DFS partners didn't know; recipients had to keep the source secret; he revealed himself in a 1997 New York Times article before a lawsuit could expose him; gave away more than $8 billion; as of 2016 had $2 million in assets, rented an apartment, wore a $10 Casio F-91W watch, flew coach until 75. Source: https://en.wikipedia.org/wiki/Chuck_Feeney . Researcher to confirm in primary (NYT 1997, Atlantic Philanthropies). No years in the voice.",
+ "lines": [
+  {
+   "text": "He gave away eight billion dollars secretly.",
+   "caps": "HE GAVE AWAY *EIGHT*|BILLION DOLLARS|SECRETLY.",
+   "gap": 0.3,
+   "picture": "frame 0: a GIANT counter $8,000,000,000 ticking toward the foundation door, an older man cyan YOU with a plain watch, ? ring; pop 0.4 s counter, 1.2 s ring"
+  },
+  {
+   "text": "Chuck Feeney helped build a huge duty free shopping empire.",
+   "caps": "CHUCK FEENEY|HELPED BUILD A|HUGE DUTY FREE|SHOPPING *EMPIRE*.",
+   "gap": 0.3,
+   "picture": "airport shop fronts glow"
+  },
+  {
+   "text": "Then he secretly handed his entire stake, worth about five hundred million dollars, to a foundation.",
+   "caps": "THEN HE SECRETLY|HANDED HIS ENTIRE|*STAKE*,|WORTH ABOUT FIVE|HUNDRED MILLION|DOLLARS,|TO A FOUNDATION.",
+   "gap": 0.3,
+   "picture": "a GIANT stack of papers slides across a desk into a foundation box"
+  },
+  {
+   "text": "His own business partners didn't know he no longer owned it.",
+   "caps": "HIS OWN BUSINESS|*PARTNERS* DIDN'T|KNOW HE NO LONGER|OWNED IT.",
+   "gap": 0.3,
+   "picture": "two partners at a board table, one chair empty of paper"
+  },
+  {
+   "text": "He owned no house or car. He flew coach and wore a ten dollar watch.",
+   "caps": "HE OWNED NO HOUSE|OR CAR.|HE FLEW COACH AND|WORE A TEN DOLLAR|*WATCH*.",
+   "gap": 0.3,
+   "picture": "a GIANT cheap digital watch on a wrist in an economy seat"
+  },
+  {
+   "text": "He gave away over eight billion dollars and kept two million.",
+   "caps": "HE GAVE AWAY OVER|EIGHT BILLION|DOLLARS AND *KEPT*|TWO MILLION.",
+   "gap": 0.55,
+   "picture": "counter shrinks to 2,000,000, the rest flies away as coins",
+   "punch": true
+  },
+  {
+   "text": "He only admitted it when a lawsuit was about to expose him.",
+   "caps": "HE ONLY ADMITTED|IT WHEN A *LAWSUIT*|WAS ABOUT TO|EXPOSE HIM.",
+   "gap": 0.15,
+   "picture": "a newspaper front page with his name appears"
+  }
+ ]
+}

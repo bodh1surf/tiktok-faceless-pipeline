@@ -1,0 +1,73 @@
+{
+ "id": "m137",
+ "title": "Grace was eleven. Lincoln grew a beard.",
+ "series": "It Really Happened",
+ "part": 16,
+ "series_tag": "IT REALLY HAPPENED 16",
+ "hooks": [
+  "Grace was eleven. Lincoln grew a beard.",
+  "An eleven-year-old wrote to Lincoln about his face.",
+  "She said his face was too thin.",
+  "A girl wrote to a presidential candidate about whiskers.",
+  "Grace Bedell and Lincoln's beard.",
+  "Lincoln replied to a girl about his beard.",
+  "He grew the beard because a girl asked.",
+  "Gracie, look at my whiskers.",
+  "A letter from Westfield changed his face.",
+  "The girl who gave Lincoln a beard."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Grace was eleven. Lincoln grew a beard. Comment who you'd send a letter to if you were eleven again. #story #history #itreallyhappened #lincoln #fyp",
+ "facts": "Grace Bedell, aged 11, wrote from Westfield, New York on 15 October 1860 telling Abraham Lincoln he would look better with whiskers because his face was thin, and asked if he had little girls; Lincoln replied on 19 October 1860 (three sons, asked whether people would see a beard as a silly affectation); he grew a beard within about a month; at Westfield on his inaugural train trip he asked for her, kissed her and, she later recalled, said 'Gracie, look at my whiskers. I have been growing them for you.' Sources: https://en.wikipedia.org/wiki/Grace_Bedell (the Lincoln Presidential Library or Library of Congress page is the second source: Researcher to add). American.",
+ "lines": [
+  {
+   "text": "Grace was eleven. Lincoln grew a beard.",
+   "caps": "*GRACE* WAS ELEVEN.|LINCOLN GREW A|BEARD.",
+   "gap": 0.3,
+   "picture": "frame 0: a small girl cyan YOU at a desk writing a letter, a giant Lincoln portrait with a clean chin beside her, ? ring; pop 0.4 s letter, 1.2 s beard sketch"
+  },
+  {
+   "text": "Grace Bedell wrote to a presidential candidate. She told him his face was too thin.",
+   "caps": "GRACE BEDELL WROTE|TO A PRESIDENTIAL|CANDIDATE.|SHE TOLD HIM HIS|FACE WAS TOO *THIN*.",
+   "gap": 0.3,
+   "picture": "a giant letter, the girl pointing at a thin face"
+  },
+  {
+   "text": "She said he would look better with whiskers, and women would tell their husbands to vote for him.",
+   "caps": "SHE SAID HE WOULD|LOOK BETTER WITH|*WHISKERS*,|AND WOMEN WOULD|TELL THEIR|HUSBANDS TO VOTE|FOR HIM.",
+   "gap": 0.3,
+   "picture": "a face drawing with a sketched beard, wives and husbands"
+  },
+  {
+   "text": "Lincoln wrote back. He asked if people would think a beard was silly.",
+   "caps": "LINCOLN WROTE|BACK.|HE ASKED IF PEOPLE|WOULD THINK A|BEARD WAS *SILLY*.",
+   "gap": 0.3,
+   "picture": "an envelope with a stamp, a man at a desk thinking"
+  },
+  {
+   "text": "Within a month, he began growing one.",
+   "caps": "WITHIN A *MONTH*,|HE BEGAN GROWING|ONE.",
+   "gap": 0.3,
+   "picture": "a calendar page, stubble grows on a portrait"
+  },
+  {
+   "text": "On his train trip to Washington, he stopped in her town and asked for her.",
+   "caps": "ON HIS *TRAIN* TRIP|TO WASHINGTON,|HE STOPPED IN HER|TOWN AND ASKED FOR|HER.",
+   "gap": 0.3,
+   "picture": "a train, a crowd, a girl stepping forward"
+  },
+  {
+   "text": "He said, Gracie, look at my whiskers. I have been growing them for you.",
+   "caps": "HE SAID, GRACIE,|LOOK AT MY|*WHISKERS*.|I HAVE BEEN|GROWING THEM FOR|YOU.",
+   "gap": 0.15,
+   "picture": "a tall bearded man bends to a girl, a gold glow",
+   "punch": true
+  }
+ ]
+}

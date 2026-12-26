@@ -937,3 +937,53 @@ def mexico(a=1.0):
     c.new_path(); c.move_to(1180, FLOOR); c.line_to(1540, FLOOR - 350); c.line_to(1610, FLOOR - 350); c.line_to(W + 60, FLOOR); c.close_path(); rgba((.42, .34, .48), a); c.fill(); c.new_path(); c.move_to(1494, FLOOR - 300); c.line_to(1540, FLOOR - 350); c.line_to(1610, FLOOR - 350); c.line_to(1652, FLOOR - 302); c.line_to(1600, FLOOR - 314); c.line_to(1560, FLOOR - 290); c.close_path(); rgba((.95, .95, .98), a); c.fill()
     frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.40, .30, .20), a); ln(-40, FLOOR + 3, W + 40, FLOOR + 3, (.60, .46, .30), a, 7)
     return FLOOR
+@place
+def farisle(a=1.0, t=0.0, erupt=0.0, big=1.0, vx=None):
+    """Tristan da Cunha: one snow-topped volcano alone in a wide sea, green shore along the front."""
+    from props import volcano
+    y = sea(a, .30 + .5 * erupt)
+    if P.glow: return FLOOR
+    volcano(W * .60 if vx is None else vx, y + 16, 1150 * big, a, t, erupt); waves(y + 14, (.16, .36, .48), a, 9, .8, 1); c = P.c; c.new_path(); c.move_to(-40, FLOOR - 6); c.curve_to(W * .3, FLOOR - 26, W * .7, FLOOR + 6, W + 40, FLOOR - 12); c.line_to(W + 40, H + 40); c.line_to(-40, H + 40); c.close_path(); rgba((.24, .40, .24), a); c.fill()
+    [ln(i * 47 + 5, FLOOR + 6, i * 47 + 5 + 8 * math.sin(P.t * 1.8 + i), FLOOR - 26 - 14 * (i % 3), (.36, .54, .30), a, 7) for i in range(42)]; return FLOOR
+@place
+def socotra(a=1.0, t=0.0, trees=1.0):
+    """dry rocky plateau over the sea with umbrella-shaped trees in the distance."""
+    from props import dragontree
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .16, .34, .48); g.add_color_stop_rgb(1, .92, .74, .54); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); frect(-40, FLOOR - 150, W + 80, 160, 0, (.24, .52, .60), a)
+    poly([(-40, FLOOR), (-40, FLOOR - 190), (240, FLOOR - 230), (520, FLOOR - 120), (820, FLOOR - 70), (1200, FLOOR - 96), (1500, FLOOR - 210), (W + 40, FLOOR - 180), (W + 40, FLOOR)], (.62, .44, .34), a, 0, (.62, .44, .34)); [dragontree(x, FLOOR - d, h, a * .9, P.t + x) for x, d, h in ((120, 150, 190), (1700, 150, 210), (1490, 160, 150))] if trees > 0 else None
+    c.rectangle(-40, FLOOR - 24, W + 80, H); rgba((.74, .56, .40), a); c.fill(); [shape_stone((i * 211 + 60) % W, FLOOR + 40 + 52 * (i % 4), 34 + 9 * (i % 3), a) for i in range(14)]; return FLOOR
+def shape_stone(x, y, r, a): oval_(x, y, r, r * .42, (.60, .44, .32), a)
+@place
+def bush(a=1.0):
+    """Australian bush at golden hour: gum trees, dry grass, red earth."""
+    y0 = TOP - 40; c = P.c
+    if P.glow: return FLOOR
+    g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .22, .30, .44); g.add_color_stop_rgb(1, .94, .70, .44); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill(); poly([(-40, FLOOR), (-40, FLOOR - 130), (400, FLOOR - 170), (900, FLOOR - 120), (1400, FLOOR - 180), (W + 40, FLOOR - 130), (W + 40, FLOOR)], (.46, .44, .36), a, 0, (.46, .44, .36))
+    for x, h in ((90, 400), (640, 350), (1330, 380), (1820, 410)):
+        ln(x, FLOOR, x + 14, FLOOR - h * .86, (.82, .76, .66), a, 30); ln(x + 8, FLOOR - h * .5, x + 90, FLOOR - h * .84, (.76, .70, .60), a, 18); [oval_(x + dx + 5 * math.sin(P.t + dx), FLOOR - h * dy, 92, 40, ((.40, .50, .34), (.34, .44, .30))[i % 2], a) for i, (dx, dy) in enumerate(((-50, .90), (40, .98), (110, .88)))]
+    frect(-40, FLOOR - 20, W + 80, H, 0, (.62, .38, .24), a); [ln(i * 53, FLOOR + 4, i * 53 + 12 * math.sin(P.t * 1.7 + i), FLOOR - 40 - 16 * (i % 3), (.84, .68, .38), a, 6) for i in range(38)]; return FLOOR
+@place
+def queue_bank(a=1.0):
+    """dusty city street with a bank front on the right."""
+    street(a)
+    if P.glow: return FLOOR
+    frect(W * .70, FLOOR - 400, W * .30 + 40, 400, 0, (.70, .64, .54), a); frect(W * .69, FLOOR - 420, W * .32, 34, 0, (.54, .48, .40), a); [frect(W * .72 + i * 150, FLOOR - 330, 34, 330, 4, (.84, .79, .70), a) for i in range(5)]; frect(W * .775, FLOOR - 230, 100, 230, 4, (.24, .20, .18), a); text('BANK', W * .85, FLOOR - 362, 74, (.26, .20, .16), a); return FLOOR
+LOOKS.update({
+ 'islander': ((.30, .44, .62), (.40, .34, .30), (.46, .30, .18), 'beanie'),
+ 'islewife': ((.72, .34, .34), (.34, .34, .46), (.40, .24, .14), 'bun'),
+ 'fisher':   ((.88, .70, .24), (.28, .32, .42), (.30, .30, .34), 'beanie'),
+ 'labcoat':  ((.90, .92, .94), (.30, .34, .44), (.30, .20, .14), 'short'),
+ 'labwoman': ((.88, .90, .93), (.34, .30, .42), (.22, .14, .12), 'bun'),
+ 'socotri':  ((.92, .90, .84), (.62, .50, .38), (.90, .88, .82), 'beanie', (.60, .42, .30)),
+ 'tuvaluan': ((.94, .62, .24), (.24, .44, .52), (.12, .09, .09), 'short', (.60, .42, .30)),
+ 'tuvaluan2': ((.30, .62, .60), (.62, .30, .34), (.12, .09, .09), 'bun', (.58, .40, .28)),
+ 'harare':   ((.36, .52, .40), (.30, .30, .38), (.10, .08, .08), 'short', (.46, .31, .22)),
+ 'harare2':  ((.84, .58, .24), (.44, .28, .42), (.10, .08, .08), 'bun', (.50, .34, .24)),
+ 'harare3':  ((.42, .46, .70), (.36, .32, .30), (.10, .08, .08), 'cap', (.42, .28, .20)),
+ 'adams':    ((.46, .54, .38), (.40, .36, .32), (.44, .32, .22), 'short'),
+ 'juliet':   ((.86, .48, .44), (.40, .40, .56), (.60, .40, .22), 'long'),
+ 'rosamond': ((.92, .76, .36), (.42, .50, .42), (.56, .36, .20), 'bun'),
+ 'volunteer': ((.52, .62, .78), (.34, .34, .40), (.32, .22, .14), 'short'),
+})

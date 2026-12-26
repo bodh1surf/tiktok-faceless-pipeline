@@ -1665,3 +1665,153 @@ def facetee(x, y, w, a=1.0, col=(.95, .80, .30)):
     if a <= .01 or P.glow: return
     tshirt(x, y, w, a, col); r = w * .19; yy = y - w * .40; circle(x, yy, r, (.95, .80, .66), a); P.c.new_path(); P.c.arc(x, yy - r * .10, r * 1.16, math.pi * .92, math.pi * 2.08); P.c.curve_to(x + r * .6, yy - r * .62, x - r * .4, yy - r * .7, x - r * 1.12, yy + r * .16); P.c.close_path(); rgba((.80, .56, .24), a); P.c.fill(); [circle(x + s_ * r * .36, yy + r * .05, r * .11, INK, a) for s_ in (-1, 1)]; path(P.c, [(x - r * .42, yy + r * .42), (x - r * .2, yy + r * .72, x + r * .2, yy + r * .72, x + r * .42, yy + r * .42)], WHITE, a); 
 
+# ---- thirteenth set (26 Dec): far islands, tiny animals, banknotes, rabbits, walking
+def volcano(x, y, w, a=1.0, t=0.0, erupt=0.0, col=(.22, .36, .28)):
+    """island volcano standing on y, w wide; erupt 0..1 adds lava and ash."""
+    if a <= .01 or P.glow: return
+    c = P.c; h = w * .42
+    if erupt > 0: [puff(x + 26 * math.sin(t * 1.4 + i * 2), y - h - 24 * i * erupt - 10, w * (.05 + .012 * i), (.34, .32, .36), .9 * erupt) for i in range(5)]
+    path(c, [(x - w * .5, y), (x - w * .28, y - h * .12, x - w * .16, y - h * .62, x - w * .07, y - h), (x + w * .02, y - h * .93), (x + w * .08, y - h), (x + w * .17, y - h * .58, x + w * .30, y - h * .14, x + w * .5, y)], col, a)
+    path(c, [(x - w * .13, y - h * .79), (x - w * .07, y - h), (x + w * .02, y - h * .93), (x + w * .08, y - h), (x + w * .13, y - h * .78), (x + w * .06, y - h * .70), (x + w * .01, y - h * .80), (x - w * .06, y - h * .69)], (.90, .94, .98) if erupt <= 0 else (.36, .28, .28), a)
+    if erupt > 0:
+        [path(c, [(x + w * d * .12, y - h * .94), (x + w * d * .4, y - h * .7, x + w * d * .5, y - h * .4, x + w * d, y - h * (1 - .86 * erupt))], (1, .46, .16), a, w * .020) for d in (-.16, .04, .20)]
+        for i in range(7): q = (t * .9 + i / 7) % 1; d = (i - 3) * .06; circle(x + w * d * q * 2, y - h - w * .22 * erupt * (4 * q * (1 - q)), w * .010, (1, .70, .24), a * (1 - q))
+def station(x, y, w, a=1.0, t=0.0):
+    """space station: truss, modules and four pairs of solar wings, centred on (x, y)."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(-.10 + .02 * math.sin(t)); frect(-w * .5, -w * .012, w, w * .024, 2, (.74, .76, .80), a)
+    for k in (-.44, -.29, .29, .44):
+        for s_ in (-1, 1): frect(w * k - w * .05, w * .03 if s_ > 0 else -w * .25, w * .10, w * .22, 3, (.86, .60, .24), a); [ln(w * k - w * .05, s_ * w * (.05 + .04 * j) , w * k + w * .05, s_ * w * (.05 + .04 * j), (.58, .38, .16), a, 3) for j in range(5)]
+    frect(-w * .17, -w * .055, w * .34, w * .11, w * .05, (.90, .91, .94), a); frect(-w * .05, -w * .17, w * .10, w * .34, w * .05, (.82, .84, .88), a); [circle(w * k, 0, w * .020, (1, .84, .46), a) for k in (-.10, 0, .10)]; c.restore()
+def debris(x, y, w, a=1.0, t=0.0):
+    """retired spacecraft burning as it falls, tail up and to the left."""
+    if a <= .01 or P.glow: return
+    c = P.c; path(c, [(x - w * .20, y + w * .05), (x - w * .9, y - w * .5, x - w * 1.0, y - w * 1.0, x - w * 1.3, y - w * 1.4), (x - w * .5, y - w * 1.1, x + w * .02, y - w * .5, x + w * .20, y - w * .12)], (.96, .46, .16), a * .85); path(c, [(x - w * .10, y), (x - w * .5, y - w * .4, x - w * .6, y - w * .7, x - w * .8, y - w * .95), (x - w * .3, y - w * .7, x, y - w * .3, x + w * .12, y - w * .1)], (1, .84, .36), a)
+    c.save(); c.translate(x, y); c.rotate(.6 + .1 * math.sin(t * 9)); frect(-w * .20, -w * .15, w * .40, w * .30, w * .05, (.80, .82, .86), a); frect(-w * .52, -w * .08, w * .28, w * .16, 3, (.28, .42, .70), a); frect(w * .24, -w * .08, w * .18, w * .16, 3, (.28, .42, .70), a); c.restore()
+def nautilus(x, y, w, a=1.0, t=0.0):
+    """old iron story submarine, centred on (x, y), lit windows, spinning screw."""
+    if a <= .01 or P.glow: return
+    c = P.c; path(c, [(x - w * .5, y), (x - w * .34, y - w * .19, x + w * .30, y - w * .20, x + w * .56, y), (x + w * .30, y + w * .20, x - w * .34, y + w * .19, x - w * .5, y)], (.44, .36, .30), a); path(c, [(x - w * .12, y - w * .12), (x - w * .07, y - w * .25), (x + w * .10, y - w * .25), (x + w * .15, y - w * .12)], (.36, .29, .25), a)
+    [path(c, [(x - w * .30 + w * .06 * i, y - w * .13 + abs(i - 5) * w * .006), (x - w * .27 + w * .06 * i, y - w * .19), (x - w * .24 + w * .06 * i, y - w * .13 + abs(i - 5) * w * .006)], (.36, .29, .25), a) for i in (0, 1, 2, 8, 9)]; [(circle(x - w * .20 + w * .19 * i, y, w * .055, (.70, .54, .30), a), circle(x - w * .20 + w * .19 * i, y, w * .038, (1, .86, .48), a)) for i in range(3)]
+    q = w * .15 * math.cos(t * 9); ln(x - w * .52, y - q, x - w * .52, y + q, (.80, .62, .36), a, w * .035)
+def tardigrade(x, y, w, a=1.0, t=0.0, tun=0.0, face=1):
+    """water bear seen from the side, feet on y; tun 1 = dried into a little barrel."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.scale(face, 1); body = mixcol((.86, .70, .56), (.72, .52, .36), tun); d = shade(body, .78); L = w * (1 - .34 * tun); hh = w * (.30 - .02 * tun)
+    if tun < .9:
+        for i, k in enumerate((-.34, -.13, .09, .30)): s_ = math.sin(t * 5 + i * 1.7) * w * .03; ln(L * k, -w * .20, L * k + s_, -w * .045, d, a * (1 - tun), w * .13); [ln(L * k + s_ + w * .02 * j, -w * .035, L * k + s_ + w * .03 * j + w * .02, 0, (.32, .22, .16), a * (1 - tun), w * .014) for j in (-1, 0, 1)]
+    for i in range(5): k = (-.38, -.20, 0, .20, .37)[i]; r = hh * (.74, .92, 1, .92, .70)[i]; shape_e(L * k, -w * .32 + 3 * math.sin(t * 4 + i) * (1 - tun), w * .17, r * .80, body if i % 2 == 0 else shade(body, .93), a)
+    hx = L * .52; circle(hx, -w * .31, w * .135 * (1 - .3 * tun), body, a); circle(hx + w * .115 * (1 - .3 * tun), -w * .29, w * .055, d, a); circle(hx + w * .115 * (1 - .3 * tun), -w * .29, w * .026, (.26, .16, .12), a)
+    if tun < .6: circle(hx + w * .01, -w * .36, w * .022, INK, a)
+    else: ln(hx - w * .02, -w * .35, hx + w * .03, -w * .35, INK, a, w * .012)
+    c.restore()
+def satpod(x, y, w, a=1.0, t=0.0, rack=True):
+    """round research capsule with a bus behind and a sample tray outside, centred on (x, y)."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(.03 * math.sin(t * 1.3)); frect(-w * .56, -w * .19, w * .34, w * .38, w * .03, (.52, .56, .64), a); [frect(-w * .53 + w * .1 * i, -w * .15, w * .07, w * .30, 3, (.40, .44, .52), a) for i in range(3)]; frect(-w * .24, -w * .11, w * .12, w * .22, 2, (.80, .62, .30), a); circle(w * .08, 0, w * .27, (.80, .82, .86), a); path(c, [(w * .08, -w * .27), (w * .44, -w * .22, w * .44, w * .22, w * .08, w * .27)], (.64, .67, .73), a); circle(w * .02, -w * .02, w * .075, (.20, .30, .46), a); circle(w * .02, -w * .02, w * .05, (.44, .66, .86), a)
+    if rack: ln(w * .10, -w * .25, w * .10, -w * .34, (.74, .76, .80), a, w * .02); frect(-w * .08, -w * .42, w * .36, w * .09, 4, (.30, .34, .42), a); [circle(-w * .03 + w * .065 * i, -w * .375, w * .022, (.92, .74, .56), a) for i in range(5)]
+    c.restore()
+def sunball(x, y, r, a=1.0, t=0.0):
+    if a <= .01 or P.glow: return
+    [ln(x + r * 1.18 * math.cos(k * math.pi / 6 + t * .3), y + r * 1.18 * math.sin(k * math.pi / 6 + t * .3), x + r * (1.42 + .08 * math.sin(t * 5 + k)) * math.cos(k * math.pi / 6 + t * .3), y + r * (1.42 + .08 * math.sin(t * 5 + k)) * math.sin(k * math.pi / 6 + t * .3), (1, .74, .26), a, r * .12) for k in range(12)]; circle(x, y, r, (1, .80, .30), a); circle(x - r * .2, y - r * .2, r * .6, (1, .90, .52), a * .7)
+def sunscreen(x, y, h, a=1.0, rot=0.0):
+    """sun cream bottle standing on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); frect(-h * .22, -h * .78, h * .44, h * .78, h * .09, (.98, .66, .22), a); frect(-h * .13, -h, h * .26, h * .24, h * .04, (.96, .96, .94), a); circle(0, -h * .50, h * .12, (1, .92, .50), a); text('SPF', 0, -h * .18, h * .20, INK, a); c.restore()
+def wombat(x, y, w, a=1.0, t=0.0, face=1, walk=0.0):
+    """round brown wombat, feet on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.scale(face, 1); col = (.56, .42, .32); d = shade(col, .72)
+    for i, k in enumerate((-.30, -.17, .16, .28)): s_ = math.sin(t * 8 + i * 1.6) * w * .05 * walk; ln(w * k, -w * .16, w * k + s_, -w * .03, d if i % 2 else shade(col, .86), a, w * .11)
+    shape_e(-w * .03, -w * .31 + 2 * math.sin(t * 3), w * .43, w * .235, col, a); shape_e(-w * .10, -w * .22, w * .30, w * .11, shade(col, 1.18), a * .6); hy = -w * .37 + 5 * math.sin(t * 2.4)
+    [circle(w * k, hy - w * .125, w * .050, d, a) for k in (.27, .40)]; circle(w * .37, hy, w * .165, shade(col, 1.08), a); shape_e(w * .48, hy + w * .04, w * .085, w * .070, shade(col, 1.24), a); shape_e(w * .54, hy + w * .01, w * .045, w * .034, (.16, .12, .12), a); circle(w * .39, hy - w * .045, w * .024, INK, a); circle(w * .397, hy - w * .053, w * .008, WHITE, a); path(c, [(w * .47, hy + w * .085), (w * .50, hy + w * .105, w * .53, hy + w * .10, w * .55, hy + w * .075)], INK, a, w * .012); c.restore()
+def dungcube(x, y, s, a=1.0, rot=0.0):
+    """one neat brown cube, its bottom edge on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y - s * .5); c.rotate(rot); q = s * .28; path(c, [(-s * .5, -s * .5), (-s * .5 + q, -s * .5 - q), (s * .5 + q, -s * .5 - q), (s * .5, -s * .5)], (.62, .46, .30), a); path(c, [(s * .5, -s * .5), (s * .5 + q, -s * .5 - q), (s * .5 + q, s * .5 - q), (s * .5, s * .5)], (.34, .24, .16), a); frect(-s * .5, -s * .5, s, s, s * .08, (.48, .35, .23), a); [circle(s * i, s * j, s * .045, (.62, .48, .32), a) for i, j in ((-.25, -.2), (.2, .05), (-.1, .28), (.28, -.3))]; c.restore()
+def fallenlog(x, y, w, a=1.0):
+    if a <= .01 or P.glow: return
+    frect(x - w * .5, y - w * .20, w, w * .20, w * .08, (.44, .31, .21), a); [ln(x - w * .36 + w * .1 * i, y - w * (.06 + .05 * (i % 3)), x - w * .24 + w * .1 * i, y - w * (.06 + .05 * (i % 3)), (.33, .23, .15), a, 6) for i in range(7)]; shape_e(x + w * .47, y - w * .10, w * .06, w * .10, (.76, .60, .42), a); shape_e(x + w * .47, y - w * .10, w * .03, w * .055, (.60, .45, .30), a)
+def gut(x, y, w, a=1.0, t=0.0, zones=1.0):
+    """a stretch of intestine: soft pink tube, stiff bands in red, a cube travelling right."""
+    if a <= .01 or P.glow: return
+    c = P.c; h = w * .20; n = 40; top = [(x - w / 2 + w * i / n, y - h * (1 - .30 * math.exp(-((i / n - (t * .28) % 1.2 + .1) * 9) ** 2))) for i in range(n + 1)]; bot = [(px, 2 * y - py) for px, py in reversed(top)]; path(c, top + bot, (.92, .62, .60), a); path(c, top, (.74, .40, .42), a, 12); path(c, bot, (.74, .40, .42), a, 12)
+    if zones > 0: [ln(x - w * .48, y + s_ * h * .52, x + w * .48, y + s_ * h * .52, (.78, .28, .30), a * zones, h * .20) for s_ in (-1, 1)]
+    for i in range(4): q = (t * .10 + i / 4) % 1; px = x - w * .46 + w * .92 * q; r = h * .30; k = max(0, min(1, (q - .25) * 3)); circle(px, y, r, (.48, .35, .23), a * (1 - k)); frect(px - r, y - r, 2 * r, 2 * r, 4 + r * .6 * (1 - k), (.48, .35, .23), a * k)
+def trophy(x, y, h, a=1.0, t=0.0, cube=False):
+    """gold cup standing on y; cube = a wombat cube sits in it."""
+    if a <= .01 or P.glow: return
+    c = P.c; dungcube(x - h * .03, y - h * .86, h * .28, a, .1) if cube else None; [(c.new_path(), c.arc(x + s_ * h * .27, y - h * .70, h * .13, 0, 7), rgba((.86, .64, .22), a), c.set_line_width(h * .05), c.stroke()) for s_ in (-1, 1)]; path(c, [(x - h * .30, y - h * .92), (x + h * .30, y - h * .92), (x + h * .26, y - h * .50, x + h * .12, y - h * .42, x + h * .05, y - h * .36), (x + h * .05, y - h * .20), (x - h * .05, y - h * .20), (x - h * .05, y - h * .36), (x - h * .12, y - h * .42, x - h * .26, y - h * .50, x - h * .30, y - h * .92)], GOLD, a); frect(x - h * .20, y - h * .20, h * .40, h * .20, 6, (.32, .22, .18), a); frect(x - h * .21, y - h * .86, h * .06, h * .28, 6, (1, .93, .66), a * .7)
+def dragontree(x, y, h, a=1.0, t=0.0, cut=0.0):
+    """dragon's blood tree: bare forked trunk, flat umbrella crown; cut 0..1 opens a red slash that runs."""
+    if a <= .01 or P.glow: return
+    c = P.c; tr = (.62, .54, .48); path(c, [(x - h * .055, y), (x - h * .045, y - h * .30, x - h * .04, y - h * .40, x - h * .04, y - h * .50), (x + h * .04, y - h * .50), (x + h * .04, y - h * .40, x + h * .05, y - h * .30, x + h * .065, y)], tr, a)
+    for i in range(9): k = (i - 4) / 4; path(c, [(x + k * h * .02, y - h * .46), (x + k * h * .10, y - h * .60, x + k * h * .30, y - h * .66, x + k * h * .40, y - h * .80)], shade(tr, .84 + .04 * (i % 3)), a, h * .026)
+    q = math.sin(t * 1.4) * h * .006; path(c, [(x - h * .50, y - h * .74 + q), (x - h * .44, y - h * .98 + q, x + h * .44, y - h * .98 - q, x + h * .50, y - h * .74 - q), (x + h * .30, y - h * .80, x - h * .30, y - h * .80, x - h * .50, y - h * .74 + q)], (.20, .42, .26), a); [circle(x + h * .092 * i, y - h * (.80 + .085 * (1 - (i / 5) ** 2)) - q * i / 5, h * .062, ((.26, .52, .32), (.23, .46, .29))[i % 2], a) for i in range(-5, 6)]
+    if cut > 0:
+        path(c, [(x - h * .044, y - h * .33), (x + h * .044, y - h * .38)], (.70, .08, .10), a, h * .026)
+        for i, k in enumerate((-.03, -.005, .022)): L = h * (.10 + .10 * ((i * 2) % 3)) * cut; ln(x + h * k, y - h * .35, x + h * k, y - h * .35 + L, (.84, .10, .12), a, h * .014); circle(x + h * k, y - h * .35 + L, h * .011, (.84, .10, .12), a)
+def resin(x, y, w, a=1.0):
+    """bowl of red resin lumps on y."""
+    if a <= .01 or P.glow: return
+    [circle(x + w * k, y - w * (.36 + .05 * (i % 2)), w * .12, ((.80, .12, .14), (.62, .07, .10))[i % 2], a) for i, k in enumerate((-.30, -.15, 0, .15, .30))]; [circle(x + w * k, y - w * .48, w * .10, (.88, .22, .20), a) for k in (-.12, .10)]; path(P.c, [(x - w * .5, y - w * .36), (x - w * .42, y - w * .06, x - w * .2, y, x, y), (x + w * .2, y, x + w * .42, y - w * .06, x + w * .5, y - w * .36)], (.62, .44, .28), a); ln(x - w * .5, y - w * .36, x + w * .5, y - w * .36, (.76, .56, .36), a, w * .05)
+def nailpolish(x, y, h, a=1.0):
+    if a <= .01 or P.glow: return
+    frect(x - h * .20, y - h * .46, h * .40, h * .46, h * .08, (.86, .12, .16), a); frect(x - h * .14, y - h * .40, h * .06, h * .32, 6, (1, .62, .62), a * .7); frect(x - h * .10, y - h, h * .20, h * .56, h * .04, (.18, .18, .22), a)
+def claypot(x, y, h, a=1.0):
+    """clay pot with a red painted band."""
+    if a <= .01 or P.glow: return
+    c = P.c; path(c, [(x - h * .20, y), (x - h * .60, y - h * .30, x - h * .42, y - h * .74, x - h * .18, y - h * .84), (x - h * .24, y - h), (x + h * .24, y - h), (x + h * .18, y - h * .84), (x + h * .42, y - h * .74, x + h * .60, y - h * .30, x + h * .20, y)], (.78, .54, .36), a); [path(c, [(x - h * .40 + h * .16 * i, y - h * .40), (x - h * .32 + h * .16 * i, y - h * .54), (x - h * .24 + h * .16 * i, y - h * .40)], (.78, .14, .14), a, h * .04) for i in range(5)]
+def medicine(x, y, h, a=1.0):
+    if a <= .01 or P.glow: return
+    frect(x - h * .26, y - h * .74, h * .52, h * .74, h * .08, (.50, .28, .16), a); frect(x - h * .13, y - h, h * .26, h * .28, 5, (.88, .84, .74), a); frect(x - h * .26, y - h * .54, h * .52, h * .36, 0, (.95, .93, .86), a); frect(x - h * .045, y - h * .49, h * .09, h * .26, 0, RED, a); frect(x - h * .13, y - h * .405, h * .26, h * .09, 0, RED, a)
+def dottv(x, y, w, a=1.0, t=0.0, k=1.0):
+    """big glowing .TV letters on a stand like a landmark, bottom on y."""
+    if a <= .01: return
+    stage_glow(x, y - w * .24, w * .5, (.62, .46, 1), .4 * a)
+    if P.glow: return
+    [ln(x + s_ * w * .30, y, x + s_ * w * .30, y - w * .20, (.40, .30, .24), a, w * .035) for s_ in (-1, 1)]; text('.TV', x, y - w * .32, w * .52 * k, (.72, .58, 1), a, outline=18)
+def streamer(x, y, w, a=1.0, t=0.0, s='LIVE'):
+    """monitor on y showing a stream: a face, moving hearts, a LIVE mark."""
+    if a <= .01 or P.glow: return
+    frect(x - w * .06, y - w * .12, w * .12, w * .12, 0, (.26, .28, .34), a); frect(x - w * .20, y - w * .03, w * .40, w * .03, 4, (.34, .36, .44), a); box(x, y - w * .42, w, w * .60, (.24, .26, .33), a, 12, (.28, .18, .50), 16); smiley(x - w * .08, y - w * .40, w * .16, 1, a); boxed(s, x - w * .30, y - w * .64, w * .30, w * .12, w * .10, WHITE, a, 8, edge=RED, fill=RED) if False else None
+    frect(x - w * .46, y - w * .69, w * .28, w * .13, 8, RED, a); text(s, x - w * .32, y - w * .625, w * .11, WHITE, a); [heart(x + w * .34 + 10 * math.sin(t * 3 + i), y - w * (.18 + .46 * ((t * .4 + i / 3) % 1)), w * .09, a * (1 - ((t * .4 + i / 3) % 1))) for i in range(3)]
+def zimnote(x, y, w, a=1.0, rot=0.0, s='100 TRILLION', col=(.40, .62, .50)):
+    """huge-number banknote drawn from scratch: stacked rocks, a wide number, no real design copied."""
+    if a <= .01 or P.glow: return
+    c = P.c; h = w * .48; c.save(); c.translate(x, y); c.rotate(rot); frect(-w / 2 - 5, -h / 2 - 5, w + 10, h + 10, 8, shade(col, .5), a); frect(-w / 2, -h / 2, w, h, 6, col, a); frect(-w * .47, -h * .44, w * .94, h * .88, 4, shade(col, 1.22), a); [shape_e(-w * .33 + dx * w, h * dy, w * rx, h * ry, (.52, .44, .36), a) for dx, dy, rx, ry in ((0, .26, .09, .10), (.02, .07, .07, .10), (-.01, -.12, .055, .09))]; text(s, w * .10, -h * .10, fit(s, w * .64, h * .36), INK, a); text('DOLLARS', w * .10, h * .24, h * .20, shade(col, .4), a); c.restore()
+def loaf(x, y, w, a=1.0):
+    """loaf of bread on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; path(c, [(x - w * .46, y), (x - w * .50, y - w * .30), (x - w * .62, y - w * .52, x - w * .10, y - w * .56, x, y - w * .52), (x + w * .10, y - w * .56, x + w * .62, y - w * .52, x + w * .50, y - w * .30), (x + w * .46, y)], (.80, .54, .28), a); [path(c, [(x + w * k - w * .06, y - w * .46), (x + w * k, y - w * .42, x + w * k + w * .03, y - w * .32, x + w * k + w * .04, y - w * .26)], (.96, .78, .50), a, w * .045) for k in (-.26, -.04, .18)]
+def rabbit(x, y, h, a=1.0, t=0.0, face=1, col=(.62, .48, .36), hop=0.0):
+    """rabbit sitting on y, ears up; hop makes it jump."""
+    if a <= .01 or P.glow: return
+    c = P.c; y -= abs(math.sin(t * 6)) * h * .22 * hop; c.save(); c.translate(x, y); c.scale(face, 1); d = shade(col, .78); e = .05 * math.sin(t * 3)
+    circle(-h * .34, -h * .16, h * .085, (.95, .94, .90), a); shape_e(-h * .06, -h * .24, h * .28, h * .24, col, a); shape_e(-h * .14, -h * .15, h * .17, h * .15, shade(col, .90), a); shape_e(-h * .04, -h * .03, h * .20, h * .045, d, a); shape_e(h * .17, -h * .04, h * .09, h * .04, d, a); ln(h * .13, -h * .26, h * .16, -h * .06, col, a, h * .09)
+    for k, r in ((.10, -.22 + e), (.20, .10 - e)): c.save(); c.translate(h * k, -h * .60); c.rotate(r); shape_e(0, -h * .19, h * .058, h * .21, col, a); shape_e(0, -h * .18, h * .028, h * .15, (.90, .66, .62), a); c.restore()
+    shape_e(h * .19, -h * .51, h * .155, h * .13, shade(col, 1.08), a); circle(h * .335, -h * .50, h * .026, (.88, .52, .50), a); circle(h * .22, -h * .55, h * .026, INK, a); circle(h * .227, -h * .558, h * .009, WHITE, a); c.restore()
+def pill(x, y, w, a=1.0, rot=0.0, col=(.90, .32, .34)):
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y); c.rotate(rot); h = w * .42; frect(-w / 2, -h / 2, w, h, h / 2, (.96, .95, .92), a); frect(-w / 2, -h / 2, w * .5, h, h / 2, col, a); frect(-w * .25, -h / 2, w * .25, h, 0, col, a); frect(-w * .36, -h * .32, w * .66, h * .16, h * .08, WHITE, a * .5); c.restore()
+def pilljar(x, y, h, a=1.0, tag='$2.50', col=(.90, .56, .22)):
+    """pill bottle on y with a price tag hanging in front."""
+    if a <= .01 or P.glow: return
+    frect(x - h * .34, y - h * .80, h * .68, h * .80, h * .08, col, a); [pill(x - h * .18 + h * .18 * (i % 3), y - h * (.10 + .10 * (i // 3)), h * .17, a, .5 * (i % 3 - 1)) for i in range(6)]; frect(x - h * .40, y - h, h * .80, h * .22, h * .05, (.95, .95, .93), a); frect(x - h * .40, y - h * .66, h * .80, h * .32, 6, WHITE, a); text(tag, x, y - h * .50, fit(tag, h * .72, h * .27), INK, a)
+def wristshock(x, y, w, a=1.0, t=0.0, on=1.0):
+    """little shock box with a strap wire and a dial, on y."""
+    if a <= .01 or P.glow: return
+    frect(x - w * .5, y - w * .56, w, w * .56, w * .05, (.26, .30, .38), a); frect(x - w * .42, y - w * .48, w * .40, w * .26, 6, (.14, .24, .20), a); path(P.c, [(x - w * .40 + w * .36 * i / 12, y - w * .35 + w * .09 * math.sin(i * 1.4 + t * 14) * on) for i in range(13)], ACC, a, w * .022); circle(x + w * .25, y - w * .30, w * .13, (.80, .82, .86), a); ln(x + w * .25, y - w * .30, x + w * .25 + w * .10 * math.cos(-2 + 1.4 * on), y - w * .30 + w * .10 * math.sin(-2 + 1.4 * on), RED, a, w * .03); circle(x - w * .22, y - w * .10, w * .04, RED, a * (.4 + .6 * on))
+def treadmill(x, y, w, a=1.0, t=0.0, face=1):
+    """walking treadmill on y; the belt surface is y - w * .10. Draw the walker there."""
+    if a <= .01 or P.glow: return
+    c = P.c; f = face; frect(x - w * .5, y - w * .10, w, w * .10, w * .04, (.24, .27, .34), a); frect(x - w * .46, y - w * .115, w * .92, w * .04, 6, (.12, .13, .16), a); [ln(x - w * .44 + (w * .11 * i - f * t * 210) % (w * .88), y - w * .095, x - w * .42 + (w * .11 * i - f * t * 210) % (w * .88), y - w * .095, (.50, .54, .62), a, 7) for i in range(8)]; ln(x + f * w * .42, y - w * .08, x + f * w * .50, y - w * .70, (.52, .56, .64), a, w * .035); ln(x + f * w * .50, y - w * .70, x + f * w * .28, y - w * .60, (.52, .56, .64), a, w * .03); frect(x + f * w * .50 - w * .07, y - w * .80, w * .14, w * .14, 8, (.20, .22, .28), a); frect(x + f * w * .50 - w * .05, y - w * .78, w * .10, w * .06, 3, ACC, a)
+def lightbulb(x, y, r, a=1.0, t=0.0, on=1.0):
+    """idea bulb, glass centre at (x, y)."""
+    if a <= .01: return
+    if on > 0: stage_glow(x, y, r * 1.9, GOLD, .45 * a * on)
+    if P.glow: return
+    circle(x, y, r, mixcol((.40, .42, .46), (1, .86, .38), on), a); path(P.c, [(x - r * .52, y + r * .78), (x - r * .36, y + r * 1.16), (x + r * .36, y + r * 1.16), (x + r * .52, y + r * .78)], mixcol((.40, .42, .46), (1, .86, .38), on), a); path(P.c, [(x - r * .3, y + r * .9), (x - r * .28, y + r * .1), (x, y + r * .4), (x + r * .28, y + r * .1), (x + r * .3, y + r * .9)], (.62, .40, .12), a, r * .10); frect(x - r * .38, y + r * 1.10, r * .76, r * .40, r * .10, (.66, .68, .74), a); [ln(x - r * .38, y + r * (1.22 + .13 * j), x + r * .38, y + r * (1.22 + .13 * j), (.42, .44, .50), a, r * .05) for j in range(2)]
+def brick(x, y, w, a=1.0, rot=0.0):
+    if a <= .01 or P.glow: return
+    c = P.c; c.save(); c.translate(x, y - w * .25); c.rotate(rot); frect(-w / 2, -w * .25, w, w * .5, 6, (.74, .34, .24), a); [circle(w * k, 0, w * .085, (.46, .19, .14), a) for k in (-.28, 0, .28)]; ln(-w * .46, -w * .21, w * .46, -w * .21, (.88, .50, .38), a, 6); c.restore()

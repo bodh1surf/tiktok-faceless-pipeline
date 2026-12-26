@@ -23,51 +23,44 @@
  "volume": "-12 dB",
  "sound": "Time (Hans Zimmer)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "A con man sold the Eiffel Tower. Comment the best scam you ever almost fell for. #story #history #itreallyhappened #funny #fyp",
- "facts": "Victor Lustig (born in Bohemia): 1925, posing as the Deputy Director-General of the Ministry of Posts and Telegraphs, invited a small group of scrap-metal dealers to a confidential meeting at an expensive Paris hotel and said the government was selling the Eiffel Tower for scrap; chose André Poisson as his mark; received a bribe plus the funds for the 'sale' (about 70,000 francs); he judged Poisson would be too embarrassed to report it; no news appeared, so he returned and tried again with another group; this time police were informed and he fled to the U.S. Source: https://en.wikipedia.org/wiki/Victor_Lustig . Researcher to confirm 'about seventy thousand francs'. Not American.",
+ "caption": "A con man sold the Eiffel Tower. What's the best lie you ever believed? #story #history #scam #itreallyhappened #fyp",
+ "facts": "Victor Lustig, Paris 1925: posed as a ministry official, invited scrap dealers to an expensive hotel, said the government wished to sell the tower for scrap; Andre Poisson paid (bribe plus sale money, around 70,000 francs); Lustig fled to Austria and watched the papers; judged Poisson too ashamed and embarrassed to tell the police; came back and tried it on another group, police were told and he fled to the US (https://en.wikipedia.org/wiki/Victor_Lustig ). Checked 26 Dec.",
  "lines": [
   {
    "text": "A con man sold the Eiffel Tower.",
-   "caps": "A CON MAN *SOLD* THE|EIFFEL TOWER.",
-   "gap": 0.3,
-   "picture": "frame 0: a giant Eiffel Tower with a FOR SALE sign, a man in a suit cyan YOU handing a key to a buyer, ? ring; pop 0.4 s sign, 1.2 s ring"
+   "caps": "A CON MAN SOLD|THE *EIFFEL* TOWER.",
+   "gap": 0.3
   },
   {
-   "text": "Victor Lustig invited scrap metal dealers to a fancy hotel in Paris.",
-   "caps": "VICTOR LUSTIG|INVITED *SCRAP*|METAL DEALERS TO A|FANCY HOTEL IN|PARIS.",
-   "gap": 0.3,
-   "picture": "a luxury hotel, a few dealers with hats"
+   "text": "Victor Lustig invited scrap metal dealers to an expensive hotel in Paris.",
+   "caps": "VICTOR LUSTIG|INVITED SCRAP|METAL DEALERS TO|AN EXPENSIVE|*HOTEL* IN PARIS.",
+   "gap": 0.3
   },
   {
-   "text": "He told them he was a government official, and the government was selling the tower for scrap.",
-   "caps": "HE TOLD THEM HE|WAS A GOVERNMENT|*OFFICIAL*,|AND THE GOVERNMENT|WAS SELLING THE|TOWER FOR SCRAP.",
-   "gap": 0.3,
-   "picture": "a fake nameplate, the tower crossed with a price tag"
+   "text": "He said he worked for the government, and the tower was being sold for scrap.",
+   "caps": "HE SAID HE WORKED|FOR THE|GOVERNMENT,|AND THE TOWER WAS|BEING SOLD FOR|*SCRAP*.",
+   "gap": 0.3
   },
   {
-   "text": "One dealer paid him, and also paid a bribe.",
-   "caps": "ONE DEALER PAID|HIM,|AND ALSO PAID A|*BRIBE*.",
-   "gap": 0.3,
-   "picture": "an envelope and a bribe handed over"
+   "text": "One dealer believed him, and handed over about seventy thousand francs.",
+   "caps": "ONE DEALER|BELIEVED HIM,|AND HANDED OVER|ABOUT *SEVENTY*|THOUSAND FRANCS.",
+   "gap": 0.3
   },
   {
-   "text": "About seventy thousand francs, for a tower that was never his.",
-   "caps": "ABOUT SEVENTY|*THOUSAND* FRANCS,|FOR A TOWER THAT|WAS NEVER HIS.",
-   "gap": 0.3,
-   "picture": "a bag of francs, the tower still standing behind"
+   "text": "Lustig ran away, and checked the newspapers every day. Nothing.",
+   "caps": "LUSTIG RAN AWAY,|AND CHECKED THE|NEWSPAPERS EVERY|DAY.|*NOTHING*.",
+   "gap": 0.3
   },
   {
-   "text": "He bet the buyer would be too ashamed to call the police.",
-   "caps": "HE BET THE BUYER|WOULD BE TOO|*ASHAMED* TO CALL|THE POLICE.",
-   "gap": 0.55,
-   "picture": "the buyer holds his head in his hands, phone untouched",
-   "punch": true
+   "text": "The buyer was too embarrassed to tell anyone.",
+   "caps": "THE BUYER WAS TOO|*EMBARRASSED* TO|TELL ANYONE.",
+   "gap": 0.45
   },
   {
-   "text": "He was right. So he tried it again.",
-   "caps": "HE WAS *RIGHT*.|SO HE TRIED IT|AGAIN.",
+   "text": "So Lustig came back, and tried to sell it again.",
+   "caps": "SO LUSTIG CAME|BACK,|AND TRIED TO SELL|IT *AGAIN*.",
    "gap": 0.15,
-   "picture": "the man tips his hat and walks to the next hotel"
+   "punch": true
   }
  ]
 }

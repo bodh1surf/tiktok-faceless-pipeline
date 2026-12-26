@@ -1,6 +1,6 @@
 {
  "id": "m121",
- "title": "Eric swam the Olympics after eight months",
+ "title": "The slowest Olympic swimmer won",
  "series": "It Really Happened",
  "part": 8,
  "series_tag": "IT REALLY HAPPENED 8",
@@ -23,50 +23,43 @@
  "volume": "-12 dB",
  "sound": "snowfall (Øneheart & reidenshi)",
  "backup": "Cornfield Chase (Hans Zimmer)",
- "caption": "Eric swam the Olympics after eight months. Comment what you'd do with eight months of training. #story #olympics #itreallyhappened #courage #fyp",
- "facts": "Eric Moussambani (Equatorial Guinea), Sydney 2000 men's 100 m freestyle heat: 1:52.72, slowest in Olympic history by a wide margin; he won his heat only because both other swimmers were disqualified for false starts; he took up swimming 8 months before the Games, trained in a lake then a 12 m hotel pool in Malabo available 5-6 a.m., and had never seen a 50 m pool; nickname 'Eric the Eel'; later cut his national record to 57 seconds. Source: https://en.wikipedia.org/wiki/Eric_Moussambani . Researcher to confirm. Not American.",
+ "caption": "The slowest Olympic swimmer won his race. Would you have jumped in? #story #olympics #swimming #itreallyhappened #fyp",
+ "facts": "Eric Moussambani, Equatorial Guinea, Sydney 2000, 100 m freestyle heat: took up swimming eight months before, 12 m hotel pool open to him 5 to 6 am, had never seen a 50 m pool, both rivals disqualified for false starts, won the heat in 1:52.72, slowest time in Olympic history by far (https://en.wikipedia.org/wiki/Eric_Moussambani ). 'The crowd roared in support', he struggled to complete the distance (https://www.nbcsports.com/olympics/news/eric-moussambani-eel-swimming-olympics ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "Eric swam the Olympics after eight months.",
-   "caps": "ERIC SWAM THE|OLYMPICS AFTER|*EIGHT* MONTHS.",
-   "gap": 0.3,
-   "picture": "frame 0: a giant Olympic pool, a thin swimmer cyan YOU on the block, counter 8 MONTHS, ? ring; pop 0.4 s counter, 1.2 s ring"
+   "text": "The slowest Olympic swimmer won his race.",
+   "caps": "THE *SLOWEST*|OLYMPIC SWIMMER|WON HIS RACE.",
+   "gap": 0.3
   },
   {
-   "text": "Eric Moussambani came from Equatorial Guinea. He had only started swimming that year.",
-   "caps": "ERIC MOUSSAMBANI|CAME FROM|*EQUATORIAL* GUINEA.|HE HAD ONLY|STARTED SWIMMING|THAT YEAR.",
-   "gap": 0.3,
-   "picture": "a small African country on a globe, a lake and a swimmer"
+   "text": "Eric Moussambani had only been swimming for eight months.",
+   "caps": "ERIC MOUSSAMBANI|HAD ONLY BEEN|SWIMMING FOR|*EIGHT* MONTHS.",
+   "gap": 0.3
   },
   {
-   "text": "He trained in a tiny hotel pool, one hour a day, before breakfast.",
-   "caps": "HE TRAINED IN A|TINY *HOTEL* POOL,|ONE HOUR A DAY,|BEFORE BREAKFAST.",
-   "gap": 0.3,
-   "picture": "a twelve-meter pool, a clock reading 5 AM"
+   "text": "He trained in a tiny hotel pool, from five to six in the morning.",
+   "caps": "HE TRAINED IN A|TINY *HOTEL* POOL,|FROM FIVE TO SIX|IN THE MORNING.",
+   "gap": 0.3
   },
   {
-   "text": "He'd never even seen an Olympic pool until he got to Sydney.",
-   "caps": "HE'D NEVER EVEN|SEEN AN OLYMPIC|POOL UNTIL HE GOT|TO *SYDNEY*.",
-   "gap": 0.3,
-   "picture": "a GIANT fifty-meter pool, Eric small at the edge"
+   "text": "He had never seen an Olympic pool until he had to swim in one.",
+   "caps": "HE HAD NEVER *SEEN*|AN OLYMPIC POOL|UNTIL HE HAD TO|SWIM IN ONE.",
+   "gap": 0.3
   },
   {
-   "text": "At the start, his two rivals jumped too early and were disqualified. He swam alone.",
-   "caps": "AT THE START,|HIS TWO RIVALS|JUMPED TOO EARLY|AND WERE|DISQUALIFIED.|HE SWAM *ALONE*.",
-   "gap": 0.3,
-   "picture": "two lanes empty, one swimmer in the middle lane"
+   "text": "There were three swimmers in his race. The other two started too early, and were disqualified.",
+   "caps": "THERE WERE THREE|SWIMMERS IN HIS|RACE.|THE OTHER TWO|STARTED TOO|EARLY,|AND WERE|*DISQUALIFIED*.",
+   "gap": 0.3
   },
   {
-   "text": "It took him over a minute and fifty seconds, the slowest in Olympic history.",
-   "caps": "IT TOOK HIM OVER A|MINUTE AND FIFTY|SECONDS,|THE *SLOWEST* IN|OLYMPIC HISTORY.",
-   "gap": 0.3,
-   "picture": "a clock passes 1:52, a giant gold SLOWEST"
+   "text": "So he swam alone. He could barely finish, and the whole crowd roared.",
+   "caps": "SO HE SWAM *ALONE*.|HE COULD BARELY|FINISH,|AND THE WHOLE|CROWD ROARED.",
+   "gap": 0.45
   },
   {
-   "text": "The whole arena stood and cheered him on.",
-   "caps": "THE WHOLE ARENA|STOOD AND *CHEERED*|HIM ON.",
+   "text": "It was the slowest hundred meters in Olympic history. And he won.",
+   "caps": "IT WAS THE|SLOWEST HUNDRED|METERS IN OLYMPIC|HISTORY.|AND HE *WON*.",
    "gap": 0.15,
-   "picture": "a crowd of cheering silhouettes, a gold glow",
    "punch": true
   }
  ]

@@ -1,6 +1,6 @@
 {
  "id": "m123",
- "title": "An ex-convict took over a town hall",
+ "title": "A fake captain arrested a mayor",
  "series": "It Really Happened",
  "part": 9,
  "series_tag": "IT REALLY HAPPENED 9",
@@ -23,50 +23,43 @@
  "volume": "-12 dB",
  "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
  "backup": "Can You Hear The Music (Ludwig Göransson)",
- "caption": "An ex-convict took over a town hall with a secondhand uniform. Comment the boldest bluff you've seen. #story #history #itreallyhappened #funny #fyp",
- "facts": "Wilhelm Voigt, the 'Captain of Köpenick', 16 Oct 1906: bought pieces of used Prussian Guards captain uniforms, stopped four grenadiers and a sergeant, commandeered six more soldiers (10 men), occupied the Köpenick town hall, arrested the treasurer and the mayor Georg Langerhans on corruption charges, confiscated 4,002 marks 37 pfennigs, left a receipt signed with his former prison warden's name; arrested 26 Oct 1906 after a tip-off; sentenced 1 Dec 1906 to four years (served about 20 months); pardoned by Kaiser Wilhelm II 16 Aug 1908; much of the public admired him. Source: https://en.wikipedia.org/wiki/Wilhelm_Voigt . Researcher to confirm. Not American. Do not say years in the voice.",
+ "caption": "A fake captain arrested a real mayor. Would you have followed him? #story #history #truestory #itreallyhappened #fyp",
+ "facts": "Wilhelm Voigt, Captain of Koepenick, 16 Oct 1906: expelled from Berlin as an undesirable 24 Aug 1906, stayed unregistered; bought parts of used captain's uniforms from different shops; stopped four grenadiers and a sergeant, then more; occupied the city hall, had mayor Langerhans arrested; 4,002 marks 37 pfennigs; receipt signed with his former prison warden's name; arrested 26 Oct 1906 (ten days); four years; pardoned by Kaiser Wilhelm II 16 Aug 1908 (https://en.wikipedia.org/wiki/Wilhelm_Voigt ). Checked 26 Dec.",
  "lines": [
   {
-   "text": "An ex-convict took over a town hall.",
-   "caps": "AN EX-CONVICT TOOK|OVER A *TOWN* HALL.",
-   "gap": 0.3,
-   "picture": "frame 0: a giant town hall, a man in a too-big captain's uniform cyan YOU at the door, ten soldiers behind, ? ring; pop 0.4 s uniform, 1.2 s ring"
+   "text": "A fake captain arrested a real mayor.",
+   "caps": "A FAKE CAPTAIN|ARRESTED A *REAL*|MAYOR.",
+   "gap": 0.3
   },
   {
-   "text": "Wilhelm Voigt had just left prison. He had no job, no papers, and no money.",
-   "caps": "WILHELM VOIGT HAD|JUST LEFT *PRISON*.|HE HAD NO JOB,|NO PAPERS,|AND NO MONEY.",
-   "gap": 0.3,
-   "picture": "a man leaving prison gates with a bag"
+   "text": "Wilhelm Voigt had spent years in prison, and the police had thrown him out of Berlin.",
+   "caps": "WILHELM VOIGT HAD|SPENT YEARS IN|*PRISON*,|AND THE POLICE|HAD THROWN HIM|OUT OF BERLIN.",
+   "gap": 0.3
   },
   {
-   "text": "So he bought pieces of old army captain uniforms, one shop at a time.",
-   "caps": "SO HE BOUGHT|PIECES OF OLD ARMY|CAPTAIN *UNIFORMS*,|ONE SHOP AT A|TIME.",
-   "gap": 0.3,
-   "picture": "a tailor's shelf, a patchwork uniform built from parts"
+   "text": "So he bought an old captain's uniform, piece by piece, from different shops.",
+   "caps": "SO HE BOUGHT AN|OLD CAPTAIN'S|*UNIFORM*,|PIECE BY PIECE,|FROM DIFFERENT|SHOPS.",
+   "gap": 0.3
   },
   {
-   "text": "He stopped some soldiers on the street and said, follow me.",
-   "caps": "HE STOPPED SOME|SOLDIERS ON THE|STREET AND SAID,|*FOLLOW* ME.",
-   "gap": 0.3,
-   "picture": "a captain points, soldiers fall into line"
+   "text": "He stopped some soldiers on the street, and they followed his orders.",
+   "caps": "HE STOPPED SOME|SOLDIERS ON THE|STREET,|AND THEY FOLLOWED|HIS *ORDERS*.",
+   "gap": 0.3
   },
   {
-   "text": "They followed. He took over the town hall, arrested the mayor, and took four thousand marks.",
-   "caps": "THEY FOLLOWED.|HE TOOK OVER THE|TOWN HALL,|ARRESTED THE|*MAYOR*,|AND TOOK FOUR|THOUSAND MARKS.",
-   "gap": 0.3,
-   "picture": "the mayor in handcuffs, a bag labelled 4,002 MARKS"
+   "text": "They marched into a town hall, and arrested the mayor.",
+   "caps": "THEY MARCHED INTO|A TOWN HALL,|AND ARRESTED THE|*MAYOR*.",
+   "gap": 0.3
   },
   {
-   "text": "He left a receipt, and walked off with the cash.",
-   "caps": "HE LEFT A *RECEIPT*,|AND WALKED OFF|WITH THE CASH.",
-   "gap": 0.3,
-   "picture": "a giant receipt stamped and signed, a man walking away"
+   "text": "He took four thousand marks, and signed the receipt with the name of his old prison warden.",
+   "caps": "HE TOOK FOUR|THOUSAND MARKS,|AND SIGNED THE|*RECEIPT* WITH THE|NAME OF HIS OLD|PRISON WARDEN.",
+   "gap": 0.45
   },
   {
-   "text": "He was caught weeks later. The Kaiser pardoned him.",
-   "caps": "HE WAS CAUGHT|WEEKS LATER.|THE *KAISER*|PARDONED HIM.",
+   "text": "He was caught ten days later. And the emperor pardoned him.",
+   "caps": "HE WAS CAUGHT TEN|DAYS LATER.|AND THE EMPEROR|*PARDONED* HIM.",
    "gap": 0.15,
-   "picture": "a throne, a paper stamped PARDON",
    "punch": true
   }
  ]

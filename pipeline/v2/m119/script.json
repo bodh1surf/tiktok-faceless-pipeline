@@ -23,50 +23,43 @@
  "volume": "-12 dB",
  "sound": "two faced (purc)",
  "backup": "Solas (Jamie Duffy)",
- "caption": "Last place made him a hero. Comment the best thing you ever failed at. #story #olympics #itreallyhappened #funny #fyp",
- "facts": "Eddie Edwards, British ski jumper, Calgary 1988: last place in both the 70 m (two jumps of 55.0 m) and 90 m (71 m and 67 m); a plasterer when he qualified; the only British ski jumper after 55th at the 1987 World Championships; the IOC afterwards required Olympic hopefuls to place in the top 30% or top 50 competitors, whichever is fewer ('Eddie the Eagle rule'); public warm to him, press called him 'Mr. Magoo'; Frank King: 'Some of you have even soared like an eagle.' Source: https://en.wikipedia.org/wiki/Eddie_Edwards_(ski_jumper) . Researcher to confirm. Not American.",
+ "caption": "Last place made him a hero. What's the best thing you ever failed at? #story #olympics #skijumping #itreallyhappened #fyp",
+ "facts": "Eddie Edwards, Calgary 1988: plasterer; not picked as a downhill skier, switched to ski jumping because there were no other British jumpers; last in the 70 m and 90 m; loved around the globe (https://en.wikipedia.org/wiki/Eddie_Edwards_(ski_jumper) ). Slept in his mum's Cavalier, hand-me-down ski boots, the IOC set a minimum qualifying distance in 1990, 'Basically, I was banned' (https://www.smithsonianmag.com/history/whatever-happened-to-eddie-eagle-britains-most-lovable-ski-jumper-180949438/ ). Checked 26 Dec.",
  "lines": [
   {
    "text": "Last place made him a hero.",
    "caps": "LAST PLACE MADE|HIM A *HERO*.",
-   "gap": 0.3,
-   "picture": "frame 0: a giant ski jump ramp, a plasterer cyan YOU in goggles at the top, scoreboard LAST, ? ring; pop 0.4 s ramp, 1.2 s scoreboard"
+   "gap": 0.3
   },
   {
-   "text": "Eddie Edwards was a plasterer from England who wanted to go to the Olympics.",
-   "caps": "EDDIE EDWARDS WAS|A *PLASTERER* FROM|ENGLAND WHO WANTED|TO GO TO THE|OLYMPICS.",
-   "gap": 0.3,
-   "picture": "a man with a plastering trowel, a small ski"
+   "text": "Eddie Edwards was a plasterer who wanted to ski at the Olympics.",
+   "caps": "EDDIE EDWARDS WAS|A *PLASTERER* WHO|WANTED TO SKI AT|THE OLYMPICS.",
+   "gap": 0.3
   },
   {
-   "text": "He failed as a downhill skier. So he switched to ski jumping.",
-   "caps": "HE FAILED AS A|DOWNHILL SKIER.|SO HE *SWITCHED* TO|SKI JUMPING.",
-   "gap": 0.3,
-   "picture": "a skier falls, a ramp appears"
+   "text": "He slept in his mom's car, and his ski boots were second hand.",
+   "caps": "HE SLEPT IN HIS|MOM'S *CAR*,|AND HIS SKI BOOTS|WERE SECOND HAND.",
+   "gap": 0.3
   },
   {
-   "text": "He was the only British ski jumper in the whole country.",
-   "caps": "HE WAS THE *ONLY*|BRITISH SKI JUMPER|IN THE WHOLE|COUNTRY.",
-   "gap": 0.3,
-   "picture": "one figure on a huge empty hill"
+   "text": "He missed the downhill team. So he tried ski jumping, because Britain had no ski jumpers.",
+   "caps": "HE MISSED THE|DOWNHILL TEAM.|SO HE TRIED SKI|JUMPING,|BECAUSE BRITAIN|HAD *NO* SKI|JUMPERS.",
+   "gap": 0.3
   },
   {
-   "text": "At the Olympics, he finished last in both events. Fifty-five meters, then seventy-one.",
-   "caps": "AT THE OLYMPICS,|HE FINISHED *LAST*|IN BOTH EVENTS.|FIFTY-FIVE METERS,|THEN SEVENTY-ONE.",
-   "gap": 0.3,
-   "picture": "a scoreboard with his name at the bottom twice"
+   "text": "He came last in both of his events.",
+   "caps": "HE CAME *LAST* IN|BOTH OF HIS|EVENTS.",
+   "gap": 0.3
   },
   {
-   "text": "The crowd roared for him anyway.",
-   "caps": "THE *CROWD* ROARED|FOR HIM ANYWAY.",
-   "gap": 0.3,
-   "picture": "a stadium of cheering fans, a gold glow"
+   "text": "And the whole world fell in love with him.",
+   "caps": "AND THE WHOLE|*WORLD* FELL IN|LOVE WITH HIM.",
+   "gap": 0.45
   },
   {
-   "text": "The Olympics even changed its rules afterward, because of him.",
-   "caps": "THE OLYMPICS EVEN|CHANGED ITS *RULES*|AFTERWARD,|BECAUSE OF HIM.",
+   "text": "Then the Olympics changed the rules. He said, basically, I was banned.",
+   "caps": "THEN THE OLYMPICS|CHANGED THE|RULES.|HE SAID,|BASICALLY,|I WAS *BANNED*.",
    "gap": 0.15,
-   "picture": "a rulebook page with a stamp, a tiny skier on it",
    "punch": true
   }
  ]

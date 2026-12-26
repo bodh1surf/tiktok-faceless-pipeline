@@ -24,7 +24,7 @@ def s2(t):
     classroom(''); x0 = 260
     for i, lk in enumerate(LOOKS): person(x0 + i * 220, F, 440, 'stand', look=lk, to='point', u=eo(seg(t, S(2) + .3 + .25 * i, S(2) + .8 + .25 * i)))
     k, a = Q.pop(t, 2, 'wrong'); card(1330, F - 290, 340, 1, True)
-    with at(1330, F - 590, k): cross(1330, F - 600, 100, 1, RED, a, 36)
+    with at(1600, F - 430, k): cross(1600, F - 430, 100, 1, RED, a, 36)
 def s3(t):
     classroom(''); stage_glow(1100, F - 300, 700, WHITE, .35 * Q.u(t, 3, 'student', .5)); k, a = Q.pop(t, 3, 'student')
     for i, lk in enumerate(LOOKS): person(250 + i * 230, F, 340, 'stand', look=lk, face=1)
@@ -38,8 +38,8 @@ def s5(t):
     classroom(''); person(330, F, 520, 'stand', 'you', to='think', u=.6)
     for i in range(9):
         k, a = pop(t, S(5) + .2 + .08 * i); red = i < 3 and t > Q(5, 'crowd') - .2
-        x = 800 + (i % 3) * 300; y = F - 400 + (i // 3) * 190
-        with at(x, y, k): box(x, y, 220, 150, WHITE, a, 7, (.80, .22, .22) if red else (.93, .92, .88), 10)
+        x = 800 + (i % 3) * 300; y = F - 470 + (i // 3) * 170
+        with at(x, y, k): box(x, y, 220, 130, WHITE, a, 7, (.80, .22, .22) if red else (.93, .92, .88), 10)
     text('1 IN 3', 1100, 300, 120, GOLD, Q.pop(t, 5, 'one')[1], outline=10)
 def s6(t):
     classroom(''); k, a = Q.pop(t, 6, 'never'); stage_glow(1500, F - 280, 450, GOLD, .5 * a)

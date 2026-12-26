@@ -21,18 +21,18 @@ def s0(t):
     with at(BX, BT - 110, k2): text('?', BX, BT - 110, 240, GOLD, a2, outline=16)
     ring(BX, BT - 110, 130, t, 1.2, .7, GOLD)
 def s1(t):
-    age(50, 1); bar(.03); papers(CX - 170, 1130, 330, 1, -.06); k, a = Q.pop(t, 1, 'math')
+    age(50, 1); bar(.03); papers(720, 1230, 260, 1, -.06); k, a = Q.pop(t, 1, 'math')
     with at(300, 1380, 1): pass
-    pencil(CX - 80, 1090 + 18 * math.sin(t * 5), 340, 1, -.7)
+    pencil(760, 1190 + 14 * math.sin(t * 5), 280, 1, -.7)
 def s2(t):
     age(50, 1); k, a = Q.pop(t, 2, 'billion'); bar(.03)
     with at(CX, 640, k): text('$84B', CX, 640, 230, GOLD, a, outline=16)
-    coin_stack(300, 1380, 5, 55, a)
+    coin_stack(300, 1340, 4, 45, a)
 def s3(t):
     n = lerp(0, 11, eo(seg(t, S(3), S(3) + .6))) if t < Q(3, 'eleven') + .4 else 11
     age(n, 1, GOLD); bar(.005); kid = person(BX - 250, F, 300, 'stand', look='kid', face=1, to='carry', u=.8)
     k, a = Q.pop(t, 3, 'stock'); 
-    with at(300, 1300, k): papers(250, 1230, 150, a, .1)
+    with at(300, 1300, k): papers(430, 1300, 120, a, .1)
 def s4(t):
     n = 30 if t < Q(4, 'forty') else 40
     age(n, 1, WHITE, pop(t, Q(4, 'thirty') if t < Q(4, 'forty') else Q(4, 'forty'))[0]); bar(.006)

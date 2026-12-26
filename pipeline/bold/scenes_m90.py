@@ -14,7 +14,7 @@ def bar(frac, a=1.0, glow=0.0):
     if glow: stage_glow(BX, F - h, 260, GOLD, glow)
 def age(n, a=1.0, col=WHITE, k=1.0):
     with at(300, 960, k): text(str(int(n)), 300, 960, 330, col, a, outline=18); text('AGE', 300, 1170, 110, GREY, a, outline=8)
-def kidfig(x=BX - 250, h=330): person(x, F, h, 'stand', look='man', face=1)
+def kidfig(x=BX - 150, h=270): person(x, F, h, 'stand', look='man', face=1)
 def s0(t):
     k, a = Q.pop(t, 0, 'ninety'); age(50, 1, WHITE, pop(t, .4)[0]); j = seg(t, 1.2, 1.5); bar(.03 + .0 * j)
     kidfig(); k2, a2 = pop(t, .9)

@@ -8,7 +8,7 @@ Q = Cue(); init = Q.init; S = Q.S
 def s0(t):      # hill, then x-ray
     mexico(); hidden(1080, F, 1000, 1, eo(seg(t, .9, 1.9)), t, True); person(300, F, 570, 'stand', look='hiker', to='point', u=.5 + .4 * math.sin(t * 8), mood=1); sparkles(t, 34, GOLD, .9)
 def s1(t):      # Spanish build a church
-    mexico(); g = eb(Q.u(t, 1, 'church', .4, .2)); hidden(1080, F, 1000, 1, 0, t, False); church(1080, F - 1000 * .40 + 4 - 60 * (1 - g), 158, g) if g > 0 else None; [person(x, F, 570, 'stand', look='spaniard', to='point', u=.5 + .4 * math.sin(t * 9 + x), mood=1) for x in (210, 420)]; sparkles(t, 34, GOLD, .9)
+    mexico(); g = eb(Q.u(t, 1, 'church', .4, .2)); hidden(1080, F, 1000, 1, 0, t, False); church(1080, F - 1000 * .40 + 4 - 60 * (1 - g), 158, g) if g > 0 else None; [person(x, F, 570, 'stand', look='spaniard', to='point', u=.5 + .4 * math.sin(t * 9 + x), mood=1) for x in (180, 480)]; sparkles(t, 34, GOLD, .9)
 def s2(t):      # no idea
     mexico(); hidden(1080, F, 1000, 1, .55 + .45 * math.sin(t * 5), t, True); person(330, F, 600, 'stand', look='spaniard', to='refuse', u=.45 + .4 * math.sin(t * 9), mood=1); sparkles(t, 34, GOLD, .9)
 def s3(t):      # Cholula next to Giza
@@ -23,7 +23,7 @@ def step3(x, y, w, i, a, g):
 def s6(t):      # church is still there
     mexico(); hidden(1080, F, 1000, 1, .85, t, False); g = Q.u(t, 6, 'church', .3, .2); stage_glow(1080, F - 470, 200, GOLD, .7); church(1080, F - 396, 158); bellr(1080, 230, t) if False else None; [person(x, F, 560, 'stand', look=l, to='cheer', u=.4 + .4 * math.sin(t * 9 + x), mood=1) for x, l in ((210, 'woman'), (430, 'hiker'))]; sparkles(t, 34, GOLD, .9)
 def s7(t):      # you on a little hill
-    park(); g = Q.u(t, 7, 'knowing', .3, .1); mound(960, t, g); person(960, F - 130, 470, 'stand', kind='you', to='think', u=.5 + .2 * math.sin(t * 4)); text('?', 1430, 480, 300 * max(.4, g), GOLD, g, outline=18); sparkles(t, 34, GOLD, .9)
+    park(); g = Q.u(t, 7, 'knowing', .3, .1); mound(1140, t, g); person(1140, F - 130, 470, 'stand', kind='you', to='think', u=.5 + .2 * math.sin(t * 4)); text('?', 1560, 480, 300 * max(.4, g), GOLD, g, outline=18); sparkles(t, 34, GOLD, .9)
 def mound(x, t, g):
     if P.glow: return
     path(P.c, [(x - 560, F), (x - 320, F - 40, x - 260, F - 134, x, F - 134), (x + 260, F - 134, x + 320, F - 40, x + 560, F)], (.26, .48, .28), 1); path(P.c, [(x - 640, H + 20), (x - 640, F), (x + 640, F), (x + 640, H + 20)], (.30, .22, .16), 1); [frect(x - 300 + 60 * j, F + 170 - 42 * j, 600 - 120 * j, 40, 0, (.84, .66, .42), .25 + .75 * g) for j in range(4)]

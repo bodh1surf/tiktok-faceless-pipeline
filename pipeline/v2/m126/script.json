@@ -1,0 +1,73 @@
+{
+ "id": "m126",
+ "title": "People rented a pineapple for the evening",
+ "series": "The Real Price",
+ "part": 11,
+ "series_tag": "THE REAL PRICE 11",
+ "hooks": [
+  "People rented a pineapple for the evening.",
+  "A pineapple was too expensive to eat.",
+  "Britain rented pineapples for dinner parties.",
+  "The pineapple that went back the next day.",
+  "A rented fruit was the centerpiece of dinner.",
+  "Pineapples were a status symbol you couldn't eat.",
+  "A pineapple that cost a fortune and went back.",
+  "They carried a pineapple like an accessory.",
+  "The pineapple was dinner's most expensive guest.",
+  "Rich hosts rented a fruit for show."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "People rented a pineapple for the evening. Comment what you'd rent for show. #realprice #history #britain #story #fyp",
+ "facts": "Pineapples in Britain: grown in heated glasshouses ('hot-houses') in the 18th century; too expensive to eat, so hosts displayed them as centerpieces at dinner; some people rented a pineapple for an evening (historic-uk: carried like an accessory); the fruit was returned the next day and rented out again and again until it rotted (ianvisits). No price given (sources do not agree: historic-uk mentions '$8000 in today's money'). Sources: https://www.ianvisits.co.uk/blog/2020/05/20/when-lononders-would-rent-pineapples-instead-of-eating-them/ ; https://www.historic-uk.com/CultureUK/King-Pineapple/ . Do not say a price or century. England.",
+ "lines": [
+  {
+   "text": "People once rented a pineapple for the evening.",
+   "caps": "PEOPLE ONCE RENTED|A *PINEAPPLE* FOR|THE EVENING.",
+   "gap": 0.3,
+   "picture": "frame 0: a candlelit dining table with one giant pineapple centerpiece, cyan YOU in a powdered wig lifting it with both hands, ? ring; pop 0.4 s pineapple, 1.2 s ring"
+  },
+  {
+   "text": "In Britain, pineapples were far too expensive to eat.",
+   "caps": "IN BRITAIN,|PINEAPPLES WERE|FAR TOO *EXPENSIVE*|TO EAT.",
+   "gap": 0.3,
+   "picture": "a pineapple with a giant price tag"
+  },
+  {
+   "text": "They grew in heated greenhouses, so only the rich could show one off.",
+   "caps": "THEY GREW IN|HEATED|*GREENHOUSES*,|SO ONLY THE RICH|COULD SHOW ONE|OFF.",
+   "gap": 0.3,
+   "picture": "a glass greenhouse with pineapple plants"
+  },
+  {
+   "text": "Hosts put one on the table as the centerpiece.",
+   "caps": "HOSTS PUT ONE ON|THE TABLE AS THE|*CENTERPIECE*.",
+   "gap": 0.3,
+   "picture": "a pineapple on a dinner table"
+  },
+  {
+   "text": "Guests admired it, but nobody ate it.",
+   "caps": "GUESTS *ADMIRED* IT,|BUT NOBODY ATE IT.",
+   "gap": 0.3,
+   "picture": "guests staring, forks down"
+  },
+  {
+   "text": "Then the pineapple went back the next day.",
+   "caps": "THEN THE PINEAPPLE|WENT *BACK* THE NEXT|DAY.",
+   "gap": 0.55,
+   "picture": "a delivery cart carrying the pineapple away",
+   "punch": true
+  },
+  {
+   "text": "It was rented out again and again until it rotted.",
+   "caps": "IT WAS RENTED OUT|AGAIN AND AGAIN|UNTIL IT *ROTTED*.",
+   "gap": 0.15,
+   "picture": "a brown pineapple on the table, gold glow"
+  }
+ ]
+}

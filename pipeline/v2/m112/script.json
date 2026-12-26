@@ -1,0 +1,73 @@
+{
+ "id": "m112",
+ "title": "She climbed Everest at seventy-three",
+ "series": "Started Late",
+ "part": 10,
+ "series_tag": "STARTED LATE 10",
+ "hooks": [
+  "She climbed Everest at seventy-three.",
+  "She broke her own Everest record at seventy-three.",
+  "A government worker became Everest's oldest woman.",
+  "Tamae Watanabe climbed Everest twice.",
+  "She was the oldest woman on Everest twice.",
+  "She beat her own record ten years later.",
+  "An office worker climbed Everest at sixty-three.",
+  "She started climbing at twenty-eight and kept going.",
+  "Everest at seventy-three.",
+  "Her second Everest was her best."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "She climbed Everest at seventy-three. Comment what you'd climb at seventy-three. #startedlate #everest #truestory #neverlate #fyp",
+ "facts": "Tamae Watanabe (Japan, b. 21 Nov 1938): began mountain climbing at 28 while working as a public-office employee for Kanagawa Prefecture (Wikipedia); May 2002 summited Everest at 63, then the oldest woman; May 2012 summited again at 73, breaking her own record (NPR). Sources: https://en.wikipedia.org/wiki/Tamae_Watanabe ; https://www.npr.org/sections/thetwo-way/2012/05/19/153076260/oldest-woman-to-summit-everest-breaks-record-a-second-time . Do not mention her death. Japan.",
+ "lines": [
+  {
+   "text": "She climbed Everest at seventy-three.",
+   "caps": "SHE CLIMBED|EVEREST AT|*SEVENTY-THREE*.",
+   "gap": 0.3,
+   "picture": "frame 0: a tiny climber in a red jacket cyan YOU at the summit of Everest, giant 73, ? ring; pop 0.4 s summit flag, 1.2 s ring"
+  },
+  {
+   "text": "Tamae Watanabe worked in a government office in Japan.",
+   "caps": "TAMAE WATANABE|WORKED IN A|GOVERNMENT *OFFICE*|IN JAPAN.",
+   "gap": 0.3,
+   "picture": "a desk with a stamp and a mountain poster"
+  },
+  {
+   "text": "She began climbing as a hobby at twenty-eight.",
+   "caps": "SHE BEGAN *CLIMBING*|AS A HOBBY AT|TWENTY-EIGHT.",
+   "gap": 0.3,
+   "picture": "an ice axe and boots"
+  },
+  {
+   "text": "At sixty-three, she became the oldest woman to reach the top of Everest.",
+   "caps": "AT *SIXTY-THREE*,|SHE BECAME THE|OLDEST WOMAN TO|REACH THE TOP OF|EVEREST.",
+   "gap": 0.3,
+   "picture": "a flag on a summit, a 63 sign"
+  },
+  {
+   "text": "Ten years later, she went back and did it again.",
+   "caps": "TEN YEARS LATER,|SHE WENT BACK AND|DID IT *AGAIN*.",
+   "gap": 0.3,
+   "picture": "the same summit, a second flag"
+  },
+  {
+   "text": "At seventy-three, she broke her own record.",
+   "caps": "AT SEVENTY-THREE,|SHE BROKE HER OWN|*RECORD*.",
+   "gap": 0.55,
+   "picture": "a gold record medal over the summit",
+   "punch": true
+  },
+  {
+   "text": "Her office never had a view like that.",
+   "caps": "HER OFFICE NEVER|HAD A *VIEW* LIKE|THAT.",
+   "gap": 0.15,
+   "picture": "a window of snow peaks, gold glow"
+  }
+ ]
+}

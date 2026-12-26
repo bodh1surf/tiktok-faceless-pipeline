@@ -1,0 +1,73 @@
+{
+ "id": "m116",
+ "title": "An Italian bank lends money against cheese",
+ "series": "The Real Price",
+ "part": 10,
+ "series_tag": "THE REAL PRICE 10",
+ "hooks": [
+  "An Italian bank lends money against cheese.",
+  "A bank accepts cheese wheels as collateral.",
+  "This bank keeps a vault full of cheese.",
+  "Cheese is worth a loan in Italy.",
+  "Italian farmers borrow against their cheese.",
+  "A bank that stores hundreds of thousands of cheese wheels.",
+  "The bank that sells cheese if you don't repay.",
+  "Italy's cheese bank.",
+  "Why a bank holds Parmesan.",
+  "A vault full of cheese."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "An Italian bank lends money against cheese. Comment what you'd use as collateral. #realprice #italy #cheese #story #fyp",
+ "facts": "Credem (Credito Emiliano), Emilia-Romagna, Italy: accepts young Parmigiano-Reggiano wheels as collateral for producers' loans; ages them in its own warehouses (matured 18-36 months; HBS: warehouses with room for 440,000 wheels; CTV: 'hundreds of thousands of wheels'); loans typically 70-80% of the mature cheese's value (HBS); if the producer defaults the bank sells the cheese. Sources: https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan ; https://www.ctvnews.ca/world/article/inside-italys-secret-cheese-bank-where-parmigiano-reggiano-becomes-financial-gold/ . Only 'well over a year' and 'hundreds of thousands' are said. Italy.",
+ "lines": [
+  {
+   "text": "An Italian bank lends money against cheese.",
+   "caps": "AN ITALIAN BANK|LENDS MONEY|AGAINST *CHEESE*.",
+   "gap": 0.3,
+   "picture": "frame 0: a bank vault door opening on shelves of giant cheese wheels, cyan YOU in a bank suit holding a ledger, ? ring; pop 0.4 s wheels, 1.2 s ring"
+  },
+  {
+   "text": "Farmers make Parmigiano wheels that take well over a year to age.",
+   "caps": "FARMERS MAKE|PARMIGIANO *WHEELS*|THAT TAKE WELL|OVER A YEAR TO|AGE.",
+   "gap": 0.3,
+   "picture": "a farmer rolling a cheese wheel, a calendar"
+  },
+  {
+   "text": "In the meantime, the producers still have to pay their bills.",
+   "caps": "IN THE MEANTIME,|THE PRODUCERS|STILL HAVE TO PAY|THEIR *BILLS*.",
+   "gap": 0.3,
+   "picture": "a pile of bills on a cheese wheel"
+  },
+  {
+   "text": "So the bank takes the young wheels as collateral.",
+   "caps": "SO THE BANK TAKES|THE YOUNG WHEELS|AS *COLLATERAL*.",
+   "gap": 0.3,
+   "picture": "a bank stamp on a cheese wheel"
+  },
+  {
+   "text": "It stores them in giant warehouses, and they hold hundreds of thousands of wheels.",
+   "caps": "IT STORES THEM IN|GIANT *WAREHOUSES*,|AND THEY HOLD|HUNDREDS OF|THOUSANDS OF|WHEELS.",
+   "gap": 0.3,
+   "picture": "rows of cheese wheels in tall racks"
+  },
+  {
+   "text": "If the farmer can't repay, the bank sells the cheese.",
+   "caps": "IF THE FARMER|CAN'T REPAY,|THE BANK *SELLS* THE|CHEESE.",
+   "gap": 0.55,
+   "picture": "a banker with a cheese knife, a cash register",
+   "punch": true
+  },
+  {
+   "text": "Imagine a vault full of cheese.",
+   "caps": "IMAGINE A *VAULT*|FULL OF CHEESE.",
+   "gap": 0.15,
+   "picture": "a vault with a golden cheese wheel, gold glow"
+  }
+ ]
+}

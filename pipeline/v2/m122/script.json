@@ -1,0 +1,75 @@
+{
+ "id": "m122",
+ "title": "She washed laundry for seventy-five years",
+ "series": "People You Know",
+ "part": 11,
+ "series_tag": "PEOPLE YOU KNOW 11",
+ "hooks": [
+  "She washed laundry for seventy-five years.",
+  "A washerwoman gave a university one hundred fifty thousand dollars.",
+  "She never got past sixth grade.",
+  "Oseola McCarty saved her money in a doll buggy.",
+  "A laundry worker funded a university's scholarships.",
+  "She washed clothes. Then she funded students.",
+  "Her life savings became scholarships.",
+  "Everything counts, she said.",
+  "She gave away most of her savings.",
+  "The washerwoman who funded scholarships."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "She washed laundry for seventy-five years. Comment what you'd do with a lifetime of savings. #peopleyouknow #truestory #money #story #fyp",
+ "facts": "Oseola McCarty (Hattiesburg, Mississippi): left school in sixth grade to care for her ill aunt; took in laundry and ironing for about 75 years until arthritis stopped her (USM); started saving as a child (USM: from age 8, kept money in a doll buggy); had no car (Wikipedia); in 1995 gave $150,000 of her savings to the University of Southern Mississippi for scholarships; motto 'Everything counts' (USM). Sources: https://en.wikipedia.org/wiki/Oseola_McCarty ; https://www.usm.edu/news/2025/release/oseola-mccarty.php . Do not mention her death. US.",
+ "lines": [
+  {
+   "text": "She washed other people's laundry for seventy-five years.",
+   "caps": "SHE WASHED OTHER|PEOPLE'S *LAUNDRY*|FOR SEVENTY-FIVE|YEARS.",
+   "gap": 0.3,
+   "picture": "frame 0: a woman cyan YOU hanging sheets on a line, giant 75 YEARS, ? ring; pop 0.4 s sheets, 1.2 s ring"
+  },
+  {
+   "text": "Oseola McCarty left school in sixth grade to care for her aunt.",
+   "caps": "OSEOLA MCCARTY|LEFT SCHOOL IN|*SIXTH* GRADE TO|CARE FOR HER AUNT.",
+   "gap": 0.3,
+   "picture": "a school bag put down beside a hospital bed"
+  },
+  {
+   "text": "She started saving as a child, and kept her money in a doll buggy.",
+   "caps": "SHE STARTED SAVING|AS A CHILD,|AND KEPT HER MONEY|IN A DOLL *BUGGY*.",
+   "gap": 0.3,
+   "picture": "a doll buggy full of coins"
+  },
+  {
+   "text": "She had no car, so she walked everywhere.",
+   "caps": "SHE HAD NO CAR,|SO SHE *WALKED*|EVERYWHERE.",
+   "gap": 0.3,
+   "picture": "a woman walking with a laundry basket"
+  },
+  {
+   "text": "Then she gave one hundred fifty thousand dollars to a university.",
+   "caps": "THEN SHE GAVE ONE|*HUNDRED* FIFTY|THOUSAND DOLLARS|TO A UNIVERSITY.",
+   "gap": 0.3,
+   "picture": "a big check $150,000 handed to a university"
+  },
+  {
+   "text": "She never got past sixth grade.",
+   "caps": "SHE NEVER GOT PAST|*SIXTH* GRADE.",
+   "gap": 0.55,
+   "picture": "a gold graduation cap on her basket",
+   "punch": true
+  },
+  {
+   "text": "Her motto was, everything counts.",
+   "caps": "HER MOTTO WAS,|EVERYTHING *COUNTS*.",
+   "gap": 0.15,
+   "picture": "a coin dropping into a jar, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

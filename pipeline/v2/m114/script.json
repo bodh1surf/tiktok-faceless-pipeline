@@ -1,0 +1,73 @@
+{
+ "id": "m114",
+ "title": "The Big Mac index started as a joke",
+ "series": "The Real Price",
+ "part": 9,
+ "series_tag": "THE REAL PRICE 9",
+ "hooks": [
+  "The Big Mac index started as a joke.",
+  "A burger became a way to rank currencies.",
+  "A newspaper priced a burger in every country.",
+  "Economists took a burger joke seriously.",
+  "The Big Mac index was meant to be funny.",
+  "One burger measures a country's money.",
+  "A Big Mac cost sixty-seven cents in one country.",
+  "The joke that economists adopted.",
+  "Burgernomics started as a joke.",
+  "A burger price became an economics lesson."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "The Big Mac index started as a joke. Comment what a burger costs where you live. #realprice #economics #money #story #fyp",
+ "facts": "The Economist's Big Mac Index (introduced 1986, created by Pam Woodall): described by The Economist as a 'light-hearted' (Wikipedia: semi-humorous) guide to whether currencies are at the 'correct' level; compares the price of one Big Mac across countries (purchasing power parity); economists and textbooks later took it seriously; the word 'burgernomics' (Wikipedia). One survey (2015, PBS): cheapest Big Mac Venezuela $0.67, most expensive Switzerland $6.82. Sources: https://en.wikipedia.org/wiki/Big_Mac_Index ; https://www.pbs.org/newshour/economy/big-mac-index . Say 'in one survey'; no year. UK/world.",
+ "lines": [
+  {
+   "text": "The Big Mac index started as a joke.",
+   "caps": "THE BIG MAC INDEX|STARTED AS A *JOKE*.",
+   "gap": 0.3,
+   "picture": "frame 0: a Big Mac on a world map with price tags, cyan YOU holding a receipt, giant ? ring; pop 0.4 s burger, 1.2 s ring"
+  },
+  {
+   "text": "The Economist wanted a light-hearted way to compare currencies.",
+   "caps": "THE ECONOMIST|WANTED A|LIGHT-HEARTED WAY|TO COMPARE|*CURRENCIES*.",
+   "gap": 0.3,
+   "picture": "a newspaper with currency symbols"
+  },
+  {
+   "text": "So it priced one Big Mac in different countries.",
+   "caps": "SO IT *PRICED* ONE|BIG MAC IN|DIFFERENT|COUNTRIES.",
+   "gap": 0.3,
+   "picture": "a burger with price tags from different flags"
+  },
+  {
+   "text": "If the same burger costs much less somewhere, that country's money may look cheap.",
+   "caps": "IF THE SAME BURGER|COSTS MUCH LESS|SOMEWHERE,|THAT COUNTRY'S|MONEY MAY LOOK|*CHEAP*.",
+   "gap": 0.3,
+   "picture": "two burgers on scales, one low price"
+  },
+  {
+   "text": "In one survey, a Big Mac cost sixty-seven cents in Venezuela and over six dollars in Switzerland.",
+   "caps": "IN ONE SURVEY,|A BIG MAC COST|SIXTY-SEVEN CENTS|IN *VENEZUELA* AND|OVER SIX DOLLARS|IN SWITZERLAND.",
+   "gap": 0.3,
+   "picture": "two price tags 67¢ and $6+ on burgers"
+  },
+  {
+   "text": "Then economists and textbooks started taking it seriously.",
+   "caps": "THEN ECONOMISTS|AND *TEXTBOOKS*|STARTED TAKING IT|SERIOUSLY.",
+   "gap": 0.55,
+   "picture": "a textbook with a burger on the cover",
+   "punch": true
+  },
+  {
+   "text": "They even named it burgernomics.",
+   "caps": "THEY EVEN NAMED IT|*BURGERNOMICS*.",
+   "gap": 0.15,
+   "picture": "a word BURGERNOMICS on a burger bun, gold glow"
+  }
+ ]
+}

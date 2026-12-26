@@ -1,0 +1,73 @@
+{
+ "id": "m124",
+ "title": "He charges ten thousand yen to do nothing",
+ "series": "People You Know",
+ "part": 12,
+ "series_tag": "PEOPLE YOU KNOW 12",
+ "hooks": [
+  "He charges ten thousand yen to do nothing.",
+  "A man rents himself out to do nothing.",
+  "He gets paid to simply exist.",
+  "One client hired him two hundred seventy times.",
+  "Shoji Morimoto rents out his company.",
+  "He is paid to do nothing, and clients rebook.",
+  "He waved goodbye to a stranger at a train.",
+  "He does nothing for a living.",
+  "A rental person who does nothing.",
+  "He sat on a see-saw with a client."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "He charges ten thousand yen to do nothing. Comment what you'd hire him for. #peopleyouknow #truestory #japan #story #fyp",
+ "facts": "Shoji Morimoto (Japan, 'Rental Nobody'): rents himself out to simply accompany clients; fee 10,000 yen (about $70; Fortune: per booking, SCMP: an hour, so do not say per what); about 4,000 sessions in four years; about a quarter of clients are repeat; one hired him 270 times; examples: eating and drinking, playing on a see-saw with a client, waving a stranger off from a train platform; declines moving a fridge. Sources: https://www.fortune.com/2022/09/07/shoji-morimoto-japan-rental-do-nothing-man ; https://www.scmp.com/news/asia/east-asia/article/3191506/japan-man-charges-clients-us71-hour-do-nothing-basically-i-rent . Do not give the year. Japan.",
+ "lines": [
+  {
+   "text": "He charges ten thousand yen to do nothing.",
+   "caps": "HE CHARGES TEN|THOUSAND YEN TO DO|*NOTHING*.",
+   "gap": 0.3,
+   "picture": "frame 0: a man cyan YOU sitting calmly on a park bench with a sign RENT ME, giant ¥10,000, ? ring; pop 0.4 s sign, 1.2 s ring"
+  },
+  {
+   "text": "Shoji Morimoto rents himself out in Japan.",
+   "caps": "SHOJI MORIMOTO|*RENTS* HIMSELF OUT|IN JAPAN.",
+   "gap": 0.3,
+   "picture": "a man with a rental sign on a train platform"
+  },
+  {
+   "text": "He can eat with you, or wave goodbye from a train platform.",
+   "caps": "HE CAN EAT WITH|YOU,|OR *WAVE* GOODBYE|FROM A TRAIN|PLATFORM.",
+   "gap": 0.3,
+   "picture": "a man waving at a train window"
+  },
+  {
+   "text": "He once played on a see-saw with a client.",
+   "caps": "HE ONCE PLAYED ON|A *SEE-SAW* WITH A|CLIENT.",
+   "gap": 0.3,
+   "picture": "two people on a see-saw in a park"
+  },
+  {
+   "text": "He's done about four thousand jobs in four years.",
+   "caps": "HE'S DONE ABOUT|*FOUR* THOUSAND JOBS|IN *FOUR* YEARS.",
+   "gap": 0.3,
+   "picture": "a calendar with 4000 ticks"
+  },
+  {
+   "text": "One client hired him two hundred seventy times.",
+   "caps": "ONE CLIENT HIRED|HIM TWO HUNDRED|*SEVENTY* TIMES.",
+   "gap": 0.55,
+   "picture": "a counter reaching 270, a man shrugging",
+   "punch": true
+  },
+  {
+   "text": "Some jobs need nothing but a person.",
+   "caps": "SOME JOBS NEED|NOTHING BUT A|*PERSON*.",
+   "gap": 0.15,
+   "picture": "one chair beside another, gold glow"
+  }
+ ]
+}

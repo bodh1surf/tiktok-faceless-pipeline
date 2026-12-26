@@ -1,5 +1,5 @@
 # POST m82: The quiet kid now signs the checks  (NO. 93)
-Status: **READY**  ·  Target slot: **Thu 7 Jan 2027 23:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Thu 7 Jan 2027 23:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m82-quiet-kid-signs-checks.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m82-quiet-kid-signs-checks.mp4`) |

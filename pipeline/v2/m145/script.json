@@ -1,0 +1,67 @@
+{
+ "id": "m145",
+ "title": "Researchers planted a memory of being lost",
+ "series": "What People Really Do",
+ "part": 15,
+ "series_tag": "WHAT PEOPLE REALLY DO 15",
+ "hooks": [
+  "Researchers planted a memory of being lost.",
+  "A quarter remembered being lost in a mall. It never happened.",
+  "Six of twenty-four remembered something false.",
+  "They remembered a mall trip that never happened.",
+  "A relative told a story that was never true.",
+  "About a quarter believed a made-up memory.",
+  "A memory they never lived.",
+  "Researchers created a memory of being lost.",
+  "The mall they were never lost in.",
+  "How sure are you about your earliest memory?"
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "Researchers planted a memory of being lost. Comment your oldest memory and how sure you are. #psychology #memory #study #mindset #fyp",
+ "facts": "Loftus & Pickrell (1995), 'The formation of false memories', Psychiatric Annals 25(12): 720-725: 24 participants; each was given short stories about childhood events supplied by relatives, three true and one false (being lost in a shopping mall); about 25% (six people) remembered the false event, and kept reporting it in later interviews; the other 75% said they had no memory of it. Sources: https://en.wikipedia.org/wiki/Lost_in_the_mall_technique ; https://www.fit.edu/psychology/about-sop/psychology-science-minute/minutes/name-184137-en.php . Researcher to confirm in the paper.",
+ "lines": [
+  {
+   "text": "Researchers planted a memory of being lost.",
+   "caps": "RESEARCHERS|*PLANTED* A MEMORY|OF BEING LOST.",
+   "gap": 0.3,
+   "picture": "frame 0: a shopping mall, a child cyan YOU alone by a fountain with a giant ? ring, a speech bubble from a relative, pop 0.4 s bubble, 1.2 s ring"
+  },
+  {
+   "text": "Twenty-four people were given short stories about their childhood, written with help from relatives.",
+   "caps": "TWENTY-FOUR PEOPLE|WERE GIVEN SHORT|*STORIES* ABOUT|THEIR CHILDHOOD,|WRITTEN WITH HELP|FROM RELATIVES.",
+   "gap": 0.3,
+   "picture": "a stack of story cards, a relative handing them over"
+  },
+  {
+   "text": "Three were true. One was fake. It said they were lost in a shopping mall.",
+   "caps": "THREE WERE TRUE.|ONE WAS *FAKE*.|IT SAID THEY WERE|LOST IN A SHOPPING|MALL.",
+   "gap": 0.3,
+   "picture": "three green cards and one red card, a mall icon"
+  },
+  {
+   "text": "It never happened. But about a quarter of them said they remembered it.",
+   "caps": "IT NEVER HAPPENED.|BUT ABOUT A|*QUARTER* OF THEM|SAID THEY|REMEMBERED IT.",
+   "gap": 0.3,
+   "picture": "six of twenty-four figures light up gold, thought bubbles of the mall"
+  },
+  {
+   "text": "A quarter remembered something that never happened.",
+   "caps": "A QUARTER|*REMEMBERED*|SOMETHING THAT|NEVER HAPPENED.",
+   "gap": 0.55,
+   "picture": "the mall bubble glows, the real memory blank",
+   "punch": true
+  },
+  {
+   "text": "How sure are you about your earliest memory?",
+   "caps": "HOW *SURE* ARE YOU|ABOUT YOUR|EARLIEST MEMORY?",
+   "gap": 0.15,
+   "picture": "a childhood photo with a glowing question mark"
+  }
+ ]
+}

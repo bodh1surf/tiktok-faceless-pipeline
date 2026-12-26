@@ -1,0 +1,67 @@
+{
+ "id": "m139",
+ "title": "Wine students described white wine as red",
+ "series": "What People Really Do",
+ "part": 12,
+ "series_tag": "WHAT PEOPLE REALLY DO 12",
+ "hooks": [
+  "Wine students described white wine as red.",
+  "Fifty-four wine students were fooled by a color.",
+  "They tasted white wine and said red.",
+  "A dye with no smell fooled wine students.",
+  "Eyes overruled their noses.",
+  "Bordeaux wine students got the same wine wrong.",
+  "The white wine that tasted red.",
+  "A week later, they described it like a red.",
+  "What your eyes tell your tongue.",
+  "Color changed what they smelled."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Wine students described white wine as red. Comment what you've been fooled into tasting. #psychology #study #wine #senses #fyp",
+ "facts": "Morrot, Brochet & Dubourdieu (2001), 'The color of odors', Brain and Language 79(2): 309-320: 54 oenology undergraduates at the University of Bordeaux first described a white wine and a red wine; a week later they described the same white wine colored red with an odorless dye (tests with 300 triangle trials showed no perceptible odor from the dye), and mostly used the red-wine descriptors. Sources: http://web.stanford.edu/class/linguist62n/morrot01colorofodors.pdf ; https://pubmed.ncbi.nlm.nih.gov/11712849/ . Researcher to confirm. No exact counts in the text: say 'mostly'.",
+ "lines": [
+  {
+   "text": "Wine students described white wine as red.",
+   "caps": "WINE STUDENTS|*DESCRIBED* WHITE|WINE AS RED.",
+   "gap": 0.3,
+   "picture": "frame 0: a lab bench with two glasses, a student cyan YOU sniffing, a white wine glass turning red, ? ring; pop 0.4 s glass, 1.2 s ring"
+  },
+  {
+   "text": "Fifty-four wine students at the University of Bordeaux were asked to describe a white wine and a red wine.",
+   "caps": "FIFTY-FOUR WINE|STUDENTS AT THE|UNIVERSITY OF|*BORDEAUX* WERE|ASKED TO DESCRIBE|A WHITE WINE AND A|RED WINE.",
+   "gap": 0.3,
+   "picture": "a campus in France, a row of students with notebooks"
+  },
+  {
+   "text": "A week later, they got the same white wine. This time, dyed red with a dye that had no smell.",
+   "caps": "A WEEK LATER,|THEY GOT THE SAME|WHITE WINE.|THIS TIME,|*DYED* RED WITH A|DYE THAT HAD NO|SMELL.",
+   "gap": 0.3,
+   "picture": "a hand pours red dye into the white wine, a GIANT red glass"
+  },
+  {
+   "text": "They used the words they'd used for red wine, like berries and spice.",
+   "caps": "THEY USED THE|WORDS THEY'D USED|FOR RED WINE,|LIKE *BERRIES* AND|SPICE.",
+   "gap": 0.3,
+   "picture": "a notebook lists RED WINE words next to the red glass"
+  },
+  {
+   "text": "Same wine. Same noses. Their eyes overruled them.",
+   "caps": "SAME WINE.|SAME NOSES.|THEIR *EYES*|OVERRULED THEM.",
+   "gap": 0.55,
+   "picture": "a giant eye above the glass, the nose sniffing nothing",
+   "punch": true
+  },
+  {
+   "text": "What have your eyes talked you into tasting?",
+   "caps": "WHAT HAVE YOUR|EYES TALKED YOU|INTO *TASTING*?",
+   "gap": 0.15,
+   "picture": "a plate with a bright color, a fork hesitates"
+  }
+ ]
+}

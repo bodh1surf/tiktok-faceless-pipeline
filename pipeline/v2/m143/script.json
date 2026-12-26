@@ -1,0 +1,67 @@
+{
+ "id": "m143",
+ "title": "A rigged wheel moved their guesses by twenty",
+ "series": "What People Really Do",
+ "part": 14,
+ "series_tag": "WHAT PEOPLE REALLY DO 14",
+ "hooks": [
+  "A rigged wheel moved their guesses by twenty.",
+  "A wheel stopped on ten. They guessed twenty-five.",
+  "A wheel stopped on sixty-five. They guessed forty-five.",
+  "A meaningless number changed their answer.",
+  "Spin a wheel, change a guess.",
+  "A number that meant nothing steered their answer.",
+  "The wheel landed on ten, and they went low.",
+  "The African countries question that anchored students.",
+  "A wheel and a United Nations question.",
+  "What number is steering you?"
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "A rigged wheel moved their guesses by twenty. Comment a number that's been steering you. #psychology #study #decisions #mindset #fyp",
+ "facts": "Tversky & Kahneman (1974), 'Judgment under uncertainty: heuristics and biases', Science 185: 1124-1131: a wheel of fortune rigged to stop on 10 or 65; participants were asked whether the percentage of African countries in the United Nations was higher or lower than that number, and to estimate it; average estimates were about 25% (wheel on 10) and about 45% (wheel on 65). Sources: https://en.wikipedia.org/wiki/Anchoring_effect ; the Science paper (doi:10.1126/science.185.4157.1124). Researcher to confirm in the paper.",
+ "lines": [
+  {
+   "text": "A rigged wheel moved their guesses by twenty.",
+   "caps": "A *RIGGED* WHEEL|MOVED THEIR|GUESSES BY TWENTY.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant wheel of fortune, a student cyan YOU at a desk, two numbers 10 and 65 on the wheel, ? ring; pop 0.4 s wheel, 1.2 s ring"
+  },
+  {
+   "text": "Researchers had people spin a wheel. It was rigged to stop on ten or sixty-five.",
+   "caps": "RESEARCHERS HAD|PEOPLE *SPIN* A|WHEEL.|IT WAS RIGGED TO|STOP ON TEN OR|SIXTY-FIVE.",
+   "gap": 0.3,
+   "picture": "the wheel spins and clicks to 10, then 65 for another student"
+  },
+  {
+   "text": "Then they asked: what percent of African countries are in the United Nations?",
+   "caps": "THEN THEY ASKED:|WHAT *PERCENT* OF|AFRICAN COUNTRIES|ARE IN THE UNITED|NATIONS?",
+   "gap": 0.3,
+   "picture": "a world map with the UN logo and a big question mark"
+  },
+  {
+   "text": "The ten group guessed about twenty-five percent. The sixty-five group, about forty-five.",
+   "caps": "THE TEN GROUP|*GUESSED* ABOUT|TWENTY-FIVE|PERCENT.|THE SIXTY-FIVE|GROUP,|ABOUT FORTY-FIVE.",
+   "gap": 0.3,
+   "picture": "two guess bars: 25% and 45%, gold glow on the gap"
+  },
+  {
+   "text": "A number that meant nothing moved their answer.",
+   "caps": "A NUMBER THAT|MEANT *NOTHING*|MOVED THEIR|ANSWER.",
+   "gap": 0.55,
+   "picture": "the wheel's number floats into the student's head and tugs the answer up",
+   "punch": true
+  },
+  {
+   "text": "What number is steering you?",
+   "caps": "WHAT NUMBER IS|*STEERING* YOU?",
+   "gap": 0.15,
+   "picture": "a price tag steering a wheel"
+  }
+ ]
+}

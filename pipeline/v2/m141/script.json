@@ -1,0 +1,73 @@
+{
+ "id": "m141",
+ "title": "Same fall. Five seconds or two minutes.",
+ "series": "What People Really Do",
+ "part": 13,
+ "series_tag": "WHAT PEOPLE REALLY DO 13",
+ "hooks": [
+  "Same fall. Five seconds or two minutes.",
+  "A man collapsed on the subway. Most helped fast.",
+  "A man with a cane was helped in five seconds.",
+  "The drunk man waited nearly two minutes.",
+  "Sixty-two of sixty-five helped the man with a cane.",
+  "A subway car, two collapses, two very different waits.",
+  "Nineteen of thirty-eight helped the drunk-looking man.",
+  "On a New York subway, one fall got help in five seconds.",
+  "People help faster when it isn't someone's fault.",
+  "Who do you hurry past?"
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "Same fall. Five seconds or two minutes. Comment who you'd stop for first. #psychology #study #helping #people #fyp",
+ "facts": "Piliavin, Rodin & Piliavin (1969), 'Good Samaritanism: an underground phenomenon?', Journal of Personality and Social Psychology 13(4): 289-299: staged collapses on a New York subway train; the victim with a cane was helped spontaneously in 62 of 65 trials (about 95%), median about 5 seconds; the victim who appeared drunk was helped in 19 of 38 trials (50%), median about 109 seconds; 103 trials, about 4,450 passengers; men were 60% of travellers but 90% of first helpers. Sources: https://www.simplypsychology.org/piliavin.html ; https://typeset.io/pdf/good-samaritanism-an-underground-phenomenon-1-1pjk5ets15.pdf . Researcher to confirm.",
+ "lines": [
+  {
+   "text": "Same fall. Five seconds or two minutes.",
+   "caps": "*SAME* FALL.|FIVE SECONDS OR|TWO MINUTES.",
+   "gap": 0.3,
+   "picture": "frame 0: a subway car, a man in a cane collapsing on the floor, passengers turning, ? ring; pop 0.4 s fall, 1.2 s ring"
+  },
+  {
+   "text": "Researchers staged a collapse on a New York subway train.",
+   "caps": "RESEARCHERS *STAGED*|A COLLAPSE ON A|NEW YORK SUBWAY|TRAIN.",
+   "gap": 0.3,
+   "picture": "a man with a cane sways and drops, a clock starts"
+  },
+  {
+   "text": "When the man had a cane, help came in about five seconds. Sixty-two of sixty-five times.",
+   "caps": "WHEN THE MAN HAD A|*CANE*,|HELP CAME IN ABOUT|FIVE SECONDS.|SIXTY-TWO OF|SIXTY-FIVE TIMES.",
+   "gap": 0.3,
+   "picture": "a hand reaches in, a counter 62 / 65, a clock at 5 s"
+  },
+  {
+   "text": "When the man looked drunk, it took nearly two minutes. And only half the time.",
+   "caps": "WHEN THE MAN|LOOKED *DRUNK*,|IT TOOK NEARLY TWO|MINUTES.|AND ONLY HALF THE|TIME.",
+   "gap": 0.3,
+   "picture": "the same fall with a bottle in the man's hand, the clock runs to 1:49"
+  },
+  {
+   "text": "Same fall. Same train. The only difference was who people thought he was.",
+   "caps": "SAME FALL.|SAME TRAIN.|THE ONLY|DIFFERENCE WAS WHO|PEOPLE *THOUGHT* HE|WAS.",
+   "gap": 0.3,
+   "picture": "two identical falls side by side, two speech bubbles"
+  },
+  {
+   "text": "We hurry to the people we think deserve help.",
+   "caps": "WE HURRY TO THE|PEOPLE WE THINK|*DESERVE* HELP.",
+   "gap": 0.55,
+   "picture": "people running toward one man, walking past another",
+   "punch": true
+  },
+  {
+   "text": "Who do you hurry past?",
+   "caps": "WHO DO YOU HURRY|*PAST*?",
+   "gap": 0.15,
+   "picture": "a figure walks by a person sitting on the floor"
+  }
+ ]
+}

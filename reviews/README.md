@@ -242,3 +242,5 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m121 eric-eel | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m121.md |
 | m123 fake-captain | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m123.md |
 | m125 eiffel-sold | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m125.md |
+| m127 man-in-a-box | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m127.md |
+| m103 bus-to-florida | 1 | **APPROVED** | 9 (2 2 1 2 2) | motiv/m103.md |

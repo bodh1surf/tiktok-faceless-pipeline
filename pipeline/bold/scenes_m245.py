@@ -44,4 +44,4 @@ def kiosk(x, y, w):
 def s7(t):      # you in the chair, quiet barber
     barbershop(); g = Q.u(t, 7, 'talk', .3, .1); person(600, F, 600, 'stand', kind='you', to='think', u=.45 + .2 * math.sin(t * 4)); person(1150, F, 600, 'stand', look='barber', face=-1, to='carry', u=.8 + .1 * math.sin(t * 8), mood=0); scissors(1010, 440, 170, 1, 3.3, .5 + .5 * math.sin(t * 14)); bubble('...', 1500, 370, 330, 200, max(.4, g), tail=-1); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): barbershop(); barberchair(420, F, 400); path(P.c, [(330, F - 390), (460, F - 390), (570, F - 130), (300, F - 130)], (.92, .94, .97), 1); bust(400, F - 450, 62, 'man', 0); person(790, F, 560, 'stand', look='barber', face=-1, to='carry', u=.95); scissors(650, F - 380, 200, 1, 3.3, .9)
+def cover(F, T): barbershop(); barberchair(420, F, 400); path(P.c, [(330, F - 390), (460, F - 390), (570, F - 130), (300, F - 130)], (.92, .94, .97), 1) if not P.glow else None; bust(400, F - 450, 62, 'man', 0); person(790, F, 560, 'stand', look='barber', face=-1, to='carry', u=.95); scissors(650, F - 380, 200, 1, 3.3, .9)

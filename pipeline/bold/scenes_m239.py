@@ -34,4 +34,4 @@ def s6(t):      # money, then sewers
 def s7(t):      # the boss has to smell it
     office(); g = Q.u(t, 7, 'boss', .3, .1); s_ = Q.u(t, 7, 'smell', .3, .1); desk(1240, F, 420); binbag(620, F, 260); stink(620, 540, 250, .6 + .4 * s_, t, 3); person(1560, F, 600, 'stand', look='boss', face=-1, to='refuse', u=.3 + .4 * g + .15 * math.sin(t * 8), mood=-1); person(300, F, 570, 'stand', look='janitor', to='point', u=.4 + .15 * math.sin(t * 5), mood=1); sparkles(t, 18, GOLD, .7)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): parliament(); stink(620, 560, 300, 1, 1.0, 3); a_, b_, hd = person(330, F, 570, 'stand', look='mp', mood=-1); hankie(hd[0] + 40, hd[1] + 28, 115, 0); person(880, F, 550, 'stand', look='mp2', face=-1, to='refuse', u=.7, mood=-1)
+def cover(F, T): parliament(); stink(560, F - 170, 270, 1, 1.0, 3); a_, b_, hd = person(330, F, 570, 'stand', look='mp', mood=-1); hankie(hd[0] + 40, hd[1] + 28, 115, 0); person(880, F, 550, 'stand', look='mp2', face=-1, to='refuse', u=.7, mood=-1)

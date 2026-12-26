@@ -496,7 +496,9 @@ def plantation(a=1.0, xs=(200, 560, 1420, 1760), pods=0.0, flowers=1.0):
     y0 = TOP - 40; c = P.c
     if P.glow: return FLOOR
     g = cairo.LinearGradient(0, y0, 0, FLOOR); g.add_color_stop_rgb(0, .16, .34, .46); g.add_color_stop_rgb(1, .60, .66, .52); c.rectangle(-40, y0, W + 80, FLOOR - y0); c.set_source(g); c.fill()
-    frect(-40, FLOOR - 210, W + 80, 210, 0, (.20, .44, .54), a)
+    for i in range(4): qx = (i * 560 + 46 * P.t) % (W + 500) - 250; [oval_(qx + dx, y0 + 60 + 34 * (i % 3) + dy, rw, 26, (.80, .84, .80), a * .5) for dx, dy, rw in ((0, 0, 120), (70, -16, 70), (-70, 6, 80))]
+    for i in range(3): qx = (P.t * (150 + 30 * i) + 700 * i) % (W + 300) - 150; qy = y0 + 70 + 46 * i + 18 * math.sin(P.t * 2 + i); fl = 26 * math.sin(P.t * 9 + i); [ln(qx, qy, qx + s * 40, qy - 14 - fl, (.93, .94, .92), a, 9) for s in (-1, 1)]      # sea birds
+    frect(-40, FLOOR - 210, W + 80, 210, 0, (.20, .44, .54), a); [ln((i * 211 + 60 * math.sin(P.t * 1.3 + i)) % W, FLOOR - 196 + 9 * (i % 6), (i * 211 + 60 * math.sin(P.t * 1.3 + i)) % W + 70, FLOOR - 196 + 9 * (i % 6), (.66, .82, .84), a * .5, 4) for i in range(18)]
     for x, r, k in ((W * .16, 420, (.20, .38, .28)), (W * .58, 520, (.16, .34, .26)), (W * .96, 440, (.21, .40, .28))): c.save(); c.translate(x, FLOOR); c.scale(r, r * .62); c.new_path(); c.arc(0, 0, 1, math.pi, 0); c.close_path(); c.restore(); rgba(k, a); c.fill()
     frect(-40, FLOOR - 60, W + 80, 62, 0, (.20, .36, .20), a); frect(-40, FLOOR, W + 80, H - FLOOR + 40, 0, (.22, .17, .12), a); import props; [props.vine(x, FLOOR, 420, a, P.t + x, flowers, pods) for x in xs]; return FLOOR
 @place

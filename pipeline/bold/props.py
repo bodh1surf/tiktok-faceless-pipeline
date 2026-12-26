@@ -881,4 +881,4 @@ def passport(x, y, w, a=1.0, face_=None, rot=0.0):
     """open passport page: photo box (face_() draws in it, feet at 0, 0) and lines."""
     if a <= .01 or P.glow: return
     c = P.c; h = w * .70; c.save(); c.translate(x, y); c.rotate(rot); frect(-w / 2 - 12, -h / 2 - 12, w + 24, h + 24, 16, (.42, .13, .18), a); frect(-w / 2, -h / 2, w, h, 8, (.93, .91, .82), a); text('PASSPORT', w * .13, -h * .36, w * .115, (.42, .13, .18), a); frect(-w * .44, -h * .22, w * .36, h * .58, 6, (.66, .76, .82), a)
-    c.save(); c.rectangle(-w * .44, -h * .22, w * .36, h * .58); c.clip(); c.translate(-w * .26, h * 1.62); face_() if face_ else None; c.restore(); [frect(0, -h * .16 + h * .13 * i, w * (.42, .34, .40, .26)[i], h * .045, 4, (.62, .60, .54), a) for i in range(4)]; c.restore()
+    c.save(); c.rectangle(-w * .44, -h * .22, w * .36, h * .58); c.clip(); c.translate(-w * .26, h * 1.54); face_() if face_ else None; c.restore(); [frect(0, -h * .16 + h * .13 * i, w * (.42, .34, .40, .26)[i], h * .045, 4, (.62, .60, .54), a) for i in range(4)]; c.restore()

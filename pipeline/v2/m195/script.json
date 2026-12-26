@@ -1,0 +1,73 @@
+{
+ "id": "m195",
+ "title": "An ad slogan sold the diamond ring",
+ "series": "The Real Price",
+ "part": 13,
+ "series_tag": "THE REAL PRICE 13",
+ "hooks": [
+  "An ad slogan sold the diamond ring.",
+  "Four words made diamonds a must.",
+  "A diamond is forever was an ad.",
+  "A copywriter doubted the diamond slogan.",
+  "The slogan that sold the diamond ring.",
+  "A month's salary for a ring began as an ad.",
+  "Why a diamond ring costs so much.",
+  "An advertising slogan changed engagement rings.",
+  "A copywriter wrote four words about diamonds.",
+  "The ad that shaped the diamond ring."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "An ad slogan sold the diamond ring. Comment what a ring should cost. #realprice #money #history #story #fyp",
+ "facts": "A Diamond Is Forever: slogan created in 1947 by copywriter Frances Gerety at N. W. Ayer & Son for De Beers after diamond sales slumped; her male colleagues thought it meant little and she doubted it was among her best (Star Tribune); the campaign suggested a month's salary for a ring in the 1970s-80s, later two to three months (Sotheby's); Advertising Age named it the slogan of the century in 1999. Sources: https://www.sothebys.com/en/articles/how-de-beers-changed-the-diamond-market-with-one-simple-tagline ; https://www.startribune.com/how-an-ad-slogan-brought-diamonds-to-the-masses/244743061/ . Timing of the slump differs (WWII vs the 1930s): do not date. UK/US.",
+ "lines": [
+  {
+   "text": "An ad slogan sold the diamond ring.",
+   "caps": "AN AD *SLOGAN* SOLD|THE DIAMOND RING.",
+   "gap": 0.3,
+   "picture": "frame 0: a billboard with a giant diamond ring, cyan YOU holding a pen above a notepad, ? ring; pop 0.4 s billboard, 1.2 s ring"
+  },
+  {
+   "text": "After diamond sales slumped, De Beers hired an ad agency.",
+   "caps": "AFTER DIAMOND|SALES *SLUMPED*,|DE BEERS HIRED AN|AD AGENCY.",
+   "gap": 0.3,
+   "picture": "a falling sales graph beside a diamond"
+  },
+  {
+   "text": "A copywriter named Frances Gerety wrote four words: a diamond is forever.",
+   "caps": "A COPYWRITER NAMED|FRANCES *GERETY*|WROTE FOUR WORDS:|A DIAMOND IS|FOREVER.",
+   "gap": 0.3,
+   "picture": "a woman at a typewriter, four words on paper"
+  },
+  {
+   "text": "Her own colleagues thought it meant little.",
+   "caps": "HER OWN *COLLEAGUES*|THOUGHT IT MEANT|LITTLE.",
+   "gap": 0.3,
+   "picture": "colleagues shrugging at a paper"
+  },
+  {
+   "text": "The ads suggested spending a month's salary on the ring.",
+   "caps": "THE ADS SUGGESTED|SPENDING A MONTH'S|*SALARY* ON THE|RING.",
+   "gap": 0.3,
+   "picture": "a pay envelope beside a ring box"
+  },
+  {
+   "text": "Later, that became two or three months.",
+   "caps": "LATER,|THAT BECAME TWO OR|THREE *MONTHS*.",
+   "gap": 0.55,
+   "picture": "a calendar with three months crossed, a ring",
+   "punch": true
+  },
+  {
+   "text": "Four words did that, and she doubted them.",
+   "caps": "FOUR WORDS DID|THAT,|AND SHE *DOUBTED*|THEM.",
+   "gap": 0.15,
+   "picture": "a ring with a shrugging pen, gold glow"
+  }
+ ]
+}

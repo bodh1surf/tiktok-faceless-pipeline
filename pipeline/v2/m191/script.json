@@ -1,0 +1,73 @@
+{
+ "id": "m191",
+ "title": "Sixty percent lied within ten minutes",
+ "series": "What People Really Do",
+ "part": 24,
+ "series_tag": "WHAT PEOPLE REALLY DO 24",
+ "hooks": [
+  "Sixty percent lied within ten minutes.",
+  "Strangers lied twice in ten minutes.",
+  "A hidden camera caught people lying.",
+  "Ten minutes, and most people had lied.",
+  "Most people lied in a ten minute chat.",
+  "Two strangers talked. Sixty percent lied.",
+  "The video showed every lie.",
+  "Women lied to be kind.",
+  "People told two or three lies in ten minutes.",
+  "A ten minute chat exposed us."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Sixty percent lied within ten minutes. Comment your most common small lie. #whatpeoplereallydo #psychology #lying #study #fyp",
+ "facts": "Feldman et al. (2002), University of Massachusetts Amherst: 121 pairs of undergraduate strangers (242 students) had a 10-minute conversation recorded by a hidden camera; afterward each watched the video and marked inaccuracies; 60% lied at least once; on average two to three lies each; women lied mostly to make the other person feel good, men to make themselves look better (ScienceDaily only). Sources: https://www.sciencedaily.com/releases/2002/06/020611070813.htm ; https://www.eurekalert.org/news-releases/534347 . US.",
+ "lines": [
+  {
+   "text": "Two strangers sat down for ten minutes.",
+   "caps": "TWO STRANGERS SAT|DOWN FOR TEN|*MINUTES*.",
+   "gap": 0.3,
+   "picture": "frame 0: two strangers on two chairs, cyan YOU talking, a hidden camera in the corner, giant 10:00 clock, ? ring; pop 0.4 s camera, 1.2 s ring"
+  },
+  {
+   "text": "A hidden camera recorded them, and nobody knew.",
+   "caps": "A HIDDEN *CAMERA*|RECORDED THEM,|AND NOBODY KNEW.",
+   "gap": 0.3,
+   "picture": "a hidden camera in a plant"
+  },
+  {
+   "text": "Afterward, each person watched the video and marked every lie.",
+   "caps": "AFTERWARD,|EACH PERSON|WATCHED THE *VIDEO*|AND MARKED EVERY|LIE.",
+   "gap": 0.3,
+   "picture": "a person with a pen watching a screen"
+  },
+  {
+   "text": "Sixty percent had lied at least once.",
+   "caps": "*SIXTY* PERCENT HAD|LIED AT LEAST|ONCE.",
+   "gap": 0.3,
+   "picture": "a bar chart at 60%"
+  },
+  {
+   "text": "On average, they told two or three lies each.",
+   "caps": "ON *AVERAGE*,|THEY TOLD TWO OR|THREE LIES EACH.",
+   "gap": 0.3,
+   "picture": "three small flags beside each person"
+  },
+  {
+   "text": "Ten minutes, and most people had already lied.",
+   "caps": "*TEN* MINUTES,|AND MOST PEOPLE|HAD ALREADY LIED.",
+   "gap": 0.55,
+   "picture": "a clock at 10:00 and a lie meter full",
+   "punch": true
+  },
+  {
+   "text": "Women lied to be kind. Men lied to look better.",
+   "caps": "WOMEN LIED TO BE|*KIND*.|MEN LIED TO LOOK|BETTER.",
+   "gap": 0.15,
+   "picture": "a woman handing a compliment, a man flexing, gold glow"
+  }
+ ]
+}

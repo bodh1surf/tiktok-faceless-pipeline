@@ -59,7 +59,7 @@
   {
    "text": "You see what you're looking for.",
    "caps": "YOU SEE WHAT|YOU'RE *LOOKING*|FOR.",
-   "gap": 0.55,
+   "gap": 0.8,
    "picture": "a spotlight narrows to the ball, gorilla beside it unlit",
    "punch": true
   },

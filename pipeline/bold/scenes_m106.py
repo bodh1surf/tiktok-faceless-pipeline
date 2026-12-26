@@ -2,7 +2,7 @@
 from bkit import *
 from people import *
 from props import *
-TAIL = 1.3; LOOP_AT = 0.0; F = FLOOR
+TAIL = 0.9; LOOP_AT = 0.0; F = FLOOR
 Q = Cue(); init = Q.init; S = Q.S
 BALL = (.95, .55, .15)
 

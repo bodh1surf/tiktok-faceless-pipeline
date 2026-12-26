@@ -1,0 +1,73 @@
+{
+ "id": "m115",
+ "title": "A ranger was struck by lightning seven times",
+ "series": "It Really Happened",
+ "part": 4,
+ "series_tag": "IT REALLY HAPPENED 4",
+ "hooks": [
+  "A ranger was struck by lightning seven times.",
+  "The man the lightning kept finding.",
+  "Roy Sullivan carried a can of water for his hair.",
+  "Struck seven times, he still went fishing.",
+  "Guinness lists him as the most-struck person.",
+  "Lightning lit his hair on fire more than once.",
+  "Seven strikes and a bear after his trout.",
+  "The Human Lightning Rod.",
+  "Lightning hit him in a truck, a yard, and a pond.",
+  "He kept a can of water for the next strike."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "A ranger was struck by lightning seven times. Comment the unluckiest day you've had. #story #itreallyhappened #nature #weird #fyp",
+ "facts": "Roy Sullivan (1912-1983), Shenandoah National Park ranger from 1936; Guinness lists him as the person struck by lightning the most recorded times: seven claimed strikes 1942-1977 (lookout tower, truck, yard, ranger station, patrol, 1976, pond while fishing); after the fourth he carried a can of water in case his hair caught fire; on the seventh he fought off a bear stealing his trout with a branch. Caveat: the superintendent who documented the strikes wasn't present for any. Source: https://en.wikipedia.org/wiki/Roy_Sullivan . Say 'as Guinness lists it'; omit his death. Researcher to confirm.",
+ "lines": [
+  {
+   "text": "A ranger was struck by lightning seven times.",
+   "caps": "A RANGER WAS|STRUCK BY|LIGHTNING *SEVEN*|TIMES.",
+   "gap": 0.3,
+   "picture": "frame 0: a mountain park, a ranger cyan YOU under a giant storm cloud, a counter 7 flashing, ? ring; pop 0.4 s bolt, 1.2 s ring"
+  },
+  {
+   "text": "Roy Sullivan worked as a park ranger in a Virginia national park.",
+   "caps": "ROY SULLIVAN|WORKED AS A PARK|*RANGER* IN A|VIRGINIA NATIONAL|PARK.",
+   "gap": 0.3,
+   "picture": "a ranger hat and a forest trail"
+  },
+  {
+   "text": "The first strike hit him in a fire tower. Another hit his truck on a mountain road.",
+   "caps": "THE FIRST STRIKE|HIT HIM IN A FIRE|*TOWER*.|ANOTHER HIT HIS|TRUCK ON A|MOUNTAIN ROAD.",
+   "gap": 0.3,
+   "picture": "a tower, then a truck, bolts striking each"
+  },
+  {
+   "text": "Once it set his hair on fire in a ranger station. He put it out with a wet towel.",
+   "caps": "ONCE IT SET HIS|*HAIR* ON FIRE IN A|RANGER STATION.|HE PUT IT OUT WITH|A WET TOWEL.",
+   "gap": 0.3,
+   "picture": "a towel smothers a smoking head"
+  },
+  {
+   "text": "After the fourth strike, he carried a can of water, in case his hair caught fire again.",
+   "caps": "AFTER THE FOURTH|STRIKE,|HE CARRIED A CAN|OF *WATER*,|IN CASE HIS HAIR|CAUGHT FIRE AGAIN.",
+   "gap": 0.3,
+   "picture": "a GIANT water can beside him in a truck"
+  },
+  {
+   "text": "Guinness lists him as the most-struck person on record.",
+   "caps": "*GUINNESS* LISTS HIM|AS THE MOST-STRUCK|PERSON ON RECORD.",
+   "gap": 0.3,
+   "picture": "a record book opens, a gold glow on seven bolts"
+  },
+  {
+   "text": "On the seventh, he was fishing. And a bear tried to steal his trout.",
+   "caps": "ON THE SEVENTH,|HE WAS FISHING.|AND A *BEAR* TRIED|TO STEAL HIS|TROUT.",
+   "gap": 0.15,
+   "picture": "a bear and a trout at a pond, the ranger swinging a branch",
+   "punch": true
+  }
+ ]
+}

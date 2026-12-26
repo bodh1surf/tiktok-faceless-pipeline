@@ -1,0 +1,67 @@
+{
+ "id": "m117",
+ "title": "A NASA engineer invented the Super Soaker",
+ "series": "It Really Happened",
+ "part": 5,
+ "series_tag": "IT REALLY HAPPENED 5",
+ "hooks": [
+  "A NASA engineer invented the Super Soaker.",
+  "The Super Soaker started as a heat pump.",
+  "The water gun built by a spacecraft engineer.",
+  "Two hundred million dollars from a water gun.",
+  "Seventy-three million dollars in unpaid royalties.",
+  "A rocket scientist made the best water gun.",
+  "He helped power a Jupiter probe, then invented a toy.",
+  "Lonnie Johnson's water gun.",
+  "The Galileo engineer who made a toy.",
+  "A toy that earned two hundred million in a year."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "A NASA engineer invented the Super Soaker. Comment the best toy you ever had. #story #inventor #itreallyhappened #nasa #fyp",
+ "facts": "Lonnie Johnson, NASA Jet Propulsion Laboratory engineer 1979-1991 (nuclear power source for Galileo, Mariner Mark II); idea came while working on a heat-pump system; first sold in toy stores as the 'Power Drencher' (1990), later Super Soaker via Larami (acquired by Hasbro 1995); about $200 million sales in 1991 alone; cumulative sales near $1 billion by 2013; 2013 arbitration awarded nearly $73 million in unpaid royalties. Source: https://en.wikipedia.org/wiki/Lonnie_Johnson_(inventor) . Keep 1991 sales and 2013 royalty ruling apart in voice. Researcher to confirm.",
+ "lines": [
+  {
+   "text": "A NASA engineer invented the Super Soaker.",
+   "caps": "A NASA ENGINEER|INVENTED THE SUPER|*SOAKER*.",
+   "gap": 0.3,
+   "picture": "frame 0: a lab bench, an engineer cyan YOU holding a giant water gun beside a rocket model, giant $200M, ? ring; pop 0.4 s gun, 1.2 s number"
+  },
+  {
+   "text": "Lonnie Johnson worked on NASA's Galileo mission to Jupiter.",
+   "caps": "LONNIE JOHNSON|WORKED ON NASA'S|GALILEO MISSION TO|*JUPITER*.",
+   "gap": 0.3,
+   "picture": "a spacecraft heads to Jupiter, an engineer waves"
+  },
+  {
+   "text": "He was working on a heat pump system when the idea for a water gun came.",
+   "caps": "HE WAS WORKING ON|A HEAT *PUMP* SYSTEM|WHEN THE IDEA FOR|A WATER GUN CAME.",
+   "gap": 0.3,
+   "picture": "a GIANT pipe and pump, a water jet shoots out"
+  },
+  {
+   "text": "The toy went on sale, and one year of sales reached about two hundred million dollars.",
+   "caps": "THE TOY WENT ON|SALE,|AND ONE YEAR OF|SALES REACHED|ABOUT *TWO* HUNDRED|MILLION DOLLARS.",
+   "gap": 0.3,
+   "picture": "a counter climbs to $200M, kids soaking each other"
+  },
+  {
+   "text": "Years later, an arbitrator awarded him nearly seventy-three million dollars in unpaid royalties.",
+   "caps": "YEARS LATER,|AN *ARBITRATOR*|AWARDED HIM NEARLY|SEVENTY-THREE|MILLION DOLLARS IN|UNPAID ROYALTIES.",
+   "gap": 0.3,
+   "picture": "a gavel, a check for $73M slides across a desk"
+  },
+  {
+   "text": "A spacecraft engineer made the most famous water gun.",
+   "caps": "A SPACECRAFT|ENGINEER MADE THE|MOST FAMOUS *WATER*|GUN.",
+   "gap": 0.15,
+   "picture": "a Super Soaker crowned with a gold glow above a probe",
+   "punch": true
+  }
+ ]
+}

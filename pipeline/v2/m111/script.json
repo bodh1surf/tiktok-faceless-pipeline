@@ -1,0 +1,73 @@
+{
+ "id": "m111",
+ "title": "He fought on for nearly twenty-nine years",
+ "series": "It Really Happened",
+ "part": 2,
+ "series_tag": "IT REALLY HAPPENED 2",
+ "hooks": [
+  "He fought on for nearly twenty-nine years.",
+  "The soldier who wouldn't believe the war was over.",
+  "He surrendered only to his old boss.",
+  "Hiroo Onoda: fifty-one when he finally came out.",
+  "The war ended. He stayed in the jungle.",
+  "He needed an order from his old commander.",
+  "Twenty-nine years in a jungle.",
+  "The last soldier of a war that ended.",
+  "He wouldn't come out until his boss said so.",
+  "Ten thousand days in the jungle."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "He fought on for nearly twenty-nine years after the war ended. Comment what you'd refuse to quit. #story #history #itreallyhappened #loyalty #fyp",
+ "facts": "Hiroo Onoda (1922-2014), Japanese soldier on Lubang island, Philippines. Held out 28 years, 6 months, 8 days (10,416 days) after Japan's 1945 surrender; surrendered 10 March 1974; he refused to surrender until his former commanding officer Major Yoshimi Taniguchi flew to Lubang and formally relieved him of duty; Norio Suzuki found him in Feb 1974; he was 51. Source: https://en.wikipedia.org/wiki/Hiroo_Onoda . Say 'nearly twenty-nine years', not 10,416. Researcher to confirm.",
+ "lines": [
+  {
+   "text": "He fought on for nearly twenty-nine years.",
+   "caps": "HE *FOUGHT* ON FOR|NEARLY TWENTY-NINE|YEARS.",
+   "gap": 0.3,
+   "picture": "frame 0: a dense jungle, a lone soldier cyan YOU with a rifle, a giant counter 28 YEARS climbing, ? ring; pop 0.4 s counter, 1.2 s ring"
+  },
+  {
+   "text": "Hiroo Onoda was a Japanese soldier posted to a small island in the Philippines.",
+   "caps": "HIROO ONODA WAS A|JAPANESE *SOLDIER*|POSTED TO A SMALL|ISLAND IN THE|PHILIPPINES.",
+   "gap": 0.3,
+   "picture": "a jungle island on a map, a soldier salutes"
+  },
+  {
+   "text": "When the war ended, he stayed. He believed it was still on.",
+   "caps": "WHEN THE WAR|ENDED,|HE *STAYED*.|HE BELIEVED IT WAS|STILL ON.",
+   "gap": 0.3,
+   "picture": "a calendar spinning, the soldier holding position in the leaves"
+  },
+  {
+   "text": "Years passed. He kept watching the trails and refusing to come out.",
+   "caps": "YEARS PASSED.|HE KEPT WATCHING|THE *TRAILS* AND|REFUSING TO COME|OUT.",
+   "gap": 0.3,
+   "picture": "jungle trails, a giant clock spinning"
+  },
+  {
+   "text": "In the end, a traveler found him, and he still would not surrender.",
+   "caps": "IN THE END,|A *TRAVELER* FOUND|HIM,|AND HE STILL WOULD|NOT SURRENDER.",
+   "gap": 0.3,
+   "picture": "a young man in the jungle meets the soldier, who shakes his head"
+  },
+  {
+   "text": "He would only stop for his old commander.",
+   "caps": "HE WOULD ONLY STOP|FOR HIS OLD|*COMMANDER*.",
+   "gap": 0.55,
+   "picture": "a plane lands, an older officer steps out",
+   "punch": true
+  },
+  {
+   "text": "The major flew in, relieved him of duty, and he finally stood down. He was fifty-one.",
+   "caps": "THE MAJOR FLEW IN,|RELIEVED HIM OF|DUTY,|AND HE FINALLY|STOOD DOWN.|HE WAS *FIFTY-ONE*.",
+   "gap": 0.15,
+   "picture": "the officer hands him a paper, the soldier lowers his rifle"
+  }
+ ]
+}

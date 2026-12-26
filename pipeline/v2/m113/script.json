@@ -1,0 +1,73 @@
+{
+ "id": "m113",
+ "title": "She waited sixty years to go to space",
+ "series": "It Really Happened",
+ "part": 3,
+ "series_tag": "IT REALLY HAPPENED 3",
+ "hooks": [
+  "She waited sixty years to go to space.",
+  "Wally Funk passed the astronaut tests at twenty-one.",
+  "The woman who trained for space and waited sixty years.",
+  "She flew to space at eighty-two.",
+  "Sixty years of waiting, ten minutes of flight.",
+  "The program was cancelled before her final test.",
+  "She sat in a tank for ten hours and thirty-five minutes.",
+  "Third best score. No flight for sixty years.",
+  "NASA turned her down three times.",
+  "The oldest person to fly to space, at the time."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "She waited sixty years to go to space. Comment what you've waited a long time for. #story #space #itreallyhappened #neverquit #fyp",
+ "facts": "Wally Funk, one of the Mercury 13: volunteered Feb 1961 at 21, youngest of the 13; record 10 h 35 min in a sensory-deprivation tank; third-best overall score; program cancelled before the final test; NASA turned her down three times when it accepted women; flew on Blue Origin New Shepard (NS-16), 20 July 2021, aged 82, 10 min 18 s, oldest person to fly to space at that time. Source: https://en.wikipedia.org/wiki/Wally_Funk . Researcher to confirm (Smithsonian). Say 'sixty years'.",
+ "lines": [
+  {
+   "text": "She waited sixty years to go to space.",
+   "caps": "SHE WAITED *SIXTY*|YEARS TO GO TO|SPACE.",
+   "gap": 0.3,
+   "picture": "frame 0: a young pilot cyan YOU in a flight jacket beside a giant counter 60 YEARS, a rocket in the distance, ? ring; pop 0.4 s counter, 1.2 s ring"
+  },
+  {
+   "text": "At twenty-one, Wally Funk passed the astronaut tests.",
+   "caps": "AT *TWENTY-ONE*,|WALLY FUNK PASSED|THE ASTRONAUT|TESTS.",
+   "gap": 0.3,
+   "picture": "a young woman beside a test rig, a giant 21"
+  },
+  {
+   "text": "She sat in a sensory deprivation tank for ten hours and thirty-five minutes.",
+   "caps": "SHE SAT IN A|SENSORY|DEPRIVATION *TANK*|FOR TEN HOURS AND|THIRTY-FIVE|MINUTES.",
+   "gap": 0.3,
+   "picture": "a dark tank, a timer reaching 10:35"
+  },
+  {
+   "text": "Her score was the third best in the program.",
+   "caps": "HER SCORE WAS THE|*THIRD* BEST IN THE|PROGRAM.",
+   "gap": 0.3,
+   "picture": "a podium with three steps, her figure on the third"
+  },
+  {
+   "text": "But the program was cancelled before the final test. NASA later turned her down three times.",
+   "caps": "BUT THE PROGRAM|WAS *CANCELLED*|BEFORE THE FINAL|TEST.|NASA LATER TURNED|HER DOWN THREE|TIMES.",
+   "gap": 0.3,
+   "picture": "a stamp CANCELLED on a folder, three rejection letters"
+  },
+  {
+   "text": "Sixty years later, at eighty-two, she finally flew.",
+   "caps": "SIXTY YEARS LATER,|AT *EIGHTY-TWO*,|SHE FINALLY FLEW.",
+   "gap": 0.3,
+   "picture": "a rocket launches, a gold glow around an older woman"
+  },
+  {
+   "text": "Sixty years of waiting. Ten minutes of flight.",
+   "caps": "SIXTY YEARS OF|*WAITING*.|TEN MINUTES OF|FLIGHT.",
+   "gap": 0.15,
+   "picture": "a giant clock turns into a tiny ten-minute timer",
+   "punch": true
+  }
+ ]
+}

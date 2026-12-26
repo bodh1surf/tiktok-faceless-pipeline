@@ -44,7 +44,7 @@ def s5(t):
     clock(1600, 480, 130, 6.28 * seg(t, S(5), S(5) + 6), 1, WHITE, 1.0)
 def s6(t):
     shop('BRIDAL'); k, a = Q.pop(t, 6, 'company'); o = eo(seg(t, S(6) + .3, S(6) + 1.2)); stage_glow(1100, F - 300, 600, GOLD, .5 * a)
-    dress(1250, F - 20, 480 * k, 1); person(420, F, 540, 'stand', 'you', to='cheer', u=.8); door(1560, F, 220, 420, 1, WHITE, o, True)
+    dress(1380, F - 20, 480 * k, 1); person(420, F, 540, 'stand', 'you', to='cheer', u=.8); door(1750, F, 200, 400, 1, WHITE, o, True)
 def s7(t):
     office(); k, a = Q.pop(t, 7, 'built'); stage_glow(960, F - 350, 760, GOLD, .6 * a); dress(960, F, 520 * k, 1); sparkles(t, 18, GOLD)
     person(360, F, 520, 'stand', 'you', to='cheer', u=.8)

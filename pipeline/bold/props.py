@@ -1293,3 +1293,113 @@ def basket(x, y, w, a=1.0):
 def penny(x, y, r, a=1.0, sq=1.0):
     if a <= .01 or P.glow: return
     with on_(x, y, 0, r * max(.08, abs(sq)), r) as c: shape_e(0, 0, 1, 1, (.58, .32, .16), a); shape_e(0, 0, .88, .88, (.80, .48, .26), a); path(c, [(0, .50), (0, .20)], (.52, .28, .14), a, .06); path(c, [(0, .26), (-.50, .20, -.40, -.10, -.46, -.18), (-.24, -.14, -.22, -.16, -.20, -.30), (-.10, -.24, -.08, -.40, 0, -.56), (.08, -.40, .10, -.24, .20, -.30), (.22, -.16, .24, -.14, .46, -.18), (.40, -.10, .50, .20, 0, .26)], (.52, .28, .14), a)
+
+# ---- tenth set, 26 Dec 2026: peas, mine, bible, hog, old plane, violin, bags, turtles ----
+def peatube(x, y, l, a=1.0, rot=-.5, puff_=0.0):
+    """long rubber tube, mouth end at (x, y); puff_ 0-1 = a pea on its way out."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, l) as c: path(c, [(0, 0), (1, 0)], (.30, .24, .22), a, .075); path(c, [(0, -.012), (1, -.012)], (.56, .44, .38), a, .022); shape_e(1, 0, .016, .04, (.10, .08, .08), a)
+def pea(x, y, r, a=1.0): circle(x, y, r, (.52, .74, .30), a) if not P.glow else None; circle(x - r * .3, y - r * .3, r * .28, (.80, .94, .60), a) if not P.glow else None
+def peabowl(x, y, w, a=1.0):
+    if a <= .01 or P.glow: return
+    [pea(x + w * dx, y - w * (.40 + dy), w * .07, a) for dx, dy in ((-.3, 0), (-.18, .05), (-.06, .02), (.08, .06), (.2, .03), (.32, 0), (-.1, .12), (.05, .13))]; path(P.c, [(x - w * .48, y - w * .40), (x - w * .40, y - w * .05, x - w * .2, y, x, y), (x + w * .2, y, x + w * .40, y - w * .05, x + w * .48, y - w * .40)], (.62, .44, .30), a)
+def alarmclock(x, y, r, a=1.0, t=0.0, ring_=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, .12 * ring_ * math.sin(t * 40), r) as c: [path(c, [(s * .5, .8), (s * .72, 1.08)], (.60, .44, .20), a, .13) for s in (-1, 1)]; [shape_e(s * .56, -.92, .36, .28, (.90, .72, .30), a) for s in (-1, 1)]; path(c, [(0, -1), (0, -1.24)], (.60, .44, .20), a, .1); shape_e(0, 0, 1, 1, (.86, .66, .26), a); shape_e(0, 0, .82, .82, (.97, .95, .88), a); path(c, [(0, 0), (0, -.56)], INK, a, .08); path(c, [(0, 0), (.34, .22)], INK, a, .1); shape_e(0, 0, .08, .08, RED, a)
+def drill(x, y, w, a=1.0, t=0.0, noted=0.0):
+    """drill coming down through the roof: x centre, y = tip. noted 0-1 = the taped note."""
+    if a <= .01 or P.glow: return
+    c = P.c; top = 300; frect(x - w * .16, top, w * .32, max(1, y - w * .5 - top), 0, (.56, .60, .66), a); [path(c, [(x - w * .16, yy), (x + w * .16, yy - w * .16)], (.38, .42, .48), a, 7) for yy in [top + 60 + (i * 58 + t * 120) % max(60, y - w * .6 - top - 40) for i in range(4)]]; path(c, [(x - w * .30, y - w * .52), (x + w * .30, y - w * .52), (x + w * .24, y - w * .12), (x, y), (x - w * .24, y - w * .12)], (.86, .66, .24), a); [path(c, [(x - w * .26, y - w * (.44 - .14 * i)), (x + w * .24, y - w * (.36 - .14 * i))], (.56, .40, .14), a, 6) for i in range(2)]
+    if noted > 0: frect(x - w * .52, y - w * .98, w * 1.04, w * .40, 3, (.97, .95, .86), a * noted); [ln(x - w * .42, y - w * (.88 - .10 * i), x + w * (.40 - .16 * i), y - w * (.88 - .10 * i), (.74, .20, .18), a * noted, 8) for i in range(3)]; frect(x - w * .58, y - w * .84, w * .14, w * .12, 0, (.34, .54, .80), a * noted); frect(x + w * .44, y - w * .84, w * .14, w * .12, 0, (.34, .54, .80), a * noted)
+def tunacan(x, y, w, a=1.0, fill=1.0):
+    if a <= .01 or P.glow: return
+    c = P.c; frect(x - w / 2, y - w * .36, w, w * .34, 6, (.36, .56, .76), a); shape_e(x, y - w * .03, w / 2, w * .10, (.30, .48, .66), a); shape_e(x, y - w * .36, w / 2, w * .13, (.80, .84, .88), a); shape_e(x, y - w * .35, w * .43, w * .10, (.42, .44, .48), a); shape_e(x, y - w * .35, w * .41 * fill, w * .09 * fill, (.90, .68, .58), a); path(c, [(x - w * .18, y - w * .17), (x - w * .10, y - w * .25, x + w * .04, y - w * .25, x + w * .1, y - w * .17), (x + w * .04, y - w * .09, x - w * .10, y - w * .09, x - w * .18, y - w * .17)], WHITE, a); path(c, [(x + w * .09, y - w * .17), (x + w * .2, y - w * .24), (x + w * .2, y - w * .10)], WHITE, a)
+def spoon(x, y, l, a=1.0, rot=0.0, food=True):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, l) as c: path(c, [(0, 0), (.72, 0)], (.78, .82, .88), a, .055); shape_e(.86, 0, .17, .11, (.78, .82, .88), a); shape_e(.86, -.04, .13, .08, (.90, .68, .58), a if food else 0)
+def capsule(x, y, h, a=1.0, who=None):
+    """rescue capsule standing on y; who(x, y, h) = the head seen in the window."""
+    if a <= .01 or P.glow: return
+    c = P.c; w = h * .30; ln(x, y - h, x, y - h - 700, (.50, .52, .58), a, 7); frect(x - w / 2, y - h * .92, w, h * .88, w * .3, (.92, .93, .95), a); frect(x - w / 2, y - h * .70, w, h * .11, 0, (.22, .36, .70), a); frect(x - w / 2, y - h * .30, w, h * .11, 0, (.86, .26, .24), a); path(c, [(x - w * .46, y - h * .86), (x, y - h * 1.02), (x + w * .46, y - h * .86)], (.60, .64, .70), a); frect(x - w * .34, y - h * .58, w * .68, h * .26, 10, (.16, .18, .22), a)
+    if who:
+        c.save(); rrect(x - w * .34, y - h * .58, w * .68, h * .26, 10); c.clip(); who(x, y + h * .24, h * .80); c.restore()
+    [ln(x - w * .34 + w * .17 * i, y - h * .58, x - w * .34 + w * .17 * i, y - h * .32, (.60, .64, .70), a, 4) for i in range(5)]; [circle(x + s * w * .5, y - h * k, 13, (.20, .20, .24), a) for s in (-1, 1) for k in (.12, .82)]
+def bible(x, y, w, a=1.0, lines=('THOU SHALT', 'NOT'), hide=-1, rot=0.0, col=(.40, .20, .16)):
+    """open old book centred on (x, y); left page plain, right page carries big words; hide = the word that is missing (gap)."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot) as c:
+        h = w * .62; frect(-w * .52, -h * .53, w * 1.04, h * 1.06, 10, col, a); frect(-w * .49, -h * .48, w * .97, h * .96, 6, (.93, .88, .74), a); path(c, [(0, -h * .48), (0, h * .48)], (.62, .54, .42), a, 8); [ln(-w * .43, -h * .36 + h * .11 * i, -w * (.07 + .05 * (i % 3 == 2)), -h * .36 + h * .11 * i, (.56, .50, .42), a * .8, 7) for i in range(7)]
+        n = len(lines); [text(s, w * .245, h * (-.40 + .80 * (i + .5) / n) + w * .035, min(fit(s, w * .40, w * .12), w * .12), RED if s == 'NOT' else INK, a * (0 if i == hide else 1)) for i, s in enumerate(lines)]
+def closedbible(x, y, w, a=1.0, rot=0.0, s='BIBLE'):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot) as c: frect(-w * .40, -w * .54, w * .84, w * 1.08, 8, (.92, .88, .76), a); frect(-w * .46, -w * .56, w * .84, w * 1.08, 10, (.40, .20, .16), a); frect(-w * .46, -w * .56, w * .10, w * 1.08, 8, (.30, .14, .12), a); path(c, [(w * .02, -w * .42), (w * .02, -w * .06)], GOLD, a, w * .05); path(c, [(-w * .10, -w * .30), (w * .14, -w * .30)], GOLD, a, w * .05); text(s, w * .02, w * .26, fit(s, w * .60, w * .2), GOLD, a)
+def press(x, y, w, a=1.0, t=0.0):
+    """wooden hand printing press standing on y."""
+    if a <= .01 or P.glow: return
+    c = P.c; u = .5 + .5 * math.sin(t * 3); wd = (.48, .32, .20); [frect(x + s * w * .42 - w * .05, y - w * 1.0, w * .10, w, 4, wd, a) for s in (-1, 1)]; frect(x - w * .52, y - w * 1.02, w * 1.04, w * .13, 5, (.56, .38, .24), a); frect(x - w * .52, y - w * .36, w * 1.04, w * .11, 5, (.56, .38, .24), a); frect(x - w * .05, y - w * .90, w * .10, w * (.22 + .12 * u), 3, (.60, .62, .66), a); path(c, [(x, y - w * .80), (x + w * .60, y - w * (.86 - .10 * u))], (.70, .50, .32), a, w * .05); circle(x + w * .60, y - w * (.86 - .10 * u), w * .05, (.70, .50, .32), a); frect(x - w * .26, y - w * (.68 - .12 * u), w * .52, w * .10, 3, (.38, .25, .16), a); frect(x - w * .30, y - w * .40, w * .60, w * .05, 2, (.95, .92, .82), a)
+def hog(x, y, w, a=1.0, t=0.0, face=1):
+    """big farm pig standing on y."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, 0, w * face, w) as c:
+        pk = (.92, .62, .60); dk = (.80, .48, .48); [path(c, [(xx, -.18), (xx + .02 * math.sin(t * 5 + i), 0)], (dk, pk)[i % 2], a, .085) for i, xx in enumerate((-.26, -.18, .16, .24))]; shape_e(0, -.34, .42, .24, pk, a); shape_e(.36, -.40, .18, .17, pk, a); shape_e(.52, -.37, .065, .075, dk, a); [shape_e(.53, -.37 + dy, .014, .016, INK, a) for dy in (-.025, .025)]; path(c, [(.26, -.54), (.24, -.66), (.38, -.54)], dk, a); shape_e(.42, -.45, .018, .020, INK, a); path(c, [(-.41, -.40), (-.52, -.44, -.46, -.56, -.52, -.52), (-.58, -.48, -.48, -.42, -.54, -.38)], dk, a, .025); path(c, [(.45, -.28), (.50, -.26, .53, -.28, .55, -.30)], dk, a, .016)
+def shotgun(x, y, w, a=1.0, rot=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w) as c: path(c, [(-.16, .02), (-.46, .12), (-.48, .24), (-.14, .10)], (.50, .32, .20), a); path(c, [(-.18, .02), (.52, .02)], (.30, .32, .38), a, .05); path(c, [(-.02, .05), (.22, .05)], (.50, .32, .20), a, .05)
+def oldplane(x, y, w, a=1.0, t=0.0, face=1, rot=0.0, who=None):
+    """high-wing monoplane from the side, (x, y) = the body centre."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w * face, w) as c:
+        b = (.78, .80, .84); d = (.52, .55, .62); path(c, [(.40, -.10), (.44, .06), (.10, .10), (-.50, .0), (-.50, -.06), (-.05, -.14)], b, a); path(c, [(-.42, -.03), (-.54, -.22), (-.46, -.22), (-.34, -.05)], RED, a); path(c, [(-.36, -.02), (-.54, .02)], d, a, .03); frectc(c, -.02, -.12, .17, .11, .02, (.24, .34, .46), a)
+        if who: who(c)
+        path(c, [(-.12, -.17), (.24, -.17)], (.86, .46, .22), a, .045); [path(c, [(xx, -.16), (xx - .03, .02)], d, a, .012) for xx in (-.02, .18)]; [path(c, [(xx, .06), (xx + .02, .18)], d, a, .018) for xx in (.18, .25)]; shape_e(.23, .20, .055, .055, (.14, .15, .19), a); shape_e(.23, .20, .022, .022, d, a); path(c, [(-.48, .0), (-.49, .07)], d, a, .014); shape_e(.44, -.02, .035, .035, d, a); shape_e(.475, -.02, .010, .17, (.90, .92, .96), a * .45); path(c, [(.475, -.02 - .16 * math.sin(t * 31)), (.475, -.02 + .16 * math.sin(t * 31))], (.42, .28, .18), a, .018)
+def compass(x, y, r, a=1.0, t=0.0, wild=1.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, 0, r) as c:
+        shape_e(0, 0, 1, 1, (.76, .58, .26), a); shape_e(0, 0, .84, .84, (.95, .92, .82), a); [path(c, [(.70 * math.cos(k * math.pi / 4), .70 * math.sin(k * math.pi / 4)), (.80 * math.cos(k * math.pi / 4), .80 * math.sin(k * math.pi / 4))], INK, a, .04) for k in range(8)]
+        q = -.7 + wild * (1.4 * math.sin(t * 3.1) + .5 * math.sin(t * 7)); u, v = math.cos(q), math.sin(q); path(c, [(u * .66, v * .66), (-v * .14, u * .14), (v * .14, -u * .14)], RED, a); path(c, [(-u * .66, -v * .66), (-v * .14, u * .14), (v * .14, -u * .14)], (.28, .32, .42), a); shape_e(0, 0, .08, .08, (.76, .58, .26), a)
+    [text(s, x + dx * r, y + dy * r + r * .10, r * .26, INK, a) for s, dx, dy in (('N', 0, -.56), ('S', 0, .56), ('E', .56, 0), ('W', -.56, 0))]
+def violin(x, y, l, a=1.0, rot=0.0, bow_=None):
+    """violin centred on (x, y), scroll to the right; bow_ = -1..1 bow position, None = no bow."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, l) as c:
+        wd = (.70, .34, .14); path(c, [(.0, 0), (.44, 0)], (.18, .12, .10), a, .045); shape_e(.47, 0, .035, .035, wd, a); [shape_e(.42, s * .035, .012, .02, (.18, .12, .10), a) for s in (-1, 1)]; shape_e(-.32, 0, .17, .17, wd, a); shape_e(-.06, 0, .13, .135, wd, a); frectc(c, -.27, -.095, .17, .19, .02, wd, a); shape_e(-.32, 0, .125, .125, (.82, .46, .20), a * .7); path(c, [(-.42, 0), (.42, 0)], (.92, .90, .84), a, .010); [path(c, [(-.24, s * .075), (-.15, s * .055)], (.16, .10, .08), a, .014) for s in (-1, 1)]; path(c, [(-.24, -.05), (-.24, .05)], (.90, .80, .60), a, .016)
+        if bow_ is not None: path(c, [(-.19 + .03 * bow_, -.46 + .16 * bow_), (-.15 + .03 * bow_, .46 + .16 * bow_)], (.46, .26, .14), a, .018); path(c, [(-.17 + .03 * bow_, -.44 + .16 * bow_), (-.13 + .03 * bow_, .44 + .16 * bow_)], (.95, .94, .88), a, .010)
+def violincase(x, y, w, a=1.0, cash=1.0, t=0.0):
+    if a <= .01 or P.glow: return
+    c = P.c; path(c, [(x - w * .5, y - w * .10), (x - w * .44, y - w * .52), (x + w * .40, y - w * .46), (x + w * .5, y - w * .10)], (.22, .18, .22), a); path(c, [(x - w * .44, y - w * .13), (x - w * .39, y - w * .46), (x + w * .36, y - w * .41), (x + w * .44, y - w * .13)], (.56, .16, .20), a); [note(x + w * (-.26 + .17 * i), y - w * .17 - 6 * (i % 2), w * .17, a * (1 if i / 4 < cash else 0), (-.2, .16, -.08, .22)[i], '1') for i in range(4)]; [circle(x + w * (-.32 + .13 * i), y - w * .13, w * .025, GOLD, a) for i in range(6)]; frect(x - w * .5, y - w * .13, w, w * .13, 8, (.27, .22, .26), a)
+def plasticbag(x, y, w, a=1.0, t=0.0, rot=0.0, full=0.0, s='5p'):
+    """thin supermarket bag hanging, (x, y) = bottom centre."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot + .04 * math.sin(t * 3 + x)) as c:
+        w2 = w / 2; [path(c, [(sx * w2 * .72, -w * .86), (sx * w2 * .74, -w * 1.24, sx * w2 * .16, -w * 1.24, sx * w2 * .18, -w * .86)], (.90, .92, .95), a, w * .07) for sx in (-1, 1)]
+        if full: [shape_e(dx * w, -w * .90, w * .11, w * .13, q, a) for dx, q in ((-.2, (.86, .30, .26)), (.02, (.94, .72, .26)), (.24, (.42, .66, .34)))]
+        path(c, [(-w2, -w * .88), (w2, -w * .88), (w2 * .92, -w * .06), (w2 * .5, 0, -w2 * .5, 0, -w2 * .92, -w * .06)], (.90, .92, .95), a * .94); path(c, [(-w2 * .5, -w * .80), (-w2 * .58, -w * .14)], (.74, .78, .84), a, w * .02); path(c, [(w2 * .6, -w * .78), (w2 * .52, -w * .2)], (.74, .78, .84), a, w * .02); circle(0, -w * .44, w * .25, (.20, .52, .40), a); text(s, 0, -w * .44 + w * .10, w * .26, WHITE, a) if s else None
+def totebag(x, y, w, a=1.0, t=0.0, rot=0.0):
+    """reusable cloth bag, (x, y) = bottom centre."""
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot) as c: path(c, [(-w * .24, -w * .86), (-w * .24, -w * 1.36, w * .24, -w * 1.36, w * .24, -w * .86)], (.62, .46, .30), a, w * .07); [shape_e(dx * w, -w * .90, w * .12, w * .15, q, a) for dx, q in ((-.24, (.42, .66, .34)), (0, (.86, .30, .26)), (.24, (.94, .72, .26)))]; path(c, [(-w * .46, -w * .88), (w * .46, -w * .88), (w * .42, 0), (-w * .42, 0)], (.86, .76, .58), a); heart(0, -w * .44, w * .15, a, (.34, .56, .40))
+def fivepence(x, y, r, a=1.0, sq=1.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, 0, r * max(.08, abs(sq)), r) as c: shape_e(0, 0, 1, 1, (.50, .54, .60), a); shape_e(0, 0, .88, .88, (.82, .85, .90), a)
+    text('5p', x, y + r * .36, r * .95 * max(.3, abs(sq)), (.30, .34, .42), a) if abs(sq) > .5 else None
+def trashpile(x, y, w, a=1.0, k=1.0, t=0.0, h=.45, seed=2):
+    """heap of plastic bottles, bags and cups standing on y; k 0-1 = how much is left."""
+    if a <= .01 or P.glow or k <= .02: return
+    r = random.Random(seed); c = P.c; hh = w * h * k; path(c, [(x - w * .5, y), (x - w * .34, y - hh * .7, x - w * .16, y - hh, x, y - hh), (x + w * .2, y - hh, x + w * .36, y - hh * .6, x + w * .5, y)], (.34, .38, .42), a)
+    its = sorted([(r.random(), r.random(), r.uniform(-1.4, 1.4), r.randrange(5)) for _ in range(34)], key=lambda q: -q[1])
+    for u, v, ro, kd in its:
+        px = x + (u - .5) * w * .92; top = hh * (1 - (abs(u - .5) * 2) ** 2); py = y - v * top - 8; s = w * .075
+        with on_(px, py, ro, s) as q:
+            if kd == 0: frectc(q, -.8, -.28, 1.2, .56, .2, (.56, .80, .92), a); frectc(q, .4, -.14, .3, .28, .05, (.56, .80, .92), a); frectc(q, .7, -.17, .16, .34, .05, (.24, .46, .82), a); frectc(q, -.4, -.28, .4, .56, 0, WHITE, a)
+            elif kd == 1: path(q, [(-.6, .6), (-.7, -.4, -.3, -.7, 0, -.5), (.4, -.8, .8, -.2, .6, .6)], (.92, .93, .95), a)
+            elif kd == 2: path(q, [(-.35, -.6), (.35, -.6), (.25, .6), (-.25, .6)], (.88, .32, .28), a); path(q, [(-.1, -.6), (.1, -1.1)], (.95, .84, .40), a, .1)
+            elif kd == 3: path(q, [(-.6, .6), (-.7, -.4, -.3, -.7, 0, -.5), (.4, -.8, .8, -.2, .6, .6)], (.20, .24, .32), a)
+            else: frectc(q, -.5, -.35, 1.0, .7, .15, (.95, .74, .26), a)
+def babyturtle(x, y, w, a=1.0, t=0.0, face=1):
+    """sea turtle hatchling crawling, seen from the side and above, on y."""
+    if a <= .01 or P.glow: return
+    with on_(x, y - w * .24, .05 * math.sin(t * 6 + x), w * face, w) as c:
+        g = (.40, .46, .42); f = .10 * math.sin(t * 7 + x); path(c, [(.20, .02), (.34, .20 + f), (.24, .26 + f), (.06, .10)], g, a); path(c, [(.16, -.06), (.36, -.24 - f), (.26, -.30 - f), (.02, -.12)], g, a); path(c, [(-.26, .06), (-.42, .18 - f), (-.24, .16)], g, a); path(c, [(-.26, -.06), (-.42, -.18 + f), (-.24, -.14)], g, a); shape_e(.42, 0, .12, .10, g, a); shape_e(.46, -.03, .022, .026, INK, a); shape_e(0, 0, .34, .24, (.26, .32, .30), a); shape_e(0, -.01, .28, .185, (.42, .50, .42), a); [path(c, [(xx, -.17), (xx, .16)], (.26, .32, .30), a, .02) for xx in (-.10, .08)]; path(c, [(-.27, 0), (.27, 0)], (.26, .32, .30), a, .02)
+def binbag(x, y, w, a=1.0, rot=0.0):
+    if a <= .01 or P.glow: return
+    with on_(x, y, rot, w) as c: path(c, [(-.06, -.86), (-.50, -.70, -.56, -.10, -.36, 0), (.36, 0), (.56, -.10, .50, -.70, .06, -.86)], (.20, .24, .32), a); path(c, [(-.06, -.86), (-.20, -1.06), (.20, -1.06), (.06, -.86)], (.20, .24, .32), a); path(c, [(-.10, -.86), (.10, -.86)], RED, a, .05); path(c, [(-.26, -.60), (-.34, -.40, -.32, -.24, -.28, -.16)], (.40, .46, .56), a, .04)

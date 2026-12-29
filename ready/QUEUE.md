@@ -199,5 +199,14 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 236 | m269 | He signed a lease for nine thousand years | Mon 5 Apr 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/236-m269-nine-thousand-year-lease/POST.md` |
 | 237 | m271 | He got sick of price tags, so everything cost the same | Sat 10 Apr 2027 17:00 | two faced - purc (-12 dB) | READY | `ready/237-m271-one-price/POST.md` |
 | 158 | m126 | People rented a pineapple for the evening | Tue 2 Feb 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/158-m126-rented-pineapple/POST.md` |
+| 251 | m279 | The nearest city is a week by boat | Sat 17 Apr 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/251-m279-a-week-by-boat/POST.md` |
+| 256 | m289 | A tiny island rents out its web address | Sun 18 Apr 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/256-m289-dot-tv/POST.md` |
+| 253 | m283 | Scientists left tiny animals outside in space | Mon 19 Apr 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/253-m283-water-bears/POST.md` |
+| 258 | m293 | A civil servant made up a rabbit story | Tue 20 Apr 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/258-m293-the-rabbit-story/POST.md` |
+| 252 | m281 | The nearest humans are sometimes in orbit | Wed 21 Apr 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/252-m281-point-nemo/POST.md` |
+| 259 | m295 | The pricier fake pill worked better | Thu 22 Apr 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/259-m295-the-pricey-pill/POST.md` |
+| 255 | m287 | Cut this tree and it bleeds | Sat 24 Apr 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/255-m287-the-bleeding-tree/POST.md` |
+| 260 | m297 | Walkers had twice as many creative ideas | Sun 25 Apr 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/260-m297-walk-for-ideas/POST.md` |
+| 254 | m285 | Wombats leave behind perfect little cubes | Mon 26 Apr 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/254-m285-wombat-cubes/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128 m130 m132 m134 m136 m138 m140 m142 m144 m146 m148 m150 m152 m154 m156 m158 m160 m162 m164 m166 m168. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

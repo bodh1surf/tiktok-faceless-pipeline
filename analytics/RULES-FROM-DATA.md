@@ -3,7 +3,9 @@
 Owned by **Analytics**. Every role reads this before making, reviewing or scheduling a video.
 Updated every analyser run (every 2 days). Newest run wins. Numbers: `analytics/latest.md`. Steps: `runbooks/analytics.md`.
 
-_Last run: Fri 25 Dec 2026, 23:40 UK. 24 posts judged. Full Studio pull (watch time, 3 s hold, followers) for the 11 newest posts; public counts for the rest._
+_Last run: Tue 29 Dec 2026, 21:10 UK. Chrome offline: public counts only (GitHub bot, last good pull 28 Dec 19:39 UK), nothing new measured. **Blind spot: posts from 25 Dec onward (m13, bt05 and the ~12 since) are not in `tracker.csv`, so nothing about them is measured, and T9 (3 a day, six posts to judge) cannot be decided.** Video Maker: add their Studio ids to the tracker (url column) the next time the PC is on.
+
+The 12 posts from 19-24 Dec still sit at 633-761 views, unchanged 4-10 days on (o08 761, m12 759, bt01 694).
 
 **25 Dec night: reach is solved, conversion is not.** 12 posts since 19 Dec all got 633-761 views (nothing past 761) but followers are **876**, the same as 5 Dec, and Studio shows only **21 profile views in 7 days on 8,500 video views (0.25%)**. 4 new followers from 12 posts. Viewers watch and leave; almost nobody opens the profile.
 - **3 s hold** (share still watching at 0:03): median 33%, range 23-51%. It does NOT move views: o08 at 51% and m10 at 23% both got ~720. So hold is for quality, views are stuck at ~700 for another reason we have not found.

@@ -198,5 +198,6 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 238 | m273 | Broke at forty-seven, he invented instant noodles | Sun 4 Apr 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/238-m273-the-noodle-inventor/POST.md` |
 | 236 | m269 | He signed a lease for nine thousand years | Mon 5 Apr 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/236-m269-nine-thousand-year-lease/POST.md` |
 | 237 | m271 | He got sick of price tags, so everything cost the same | Sat 10 Apr 2027 17:00 | two faced - purc (-12 dB) | READY | `ready/237-m271-one-price/POST.md` |
+| 158 | m126 | People rented a pineapple for the evening | Tue 2 Feb 2027 20:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/158-m126-rented-pineapple/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.

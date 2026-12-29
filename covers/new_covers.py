@@ -128,6 +128,16 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
 (238, "m273-the-noodle-inventor", "m273.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WENT BROKE AT 47", ["NOODLES AT 48"], "STARTED LATE"),
 (239, "m275-the-embarrassing-shirt", "m275.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "DID ANYONE NOTICE?", ["YOUR SHIRT."], "FEWER THAN YOU THINK"),
 (240, "m277-tap-a-song", "m277.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "CAN YOU GUESS THE SONG?", ["TAP TAP TAP."], "THREE IN A HUNDRED DID"),
+(251, "m279-a-week-by-boat", "m279.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HOW FAR IS THE CITY?", ["A WEEK AWAY."], "ABOUT 250 PEOPLE STAY"),
+(252, "m281-point-nemo", "m281.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHO IS CLOSEST TO YOU?", ["IN ORBIT."], "THE LONELIEST SPOT"),
+(253, "m283-water-bears", "m283.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "LEFT OUTSIDE IN SPACE", ["STILL ALIVE."], "IF KEPT IN THE SHADE"),
+(254, "m285-wombat-cubes", "m285.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHY IS IT SQUARE?", ["PERFECT CUBES."], "UP TO A HUNDRED A DAY"),
+(255, "m287-the-bleeding-tree", "m287.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHAT IF YOU CUT IT?", ["IT BLEEDS."], "YES, IT IS A REAL TREE"),
+(256, "m289-dot-tv", "m289.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHAT IS A NAME WORTH?", ["DOT TV."], "TWO LETTERS FOR RENT"),
+(257, "m291-hundred-trillion", "m291.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHAT COULD IT BUY?", ["100 TRILLION."], "ABOUT THIRTY DOLLARS"),
+(258, "m293-the-rabbit-story", "m293.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SEVEN PEOPLE SAID NO", ["THE RABBITS."], "HE WAS IN HIS FIFTIES"),
+(259, "m295-the-pricey-pill", "m295.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SAME PILL, TWO PRICES", ["$2.50 OR 10¢?"], "YOUR BRAIN PICKED ONE"),
+(260, "m297-walk-for-ideas", "m297.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "STUCK ON SOMETHING?", ["GO FOR A WALK."], "TWICE AS MANY IDEAS"),
 ]
 if __name__ == "__main__":
     p = os.path.join(H, "covers_new.json"); json.dump([T.entry2(*v) for v in V], open(p, "w"), indent=1, ensure_ascii=False)

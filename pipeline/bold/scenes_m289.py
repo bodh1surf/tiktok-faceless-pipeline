@@ -10,7 +10,7 @@ def big(s, x, y, w, sz, k, a, col=GOLD): text(s, x, y, fit(s, w, sz) * max(.4, k
 def s0(t):      # the letters on the beach, for rent
     beach(1, .95); dottv(1080, F, 720, 1, t, 1 + .03 * math.sin(t * 5)); st(420, t, 'tuvaluan', 580, 1, 'point'); sign(1570, 580, 330, 'FOR RENT', 1, rot=.04 * math.sin(t * 3)); sparkles(t, 26, GOLD, .8)
 def s1(t):      # small country, lucky letters
-    beach(1, .62); g = Q.u(t, 1, 'dot', .3, .1); [st(x, t, l, 570, 1, 'cheer') for x, l in ((230, 'tuvaluan'), (480, 'tuvaluan2'))]; monitor(1330, 570, 540, 1, '.TV' if g > 0 else 'TUVALU', '', (.72, .58, 1), t); sparkles(t, 26, GOLD, .8)
+    beach(1, .95); table(1330, F, 460, 90); g = Q.u(t, 1, 'dot', .3, .1); [st(x, t, l, 570, 1, 'cheer') for x, l in ((230, 'tuvaluan'), (480, 'tuvaluan2'))]; monitor(1330, F - 90, 440, 1, '.TV' if g > 0 else 'TUVALU', '', (.72, .58, 1), t); sparkles(t, 26, GOLD, .8)
 def s2(t):      # streamers
     livingroom(); g = Q.u(t, 2, 'twitch', .3, .1); streamer(1180, F, 760, 1, t); st(420, t, 'fan', 590, 1, 'cheer'); headphones(0, 0, 1, .001); sparkles(t, 26, GOLD, .8)
 def s3(t):      # signing

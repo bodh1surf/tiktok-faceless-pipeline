@@ -135,7 +135,7 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
 (255, "m287-the-bleeding-tree", "m287.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHAT IF YOU CUT IT?", ["IT BLEEDS."], "YES, IT IS A REAL TREE"),
 (256, "m289-dot-tv", "m289.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHAT IS A NAME WORTH?", ["DOT TV."], "TWO LETTERS FOR RENT"),
 (257, "m291-hundred-trillion", "m291.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "WHAT COULD IT BUY?", ["100 TRILLION."], "ABOUT THIRTY DOLLARS"),
-(258, "m293-the-rabbit-story", "m293.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SEVEN PEOPLE SAID NO", ["THE RABBITS."], "HE WAS IN HIS FIFTIES"),
+(258, "m293-the-rabbit-story", "m293.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "REJECTED SEVEN TIMES", ["THE RABBITS."], "HE WAS IN HIS FIFTIES"),
 (259, "m295-the-pricey-pill", "m295.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SAME PILL, TWO PRICES", ["$2.50 OR 10¢?"], "YOUR BRAIN PICKED ONE"),
 (260, "m297-walk-for-ideas", "m297.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "STUCK ON SOMETHING?", ["GO FOR A WALK."], "TWICE AS MANY IDEAS"),
 ]

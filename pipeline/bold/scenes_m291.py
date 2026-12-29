@@ -22,4 +22,4 @@ def s5(t):      # the queue
 def s6(t):      # your own bill
     kitchen(); g = Q.u(t, 6, 'bad', .3, .1); groceries(1000, F, 320); saletag(1500, 520, 420, '', '$64', 1, .04 * math.sin(t * 3)); person(480, F, 610, 'stand', kind='you', to='cheer', u=.35 + .3 * math.sin(t * 6)); sparkles(t, 26, GOLD, .8)
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
-def cover(F, T): street(); zimnote(560, F - 330, 720, 1, -.03); loaf(760, F, 230); person(190, F, 380, 'stand', look='harare', to='refuse', u=.6, mood=-1)
+def cover(F, T): street(); zimnote(640, F - 340, 640, 1, -.03); loaf(720, F, 230); person(150, F, 480, 'stand', look='harare', to='refuse', u=.6, mood=-1)

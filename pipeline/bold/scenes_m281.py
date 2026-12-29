@@ -35,4 +35,4 @@ def s6(t):      # the pile on the sea floor
 def s7(t):      # you, alone
     sea(1, .35); buoy(1330, F, t, 1.2); boat(620, F + 30, 560, 1, t, lambda x_, y_: person(x_, y_, 500, 'stand', kind='you', to='think', u=.5 + .25 * math.sin(t * 4))); seafront(1, .35); sparkles(t, 26, GOLD, .8)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): sea(1, .55); station(560, F - 330, 560, 1, .3); boat(330, F + 20, 440, 1, 0, lambda x_, y_: person(x_, y_, 330, 'stand', look='fisher', to='cheer', u=.8, mood=1)); seafront(1, .55)
+def cover(F, T): sea(1, .55); station(690, F - 360, 520, 1, .3); boat(250, F + 30, 400, 1, 0, lambda x_, y_: person(x_, y_, 330, 'stand', look='fisher', to='cheer', u=.8, mood=1)); seafront(1, .55)

@@ -27,4 +27,4 @@ def s6(t):      # full sun
 def s7(t):      # you with sun cream, water bear too
     beach(1, .92); g = Q.u(t, 7, 'sunscreen', .35, .1); person(420, F, 610, 'stand', kind='you', to='point', u=.45 + .3 * math.sin(t * 6)); sunscreen(790, F, 330 * max(.5, g), 1, .06 * math.sin(t * 5)); tardigrade(1230, F, 520, 1, t); sparkles(t, 26, GOLD, .8)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]
-def cover(F, T): space(); satpod(640, F - 390, 380, 1, 0); tardigrade(460, F - 20, 640, 1, .3)
+def cover(F, T): space(); satpod(760, F - 400, 330, 1, 0); tardigrade(420, F, 580, 1, .3)

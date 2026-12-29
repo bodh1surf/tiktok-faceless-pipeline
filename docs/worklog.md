@@ -149,3 +149,4 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 ## 2026-12-29 · Researcher: trend sweep
 - `research/trends/2026-12-29.md` (web only, Chrome offline). No new fitting trend; the locked-in "Huss Huss Huss" sound is still live.
 - Change: added test T11 to `analytics/TESTS.md` (make d01 with that sound, pass at 2x median views).
+- T11 dropped the same day: Huss Huss Huss is a chant (vocals) and d01's hook is near stale lock-in hype. Do not build d01.

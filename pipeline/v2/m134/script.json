@@ -1,0 +1,79 @@
+{
+ "id": "m134",
+ "title": "Her notebooks are still too radioactive to touch",
+ "series": "It Really Happened",
+ "part": 52,
+ "series_tag": "IT REALLY HAPPENED 52",
+ "hooks": [
+  "Her notebooks are still too radioactive to touch.",
+  "Marie Curie's papers need a waiver to open.",
+  "Marie Curie's notebooks are kept in lead boxes.",
+  "You must sign a waiver to read her notebooks.",
+  "Her papers will be dangerous for a thousand years.",
+  "The notebooks that still carry radium.",
+  "A scientist whose handwriting is still radioactive.",
+  "You need protective clothing to open her papers.",
+  "A hundred-year-old notebook is still hot.",
+  "Her work is still too dangerous to handle."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "Her notebooks are still too radioactive to touch. Comment what you'd keep for a thousand years. #itreallyhappened #truestory #mariecurie #science #fyp",
+ "facts": "Marie Curie's papers (France): kept in lead-lined boxes and anyone consulting them must wear protective clothing (Wikipedia; Christian Science Monitor); must sign a waiver of liability (Christian Science Monitor only; Researcher: second page); papers from her early years considered too dangerous to handle (Wikipedia only); radium-226 half-life about 1,600 years (Wikipedia 'about 1,600'; CSMonitor 1,601), notebooks expected to remain radioactive for well over a thousand years (Wikipedia). Sources: https://en.wikipedia.org/wiki/Marie_Curie ; https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive . Do not say 1,500 years. France/Poland.",
+ "lines": [
+  {
+   "text": "Her notebooks are still too radioactive to touch.",
+   "caps": "HER NOTEBOOKS ARE|STILL TOO|*RADIOACTIVE* TO|TOUCH.",
+   "gap": 0.3,
+   "picture": "frame 0: a glowing green notebook inside a lead box, a visitor cyan YOU in protective gloves, giant ? ring; pop 0.4 s notebook, 1.2 s ring"
+  },
+  {
+   "text": "Marie Curie's papers are kept in lead-lined boxes in France.",
+   "caps": "MARIE CURIE'S|*PAPERS* ARE KEPT IN|LEAD-LINED BOXES|IN FRANCE.",
+   "gap": 0.3,
+   "picture": "a library vault with lead-lined boxes"
+  },
+  {
+   "text": "Visitors must wear protective clothing to open them.",
+   "caps": "VISITORS MUST WEAR|PROTECTIVE|*CLOTHING* TO OPEN|THEM.",
+   "gap": 0.3,
+   "picture": "a visitor in gloves and a protective suit at a desk"
+  },
+  {
+   "text": "Papers from her early years are considered too dangerous to handle.",
+   "caps": "PAPERS FROM HER|EARLY YEARS ARE|CONSIDERED TOO|*DANGEROUS* TO|HANDLE.",
+   "gap": 0.3,
+   "picture": "a notebook with a radiation warning sticker"
+  },
+  {
+   "text": "They must even sign a waiver first.",
+   "caps": "THEY MUST EVEN|SIGN A *WAIVER*|FIRST.",
+   "gap": 0.3,
+   "picture": "a hand signing a waiver form"
+  },
+  {
+   "text": "Radium has a half-life of about sixteen hundred years.",
+   "caps": "RADIUM HAS A|HALF-LIFE OF ABOUT|*SIXTEEN* HUNDRED|YEARS.",
+   "gap": 0.3,
+   "picture": "a slow clock ticking beside a radium vial, giant 1600"
+  },
+  {
+   "text": "So her notebooks stay dangerous for well over a thousand years.",
+   "caps": "SO HER NOTEBOOKS|STAY DANGEROUS FOR|WELL OVER A|*THOUSAND* YEARS.",
+   "gap": 0.55,
+   "picture": "a long timeline stretching into the distance",
+   "punch": true
+  },
+  {
+   "text": "That is a legacy you cannot wash off.",
+   "caps": "THAT IS A *LEGACY*|YOU CANNOT WASH|OFF.",
+   "gap": 0.15,
+   "picture": "a pair of gloves under the faint green glow, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "m136",
+ "title": "On one island, money was a stone wheel",
+ "series": "The Real Price",
+ "part": 24,
+ "series_tag": "THE REAL PRICE 24",
+ "hooks": [
+  "On one island, money was a stone wheel.",
+  "A stone could change owners without moving.",
+  "The island where money weighed tons.",
+  "Yap's money was a giant stone with a hole.",
+  "A stone at the bottom of the sea still counted.",
+  "The money you could not carry.",
+  "Giant stones as money on a Pacific island.",
+  "How a stone changed hands without moving.",
+  "A stone's price was its story.",
+  "The currency nobody could steal."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "On one island, money was a stone wheel. Comment what you'd use as money instead. #therealprice #yap #money #history #fyp",
+ "facts": "Rai stones of Yap (Pacific): stones quarried mainly in Palau and moved to Yap by canoe or raft (Wikipedia; Smithsonian Re:Collections); some were taller than a person (Wikipedia largest 3.6 m; Smithsonian six feet); ownership depended on the stone's remembered history and stones exchanged hands without being moved (both); a stone that sank in transit was still treated as owned (Wikipedia only; Researcher: second page for that line). Sources: https://en.wikipedia.org/wiki/Rai_stones ; https://apa.si.edu/recollections/rai/ . Do not give weights (they differ). Micronesia.",
+ "lines": [
+  {
+   "text": "On one island, money was a stone wheel.",
+   "caps": "ON ONE ISLAND,|MONEY WAS A *STONE*|WHEEL.",
+   "gap": 0.3,
+   "picture": "frame 0: a giant round stone with a hole next to a cyan YOU traveler, giant ? ring; pop 0.4 s stone, 1.2 s ring"
+  },
+  {
+   "text": "The island is Yap, in the Pacific.",
+   "caps": "THE ISLAND IS *YAP*,|IN THE PACIFIC.",
+   "gap": 0.3,
+   "picture": "a map of the Pacific with a small island marked Yap"
+  },
+  {
+   "text": "The stones were quarried on Palau and carried over by canoe.",
+   "caps": "THE STONES WERE|QUARRIED ON PALAU|AND CARRIED OVER|BY *CANOE*.",
+   "gap": 0.3,
+   "picture": "a canoe carrying a giant stone across the sea"
+  },
+  {
+   "text": "Some were taller than a person.",
+   "caps": "SOME WERE *TALLER*|THAN A PERSON.",
+   "gap": 0.3,
+   "picture": "a stone beside a person for scale"
+  },
+  {
+   "text": "A stone's value depended on the story of its owners, not its size.",
+   "caps": "A STONE'S VALUE|DEPENDED ON THE|*STORY* OF ITS|OWNERS,|NOT ITS SIZE.",
+   "gap": 0.3,
+   "picture": "a stone with speech bubbles of past owners"
+  },
+  {
+   "text": "So a stone could change owners without moving an inch.",
+   "caps": "SO A STONE COULD|CHANGE *OWNERS*|WITHOUT MOVING AN|INCH.",
+   "gap": 0.55,
+   "picture": "two villagers shaking hands beside an unmoved stone",
+   "punch": true
+  },
+  {
+   "text": "One stone that sank on the way was still counted as owned.",
+   "caps": "ONE STONE THAT|*SANK* ON THE WAY|WAS STILL COUNTED|AS OWNED.",
+   "gap": 0.3,
+   "picture": "a stone resting on the sea floor with a tag OWNED"
+  },
+  {
+   "text": "Imagine paying rent in a stone that never moves.",
+   "caps": "IMAGINE PAYING|*RENT* IN A STONE|THAT NEVER MOVES.",
+   "gap": 0.15,
+   "picture": "a cyan YOU pointing at a giant stone as a rent payment, gold glow"
+  }
+ ]
+}

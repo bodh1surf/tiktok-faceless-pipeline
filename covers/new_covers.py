@@ -68,6 +68,7 @@ V = [  # (series number, id, still in covers/stills, crop, label <=26, [hero lin
  (155, "m112-everest-at-73", "m112.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE CLIMBED EVEREST AT", ["73."], "A JAPANESE OFFICE WORKER"),
  (156, "m120-eyes-honesty-box", "m120.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A PICTURE OF EYES", ["NEARLY X3."], "PEOPLE PAID MORE FOR TEA"),
  (157, "m122-laundry-75-years", "m122.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "SHE WASHED LAUNDRY FOR", ["75 YEARS."], "THEN GAVE $150,000 AWAY"),
+ (158, "m126-rented-pineapple", "m126.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "PEOPLE RENTED A PINEAPPLE", ["FOR THE EVENING."], "THEN IT WENT BACK"),
  (141, "m159-paperclip-to-house", "m159.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "ONE RED PAPERCLIP", ["A HOUSE."], "FOURTEEN TRADES LATER"),
  (142, "m161-drank-the-bacteria", "m161.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "A DOCTOR HAD A THEORY", ["HE DRANK IT."], "THEN HE WON A NOBEL PRIZE"),
  (143, "m163-one-man-forest", "m163.jpg", {"fx": .5, "fy": .5, "px": .5, "py": .5, "h": 1.0}, "HE PLANTED IT HIMSELF", ["A FOREST."], "THEN TIGERS MOVED IN"),

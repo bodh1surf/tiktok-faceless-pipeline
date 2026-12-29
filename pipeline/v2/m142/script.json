@@ -1,0 +1,79 @@
+{
+ "id": "m142",
+ "title": "One word changed their memory of a crash",
+ "series": "What People Really Do",
+ "part": 36,
+ "series_tag": "WHAT PEOPLE REALLY DO 36",
+ "hooks": [
+  "One word changed their memory of a crash.",
+  "Smashed made people guess forty miles an hour.",
+  "The same film, a different verb, a different speed.",
+  "A single word made the crash faster.",
+  "Forty versus thirty-four miles an hour.",
+  "Words changed how fast the cars seemed.",
+  "How you ask changes what they remember.",
+  "Hit or smashed? The speed guesses changed.",
+  "One verb, six more miles an hour.",
+  "The crash that changed with a verb."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "One word changed their memory of a crash. Comment which word sounds faster to you. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Loftus and Palmer 1974 (experiment 1): students watched films of car accidents, then were asked how fast the cars were going when they hit / smashed (also contacted, bumped, collided); average estimates: hit 34.0 mph, smashed about 40.5-40.8 mph (Koji: 40.8; Thematic Education: 40.5), contacted 31.8 mph (both); 45 participants (Thematic Education only). Sources: https://www.koji.so/visuals/loftus-palmer-leading-question-speed-estimates ; https://www.themantic-education.com/ibpsych/2019/02/25/key-study-leading-questions-and-the-misinformation-effect-the-car-crash-study-loftus-and-palmer-1974/ ; Loftus & Palmer paper PDF https://bpb-us-e2.wpmucdn.com/faculty.sites.uci.edu/dist/c/571/files/2024/08/LoftusPalmer_ReconstructionAuto_JVLVB1974.pdf . Say 'about forty' for smashed. US.",
+ "lines": [
+  {
+   "text": "One word changed their memory of a crash.",
+   "caps": "ONE *WORD* CHANGED|THEIR MEMORY OF A|CRASH.",
+   "gap": 0.3,
+   "picture": "frame 0: two identical car crash photos with HIT and SMASHED labels, a witness cyan YOU, giant ? ring; pop 0.4 s labels, 1.2 s ring"
+  },
+  {
+   "text": "Researchers showed students short films of car accidents.",
+   "caps": "RESEARCHERS SHOWED|STUDENTS SHORT|*FILMS* OF CAR|ACCIDENTS.",
+   "gap": 0.3,
+   "picture": "students watching a projected crash film"
+  },
+  {
+   "text": "Then they asked how fast the cars were going when they hit.",
+   "caps": "THEN THEY ASKED|HOW FAST THE CARS|WERE GOING WHEN|THEY *HIT*.",
+   "gap": 0.3,
+   "picture": "a question form with the word HIT circled"
+  },
+  {
+   "text": "Another group heard the word smashed instead.",
+   "caps": "ANOTHER GROUP|HEARD THE WORD|*SMASHED* INSTEAD.",
+   "gap": 0.3,
+   "picture": "the same question with SMASHED circled"
+  },
+  {
+   "text": "People who heard hit guessed about thirty-four miles an hour.",
+   "caps": "PEOPLE WHO HEARD|HIT GUESSED ABOUT|*THIRTY-FOUR* MILES|AN HOUR.",
+   "gap": 0.3,
+   "picture": "a speedometer at 34"
+  },
+  {
+   "text": "People who heard smashed guessed about forty.",
+   "caps": "PEOPLE WHO HEARD|SMASHED GUESSED|ABOUT *FORTY*.",
+   "gap": 0.55,
+   "picture": "a speedometer at 40",
+   "punch": true
+  },
+  {
+   "text": "The film was the same. Only one word changed.",
+   "caps": "THE FILM WAS THE|*SAME*.|ONLY ONE WORD|CHANGED.",
+   "gap": 0.3,
+   "picture": "two identical films side by side with one word differing"
+  },
+  {
+   "text": "Be careful how you ask your friends what happened.",
+   "caps": "BE *CAREFUL* HOW YOU|ASK YOUR FRIENDS|WHAT HAPPENED.",
+   "gap": 0.15,
+   "picture": "two friends talking, one question mark glowing, gold glow"
+  }
+ ]
+}

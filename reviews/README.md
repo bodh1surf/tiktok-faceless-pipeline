@@ -338,3 +338,14 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m275 | dffc85e2de71 | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
 | m277 | ff78225c7d0e | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
 | m126 | 4d4b38751724 | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
+| m128 | 8f0990871af6 | DENIED | picture 1: 2.5 s with no prop at 7.5-10 s | stop C top 3 | fix round 1 |
+| m279 | e4f83ae65a40 | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
+| m281 | e5936a48278f | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
+| m283 | 46a1b502d6c2 | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
+| m285 | 5d00d4d88696 | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
+| m287 | 3c3714eddeac | APPROVED | 2 2 1 2 2 = 9 | stop F top 3 | Not verified: sound cues |
+| m289 | e7f5b53f634b | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
+| m293 | 912f4ae1665d | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
+| m295 | fc0c7de68bb4 | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
+| m297 | 0091da21c149 | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
+| m291 | 37d25442b063 | DENIED | unsourced Z$64 and $64 tags | stop B top 3 | fix round 1 |

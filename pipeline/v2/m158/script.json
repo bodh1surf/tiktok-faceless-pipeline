@@ -1,0 +1,79 @@
+{
+ "id": "m158",
+ "title": "A carpenter solved the problem sailors could not",
+ "series": "It Really Happened",
+ "part": 56,
+ "series_tag": "IT REALLY HAPPENED 56",
+ "hooks": [
+  "A carpenter solved the problem sailors could not.",
+  "A clockmaker beat the ocean.",
+  "John Harrison built a clock that could save ships.",
+  "The clock that solved longitude.",
+  "He built a clock the judges did not believe in.",
+  "A prize of twenty thousand pounds for a clock.",
+  "He solved the sea's biggest problem with a clock.",
+  "The carpenter and the longitude prize.",
+  "Judges kept doubting the clock that worked.",
+  "Harrison's fourth clock finally worked."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "A carpenter solved the problem sailors could not. Comment a hobby that could turn into a career. #itreallyhappened #truestory #history #invention #fyp",
+ "facts": "John Harrison (England): carpenter and self-taught clockmaker (Royal Museums Greenwich); Parliament's 1714 Longitude Act offered up to £20,000 for a way to find longitude at sea (both); his fourth timekeeper H4 was tested in 1761 and 1764 voyages, but the Board kept disputing it (both; RMG detail on trials); in 1765 he was granted £10,000 as interim payment with the rest after others could reproduce the design (both); later Parliament paid him more, £8,750 in 1773 when he was about 80 (Wikipedia only). Sources: https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem ; https://en.wikipedia.org/wiki/John_Harrison . Build times differ (H3 17 vs 19 years): not said. England.",
+ "lines": [
+  {
+   "text": "A carpenter solved the problem sailors could not.",
+   "caps": "A *CARPENTER* SOLVED|THE PROBLEM|SAILORS COULD NOT.",
+   "gap": 0.3,
+   "picture": "frame 0: a carpenter cyan YOU at a bench holding a gleaming sea clock beside a stormy ship, giant ? ring; pop 0.4 s clock, 1.2 s ring"
+  },
+  {
+   "text": "Ships at sea could not tell how far east they were.",
+   "caps": "SHIPS AT SEA COULD|NOT TELL HOW FAR|*EAST* THEY WERE.",
+   "gap": 0.3,
+   "picture": "a lost ship on a wide ocean with a ? sign"
+  },
+  {
+   "text": "Parliament offered a prize of up to twenty thousand pounds.",
+   "caps": "PARLIAMENT OFFERED|A PRIZE OF UP TO|*TWENTY* THOUSAND|POUNDS.",
+   "gap": 0.3,
+   "picture": "a prize chest, giant 20,000"
+  },
+  {
+   "text": "John Harrison, a self-taught clockmaker, built a clock for the sea.",
+   "caps": "JOHN HARRISON,|A SELF-TAUGHT|*CLOCKMAKER*,|BUILT A CLOCK FOR|THE SEA.",
+   "gap": 0.3,
+   "picture": "a workshop with a marine clock on the bench"
+  },
+  {
+   "text": "His fourth clock finally beat the ocean, but the judges kept arguing.",
+   "caps": "HIS FOURTH CLOCK|FINALLY BEAT THE|OCEAN,|BUT THE *JUDGES*|KEPT ARGUING.",
+   "gap": 0.3,
+   "picture": "judges with arms crossed beside a ticking clock"
+  },
+  {
+   "text": "He was paid ten thousand pounds first, with the rest held back.",
+   "caps": "HE WAS PAID *TEN*|THOUSAND POUNDS|FIRST,|WITH THE REST HELD|BACK.",
+   "gap": 0.55,
+   "picture": "half a prize chest handed over, giant 10,000",
+   "punch": true
+  },
+  {
+   "text": "Years later, Parliament paid him more.",
+   "caps": "YEARS LATER,|*PARLIAMENT* PAID|HIM MORE.",
+   "gap": 0.3,
+   "picture": "Parliament building and a bag of coins"
+  },
+  {
+   "text": "Some geniuses have to wait for their paychecks.",
+   "caps": "SOME GENIUSES HAVE|TO WAIT FOR THEIR|*PAYCHECKS*.",
+   "gap": 0.15,
+   "picture": "a clockmaker looking at a calendar, gold glow"
+  }
+ ]
+}

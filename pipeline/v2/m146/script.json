@@ -1,0 +1,79 @@
+{
+ "id": "m146",
+ "title": "Light bulbs were made to burn out sooner",
+ "series": "The Real Price",
+ "part": 25,
+ "series_tag": "THE REAL PRICE 25",
+ "hooks": [
+  "Light bulbs were made to burn out sooner.",
+  "A secret group shortened your light bulbs.",
+  "The cartel that limited bulbs to a thousand hours.",
+  "Bulbs once lasted twenty-five hundred hours.",
+  "A fine for a light bulb that lasted too long.",
+  "The Phoebus cartel killed the long-lasting bulb.",
+  "Light bulb companies fined each other for lasting bulbs.",
+  "The bulb conspiracy.",
+  "Why your light bulb dies on schedule.",
+  "They tested bulbs to make them die."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "two faced (purc)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "Light bulbs were made to burn out sooner. Comment the oldest bulb you've ever had. #therealprice #lightbulb #money #history #fyp",
+ "facts": "Phoebus cartel: big bulb makers (Osram, Philips, Compagnie des Lampes and General Electric through partners) formed in Geneva in the mid-1920s (Wikipedia 1925; IEEE Spectrum Dec 1924: no date said) and set bulb life at 1,000 hours, down from up to 2,500 (both); factories sent samples to a central testing lab in Switzerland (IEEE; Wikipedia: fines were set by how far lifetimes exceeded the limit); makers were fined for bulbs that lasted longer than the standard (both). Sources: https://en.wikipedia.org/wiki/Phoebus_cartel ; https://spectrum.ieee.org/the-great-lightbulb-conspiracy . Say 'up to twenty-five hundred'. Switzerland/Europe.",
+ "lines": [
+  {
+   "text": "Light bulbs were made to burn out sooner.",
+   "caps": "LIGHT BULBS WERE|MADE TO *BURN* OUT|SOONER.",
+   "gap": 0.3,
+   "picture": "frame 0: a flickering bulb with a short fuse and a giant 1000 h label, a shopper cyan YOU, ? ring; pop 0.4 s bulb, 1.2 s ring"
+  },
+  {
+   "text": "Early bulbs could last up to twenty-five hundred hours.",
+   "caps": "EARLY BULBS COULD|LAST UP TO|*TWENTY-FIVE*|HUNDRED HOURS.",
+   "gap": 0.3,
+   "picture": "a glowing bulb with a long timeline, giant 2500"
+  },
+  {
+   "text": "Then the biggest bulb companies formed a secret group.",
+   "caps": "THEN THE BIGGEST|BULB COMPANIES|FORMED A *SECRET*|GROUP.",
+   "gap": 0.3,
+   "picture": "men in suits shaking hands in a dim room"
+  },
+  {
+   "text": "They agreed to limit bulb life to one thousand hours.",
+   "caps": "THEY AGREED TO|LIMIT BULB LIFE TO|ONE *THOUSAND*|HOURS.",
+   "gap": 0.3,
+   "picture": "a bulb timeline cut at 1000 hours"
+  },
+  {
+   "text": "Factories sent samples to a lab to be tested.",
+   "caps": "FACTORIES SENT|*SAMPLES* TO A LAB|TO BE TESTED.",
+   "gap": 0.3,
+   "picture": "a lab bench with bulbs being timed"
+  },
+  {
+   "text": "Bulbs that lasted too long earned the maker a fine.",
+   "caps": "BULBS THAT LASTED|TOO LONG EARNED|THE MAKER A *FINE*.",
+   "gap": 0.55,
+   "picture": "a stamp FINE on a long-lasting bulb",
+   "punch": true
+  },
+  {
+   "text": "So you had to buy replacements more often.",
+   "caps": "SO YOU HAD TO BUY|*REPLACEMENTS* MORE|OFTEN.",
+   "gap": 0.3,
+   "picture": "a shopper buying bulb after bulb"
+  },
+  {
+   "text": "Next time a bulb dies, blame the cartel.",
+   "caps": "NEXT TIME A BULB|DIES,|BLAME THE *CARTEL*.",
+   "gap": 0.15,
+   "picture": "a cyan YOU holding a dead bulb and pointing, gold glow"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "m162",
+ "title": "They said no to a huge favor first",
+ "series": "What People Really Do",
+ "part": 39,
+ "series_tag": "WHAT PEOPLE REALLY DO 39",
+ "hooks": [
+  "They said no to a huge favor first.",
+  "Fifty percent said yes after saying no.",
+  "Seventeen percent versus fifty percent.",
+  "Refusing a big ask made a smaller one easier.",
+  "A zoo trip and a volunteer job.",
+  "The door in the face study.",
+  "They refused, then agreed to less.",
+  "Ask for too much first, and you get more.",
+  "Why they said yes to the zoo trip.",
+  "A big ask made the small one easy."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "two faced (purc)",
+ "caption": "They said no to a huge favor first. Comment the biggest favor anyone has asked you. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Cialdini et al. 1975 door-in-the-face: people asked to volunteer as counselors for juvenile delinquents mostly refused; when then asked for a much smaller favor (chaperoning a zoo trip), 50% agreed, versus about 17% (83% refused) when asked for the zoo trip alone (Wikipedia; Harvard PON). Sources: https://en.wikipedia.org/wiki/Door-in-the-face_technique ; https://www.pon.harvard.edu/daily/dispute-resolution/the-door-in-the-face-technique-will-it-backfire-nb/ . Say 'volunteer counselor'. US.",
+ "lines": [
+  {
+   "text": "They said no to a huge favor first.",
+   "caps": "THEY SAID NO TO A|*HUGE* FAVOR FIRST.",
+   "gap": 0.3,
+   "picture": "frame 0: a person cyan YOU waving no at a huge task sign, giant ? ring; pop 0.4 s sign, 1.2 s ring"
+  },
+  {
+   "text": "Researchers asked people to become volunteer counselors.",
+   "caps": "RESEARCHERS ASKED|PEOPLE TO BECOME|VOLUNTEER|*COUNSELORS*.",
+   "gap": 0.3,
+   "picture": "a researcher asking a person with a clipboard"
+  },
+  {
+   "text": "Almost everyone refused.",
+   "caps": "ALMOST EVERYONE|*REFUSED*.",
+   "gap": 0.3,
+   "picture": "people shaking their heads and walking away"
+  },
+  {
+   "text": "Then they asked for something smaller, a single trip to the zoo.",
+   "caps": "THEN THEY ASKED|FOR SOMETHING|SMALLER,|A SINGLE TRIP TO|THE *ZOO*.",
+   "gap": 0.3,
+   "picture": "a zoo gate with a small ask card"
+  },
+  {
+   "text": "Without the big request first, only seventeen percent agreed to the zoo trip.",
+   "caps": "WITHOUT THE BIG|REQUEST FIRST,|ONLY *SEVENTEEN*|PERCENT AGREED TO|THE ZOO TRIP.",
+   "gap": 0.3,
+   "picture": "a short bar, giant 17%"
+  },
+  {
+   "text": "After refusing the big one, fifty percent said yes.",
+   "caps": "AFTER REFUSING THE|BIG ONE,|*FIFTY* PERCENT SAID|YES.",
+   "gap": 0.55,
+   "picture": "a tall bar, giant 50%",
+   "punch": true
+  },
+  {
+   "text": "The second request felt like a fair compromise.",
+   "caps": "THE SECOND REQUEST|FELT LIKE A FAIR|*COMPROMISE*.",
+   "gap": 0.3,
+   "picture": "two hands meeting in the middle"
+  },
+  {
+   "text": "Now you know why they start high.",
+   "caps": "NOW YOU KNOW WHY|THEY *START* HIGH.",
+   "gap": 0.15,
+   "picture": "a cyan YOU holding a price tag high then lower, gold glow"
+  }
+ ]
+}

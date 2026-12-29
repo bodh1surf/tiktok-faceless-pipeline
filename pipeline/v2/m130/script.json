@@ -1,0 +1,79 @@
+{
+ "id": "m130",
+ "title": "A film star patented a secret radio trick",
+ "series": "It Really Happened",
+ "part": 51,
+ "series_tag": "IT REALLY HAPPENED 51",
+ "hooks": [
+  "A film star patented a secret radio trick.",
+  "An actress invented the idea behind modern wireless.",
+  "Hedy Lamarr built a radio that hops.",
+  "A movie star beat the jammers.",
+  "The actress with a patent.",
+  "She designed a radio signal nobody could jam.",
+  "A player piano inspired her radio idea.",
+  "The Navy ignored a movie star's patent.",
+  "A Hollywood star and a composer built a secret radio.",
+  "Hedy Lamarr was more than a face."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "A film star patented a secret radio trick. Comment the most surprising job someone you know had. #itreallyhappened #truestory #hedylamarr #inventor #fyp",
+ "facts": "Hedy Lamarr and composer George Antheil patented a frequency-hopping 'secret communication system' (US patent 2,292,387; Wikipedia: granted 11 Aug 1942; MIT Lemelson: filed June 1941): transmitter and receiver changed frequencies together using slotted paper rolls like player-piano rolls so the signal could not easily be jammed (both); the US Navy did not adopt it at first (MIT), similar technology first appeared in 1962 (Wikipedia); similar ideas are related to Wi-Fi and Bluetooth (Wikipedia only: 'related principles', Researcher: second page for this line). Sources: https://en.wikipedia.org/wiki/Hedy_Lamarr ; https://lemelson.mit.edu/resources/hedy-lamarr . Do not give patent year or torpedoes/submarines (sources differ). Austria/US.",
+ "lines": [
+  {
+   "text": "A film star patented a secret radio trick.",
+   "caps": "A FILM STAR|*PATENTED* A SECRET|RADIO TRICK.",
+   "gap": 0.3,
+   "picture": "frame 0: a glamorous actress cyan YOU at a desk of radio parts holding a patent paper, giant ? ring; pop 0.4 s patent, 1.2 s ring"
+  },
+  {
+   "text": "Hedy Lamarr was a famous actress.",
+   "caps": "HEDY LAMARR WAS A|FAMOUS *ACTRESS*.",
+   "gap": 0.3,
+   "picture": "a movie poster and a spotlight on a woman in a gown"
+  },
+  {
+   "text": "With composer George Antheil, she designed a radio that hopped between frequencies.",
+   "caps": "WITH COMPOSER|GEORGE ANTHEIL,|SHE DESIGNED A|RADIO THAT HOPPED|BETWEEN|*FREQUENCIES*.",
+   "gap": 0.3,
+   "picture": "a radio dial jumping between channels, notes flying"
+  },
+  {
+   "text": "That way, an enemy could not easily jam the signal.",
+   "caps": "THAT WAY,|AN ENEMY COULD NOT|EASILY *JAM* THE|SIGNAL.",
+   "gap": 0.3,
+   "picture": "a blocked jammer symbol failing against a bouncing signal"
+  },
+  {
+   "text": "Their idea came from player piano rolls.",
+   "caps": "THEIR IDEA CAME|FROM PLAYER *PIANO*|ROLLS.",
+   "gap": 0.3,
+   "picture": "a player piano with a paper roll"
+  },
+  {
+   "text": "The Navy did not use it at first.",
+   "caps": "THE *NAVY* DID NOT|USE IT AT FIRST.",
+   "gap": 0.55,
+   "picture": "a naval officer shaking his head at a patent paper",
+   "punch": true
+  },
+  {
+   "text": "Similar ideas are inside Wi-Fi and Bluetooth today.",
+   "caps": "SIMILAR IDEAS ARE|INSIDE *WI-FI* AND|BLUETOOTH TODAY.",
+   "gap": 0.3,
+   "picture": "a phone with Wi-Fi and Bluetooth symbols glowing"
+  },
+  {
+   "text": "Not bad for a day job in movies.",
+   "caps": "NOT BAD FOR A DAY|JOB IN *MOVIES*.",
+   "gap": 0.15,
+   "picture": "a film reel and a radio circuit side by side, gold glow"
+  }
+ ]
+}

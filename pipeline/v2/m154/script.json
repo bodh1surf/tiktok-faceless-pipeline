@@ -1,0 +1,73 @@
+{
+ "id": "m154",
+ "title": "First a small favor, then a giant yes",
+ "series": "What People Really Do",
+ "part": 38,
+ "series_tag": "WHAT PEOPLE REALLY DO 38",
+ "hooks": [
+  "First a small favor, then a giant yes.",
+  "Seventeen percent said yes. Seventy-six percent said it after a small ask.",
+  "A tiny sign made them agree to a huge one.",
+  "Ask small first, and they say yes to big.",
+  "The sign that homeowners agreed to.",
+  "Seventy-six percent agreed to the giant sign.",
+  "Why a small yes makes a big yes easy.",
+  "A small sign changed three in four answers.",
+  "The foot in the door study.",
+  "A tiny favor tripled the yes."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "caption": "First a small favor, then a giant yes. Comment the smallest favor you ever regretted. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Freedman and Fraser 1966 foot-in-the-door: homeowners were asked to put a big 'Drive Carefully' sign on their lawn; 16.7% (about 17%) agreed when asked cold (control) (Gwern copy of the paper); 76% of those who had first been asked to display a small 'Be a Safe Driver' sign agreed (Wikipedia 76%; paper table 76.0% for that condition; the other conditions were about 47%). Sources: https://en.wikipedia.org/wiki/Foot-in-the-door_technique ; https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf . Say 'that group'. US.",
+ "lines": [
+  {
+   "text": "First a small favor, then a giant yes.",
+   "caps": "FIRST A SMALL|*FAVOR*,|THEN A GIANT YES.",
+   "gap": 0.3,
+   "picture": "frame 0: a homeowner cyan YOU at the door with a tiny sign and a giant sign in the yard, giant ? ring; pop 0.4 s signs, 1.2 s ring"
+  },
+  {
+   "text": "Researchers visited homes and asked owners to put up a huge sign.",
+   "caps": "RESEARCHERS|VISITED HOMES AND|ASKED OWNERS TO|PUT UP A HUGE|*SIGN*.",
+   "gap": 0.3,
+   "picture": "a giant roadside sign in a small front yard"
+  },
+  {
+   "text": "Only seventeen percent agreed when they were asked cold.",
+   "caps": "ONLY *SEVENTEEN*|PERCENT AGREED|WHEN THEY WERE|ASKED COLD.",
+   "gap": 0.3,
+   "picture": "a bar chart with a short bar, giant 17%"
+  },
+  {
+   "text": "Another group had first been asked to display a small safe driver sign.",
+   "caps": "ANOTHER GROUP HAD|FIRST BEEN ASKED|TO DISPLAY A *SMALL*|SAFE DRIVER SIGN.",
+   "gap": 0.3,
+   "picture": "a tiny safe-driver sign on a window"
+  },
+  {
+   "text": "Later, seventy-six percent of that group agreed to the giant sign.",
+   "caps": "LATER, *SEVENTY-SIX*|PERCENT OF THAT|GROUP AGREED TO|THE GIANT SIGN.",
+   "gap": 0.55,
+   "picture": "the same bar chart with a tall bar, giant 76%",
+   "punch": true
+  },
+  {
+   "text": "A tiny yes made a huge yes feel natural.",
+   "caps": "A TINY YES MADE A|HUGE YES FEEL|*NATURAL*.",
+   "gap": 0.3,
+   "picture": "a hand nodding with a small sign becoming huge"
+  },
+  {
+   "text": "So watch out for the tiny favor.",
+   "caps": "SO *WATCH* OUT FOR|THE TINY FAVOR.",
+   "gap": 0.15,
+   "picture": "a cyan YOU squinting at a tiny favor request, gold glow"
+  }
+ ]
+}

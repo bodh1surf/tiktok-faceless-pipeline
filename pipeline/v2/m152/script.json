@@ -1,0 +1,81 @@
+{
+ "id": "m152",
+ "title": "He painted jungles and never left France",
+ "series": "It Really Happened",
+ "part": 55,
+ "series_tag": "IT REALLY HAPPENED 55",
+ "hooks": [
+  "He painted jungles and never left France.",
+  "A customs officer painted jungles he never saw.",
+  "Henri Rousseau painted jungles from a Paris garden.",
+  "He never saw a jungle but painted them.",
+  "A taxman became a jungle painter.",
+  "He studied plants in a Paris garden.",
+  "A self-taught painter and a customs officer.",
+  "His jungles came from a museum and a garden.",
+  "The jungle painter who never left France.",
+  "A tollbooth worker became a famous painter."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Can You Hear The Music (Ludwig Göransson)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "He painted jungles and never left France. Comment where your imagination takes you. #itreallyhappened #truestory #art #henrirousseau #fyp",
+ "facts": "Henri Rousseau (France): worked as a customs officer in Paris (Wikipedia; Tate); self-taught, took up painting full-time after retiring (Tate; Wikipedia: retired at 49 in 1893 to paint); never left France or saw a jungle (both); drew on children's books, the Paris botanical gardens and taxidermy displays (Wikipedia only; Researcher: second page); first UK showing in 80 years at Tate (Tate). Sources: https://en.wikipedia.org/wiki/Henri_Rousseau ; https://www.tate.org.uk/whats-on/tate-modern/henri-rousseau-jungles-paris . Death left out. France.",
+ "lines": [
+  {
+   "text": "He painted jungles and never left France.",
+   "caps": "HE PAINTED *JUNGLES*|AND NEVER LEFT|FRANCE.",
+   "gap": 0.3,
+   "picture": "frame 0: a lush painted jungle with a customs officer cyan YOU holding a brush, giant ? ring; pop 0.4 s brush, 1.2 s ring"
+  },
+  {
+   "text": "Henri Rousseau worked as a customs officer in Paris.",
+   "caps": "HENRI ROUSSEAU|WORKED AS A|*CUSTOMS* OFFICER IN|PARIS.",
+   "gap": 0.3,
+   "picture": "a toll gate and a uniformed officer in Paris"
+  },
+  {
+   "text": "He taught himself to paint.",
+   "caps": "HE *TAUGHT* HIMSELF|TO PAINT.",
+   "gap": 0.3,
+   "picture": "a man at an easel with a book on painting"
+  },
+  {
+   "text": "He took up painting full-time after he retired.",
+   "caps": "HE TOOK UP|PAINTING FULL-TIME|AFTER HE *RETIRED*.",
+   "gap": 0.3,
+   "picture": "a retired officer hanging up his uniform and picking up a brush"
+  },
+  {
+   "text": "He never saw a real jungle.",
+   "caps": "HE *NEVER* SAW A|REAL JUNGLE.",
+   "gap": 0.3,
+   "picture": "a thought bubble of a jungle over a Paris street"
+  },
+  {
+   "text": "So he studied plants at a botanical garden and animals at museums.",
+   "caps": "SO HE STUDIED|PLANTS AT A|*BOTANICAL* GARDEN|AND ANIMALS AT|MUSEUMS.",
+   "gap": 0.55,
+   "picture": "a garden greenhouse and a stuffed lion in a museum",
+   "punch": true
+  },
+  {
+   "text": "Today his jungle paintings fill museum exhibitions.",
+   "caps": "TODAY HIS JUNGLE|PAINTINGS FILL|*MUSEUM*|EXHIBITIONS.",
+   "gap": 0.3,
+   "picture": "his paintings framed in a gallery"
+  },
+  {
+   "text": "You do not need to see it to imagine it.",
+   "caps": "YOU DO NOT NEED TO|SEE IT TO *IMAGINE*|IT.",
+   "gap": 0.15,
+   "picture": "a cyan YOU painting a jungle with eyes closed, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

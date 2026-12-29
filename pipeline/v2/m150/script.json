@@ -1,0 +1,73 @@
+{
+ "id": "m150",
+ "title": "He started his big business at sixty-five",
+ "series": "Started Late",
+ "part": 19,
+ "series_tag": "STARTED LATE 19",
+ "hooks": [
+  "He started his big business at sixty-five.",
+  "Colonel Sanders was a failure for decades.",
+  "Harland Sanders worked a dozen jobs and failed.",
+  "A tire salesman became a chicken legend.",
+  "Sixty-five and just getting started.",
+  "He was sixty-five when franchising began.",
+  "The Colonel's late start.",
+  "A lawyer, a railroad worker, then a legend.",
+  "The Colonel failed his way to fame.",
+  "Harland Sanders began franchising at sixty-five."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Can You Hear The Music (Ludwig Göransson)",
+ "caption": "He started his big business at sixty-five. Comment what you'd start at sixty-five. #startedlate #colonelsanders #business #inspiration #fyp",
+ "facts": "Harland Sanders (US): many failed or short-lived jobs including railroad work, a law practice and tire sales (History.com; Wikipedia); he was 65 when he began signing franchisees and incorporated Kentucky Fried Chicken (History.com 65; Wikipedia: 65 after selling his restaurant); first franchise was Pete Harman's restaurant in Salt Lake City, Utah, in 1952 (both); more than 600 locations when he sold (Wikipedia only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/Harland_Sanders ; https://www.history.com/articles/8-facts-real-colonel-sanders-kfc . US.",
+ "lines": [
+  {
+   "text": "He started his big business at sixty-five.",
+   "caps": "HE STARTED HIS BIG|BUSINESS AT|*SIXTY-FIVE*.",
+   "gap": 0.3,
+   "picture": "frame 0: an older man cyan YOU in a white suit holding a bucket, giant 65, ? ring; pop 0.4 s bucket, 1.2 s ring"
+  },
+  {
+   "text": "Harland Sanders had worked many jobs and lost most of them.",
+   "caps": "HARLAND SANDERS|HAD WORKED MANY|*JOBS* AND LOST MOST|OF THEM.",
+   "gap": 0.3,
+   "picture": "a wall of job badges with red X marks"
+  },
+  {
+   "text": "He had been a railroad worker, a lawyer, and a tire salesman.",
+   "caps": "HE HAD BEEN A|*RAILROAD* WORKER,|A LAWYER,|AND A TIRE|SALESMAN.",
+   "gap": 0.3,
+   "picture": "a railroad cap, a gavel and a tire"
+  },
+  {
+   "text": "Then he sold his restaurant and hit the road to sell his recipe.",
+   "caps": "THEN HE SOLD HIS|RESTAURANT AND HIT|THE ROAD TO SELL|HIS *RECIPE*.",
+   "gap": 0.3,
+   "picture": "a car on a road with a recipe card in the window"
+  },
+  {
+   "text": "His first franchise opened in Salt Lake City.",
+   "caps": "HIS FIRST|*FRANCHISE* OPENED|IN SALT LAKE CITY.",
+   "gap": 0.55,
+   "picture": "a small restaurant sign in Salt Lake City",
+   "punch": true
+  },
+  {
+   "text": "Within years, there were hundreds of restaurants.",
+   "caps": "WITHIN YEARS,|THERE WERE|*HUNDREDS* OF|RESTAURANTS.",
+   "gap": 0.3,
+   "picture": "a map filling with restaurant dots"
+  },
+  {
+   "text": "What are you still waiting to start?",
+   "caps": "WHAT ARE YOU STILL|*WAITING* TO START?",
+   "gap": 0.15,
+   "picture": "a cyan YOU at a starting line, gold glow"
+  }
+ ]
+}

@@ -10,7 +10,7 @@ def big(s, x, y, w, sz, k, a, col=GOLD): text(s, x, y, fit(s, w, sz) * max(.4, k
 def s0(t):      # giant note, one loaf
     street(); zimnote(1070, 440, 860, 1, .02 * math.sin(t * 3)); loaf(1070, F, 210); st(330, t, 'harare', 590, 1, 'refuse', -1); sparkles(t, 26, GOLD, .8)
 def s1(t):      # doubling
-    street(); n = min(6, int(7 * seg(t, S(1), S(2)))); loaf(1000, F, 330); k = 1 + .12 * (1 - (7 * seg(t, S(1), S(2))) % 1); sign(1430, 520, 500 * k, 'Z$' + str(2 ** n), 1, rot=.03 * math.sin(t * 5)); st(380, t, 'harare2', 590, 1, 'refuse', -1); sparkles(t, 26, GOLD, .8)
+    street(); n = min(6, int(7 * seg(t, S(1), S(2)))); loaf(1000, F, 330); k = 1 + .12 * (1 - (7 * seg(t, S(1), S(2))) % 1); sign(1430, 520, (330 + 38 * n) * k, 'X2', 1, rot=.03 * math.sin(t * 5)); st(380, t, 'harare2', 590, 1, 'refuse', -1); sparkles(t, 26, GOLD, .8)
 def s2(t):      # printing
     factory(); press(860, F, 500, 1, t); g = seg(t, S(2), S(3)); i = int(2.99 * g); zimnote(1490, 520, 420 + 70 * i, 1, .03 * math.sin(t * 5), ('1 MILLION', '1 BILLION', '1 TRILLION')[i]); st(370, t, 'harare3', 590, 1, 'push', 0, .5 + .3 * math.sin(t * 8)); sparkles(t, 26, GOLD, .8)
 def s3(t):      # all the zeros
@@ -20,6 +20,6 @@ def s4(t):      # worth thirty
 def s5(t):      # the queue
     queue_bank(); [person(1240 - 235 * i + 8 * math.sin(t * 3 + i), F, 560 - 10 * (i % 2), 'stand', look=l, to='think' if i % 2 else 'refuse', u=.3 + .2 * math.sin(t * 5 + i * 2), mood=-1) for i, l in enumerate(('harare', 'harare2', 'harare3', 'planthand', 'ernestine'))]; g = eb(Q.u(t, 5, 'bread', .3, .1)); loaf(1640, 640, 230 * max(.02, g)) if g > 0 else None; sparkles(t, 26, GOLD, .8)
 def s6(t):      # your own bill
-    kitchen(); g = Q.u(t, 6, 'bad', .3, .1); groceries(1000, F, 320); saletag(1500, 520, 420, '', '$64', 1, .04 * math.sin(t * 3)); person(480, F, 610, 'stand', kind='you', to='cheer', u=.35 + .3 * math.sin(t * 6)); sparkles(t, 26, GOLD, .8)
+    kitchen(); g = Q.u(t, 6, 'bad', .3, .1); groceries(1000, F, 320); saletag(1500, 520, 420, '', '?', 1, .04 * math.sin(t * 3)); person(480, F, 610, 'stand', kind='you', to='cheer', u=.35 + .3 * math.sin(t * 6)); sparkles(t, 26, GOLD, .8)
 SCENES = [s0, s1, s2, s3, s4, s5, s6]
 def cover(F, T): street(); zimnote(640, F - 340, 640, 1, -.03); loaf(720, F, 230); person(150, F, 480, 'stand', look='harare', to='refuse', u=.6, mood=-1)

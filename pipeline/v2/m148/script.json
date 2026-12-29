@@ -1,0 +1,79 @@
+{
+ "id": "m148",
+ "title": "Half the people did not notice a swap",
+ "series": "What People Really Do",
+ "part": 37,
+ "series_tag": "WHAT PEOPLE REALLY DO 37",
+ "hooks": [
+  "Half the people did not notice a swap.",
+  "A stranger was swapped and nobody blinked.",
+  "They gave directions to a different person.",
+  "A door passed and the person changed.",
+  "About half missed the swap.",
+  "The door trick that fooled pedestrians.",
+  "Pedestrians did not notice they talked to someone new.",
+  "The swap that went unnoticed.",
+  "Change blindness fooled half the people.",
+  "You are missing things right now."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "Half the people did not notice a swap. Comment what you missed today. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Simons and Levin 1998 (Cornell campus): an experimenter asked pedestrians for directions; while a door was carried between them, he was swapped for a different person who continued the conversation; only 7 of 15 pedestrians noticed (Gwern copy of the paper); nearly 50 percent failed to notice (APA Monitor). Sources: https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1998-simons.pdf ; https://www.apa.org/monitor/oct06/eyes . Say 'about half'. US.",
+ "lines": [
+  {
+   "text": "Half the people did not notice a swap.",
+   "caps": "*HALF* THE PEOPLE|DID NOT NOTICE A|SWAP.",
+   "gap": 0.3,
+   "picture": "frame 0: a stranger on a street with a door passing and a different person behind it, a pedestrian cyan YOU, giant 50%, ? ring; pop 0.4 s door, 1.2 s ring"
+  },
+  {
+   "text": "Researchers on a college campus asked pedestrians for directions.",
+   "caps": "RESEARCHERS ON A|COLLEGE CAMPUS|ASKED PEDESTRIANS|FOR *DIRECTIONS*.",
+   "gap": 0.3,
+   "picture": "a researcher with a map talking to a pedestrian"
+  },
+  {
+   "text": "While they talked, two workers carried a door between them.",
+   "caps": "WHILE THEY TALKED,|TWO WORKERS|CARRIED A *DOOR*|BETWEEN THEM.",
+   "gap": 0.3,
+   "picture": "workers carrying a big door between two people"
+  },
+  {
+   "text": "Behind the door, the person asking directions swapped with someone else.",
+   "caps": "BEHIND THE DOOR,|THE PERSON ASKING|DIRECTIONS *SWAPPED*|WITH SOMEONE ELSE.",
+   "gap": 0.3,
+   "picture": "two researchers quietly swapping places behind the door"
+  },
+  {
+   "text": "Then the new person simply carried on the conversation.",
+   "caps": "THEN THE NEW|PERSON SIMPLY|*CARRIED* ON THE|CONVERSATION.",
+   "gap": 0.3,
+   "picture": "the new researcher continuing to talk, the pedestrian unaware"
+  },
+  {
+   "text": "About half of them never noticed.",
+   "caps": "ABOUT HALF OF THEM|NEVER *NOTICED*.",
+   "gap": 0.55,
+   "picture": "a crowd half highlighted with question marks",
+   "punch": true
+  },
+  {
+   "text": "We notice far less than we think we do.",
+   "caps": "WE *NOTICE* FAR LESS|THAN WE THINK WE|DO.",
+   "gap": 0.3,
+   "picture": "a magnifying glass over a blank scene"
+  },
+  {
+   "text": "Look around. What have you missed?",
+   "caps": "LOOK AROUND.|WHAT HAVE YOU|*MISSED*?",
+   "gap": 0.15,
+   "picture": "a cyan YOU peeking around a corner, gold glow"
+  }
+ ]
+}

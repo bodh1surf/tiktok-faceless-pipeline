@@ -1,0 +1,75 @@
+{
+ "id": "m140",
+ "title": "A student brought a bear to college",
+ "series": "It Really Happened",
+ "part": 53,
+ "series_tag": "IT REALLY HAPPENED 53",
+ "hooks": [
+  "A student brought a bear to college.",
+  "Lord Byron got a bear because of a dog rule.",
+  "Byron defied the college with a bear.",
+  "The college banned dogs, so he bought a bear.",
+  "A bear applied for a college fellowship.",
+  "Byron's loophole was a bear.",
+  "The rule did not say anything about bears.",
+  "He wrote that the bear was his new friend.",
+  "A poet with a pet bear.",
+  "Always read the fine print, said the bear."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "two faced (purc)",
+ "caption": "A student brought a bear to college. Comment your favorite loophole. #itreallyhappened #truestory #lordbyron #funny #fyp",
+ "facts": "Lord Byron at Trinity College, Cambridge: dogs were banned (Wikipedia; Far Out), so he kept a tame bear; the rules did not mention bears (Wikipedia only; Researcher: second page); he wrote to Elizabeth Pigot in a letter of 26 October 1807 that he had 'a new friend, the finest in the world, a tame bear', and when asked what he would do with it, that it should sit for a fellowship (Far Out; Trinity College page). Sources: https://en.wikipedia.org/wiki/Lord_Byron ; https://faroutmagazine.co.uk/lord-byron-and-his-pet-bear/ ; https://www.trin.cam.ac.uk/about/historical-overview/trinity-in-literature/ . England.",
+ "lines": [
+  {
+   "text": "A student brought a bear to college.",
+   "caps": "A STUDENT BROUGHT|A *BEAR* TO COLLEGE.",
+   "gap": 0.3,
+   "picture": "frame 0: a student cyan YOU in a gown leading a tame bear across a college courtyard, giant ? ring; pop 0.4 s bear, 1.2 s ring"
+  },
+  {
+   "text": "Lord Byron was told dogs were not allowed at Trinity College.",
+   "caps": "LORD BYRON WAS|TOLD *DOGS* WERE NOT|ALLOWED AT TRINITY|COLLEGE.",
+   "gap": 0.3,
+   "picture": "a NO DOGS sign on a college gate"
+  },
+  {
+   "text": "So he bought a tame bear instead.",
+   "caps": "SO HE BOUGHT A|*TAME* BEAR INSTEAD.",
+   "gap": 0.3,
+   "picture": "a bear on a leash next to a young poet"
+  },
+  {
+   "text": "He wrote that it was the finest friend in the world.",
+   "caps": "HE WROTE THAT IT|WAS THE FINEST|*FRIEND* IN THE|WORLD.",
+   "gap": 0.3,
+   "picture": "a letter in a quill hand with a bear drawing"
+  },
+  {
+   "text": "Asked what he would do with it, he said it should sit for a fellowship.",
+   "caps": "ASKED WHAT HE|WOULD DO WITH IT,|HE SAID IT SHOULD|SIT FOR A|*FELLOWSHIP*.",
+   "gap": 0.3,
+   "picture": "a bear in a gown at an exam desk"
+  },
+  {
+   "text": "The college rules did not mention bears.",
+   "caps": "THE COLLEGE *RULES*|DID NOT MENTION|BEARS.",
+   "gap": 0.55,
+   "picture": "a rulebook with dogs crossed out and no bears listed",
+   "punch": true
+  },
+  {
+   "text": "Always check the fine print.",
+   "caps": "ALWAYS CHECK THE|FINE *PRINT*.",
+   "gap": 0.15,
+   "picture": "a magnifying glass over tiny rules, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

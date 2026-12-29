@@ -1,0 +1,79 @@
+{
+ "id": "m160",
+ "title": "He started his word list at twenty-six",
+ "series": "Started Late",
+ "part": 20,
+ "series_tag": "STARTED LATE 20",
+ "hooks": [
+  "He started his word list at twenty-six.",
+  "A doctor wrote the book of synonyms.",
+  "Roget started a notebook and finished a thesaurus.",
+  "His thesaurus came out in his seventies.",
+  "Peter Roget kept a notebook of words for decades.",
+  "The doctor behind the thesaurus.",
+  "A synonym book that took half a century.",
+  "Twenty-six to seventy-two.",
+  "The thesaurus was a doctor's side project.",
+  "He published his thesaurus in his seventies."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Solas (Jamie Duffy)",
+ "caption": "He started his word list at twenty-six. Comment your favorite word. #startedlate #thesaurus #writing #inspiration #fyp",
+ "facts": "Peter Mark Roget (England): began a notebook of words classified by meaning in 1805 at age 26 (Merriam-Webster; Hektoen International; Wikipedia 1805); worked on it for decades and after retiring from medicine finished it (all three, retirement dates differ: 1840 Wikipedia, 1848 Merriam-Webster, about age 60 Hektoen: not said); first edition published 1852 when he was about 72-73 (all, calculated from 1779 birth: say 'in his seventies'); 28 printings/editions in his lifetime (all three). Sources: https://en.wikipedia.org/wiki/Peter_Mark_Roget ; https://www.merriam-webster.com/words-at-play/rogets-thesaurus ; https://hekint.org/2020/09/29/roget-and-his-thesaurus/ . Death left out. England.",
+ "lines": [
+  {
+   "text": "He started his word list at twenty-six.",
+   "caps": "HE STARTED HIS|WORD LIST AT|*TWENTY-SIX*.",
+   "gap": 0.3,
+   "picture": "frame 0: a young doctor cyan YOU with a notebook of words and a stethoscope, giant 26, ? ring; pop 0.4 s notebook, 1.2 s ring"
+  },
+  {
+   "text": "Peter Roget was a doctor, not a writer.",
+   "caps": "PETER ROGET WAS A|*DOCTOR*,|NOT A WRITER.",
+   "gap": 0.3,
+   "picture": "a doctor in a coat holding a book"
+  },
+  {
+   "text": "He kept a small notebook of words sorted by meaning.",
+   "caps": "HE KEPT A SMALL|*NOTEBOOK* OF WORDS|SORTED BY MEANING.",
+   "gap": 0.3,
+   "picture": "a notebook with columns of synonyms"
+  },
+  {
+   "text": "Then he kept adding to it for decades.",
+   "caps": "THEN HE KEPT|ADDING TO IT FOR|*DECADES*.",
+   "gap": 0.3,
+   "picture": "pages piling up, calendar flipping"
+  },
+  {
+   "text": "After he retired from medicine, he finished the book.",
+   "caps": "AFTER HE *RETIRED*|FROM MEDICINE,|HE FINISHED THE|BOOK.",
+   "gap": 0.3,
+   "picture": "an older man closing his medical bag and opening a manuscript"
+  },
+  {
+   "text": "His thesaurus was published when he was in his seventies.",
+   "caps": "HIS THESAURUS WAS|PUBLISHED WHEN HE|WAS IN HIS|*SEVENTIES*.",
+   "gap": 0.55,
+   "picture": "a printed Thesaurus cover, giant 70s",
+   "punch": true
+  },
+  {
+   "text": "It went through twenty-eight printings in his lifetime.",
+   "caps": "IT WENT THROUGH|*TWENTY-EIGHT*|PRINTINGS IN HIS|LIFETIME.",
+   "gap": 0.3,
+   "picture": "a tall stack of thesaurus printings, giant 28"
+  },
+  {
+   "text": "Maybe your side project is a masterpiece in waiting.",
+   "caps": "MAYBE YOUR SIDE|PROJECT IS A|*MASTERPIECE* IN|WAITING.",
+   "gap": 0.15,
+   "picture": "a cyan YOU holding a notebook that glows, gold glow"
+  }
+ ]
+}

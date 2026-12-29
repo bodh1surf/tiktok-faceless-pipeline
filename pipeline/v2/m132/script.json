@@ -1,0 +1,79 @@
+{
+ "id": "m132",
+ "title": "Every student got the same personality profile",
+ "series": "What People Really Do",
+ "part": 35,
+ "series_tag": "WHAT PEOPLE REALLY DO 35",
+ "hooks": [
+  "Every student got the same personality profile.",
+  "Thirty-nine students rated the same fake profile.",
+  "They rated a fake personality test four point three.",
+  "A copied horoscope fooled thirty-nine students.",
+  "A psychologist gave everyone the same profile.",
+  "Why horoscopes feel like they know you.",
+  "The profile that fit everyone.",
+  "Students called a generic profile accurate.",
+  "He told them it was written just for them.",
+  "Four point three out of five for a copy."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "Every student got the same personality profile. Comment your sign, then be honest about how much it fits. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Forer experiment: psychologist Bertram Forer gave 39 students the same personality description while telling each it was individualized; students rated it as accurate on average 4.3 out of 5 (Wikipedia Barnum effect: 4.30; Ness Labs: 4.3, 13 statements, 39 students); the text was taken from a newsstand astrology book (Wikipedia only; Researcher: second page for that line). Sources: https://en.wikipedia.org/wiki/Barnum_effect ; https://nesslabs.com/barnum-effect . Year differs (1948/1949): not said. US.",
+ "lines": [
+  {
+   "text": "Every student got the same personality profile.",
+   "caps": "EVERY STUDENT GOT|THE SAME|PERSONALITY|*PROFILE*.",
+   "gap": 0.3,
+   "picture": "frame 0: thirty-nine identical papers each marked 'just for you', a student cyan YOU holding one, giant ? ring; pop 0.4 s papers, 1.2 s ring"
+  },
+  {
+   "text": "In a classic experiment, psychologist Bertram Forer tested thirty-nine students.",
+   "caps": "IN A CLASSIC|EXPERIMENT,|PSYCHOLOGIST|BERTRAM *FORER*|TESTED THIRTY-NINE|STUDENTS.",
+   "gap": 0.3,
+   "picture": "a psychologist with a clipboard facing a classroom"
+  },
+  {
+   "text": "He told each one that the profile was written just for them.",
+   "caps": "HE TOLD EACH ONE|THAT THE PROFILE|WAS *WRITTEN* JUST|FOR THEM.",
+   "gap": 0.3,
+   "picture": "a paper stamped JUST FOR YOU handed to a student"
+  },
+  {
+   "text": "In fact, every student received the same list of statements.",
+   "caps": "IN FACT,|EVERY STUDENT|RECEIVED THE *SAME*|LIST OF|STATEMENTS.",
+   "gap": 0.3,
+   "picture": "identical copies stacked in a pile"
+  },
+  {
+   "text": "He had copied it from a newsstand astrology book.",
+   "caps": "HE HAD COPIED IT|FROM A NEWSSTAND|*ASTROLOGY* BOOK.",
+   "gap": 0.3,
+   "picture": "a newsstand with an astrology book"
+  },
+  {
+   "text": "They rated it four point three out of five for accuracy.",
+   "caps": "THEY RATED IT FOUR|POINT THREE OUT OF|FIVE FOR *ACCURACY*.",
+   "gap": 0.55,
+   "picture": "a rating card showing 4.3 stars out of 5",
+   "punch": true
+  },
+  {
+   "text": "That is why vague horoscopes feel so personal.",
+   "caps": "THAT IS WHY VAGUE|*HOROSCOPES* FEEL SO|PERSONAL.",
+   "gap": 0.3,
+   "picture": "a horoscope wheel with a person nodding"
+  },
+  {
+   "text": "Does your horoscope still sound like you?",
+   "caps": "DOES YOUR|HOROSCOPE STILL|*SOUND* LIKE YOU?",
+   "gap": 0.15,
+   "picture": "a cyan YOU squinting at a horoscope, gold glow"
+  }
+ ]
+}

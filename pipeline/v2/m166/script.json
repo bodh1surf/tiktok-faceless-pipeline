@@ -1,0 +1,79 @@
+{
+ "id": "m166",
+ "title": "They chose the longer pain on purpose",
+ "series": "What People Really Do",
+ "part": 40,
+ "series_tag": "WHAT PEOPLE REALLY DO 40",
+ "hooks": [
+  "They chose the longer pain on purpose.",
+  "Thirty more seconds of cold made it feel better.",
+  "People chose ninety seconds over sixty.",
+  "Extra pain, chosen on purpose.",
+  "The cold water test showed how memory works.",
+  "A slightly warmer ending changed their choice.",
+  "We remember how things end.",
+  "Cold water, and a better ending.",
+  "Most picked to repeat the longer pain.",
+  "The ending beats the length."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "They chose the longer pain on purpose. Comment how you end your day. #whatpeoplereallydo #psychology #facts #fyp",
+ "facts": "Kahneman et al. 1993 cold-hand study: volunteers put a hand in painfully cold water (14 °C) for 60 seconds in one trial, and for 90 seconds in another where the last 30 seconds warmed slightly to about 15 °C; most chose to repeat the longer trial (Wikipedia Peak-end rule: 'more willing to repeat the second trial'; Mind Hacks: nearly 70%; PMC article confirms durations and choice, no percentage). Sources: https://en.wikipedia.org/wiki/Peak_end_rule ; https://mindhacks.com/2013/05/28/why-you-might-prefer-more-pain/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2970645 . Say 'most'. Israel/US.",
+ "lines": [
+  {
+   "text": "They chose the longer pain on purpose.",
+   "caps": "THEY CHOSE THE|*LONGER* PAIN ON|PURPOSE.",
+   "gap": 0.3,
+   "picture": "frame 0: two stopwatches 60 and 90 beside a bucket of ice water, a volunteer cyan YOU with a hand in it, giant ? ring; pop 0.4 s stopwatches, 1.2 s ring"
+  },
+  {
+   "text": "In a study, volunteers put a hand in painfully cold water.",
+   "caps": "IN A STUDY,|*VOLUNTEERS* PUT A|HAND IN PAINFULLY|COLD WATER.",
+   "gap": 0.3,
+   "picture": "a hand in an icy bucket, a researcher timing it"
+  },
+  {
+   "text": "In one trial, it stayed cold for sixty seconds.",
+   "caps": "IN ONE TRIAL,|IT STAYED COLD FOR|*SIXTY* SECONDS.",
+   "gap": 0.3,
+   "picture": "a stopwatch at 60"
+  },
+  {
+   "text": "In the other, they kept it in for ninety seconds.",
+   "caps": "IN THE OTHER,|THEY KEPT IT IN|FOR *NINETY*|SECONDS.",
+   "gap": 0.3,
+   "picture": "a stopwatch at 90"
+  },
+  {
+   "text": "But for those extra thirty seconds, the water warmed up slightly.",
+   "caps": "BUT FOR THOSE|EXTRA THIRTY|SECONDS,|THE WATER *WARMED*|UP SLIGHTLY.",
+   "gap": 0.3,
+   "picture": "a thermometer rising a tiny bit near the end"
+  },
+  {
+   "text": "Most chose to repeat the longer trial.",
+   "caps": "MOST CHOSE TO|*REPEAT* THE LONGER|TRIAL.",
+   "gap": 0.55,
+   "picture": "a crowd choosing the 90-second option",
+   "punch": true
+  },
+  {
+   "text": "We remember how things end, not how long they last.",
+   "caps": "WE *REMEMBER* HOW|THINGS END,|NOT HOW LONG THEY|LAST.",
+   "gap": 0.3,
+   "picture": "a timeline with a bright ending marker"
+  },
+  {
+   "text": "End your day on something nice.",
+   "caps": "END YOUR DAY ON|SOMETHING *NICE*.",
+   "gap": 0.15,
+   "picture": "a cyan YOU holding a warm cup at sunset, gold glow"
+  }
+ ]
+}

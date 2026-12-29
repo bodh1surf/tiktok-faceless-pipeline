@@ -1,0 +1,73 @@
+{
+ "id": "m144",
+ "title": "An astronomer wore a nose made of brass",
+ "series": "It Really Happened",
+ "part": 54,
+ "series_tag": "IT REALLY HAPPENED 54",
+ "hooks": [
+  "An astronomer wore a nose made of brass.",
+  "Tycho Brahe lost his nose in a sword duel.",
+  "The man with the golden nose mapped the stars.",
+  "A duel at twenty cost him his nose.",
+  "Tycho Brahe's nose was brass.",
+  "He lost his nose to a cousin's sword.",
+  "A famous astronomer with a metal nose.",
+  "The astronomer with a fake nose.",
+  "He fixed his nose with brass.",
+  "A nose of brass and a mind for stars."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "snowfall (Øneheart & reidenshi)",
+ "caption": "An astronomer wore a nose made of brass. Comment what you'd replace with metal. #itreallyhappened #truestory #astronomy #history #fyp",
+ "facts": "Tycho Brahe (Danish astronomer): lost part of his nose in a sword duel (Wikipedia: 29 Dec 1566, aged 20, with his third cousin Manderup Parsberg; NASA page: duel), wore a replacement of brass (Wikipedia: a 2012 analysis found brass; NASA: gold-plated brass, nicknamed the man with the golden nose); built the Uraniborg observatory on the island of Hven (Wikipedia only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/Tyge_Brahe ; https://pwg.gsfc.nasa.gov/stargaze/Itycho.htm . Death left out. Denmark.",
+ "lines": [
+  {
+   "text": "An astronomer wore a nose made of brass.",
+   "caps": "AN ASTRONOMER WORE|A NOSE MADE OF|*BRASS*.",
+   "gap": 0.3,
+   "picture": "frame 0: a bearded astronomer in a ruff with a shiny brass nose, a stargazer cyan YOU beside him, giant ? ring; pop 0.4 s nose, 1.2 s ring"
+  },
+  {
+   "text": "Tycho Brahe lost part of his nose in a sword duel.",
+   "caps": "TYCHO BRAHE LOST|PART OF HIS NOSE|IN A SWORD *DUEL*.",
+   "gap": 0.3,
+   "picture": "two nobles dueling by candlelight"
+  },
+  {
+   "text": "He was only twenty, and his opponent was a cousin.",
+   "caps": "HE WAS ONLY|TWENTY,|AND HIS OPPONENT|WAS A *COUSIN*.",
+   "gap": 0.3,
+   "picture": "two young nobles in a hall with swords"
+  },
+  {
+   "text": "So he had a replacement made of brass.",
+   "caps": "SO HE HAD A|*REPLACEMENT* MADE|OF BRASS.",
+   "gap": 0.3,
+   "picture": "a craftsman fitting a brass nose"
+  },
+  {
+   "text": "People called him the man with the golden nose.",
+   "caps": "PEOPLE CALLED HIM|THE MAN WITH THE|*GOLDEN* NOSE.",
+   "gap": 0.55,
+   "picture": "a portrait of Tycho with a gleaming nose",
+   "punch": true
+  },
+  {
+   "text": "He went on to build an observatory on an island.",
+   "caps": "HE WENT ON TO|BUILD AN|*OBSERVATORY* ON AN|ISLAND.",
+   "gap": 0.3,
+   "picture": "an observatory on a small island with stars"
+  },
+  {
+   "text": "Not every genius has a face for a textbook.",
+   "caps": "NOT EVERY GENIUS|HAS A FACE FOR A|*TEXTBOOK*.",
+   "gap": 0.15,
+   "picture": "a textbook portrait with the shiny nose, gold glow"
+  }
+ ]
+}

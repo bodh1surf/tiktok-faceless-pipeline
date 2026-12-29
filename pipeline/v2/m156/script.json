@@ -1,0 +1,73 @@
+{
+ "id": "m156",
+ "title": "England once taxed daylight",
+ "series": "The Real Price",
+ "part": 26,
+ "series_tag": "THE REAL PRICE 26",
+ "hooks": [
+  "England once taxed daylight.",
+  "The more windows you had, the more you paid.",
+  "A tax on windows lasted over a hundred and fifty years.",
+  "England charged you for every window.",
+  "Daylight once had a price tag.",
+  "The window tax.",
+  "A government tax on your windows.",
+  "Doctors helped end the window tax.",
+  "You paid for the sunlight in your house.",
+  "The tax that counted windows."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "where am i supposed to go? (ridgeclub)",
+ "caption": "England once taxed daylight. Comment what you'd get taxed for if they tried this today. #therealprice #history #money #england #fyp",
+ "facts": "Window tax (England and Wales): introduced 1696 under William III, charged by the number of windows (Wikipedia; National Archives 'banded by the number of windows'); repealed 1851 (both), so it lasted more than 150 years (calculated); the National Archives page says it ended after doctors argued the lack of light harmed health (National Archives only; Researcher: second page). Sources: https://en.wikipedia.org/wiki/Window_tax ; https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/ . Do not say windows were bricked up for the tax, or that 'daylight robbery' came from it (Wikipedia says unproven). England.",
+ "lines": [
+  {
+   "text": "England once taxed daylight.",
+   "caps": "ENGLAND ONCE TAXED|*DAYLIGHT*.",
+   "gap": 0.3,
+   "picture": "frame 0: a tall house with a tax collector's stamp on every window, an owner cyan YOU, giant ? ring; pop 0.4 s stamp, 1.2 s ring"
+  },
+  {
+   "text": "The more windows your house had, the more you paid.",
+   "caps": "THE MORE *WINDOWS*|YOUR HOUSE HAD,|THE MORE YOU PAID.",
+   "gap": 0.3,
+   "picture": "a house with a counter above each window rising in price"
+  },
+  {
+   "text": "The tax was banded by how many windows a house had.",
+   "caps": "THE TAX WAS *BANDED*|BY HOW MANY|WINDOWS A HOUSE|HAD.",
+   "gap": 0.3,
+   "picture": "a price table with rows by window count"
+  },
+  {
+   "text": "It lasted for more than a hundred and fifty years.",
+   "caps": "IT LASTED FOR MORE|THAN A *HUNDRED* AND|FIFTY YEARS.",
+   "gap": 0.3,
+   "picture": "a calendar flipping, giant 150+"
+  },
+  {
+   "text": "It was finally repealed after doctors argued darkness hurt people's health.",
+   "caps": "IT WAS FINALLY|REPEALED AFTER|*DOCTORS* ARGUED|DARKNESS HURT|PEOPLE'S HEALTH.",
+   "gap": 0.55,
+   "picture": "doctors pointing at dark rooms",
+   "punch": true
+  },
+  {
+   "text": "So the sunlight in your home once had a price tag.",
+   "caps": "SO THE *SUNLIGHT* IN|YOUR HOME ONCE HAD|A PRICE TAG.",
+   "gap": 0.3,
+   "picture": "a sunbeam with a price tag"
+  },
+  {
+   "text": "Your landlord charges extra for the view anyway.",
+   "caps": "YOUR *LANDLORD*|CHARGES EXTRA FOR|THE VIEW ANYWAY.",
+   "gap": 0.15,
+   "picture": "a cyan YOU with a landlord pointing at a window view, gold glow"
+  }
+ ]
+}

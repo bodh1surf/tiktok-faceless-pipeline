@@ -1,0 +1,79 @@
+{
+ "id": "m138",
+ "title": "He lost his job at forty-four",
+ "series": "Started Late",
+ "part": 18,
+ "series_tag": "STARTED LATE 18",
+ "hooks": [
+  "He lost his job at forty-four.",
+  "An oil executive became a famous novelist.",
+  "Raymond Chandler started writing after he was fired.",
+  "He was fired at forty-four, then wrote crime novels.",
+  "His first novel came at about fifty.",
+  "A fired oil executive invented a detective.",
+  "The oil company fired him, then he wrote.",
+  "Forty-four, unemployed, and about to be famous.",
+  "He turned a layoff into a career.",
+  "The crime writer who started in his forties."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Les (Instrumental Slowed) (aurelia & dopuu)",
+ "backup": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "caption": "He lost his job at forty-four. Comment what you'd do if you lost yours tomorrow. #startedlate #raymondchandler #writing #inspiration #fyp",
+ "facts": "Raymond Chandler (born 1888): oil company executive at Dabney Oil Syndicate, lost his job in 1932 at 44 during the Great Depression (Wikipedia; Chicago Public Library 'at the age of 44'); turned to writing crime fiction for pulp magazines (both); first story in Black Mask paid $180 (Chicago Public Library only); earned $1,000 a month at the oil company (Library only); first novel The Big Sleep published 1939, about age 50 (both, calculated). Sources: https://en.wikipedia.org/wiki/Raymond_Chandler ; https://www.chipublib.org/raymond-chandler-biography/ . Drinking left out. US/England.",
+ "lines": [
+  {
+   "text": "He lost his job at forty-four.",
+   "caps": "HE LOST HIS JOB AT|*FORTY-FOUR*.",
+   "gap": 0.3,
+   "picture": "frame 0: an oil executive cyan YOU holding a termination letter in an office, giant 44, ? ring; pop 0.4 s letter, 1.2 s ring"
+  },
+  {
+   "text": "Raymond Chandler was an oil company executive.",
+   "caps": "RAYMOND CHANDLER|WAS AN OIL COMPANY|*EXECUTIVE*.",
+   "gap": 0.3,
+   "picture": "a man at a big desk with an oil derrick poster"
+  },
+  {
+   "text": "He lost it during the Great Depression.",
+   "caps": "HE LOST IT DURING|THE GREAT|*DEPRESSION*.",
+   "gap": 0.3,
+   "picture": "an empty office and a closed sign"
+  },
+  {
+   "text": "He had earned a thousand dollars a month there.",
+   "caps": "HE HAD EARNED A|*THOUSAND* DOLLARS A|MONTH THERE.",
+   "gap": 0.3,
+   "picture": "a stack of monthly pay envelopes"
+  },
+  {
+   "text": "So he tried writing crime stories for pulp magazines.",
+   "caps": "SO HE TRIED|WRITING CRIME|STORIES FOR *PULP*|MAGAZINES.",
+   "gap": 0.3,
+   "picture": "a pulp magazine rack with colorful covers"
+  },
+  {
+   "text": "His first story paid one hundred and eighty dollars.",
+   "caps": "HIS FIRST STORY|PAID ONE HUNDRED|AND *EIGHTY*|DOLLARS.",
+   "gap": 0.3,
+   "picture": "a small paycheck, giant 180"
+  },
+  {
+   "text": "His first novel, The Big Sleep, came out when he was about fifty.",
+   "caps": "HIS FIRST NOVEL,|THE BIG SLEEP,|CAME OUT WHEN HE|WAS ABOUT *FIFTY*.",
+   "gap": 0.55,
+   "picture": "a book cover with a detective silhouette, giant 50",
+   "punch": true
+  },
+  {
+   "text": "What could losing your job turn into?",
+   "caps": "WHAT COULD *LOSING*|YOUR JOB TURN|INTO?",
+   "gap": 0.15,
+   "picture": "a cyan YOU at a typewriter under a lamp, gold glow"
+  }
+ ]
+}

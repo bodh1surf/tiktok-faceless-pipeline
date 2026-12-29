@@ -1,0 +1,81 @@
+{
+ "id": "m164",
+ "title": "A man declared himself emperor of America",
+ "series": "It Really Happened",
+ "part": 57,
+ "series_tag": "IT REALLY HAPPENED 57",
+ "hooks": [
+  "A man declared himself emperor of America.",
+  "Emperor Norton ruled San Francisco without power.",
+  "He printed his own money and called himself emperor.",
+  "A bankrupt man became the emperor of the United States.",
+  "The census listed his job as emperor.",
+  "The police chief apologized to an emperor.",
+  "He ordered Congress to disband.",
+  "San Francisco's imaginary emperor.",
+  "The emperor nobody elected.",
+  "Emperor Norton, a man with a title."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Memory Reboot (VØJ & Narvent)",
+ "caption": "A man declared himself emperor of America. Comment what title you'd give yourself. #itreallyhappened #truestory #emperornorton #history #fyp",
+ "facts": "Joshua Norton (San Francisco): declared himself Emperor of These United States in a letter to a newspaper in September 1859 (Wikipedia; Mental Floss); issued/sold his own imperial notes (Wikipedia: scrip some restaurants accepted; Mental Floss: sold imperial bank notes to tourists: say 'printed his own money'); ordered Congress abolished (Wikipedia only; Researcher: second page); arrested by a young officer, then the police chief released him and apologized (Wikipedia: 1867 special officer; Mental Floss: rookie patrolman; both: chief apologized); the 1870 census listed his occupation as emperor (both). Sources: https://en.wikipedia.org/wiki/Joshua_Abraham_Norton ; https://www.mentalfloss.com/history/retrobituaries-emperor-norton-san-franciscos-most-beloved-19th-century-eccentric . Death left out. US.",
+ "lines": [
+  {
+   "text": "A man declared himself emperor of America.",
+   "caps": "A MAN DECLARED|HIMSELF *EMPEROR* OF|AMERICA.",
+   "gap": 0.3,
+   "picture": "frame 0: a man in a plumed hat and epaulettes cyan YOU on a San Francisco street, giant ? ring; pop 0.4 s hat, 1.2 s ring"
+  },
+  {
+   "text": "In San Francisco, Joshua Norton wrote to a newspaper.",
+   "caps": "IN SAN FRANCISCO,|JOSHUA NORTON|WROTE TO A|*NEWSPAPER*.",
+   "gap": 0.3,
+   "picture": "a man handing a letter to a newspaper editor"
+  },
+  {
+   "text": "He announced he was the emperor of these United States.",
+   "caps": "HE *ANNOUNCED* HE|WAS THE EMPEROR OF|THESE UNITED|STATES.",
+   "gap": 0.3,
+   "picture": "a headline reading EMPEROR NORTON I"
+  },
+  {
+   "text": "He printed his own money.",
+   "caps": "HE PRINTED HIS OWN|*MONEY*.",
+   "gap": 0.3,
+   "picture": "hand-printed imperial notes"
+  },
+  {
+   "text": "He ordered Congress to be abolished.",
+   "caps": "HE ORDERED|*CONGRESS* TO BE|ABOLISHED.",
+   "gap": 0.3,
+   "picture": "a decree with a big seal, a capitol dome in the background"
+  },
+  {
+   "text": "When a patrolman arrested him, the chief released him and apologized.",
+   "caps": "WHEN A PATROLMAN|ARRESTED HIM,|THE CHIEF RELEASED|HIM AND|*APOLOGIZED*.",
+   "gap": 0.55,
+   "picture": "a police chief tipping his cap to the emperor",
+   "punch": true
+  },
+  {
+   "text": "Even the census listed his job as emperor.",
+   "caps": "EVEN THE *CENSUS*|LISTED HIS JOB AS|EMPEROR.",
+   "gap": 0.3,
+   "picture": "a census form with EMPEROR written in"
+  },
+  {
+   "text": "Confidence is a strange kind of power.",
+   "caps": "*CONFIDENCE* IS A|STRANGE KIND OF|POWER.",
+   "gap": 0.15,
+   "picture": "a crowd bowing to a man in a hat, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

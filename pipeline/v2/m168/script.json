@@ -1,0 +1,81 @@
+{
+ "id": "m168",
+ "title": "One woman swept a desert with a broom",
+ "series": "It Really Happened",
+ "part": 58,
+ "series_tag": "IT REALLY HAPPENED 58",
+ "hooks": [
+  "One woman swept a desert with a broom.",
+  "Maria Reiche cleaned giant lines with a broom.",
+  "A mathematician protected the Nazca lines herself.",
+  "She swept the Nazca desert for decades.",
+  "The woman who saved the Nazca lines.",
+  "She mapped giant animals in the Peruvian desert.",
+  "A German mathematician and a broom.",
+  "She spent her life on lines in the sand.",
+  "The broom behind the Nazca lines.",
+  "She paid for her research herself."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Cornfield Chase (Hans Zimmer)",
+ "caption": "One woman swept a desert with a broom. Comment what you'd protect with your life's work. #itreallyhappened #truestory #nazca #peru #fyp",
+ "facts": "Maria Reiche (German-born mathematician in Peru): arrived in 1932 (Wikipedia; World History Encyclopedia) and studied the Nazca lines from 1940 (World History); mapped them and identified 18 kinds of animals and birds (both); cleaned the lines with a ladder and broom (World History; Yahoo News: swept the lines to keep vehicles off); paid for her research herself (World History; Wikipedia: worked alone from her home in Nazca); her efforts helped the Nazca lines become a UNESCO site (both; Wikipedia 1994, World History 1995: no year said). Sources: https://en.wikipedia.org/wiki/Maria_Reiche ; https://www.worldhistory.org/article/1395/the-nazca-lines-a-lifes-work/ ; https://uk.news.yahoo.com/maria-reiche-german-governess-devoted-065201990.html . Death left out; 'almost 1,000 lines' is World History only (not said). Peru/Germany.",
+ "lines": [
+  {
+   "text": "One woman swept a desert with a broom.",
+   "caps": "ONE WOMAN SWEPT A|DESERT WITH A|*BROOM*.",
+   "gap": 0.3,
+   "picture": "frame 0: a woman cyan YOU sweeping a huge line in a desert with a broom, giant ? ring; pop 0.4 s broom, 1.2 s ring"
+  },
+  {
+   "text": "Maria Reiche was a German mathematician who moved to Peru.",
+   "caps": "MARIA REICHE WAS A|GERMAN|*MATHEMATICIAN* WHO|MOVED TO PERU.",
+   "gap": 0.3,
+   "picture": "a woman with a notebook at a Peruvian harbor"
+  },
+  {
+   "text": "She became fascinated by giant lines drawn in the Nazca desert.",
+   "caps": "SHE BECAME|*FASCINATED* BY|GIANT LINES DRAWN|IN THE NAZCA|DESERT.",
+   "gap": 0.3,
+   "picture": "giant desert lines seen from above"
+  },
+  {
+   "text": "She mapped them and found shapes of animals and birds.",
+   "caps": "SHE MAPPED THEM|AND FOUND SHAPES|OF *ANIMALS* AND|BIRDS.",
+   "gap": 0.3,
+   "picture": "a map with a monkey, a bird and a spider shape"
+  },
+  {
+   "text": "To protect them, she cleaned the lines herself with a broom.",
+   "caps": "TO PROTECT THEM,|SHE *CLEANED* THE|LINES HERSELF WITH|A BROOM.",
+   "gap": 0.3,
+   "picture": "a woman sweeping a line in the sand"
+  },
+  {
+   "text": "She paid for much of her research herself.",
+   "caps": "SHE *PAID* FOR MUCH|OF HER RESEARCH|HERSELF.",
+   "gap": 0.55,
+   "picture": "a woman counting her own coins beside her notebooks",
+   "punch": true
+  },
+  {
+   "text": "Her work helped get the lines protected by UNESCO.",
+   "caps": "HER WORK HELPED|GET THE LINES|PROTECTED BY|*UNESCO*.",
+   "gap": 0.3,
+   "picture": "a UNESCO-style badge beside the desert"
+  },
+  {
+   "text": "Sometimes the best tool is a broom and patience.",
+   "caps": "SOMETIMES THE BEST|TOOL IS A BROOM|AND *PATIENCE*.",
+   "gap": 0.15,
+   "picture": "a broom leaning on a sunlit line, gold glow"
+  }
+ ],
+ "aspect": "9:16",
+ "orientation": "9:16"
+}

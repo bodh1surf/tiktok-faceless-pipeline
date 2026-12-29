@@ -10,7 +10,7 @@ def big(s, x, y, w, sz, k, a, col=GOLD): text(s, x, y, fit(s, w, sz) * max(.4, k
 def s0(t):      # the letters on the beach, for rent
     beach(1, .95); dottv(1080, F, 720, 1, t, 1 + .03 * math.sin(t * 5)); st(420, t, 'tuvaluan', 580, 1, 'point'); sign(1570, 580, 330, 'FOR RENT', 1, rot=.04 * math.sin(t * 3)); sparkles(t, 26, GOLD, .8)
 def s1(t):      # small country, lucky letters
-    beach(1, .62); g = Q.u(t, 1, 'dot', .3, .1); [st(x, t, l, 570, 1, 'cheer') for x, l in ((230, 'tuvaluan'), (480, 'tuvaluan2'))]; monitor(1330, 520, 640, 1, '.TV' if g > 0 else 'TUVALU', '', (.72, .58, 1), t); sparkles(t, 26, GOLD, .8)
+    beach(1, .62); g = Q.u(t, 1, 'dot', .3, .1); [st(x, t, l, 570, 1, 'cheer') for x, l in ((230, 'tuvaluan'), (480, 'tuvaluan2'))]; monitor(1330, 570, 540, 1, '.TV' if g > 0 else 'TUVALU', '', (.72, .58, 1), t); sparkles(t, 26, GOLD, .8)
 def s2(t):      # streamers
     livingroom(); g = Q.u(t, 2, 'twitch', .3, .1); streamer(1180, F, 760, 1, t); st(420, t, 'fan', 590, 1, 'cheer'); headphones(0, 0, 1, .001); sparkles(t, 26, GOLD, .8)
 def s3(t):      # signing
@@ -18,7 +18,7 @@ def s3(t):      # signing
 def s4(t):      # ten million
     beach(1, .95); k, a = Q.pop(t, 4, 'ten'); big('$10 MILLION', 1130, 400, 900, 230, k, a); text('A YEAR', 1130, 600, 120, WHITE, Q.u(t, 4, 'year', .2, .1), outline=12); st(330, t, 'tuvaluan2', 590, 1, 'cheer'); n = int(6 * seg(t, Q(4, 'ten'), S(5))); [bill(760 + 190 * (i % 5), F + 30 - 30 * (i // 5), 170, .001) for i in range(n)]; sparkles(t, 26, GOLD, .8)
 def s5(t):      # what it bought
-    beach(1, .95); a_, b_, c_ = (Q.u(t, 5, w, .3, .15) for w in ('roads', 'electricity', 'united')); road(t, a_); car2(700, F, 380, (.30, .52, .78), a_) if a_ > 0 else None; (ln(1110, F, 1110, 480, (.34, .30, .28), b_, 20), lightbulb(1110, 420, 78, b_, t, 1)) if b_ > 0 else None; receipt(1530, 500, 300, c_, 'UN FEE', .04 * math.sin(t * 3)) if c_ > 0 else None; st(250, t, 'tuvaluan', 570, 1, 'point'); sparkles(t, 26, GOLD, .8)
+    beach(1, .95); a_, b_, c_ = (Q.u(t, 5, w, .3, .15) for w in ('roads', 'electricity', 'united')); road(t, a_); car2(700, F, 380, (.30, .52, .78), a_) if a_ > 0 else None; (ln(1110, F, 1110, 480, (.34, .30, .28), b_, 20), lightbulb(1110, 420, 78, b_, t, 1)) if b_ > 0 else None; sign(1530, 480, 330, 'UN FEE', c_, rot=.04 * math.sin(t * 3)) if c_ > 0 else None; st(250, t, 'tuvaluan', 570, 1, 'point'); sparkles(t, 26, GOLD, .8)
 def road(t, a):
     if a <= 0 or P.glow: return
     frect(-40, F - 4, W + 80, 70, 0, (.18, .19, .22), a); [frect(60 + 210 * i, F + 26, 110, 10, 0, GOLD, a) for i in range(10)]

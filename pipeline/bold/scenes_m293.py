@@ -21,7 +21,7 @@ def note7(x, y, t, i):
     if P.glow: return
     c = P.c; c.save(); c.translate(x, y); c.rotate(.06 * math.sin(i * 2 + t * 2)); frect(-105, -88, 210, 176, 6, (.95, .94, .90), 1); text('NO', 0, 0, 124, RED, 1); c.restore()
 def s5(t):      # on sale
-    shop('BOOKS'); g = eb(Q.u(t, 5, 'down', .35, .15)); stage_glow(1110, 520, 300, GOLD, .5); tome(1080, F, 330 * max(.6, g), 1, 'WATERSHIP|DOWN', (.24, .42, .30)); rabbit(1450, F, 340, 1, t, -1); st(450, t, 'adams', 600, 1, 'cheer'); sparkles(t, 26, GOLD, .8)
+    livingroom(window=False); g = eb(Q.u(t, 5, 'down', .35, .15)); stage_glow(1110, 520, 300, GOLD, .5); tome(1080, F, 330 * max(.6, g), 1, 'WATERSHIP|DOWN', (.24, .42, .30)); rabbit(1450, F, 340, 1, t, -1); st(450, t, 'adams', 600, 1, 'cheer'); sparkles(t, 26, GOLD, .8)
 def s6(t):      # millions
     street(); k, a = Q.pop(t, 6, 'millions'); [(person(x, F, 560, 'stand', look=l, face=f, to='carry', u=.6 + .15 * math.sin(t * 6 + x), mood=1), book(x + f * 170, 590 + 8 * math.sin(t * 5 + x), .9)) for x, l, f in ((230, 'woman', 1), (1650, 'student', -1))]; big('MILLIONS', 940, 380, 820, 230, k, a); [tome(720 + 220 * i, F, 170, 1, '', ((.24, .42, .30), (.60, .28, .24), (.24, .36, .56))[i]) for i in range(3)]; sparkles(t, 26, GOLD, .8)
 def s7(t):      # your turn

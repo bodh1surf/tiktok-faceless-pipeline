@@ -8,7 +8,7 @@ Q = Cue(); init = Q.init; S = Q.S
 def st(x, t, look, h=570, face=1, to='point', m=1, u=None, base=F): return person(x, base, h, 'stand', look=look, face=face, to=to, u=.45 + .3 * math.sin(t * 7 + x) if u is None else u, mood=m)
 def big(s, x, y, w, sz, k, a, col=GOLD): text(s, x, y, fit(s, w, sz) * max(.4, k), col, a, outline=18) if a > 0 else None
 def s0(t):      # a couple look at a lone ship, seven days out
-    farisle(1, t, 0, .8, 1010); st(230, t, 'islander', 580); st(480, t, 'islewife', 560, 1, 'cheer'); steamship(1610 + 40 * math.sin(t), F - 26, 300, t); k, a = pop(t, .55); big('7 DAYS', 1560, 400, 520, 190, k, a); sparkles(t, 26, GOLD, .8)
+    farisle(1, t, 0, .8, 1010); st(190, t, 'islander', 580); st(520, t, 'islewife', 560, 1, 'cheer'); steamship(1610 + 40 * math.sin(t), F - 26, 300, t); k, a = pop(t, .55); big('7 DAYS', 1560, 400, 520, 190, k, a); sparkles(t, 26, GOLD, .8)
 def steamship(x, y, w, t):
     if P.glow: return
     y += 6 * math.sin(t * 2.2); [puff(x + 20 - 30 * i, y - w * .52 - 16 * i, 22 + 9 * i, (.80, .82, .86), .6 - .14 * i) for i in range(4)]; frect(x - w * .04, y - w * .50, w * .13, w * .24, 4, (.86, .34, .26), 1); frect(x - w * .24, y - w * .30, w * .46, w * .15, 6, (.94, .94, .92), 1); [circle(x - w * .18 + w * .11 * i, y - w * .22, w * .026, (.24, .40, .56), 1) for i in range(4)]; path(P.c, [(x - w * .5, y - w * .17), (x + w * .5, y - w * .17), (x + w * .38, y + w * .04), (x - w * .42, y + w * .04)], (.22, .30, .46), 1)
@@ -23,7 +23,7 @@ def s4(t):      # how tall
 def s5(t):      # the eruption
     u = eo(Q.u(t, 5, 'eruption', .8, .2)); farisle(1, t, max(.05, u), .74, 1230); [person(lerp(560, 300, seg(t, S(5), S(6))) + 230 * i, F, 560, 'run', look=l, face=-1, mood=-1) for i, l in enumerate(('islewife', 'islander'))]; sparkles(t, 26, GOLD, .8)
 def s6(t):      # rowing home
-    y = farisle(1, t, 0, .8, 1350); u = eio(seg(t, S(6), Q(6, 'home') + .3)); k, a = Q.pop(t, 6, 'two'); big('2 YEARS', 420, 380, 560, 170, k, a); boat(lerp(480, 900, u), F + 60, 620, 1, t, lambda x, y: [person(x + 130 * i - 70, y, 440, 'stand', look=l, to='cheer', u=.45 + .35 * math.sin(t * 7 + i), mood=1) for i, l in enumerate(('islander', 'islewife'))]); sparkles(t, 26, GOLD, .8)
+    y = farisle(1, t, 0, .8, 1350); u = eio(seg(t, S(6), Q(6, 'home') + .3)); k, a = Q.pop(t, 6, 'two'); big('2 YEARS', 330, 400, 460, 150, k, a); boat(lerp(860, 1040, u), F + 60, 620, 1, t, lambda x, y: [person(x + 130 * i - 70, y, 440, 'stand', look=l, to='cheer', u=.45 + .35 * math.sin(t * 7 + i), mood=1) for i, l in enumerate(('islander', 'islewife'))]); sparkles(t, 26, GOLD, .8)
 def s7(t):      # would you
     farisle(1, t, .30 + .1 * math.sin(t * 2), .74, 1230); g = Q.u(t, 7, 'volcano', .3, .1); person(420, F, 610, 'stand', kind='you', to='think', u=.5 + .25 * math.sin(t * 4)); cottage(800, F, 230); sparkles(t, 26, GOLD, .8)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]

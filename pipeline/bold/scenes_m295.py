@@ -13,7 +13,7 @@ def s0(t):      # two bottles, one winner
 def s1(t):      # the shock
     lab(); table(1080, F, 620, 160); wristshock(1080, F - 162, 330, 1, t); g = Q.u(t, 1, 'shocks', .3, .1); st(470, t, 'volunteer', 580, 1, 'point', -1, .75 + .12 * math.sin(t * 30) * g); path(P.c, [(680, 560), (760, 640, 850, 640, 920, 560)], (.72, .74, .80), 1, 9) if not P.glow else None; bolt(760, 470, 150, .6 + .4 * abs(math.sin(t * 12))) if g > 0 else None; st(1600, t, 'labcoat', 580, -1, 'point'); sparkles(t, 26, GOLD, .8)
 def s2(t):      # nothing in it
-    lab(); g = eb(Q.u(t, 2, 'fake', .3, .1)); st(400, t, 'labcoat', 590, 1, 'carry', 1, .6 + .2 * math.sin(t * 6)); st(1520, t, 'volunteer', 590, -1, 'carry', 0, .55 + .2 * math.sin(t * 6)); pill(960, 560 + 10 * math.sin(t * 4), 330, 1, -.2); stamp('FAKE', 960, 370, 330, max(.5, g)) if g > 0 else None; sparkles(t, 26, GOLD, .8)
+    lab(); g = eb(Q.u(t, 2, 'fake', .3, .1)); st(400, t, 'labcoat', 590, 1, 'carry', 1, .6 + .2 * math.sin(t * 6)); st(1520, t, 'volunteer', 590, -1, 'carry', 0, .55 + .2 * math.sin(t * 6)); pill(960, 560 + 10 * math.sin(t * 4), 330, 1, -.2); boxed('FAKE', 960, 372, 330 * max(.5, g), 130, 110, WHITE, g, 20, edge=RED, fill=RED) if g > 0 else None; sparkles(t, 26, GOLD, .8)
 def s3(t):      # full price
     lab(); k, a = Q.pop(t, 3, 'two'); pilljar(1000, F, 420, 1, '$2.50'); big('$2.50', 1470, 480, 480, 230, k, a); st(430, t, 'volunteer', 590, 1, 'cheer'); sparkles(t, 26, GOLD, .8)
 def s4(t):      # marked down

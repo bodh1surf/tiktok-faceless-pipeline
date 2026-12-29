@@ -31,7 +31,7 @@ def s5(t):      # they steer one down
     if not P.glow: frect(884, 316, 832, 428, 16, (.30, .34, .42), 1); c.save(); rrect(900, 332, 800, 396, 6); c.clip(); frect(900, 332, 800, 396, 0, (.10, .15, .30), 1); frect(900, 650, 800, 90, 0, (.16, .38, .56), 1); debris(lerp(1180, 1500, u), lerp(400, 700, u), 190, 1, t); c.restore()
     sparkles(t, 26, GOLD, .8)
 def s6(t):      # the pile on the sea floor
-    y = sea(1, .5); [debris(480 + 420 * i + 300 * ((t * .45 + i * .31) % 1), lerp(300, F + 60, (t * .45 + i * .31) % 1), 150, 1, t) for i in range(3)]; k, a = Q.pop(t, 6, 'two'); lone(330, t, 'fisher', 480, 430, 'refuse', -1); big('260+', 1250, 480, 700, 330, k, a); seafront(1, .5); sparkles(t, 26, GOLD, .8)
+    y = sea(1, .5); [debris(620 + 150 * i + 130 * ((t * .45 + i * .5) % 1), lerp(330, F + 60, (t * .45 + i * .5) % 1), 130, 1, t) for i in range(2)]; k, a = Q.pop(t, 6, 'two'); lone(330, t, 'fisher', 480, 430, 'refuse', -1); big('260+', 1380, 490, 640, 310, k, a); seafront(1, .5); sparkles(t, 26, GOLD, .8)
 def s7(t):      # you, alone
     sea(1, .35); buoy(1330, F, t, 1.2); boat(620, F + 30, 560, 1, t, lambda x_, y_: person(x_, y_, 500, 'stand', kind='you', to='think', u=.5 + .25 * math.sin(t * 4))); seafront(1, .35); sparkles(t, 26, GOLD, .8)
 SCENES = [s0, s1, s2, s3, s4, s5, s6, s7]

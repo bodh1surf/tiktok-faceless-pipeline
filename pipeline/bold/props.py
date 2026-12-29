@@ -1779,7 +1779,7 @@ def streamer(x, y, w, a=1.0, t=0.0, s='LIVE'):
 def zimnote(x, y, w, a=1.0, rot=0.0, s='100 TRILLION', col=(.40, .62, .50)):
     """huge-number banknote drawn from scratch: stacked rocks, a wide number, no real design copied."""
     if a <= .01 or P.glow: return
-    c = P.c; h = w * .48; c.save(); c.translate(x, y); c.rotate(rot); frect(-w / 2 - 5, -h / 2 - 5, w + 10, h + 10, 8, shade(col, .5), a); frect(-w / 2, -h / 2, w, h, 6, col, a); frect(-w * .47, -h * .44, w * .94, h * .88, 4, shade(col, 1.22), a); [shape_e(-w * .33 + dx * w, h * dy, w * rx, h * ry, (.52, .44, .36), a) for dx, dy, rx, ry in ((0, .26, .09, .10), (.02, .07, .07, .10), (-.01, -.12, .055, .09))]; text(s, w * .10, -h * .10, fit(s, w * .64, h * .36), INK, a); text('DOLLARS', w * .10, h * .24, h * .20, shade(col, .4), a); c.restore()
+    c = P.c; h = w * .48; c.save(); c.translate(x, y); c.rotate(rot); frect(-w / 2 - 5, -h / 2 - 5, w + 10, h + 10, 8, shade(col, .5), a); frect(-w / 2, -h / 2, w, h, 6, col, a); frect(-w * .47, -h * .44, w * .94, h * .88, 4, shade(col, 1.22), a); [shape_e(-w * .33 + dx * w, h * dy, w * rx, h * ry, (.52, .44, .36), a) for dx, dy, rx, ry in ((0, .26, .09, .10), (.02, .07, .07, .10), (-.01, -.12, .055, .09))]; text(s, w * .10, -h * .10, fit(s, w * .64, h * .36), INK, a); text('DOLLARS', w * .10, h * .24, h * .20, shade(col, .4), a) if w > 780 else [ln(w * -.10, h * k, w * .30, h * k, shade(col, .6), a, h * .03) for k in (.20, .30)]; c.restore()
 def loaf(x, y, w, a=1.0):
     """loaf of bread on y."""
     if a <= .01 or P.glow: return

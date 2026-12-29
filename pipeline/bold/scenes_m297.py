@@ -9,10 +9,10 @@ def st(x, t, look, h=570, face=1, to='point', m=1, u=None, base=F): return perso
 def big(s, x, y, w, sz, k, a, col=GOLD): text(s, x, y, fit(s, w, sz) * max(.4, k), col, a, outline=18) if a > 0 else None
 def bulbs(x, y, n, r, t, w=3): [lightbulb(x + (i % w) * r * 2.5, y + (i // w) * r * 3.0 + 6 * math.sin(t * 4 + i), r, 1, t, 1) for i in range(n)]
 def s0(t):      # the walker is full of ideas, the sitter has half
-    park(); person(560 + 20 * math.sin(t), F, 590, 'walk', look='volunteer', mood=1); bulbs(720, 380, 4, 54, t, 2); chair(1450, F, 1, 1); person(1450, F - 0, 560, 'sit', look='woman', mood=0) if False else sitter(1390, t); bulbs(1610, 400, 2, 54, t, 1); sparkles(t, 26, GOLD, .8)
+    park(); person(560 + 20 * math.sin(t), F, 590, 'walk', look='volunteer', mood=1); bulbs(720, 380, 4, 54, t, 2); chair(1450, F, 1, 1); person(1450, F - 0, 560, 'sit', look='woman', mood=0) if False else sitter(1390, t); bulbs(1690, 400, 2, 54, t, 1); sparkles(t, 26, GOLD, .8)
 def sitter(x, t, look='woman', m=0): chair(x, F, 1, 1); person(x, F, 560, 'sit', look=look, to='think', u=.45 + .25 * math.sin(t * 5), mood=m)
 def s1(t):      # 176 people
-    campus(); k, a = Q.pop(t, 1, 'one'); [st(x, t, l, 550, f, 'cheer') for x, l, f in ((200, 'student', 1), (440, 'woman', 1), (1500, 'friend', -1), (1730, 'student2', -1))]; big('176', 970, 470, 620, 320, k, a); sparkles(t, 26, GOLD, .8)
+    campus(); k, a = Q.pop(t, 1, 'one'); [st(x, t, l, 550, f, 'cheer') for x, l, f in ((180, 'student', 1), (480, 'woman', 1), (1440, 'friend', -1), (1740, 'student2', -1))]; big('176', 960, 470, 480, 270, k, a); sparkles(t, 26, GOLD, .8)
 def s2(t):      # new uses for a brick
     bareroom(); g = Q.u(t, 2, 'uses', .3, .1); table(1080, F, 760, 150); brick(860, F - 152, 230, 1, .02 * math.sin(t * 5)); key(1100, F - 210, 190, 1, .1 * math.sin(t * 4)); mug(1310, F - 152, 150, 1, (.36, .56, .84), t); st(400, t, 'volunteer', 590, 1, 'think', 0); lightbulb(620, 420 - 20 * g, 66, 1, t, 1) if g > 0 else None; sparkles(t, 26, GOLD, .8)
 def s3(t):      # sit or treadmill, blank wall

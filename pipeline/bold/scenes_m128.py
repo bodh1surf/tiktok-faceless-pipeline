@@ -41,7 +41,7 @@ def s7(t):
     frect(600, F - 330, 320, 220, 14, (.45, .47, .52), 1); frect(640, F - 360, 240, 40, 6, (.90, .90, .92), 1); text('PRINTER', 760, F - 220, 60, WHITE, 1, outline=0)
     cross(760, F - 220, 230 * eo(seg(t, S(7) + .3, S(7) + 1.0)), 1, RED, 1, 22); pencil(820, 800, 360 * k, a, -.6)
 def cover(F, T):
-    office(); stage_glow(CX, F - 500, 520, GOLD, .4); survey(CX, F - 560, 520, 1, 2); person(160, F, 560, 'stand', 'you', to='point', u=.8)
+    office(); stage_glow(CX, F - 500, 520, GOLD, .4); survey(CX + 60, F - 360, 340, 1, 2); person(170, F, 560, 'stand', 'you', to='point', u=.8)
 def _w(f):
     def g(t):
         P.c.save(); P.c.translate(26 * math.sin(t * 2.1), 12 * math.sin(t * 1.6)); P.c.scale(1 + .02 * math.sin(t * 1.3), 1 + .02 * math.sin(t * 1.3)); f(t); P.c.restore()

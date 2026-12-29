@@ -5,6 +5,7 @@ Each sweep: live check of competitor profiles (recent views), new trends and sou
 
 | Sweep | Headline |
 |---|---|
+| [2026-12-29](2026-12-29.md) | Web only (Chrome offline); locked-in "Huss Huss Huss" still live: new test T11 (d01) |
 | [2026-12-23](2026-12-23.md) | cryothum 131K, short one-line hooks still win; moneyinmono splits cooling; no new niche trend |
 | [2026-12-16](2026-12-16.md) | Quiet week (web only); nothing new that fits; locked-in trend still live |
 | [2026-12-13](2026-12-13.md) | Two live "locked in while others coast" trends (Huss Huss Huss + except me): make a short trend-sound piece |

@@ -1747,7 +1747,7 @@ def dragontree(x, y, h, a=1.0, t=0.0, cut=0.0):
     if a <= .01 or P.glow: return
     c = P.c; tr = (.62, .54, .48); path(c, [(x - h * .055, y), (x - h * .045, y - h * .30, x - h * .04, y - h * .40, x - h * .04, y - h * .50), (x + h * .04, y - h * .50), (x + h * .04, y - h * .40, x + h * .05, y - h * .30, x + h * .065, y)], tr, a)
     for i in range(9): k = (i - 4) / 4; path(c, [(x + k * h * .02, y - h * .46), (x + k * h * .10, y - h * .60, x + k * h * .30, y - h * .66, x + k * h * .40, y - h * .80)], shade(tr, .84 + .04 * (i % 3)), a, h * .026)
-    q = math.sin(t * 1.4) * h * .006; path(c, [(x - h * .50, y - h * .74 + q), (x - h * .44, y - h * .98 + q, x + h * .44, y - h * .98 - q, x + h * .50, y - h * .74 - q), (x + h * .30, y - h * .80, x - h * .30, y - h * .80, x - h * .50, y - h * .74 + q)], (.20, .42, .26), a); [circle(x + h * .092 * i, y - h * (.80 + .085 * (1 - (i / 5) ** 2)) - q * i / 5, h * .062, ((.26, .52, .32), (.23, .46, .29))[i % 2], a) for i in range(-5, 6)]
+    q = math.sin(t * 2.2) * h * .016; path(c, [(x - h * .50, y - h * .74 + q), (x - h * .44, y - h * .98 + q, x + h * .44, y - h * .98 - q, x + h * .50, y - h * .74 - q), (x + h * .30, y - h * .80, x - h * .30, y - h * .80, x - h * .50, y - h * .74 + q)], (.20, .42, .26), a); [circle(x + h * .092 * i, y - h * (.80 + .085 * (1 - (i / 5) ** 2)) - q * i / 5, h * .062, ((.26, .52, .32), (.23, .46, .29))[i % 2], a) for i in range(-5, 6)]
     if cut > 0:
         path(c, [(x - h * .044, y - h * .33), (x + h * .044, y - h * .38)], (.70, .08, .10), a, h * .026)
         for i, k in enumerate((-.03, -.005, .022)): L = h * (.10 + .10 * ((i * 2) % 3)) * cut; ln(x + h * k, y - h * .35, x + h * k, y - h * .35 + L, (.84, .10, .12), a, h * .014); circle(x + h * k, y - h * .35 + L, h * .011, (.84, .10, .12), a)
@@ -1779,7 +1779,7 @@ def streamer(x, y, w, a=1.0, t=0.0, s='LIVE'):
 def zimnote(x, y, w, a=1.0, rot=0.0, s='100 TRILLION', col=(.40, .62, .50)):
     """huge-number banknote drawn from scratch: stacked rocks, a wide number, no real design copied."""
     if a <= .01 or P.glow: return
-    c = P.c; h = w * .48; c.save(); c.translate(x, y); c.rotate(rot); frect(-w / 2 - 5, -h / 2 - 5, w + 10, h + 10, 8, shade(col, .5), a); frect(-w / 2, -h / 2, w, h, 6, col, a); frect(-w * .47, -h * .44, w * .94, h * .88, 4, shade(col, 1.22), a); [shape_e(-w * .33 + dx * w, h * dy, w * rx, h * ry, (.52, .44, .36), a) for dx, dy, rx, ry in ((0, .26, .09, .10), (.02, .07, .07, .10), (-.01, -.12, .055, .09))]; text(s, w * .10, -h * .10, fit(s, w * .64, h * .36), INK, a); text('DOLLARS', w * .10, h * .24, h * .20, shade(col, .4), a); c.restore()
+    c = P.c; h = w * .48; c.save(); c.translate(x, y); c.rotate(rot); frect(-w / 2 - 5, -h / 2 - 5, w + 10, h + 10, 8, shade(col, .5), a); frect(-w / 2, -h / 2, w, h, 6, col, a); frect(-w * .47, -h * .44, w * .94, h * .88, 4, shade(col, 1.22), a); [shape_e(-w * .33 + dx * w, h * dy, w * rx, h * ry, (.52, .44, .36), a) for dx, dy, rx, ry in ((0, .26, .09, .10), (.02, .07, .07, .10), (-.01, -.12, .055, .09))]; text(s, w * .10, -h * .10, fit(s, w * .64, h * .36), INK, a); text('DOLLARS', w * .10, h * .24, h * .20, shade(col, .4), a) if w > 780 else [ln(w * -.10, h * k, w * .30, h * k, shade(col, .6), a, h * .03) for k in (.20, .30)]; c.restore()
 def loaf(x, y, w, a=1.0):
     """loaf of bread on y."""
     if a <= .01 or P.glow: return

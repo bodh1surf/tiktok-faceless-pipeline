@@ -145,3 +145,7 @@ B (best01b) rendered (`videos/ours/hook-tests/`) but **on hold**: owner rule, ne
 
 ## 2026-12-23 · Researcher: trend sweep
 - `research/trends/2026-12-23.md`: cryothum 131.2K (18-43K per post, one-line hooks); discplined.mind 54.4K but recent posts only 0.6-2.2K; moneyinmono splits cooling. No new niche trend this week (Christmas).
+
+## 2026-12-29 · Researcher: trend sweep
+- `research/trends/2026-12-29.md` (web only, Chrome offline). No new fitting trend; the locked-in "Huss Huss Huss" sound is still live.
+- Change: added test T11 to `analytics/TESTS.md` (make d01 with that sound, pass at 2x median views).

@@ -41,25 +41,25 @@
   {
    "text": "He can eat with you, or wave goodbye from a train platform.",
    "caps": "HE CAN EAT WITH|YOU,|OR *WAVE* GOODBYE|FROM A TRAIN|PLATFORM.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "a man waving at a train window"
   },
   {
    "text": "He once played on a see-saw with a client.",
    "caps": "HE ONCE PLAYED ON|A *SEE-SAW* WITH A|CLIENT.",
-   "gap": 0.3,
+   "gap": 0.5,
    "picture": "two people on a see-saw in a park"
   },
   {
    "text": "He's done about four thousand jobs in four years.",
    "caps": "HE'S DONE ABOUT|*FOUR* THOUSAND JOBS|IN *FOUR* YEARS.",
-   "gap": 0.7,
+   "gap": 0.5,
    "picture": "a calendar with 4000 ticks"
   },
   {
    "text": "One client hired him two hundred seventy times.",
    "caps": "ONE CLIENT HIRED|HIM TWO HUNDRED|*SEVENTY* TIMES.",
-   "gap": 1.0,
+   "gap": 0.9,
    "picture": "a counter reaching 270, a man shrugging",
    "punch": true
   },

@@ -350,3 +350,4 @@ Bolder test r4 (24 Dec): bt01, bt02, bt04, bt05, bt06 APPROVED 8.5 (bt03 approve
 | m297 | 0091da21c149 | APPROVED | 2 2 1 2 2 = 9 | stop E top 3 | Not verified: sound cues |
 | m291 | 37d25442b063 | DENIED | unsourced Z$64 and $64 tags | stop B top 3 | fix round 1 |
 | m291 | 5c3c0b506c2b | APPROVED | 2 2 1 2 2 = 9 | stop B top 3 | Not verified: sound cues |
+| m128 | a60396c4d588 | APPROVED | 2 2 1 2 2 = 9 | stop C top 3 | Not verified: sound cues |

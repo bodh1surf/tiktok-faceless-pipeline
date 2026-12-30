@@ -1,5 +1,5 @@
 # POST m129: At fourteen, she set off around the world  (NO. 116)
-Status: **READY**  ·  Target slot: **Sat 23 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sat 23 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m129-sailed-alone-at-fourteen.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m129-sailed-alone-at-fourteen.mp4`) |

@@ -1,5 +1,5 @@
 # POST m111: He fought a war for 29 years after it ended  (NO. 107)
-Status: **READY**  ·  Target slot: **Sat 16 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sat 16 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m111-war-after-the-war.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m111-war-after-the-war.mp4`) |

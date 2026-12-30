@@ -99,7 +99,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 110 | m117 | A NASA engineer invented the Super Soaker | Wed 13 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | SCHEDULED (AI off) | `ready/110-m117-nasa-super-soaker/POST.md` |
 | 108 | m113 | She waited sixty years to go to space | Fri 15 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/108-m113-sixty-years-to-space/POST.md` |
 | 109 | m115 | A ranger was struck by lightning seven times | Thu 14 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/109-m115-struck-seven-times/POST.md` |
-| 107 | m111 | He fought a war for 29 years after it ended | Sat 16 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/107-m111-war-after-the-war/POST.md` |
+| 107 | m111 | He fought a war for 29 years after it ended | Sat 16 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | SCHEDULED (AI off) | `ready/107-m111-war-after-the-war/POST.md` |
 | 111 | m119 | Last place made him a hero | Sun 17 Jan 2027 17:00 | two faced - purc (-12 dB) | READY | `ready/111-m119-eddie-the-eagle/POST.md` |
 | 112 | m121 | The slowest Olympic swimmer won | Mon 18 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | READY | `ready/112-m121-slowest-swimmer-won/POST.md` |
 | 113 | m123 | A fake captain arrested a mayor | Tue 19 Jan 2027 17:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/113-m123-fake-captain/POST.md` |

@@ -212,3 +212,5 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 159 | m128 | One handwritten note doubled survey replies | Thu 4 Feb 2027 20:00 | FOCUS 3 (Ultra Slowed) - quietshadow (-12 dB) | READY | `ready/159-m128-sticky-note-survey/POST.md` |
 
 **Claims (26 Dec, two threads making videos): put your id here before you draw it.** Judge thread: m81 m85 m86 m87 m89. Maker: m82 m83 m84 m90 m88 m92 m94 m96 m98 m100 m102 m104 m106 m108 m110 m112 m114 m116 m118 m120 m122 m124 m126 m128 m130 m132 m134 m136 m138 m140 m142 m144 m146 m148 m150 m152 m154 m156 m158 m160 m162 m164 m166 m168. Next scripts: Judge takes odd numbers from m91, Maker takes even numbers. Series NO. = the next free row number when you add the row.
+
+> **Scheduling paused (30 Dec):** Studio cap "You can only schedule up to 30 posts." Last booked: row 118 (m133, 27 Jan 17:00). Row 119 (m135) NOT booked, next up, then 120, 131-135, 102, 121-130, 151-159, 136-150. Boss's CapCut film gets the first free slot (5 Jan 14:00) after the 1 Jan 14:00 post publishes; retry only after that. Delete/move nothing, never Post now.

@@ -107,7 +107,7 @@ One folder per APPROVED video: `ready/NNN-<id>/POST.md` holds everything needed 
 | 115 | m127 | He shipped himself home in a box | Thu 21 Jan 2027 17:00 | Solas - Jamie Duffy (-12 dB) | SCHEDULED (AI off) | `ready/115-m127-shipped-himself-home/POST.md` |
 | 96 | m84 | Your commute costs six work weeks | Fri 8 Jan 2027 23:00 | Cornfield Chase - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/096-m84-commute-six-weeks/POST.md` |
 | 116 | m129 | At fourteen, she set off around the world | Sat 23 Jan 2027 17:00 | snowfall - Øneheart & reidenshi (-12 dB) | SCHEDULED (AI off) | `ready/116-m129-sailed-alone-at-fourteen/POST.md` |
-| 117 | m131 | She rode a barrel over Niagara at 63 | Mon 25 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | READY | `ready/117-m131-barrel-over-niagara/POST.md` |
+| 117 | m131 | She rode a barrel over Niagara at 63 | Mon 25 Jan 2027 17:00 | Time - Hans Zimmer (-12 dB) | SCHEDULED (AI off) | `ready/117-m131-barrel-over-niagara/POST.md` |
 | 118 | m133 | A grandmother walked 2,000 miles | Wed 27 Jan 2027 17:00 | Cornfield Chase - Hans Zimmer (-12 dB) | READY | `ready/118-m133-grandma-gatewood/POST.md` |
 | 119 | m135 | This princess invented her own language | Fri 29 Jan 2027 17:00 | Les (Instrumental Slowed) - aurelia & dopuu (-12 dB) | READY | `ready/119-m135-princess-caraboo/POST.md` |
 | 120 | m137 | A little girl gave Lincoln his beard | Sun 31 Jan 2027 17:00 | Can You Hear The Music - Ludwig Göransson (-12 dB) | READY | `ready/120-m137-lincolns-beard/POST.md` |

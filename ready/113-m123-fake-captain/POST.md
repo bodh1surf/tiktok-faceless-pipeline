@@ -1,5 +1,5 @@
 # POST m123: A fake captain arrested a mayor  (NO. 113)
-Status: **READY**  ·  Target slot: **Tue 19 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Tue 19 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m123-fake-captain.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m123-fake-captain.mp4`) |

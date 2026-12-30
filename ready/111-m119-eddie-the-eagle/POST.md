@@ -1,5 +1,5 @@
 # POST m119: Last place made him a hero  (NO. 111)
-Status: **READY**  ·  Target slot: **Sun 17 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Sun 17 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m119-eddie-the-eagle.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m119-eddie-the-eagle.mp4`) |

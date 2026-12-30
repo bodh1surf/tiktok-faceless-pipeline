@@ -1,5 +1,5 @@
 # POST m125: A con man sold the Eiffel Tower  (NO. 114)
-Status: **READY**  ·  Target slot: **Wed 20 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
+Status: **SCHEDULED (AI off)**  ·  Target slot: **Wed 20 Jan 2027 17:00 UK**  ·  16:9, check Drafts first, never upload twice
 | Field | Value |
 |---|---|
 | Video file | `videos/bold/m125-sold-the-eiffel-tower.mp4` (PC: `C:\repo\tikok auto account\videos\bold\m125-sold-the-eiffel-tower.mp4`) |

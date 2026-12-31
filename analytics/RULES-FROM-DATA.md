@@ -3,9 +3,9 @@
 Owned by **Analytics**. Every role reads this before making, reviewing or scheduling a video.
 Updated every analyser run (every 2 days). Newest run wins. Numbers: `analytics/latest.md`. Steps: `runbooks/analytics.md`.
 
-_Last run: Tue 29 Dec 2026, 21:10 UK. Chrome offline: public counts only (GitHub bot, last good pull 28 Dec 19:39 UK), nothing new measured. **Blind spot: posts from 25 Dec onward (m13, bt05 and the ~12 since) are not in `tracker.csv`, so nothing about them is measured, and T9 (3 a day, six posts to judge) cannot be decided.** Video Maker: add their Studio ids to the tracker (url column) the next time the PC is on.
+_Last run: Thu 31 Dec 2026, 11:00 UK (Studio, list + Home only; no per-video pages this run). **39 posts now tracked.** The 18 posts of 25-30 Dec (3 a day) all got 628-740 views, median 694, no drop, nothing over 761. **T9: 3 a day PASSED -> 4 a day from 31 Dec** (extra slot 14:00; buffer 44 posts / 22 days). Next step 5 a day only after 6 posts at 4 a day hold 85% of B = 688. **Followers 874 (-2 since 25 Dec): more reach is not turning into followers.** Last 7 days: 15K views, 44 profile views (0.3%), 33 shares. Bold look (bt posts at 20:00, n=6) median 704 views vs old blue 696: no gap in views, but likes only 3-8 per post at 20:00 vs 20-40 at 17:00/23:00 (slot or look, not separable). Full % / shares per 1,000 / 3 s hold not pulled for posts since 25 Dec; next run with PC on.
 
-The 12 posts from 19-24 Dec still sit at 633-761 views, unchanged 4-10 days on (o08 761, m12 759, bt01 694).
+
 
 **25 Dec night: reach is solved, conversion is not.** 12 posts since 19 Dec all got 633-761 views (nothing past 761) but followers are **876**, the same as 5 Dec, and Studio shows only **21 profile views in 7 days on 8,500 video views (0.25%)**. 4 new followers from 12 posts. Viewers watch and leave; almost nobody opens the profile.
 - **3 s hold** (share still watching at 0:03): median 33%, range 23-51%. It does NOT move views: o08 at 51% and m10 at 23% both got ~720. So hold is for quality, views are stuck at ~700 for another reason we have not found.
@@ -29,7 +29,7 @@ The 12 posts from 19-24 Dec still sit at 633-761 views, unchanged 4-10 days on (
 1. Openings about a person you know (parents, a friend, a classmate) with a number or a verdict. Target 3 s hold 40%+ (median now 33%).
 2. **Make viewers open the profile** (nobody does today): a named series with "Part N", the last line says what comes next, caption ends with a question, Writer and Maker build the first six that way (test T5). Bio now reads "stories about money and people. new part daily." so every video must be a part of something.
 3. **Share-bait on 1 in 3:** a line people send to one person ("send this to your day one"). m04 got 6 shares, the only post that did; shares may be what lifts a video past ~700 (unproven, one post). Test: next six such posts against the last six.
-4. Posts a day follow T9 in `TESTS.md` (3 a day now, baseline 718).
+4. Posts a day follow T9 in `TESTS.md` (4 a day now, baseline 688).
 5. First-second rules stay (hook text at frame 0, voice at 0.0 s, first line done by 1.5 s).
 
 ## STOP

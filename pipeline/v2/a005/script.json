@@ -24,7 +24,7 @@
    "sc": {
     "place": "farm",
     "who": "soldier",
-    "obj": "tank",
+    "obj": "pickup",
     "big": "1932",
     "at": "nineteen",
     "col": "gold",
@@ -37,7 +37,7 @@
    "gap": 0.3,
    "sc": {
     "place": "farm",
-    "obj": "bird",
+    "obj": "chicken",
     "big": "20,000",
     "at": "twenty",
     "col": "red",
@@ -64,7 +64,7 @@
    "gap": 0.3,
    "sc": {
     "place": "farm",
-    "obj": "bird",
+    "obj": "chicken",
     "big": "SPLIT",
     "at": "split",
     "col": "blue",
@@ -78,7 +78,7 @@
    "sc": {
     "place": "farm",
     "who": "soldier",
-    "verb": "slump",
+    "verb": "cheer",
     "big": "MISSED",
     "at": "missed",
     "col": "red",
@@ -91,7 +91,7 @@
    "gap": 0.3,
    "sc": {
     "place": "farm",
-    "obj": "bird",
+    "obj": "chicken",
     "big": "EMUS WIN",
     "at": "emus",
     "col": "green",

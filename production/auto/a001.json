@@ -37,7 +37,7 @@
     "place": "office",
     "who": "boss",
     "who2": "engineer",
-    "verb": "refuse",
+    "verb": "point",
     "big": "SHH",
     "at": "please",
     "col": "white",
@@ -48,11 +48,12 @@
    "text": "Kodak sold film. A camera with no film was a threat to the company.",
    "sc": {
     "place": "street",
-    "obj": "sign",
+    "obj": "billboard",
     "big": "FILM",
     "at": "film",
     "col": "gold",
-    "lay": 3
+    "lay": 3,
+    "osize": 0.8
    }
   },
   {
@@ -75,7 +76,8 @@
     "big": "2012",
     "at": "twenty",
     "col": "red",
-    "lay": 3
+    "lay": 3,
+    "osize": 0.8
    }
   },
   {

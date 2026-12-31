@@ -50,7 +50,7 @@
    "gap": 0.3,
    "sc": {
     "place": "hall",
-    "obj": "cannon",
+    "obj": "sword",
     "big": "CANNONS",
     "at": "cannons",
     "col": "red",

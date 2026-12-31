@@ -42,7 +42,8 @@
     "big": "$5,000",
     "at": "five",
     "col": "green",
-    "lay": 0
+    "lay": 0,
+    "osize": 0.8
    }
   },
   {
@@ -66,7 +67,7 @@
    "sc": {
     "place": "office",
     "who": "boss",
-    "verb": "refuse",
+    "verb": "point",
     "big": "NO",
     "at": "stores",
     "col": "red",
@@ -84,7 +85,8 @@
     "big": "YES",
     "at": "chance",
     "col": "green",
-    "lay": 0
+    "lay": 0,
+    "osize": 0.8
    }
   },
   {

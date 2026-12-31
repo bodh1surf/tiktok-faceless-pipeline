@@ -28,7 +28,8 @@
     "big": "AIRPLANE",
     "at": "airplane",
     "col": "gold",
-    "lay": 1
+    "lay": 1,
+    "osize": 0.8
    }
   },
   {
@@ -41,7 +42,8 @@
     "big": "2 YEARS",
     "at": "two",
     "col": "blue",
-    "lay": 1
+    "lay": 1,
+    "osize": 0.8
    }
   },
   {

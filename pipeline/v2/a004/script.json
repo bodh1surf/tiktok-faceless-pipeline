@@ -54,7 +54,8 @@
     "big": "MONEY",
     "at": "money",
     "col": "green",
-    "lay": 1
+    "lay": 1,
+    "osize": 0.8
    }
   },
   {
@@ -77,7 +78,7 @@
    "sc": {
     "place": "street",
     "who": "boss",
-    "verb": "slump",
+    "verb": "cheer",
     "big": "NOT FAME",
     "at": "fame",
     "col": "red",
@@ -110,7 +111,8 @@
     "big": "CALL",
     "at": "call",
     "col": "gold",
-    "lay": 0
+    "lay": 0,
+    "osize": 0.8
    }
   }
  ],

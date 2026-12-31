@@ -13,7 +13,7 @@
    "sc": {
     "place": "farm",
     "who": "soldier",
-    "obj": "tank",
+    "obj": "pickup",
     "big": "1932",
     "at": "nineteen",
     "col": "gold",
@@ -24,7 +24,7 @@
    "text": "Twenty thousand emus were eating the wheat farmers needed.",
    "sc": {
     "place": "farm",
-    "obj": "bird",
+    "obj": "chicken",
     "big": "20,000",
     "at": "twenty",
     "col": "red",
@@ -47,7 +47,7 @@
    "text": "But emus split into small groups and ran in every direction.",
    "sc": {
     "place": "farm",
-    "obj": "bird",
+    "obj": "chicken",
     "big": "SPLIT",
     "at": "split",
     "col": "blue",
@@ -59,7 +59,7 @@
    "sc": {
     "place": "farm",
     "who": "soldier",
-    "verb": "slump",
+    "verb": "cheer",
     "big": "MISSED",
     "at": "missed",
     "col": "red",
@@ -70,7 +70,7 @@
    "text": "After a week, the army pulled out. The emus stayed.",
    "sc": {
     "place": "farm",
-    "obj": "bird",
+    "obj": "chicken",
     "big": "EMUS WIN",
     "at": "emus",
     "col": "green",

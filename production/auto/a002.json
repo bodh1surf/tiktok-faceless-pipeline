@@ -36,7 +36,7 @@
    "sc": {
     "place": "office",
     "who": "boss",
-    "verb": "refuse",
+    "verb": "point",
     "big": "NO",
     "at": "no",
     "col": "red",
@@ -51,18 +51,20 @@
     "big": "9,000",
     "at": "nine",
     "col": "gold",
-    "lay": 3
+    "lay": 3,
+    "osize": 0.8
    }
   },
   {
    "text": "Ten years later, Blockbuster filed for bankruptcy.",
    "sc": {
     "place": "street",
-    "obj": "sign",
+    "obj": "billboard",
     "big": "CLOSED",
     "at": "bankruptcy",
     "col": "red",
-    "lay": 1
+    "lay": 1,
+    "osize": 0.8
    }
   },
   {

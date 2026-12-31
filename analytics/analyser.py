@@ -155,7 +155,7 @@ def main():
             lines.append('- FLAT CEILING: every post stops at the same first test batch. Nothing has broken out, so '
                          'type/time/sound/cover differences are noise. Fix the first 1-3 seconds before anything else.')
     lines.append(f'- Views holding: {"YES" if ok else "NO" if ok is False else "UNKNOWN"} ({why}).')
-    call = 'follow the T9 ladder in analytics/TESTS.md (baseline, six posts per step, pass 85%, drop on three under 70%); the "holding" line above is only the quick check.'
+    call = 'follow the T9 ladder in analytics/TESTS.md (baseline, six posts per step, pass 85%, drop only if the 6-post median is under 75%); the "holding" line above is only the quick check.'
     lines.append('- Posts/day call: ' + call)
     fl=[r['full'] for r in rows if r['full'] is not None]; sh=[r['share_pct']*10 for r in rows if r['share_pct'] is not None]
     lines.append(f"- Watched to the end: median {fmt(med(fl), '%')}; shares per 1,000 views: median {fmt(med(sh))} (read these first; compare with views once posts under 30 s go out).")

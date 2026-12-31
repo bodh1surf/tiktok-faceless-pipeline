@@ -1,0 +1,93 @@
+{
+ "id": "a007",
+ "title": "He ate an entire airplane",
+ "series": "It Really Happened",
+ "part": 33,
+ "sound": "snowfall (Øneheart & reidenshi)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "A man ate a whole airplane. What are you swallowing a little at a time? #truestory #guinness #weird #itreallyhappened #fyp",
+ "facts": "Michel Lotito (1950-2007), French entertainer known as Monsieur Mangetout, reportedly ate a Cessna 150 between 1978 and 1980, a little at a time; also ate bicycles, TVs, shopping carts; Guinness World Records recognised the feat (https://en.wikipedia.org/wiki/Michel_Lotito ). Check before posting.",
+ "lines": [
+  {
+   "text": "A Frenchman once ate an entire airplane.",
+   "sc": {
+    "place": "lake",
+    "who": "man",
+    "obj": "oldplane",
+    "big": "AIRPLANE",
+    "at": "airplane",
+    "col": "gold",
+    "lay": 1
+   }
+  },
+  {
+   "text": "Metal, rubber, seats. All of it. Two years of eating.",
+   "sc": {
+    "place": "hall",
+    "obj": "oldplane",
+    "big": "2 YEARS",
+    "at": "two",
+    "col": "blue",
+    "lay": 1
+   }
+  },
+  {
+   "text": "His secret was tiny pieces. He cut it into little bits.",
+   "sc": {
+    "place": "kitchen",
+    "who": "chef",
+    "obj": "plates",
+    "big": "TINY",
+    "at": "tiny",
+    "col": "green",
+    "lay": 0
+   }
+  },
+  {
+   "text": "Every day, a little more. Nothing at once.",
+   "sc": {
+    "place": "kitchen",
+    "obj": "cal_stack",
+    "big": "DAILY",
+    "at": "every",
+    "col": "gold",
+    "lay": 1
+   }
+  },
+  {
+   "text": "He also ate bicycles, televisions and shopping carts.",
+   "sc": {
+    "place": "street",
+    "obj": "bicycle",
+    "big": "BIKES",
+    "at": "bicycles",
+    "col": "red",
+    "lay": 3
+   }
+  },
+  {
+   "text": "Impossible things get finished the same way: one small bite.",
+   "sc": {
+    "place": "livingroom",
+    "who": "man",
+    "verb": "cheer",
+    "big": "ONE BITE",
+    "at": "bite",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "What is your airplane?",
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "YOURS?",
+    "at": "airplane",
+    "col": "gold",
+    "lay": 3
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "a004",
+ "title": "The longest study on happiness had one answer",
+ "series": "It Really Happened",
+ "part": 30,
+ "sound": "where am i supposed to go? (ridgeclub)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Eighty years of research found one thing that predicts happiness. Who is yours? #happiness #harvard #truestory #itreallyhappened #fyp",
+ "facts": "Harvard Study of Adult Development began in 1938 following 724 men (Harvard sophomores and Boston teenagers from poor families), later expanded; current director Robert Waldinger, TED talk 2015: good relationships keep us happier and healthier, better predictor than wealth or fame (https://www.adultdevelopmentstudy.org ; https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness ). Check before posting.",
+ "lines": [
+  {
+   "text": "In nineteen thirty-eight, Harvard started following seven hundred men.",
+   "sc": {
+    "place": "campus",
+    "who": "student",
+    "big": "1938",
+    "at": "nineteen",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "Rich ones. Poor ones. They tracked them for over eighty years.",
+   "sc": {
+    "place": "campus",
+    "who": "student",
+    "who2": "poor",
+    "big": "80 YEARS",
+    "at": "eighty",
+    "col": "blue",
+    "lay": 2
+   }
+  },
+  {
+   "text": "They measured their jobs, their money, their health.",
+   "sc": {
+    "place": "office",
+    "obj": "cheque",
+    "big": "MONEY",
+    "at": "money",
+    "col": "green",
+    "lay": 1
+   }
+  },
+  {
+   "text": "The best predictor of a long, happy life was not money.",
+   "sc": {
+    "place": "office",
+    "obj": "wallet",
+    "big": "NOT MONEY",
+    "at": "money",
+    "col": "red",
+    "lay": 1
+   }
+  },
+  {
+   "text": "It was not fame. It was not even a great job.",
+   "sc": {
+    "place": "street",
+    "who": "boss",
+    "verb": "slump",
+    "big": "NOT FAME",
+    "at": "fame",
+    "col": "red",
+    "lay": 0
+   }
+  },
+  {
+   "text": "It was how close the people in their lives were.",
+   "sc": {
+    "place": "livingroom",
+    "who": "mom",
+    "who2": "dad",
+    "verb": "cheer",
+    "big": "PEOPLE",
+    "at": "close",
+    "col": "green",
+    "lay": 2
+   }
+  },
+  {
+   "text": "Who did you last call just to talk?",
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "obj": "phone_call",
+    "big": "CALL",
+    "at": "call",
+    "col": "gold",
+    "lay": 0
+   }
+  }
+ ]
+}

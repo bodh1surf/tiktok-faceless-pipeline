@@ -1,0 +1,93 @@
+{
+ "id": "a002",
+ "title": "He offered Blockbuster a deal for fifty million dollars",
+ "series": "It Really Happened",
+ "part": 28,
+ "sound": "Cornfield Chase (Hans Zimmer)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Netflix offered itself to Blockbuster for $50 million. What are you laughing at today? #netflix #blockbuster #truestory #itreallyhappened #fyp",
+ "facts": "In 2000 Reed Hastings and Marc Randolph met Blockbuster CEO John Antioco and offered to sell Netflix for about 50 million dollars; Blockbuster declined; Blockbuster filed for bankruptcy in September 2010 (https://en.wikipedia.org/wiki/Netflix ; https://en.wikipedia.org/wiki/Blockbuster_LLC ). Anecdote of the laughter is disputed so the script says declined. Check before posting.",
+ "lines": [
+  {
+   "text": "In two thousand, two men offered Blockbuster a deal.",
+   "sc": {
+    "place": "office",
+    "who": "man",
+    "who2": "boss",
+    "big": "2000",
+    "at": "two",
+    "col": "gold",
+    "lay": 2
+   }
+  },
+  {
+   "text": "Buy our little mail-order movie company for fifty million dollars.",
+   "sc": {
+    "place": "office",
+    "obj": "envelope",
+    "big": "$50M",
+    "at": "fifty",
+    "col": "green",
+    "lay": 1
+   }
+  },
+  {
+   "text": "Blockbuster said no.",
+   "sc": {
+    "place": "office",
+    "who": "boss",
+    "verb": "refuse",
+    "big": "NO",
+    "at": "no",
+    "col": "red",
+    "lay": 0
+   }
+  },
+  {
+   "text": "They had nine thousand stores. They did not need a website.",
+   "sc": {
+    "place": "street",
+    "obj": "building",
+    "big": "9,000",
+    "at": "nine",
+    "col": "gold",
+    "lay": 3
+   }
+  },
+  {
+   "text": "Ten years later, Blockbuster filed for bankruptcy.",
+   "sc": {
+    "place": "street",
+    "obj": "sign",
+    "big": "CLOSED",
+    "at": "bankruptcy",
+    "col": "red",
+    "lay": 1
+   }
+  },
+  {
+   "text": "That little company is now worth hundreds of billions.",
+   "sc": {
+    "place": "livingroom",
+    "who": "friend",
+    "obj": "tv",
+    "big": "NETFLIX",
+    "at": "hundreds",
+    "col": "green",
+    "lay": 0
+   }
+  },
+  {
+   "text": "What are you saying no to because it looks small?",
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "SMALL?",
+    "at": "saying",
+    "col": "gold",
+    "lay": 3
+   }
+  }
+ ]
+}

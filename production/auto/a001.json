@@ -1,0 +1,94 @@
+{
+ "id": "a001",
+ "title": "Kodak built the first digital camera, then hid it",
+ "series": "It Really Happened",
+ "part": 27,
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Kodak built the first digital camera in 1975, then hid it. What are you ignoring? #kodak #truestory #business #itreallyhappened #fyp",
+ "facts": "Steve Sasson, Kodak engineer, built the first self-contained digital camera in 1975: 0.01 megapixel, black and white, 23 seconds to record a photo to cassette tape, about 8 pounds; managers told him not to tell anyone; Kodak filed for bankruptcy protection in January 2012 (https://www.nytimes.com/2008/05/02/business/02kodak.html ; https://en.wikipedia.org/wiki/Steven_Sasson ). Check wording before posting.",
+ "lines": [
+  {
+   "text": "In nineteen seventy-five, a Kodak engineer built the first digital camera.",
+   "sc": {
+    "place": "office",
+    "who": "engineer",
+    "obj": "oldcamera",
+    "big": "1975",
+    "at": "nineteen",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "It weighed eight pounds. One photo took twenty-three seconds.",
+   "sc": {
+    "place": "office",
+    "obj": "oldcamera",
+    "big": "23 SEC",
+    "at": "twenty-three",
+    "col": "red",
+    "lay": 1
+   }
+  },
+  {
+   "text": "His bosses looked at it and said, nice. Please don't tell anyone.",
+   "sc": {
+    "place": "office",
+    "who": "boss",
+    "who2": "engineer",
+    "verb": "refuse",
+    "big": "SHH",
+    "at": "please",
+    "col": "white",
+    "lay": 2
+   }
+  },
+  {
+   "text": "Kodak sold film. A camera with no film was a threat to the company.",
+   "sc": {
+    "place": "street",
+    "obj": "sign",
+    "big": "FILM",
+    "at": "film",
+    "col": "gold",
+    "lay": 3
+   }
+  },
+  {
+   "text": "So it sat on a shelf, while the rest of the world caught up.",
+   "sc": {
+    "place": "livingroom",
+    "who": "man",
+    "verb": "think",
+    "big": "WAITING",
+    "at": "shelf",
+    "col": "blue",
+    "lay": 0
+   }
+  },
+  {
+   "text": "In twenty twelve, Kodak went bankrupt.",
+   "sc": {
+    "place": "street",
+    "obj": "building",
+    "big": "2012",
+    "at": "twenty",
+    "col": "red",
+    "lay": 3
+   }
+  },
+  {
+   "text": "What are you sitting on because it feels too risky?",
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "YOU?",
+    "at": "sitting",
+    "col": "gold",
+    "lay": 2
+   }
+  }
+ ]
+}

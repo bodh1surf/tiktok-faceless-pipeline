@@ -1,0 +1,96 @@
+{
+ "id": "a008",
+ "title": "She sold fax machines before she built a billion-dollar brand",
+ "series": "It Really Happened",
+ "part": 34,
+ "sound": "Memory Reboot (VØJ & Narvent)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "She cut the feet off her pantyhose and built Spanx with $5,000. #spanx #saraBlakely #truestory #itreallyhappened #fyp",
+ "facts": "Sara Blakely sold fax machines door to door for about seven years, started Spanx in 2000 with 5,000 dollars of savings; the first year sales were 4 million dollars; Forbes named her the youngest self-made female billionaire in 2012 (https://en.wikipedia.org/wiki/Sara_Blakely ; https://www.forbes.com/profile/sara-blakely/). Check before posting.",
+ "lines": [
+  {
+   "text": "She sold fax machines door to door for seven years.",
+   "sc": {
+    "place": "office",
+    "who": "woman",
+    "obj": "phone",
+    "big": "7 YEARS",
+    "at": "seven",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "At twenty-seven, she had an idea, and five thousand dollars.",
+   "sc": {
+    "place": "bedroom",
+    "who": "woman",
+    "obj": "cheque",
+    "big": "$5,000",
+    "at": "five",
+    "col": "green",
+    "lay": 0
+   }
+  },
+  {
+   "text": "She cut the feet off her pantyhose to wear under white pants.",
+   "sc": {
+    "place": "bedroom",
+    "who": "woman",
+    "verb": "think",
+    "big": "IDEA",
+    "at": "pantyhose",
+    "col": "gold",
+    "lay": 3
+   }
+  },
+  {
+   "text": "Factories told her no. Stores told her no.",
+   "sc": {
+    "place": "office",
+    "who": "boss",
+    "verb": "refuse",
+    "big": "NO",
+    "at": "stores",
+    "col": "red",
+    "lay": 0
+   }
+  },
+  {
+   "text": "She kept calling until a buyer at Neiman Marcus gave her a chance.",
+   "sc": {
+    "place": "shop",
+    "who": "woman",
+    "obj": "phone_call",
+    "big": "YES",
+    "at": "chance",
+    "col": "green",
+    "lay": 0
+   }
+  },
+  {
+   "text": "A few years later, she was a billionaire.",
+   "sc": {
+    "place": "livingroom",
+    "who": "woman",
+    "verb": "cheer",
+    "big": "BILLION",
+    "at": "billionaire",
+    "col": "gold",
+    "lay": 3
+   }
+  },
+  {
+   "text": "How many no's are you willing to hear?",
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "HOW MANY?",
+    "at": "many",
+    "col": "gold",
+    "lay": 3
+   }
+  }
+ ]
+}

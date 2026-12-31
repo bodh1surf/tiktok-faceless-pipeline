@@ -1,0 +1,117 @@
+{
+ "id": "a005",
+ "title": "Soldiers with machine guns lost a war to emus",
+ "series": "It Really Happened",
+ "part": 31,
+ "series_tag": "IT REALLY HAPPENED 31",
+ "hooks": [
+  "In nineteen thirty-two, Australia sent soldiers to fight a war against emus."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "FOCUS 3 (Ultra Slowed) (quietshadow)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "The Australian army lost a war to emus in 1932. #emuwar #australia #truestory #itreallyhappened #fyp",
+ "facts": "Great Emu War, Western Australia, Nov-Dec 1932: army troops under Major G.P.W. Meredith with Lewis guns sent against emus damaging wheat crops; withdrawn after about a week; second attempt; emus persisted (https://en.wikipedia.org/wiki/Emu_War ). Say lost/withdrew, no kill counts. Check before posting.",
+ "lines": [
+  {
+   "text": "In nineteen thirty-two, Australia sent soldiers to fight a war against emus.",
+   "caps": "IN *NINETEEN* THIRTY-TWO,|AUSTRALIA SENT SOLDIERS|TO FIGHT A|WAR AGAINST EMUS.",
+   "gap": 0.3,
+   "sc": {
+    "place": "farm",
+    "who": "soldier",
+    "obj": "tank",
+    "big": "1932",
+    "at": "nineteen",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "Twenty thousand emus were eating the wheat farmers needed.",
+   "caps": "*TWENTY* THOUSAND EMUS|WERE EATING THE|WHEAT FARMERS NEEDED.",
+   "gap": 0.3,
+   "sc": {
+    "place": "farm",
+    "obj": "bird",
+    "big": "20,000",
+    "at": "twenty",
+    "col": "red",
+    "lay": 1
+   }
+  },
+  {
+   "text": "The army arrived with machine guns. It looked like an easy win.",
+   "caps": "THE ARMY ARRIVED|WITH *MACHINE* GUNS.|IT LOOKED LIKE|AN EASY WIN.",
+   "gap": 0.3,
+   "sc": {
+    "place": "farm",
+    "who": "major",
+    "who2": "soldier",
+    "big": "GUNS",
+    "at": "machine",
+    "col": "gold",
+    "lay": 2
+   }
+  },
+  {
+   "text": "But emus split into small groups and ran in every direction.",
+   "caps": "BUT EMUS *SPLIT*|INTO SMALL GROUPS|AND RAN IN|EVERY DIRECTION.",
+   "gap": 0.3,
+   "sc": {
+    "place": "farm",
+    "obj": "bird",
+    "big": "SPLIT",
+    "at": "split",
+    "col": "blue",
+    "lay": 1
+   }
+  },
+  {
+   "text": "The trucks could not keep up. The bullets missed.",
+   "caps": "THE TRUCKS COULD|NOT KEEP UP.|THE BULLETS *MISSED.*",
+   "gap": 0.3,
+   "sc": {
+    "place": "farm",
+    "who": "soldier",
+    "verb": "slump",
+    "big": "MISSED",
+    "at": "missed",
+    "col": "red",
+    "lay": 0
+   }
+  },
+  {
+   "text": "After a week, the army pulled out. The emus stayed.",
+   "caps": "AFTER A WEEK,|THE ARMY PULLED|OUT. THE *EMUS* STAYED.",
+   "gap": 0.3,
+   "sc": {
+    "place": "farm",
+    "obj": "bird",
+    "big": "EMUS WIN",
+    "at": "emus",
+    "col": "green",
+    "lay": 3
+   }
+  },
+  {
+   "text": "What battle are you fighting the wrong way?",
+   "caps": "WHAT *BATTLE* ARE|YOU FIGHTING THE|WRONG WAY?",
+   "gap": 0.3,
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "WRONG?",
+    "at": "battle",
+    "col": "gold",
+    "lay": 3
+   }
+  }
+ ],
+ "look": "auto"
+}

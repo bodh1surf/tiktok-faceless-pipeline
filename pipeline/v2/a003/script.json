@@ -1,0 +1,117 @@
+{
+ "id": "a003",
+ "title": "A failed glue became the Post-it note",
+ "series": "It Really Happened",
+ "part": 29,
+ "series_tag": "IT REALLY HAPPENED 29",
+ "hooks": [
+  "In nineteen sixty-eight, a chemist at 3M tried to make the strongest glue ever."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Solas (Jamie Duffy)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "A glue that failed became the Post-it note. What is your failed glue? #postit #3m #truestory #itreallyhappened #fyp",
+ "facts": "Spencer Silver at 3M made a weak, reusable adhesive in 1968 while trying to make a strong one; Art Fry, a 3M colleague, used it in 1974 to keep bookmarks in his church choir hymnbook; Post-it Notes sold nationwide from 1980 (https://en.wikipedia.org/wiki/Post-it_Note ; https://www.3m.com/3M/en_US/post-it-us/). Check before posting.",
+ "lines": [
+  {
+   "text": "In nineteen sixty-eight, a chemist at 3M tried to make the strongest glue ever.",
+   "caps": "IN *NINETEEN* SIXTY-EIGHT,|A CHEMIST AT|3M TRIED TO|MAKE THE STRONGEST|GLUE EVER.",
+   "gap": 0.3,
+   "sc": {
+    "place": "lab",
+    "who": "labcoat",
+    "obj": "beaker",
+    "big": "1968",
+    "at": "nineteen",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "He made the weakest glue instead. It barely stuck to anything.",
+   "caps": "HE MADE THE|*WEAKEST* GLUE INSTEAD.|IT BARELY STUCK|TO ANYTHING.",
+   "gap": 0.3,
+   "sc": {
+    "place": "lab",
+    "obj": "beaker",
+    "big": "WEAK",
+    "at": "weakest",
+    "col": "red",
+    "lay": 1
+   }
+  },
+  {
+   "text": "For years, nobody knew what it was good for.",
+   "caps": "FOR *YEARS,*|NOBODY KNEW WHAT|IT WAS GOOD FOR.",
+   "gap": 0.3,
+   "sc": {
+    "place": "office",
+    "who": "man",
+    "verb": "think",
+    "big": "5 YEARS",
+    "at": "years",
+    "col": "blue",
+    "lay": 0
+   }
+  },
+  {
+   "text": "Then a coworker kept losing his place in his hymn book at church.",
+   "caps": "THEN A COWORKER|KEPT *LOSING* HIS|PLACE IN HIS|HYMN BOOK AT CHURCH.",
+   "gap": 0.3,
+   "sc": {
+    "place": "hall",
+    "who": "friend",
+    "obj": "books",
+    "big": "LOST",
+    "at": "losing",
+    "col": "red",
+    "lay": 0
+   }
+  },
+  {
+   "text": "He remembered the weak glue. A paper bookmark that would not fall out.",
+   "caps": "HE REMEMBERED THE|WEAK *GLUE.*|A PAPER BOOKMARK|THAT WOULD NOT|FALL OUT.",
+   "gap": 0.3,
+   "sc": {
+    "place": "hall",
+    "obj": "note",
+    "big": "STICKS",
+    "at": "glue",
+    "col": "green",
+    "lay": 1
+   }
+  },
+  {
+   "text": "Today, billions of sticky notes are sold every year.",
+   "caps": "TODAY, *BILLIONS* OF|STICKY NOTES ARE|SOLD EVERY YEAR.",
+   "gap": 0.3,
+   "sc": {
+    "place": "office",
+    "obj": "note",
+    "big": "BILLIONS",
+    "at": "billions",
+    "col": "gold",
+    "lay": 3
+   }
+  },
+  {
+   "text": "What did you give up on that might stick somewhere else?",
+   "caps": "WHAT DID YOU|*GIVE* UP ON|THAT MIGHT STICK|SOMEWHERE ELSE?",
+   "gap": 0.3,
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "YOURS?",
+    "at": "give",
+    "col": "gold",
+    "lay": 2
+   }
+  }
+ ],
+ "look": "auto"
+}

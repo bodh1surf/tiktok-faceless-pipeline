@@ -1,0 +1,92 @@
+{
+ "id": "a006",
+ "title": "Leonardo da Vinci mentioned painting last",
+ "series": "It Really Happened",
+ "part": 32,
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Leonardo da Vinci mentioned painting last on his job application. What are you leaving out? #leonardodavinci #truestory #career #itreallyhappened #fyp",
+ "facts": "Around 1482 Leonardo da Vinci wrote to Ludovico Sforza, Duke of Milan, offering his services; most of the letter lists military engineering skills (bridges, siege machines, cannons); painting and sculpture are mentioned briefly near the end (https://en.wikipedia.org/wiki/Leonardo_da_Vinci ; https://www.leonardodavinci.net/leonardo-da-vinci-resume.jsp ). Check before posting.",
+ "lines": [
+  {
+   "text": "Around fourteen eighty-two, Leonardo da Vinci wrote a job application.",
+   "sc": {
+    "place": "office",
+    "who": "man",
+    "obj": "letter",
+    "big": "1482",
+    "at": "fourteen",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "He wrote to the Duke of Milan, who was always at war.",
+   "sc": {
+    "place": "hall",
+    "who": "boss",
+    "big": "MILAN",
+    "at": "duke",
+    "col": "blue",
+    "lay": 0
+   }
+  },
+  {
+   "text": "So he talked about bridges, cannons and siege machines.",
+   "sc": {
+    "place": "hall",
+    "obj": "cannon",
+    "big": "CANNONS",
+    "at": "cannons",
+    "col": "red",
+    "lay": 1
+   }
+  },
+  {
+   "text": "Ten paragraphs of war engineering. He was selling what the Duke needed.",
+   "sc": {
+    "place": "hall",
+    "who": "man",
+    "big": "10",
+    "at": "ten",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "Painting got one line, near the very end.",
+   "sc": {
+    "place": "hall",
+    "obj": "canvas",
+    "big": "LAST",
+    "at": "painting",
+    "col": "green",
+    "lay": 1
+   }
+  },
+  {
+   "text": "He got the job. The paintings came later and became famous.",
+   "sc": {
+    "place": "hall",
+    "who": "man",
+    "verb": "cheer",
+    "big": "HIRED",
+    "at": "job",
+    "col": "gold",
+    "lay": 3
+   }
+  },
+  {
+   "text": "What do you offer that people actually need?",
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "NEED?",
+    "at": "need",
+    "col": "gold",
+    "lay": 3
+   }
+  }
+ ]
+}

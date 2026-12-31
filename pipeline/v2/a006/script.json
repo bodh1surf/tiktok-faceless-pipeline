@@ -1,0 +1,116 @@
+{
+ "id": "a006",
+ "title": "Leonardo da Vinci mentioned painting last",
+ "series": "It Really Happened",
+ "part": 32,
+ "series_tag": "IT REALLY HAPPENED 32",
+ "hooks": [
+  "Around fourteen eighty-two, Leonardo da Vinci wrote a job application."
+ ],
+ "engine": "edge",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "volume": "-12 dB",
+ "sound": "Time (Hans Zimmer)",
+ "backup": "Time (Hans Zimmer)",
+ "caption": "Leonardo da Vinci mentioned painting last on his job application. What are you leaving out? #leonardodavinci #truestory #career #itreallyhappened #fyp",
+ "facts": "Around 1482 Leonardo da Vinci wrote to Ludovico Sforza, Duke of Milan, offering his services; most of the letter lists military engineering skills (bridges, siege machines, cannons); painting and sculpture are mentioned briefly near the end (https://en.wikipedia.org/wiki/Leonardo_da_Vinci ; https://www.leonardodavinci.net/leonardo-da-vinci-resume.jsp ). Check before posting.",
+ "lines": [
+  {
+   "text": "Around fourteen eighty-two, Leonardo da Vinci wrote a job application.",
+   "caps": "AROUND *FOURTEEN* EIGHTY-TWO,|LEONARDO DA VINCI|WROTE A JOB APPLICATION.",
+   "gap": 0.3,
+   "sc": {
+    "place": "office",
+    "who": "man",
+    "obj": "letter",
+    "big": "1482",
+    "at": "fourteen",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "He wrote to the Duke of Milan, who was always at war.",
+   "caps": "HE WROTE TO|THE *DUKE* OF|MILAN, WHO WAS|ALWAYS AT WAR.",
+   "gap": 0.3,
+   "sc": {
+    "place": "hall",
+    "who": "boss",
+    "big": "MILAN",
+    "at": "duke",
+    "col": "blue",
+    "lay": 0
+   }
+  },
+  {
+   "text": "So he talked about bridges, cannons and siege machines.",
+   "caps": "SO HE TALKED|ABOUT BRIDGES,|*CANNONS* AND SIEGE MACHINES.",
+   "gap": 0.3,
+   "sc": {
+    "place": "hall",
+    "obj": "cannon",
+    "big": "CANNONS",
+    "at": "cannons",
+    "col": "red",
+    "lay": 1
+   }
+  },
+  {
+   "text": "Ten paragraphs of war engineering. He was selling what the Duke needed.",
+   "caps": "*TEN* PARAGRAPHS OF|WAR ENGINEERING.|HE WAS SELLING|WHAT THE DUKE NEEDED.",
+   "gap": 0.3,
+   "sc": {
+    "place": "hall",
+    "who": "man",
+    "big": "10",
+    "at": "ten",
+    "col": "gold",
+    "lay": 0
+   }
+  },
+  {
+   "text": "Painting got one line, near the very end.",
+   "caps": "*PAINTING* GOT ONE|LINE, NEAR THE|VERY END.",
+   "gap": 0.3,
+   "sc": {
+    "place": "hall",
+    "obj": "canvas",
+    "big": "LAST",
+    "at": "painting",
+    "col": "green",
+    "lay": 1
+   }
+  },
+  {
+   "text": "He got the job. The paintings came later and became famous.",
+   "caps": "HE GOT THE|*JOB.* THE PAINTINGS|CAME LATER AND|BECAME FAMOUS.",
+   "gap": 0.3,
+   "sc": {
+    "place": "hall",
+    "who": "man",
+    "verb": "cheer",
+    "big": "HIRED",
+    "at": "job",
+    "col": "gold",
+    "lay": 3
+   }
+  },
+  {
+   "text": "What do you offer that people actually need?",
+   "caps": "WHAT DO YOU|OFFER THAT PEOPLE|ACTUALLY *NEED?*",
+   "gap": 0.3,
+   "sc": {
+    "place": "livingroom",
+    "who": "you",
+    "verb": "point",
+    "big": "NEED?",
+    "at": "need",
+    "col": "gold",
+    "lay": 3
+   }
+  }
+ ],
+ "look": "auto"
+}

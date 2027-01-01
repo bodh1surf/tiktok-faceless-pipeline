@@ -1,22 +1,23 @@
-# Analyser run 2026-12-31 10:53 UTC
+# Analyser run 2027-01-01 10:52 UTC
 
-Judged posts (24 h+): 39. Too young to judge: p3017, p3020, p3023.
+Judged posts (24 h+): 42. Too young to judge: p3117, p3120, p3123.
 
 ## Headline
-- Views per post: median 684, range 217-761 (best/worst = 3.51x).
-- Views holding: YES (last 3 median 694 vs previous 3 median 708).
-- Posts/day call: follow the T9 ladder in analytics/TESTS.md (baseline, six posts per step, pass 85%, drop on three under 70%); the "holding" line above is only the quick check.
+- Views per post: median 687, range 217-761 (best/worst = 3.51x).
+- Views holding: YES (last 3 median 690 vs previous 3 median 694).
+- Posts/day call: follow the T9 ladder in analytics/TESTS.md (baseline, six posts per step, pass 85%, drop only if the 6-post median is under 75%); the "holding" line above is only the quick check.
 - Watched to the end: median 1.4%; shares per 1,000 views: median 0.0 (read these first; compare with views once posts under 30 s go out).
-- Followers: 874 on 2026-12-31 (-2 since 2026-12-25). Next goal 2,000.
+- Followers: 874 on 2027-01-01 (-2 since 2026-12-25). Next goal 2,000.
 - Best post so far: o08, 761 views. Goal: one over 5,000.
 - Beat the 10 posts before it by half or more: o05 3.1x, m10 3.1x, d01 3.0x, o08 3.0x, m02 2.7x.
-- Missing 3-second hold for: p2623, p2717, p2720, p2723, p2817, p2820, p2823, p2917, p2920, p2923 (read it off the retention graph).
+- Missing 3-second hold for: p2723, p2817, p2820, p2823, p2917, p2920, p2923, p3017, p3020, p3023 (read it off the retention graph).
 
 ## Look
 | look | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
 | bolder | 6 | 704 | 7.0 | 8.8% | 0.9% | 0.0% |
 | old blue | 19 | 696 | 5.1 | 12.9% | 4.1% | 0.3% |
+| new pictures | 3 | 690 | - | - | 2.9% | - |
 | old line-art | 14 | 240 | 5.8 | 9.5% | 7.1% | 0.4% |
 
 ## Series
@@ -24,12 +25,12 @@ _Nothing to compare: fewer than two groups with 3+ posts._
 
 | series | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| - | 39 | 684 | 5.6 | 11.2% | 4.5% | 0.3% |
+| - | 42 | 687 | 5.6 | 11.2% | 4.0% | 0.3% |
 
 ## AI label (before/after split at 19 Dec, not a test)
 | ai | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| AI label OFF | 24 | 709 | 5.3 | 12.9% | 3.6% | 0.1% |
+| AI label OFF | 27 | 706 | 5.3 | 12.9% | 3.5% | 0.1% |
 | AI label ON | 13 | 234 | 6.2 | 9.7% | 7.5% | 0.4% |
 
 Not ranked (under 3 posts): ? (2).
@@ -37,14 +38,14 @@ Not ranked (under 3 posts): ? (2).
 ## Post time (UK)
 | slot | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| 23:00 | 15 | 694 | 6.9 | 12.5% | 3.7% | 0.1% |
-| 17:00 | 13 | 684 | 5.3 | 11.5% | 4.6% | 0.1% |
-| 20:00 | 11 | 677 | 5.0 | 9.9% | 4.1% | 0.4% |
+| 23:00 | 16 | 695 | 6.9 | 12.5% | 3.7% | 0.1% |
+| 17:00 | 14 | 687 | 5.3 | 11.5% | 4.6% | 0.1% |
+| 20:00 | 12 | 674 | 5.0 | 9.9% | 2.6% | 0.4% |
 
 ## Video type
 | type | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| ? | 16 | 704 | 7.0 | 8.8% | 3.1% | 0.0% |
+| ? | 19 | 697 | 7.0 | 8.8% | 3.0% | 0.0% |
 | motiv blue look | 9 | 696 | 5.1 | 12.9% | 4.1% | 0.3% |
 | money explainer | 6 | 252 | 6.9 | 9.9% | 6.5% | 0.3% |
 | people story | 3 | 247 | 10.5 | 17.3% | 5.9% | 0.1% |
@@ -55,14 +56,14 @@ Not ranked (under 3 posts): growth (2).
 ## Length
 | length_b | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| None | 15 | 706 | - | - | 3.2% | - |
+| None | 18 | 700 | - | - | 3.1% | - |
 | 35-55s | 13 | 674 | 5.0 | 11.9% | 5.1% | 0.3% |
 | 56s+ | 11 | 247 | 7.0 | 9.7% | 5.9% | 0.1% |
 
 ## Hook style
 | hook | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| statement | 25 | 696 | 5.3 | 11.0% | 3.7% | 0.4% |
+| statement | 28 | 696 | 5.3 | 11.0% | 3.6% | 0.4% |
 | number | 7 | 674 | 7.0 | 12.9% | 4.6% | 0.1% |
 | you-first | 6 | 234 | 4.2 | 9.1% | 6.2% | 0.4% |
 
@@ -71,7 +72,7 @@ Not ranked (under 3 posts): you-first+number (1).
 ## Sound
 | sound | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| ? | 15 | 706 | - | - | 3.2% | - |
+| ? | 18 | 700 | - | - | 3.1% | - |
 | Inspiring Violins - D'MICHEL LEB & soul  | 3 | 694 | 7.0 | 9.9% | 5.9% | 0.1% |
 | two faced - purc | 3 | 674 | 4.4 | 11.9% | 4.6% | 0.1% |
 | S0N6F0RMYD34TH - Fatal Slowed - STAKILLA | 4 | 456 | 4.6 | 11.1% | 6.3% | 0.8% |
@@ -81,7 +82,7 @@ Not ranked (under 3 posts): Interstellar - Leonardo Travensoli (1), VYZEE - SOPH
 ## Cover
 | cover | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| ? | 15 | 706 | - | - | 3.2% | - |
+| ? | 18 | 700 | - | - | 3.1% | - |
 | template | 10 | 695 | 5.2 | 12.5% | 4.0% | 0.2% |
 
 Not ranked (under 3 posts): new-style (receipt) (1), S04 pure still (no text) (1), S08 serif quote (1), S11 one word (1), S13 vertical text (1), S10 inverted poster (1), S07 close-up (1), S01 film still + label (1), S06 split (1), S16 lowercase minimal (1), S09 subtitle still (1), S03 price tags (1), S12 newspaper headline (1), S15 dot grid (1).
@@ -89,7 +90,7 @@ Not ranked (under 3 posts): new-style (receipt) (1), S04 pure still (no text) (1
 ## Colour theme
 | theme | posts | median views | avg watch s | watch % | likes % | saves % |
 |---|---|---|---|---|---|---|
-| ? | 16 | 704 | 7.0 | 8.8% | 3.1% | 0.0% |
+| ? | 19 | 697 | 7.0 | 8.8% | 3.0% | 0.0% |
 | motiv-blue | 9 | 696 | 5.1 | 12.9% | 4.1% | 0.3% |
 | mono | 5 | 279 | 5.6 | 9.1% | 7.3% | 0.1% |
 | red | 4 | 233 | 4.2 | 8.9% | 7.2% | 0.6% |
@@ -139,6 +140,9 @@ Not ranked (under 3 posts): green (2).
 | p2917 | 2026-12-29 17:00 | 42 | 694 | - | - | 1.0x | - | - | - | 5.2% | - | - | - |
 | p2920 | 2026-12-29 20:00 | 39 | 706 | - | - | 1.0x | - | - | - | 0.4% | - | - | - |
 | p2923 | 2026-12-29 23:00 | 36 | 674 | - | - | 1.0x | - | - | - | 6.1% | - | - | - |
-| p3017 | 2026-12-30 17:00 | 18 | 688 | - | - | - | - | - | - | 3.5% | - | - | - |
-| p3020 | 2026-12-30 20:00 | 15 | 667 | - | - | - | - | - | - | 0.3% | - | - | - |
-| p3023 | 2026-12-30 23:00 | 12 | 688 | - | - | - | - | - | - | 2.9% | - | - | - |
+| p3017 | 2026-12-30 17:00 | 42 | 690 | - | - | 1.0x | - | - | - | 3.5% | - | - | - |
+| p3020 | 2026-12-30 20:00 | 39 | 671 | - | - | 1.0x | - | - | - | 0.3% | - | - | - |
+| p3023 | 2026-12-30 23:00 | 36 | 697 | - | - | 1.0x | - | - | - | 2.9% | - | - | - |
+| p3117 | 2026-12-31 17:00 | 18 | 654 | - | - | - | - | - | - | 1.8% | - | - | - |
+| p3120 | 2026-12-31 20:00 | 15 | 662 | - | - | - | - | - | - | 0.5% | - | - | - |
+| p3123 | 2026-12-31 23:00 | 12 | 639 | - | - | - | - | - | - | 1.6% | - | - | - |
